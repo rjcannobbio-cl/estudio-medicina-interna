@@ -162,7 +162,9 @@
       "fuente": {
         "ref": "ese2014",
         "seccion": "Recomendaciones 6.1.1-6.1.3 y Tabla 5",
-        "respaldo": "La guía define hiponatremia leve (130-135), moderada (125-129) y profunda (<125 mmol/L); aguda si dura <48 h y crónica si dura ≥48 h. Son síntomas moderadamente severos las náuseas sin vómitos, la confusión y la cefalea."
+        "respaldo": "La guía define hiponatremia leve (130-135), moderada (125-129) y profunda (<125 mmol/L); aguda si dura <48 h y crónica si dura ≥48 h. Son síntomas moderadamente severos las náuseas sin vómitos, la confusión y la cefalea.",
+        "cita": "We define ‘profound’ hyponatraemia as a biochemical finding of a serum sodium concentration <125 mmol/l",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
       },
       "puntoClave": "Profunda <125 mEq/L; crónica ≥48 h; náuseas sin vómitos, confusión y cefalea = moderadamente severa."
     },
@@ -195,7 +197,9 @@
       "fuente": {
         "ref": "ese2014",
         "seccion": "Recomendaciones 6.2.1.2, 6.3.1.1 y 6.3.1.6",
-        "respaldo": "Una osmolalidad medida <275 mOsm/kg siempre indica hiponatremia hipotónica. Como primer paso se recomienda interpretar la osmolalidad de una muestra aislada de orina, y se desaconseja medir vasopresina para confirmar el SIADH."
+        "respaldo": "Una osmolalidad medida <275 mOsm/kg siempre indica hiponatremia hipotónica. Como primer paso se recomienda interpretar la osmolalidad de una muestra aislada de orina, y se desaconseja medir vasopresina para confirmar el SIADH.",
+        "cita": "We recommend interpreting urine osmolality of a spot urine sample as a first step",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
       },
       "puntoClave": "Primer paso en hiponatremia hipotónica: osmolalidad urinaria en muestra aislada."
     },
@@ -228,7 +232,9 @@
       "fuente": {
         "ref": "ese2014",
         "seccion": "Recomendación 6.3.1.2",
-        "respaldo": "Si la osmolalidad urinaria es ≤100 mOsm/kg, se recomienda aceptar el exceso relativo de agua como causa de la hiponatremia hipotónica, como en la polidipsia o la potomanía con baja ingesta de solutos."
+        "respaldo": "Si la osmolalidad urinaria es ≤100 mOsm/kg, se recomienda aceptar el exceso relativo de agua como causa de la hiponatremia hipotónica, como en la polidipsia o la potomanía con baja ingesta de solutos.",
+        "cita": "If urine osmolality is ≤100 mOsm/kg, we recommend accepting relative excess water intake as a cause",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
       },
       "puntoClave": "Osmolalidad urinaria ≤100 mOsm/kg = exceso relativo de agua (polidipsia, potomanía)."
     },
@@ -261,7 +267,9 @@
       "fuente": {
         "ref": "ese2014",
         "seccion": "Recomendaciones 6.3.1.3 y 6.3.1.4",
-        "respaldo": "Si la osmolalidad urinaria es >100 mOsm/kg se interpreta el Na urinario en muestra aislada. Si es ≤30 mmol/L, se sugiere aceptar el volumen arterial efectivo bajo como causa. El Na urinario también puede ser bajo en la insuficiencia cardíaca o la cirrosis."
+        "respaldo": "Si la osmolalidad urinaria es >100 mOsm/kg se interpreta el Na urinario en muestra aislada. Si es ≤30 mmol/L, se sugiere aceptar el volumen arterial efectivo bajo como causa. El Na urinario también puede ser bajo en la insuficiencia cardíaca o la cirrosis.",
+        "cita": "If urine sodium concentration is ≤30 mmol/l, we suggest accepting low effective arterial volume as a cause",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
       },
       "puntoClave": "Osmolalidad urinaria >100 + Na urinario ≤30 mEq/L = volumen arterial efectivo bajo."
     },
@@ -294,7 +302,9 @@
       "fuente": {
         "ref": "ese2014",
         "seccion": "Tabla 6 (criterios diagnósticos de SIADH)",
-        "respaldo": "Los criterios esenciales son osmolalidad efectiva <275 mOsm/kg, osmolalidad urinaria >100 mOsm/kg, euvolemia clínica, Na urinario >30 mmol/L con ingesta normal, sin insuficiencia suprarrenal, tiroidea, hipofisaria o renal y sin diuréticos recientes. Ácido úrico y urea bajos son suplementarios."
+        "respaldo": "Los criterios esenciales son osmolalidad efectiva <275 mOsm/kg, osmolalidad urinaria >100 mOsm/kg, euvolemia clínica, Na urinario >30 mmol/L con ingesta normal, sin insuficiencia suprarrenal, tiroidea, hipofisaria o renal y sin diuréticos recientes. Ácido úrico y urea bajos son suplementarios.",
+        "cita": "Urine sodium concentration >30 mmol/l with normal dietary salt and water intake",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
       },
       "puntoClave": "SIADH esencial: osmolalidad <275, osmolalidad urinaria >100, euvolemia, Na urinario >30, sin endocrinopatía, nefropatía ni diuréticos."
     },
@@ -327,7 +337,9 @@
       "fuente": {
         "ref": "ese2014",
         "seccion": "Recomendaciones 7.1.1.1-7.1.1.3",
-        "respaldo": "Ante síntomas severos se recomienda infundir de inmediato 150 mL de salino hipertónico al 3% en 20 min, medir el Na a los 20 min mientras se repite la infusión, y repetir hasta dos veces o hasta lograr un alza de 5 mmol/L."
+        "respaldo": "Ante síntomas severos se recomienda infundir de inmediato 150 mL de salino hipertónico al 3% en 20 min, medir el Na a los 20 min mientras se repite la infusión, y repetir hasta dos veces o hasta lograr un alza de 5 mmol/L.",
+        "cita": "We recommend prompt i.v. infusion of 150 ml 3% hypertonic over 20 min",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
       },
       "puntoClave": "Hiponatremia con síntomas severos: 150 mL de NaCl 3% en 20 min, hasta 2 repeticiones o +5 mEq/L."
     },
@@ -360,7 +372,9 @@
       "fuente": {
         "ref": "ese2014",
         "seccion": "Recomendaciones 7.1.2.1-7.1.2.5",
-        "respaldo": "Si los síntomas mejoran tras subir 5 mmol/L, se suspende el salino hipertónico, se mantiene la vía con el mínimo volumen de SF 0,9% y se inicia el tratamiento específico. El alza se limita a 10 mmol/L en las primeras 24 h y a 8 mmol/L en cada 24 h siguientes hasta 130 mmol/L."
+        "respaldo": "Si los síntomas mejoran tras subir 5 mmol/L, se suspende el salino hipertónico, se mantiene la vía con el mínimo volumen de SF 0,9% y se inicia el tratamiento específico. El alza se limita a 10 mmol/L en las primeras 24 h y a 8 mmol/L en cada 24 h siguientes hasta 130 mmol/L.",
+        "cita": "We recommend keeping the i.v. line open by infusing the smallest feasible volume of 0.9% saline",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
       },
       "puntoClave": "Mejoría con +5 mEq/L: cortar el NaCl 3% y no superar +10 mEq/L en las primeras 24 h."
     },
@@ -393,7 +407,9 @@
       "fuente": {
         "ref": "ese2014",
         "seccion": "Recomendación 7.4.1.4",
-        "respaldo": "En la hiponatremia moderada o profunda se recomienda evitar un alza del Na mayor de 10 mmol/L en las primeras 24 h y mayor de 8 mmol/L en cada 24 h siguientes."
+        "respaldo": "En la hiponatremia moderada o profunda se recomienda evitar un alza del Na mayor de 10 mmol/L en las primeras 24 h y mayor de 8 mmol/L en cada 24 h siguientes.",
+        "cita": "we recommend avoiding an increase in serum sodium concentration of >10 mmol/l during the first 24 h",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
       },
       "puntoClave": "Límite de corrección: ≤10 mEq/L en las primeras 24 h y ≤8 mEq/L en cada 24 h siguientes."
     },
@@ -426,7 +442,9 @@
       "fuente": {
         "ref": "ese2014",
         "seccion": "Recomendaciones 7.5.1.1-7.5.1.4",
-        "respaldo": "Si el Na sube más de 10 mmol/L en las primeras 24 h, se recomienda intervenir de inmediato: suspender el tratamiento activo y, con un experto, infundir agua libre de electrolitos 10 mL/kg en 1 h y considerar desmopresina 2 µg EV, no más seguido que cada 8 h."
+        "respaldo": "Si el Na sube más de 10 mmol/L en las primeras 24 h, se recomienda intervenir de inmediato: suspender el tratamiento activo y, con un experto, infundir agua libre de electrolitos 10 mL/kg en 1 h y considerar desmopresina 2 µg EV, no más seguido que cada 8 h.",
+        "cita": "We recommend prompt intervention for re-lowering the serum sodium concentration if it increases >10 mmol/l during the first 24 h",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
       },
       "puntoClave": "Sobrecorrección: suspender, agua libre 10 mL/kg en 1 h y desmopresina 2 µg EV (cada 8 h como máximo)."
     },
@@ -459,7 +477,9 @@
       "fuente": {
         "ref": "ese2014",
         "seccion": "Recomendaciones 7.4.3.1-7.4.3.5",
-        "respaldo": "En el SIADH con hiponatremia moderada o profunda se sugiere restricción hídrica como primera línea. Son segunda línea equivalentes la urea 0,25-0,50 g/kg/día o el diurético de asa en dosis baja con NaCl oral. Se desaconsejan litio, demeclociclina y, en la forma profunda, los vaptanes."
+        "respaldo": "En el SIADH con hiponatremia moderada o profunda se sugiere restricción hídrica como primera línea. Son segunda línea equivalentes la urea 0,25-0,50 g/kg/día o el diurético de asa en dosis baja con NaCl oral. Se desaconsejan litio, demeclociclina y, en la forma profunda, los vaptanes.",
+        "cita": "In moderate or profound hyponatraemia, we suggest restricting fluid intake as first-line treatment",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
       },
       "puntoClave": "SIADH: restricción hídrica primero; luego urea o asa + NaCl oral; evitar litio, demeclociclina y vaptanes."
     },
@@ -492,7 +512,9 @@
       "fuente": {
         "ref": "ese2014",
         "seccion": "Recomendación 7.4.4.1",
-        "respaldo": "En la hiponatremia con volumen extracelular reducido se recomienda restaurarlo con SF 0,9% o cristaloide balanceado EV a 0,5-1,0 mL/kg/h. Con inestabilidad hemodinámica, la reanimación prima sobre el riesgo de corrección rápida."
+        "respaldo": "En la hiponatremia con volumen extracelular reducido se recomienda restaurarlo con SF 0,9% o cristaloide balanceado EV a 0,5-1,0 mL/kg/h. Con inestabilidad hemodinámica, la reanimación prima sobre el riesgo de corrección rápida.",
+        "cita": "restoring extracellular volume with i.v. infusion of 0.9% saline or a balanced crystalloid solution at 0.5–1.0 ml/kg per h",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
       },
       "puntoClave": "Hiponatremia hipovolémica: SF 0,9% o balanceado a 0,5-1,0 mL/kg/h."
     },
@@ -525,9 +547,268 @@
       "fuente": {
         "ref": "ese2014",
         "seccion": "Recomendaciones 7.4.2.1-7.4.2.4",
-        "respaldo": "Con volumen extracelular expandido se recomienda no tratar las formas leve o moderada con el único objetivo de subir el Na. Se sugiere restricción hídrica para evitar más sobrecarga y se desaconsejan los vaptanes y la demeclociclina."
+        "respaldo": "Con volumen extracelular expandido se recomienda no tratar las formas leve o moderada con el único objetivo de subir el Na. Se sugiere restricción hídrica para evitar más sobrecarga y se desaconsejan los vaptanes y la demeclociclina.",
+        "cita": "We recommend against a treatment with the sole aim of increasing the serum sodium concentration in mild or moderate hyponatraemia",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
       },
       "puntoClave": "Hiponatremia hipervolémica leve o moderada: restricción hídrica, sin vaptanes ni demeclociclina."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-hiponatremia-e01",
+      "tipo": "vf",
+      "afirmacion": "Si no se puede saber cuánto tiempo lleva la hiponatremia, se debe considerar crónica, salvo evidencia clínica o anamnésica en contrario.",
+      "verdadero": true,
+      "explicacion": "Asumirla crónica protege del riesgo de desmielinización osmótica por corrección rápida.",
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendación 6.1.2.3",
+        "respaldo": "Si la hiponatremia no puede clasificarse por tiempo, se considera crónica, salvo evidencia clínica o anamnésica de lo contrario.",
+        "cita": "If hyponatraemia cannot be classified, we consider it being chronic, unless there is clinical or anamnestic evidence of the contrary",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      "puntoClave": "Hiponatremia de duración desconocida: tratarla como crónica."
+    },
+    {
+      "id": "endo-hiponatremia-e02",
+      "tipo": "vf",
+      "afirmacion": "En la hiponatremia con síntomas moderadamente severos se indican bolos repetidos de NaCl 3% hasta subir 10 mEq/L.",
+      "verdadero": false,
+      "explicacion": "Con síntomas moderadamente severos se da una sola infusión de 150 mL de NaCl 3% en 20 min y la meta es +5 mEq/L en 24 h. Los bolos repetidos son para síntomas severos.",
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 7.2.1.4 y 7.2.1.5",
+        "respaldo": "Con síntomas moderadamente severos se sugiere una sola infusión de 150 mL de salino hipertónico al 3% en 20 min, apuntando a un alza de 5 mmol/L en 24 h.",
+        "cita": "We suggest immediate treatment with a single i.v. infusion of 150 ml 3% hypertonic saline or equivalent over 20 min",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      "puntoClave": "Síntomas moderadamente severos: un solo bolo de 150 mL de NaCl 3% y meta +5 mEq/L en 24 h."
+    },
+    {
+      "id": "endo-hiponatremia-e03",
+      "tipo": "vf",
+      "afirmacion": "En la hiponatremia aguda sin síntomas graves, si la natremia cayó más de 10 mEq/L, se sugiere una infusión única de 150 mL de NaCl 3% en 20 min.",
+      "verdadero": true,
+      "explicacion": "Antes conviene confirmar que la medición usó la misma técnica que la previa y repetir el Na a las 4 h.",
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 7.3.1.5 y 7.3.1.6",
+        "respaldo": "Si la caída aguda del Na supera 10 mmol/L, se sugiere una infusión única de 150 mL de salino al 3% en 20 min y controlar el Na a las 4 h con la misma técnica.",
+        "cita": "If the acute decrease in serum sodium concentration exceeds 10 mmol/l, we suggest a single i.v. infusion",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      "puntoClave": "Aguda sin síntomas graves y caída >10 mEq/L: un bolo de 150 mL de NaCl 3%."
+    },
+    {
+      "id": "endo-hiponatremia-e04",
+      "tipo": "vf",
+      "afirmacion": "En la hiponatremia crónica leve sin síntomas se recomienda tratar con el objetivo de normalizar la natremia.",
+      "verdadero": false,
+      "explicacion": "En la forma leve se sugiere no tratar con el único objetivo de subir el Na; se suspenden fármacos y fluidos no esenciales y se trata la causa.",
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 7.4.1.1-7.4.1.3",
+        "respaldo": "En la hiponatremia leve se sugiere no tratar con el único fin de aumentar el Na; el manejo general es suspender fluidos y fármacos no esenciales y tratar la causa.",
+        "cita": "In mild hyponatraemia, we suggest against treatment with the sole aim of increasing the serum sodium concentration",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      "puntoClave": "Hiponatremia leve crónica: tratar la causa, no el número."
+    },
+    {
+      "id": "endo-hiponatremia-e05",
+      "tipo": "cifra",
+      "texto": "Si los síntomas severos no mejoran tras subir 5 mEq/L, se sigue con NaCl 3% buscando un alza adicional de ___ mEq/L por hora.",
+      "correcta": "1",
+      "distractores": [
+        "0,5",
+        "2",
+        "3"
+      ],
+      "explicacion": "Se detiene cuando mejoran los síntomas, cuando el Na sube 10 mEq/L en total o cuando llega a 130 mEq/L, lo que ocurra primero.",
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 7.1.3.1 y 7.1.3.2",
+        "respaldo": "Sin mejoría tras +5 mmol/L, se continúa el salino al 3% buscando 1 mmol/L adicional por hora, hasta mejoría, +10 mmol/L en total o Na de 130 mmol/L.",
+        "cita": "aiming for an additional 1 mmol/l per h increase in serum sodium concentration",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      "puntoClave": "Sin mejoría con +5: NaCl 3% a +1 mEq/L/h hasta mejoría, +10 total o Na 130."
+    },
+    {
+      "id": "endo-hiponatremia-e06",
+      "tipo": "cifra",
+      "texto": "En la hiponatremia con síntomas moderadamente severos, la meta de alza del Na es de ___ mEq/L en 24 h.",
+      "correcta": "5",
+      "distractores": [
+        "10",
+        "8",
+        "12"
+      ],
+      "explicacion": "El límite máximo sigue siendo 10 mEq/L en las primeras 24 h; 5 es la meta, no el techo.",
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendación 7.2.1.5",
+        "respaldo": "Con síntomas moderadamente severos se sugiere apuntar a un alza de 5 mmol/L en 24 h.",
+        "cita": "We suggest aiming for a 5 mmol/l per 24-h increase in serum sodium concentration",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      "puntoClave": "Síntomas moderadamente severos: meta +5 mEq/L en 24 h."
+    },
+    {
+      "id": "endo-hiponatremia-e07",
+      "tipo": "cifra",
+      "texto": "Una osmolalidad plasmática medida menor de ___ mOsm/kg siempre indica hiponatremia hipotónica.",
+      "correcta": "275",
+      "distractores": [
+        "285",
+        "295",
+        "260"
+      ],
+      "explicacion": "Sobre ese valor hay que descartar hiponatremia no hipotónica (hiperglicemia, manitol, pseudohiponatremia).",
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendación 6.2.1.2",
+        "respaldo": "Una hiponatremia con osmolalidad medida <275 mOsm/kg siempre refleja hiponatremia hipotónica.",
+        "cita": "Hyponatraemia with a measured osmolality <275 mOsm/kg always reflects hypotonic hyponatraemia",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      "puntoClave": "Osmolalidad medida <275 mOsm/kg = hiponatremia hipotónica."
+    },
+    {
+      "id": "endo-hiponatremia-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada escenario con la frecuencia de control del Na que sugiere la guía.",
+      "pares": [
+        [
+          "Mejoría tras bolos de NaCl 3%",
+          "A las 6 y 12 h"
+        ],
+        [
+          "Infusión continua de NaCl 3%",
+          "Cada 4 h"
+        ],
+        [
+          "Síntomas moderadamente severos",
+          "A la 1, 6 y 12 h"
+        ],
+        [
+          "Crónica moderada/profunda sin síntomas graves",
+          "Cada 6 h"
+        ]
+      ],
+      "explicacion": "Tras la mejoría con bolos, el control sigue diario hasta estabilizar. En la forma crónica, cada 6 h hasta que el Na se estabilice con tratamiento estable.",
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 7.1.2.5, 7.1.3.4, 7.2.1.7 y 7.4.1.5",
+        "respaldo": "Na a las 6 y 12 h tras la mejoría con bolos; cada 4 h mientras siga el salino al 3%; a la 1, 6 y 12 h con síntomas moderadamente severos; cada 6 h en la forma crónica moderada o profunda.",
+        "cita": "We suggest checking the serum sodium concentration every 4 h as long as an i.v. infusion of 3% hypertonic saline",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      "puntoClave": "Controles de Na: 6-12 h tras bolos, cada 4 h con NaCl 3% continuo, cada 6 h en crónica."
+    },
+    {
+      "id": "endo-hiponatremia-e09",
+      "tipo": "emparejar",
+      "instruccion": "En una hiponatremia, une cada hallazgo con la causa que la guía acepta o plantea.",
+      "pares": [
+        [
+          "Osmolalidad urinaria ≤100 mOsm/kg",
+          "Exceso relativo de agua"
+        ],
+        [
+          "Osm urinaria >100, Na urinario ≤30",
+          "Volumen arterial efectivo bajo"
+        ],
+        [
+          "Na urinario >30 y euvolemia",
+          "Considerar SIADH"
+        ],
+        [
+          "Glicemia muy elevada",
+          "Hiponatremia hiperglicémica"
+        ]
+      ],
+      "explicacion": "El Na urinario se interpreta cuando la osmolalidad urinaria es >100 mOsm/kg; si es >30 mEq/L hay que evaluar la volemia y el uso de diuréticos antes de plantear SIADH.",
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 6.2.1.1 y 6.3.1.1-6.3.1.5",
+        "respaldo": "Se descarta la hiponatremia hiperglicémica midiendo la glicemia. Luego, osmolalidad urinaria ≤100 indica exceso relativo de agua; con >100, un Na urinario ≤30 indica volumen arterial efectivo bajo y uno >30 obliga a evaluar volemia y diuréticos.",
+        "cita": "If urine sodium concentration is >30 mmol/l, we suggest assessing extracellular fluid status and use of diuretics",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      "puntoClave": "Algoritmo: glicemia, osmolalidad urinaria, Na urinario y luego volemia."
+    },
+    {
+      "id": "endo-hiponatremia-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de una hiponatremia con síntomas severos según la guía europea.",
+      "pasos": [
+        "Infundir 150 mL de NaCl 3% en 20 min",
+        "Medir Na a los 20 min mientras se repite el bolo",
+        "Repetir hasta dos veces o hasta subir 5 mEq/L",
+        "Si mejoran los síntomas, suspender el NaCl 3%",
+        "Controlar Na a las 6 y 12 h, luego diario"
+      ],
+      "explicacion": "Tras suspender el hipertónico se deja la vía con el mínimo de SF 0,9%, se trata la causa y no se superan 10 mEq/L en las primeras 24 h.",
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 7.1.1.1-7.1.2.5",
+        "respaldo": "Bolo de 150 mL de salino al 3% en 20 min, control del Na a los 20 min mientras se repite, hasta dos veces o +5 mmol/L; si mejoran los síntomas se suspende y se controla a las 6 y 12 h.",
+        "cita": "checking the serum sodium concentration after 20 min while repeating an infusion of 150 ml 3% hypertonic saline",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      "puntoClave": "Síntomas severos: bolo, Na a los 20 min, repetir hasta +5, cortar y controlar a las 6 y 12 h."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-hiponatremia-t01",
+      "frente": "¿Por qué 48 h separa la hiponatremia aguda de la crónica?",
+      "reverso": "El cerebro tarda ~24-48 h en adaptarse expulsando potasio y osmolitos orgánicos.",
+      "ref": "ese2014"
+    },
+    {
+      "id": "endo-hiponatremia-t02",
+      "frente": "¿Síntomas severos de hiponatremia?",
+      "reverso": "Vómitos, compromiso cardiorrespiratorio, somnolencia profunda, convulsiones y coma (Glasgow ≤8).",
+      "ref": "ese2014"
+    },
+    {
+      "id": "endo-hiponatremia-t03",
+      "frente": "¿Criterios suplementarios de SIADH?",
+      "reverso": "Ácido úrico <4 mg/dL, urea <21,6 mg/dL, FENa >0,5%, FE urea >55%, FE úrico >12%; no corrige con SF, sí con restricción.",
+      "ref": "ese2014"
+    },
+    {
+      "id": "endo-hiponatremia-t04",
+      "frente": "¿Factores de riesgo de desmielinización osmótica?",
+      "reverso": "Corrección rápida, alcoholismo, daño hepático, tiazidas o antidepresivos, y hiponatremia más profunda y prolongada.",
+      "ref": "ese2014"
+    },
+    {
+      "id": "endo-hiponatremia-t05",
+      "frente": "¿Na urinario >30 mEq/L en usuario de diuréticos?",
+      "reverso": "Interpretarlo con cautela: puede deberse al diurético. La FE de ácido úrico podría discriminar mejor, aún sin validar.",
+      "ref": "ese2014"
+    },
+    {
+      "id": "endo-hiponatremia-t06",
+      "frente": "¿Qué insuficiencias deben excluirse antes de diagnosticar SIADH?",
+      "reverso": "Suprarrenal (primaria o secundaria), tiroidea, hipofisaria y renal; además, sin uso reciente de diuréticos.",
+      "ref": "ese2014"
+    },
+    {
+      "id": "endo-hiponatremia-t07",
+      "frente": "¿Cómo se descarta la hiponatremia hiperglicémica?",
+      "reverso": "Midiendo la glicemia y corrigiendo el Na medido por la glucosa si está elevada.",
+      "ref": "ese2014"
+    },
+    {
+      "id": "endo-hiponatremia-t08",
+      "frente": "¿Vaptanes en SIADH con Na 127 mEq/L?",
+      "reverso": "No se recomiendan en la hiponatremia moderada; en la profunda, la guía los desaconseja.",
+      "ref": "ese2014"
     }
   ]
 }

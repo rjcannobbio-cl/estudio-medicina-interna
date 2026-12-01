@@ -179,7 +179,9 @@
       "fuente": {
         "ref": "ps2023",
         "seccion": "Initial assessment: Causes of hyperprolactinaemia",
-        "respaldo": "Con prolactina menor de cinco veces el límite superior normal se recomienda repetir la medición, usando muestra canulada si se sospecha influencia del estrés; la venopunción puede elevarla 2 a 4 veces durante menos de una hora."
+        "respaldo": "Con prolactina menor de cinco veces el límite superior normal se recomienda repetir la medición, usando muestra canulada si se sospecha influencia del estrés; la venopunción puede elevarla 2 a 4 veces durante menos de una hora.",
+        "cita": "Cannulated prolactin sampling is recommended if an influence of stress is suspected",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
       },
       "puntoClave": "Prolactina menor de 5 veces el límite superior: repetir, canulada si hay estrés."
     },
@@ -212,7 +214,9 @@
       "fuente": {
         "ref": "ps2023",
         "seccion": "Special situations: Patients with an underlying psychiatric disorder",
-        "respaldo": "Reducir la dosis o cambiar a un antipsicótico de segunda generación que no cause hiperprolactinemia, como aripiprazol, permite distinguir la causa farmacológica del prolactinoma en la mayoría de los pacientes. Valores sobre diez veces el límite superior son poco habituales con antipsicóticos y deben hacer sospechar prolactinoma."
+        "respaldo": "Reducir la dosis o cambiar a un antipsicótico de segunda generación que no cause hiperprolactinemia, como aripiprazol, permite distinguir la causa farmacológica del prolactinoma en la mayoría de los pacientes. Valores sobre diez veces el límite superior son poco habituales con antipsicóticos y deben hacer sospechar prolactinoma.",
+        "cita": "Dose reduction or switching to a second-generation antipsychotic that does not cause hyperprolactinaemia, such as aripiprazole",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
       },
       "puntoClave": "Hiperprolactinemia por antipsicótico: reducir dosis o cambiar a aripiprazol con psiquiatría; sobre 10 veces el límite superior, sospechar prolactinoma."
     },
@@ -245,7 +249,9 @@
       "fuente": {
         "ref": "ps2023",
         "seccion": "Biochemical evaluation: Hook effect",
-        "respaldo": "En adenomas gigantes con clínica de hiperprolactinemia pero prolactina normal o levemente elevada, la muestra debe remedirse tras dilución 1:100 para excluir el efecto gancho de dosis alta."
+        "respaldo": "En adenomas gigantes con clínica de hiperprolactinemia pero prolactina normal o levemente elevada, la muestra debe remedirse tras dilución 1:100 para excluir el efecto gancho de dosis alta.",
+        "cita": "samples should be re-measured after 1:100 dilution to exclude a high-dose hook effect",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
       },
       "puntoClave": "Macroadenoma gigante con prolactina baja: remedir con dilución 1:100 (efecto gancho)."
     },
@@ -278,7 +284,9 @@
       "fuente": {
         "ref": "ps2023",
         "seccion": "Initial assessment; Imaging: Timing after medical therapy",
-        "respaldo": "Masas que comprimen el tallo, incluidos adenomas no secretores, elevan la prolactina (hasta unas seis veces el límite superior). Si con agonista dopaminérgico no hay reducción tumoral y la prolactina inicial no era claramente de prolactinoma, debe reconsiderarse un efecto tallo."
+        "respaldo": "Masas que comprimen el tallo, incluidos adenomas no secretores, elevan la prolactina (hasta unas seis veces el límite superior). Si con agonista dopaminérgico no hay reducción tumoral y la prolactina inicial no era claramente de prolactinoma, debe reconsiderarse un efecto tallo.",
+        "cita": "a stalk effect due to a non-functioning adenoma should be reconsidered",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
       },
       "puntoClave": "Macroadenoma con prolactina moderada que no se reduce con cabergolina: pensar en efecto tallo."
     },
@@ -311,7 +319,9 @@
       "fuente": {
         "ref": "ps2023",
         "seccion": "Treatment: Dopamine agonists, efficacy",
-        "respaldo": "La cabergolina es el agonista dopaminérgico preferido por su vida media larga, alta eficacia y buena tolerancia; los prolactinomas Knosp grado 2 deben tratarse con cabergolina."
+        "respaldo": "La cabergolina es el agonista dopaminérgico preferido por su vida media larga, alta eficacia y buena tolerancia; los prolactinomas Knosp grado 2 deben tratarse con cabergolina.",
+        "cita": "Patients with prolactinoma of Knosp grade ≥2 should be treated with cabergoline",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
       },
       "puntoClave": "Prolactinoma (sobre todo macro o Knosp 2): cabergolina de primera línea."
     },
@@ -344,7 +354,9 @@
       "fuente": {
         "ref": "ps2023",
         "seccion": "Complications: Hypogonadism",
-        "respaldo": "Las mujeres posmenopáusicas con microprolactinoma, que suelen tener elevaciones leves a moderadas, pueden no necesitar intervención y seguirse con prolactina anual."
+        "respaldo": "Las mujeres posmenopáusicas con microprolactinoma, que suelen tener elevaciones leves a moderadas, pueden no necesitar intervención y seguirse con prolactina anual.",
+        "cita": "might not require intervention and can be observed by annual prolactin evaluation",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
       },
       "puntoClave": "Microprolactinoma en posmenopáusica asintomática: observar con prolactina anual."
     },
@@ -377,7 +389,9 @@
       "fuente": {
         "ref": "ps2023",
         "seccion": "Treatment: Dopamine agonists, treatment withdrawal",
-        "respaldo": "Predicen una suspensión exitosa la dosis baja de mantención, más de 2 años de tratamiento y una gran reducción del adenoma; sin masa visible en RM se debe estimular la suspensión. Después, prolactina cada 3 meses el primer año y luego anual de por vida."
+        "respaldo": "Predicen una suspensión exitosa la dosis baja de mantención, más de 2 años de tratamiento y una gran reducción del adenoma; sin masa visible en RM se debe estimular la suspensión. Después, prolactina cada 3 meses el primer año y luego anual de por vida.",
+        "cita": "serum levels of prolactin should be measured every 3 months in the first year and annually thereafter",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
       },
       "puntoClave": "Suspender cabergolina si lleva más de 2 años con dosis baja, prolactina normal y gran reducción o desaparición del tumor."
     },
@@ -410,7 +424,9 @@
       "fuente": {
         "ref": "ps2023",
         "seccion": "Special situations: Pregnancy and fertility",
-        "respaldo": "Para reducir la exposición fetal, los agonistas dopaminérgicos deben suspenderse apenas se confirme el embarazo. En microprolactinomas el embarazo suele transcurrir sin problemas y basta control clínico trimestral; la prolactina no debe usarse para evaluar crecimiento tumoral."
+        "respaldo": "Para reducir la exposición fetal, los agonistas dopaminérgicos deben suspenderse apenas se confirme el embarazo. En microprolactinomas el embarazo suele transcurrir sin problemas y basta control clínico trimestral; la prolactina no debe usarse para evaluar crecimiento tumoral.",
+        "cita": "dopamine agonists should be discontinued as soon as pregnancy is confirmed",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
       },
       "puntoClave": "Microprolactinoma y embarazo: suspender el agonista al confirmarlo y controlar clínicamente cada 3 meses, sin medir prolactina."
     },
@@ -443,7 +459,9 @@
       "fuente": {
         "ref": "es2016",
         "seccion": "Recomendaciones 2.6, 2.7 y 2.8",
-        "respaldo": "En hipotiroidismo central se recomienda dosificar levotiroxina para lograr T4 libre en la mitad superior del rango de referencia (promedio cercano a 1,6 µg/kg/día), no usar T3 ni extractos, y no usar TSH para ajustar la dosis."
+        "respaldo": "En hipotiroidismo central se recomienda dosificar levotiroxina para lograr T4 libre en la mitad superior del rango de referencia (promedio cercano a 1,6 µg/kg/día), no usar T3 ni extractos, y no usar TSH para ajustar la dosis.",
+        "cita": "We recommend against using serum TSH levels to adjust thyroid replacement dosing in patients with CH",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
       },
       "puntoClave": "Hipotiroidismo central: ajustar levotiroxina por T4 libre (mitad superior del rango), nunca por TSH."
     },
@@ -476,7 +494,9 @@
       "fuente": {
         "ref": "es2011",
         "seccion": "Recomendaciones 1.1.1, 1.1.2 y 2.1.1",
-        "respaldo": "A todo paciente con incidentaloma, aun sin síntomas, se le estudia hipersecreción (prolactina e IGF-1) e hipopituitarismo. Si no se opera, la RM se repite a los 6 meses en macroincidentalomas y al año en microincidentalomas."
+        "respaldo": "A todo paciente con incidentaloma, aun sin síntomas, se le estudia hipersecreción (prolactina e IGF-1) e hipopituitarismo. Si no se opera, la RM se repite a los 6 meses en macroincidentalomas y al año en microincidentalomas.",
+        "cita": "all patients with a pituitary incidentaloma, including those without symptoms, undergo clinical and laboratory evaluations for hormone hypersecretion",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5393422/"
       },
       "puntoClave": "Incidentaloma hipofisario: prolactina, IGF-1 y evaluación de hipopituitarismo; RM al año si es micro y a los 6 meses si es macro."
     },
@@ -509,7 +529,9 @@
       "fuente": {
         "ref": "es2011",
         "seccion": "Recomendaciones 2.1.1 a 2.1.3 y 3.1",
-        "respaldo": "En macroincidentalomas sin indicación quirúrgica se sugiere RM a los 6 meses y, si están estables, anual durante 3 años, con evaluación de hipopituitarismo a los 6 meses y luego anual. La cirugía se indica por compromiso visual, contacto o compresión del quiasma, apoplejía con alteración visual o hipersecreción distinta de prolactinoma."
+        "respaldo": "En macroincidentalomas sin indicación quirúrgica se sugiere RM a los 6 meses y, si están estables, anual durante 3 años, con evaluación de hipopituitarismo a los 6 meses y luego anual. La cirugía se indica por compromiso visual, contacto o compresión del quiasma, apoplejía con alteración visual o hipersecreción distinta de prolactinoma.",
+        "cita": "MRI scan of the pituitary 6 months after the initial scan if the incidentaloma is a macroincidentaloma",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5393422/"
       },
       "puntoClave": "Macroincidentaloma sin criterios quirúrgicos: RM y ejes hormonales a los 6 meses, luego RM anual por 3 años."
     },
@@ -542,9 +564,267 @@
       "fuente": {
         "ref": "es2016",
         "seccion": "Recomendaciones 1.3, 1.6, 2.1, 2.4 y 2.20",
-        "respaldo": "Un cortisol matinal menor de 3 µg/dL indica insuficiencia suprarrenal. Se recomienda evaluarla antes de iniciar levotiroxina en hipotiroidismo central y, si no es posible, dar glucocorticoide empírico. Hidrocortisona habitual de 15-20 mg/día, sin fludrocortisona en la forma secundaria."
+        "respaldo": "Un cortisol matinal menor de 3 µg/dL indica insuficiencia suprarrenal. Se recomienda evaluarla antes de iniciar levotiroxina en hipotiroidismo central y, si no es posible, dar glucocorticoide empírico. Hidrocortisona habitual de 15-20 mg/día, sin fludrocortisona en la forma secundaria.",
+        "cita": "We suggest evaluating patients with CH for AI before starting L-T4 therapy",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
       },
       "puntoClave": "Hipopituitarismo: corticoide antes que levotiroxina; cortisol 8 h menor de 3 µg/dL confirma insuficiencia suprarrenal."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-patologia-hipofisaria-e01",
+      "tipo": "vf",
+      "afirmacion": "Con prolactina moderadamente elevada (menor de 200 ng/mL) y clínica o imagen discordante, se debe buscar macroprolactinemia.",
+      "verdadero": true,
+      "explicacion": "Verdadero: la macroprolactina es biológicamente inactiva, interfiere con el ensayo y la mayoría de estos pacientes no tiene síntomas de hiperprolactinemia.",
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Biochemical evaluation",
+        "respaldo": "Se recomienda evaluar macroprolactinemia en pacientes con prolactina moderadamente elevada (menor de 200 ng/mL), al menos cuando la clínica o la imagen son discordantes.",
+        "cita": "Macroprolactinaemia should be evaluated in patients with moderately increased serum levels of prolactin (<200 ng/ml)",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
+      },
+      "puntoClave": "Prolactina menor de 200 con clínica discordante: descartar macroprolactinemia."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-e02",
+      "tipo": "vf",
+      "afirmacion": "Se recomienda medir prolactina antes de iniciar un antipsicótico.",
+      "verdadero": true,
+      "explicacion": "Verdadero: una prolactina basal evita estudios innecesarios y la sospecha infundada de prolactinoma si luego se eleva.",
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Special situations: Patients with an underlying psychiatric disorder",
+        "respaldo": "Se recomienda medir prolactina antes de iniciar un antipsicótico; así se evitan estudios innecesarios y la preocupación por un prolactinoma subyacente.",
+        "cita": "Prolactin should be measured prior to initiation of an antipsychotic drug",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
+      },
+      "puntoClave": "Prolactina basal antes de un antipsicótico."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-e03",
+      "tipo": "vf",
+      "afirmacion": "Los prolactinomas gigantes se tratan de primera línea con cirugía por su tamaño y extensión.",
+      "verdadero": false,
+      "explicacion": "Falso: responden bien a agonistas dopaminérgicos y se manejan médicamente; la cirugía queda para apoplejía, fístula de LCR o crecimiento pese a tratamiento óptimo.",
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Special situations: Giant prolactinomas",
+        "respaldo": "Los prolactinomas gigantes, mayores de 40 mm y casi siempre en hombres, suelen responder bien a agonistas dopaminérgicos y deben tratarse médicamente; la resección se restringe a apoplejía, fístula de LCR o crecimiento progresivo pese a tratamiento óptimo.",
+        "cita": "as they usually respond well to dopamine agonist therapy, they should be managed medically",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
+      },
+      "puntoClave": "Prolactinoma gigante: cabergolina, no cirugía de entrada."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-e04",
+      "tipo": "vf",
+      "afirmacion": "En un microincidentaloma hipofisario sin cambios clínicos ni en la RM, se debe repetir cada año la evaluación de hipopituitarismo.",
+      "verdadero": false,
+      "explicacion": "Falso: la guía sugiere que no es necesario reevaluar hipopituitarismo en microincidentalomas estables; el control hormonal a los 6 meses y luego anual es para macroincidentalomas.",
+      "fuente": {
+        "ref": "es2011",
+        "seccion": "Recomendación 2.1.3",
+        "respaldo": "En macroincidentalomas se evalúa hipopituitarismo a los 6 meses y luego anualmente; en microincidentalomas cuya clínica, historia y RM no cambian, se sugiere que no es necesario evaluarlo.",
+        "cita": "do not need to test for hypopituitarism in patients with pituitary microincidentalomas",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5393422/"
+      },
+      "puntoClave": "Microincidentaloma estable: no requiere reevaluar ejes."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-e05",
+      "tipo": "cifra",
+      "texto": "El umbral de dosis de cabergolina sobre el cual se repite el ecocardiograma cada 2-3 años es ___ mg por semana.",
+      "correcta": "2,0",
+      "distractores": [
+        "1,0",
+        "0,5",
+        "3,5"
+      ],
+      "explicacion": "Sobre 2,0 mg/semana se sugiere ecocardiograma basal y cada 2-3 años; con 2,0 mg/semana o menos, a los 5-6 años.",
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Dopamine agonists: cardiac valvulopathy",
+        "respaldo": "Si se anticipa tratamiento prolongado con más de 2,0 mg/semana de cabergolina, hacer ecocardiograma basal y repetirlo cada 2-3 años; con 2,0 mg/semana o menos, repetirlo a los 5-6 años.",
+        "cita": "Repeat echocardiography every 2–3 years in patients treated with >2.0 mg per week of cabergoline",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
+      },
+      "puntoClave": "Cabergolina sobre 2 mg/semana: ecocardiograma cada 2-3 años."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-e06",
+      "tipo": "cifra",
+      "texto": "Según el consenso de la Pituitary Society 2023, hay resistencia a agonistas dopaminérgicos si, con dosis estándar por al menos 6 meses, no se normaliza la prolactina o el diámetro máximo no se reduce al menos ___%.",
+      "correcta": "30",
+      "distractores": [
+        "50",
+        "20",
+        "10"
+      ],
+      "explicacion": "El consenso define resistencia con dosis estándar (cabergolina 2,0 mg/semana o bromocriptina 7,5-10 mg/día) por 6 meses o más.",
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Aggressive prolactinomas and therapy resistance: Definitions",
+        "respaldo": "Resistencia es la falta de normalización de la prolactina o de reducción tumoral relevante (al menos 30% del diámetro máximo) con dosis estándar (bromocriptina 7,5-10 mg/día o cabergolina 2,0 mg/semana) durante 6 meses o más.",
+        "cita": "lack of relevant mass shrinkage (≥30% reduction in maximum diameter) when treated with standard dopamine agonist doses",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
+      },
+      "puntoClave": "Resistencia: sin normalizar prolactina o sin reducción de 30% tras 6 meses de dosis estándar."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-e07",
+      "tipo": "cifra",
+      "texto": "Según la Endocrine Society 2016, el umbral de cortisol matinal sobre el cual probablemente se excluye una insuficiencia suprarrenal central es ___ µg/dL.",
+      "correcta": "15",
+      "distractores": [
+        "3",
+        "5",
+        "10"
+      ],
+      "explicacion": "Bajo 3 µg/dL indica insuficiencia suprarrenal, sobre 15 µg/dL probablemente la excluye y entre ambos valores se hace prueba de estimulación con corticotropina.",
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendaciones 1.3 y 1.4",
+        "respaldo": "Un cortisol menor de 3 µg/dL indica insuficiencia suprarrenal y uno mayor de 15 µg/dL probablemente la excluye; con valores matinales entre 3 y 15 µg/dL se sugiere prueba de estimulación con corticotropina.",
+        "cita": "a cortisol level <3 μg/dL is indicative of AI and a cortisol level >15 μg/dL likely excludes an AI diagnosis",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
+      },
+      "puntoClave": "Cortisol matinal: bajo 3 confirma, sobre 15 descarta, entre ambos estimular."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada incidentaloma hipofisario sin indicación quirúrgica con su control por RM.",
+      "pares": [
+        [
+          "Macroincidentaloma, primera RM de control",
+          "A los 6 meses"
+        ],
+        [
+          "Microincidentaloma, primera RM de control",
+          "Al año"
+        ],
+        [
+          "Macroincidentaloma estable",
+          "Anual por 3 años"
+        ],
+        [
+          "Microincidentaloma estable",
+          "Cada 1-2 años por 3 años"
+        ]
+      ],
+      "explicacion": "El primer control es a los 6 meses en macro y al año en micro; si no cambian, RM anual en macro y cada 1-2 años en micro durante 3 años, y luego más espaciada.",
+      "fuente": {
+        "ref": "es2011",
+        "seccion": "Recomendación 2.1.1",
+        "respaldo": "RM a los 6 meses en macroincidentalomas y al año en microincidentalomas; si no cambian de tamaño, RM anual en macro y cada 1-2 años en micro durante los 3 años siguientes, y luego con menor frecuencia.",
+        "cita": "we suggest repeating the MRI every year for macroincidentalomas and every 1–2 yr in microincidentalomas",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5393422/"
+      },
+      "puntoClave": "RM de control: macro a los 6 meses, micro al año; luego anual o cada 1-2 años por 3 años."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con el tratamiento que indica la guía.",
+      "pares": [
+        [
+          "Insuficiencia suprarrenal central crónica",
+          "Hidrocortisona 15-20 mg/día"
+        ],
+        [
+          "Crisis suprarrenal",
+          "Hidrocortisona 50-100 mg parenteral"
+        ],
+        [
+          "Hipotiroidismo central",
+          "Levotiroxina ~1,6 µg/kg/día"
+        ],
+        [
+          "Déficit de GH (<60 años)",
+          "GH 0,2-0,4 mg/día inicial"
+        ]
+      ],
+      "explicacion": "Hidrocortisona de mantención 15-20 mg/día; en crisis, 50-100 mg parenteral inmediato; levotiroxina promedio 1,6 µg/kg/día; GH inicial 0,2-0,4 mg/día bajo 60 años.",
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendaciones 2.1, 2.5, 2.6 y 2.11",
+        "respaldo": "Hidrocortisona habitual de 15-20 mg/día; en sospecha de crisis suprarrenal por insuficiencia secundaria, 50-100 mg parenteral inmediato; levotiroxina promedio de 1,6 µg/kg/día ajustada por T4 libre; GH inicial de 0,2-0,4 mg/día en menores de 60 años y 0,1-0,2 mg/día en mayores.",
+        "cita": "treat patients with suspected adrenal crisis (AC) due to secondary AI with an immediate parenteral injection of 50–100 mg HC",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
+      },
+      "puntoClave": "Hidrocortisona 15-20 mg/día de mantención y 50-100 mg parenteral en crisis."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el inicio del reemplazo en un paciente con insuficiencia suprarrenal e hipotiroidismo centrales.",
+      "pasos": [
+        "Medir cortisol 8-9 AM y T4 libre",
+        "Iniciar hidrocortisona",
+        "Iniciar levotiroxina",
+        "Ajustar levotiroxina según T4 libre, no TSH"
+      ],
+      "explicacion": "La levotiroxina sin corticoide previo puede precipitar una crisis suprarrenal; una vez iniciada, se titula por T4 libre porque la TSH no sirve en el hipotiroidismo central.",
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendaciones 1.1, 1.6, 2.8 y 2.20",
+        "respaldo": "Se sugiere evaluar insuficiencia suprarrenal antes de iniciar levotiroxina; si no es posible, indicar glucocorticoide empírico hasta completar la evaluación. La dosis de levotiroxina se ajusta por T4 libre y no por TSH.",
+        "cita": "clinicians should prescribe empiric GC therapy in patients with CH who are starting L-T4 therapy",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
+      },
+      "puntoClave": "Primero corticoide, después levotiroxina; titular por T4 libre."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-patologia-hipofisaria-t01",
+      "frente": "¿Prolactina sobre la cual el prolactinoma es más probable?",
+      "reverso": "Más de 200 ng/mL; con valores menores, considerar otras causas.",
+      "ref": "ps2023"
+    },
+    {
+      "id": "endo-patologia-hipofisaria-t02",
+      "frente": "¿Por qué cabergolina es el agonista dopaminérgico preferido?",
+      "reverso": "Vida media larga, alta eficacia y buena tolerancia.",
+      "ref": "ps2023"
+    },
+    {
+      "id": "endo-patologia-hipofisaria-t03",
+      "frente": "¿Predictores de suspensión exitosa de cabergolina?",
+      "reverso": "Dosis baja de mantención, más de 2 años de tratamiento y gran reducción del adenoma.",
+      "ref": "ps2023"
+    },
+    {
+      "id": "endo-patologia-hipofisaria-t04",
+      "frente": "¿Ecocardiograma con cabergolina de 2 mg/semana o menos?",
+      "reverso": "Repetirlo a los 5-6 años de tratamiento.",
+      "ref": "ps2023"
+    },
+    {
+      "id": "endo-patologia-hipofisaria-t05",
+      "frente": "¿Indicaciones de cirugía en incidentaloma hipofisario?",
+      "reverso": "Defecto campimétrico, otra alteración visual o neurológica por compresión, contacto con vía óptica, apoplejía con alteración visual, hipersecreción no prolactínica.",
+      "ref": "es2011"
+    },
+    {
+      "id": "endo-patologia-hipofisaria-t06",
+      "frente": "¿Cuándo pedir campo visual en un incidentaloma hipofisario?",
+      "reverso": "Si en la RM la lesión contacta o comprime los nervios ópticos o el quiasma.",
+      "ref": "es2011"
+    },
+    {
+      "id": "endo-patologia-hipofisaria-t07",
+      "frente": "¿Fludrocortisona en insuficiencia suprarrenal secundaria?",
+      "reverso": "No se recomienda.",
+      "ref": "es2016"
+    },
+    {
+      "id": "endo-patologia-hipofisaria-t08",
+      "frente": "¿Cuánto esperar tras la última hidrocortisona para evaluar el eje HPA?",
+      "reverso": "Al menos 18-24 h (más con glucocorticoides sintéticos).",
+      "ref": "es2016"
     }
   ]
 }

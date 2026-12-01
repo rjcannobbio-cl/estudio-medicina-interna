@@ -168,7 +168,9 @@
       "fuente": {
         "ref": "es2016",
         "seccion": "Recomendaciones 1.2 y 2.1",
-        "respaldo": "La guía recomienda confirmar con test de corticotropina cuando la condición lo permita, prefiriendo la dosis estándar de 250 µg IV en adultos, con cortisol a los 30 o 60 minutos."
+        "respaldo": "La guía recomienda confirmar con test de corticotropina cuando la condición lo permita, prefiriendo la dosis estándar de 250 µg IV en adultos, con cortisol a los 30 o 60 minutos.",
+        "cita": "iv corticotropin stimulation (30 or 60 min) test over other existing diagnostics tests to establish the diagnosis of adrenal insufficiency",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
       },
       "puntoClave": "Confirmación de ISP: test de ACTH 250 µg IV con cortisol a los 30 o 60 minutos."
     },
@@ -201,7 +203,9 @@
       "fuente": {
         "ref": "es2016",
         "seccion": "Recomendación 2.1",
-        "respaldo": "Un peak de cortisol bajo 500 nmol/L (18 µg/dL) a los 30 o 60 minutos indica insuficiencia suprarrenal; la guía advierte que el punto de corte varía según el ensayo."
+        "respaldo": "Un peak de cortisol bajo 500 nmol/L (18 µg/dL) a los 30 o 60 minutos indica insuficiencia suprarrenal; la guía advierte que el punto de corte varía según el ensayo.",
+        "cita": "Peak cortisol levels below 500 nmol/L (18 μg/dL) (assay dependent) at 30 or 60 minutes indicate adrenal insufficiency",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
       },
       "puntoClave": "Peak de cortisol post ACTH <18 µg/dL (500 nmol/L) = insuficiencia suprarrenal (según ensayo)."
     },
@@ -234,7 +238,9 @@
       "fuente": {
         "ref": "es2016",
         "seccion": "Recomendación 4.1 y Tabla 3",
-        "respaldo": "Ante sospecha de crisis se indica inyección parenteral inmediata de 100 mg de hidrocortisona, reanimación con volumen (1000 mL de suero isotónico en la primera hora según la Tabla 3) y luego 200 mg cada 24 horas en infusión o cada 6 horas."
+        "respaldo": "Ante sospecha de crisis se indica inyección parenteral inmediata de 100 mg de hidrocortisona, reanimación con volumen (1000 mL de suero isotónico en la primera hora según la Tabla 3) y luego 200 mg cada 24 horas en infusión o cada 6 horas.",
+        "cita": "Hydrocortisone 100 mg iv immediately followed by hydrocortisone 200 mg/d as a continuous infusion for 24 h",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
       },
       "puntoClave": "Crisis suprarrenal: hidrocortisona 100 mg IV + 1 L de SF en la primera hora, luego 200 mg/24 h."
     },
@@ -267,7 +273,9 @@
       "fuente": {
         "ref": "es2016",
         "seccion": "Recomendaciones 3.2-3.4",
-        "respaldo": "Se sugiere hidrocortisona 15-25 mg o acetato de cortisona 20-35 mg al día en dos o tres tomas, con la dosis mayor al levantarse; prednisolona 3-5 mg es alternativa y se sugiere no usar dexametasona."
+        "respaldo": "Se sugiere hidrocortisona 15-25 mg o acetato de cortisona 20-35 mg al día en dos o tres tomas, con la dosis mayor al levantarse; prednisolona 3-5 mg es alternativa y se sugiere no usar dexametasona.",
+        "cita": "We suggest using hydrocortisone (15–25 mg) or cortisone acetate (20–35 mg) in two or three divided oral doses per day",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
       },
       "puntoClave": "Reemplazo en ISP: hidrocortisona 15-25 mg/día en 2-3 tomas, la mayor al despertar; evitar dexametasona."
     },
@@ -300,7 +308,9 @@
       "fuente": {
         "ref": "es2016",
         "seccion": "Recomendaciones 3.5-3.6",
-        "respaldo": "La guía sugiere monitorizar el reemplazo glucocorticoide con evaluación clínica (peso, presión postural, energía y signos de exceso) y no ajustar la dosis según mediciones hormonales."
+        "respaldo": "La guía sugiere monitorizar el reemplazo glucocorticoide con evaluación clínica (peso, presión postural, energía y signos de exceso) y no ajustar la dosis según mediciones hormonales.",
+        "cita": "We suggest monitoring glucocorticoid replacement using clinical assessment including body weight, postural blood pressure, energy levels",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
       },
       "puntoClave": "El glucocorticoide en ISP se ajusta por clínica, no por niveles de ACTH ni cortisol."
     },
@@ -333,7 +343,9 @@
       "fuente": {
         "ref": "es2016",
         "seccion": "Tabla 3 y Recomendación 4.3",
-        "respaldo": "En enfermedad febril se duplica la dosis de hidrocortisona si la fiebre supera 38 °C, o se triplica si supera 39 °C, hasta la recuperación, que suele durar 2 a 3 días."
+        "respaldo": "En enfermedad febril se duplica la dosis de hidrocortisona si la fiebre supera 38 °C, o se triplica si supera 39 °C, hasta la recuperación, que suele durar 2 a 3 días.",
+        "cita": "Hydrocortisone replacement doses doubled (>38°C) or tripled (>39°C) until recovery (usually 2 to 3 d)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
       },
       "puntoClave": "Día de enfermedad: fiebre >38 °C duplicar, >39 °C triplicar la hidrocortisona por 2-3 días."
     },
@@ -366,7 +378,9 @@
       "fuente": {
         "ref": "es2016",
         "seccion": "Recomendaciones 3.7-3.8",
-        "respaldo": "Con déficit de aldosterona confirmado se recomienda fludrocortisona, iniciando con 50-100 µg al día, sin restringir la sal, y monitorizando avidez por sal, hipotensión postural, edema y electrolitos."
+        "respaldo": "Con déficit de aldosterona confirmado se recomienda fludrocortisona, iniciando con 50-100 µg al día, sin restringir la sal, y monitorizando avidez por sal, hipotensión postural, edema y electrolitos.",
+        "cita": "receive mineralocorticoid replacement with fludrocortisone (starting dose, 50–100 μg in adults) and not restrict their salt intake",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
       },
       "puntoClave": "Déficit mineralocorticoide: fludrocortisona 50-100 µg/día, sin restricción de sal."
     },
@@ -399,7 +413,9 @@
       "fuente": {
         "ref": "ese2024",
         "seccion": "R 2.1",
-        "respaldo": "La guía recomienda no reducir gradualmente los glucocorticoides tras terapias cortas, de menos de 3-4 semanas, independientemente de la dosis; pueden suspenderse sin testear el eje."
+        "respaldo": "La guía recomienda no reducir gradualmente los glucocorticoides tras terapias cortas, de menos de 3-4 semanas, independientemente de la dosis; pueden suspenderse sin testear el eje.",
+        "cita": "We suggest not to taper glucocorticoids in patients on short-term glucocorticoid therapy of <3-4 weeks, irrespective of the dose",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513/"
       },
       "puntoClave": "Corticoide <3-4 semanas: suspender sin descenso ni test, cualquiera sea la dosis."
     },
@@ -432,7 +448,9 @@
       "fuente": {
         "ref": "ese2024",
         "seccion": "R 2.7",
-        "respaldo": "El cortisol matinal se interpreta como un continuo: sobre 300 nmol/L (10 µg/dL) el eje probablemente se recuperó; entre 150 y 300 nmol/L (5-10 µg/dL) se mantiene la dosis fisiológica y se repite en semanas a meses."
+        "respaldo": "El cortisol matinal se interpreta como un continuo: sobre 300 nmol/L (10 µg/dL) el eje probablemente se recuperó; entre 150 y 300 nmol/L (5-10 µg/dL) se mantiene la dosis fisiológica y se repite en semanas a meses.",
+        "cita": "if the result is between 150 nmol/L or 5 μg/dL and 300 nmol/L or 10 μg/dL",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513/"
       },
       "puntoClave": "Cortisol 8-9 h: >10 µg/dL suspender; 5-10 mantener dosis fisiológica y repetir; <5 mantener y repetir en meses."
     },
@@ -465,7 +483,9 @@
       "fuente": {
         "ref": "ese2024",
         "seccion": "R 2.4, 2.8, 2.9, 2.10 y 2.12",
-        "respaldo": "La guía recomienda no usar fludrocortisona en la insuficiencia inducida por glucocorticoides, no testear con dosis suprafisiológicas y asumir insuficiencia en quienes presentan signos de Cushing exógeno."
+        "respaldo": "La guía recomienda no usar fludrocortisona en la insuficiencia inducida por glucocorticoides, no testear con dosis suprafisiológicas y asumir insuficiencia en quienes presentan signos de Cushing exógeno.",
+        "cita": "We recommend against the use of fludrocortisone in patients with glucocorticoid-induced adrenal insufficiency",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513/"
       },
       "puntoClave": "Insuficiencia inducida por glucocorticoides: sin fludrocortisona; Cushing exógeno = asumir eje suprimido."
     },
@@ -498,7 +518,9 @@
       "fuente": {
         "ref": "es2016",
         "seccion": "Recomendaciones 3.14-3.17",
-        "respaldo": "En la embarazada con ISP se sugiere hidrocortisona y evitar dexametasona, aumentar la dosis según la evolución sobre todo en el tercer trimestre y dar dosis de estrés desde el inicio del trabajo de parto activo."
+        "respaldo": "En la embarazada con ISP se sugiere hidrocortisona y evitar dexametasona, aumentar la dosis según la evolución sobre todo en el tercer trimestre y dar dosis de estrés desde el inicio del trabajo de parto activo.",
+        "cita": "We recommend hydrocortisone stress dosing during the active phase of labor, similar to that used in major surgical stress",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
       },
       "puntoClave": "ISP y embarazo: hidrocortisona (no dexametasona), subir en el tercer trimestre y dosis de estrés en el parto."
     },
@@ -531,9 +553,267 @@
       "fuente": {
         "ref": "es2016",
         "seccion": "Recomendación 2.6",
-        "respaldo": "Para precisar la causa se recomienda medir ácidos grasos de cadena muy larga en varones jóvenes y en varones sin anticuerpos, para pesquisar adrenoleucodistrofia; si los anticuerpos son negativos y la causa sigue sin aclararse, se considera TC suprarrenal."
+        "respaldo": "Para precisar la causa se recomienda medir ácidos grasos de cadena muy larga en varones jóvenes y en varones sin anticuerpos, para pesquisar adrenoleucodistrofia; si los anticuerpos son negativos y la causa sigue sin aclararse, se considera TC suprarrenal.",
+        "cita": "Males with negative 21-hydroxylase antibodies should be tested for adrenoleukodystrophy with plasma VLCFAs",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
       },
       "puntoClave": "ISP en varón joven con anticuerpos negativos: medir ácidos grasos de cadena muy larga (adrenoleucodistrofia)."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-insuficiencia-suprarrenal-e01",
+      "tipo": "vf",
+      "afirmacion": "En la insuficiencia suprarrenal primaria se recomienda medir renina y aldosterona plasmáticas en forma simultánea para pesquisar déficit mineralocorticoide.",
+      "verdadero": true,
+      "explicacion": "Verdadero. La guía lo recomienda con fuerza (1|⊕⊕⊕○): renina alta con aldosterona baja o inapropiadamente normal indica déficit mineralocorticoide, que puede ser lo primero en aparecer.",
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendación 2.5",
+        "respaldo": "Se recomienda medir simultáneamente renina y aldosterona plasmáticas en la ISP para determinar si hay déficit mineralocorticoide.",
+        "cita": "We recommend the simultaneous measurement of plasma renin and aldosterone in PAI to determine the presence of mineralocorticoid deficiency",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
+      },
+      "puntoClave": "En la ISP siempre se miden renina y aldosterona juntas: definen si hay que agregar fludrocortisona."
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-e02",
+      "tipo": "vf",
+      "afirmacion": "Una infiltración intraarticular de glucocorticoide en los 2 meses previos es motivo para sospechar insuficiencia suprarrenal inducida por glucocorticoides.",
+      "verdadero": true,
+      "explicacion": "Verdadero. La guía pide considerar esta posibilidad tras inyecciones intraarticulares recientes, con corticoides inhalados o tópicos en dosis altas o por más de 1 año, y con inhibidores potentes de CYP3A4.",
+      "fuente": {
+        "ref": "ese2024",
+        "seccion": "R 2.9",
+        "respaldo": "Se sugiere tener presente la insuficiencia suprarrenal inducida por glucocorticoides en quienes recibieron inyecciones intraarticulares en los 2 meses previos, entre otros grupos de riesgo.",
+        "cita": "who received intra-articular glucocorticoid injections in the previous 2 months",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513/"
+      },
+      "puntoClave": "Cualquier vía de administración (intraarticular, inhalada, tópica) puede suprimir el eje."
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-e03",
+      "tipo": "vf",
+      "afirmacion": "Si un paciente con insuficiencia suprarrenal primaria desarrolla hipertensión mientras recibe fludrocortisona, se debe suspender la fludrocortisona.",
+      "verdadero": false,
+      "explicacion": "Falso. Se sugiere reducir la dosis de fludrocortisona; si la presión sigue sin control, se inicia un antihipertensivo y se mantiene la fludrocortisona.",
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendaciones 3.9 y 3.10",
+        "respaldo": "Ante hipertensión con fludrocortisona se sugiere reducir su dosis; si la presión persiste alta, agregar antihipertensivo y continuar la fludrocortisona.",
+        "cita": "In patients who develop hypertension while receiving fludrocortisone, we suggest reducing the dose of fludrocortisone",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
+      },
+      "puntoClave": "Hipertensión con fludrocortisona: bajar la dosis, no suspenderla."
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-e04",
+      "tipo": "vf",
+      "afirmacion": "Ante sospecha de crisis suprarrenal hay que esperar el resultado del cortisol antes de administrar hidrocortisona.",
+      "verdadero": false,
+      "explicacion": "Falso. Con síntomas graves o crisis se recomienda hidrocortisona IV inmediata en dosis de estrés, antes de tener los resultados de los exámenes diagnósticos.",
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendación 1.3",
+        "respaldo": "En síntomas graves de insuficiencia suprarrenal o crisis se recomienda tratar de inmediato con hidrocortisona IV en dosis de estrés, sin esperar los resultados de las pruebas.",
+        "cita": "we recommend immediate therapy with iv hydrocortisone at an appropriate stress dose prior to the availability of the results",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
+      },
+      "puntoClave": "En la crisis se trata primero y se confirma después."
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-e05",
+      "tipo": "cifra",
+      "texto": "Con déficit de cortisol confirmado, una ACTH plasmática mayor a ___ veces el límite superior de referencia es compatible con insuficiencia suprarrenal primaria.",
+      "correcta": "2",
+      "distractores": [
+        "1,5",
+        "3",
+        "5"
+      ],
+      "explicacion": "La guía considera compatible con ISP una ACTH más de 2 veces sobre el límite superior, en presencia de déficit de cortisol confirmado.",
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendación 2.4",
+        "respaldo": "Se recomienda medir ACTH plasmática para establecer el origen primario; con déficit de cortisol confirmado, una ACTH sobre 2 veces el límite superior es compatible con ISP.",
+        "cita": "a plasma ACTH >2-fold the upper limit of the reference range is consistent with PAI",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
+      },
+      "puntoClave": "ACTH sobre 2 veces el límite superior con cortisol bajo: origen suprarrenal."
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-e06",
+      "tipo": "cifra",
+      "texto": "En la crisis suprarrenal, tras 200 mg de hidrocortisona en las primeras 24 h, al día siguiente la dosis se reduce a ___ mg/día.",
+      "correcta": "100",
+      "distractores": [
+        "50",
+        "150",
+        "25"
+      ],
+      "explicacion": "La Tabla 3 indica 100 mg IV inmediatos, luego 200 mg/día en infusión continua por 24 h y 100 mg/día al día siguiente.",
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Tabla 3",
+        "respaldo": "En la crisis aguda, la hidrocortisona se da en infusión continua de 200 mg/día por 24 horas y se reduce a 100 mg/día al día siguiente.",
+        "cita": "as a continuous infusion for 24 h, reduced to hydrocortisone 100 mg/d the following day",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
+      },
+      "puntoClave": "Crisis: 100 mg en bolo, 200 mg el primer día, 100 mg el segundo."
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-e07",
+      "tipo": "cifra",
+      "texto": "Si no es posible hacer el test de ACTH, un cortisol matinal menor de ___ µg/dL junto con ACTH elevada es una prueba preliminar sugerente de insuficiencia suprarrenal.",
+      "correcta": "5",
+      "distractores": [
+        "10",
+        "3",
+        "18"
+      ],
+      "explicacion": "La guía sugiere usar cortisol matinal bajo 140 nmol/L (5 µg/dL) combinado con ACTH como prueba preliminar, hasta poder confirmar con el test de corticotropina.",
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendación 2.3",
+        "respaldo": "Si el test de corticotropina no es factible, se sugiere un cortisol matinal bajo 140 nmol/L (5 µg/dL) junto con ACTH como prueba preliminar sugerente.",
+        "cita": "we suggest using a morning cortisol <140 nmol/L (5 μg/dL) in combination with ACTH as a preliminary test",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
+      },
+      "puntoClave": "Cortisol matinal bajo 5 µg/dL con ACTH alta orienta a ISP, pero se confirma con test de ACTH."
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con la dosis de hidrocortisona que indica la guía en la ISP.",
+      "pares": [
+        [
+          "Fiebre sobre 39 °C",
+          "Triplicar la dosis oral habitual"
+        ],
+        [
+          "Vómitos sin tolerancia oral",
+          "100 mg IM o SC"
+        ],
+        [
+          "Cirugía menor o moderada",
+          "25-75 mg/24 h"
+        ],
+        [
+          "Cirugía mayor, parto o UCI",
+          "100 mg IV, luego 200 mg/día"
+        ]
+      ],
+      "explicacion": "Según la Tabla 3: fiebre sobre 39 °C triplica la dosis; sin tolerancia oral, 100 mg IM o SC; cirugía menor a moderada, 25-75 mg/24 h; cirugía mayor, parto o UCI, 100 mg IV seguidos de 200 mg/24 h.",
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Tabla 3",
+        "respaldo": "La Tabla 3 gradúa la hidrocortisona según el estrés: dosis doble o triple con fiebre, 100 mg IM/SC sin vía oral, 25-75 mg/24 h en cirugía menor y 100 mg IV más 200 mg/24 h en cirugía mayor.",
+        "cita": "Hydrocortisone, 100 mg per iv injection followed by continuous iv infusion of 200 mg hydrocortisone/24h",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
+      },
+      "puntoClave": "La dosis de estrés se ajusta a la magnitud del estrés."
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco con su dosis diaria de reemplazo en adultos con ISP.",
+      "pares": [
+        [
+          "Hidrocortisona",
+          "15-25 mg/día"
+        ],
+        [
+          "Acetato de cortisona",
+          "20-35 mg/día"
+        ],
+        [
+          "Prednisolona",
+          "3-5 mg/día"
+        ],
+        [
+          "Fludrocortisona",
+          "50-100 µg/día (inicio)"
+        ]
+      ],
+      "explicacion": "Hidrocortisona 15-25 mg o acetato de cortisona 20-35 mg en 2-3 tomas; prednisolona 3-5 mg como alternativa; fludrocortisona desde 50-100 µg si hay déficit de aldosterona.",
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendaciones 3.2, 3.3 y 3.7",
+        "respaldo": "Como alternativa a la hidrocortisona se sugiere prednisolona 3-5 mg/día en una o dos tomas, sobre todo si hay mala adherencia.",
+        "cita": "we suggest using prednisolone (3–5 mg/d), administered orally once or twice daily",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
+      },
+      "puntoClave": "Prednisolona 3-5 mg/día es la alternativa a la hidrocortisona; la dexametasona no se usa."
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos para suspender una corticoterapia prolongada según la guía ESE/ES 2024.",
+      "pasos": [
+        "Confirmar que la enfermedad de base está controlada",
+        "Reducir hasta dosis fisiológica (prednisona 4-6 mg/día)",
+        "Medir cortisol sérico matinal",
+        "Suspender el glucocorticoide si cortisol >10 µg/dL"
+      ],
+      "explicacion": "El descenso se intenta solo con la enfermedad controlada, hasta la dosis fisiológica; luego, si se quiere confirmar recuperación, se mide cortisol matinal y sobre 10 µg/dL se puede suspender.",
+      "fuente": {
+        "ref": "ese2024",
+        "seccion": "R 2.2, 2.6 y 2.7",
+        "respaldo": "Con la enfermedad de base controlada, el glucocorticoide se reduce hasta la dosis fisiológica (4-6 mg de prednisona); después puede medirse cortisol matinal, y sobre 10 µg/dL se suspende con seguridad.",
+        "cita": "glucocorticoids are tapered until approaching the physiologic daily dose equivalent is achieved (eg, 4-6 mg prednisone)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513/"
+      },
+      "puntoClave": "Primero dosis fisiológica, después cortisol matinal."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-insuficiencia-suprarrenal-t01",
+      "frente": "¿Cuándo usar el test de ACTH de 1 µg en la ISP?",
+      "reverso": "Solo cuando escasea la corticotropina; se prefiere la dosis estándar de 250 µg.",
+      "ref": "es2016"
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-t02",
+      "frente": "¿Qué glucocorticoide evitar en la embarazada con ISP y por qué?",
+      "reverso": "Dexametasona: no se inactiva en la placenta. Se prefiere hidrocortisona.",
+      "ref": "es2016"
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-t03",
+      "frente": "¿Qué alimentos potencian el efecto mineralocorticoide de la hidrocortisona?",
+      "reverso": "Regaliz y jugo de pomelo; deben evitarse.",
+      "ref": "es2016"
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-t04",
+      "frente": "¿Qué anticonvulsivante aumenta el metabolismo de la fludrocortisona?",
+      "reverso": "Fenitoína; puede requerir mayor dosis de reemplazo.",
+      "ref": "es2016"
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-t05",
+      "frente": "¿Qué debe portar todo paciente con ISP?",
+      "reverso": "Tarjeta de emergencia esteroidal, identificación médica y kit de hidrocortisona inyectable, con educación para usarlo.",
+      "ref": "es2016"
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-t06",
+      "frente": "¿Qué autoinmunidad tamizar periódicamente en la ISP autoinmune?",
+      "reverso": "Tiroides, diabetes, falla ovárica prematura, enfermedad celíaca y gastritis autoinmune con déficit de B12.",
+      "ref": "es2016"
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-t07",
+      "frente": "¿Qué hacer con un paciente en dexametasona que ya no la necesita?",
+      "reverso": "Cambiar a un glucocorticoide de acción corta (hidrocortisona o prednisona) antes de seguir el descenso.",
+      "ref": "ese2024"
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-t08",
+      "frente": "¿Corticoide oral o parenteral ante estrés en IS inducida por glucocorticoides?",
+      "reverso": "Oral en estrés menor sin inestabilidad; parenteral en estrés moderado-mayor, anestesia, ayuno, inestabilidad o vómitos/diarrea prolongados.",
+      "ref": "ese2024"
     }
   ]
 }

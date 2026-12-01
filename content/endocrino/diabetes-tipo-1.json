@@ -233,7 +233,9 @@
       "fuente": {
         "ref": "ada2026s2",
         "seccion": "Fig. 2.1 (nota 2); Rec. 2.10",
-        "respaldo": "En adultos con sospecha de DM1, el anticuerpo primario a medir es anti-GAD; si es negativo, se miden anti-IA-2 y/o anti-ZnT8 donde estén disponibles. Se recomiendan anticuerpos estandarizados en adultos con rasgos superpuestos con DM1 (edad joven, baja de peso, cetoacidosis)."
+        "respaldo": "En adultos con sospecha de DM1, el anticuerpo primario a medir es anti-GAD; si es negativo, se miden anti-IA-2 y/o anti-ZnT8 donde estén disponibles. Se recomiendan anticuerpos estandarizados en adultos con rasgos superpuestos con DM1 (edad joven, baja de peso, cetoacidosis).",
+        "cita": "(GAD) should be the primary antibody measured and, if negative, should be followed by islet tyrosine phosphatase 2 (IA-2)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/"
       },
       "puntoClave": "Clasificar DM1 en el adulto: anti-GAD primero; si es negativo, anti-IA-2 y anti-ZnT8."
     },
@@ -266,7 +268,9 @@
       "fuente": {
         "ref": "ada2026s2",
         "seccion": "Fig. 2.1 (nota 4); Classification",
-        "respaldo": "El péptido C solo está indicado en personas tratadas con insulina; en ellas debe medirse antes de suspender la insulina. No se debe medir dentro de las 2 semanas siguientes a una emergencia hiperglicémica, y una muestra al azar con glicemia concomitante puede reemplazar la prueba de estímulo."
+        "respaldo": "El péptido C solo está indicado en personas tratadas con insulina; en ellas debe medirse antes de suspender la insulina. No se debe medir dentro de las 2 semanas siguientes a una emergencia hiperglicémica, y una muestra al azar con glicemia concomitante puede reemplazar la prueba de estímulo.",
+        "cita": "Do not test C-peptide within 2 weeks of a hyperglycemic emergency.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/"
       },
       "puntoClave": "Péptido C: solo si usa insulina, nunca en las 2 semanas posteriores a una cetoacidosis."
     },
@@ -299,7 +303,9 @@
       "fuente": {
         "ref": "ada2026s2",
         "seccion": "Tabla 2.4; Rec. 2.8b",
-        "respaldo": "La etapa 2 se define por autoanticuerpos (habitualmente múltiples) con disglicemia sin diabetes. Las personas con múltiples autoanticuerpos confirmados y sin DM1 clínica tienen alto riesgo de progresión y deben derivarse a un centro especializado para etapificación, educación y considerar ensayos o terapias aprobadas como teplizumab."
+        "respaldo": "La etapa 2 se define por autoanticuerpos (habitualmente múltiples) con disglicemia sin diabetes. Las personas con múltiples autoanticuerpos confirmados y sin DM1 clínica tienen alto riesgo de progresión y deben derivarse a un centro especializado para etapificación, educación y considerar ensayos o terapias aprobadas como teplizumab.",
+        "cita": "should be referred to a specialized center for metabolic staging (Table 2.4), education, and consideration of prevention trials",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/"
       },
       "puntoClave": "≥2 anticuerpos + disglicemia = DM1 etapa 2; derivar y considerar teplizumab."
     },
@@ -332,7 +338,9 @@
       "fuente": {
         "ref": "ada2026s16",
         "seccion": "Tabla 16.1; Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State (y Sec. 6, Hyperglycemic Crises)",
-        "respaldo": "La cetoacidosis se diagnostica con glicemia ≥200 mg/dL o diabetes previa, β-hidroxibutirato ≥3,0 mmol/L (o cetonuria ≥2+) y pH <7,3 y/o bicarbonato <18 mmol/L. Cerca del 10% se presenta euglicémica, asociada a baja ingesta, embarazo, alcohol o iSGLT2. Quienes usan insulina intensiva no deben suspender la basal aunque no coman."
+        "respaldo": "La cetoacidosis se diagnostica con glicemia ≥200 mg/dL o diabetes previa, β-hidroxibutirato ≥3,0 mmol/L (o cetonuria ≥2+) y pH <7,3 y/o bicarbonato <18 mmol/L. Cerca del 10% se presenta euglicémica, asociada a baja ingesta, embarazo, alcohol o iSGLT2. Quienes usan insulina intensiva no deben suspender la basal aunque no coman.",
+        "cita": "approximately 10% of people experiencing DKA present with euglycemic DKA",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/"
       },
       "puntoClave": "Con diabetes conocida, glicemia <200 mg/dL no descarta cetoacidosis; nunca suspender la basal."
     },
@@ -365,7 +373,9 @@
       "fuente": {
         "ref": "ada2026s9",
         "seccion": "Insulin Therapy (párrafo de requerimientos de insulina)",
-        "respaldo": "Las personas con DM1 suelen requerir 0,4–1 U/kg/día, con 30–50% como basal. Para el adulto metabólicamente estable se cita 0,5 U/kg/día como dosis inicial típica, cerca de la mitad como prandial; al debut suele bastar 0,2–0,6 U/kg/día."
+        "respaldo": "Las personas con DM1 suelen requerir 0,4–1 U/kg/día, con 30–50% como basal. Para el adulto metabólicamente estable se cita 0,5 U/kg/día como dosis inicial típica, cerca de la mitad como prandial; al debut suele bastar 0,2–0,6 U/kg/día.",
+        "cita": "notes 0.5 units/kg/day as a typical starting dose in adults with type 1 diabetes who are metabolically stable",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"
       },
       "puntoClave": "DM1 estable: inicio 0,5 U/kg/día, ~50% basal y ~50% prandial."
     },
@@ -398,7 +408,9 @@
       "fuente": {
         "ref": "ada2026s9",
         "seccion": "Rec. 9.2; Insulin Therapy; Tabla 9.1",
-        "respaldo": "En la mayoría de los adultos con DM1 se prefieren los análogos (o la insulina inhalada) sobre las insulinas humanas inyectables para reducir la hipoglicemia. En DM1, los análogos se asocian a menos hipoglicemia, menos aumento de peso y menor HbA1c."
+        "respaldo": "En la mayoría de los adultos con DM1 se prefieren los análogos (o la insulina inhalada) sobre las insulinas humanas inyectables para reducir la hipoglicemia. En DM1, los análogos se asocian a menos hipoglicemia, menos aumento de peso y menor HbA1c.",
+        "cita": "treatment with analog insulins is associated with less hypoglycemia and weight gain and lower A1C compared with injectable human insulins",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"
       },
       "puntoClave": "DM1: análogos sobre NPH/regular por menos hipoglicemia y peso."
     },
@@ -431,7 +443,9 @@
       "fuente": {
         "ref": "ada2026s7",
         "seccion": "Rec. 7.25a; Sec. 9 Insulin Therapy",
-        "respaldo": "Los sistemas AID son el método de administración de insulina preferido sobre MDI, bomba convencional y bomba con sensor en personas con DM1. Mejoran consistentemente el tiempo en rango, bajan la HbA1c y reducen la hipoglicemia en quienes pueden usarlos con seguridad."
+        "respaldo": "Los sistemas AID son el método de administración de insulina preferido sobre MDI, bomba convencional y bomba con sensor en personas con DM1. Mejoran consistentemente el tiempo en rango, bajan la HbA1c y reducen la hipoglicemia en quienes pueden usarlos con seguridad.",
+        "cita": "AID systems are the preferred insulin delivery method over MDI, CSII, and sensor-augmented pumps in people with type 1 diabetes",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690173/"
       },
       "puntoClave": "DM1: el sistema AID (asa cerrada híbrida) es el método preferido de administración."
     },
@@ -464,7 +478,9 @@
       "fuente": {
         "ref": "ada2026s7",
         "seccion": "Rec. 7.5, 7.8, 7.8a",
-        "respaldo": "Se debe considerar el inicio precoz de MCG, bomba y AID, incluso al diagnóstico. No debe exigirse un nivel de péptido C, la presencia de autoanticuerpos ni una duración previa de insulina para iniciar bomba o AID, y el acceso no debe depender de la edad ni de la HbA1c."
+        "respaldo": "Se debe considerar el inicio precoz de MCG, bomba y AID, incluso al diagnóstico. No debe exigirse un nivel de péptido C, la presencia de autoanticuerpos ni una duración previa de insulina para iniciar bomba o AID, y el acceso no debe depender de la edad ni de la HbA1c.",
+        "cita": "Consider early initiation, including at diagnosis, of CGM, CSII, and AID",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690173/"
       },
       "puntoClave": "Bomba o AID desde el diagnóstico; sin requisito de péptido C, anticuerpos ni HbA1c."
     },
@@ -497,7 +513,9 @@
       "fuente": {
         "ref": "ada2026s4",
         "seccion": "Rec. 4.6, 4.7",
-        "respaldo": "Se debe tamizar enfermedad tiroidea autoinmune en personas con DM1 poco después del diagnóstico y luego según indicación clínica. Los adultos con DM1 se tamizan para enfermedad celíaca si hay síntomas, signos, laboratorio o sospecha clínica sugerente."
+        "respaldo": "Se debe tamizar enfermedad tiroidea autoinmune en personas con DM1 poco después del diagnóstico y luego según indicación clínica. Los adultos con DM1 se tamizan para enfermedad celíaca si hay síntomas, signos, laboratorio o sospecha clínica sugerente.",
+        "cita": "Screen people with type 1 diabetes for autoimmune thyroid disease soon after diagnosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690184/"
       },
       "puntoClave": "DM1 en el adulto: TSH al diagnóstico; celíaca solo si hay sospecha."
     },
@@ -530,7 +548,9 @@
       "fuente": {
         "ref": "ada2026s12",
         "seccion": "Rec. 12.3; Sec. 11 Rec. 11.1a",
-        "respaldo": "Los adultos con DM1 deben tener un examen oftalmológico completo con pupila dilatada 5 años después del inicio de la diabetes. La función renal (RAC y VFGe) se evalúa al menos anualmente en DM1 con 5 o más años de evolución."
+        "respaldo": "Los adultos con DM1 deben tener un examen oftalmológico completo con pupila dilatada 5 años después del inicio de la diabetes. La función renal (RAC y VFGe) se evalúa al menos anualmente en DM1 con 5 o más años de evolución.",
+        "cita": "an initial dilated and comprehensive eye examination by an ophthalmologist or optometrist 5 years after the onset of diabetes",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690177/"
       },
       "puntoClave": "DM1: fondo de ojo, RAC/VFGe y neuropatía desde los 5 años de evolución."
     },
@@ -563,7 +583,9 @@
       "fuente": {
         "ref": "ada2026s9",
         "seccion": "Noninsulin Treatments for Type 1 Diabetes; Sec. 6 Hyperglycemic Crises",
-        "respaldo": "En DM1, los iSGLT2 mejoraron HbA1c, peso y presión arterial, pero aumentaron la cetoacidosis; la sotagliflozina multiplicó por ocho el riesgo y está contraindicada en DM1. El riesgo de cetoacidosis con iSGLT2 en DM1 puede ser 5 a 17 veces mayor que en no usuarios."
+        "respaldo": "En DM1, los iSGLT2 mejoraron HbA1c, peso y presión arterial, pero aumentaron la cetoacidosis; la sotagliflozina multiplicó por ocho el riesgo y está contraindicada en DM1. El riesgo de cetoacidosis con iSGLT2 en DM1 puede ser 5 a 17 veces mayor que en no usuarios.",
+        "cita": "however, SGLT2 inhibitor use in type 1 diabetes was associated with an increased rate of DKA",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"
       },
       "puntoClave": "iSGLT2 en DM1: riesgo alto de cetoacidosis (incluso euglicémica)."
     },
@@ -596,9 +618,268 @@
       "fuente": {
         "ref": "ada2026s6",
         "seccion": "Rec. 6.3b, 6.3c; Tabla 6.2",
-        "respaldo": "Con MCG, la meta es tiempo en rango >70%, tiempo <70 mg/dL <4% y <54 mg/dL <1%, con coeficiente de variación ≤36% y tiempo >180 mg/dL <25%. Si no se cumplen las metas de hipoglicemia, se debe desintensificar o modificar la terapia. Un reporte válido exige ≥14 días con ≥70% de uso."
+        "respaldo": "Con MCG, la meta es tiempo en rango >70%, tiempo <70 mg/dL <4% y <54 mg/dL <1%, con coeficiente de variación ≤36% y tiempo >180 mg/dL <25%. Si no se cumplen las metas de hipoglicemia, se debe desintensificar o modificar la terapia. Un reporte válido exige ≥14 días con ≥70% de uso.",
+        "cita": "Deintensify or modify therapy if these goals are not met.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
       },
       "puntoClave": "MCG: <70 mg/dL <4% y <54 mg/dL <1% pesan más que un buen tiempo en rango."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-diabetes-tipo-1-e01",
+      "tipo": "vf",
+      "afirmacion": "Una persona con DM1 que usa monitor continuo de glucosa debe tener igualmente acceso a glucometría capilar en todo momento.",
+      "verdadero": true,
+      "explicacion": "Verdadero: ADA exige que quienes usan MCG tengan siempre acceso a glucometría capilar (fallas del sensor, discordancias, síntomas).",
+      "fuente": {
+        "ref": "ada2026s7",
+        "seccion": "Rec. 7.10",
+        "respaldo": "Las personas que usan MCG deben tener acceso a glucometría capilar en todo momento.",
+        "cita": "People using CGM devices must also have access to BGM at all times.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690173/"
+      },
+      "puntoClave": "MCG no reemplaza del todo al glucómetro: siempre debe haber glucometría capilar disponible."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-e02",
+      "tipo": "vf",
+      "afirmacion": "La cetoacidosis diabética leve y no complicada puede tratarse con análogo de insulina rápida subcutáneo cada 1–2 h, con hidratación adecuada.",
+      "verdadero": true,
+      "explicacion": "Verdadero: en CAD leve no complicada, el análogo rápido subcutáneo cada 1–2 h (con fluidos agresivos y control frecuente) tiene resultados similares a la insulina IV.",
+      "fuente": {
+        "ref": "ada2026s16",
+        "seccion": "Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State",
+        "respaldo": "La CAD leve y no complicada puede manejarse con análogo rápido subcutáneo cada 1–2 h en urgencia o unidades intermedias, con reposición de volumen y control frecuente de glicemia.",
+        "cita": "Individuals with mild and uncomplicated DKA can be managed with subcutaneous rapid-acting insulin doses given every 1–2 h",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/"
+      },
+      "puntoClave": "CAD leve no complicada: análogo rápido SC cada 1–2 h + fluidos; la infusión IV se reserva para la CAD severa."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-e03",
+      "tipo": "vf",
+      "afirmacion": "En la cetoacidosis diabética se recomienda administrar bicarbonato de rutina para acelerar la resolución de la acidosis.",
+      "verdadero": false,
+      "explicacion": "Falso: el bicarbonato no cambió la resolución de la acidosis ni el tiempo al alta, por lo que en general no se recomienda.",
+      "fuente": {
+        "ref": "ada2026s16",
+        "seccion": "Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State",
+        "respaldo": "Varios estudios mostraron que el bicarbonato en la CAD no modifica la resolución de la acidosis ni el tiempo al alta; en general no se recomienda.",
+        "cita": "the use of bicarbonate in people with DKA made no difference in the resolution of acidosis or time to discharge",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/"
+      },
+      "puntoClave": "Bicarbonato en CAD: en general no se recomienda."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-e04",
+      "tipo": "vf",
+      "afirmacion": "El tamizaje de autoanticuerpos para DM1 presintomática no está indicado en familiares de personas con DM1, porque no cambia el manejo.",
+      "verdadero": false,
+      "explicacion": "Falso: debe ofrecerse a quienes tienen antecedente familiar de DM1 o riesgo genético alto; detectar etapas precoces permite educar, evitar la CAD al debut y considerar teplizumab.",
+      "fuente": {
+        "ref": "ada2026s2",
+        "seccion": "Rec. 2.6, 2.7",
+        "respaldo": "El tamizaje de DM1 presintomática con anticuerpos anti-insulina, anti-GAD, anti-IA-2 o anti-ZnT8 debe ofrecerse a quienes tienen antecedente familiar de DM1 o riesgo genético elevado.",
+        "cita": "Autoantibody-based screening for presymptomatic type 1 diabetes should be offered to those with a family history of type 1 diabetes",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/"
+      },
+      "puntoClave": "Familiares de personas con DM1: ofrecer tamizaje con autoanticuerpos."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-e05",
+      "tipo": "cifra",
+      "texto": "Al pasar de insulina IV a subcutánea tras una CAD, la insulina basal se administra ___ h antes de suspender la infusión.",
+      "correcta": "2–4",
+      "distractores": [
+        "0–1",
+        "6–8",
+        "12"
+      ],
+      "explicacion": "La basal subcutánea debe darse 2–4 h antes de detener la insulina IV, para evitar recurrencia de la cetoacidosis e hiperglicemia de rebote.",
+      "fuente": {
+        "ref": "ada2026s16",
+        "seccion": "Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State",
+        "respaldo": "La transición exitosa de insulina IV a subcutánea exige administrar la basal 2–4 h antes de suspender la infusión, para prevenir la recurrencia de la cetoacidosis y el rebote hiperglicémico.",
+        "cita": "requires administration of basal insulin 2–4 h before the intravenous insulin is stopped",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/"
+      },
+      "puntoClave": "Transición de la CAD: basal SC 2–4 h antes de cortar la insulina IV."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-e06",
+      "tipo": "cifra",
+      "texto": "En el adulto con DM1 recién diagnosticada, los requerimientos iniciales de insulina suelen ser de ___ U/kg/día.",
+      "correcta": "0,2–0,6",
+      "distractores": [
+        "1–1,5",
+        "0,05–0,1",
+        "1,5–2"
+      ],
+      "explicacion": "Al debut los requerimientos suelen ser 0,2–0,6 U/kg/día; en el adulto metabólicamente estable el rango habitual es 0,4–1 U/kg/día.",
+      "fuente": {
+        "ref": "ada2026s9",
+        "seccion": "Insulin Therapy (requerimientos de insulina)",
+        "respaldo": "En adultos con DM1 recién diagnosticada, los requerimientos de insulina al inicio suelen ir de 0,2 a 0,6 U/kg/día.",
+        "cita": "In adults newly diagnosed with type 1 diabetes, insulin requirements at initiation typically range from 0.2 to 0.6 units/kg/day",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"
+      },
+      "puntoClave": "Debut de DM1 en adultos: 0,2–0,6 U/kg/día de insulina."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-e07",
+      "tipo": "cifra",
+      "texto": "En muchos adultos no embarazadas con diabetes, sin hipoglicemia severa, la meta de HbA1c es < ___ %.",
+      "correcta": "7",
+      "distractores": [
+        "6,5",
+        "8",
+        "7,5"
+      ],
+      "explicacion": "HbA1c <7% es apropiada para muchos adultos; <6,5% puede servir con buena salud y bajo riesgo, y metas menos estrictas en fragilidad o comorbilidad severa.",
+      "fuente": {
+        "ref": "ada2026s6",
+        "seccion": "Rec. 6.3a, 6.4, 6.5",
+        "respaldo": "Una meta de HbA1c <7% es apropiada para muchos adultos no embarazadas sin hipoglicemia severa; puede ser más baja o menos estricta según el caso.",
+        "cita": "An A1C goal of <7% (<53 mmol/mol) is appropriate for many nonpregnant adults",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
+      },
+      "puntoClave": "Meta general de HbA1c: <7%; individualizar hacia <6,5% o hacia metas menos estrictas."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada parámetro con su criterio diagnóstico (ADA 2026).",
+      "pares": [
+        [
+          "β-hidroxibutirato en CAD",
+          "≥3,0 mmol/L"
+        ],
+        [
+          "pH en CAD",
+          "<7,3"
+        ],
+        [
+          "Glicemia en EHH",
+          "≥600 mg/dL"
+        ],
+        [
+          "Osmolalidad efectiva en EHH",
+          ">300 mOsm/kg"
+        ]
+      ],
+      "explicacion": "CAD: glicemia ≥200 mg/dL o diabetes previa, β-hidroxibutirato ≥3,0 mmol/L y pH <7,3 y/o bicarbonato <18. EHH: glicemia ≥600 mg/dL y osmolalidad efectiva >300 mOsm/kg, sin cetonemia ni acidosis significativas.",
+      "fuente": {
+        "ref": "ada2026s16",
+        "seccion": "Tabla 16.1",
+        "respaldo": "Los criterios diagnósticos de CAD y EHH se resumen en la Tabla 16.1 y deben cumplirse todos para el diagnóstico.",
+        "cita": "The diagnostic criteria for DKA and HHS are summarized in Table 16.1",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/"
+      },
+      "puntoClave": "CAD: cetonas ≥3,0 y pH <7,3. EHH: glicemia ≥600 y osmolalidad efectiva >300."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación hospitalaria con su cifra según ADA 2026.",
+      "pares": [
+        [
+          "Umbral para iniciar insulina",
+          "≥180 mg/dL"
+        ],
+        [
+          "Meta en paciente crítico",
+          "140–180 mg/dL"
+        ],
+        [
+          "Meta en paciente no crítico",
+          "100–180 mg/dL"
+        ],
+        [
+          "HbA1c antes de cirugía electiva",
+          "<8%"
+        ]
+      ],
+      "explicacion": "Insulina con hiperglicemia persistente ≥180 mg/dL; meta 140–180 en UCI y 100–180 en no críticos; HbA1c preoperatoria <8% dentro de 3 meses.",
+      "fuente": {
+        "ref": "ada2026s16",
+        "seccion": "Rec. 16.4a, 16.5a, 16.5b, 16.14",
+        "respaldo": "Se inicia insulina con hiperglicemia persistente ≥180 mg/dL; la meta es 140–180 mg/dL en el paciente crítico y 100–180 mg/dL en el no crítico; antes de cirugía electiva se busca HbA1c <8%.",
+        "cita": "a glycemic goal of 140–180 mg/dL (7.8–10.0 mmol/L) is recommended for most critically ill individuals",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/"
+      },
+      "puntoClave": "Hospital: insulina desde 180; UCI 140–180; no crítico 100–180; HbA1c preoperatoria <8%."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de la cetoacidosis diabética hasta el alta según ADA 2026.",
+      "pasos": [
+        "Confirmar hiperglicemia o diabetes previa, cetosis y acidosis",
+        "Fluidos IV, insulina y electrolitos con monitoreo estrecho",
+        "Administrar insulina basal subcutánea",
+        "Suspender la insulina IV 2–4 h después",
+        "Educar en prevención de CAD antes del alta"
+      ],
+      "explicacion": "Se confirma el diagnóstico, se trata con fluidos, insulina y electrolitos, se hace la transición puenteada a insulina subcutánea (basal 2–4 h antes de cortar la IV) y al alta se educa para prevenir recurrencias.",
+      "fuente": {
+        "ref": "ada2026s16",
+        "seccion": "Rec. 16.16, 16.17; Tabla 16.1",
+        "respaldo": "La CAD se maneja con fluidos IV, insulina y electrolitos con monitoreo estrecho, asegurando una transición oportuna y puenteada a insulina subcutánea y tratando la causa; el alta incluye educación para prevenirla.",
+        "cita": "ensuring timely and bridged transition to maintenance subcutaneous insulin administration, and identifying and treating the precipitating cause",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/"
+      },
+      "puntoClave": "CAD: diagnóstico → fluidos + insulina + K → basal SC → cortar IV → educación al alta."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-diabetes-tipo-1-t01",
+      "frente": "¿Requerimiento habitual de insulina en DM1?",
+      "reverso": "0,4–1 U/kg/día, con 30–50% como insulina basal.",
+      "ref": "ada2026s9"
+    },
+    {
+      "id": "endo-diabetes-tipo-1-t02",
+      "frente": "¿Velocidad mínima de una infusión de insulina de tasa variable en CAD?",
+      "reverso": "No menos de 1 U/h, para permitir que se resuelva la acidosis.",
+      "ref": "ada2026s16"
+    },
+    {
+      "id": "endo-diabetes-tipo-1-t03",
+      "frente": "¿Cuándo debe medir cetonas una persona con DM1?",
+      "reverso": "Con síntomas o desencadenantes (enfermedad, dosis omitidas), sobre todo si la glicemia supera 200 mg/dL.",
+      "ref": "ada2026s6"
+    },
+    {
+      "id": "endo-diabetes-tipo-1-t04",
+      "frente": "¿Cuándo puede plantearse una meta de HbA1c <6,5%?",
+      "reverso": "Con buena salud y funcionalidad, y bajo riesgo de hipoglicemia y de carga del tratamiento.",
+      "ref": "ada2026s6"
+    },
+    {
+      "id": "endo-diabetes-tipo-1-t05",
+      "frente": "¿Insulina solo de corrección (\"escala móvil\") en hospitalizados?",
+      "reverso": "Se desaconseja; usar basal o basal más corrección (con prandial si come bien).",
+      "ref": "ada2026s16"
+    },
+    {
+      "id": "endo-diabetes-tipo-1-t06",
+      "frente": "¿A quién se prescribe glucagón?",
+      "reverso": "A todo usuario de insulina o con alto riesgo de hipoglicemia; preferir preparaciones sin reconstitución.",
+      "ref": "ada2026s9"
+    },
+    {
+      "id": "endo-diabetes-tipo-1-t07",
+      "frente": "¿Cada cuánto reevaluar el esquema de insulina en DM1?",
+      "reverso": "A intervalos regulares, por ejemplo cada 3–6 meses.",
+      "ref": "ada2026s9"
+    },
+    {
+      "id": "endo-diabetes-tipo-1-t08",
+      "frente": "¿Cómo seguir a quien tiene un solo autoanticuerpo anti-IA-2 confirmado?",
+      "reverso": "Igual que con múltiples autoanticuerpos: anti-IA-2 es factor de riesgo independiente de progresión.",
+      "ref": "ada2026s2"
     }
   ]
 }

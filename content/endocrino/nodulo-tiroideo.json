@@ -164,7 +164,9 @@
       "fuente": {
         "ref": "ata2015",
         "seccion": "Recomendaciones 2A, 2B y 3",
-        "respaldo": "La guía indica medir TSH en la evaluación inicial y, si es subnormal, hacer una cintigrafía, de preferencia con I-123. Como los nódulos hiperfuncionantes rara vez son malignos, si el nódulo es caliente no se necesita citología."
+        "respaldo": "La guía indica medir TSH en la evaluación inicial y, si es subnormal, hacer una cintigrafía, de preferencia con I-123. Como los nódulos hiperfuncionantes rara vez son malignos, si el nódulo es caliente no se necesita citología.",
+        "cita": "If the serum TSH is subnormal, a radionuclide thyroid scan should be obtained to document whether the nodule is hyperfunctioning",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
       },
       "puntoClave": "Nódulo con TSH baja: cintigrafía; si es caliente, no requiere PAAF."
     },
@@ -197,7 +199,9 @@
       "fuente": {
         "ref": "ata2025",
         "seccion": "Recomendaciones 32A y 46A",
-        "respaldo": "La guía 2025 recomienda no realizar ablación de remanente de rutina tras tiroidectomía total en cáncer diferenciado de riesgo bajo ATA, y no sugiere supresión prolongada de TSH en riesgo bajo o intermedio sin evidencia de recurrencia."
+        "respaldo": "La guía 2025 recomienda no realizar ablación de remanente de rutina tras tiroidectomía total en cáncer diferenciado de riesgo bajo ATA, y no sugiere supresión prolongada de TSH en riesgo bajo o intermedio sin evidencia de recurrencia.",
+        "cita": "Remnant ablation is not recommended routinely after total thyroidectomy for patients with ATA low-risk DTC.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
       },
       "puntoClave": "Cáncer diferenciado de riesgo bajo: sin ablación con I-131 de rutina."
     },
@@ -230,7 +234,9 @@
       "fuente": {
         "ref": "ata2015",
         "seccion": "Recomendación 8A; Tabla 6",
-        "respaldo": "La guía recomienda PAAF en nódulos de 1 cm o más con patrón ecográfico de alta sospecha: sólido hipoecogénico con márgenes irregulares, microcalcificaciones, forma más alta que ancha o extensión extratiroidea, con riesgo estimado de malignidad mayor de 70-90%."
+        "respaldo": "La guía recomienda PAAF en nódulos de 1 cm o más con patrón ecográfico de alta sospecha: sólido hipoecogénico con márgenes irregulares, microcalcificaciones, forma más alta que ancha o extensión extratiroidea, con riesgo estimado de malignidad mayor de 70-90%.",
+        "cita": "Nodules ≥1 cm in greatest dimension with high suspicion sonographic pattern.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
       },
       "puntoClave": "Alta o intermedia sospecha ecográfica: PAAF desde 1 cm."
     },
@@ -263,7 +269,9 @@
       "fuente": {
         "ref": "ata2015",
         "seccion": "Recomendaciones 8C y 24B; Tabla 6",
-        "respaldo": "La guía indica PAAF en nódulos de baja sospecha (sólidos iso o hiperecogénicos sin rasgos sospechosos, riesgo 5-10%) a partir de 1,5 cm, y para nódulos sin criterio de punción con patrón de baja a intermedia sospecha sugiere considerar ecografía a los 12-24 meses."
+        "respaldo": "La guía indica PAAF en nódulos de baja sospecha (sólidos iso o hiperecogénicos sin rasgos sospechosos, riesgo 5-10%) a partir de 1,5 cm, y para nódulos sin criterio de punción con patrón de baja a intermedia sospecha sugiere considerar ecografía a los 12-24 meses.",
+        "cita": "Nodules ≥1.5 cm in greatest dimension with low suspicion sonographic pattern.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
       },
       "puntoClave": "Baja sospecha ecográfica: PAAF desde 1,5 cm."
     },
@@ -296,7 +304,9 @@
       "fuente": {
         "ref": "ata2015",
         "seccion": "Recomendación 8D y 8E; Tabla 6",
-        "respaldo": "Para nódulos espongiformes o parcialmente quísticos sin rasgos sospechosos (riesgo menor de 3%), la guía indica que la PAAF puede considerarse desde 2 cm, siendo la observación sin punción también razonable; los nódulos que no cumplen los criterios no requieren PAAF."
+        "respaldo": "Para nódulos espongiformes o parcialmente quísticos sin rasgos sospechosos (riesgo menor de 3%), la guía indica que la PAAF puede considerarse desde 2 cm, siendo la observación sin punción también razonable; los nódulos que no cumplen los criterios no requieren PAAF.",
+        "cita": "Nodules ≥2 cm in greatest dimension with very low suspicion sonographic pattern (e.g., spongiform).",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
       },
       "puntoClave": "Espongiforme (muy baja sospecha): considerar PAAF solo desde 2 cm."
     },
@@ -329,7 +339,9 @@
       "fuente": {
         "ref": "ata2015",
         "seccion": "Recomendaciones 15A, 15B y 18; Tabla 8",
-        "respaldo": "Para nódulos Bethesda III, la guía propone repetir la PAAF o hacer test molecular para afinar el riesgo, considerando la preferencia del paciente; si no se hacen o no son concluyentes, puede optarse por vigilancia o cirugía diagnóstica según factores clínicos, patrón ecográfico y preferencia. La PET-FDG no se recomienda de rutina."
+        "respaldo": "Para nódulos Bethesda III, la guía propone repetir la PAAF o hacer test molecular para afinar el riesgo, considerando la preferencia del paciente; si no se hacen o no son concluyentes, puede optarse por vigilancia o cirugía diagnóstica según factores clínicos, patrón ecográfico y preferencia. La PET-FDG no se recomienda de rutina.",
+        "cita": "investigations such as repeat FNA or molecular testing may be used to supplement malignancy risk assessment",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
       },
       "puntoClave": "Bethesda III (riesgo 5-15%): repetir PAAF o test molecular; luego vigilancia o cirugía diagnóstica."
     },
@@ -362,7 +374,9 @@
       "fuente": {
         "ref": "ata2015",
         "seccion": "Recomendaciones 16A, 16B y 19; Tabla 8",
-        "respaldo": "La escisión quirúrgica diagnóstica es el estándar en nódulos Bethesda IV; el test molecular es una alternativa para afinar el riesgo. Si se opera un nódulo solitario indeterminado, la guía recomienda lobectomía como enfoque inicial, modificable según clínica, ecografía o preferencia."
+        "respaldo": "La escisión quirúrgica diagnóstica es el estándar en nódulos Bethesda IV; el test molecular es una alternativa para afinar el riesgo. Si se opera un nódulo solitario indeterminado, la guía recomienda lobectomía como enfoque inicial, modificable según clínica, ecografía o preferencia.",
+        "cita": "When surgery is considered for patients with a solitary, cytologically indeterminate nodule, thyroid lobectomy is the recommended initial surgical approach.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
       },
       "puntoClave": "Bethesda IV (riesgo 15-30%) en nódulo único: lobectomía diagnóstica."
     },
@@ -395,7 +409,9 @@
       "fuente": {
         "ref": "ata2015",
         "seccion": "Recomendación 10A, 10B y 10C",
-        "respaldo": "Ante una citología inicial no diagnóstica, la guía recomienda repetir la PAAF guiada por ecografía y, si está disponible, con evaluación citológica en el lugar. La cirugía se considera si persiste no diagnóstica con patrón de alta sospecha, crecimiento mayor de 20% o factores de riesgo."
+        "respaldo": "Ante una citología inicial no diagnóstica, la guía recomienda repetir la PAAF guiada por ecografía y, si está disponible, con evaluación citológica en el lugar. La cirugía se considera si persiste no diagnóstica con patrón de alta sospecha, crecimiento mayor de 20% o factores de riesgo.",
+        "cita": "For a nodule with an initial nondiagnostic cytology result, FNA should be repeated with US guidance",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
       },
       "puntoClave": "Bethesda I: repetir PAAF guiada por ecografía."
     },
@@ -428,7 +444,9 @@
       "fuente": {
         "ref": "ata2015",
         "seccion": "Recomendación 23A",
-        "respaldo": "La guía define el seguimiento de nódulos con citología benigna según el patrón ecográfico: con patrón de alta sospecha se repiten la ecografía y la PAAF guiada dentro de 12 meses, porque los cánceres no detectados se asocian más al patrón que al crecimiento."
+        "respaldo": "La guía define el seguimiento de nódulos con citología benigna según el patrón ecográfico: con patrón de alta sospecha se repiten la ecografía y la PAAF guiada dentro de 12 meses, porque los cánceres no detectados se asocian más al patrón que al crecimiento.",
+        "cita": "Nodules with high suspicion US pattern: repeat US and US-guided FNA within 12 months.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
       },
       "puntoClave": "Citología benigna con alta sospecha ecográfica: repetir PAAF dentro de 12 meses."
     },
@@ -461,7 +479,9 @@
       "fuente": {
         "ref": "ata2015",
         "seccion": "Recomendaciones 25 y 29",
-        "respaldo": "La guía no recomienda la terapia supresora de TSH rutinaria para nódulos benignos en poblaciones con suficiente yodo: aunque hay respuestas modestas, el daño potencial supera el beneficio. No hay datos para recomendar levotiroxina en nódulos benignos que crecen."
+        "respaldo": "La guía no recomienda la terapia supresora de TSH rutinaria para nódulos benignos en poblaciones con suficiente yodo: aunque hay respuestas modestas, el daño potencial supera el beneficio. No hay datos para recomendar levotiroxina en nódulos benignos que crecen.",
+        "cita": "Routine TSH suppression therapy for benign thyroid nodules in iodine sufficient populations is not recommended.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
       },
       "puntoClave": "Nódulo benigno: no indicar levotiroxina supresora."
     },
@@ -494,7 +514,9 @@
       "fuente": {
         "ref": "ata2025",
         "seccion": "Recomendaciones 11A y 15A",
-        "respaldo": "La guía 2025 recomienda que, cuando se opera un cáncer de tiroides de 2 cm o menos sin extensión extratiroidea macroscópica y sin metástasis (cT1N0M0), la cirugía inicial sea una lobectomía, salvo cáncer bilateral u otra indicación de resecar el lóbulo contralateral."
+        "respaldo": "La guía 2025 recomienda que, cuando se opera un cáncer de tiroides de 2 cm o menos sin extensión extratiroidea macroscópica y sin metástasis (cT1N0M0), la cirugía inicial sea una lobectomía, salvo cáncer bilateral u otra indicación de resecar el lóbulo contralateral.",
+        "cita": "the initial surgical procedure should be a thyroid lobectomy unless there are bilateral cancers",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
       },
       "puntoClave": "Cáncer diferenciado de 2 cm o menos cN0M0: lobectomía."
     },
@@ -527,9 +549,268 @@
       "fuente": {
         "ref": "ata2025",
         "seccion": "Recomendaciones 11A, 12, 13 y 14",
-        "respaldo": "La guía 2025 acepta la vigilancia activa en carcinoma papilar cT1aN0M0, con seguimiento ecográfico y sin tiroglobulina rutinaria. Indica resección ante metástasis ganglionares comprobadas por biopsia, crecimiento del primario de 3 mm o más, metástasis a distancia, extensión extratiroidea, crecimiento posterior, ansiedad, imposibilidad de seguimiento o preferencia del paciente."
+        "respaldo": "La guía 2025 acepta la vigilancia activa en carcinoma papilar cT1aN0M0, con seguimiento ecográfico y sin tiroglobulina rutinaria. Indica resección ante metástasis ganglionares comprobadas por biopsia, crecimiento del primario de 3 mm o más, metástasis a distancia, extensión extratiroidea, crecimiento posterior, ansiedad, imposibilidad de seguimiento o preferencia del paciente.",
+        "cita": "indicated if there is evidence of new biopsy-proven lymph node metastases, growth of the primary tumor by ≥3 mm",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
       },
       "puntoClave": "Vigilancia activa de microcarcinoma: operar si crece 3 mm o más o aparecen ganglios."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-nodulo-tiroideo-e01",
+      "tipo": "vf",
+      "afirmacion": "Según la ATA 2015, un nódulo puramente quístico no requiere PAAF con fines diagnósticos.",
+      "verdadero": true,
+      "explicacion": "Los quistes puros casi nunca son malignos. La aspiración se considera solo como tratamiento si el quiste es grande y sintomático, y en ese caso se envía a citología.",
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendación 8 (F) y discusión [A10]",
+        "respaldo": "La guía indica que los nódulos puramente quísticos muy rara vez son malignos y que la PAAF no está indicada con fines diagnósticos; la aspiración, con o sin etanol, puede considerarse como tratamiento de quistes grandes y sintomáticos.",
+        "cita": "Purely cystic nodules are very unlikely to be malignant, and fine-needle biopsy is not indicated for diagnostic purposes",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
+      },
+      "puntoClave": "Quiste puro: sin PAAF diagnóstica."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-e02",
+      "tipo": "vf",
+      "afirmacion": "Según la ATA 2015, un nódulo con captación focal en PET-FDG, confirmado por ecografía, solo se punciona si mide 2 cm o más.",
+      "verdadero": false,
+      "explicacion": "Falso: la captación focal en PET-FDG aumenta el riesgo de cáncer y la PAAF está recomendada desde 1 cm.",
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendación 5A",
+        "respaldo": "La guía señala que la captación focal de FDG en un nódulo confirmado por ecografía aumenta el riesgo de cáncer y recomienda PAAF en esos nódulos si miden 1 cm o más.",
+        "cita": "conveys an increased risk of thyroid cancer, and FNA is recommended for those nodules ≥1 cm",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
+      },
+      "puntoClave": "Captación focal en PET-FDG: PAAF desde 1 cm."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-e03",
+      "tipo": "vf",
+      "afirmacion": "Según la ATA 2025, si se planifica ablación de remanente o terapia adyuvante con radioyodo, se prefiere preparar con TSH recombinante en vez de suspender la levotiroxina.",
+      "verdadero": true,
+      "explicacion": "La TSH recombinante tiene eficacia similar a la suspensión de hormona tiroidea, con menos efectos adversos (recomendación fuerte, certeza alta).",
+      "fuente": {
+        "ref": "ata2025",
+        "seccion": "Recomendación 34A",
+        "respaldo": "La guía prefiere la preparación con TSH recombinante sobre la suspensión de hormona tiroidea cuando se planifica ablación de remanente o terapia adyuvante con radioyodo (recomendación fuerte, certeza alta).",
+        "cita": "preparation with rhTSH stimulation is preferred over thyroid hormone withdrawal",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
+      },
+      "puntoClave": "Preparación para radioyodo: de preferencia TSH recombinante."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-e04",
+      "tipo": "vf",
+      "afirmacion": "Según la ATA 2025, antes de operar un cáncer diferenciado se recomienda medir de rutina tiroglobulina y anticuerpos antitiroglobulina.",
+      "verdadero": false,
+      "explicacion": "Falso: la medición preoperatoria rutinaria de tiroglobulina o anticuerpos no se recomienda. La tiroglobulina se mide en el postoperatorio, a las 6-12 semanas de la tiroidectomía total.",
+      "fuente": {
+        "ref": "ata2025",
+        "seccion": "Recomendación 9",
+        "respaldo": "La guía no recomienda medir de rutina la tiroglobulina ni los anticuerpos antitiroglobulina antes de la cirugía (recomendación condicional, certeza baja).",
+        "cita": "Routine preoperative measurement of serum Tg or TgAb levels is not recommended.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
+      },
+      "puntoClave": "Tiroglobulina preoperatoria: no de rutina."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-e05",
+      "tipo": "cifra",
+      "texto": "Según la ATA 2015, el riesgo estimado de cáncer de un nódulo Bethesda V (sospechoso de malignidad) es ___ %.",
+      "correcta": "60-75",
+      "distractores": [
+        "15-30",
+        "97-99",
+        "25-40"
+      ],
+      "explicacion": "Es la categoría indeterminada de mayor riesgo (60-75%); por eso la ATA indica un manejo quirúrgico similar al de la citología maligna.",
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendación 17 y discusión [A19]",
+        "respaldo": "La guía describe la categoría sospechosa de malignidad como la de mayor riesgo entre las indeterminadas del sistema Bethesda, con riesgo estimado de cáncer de 60-75%, y recomienda un manejo quirúrgico similar al de la citología maligna.",
+        "cita": "This is the highest risk category of indeterminate cytology in the Bethesda System, with an estimated cancer risk of 60%–75%",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
+      },
+      "puntoClave": "Bethesda V: riesgo de cáncer 60-75%, se maneja como maligno."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-e06",
+      "tipo": "cifra",
+      "texto": "Según la ATA 2025, antes de operar un cáncer diferenciado se puncionan los linfonodos ecográficamente sospechosos de más de ___ mm en el menor diámetro, si el resultado cambia la conducta.",
+      "correcta": "8-10",
+      "distractores": [
+        "3-5",
+        "15-20",
+        "20-25"
+      ],
+      "explicacion": "La PAAF guiada por ecografía de linfonodos sospechosos de más de 8-10 mm en el menor diámetro se indica si confirmar malignidad cambiaría el manejo (recomendación fuerte).",
+      "fuente": {
+        "ref": "ata2025",
+        "seccion": "Recomendación 7B",
+        "respaldo": "La guía recomienda PAAF guiada por ecografía de linfonodos sospechosos mayores de 8-10 mm en el menor diámetro para confirmar malignidad si esto cambia el manejo.",
+        "cita": "FNA of sonographically suspicious lymph nodes greater than 8–10 mm in the smallest diameter should be performed",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
+      },
+      "puntoClave": "Linfonodo sospechoso de más de 8-10 mm (menor diámetro): PAAF si cambia la conducta."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-e07",
+      "tipo": "cifra",
+      "texto": "Según la ATA 2025, antes de administrar radioyodo se busca una TSH mayor de ___ mUI/L.",
+      "correcta": "30",
+      "distractores": [
+        "10",
+        "50",
+        "100"
+      ],
+      "explicacion": "La TSH elevada es necesaria para la captación de radioyodo; se logra suspendiendo la hormona tiroidea o, de preferencia, con TSH recombinante.",
+      "fuente": {
+        "ref": "ata2025",
+        "seccion": "Recomendación 34 (discusión)",
+        "respaldo": "La guía señala que se requiere estimulación de TSH antes del radioyodo y que se recomienda lograr una TSH mayor de 30 mUI/L, por suspensión de hormona tiroidea o con TSH recombinante.",
+        "cita": "It is recommended that a TSH level >30 mIU/L be established in preparation for successful RAI absorption.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
+      },
+      "puntoClave": "Antes del radioyodo: TSH mayor de 30 mUI/L."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada patrón ecográfico de la ATA 2015 con su riesgo estimado de malignidad.",
+      "pares": [
+        [
+          "Patrón de alta sospecha",
+          ">70-90%"
+        ],
+        [
+          "Sospecha intermedia",
+          "10-20%"
+        ],
+        [
+          "Baja sospecha",
+          "5-10%"
+        ],
+        [
+          "Muy baja sospecha (espongiforme)",
+          "<3%"
+        ]
+      ],
+      "explicacion": "El patrón ecográfico estima el riesgo de malignidad y define el umbral de PAAF: 1 cm en alta e intermedia sospecha, 1,5 cm en baja y 2 cm en muy baja sospecha.",
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendación 8 y discusión [A10]; Tabla 6",
+        "respaldo": "La guía asigna un riesgo de malignidad mayor de 70-90% al patrón de alta sospecha, 10-20% al intermedio, 5-10% al de baja sospecha y menor de 3% a los nódulos espongiformes o parcialmente quísticos sin rasgos sospechosos.",
+        "cita": "described in the low, intermediate, or high suspicion patterns have a low risk of malignancy (<3%)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
+      },
+      "puntoClave": "Riesgo por patrón ATA: alta >70-90%, intermedia 10-20%, baja 5-10%, muy baja <3%."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada nódulo que no cumple criterio de PAAF con su seguimiento según la ATA 2015.",
+      "pares": [
+        [
+          "Alta sospecha",
+          "Ecografía en 6-12 meses"
+        ],
+        [
+          "Baja a intermedia sospecha",
+          "Ecografía en 12-24 meses"
+        ],
+        [
+          "Muy baja sospecha >1 cm",
+          "Eventual control desde 24 meses"
+        ],
+        [
+          "Quiste puro ≤1 cm",
+          "Sin seguimiento ecográfico rutinario"
+        ]
+      ],
+      "explicacion": "En nódulos sin criterio de punción, el intervalo de la ecografía depende del patrón: más corto si es de alta sospecha y sin seguimiento rutinario en los de 1 cm o menos de muy baja sospecha o quistes puros.",
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendación 24",
+        "respaldo": "La guía sugiere repetir la ecografía en 6-12 meses en nódulos de alta sospecha, considerarla a los 12-24 meses en baja a intermedia, a los 24 meses o más si se repite en muy baja sospecha mayor de 1 cm o quiste puro, y no hacer seguimiento rutinario en los de 1 cm o menos.",
+        "cita": "Nodules with high suspicion US pattern: repeat US in 6–12 months.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
+      },
+      "puntoClave": "Nódulo de alta sospecha sin criterio de PAAF: ecografía en 6-12 meses."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el seguimiento de un nódulo de sospecha intermedia con PAAF benigna según la ATA 2015.",
+      "pasos": [
+        "PAAF benigna (Bethesda II)",
+        "Ecografía de control a los 12-24 meses",
+        "Crecimiento de 20% en dos dimensiones",
+        "Repetir PAAF guiada por ecografía",
+        "Segunda PAAF benigna: suspender la vigilancia"
+      ],
+      "explicacion": "Con citología benigna y patrón intermedio se controla con ecografía a los 12-24 meses; si crece o aparecen rasgos sospechosos se repite la PAAF, y una segunda PAAF benigna pone fin a la vigilancia por riesgo de malignidad.",
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendación 23B y 23D",
+        "respaldo": "La guía sugiere ecografía a los 12-24 meses en nódulos benignos de baja a intermedia sospecha, repetir la PAAF u observar si crecen 20% en dos dimensiones (mínimo 2 mm) o más de 50% en volumen, y suspender la vigilancia por malignidad tras una segunda citología benigna.",
+        "cita": "with a second benign cytology result, US surveillance for this nodule for continued risk of malignancy is no longer indicated",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
+      },
+      "puntoClave": "Dos PAAF benignas: se suspende la vigilancia por riesgo de malignidad."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-nodulo-tiroideo-t01",
+      "frente": "¿Imagen inicial en todo nódulo tiroideo conocido o sospechado?",
+      "reverso": "Ecografía tiroidea con evaluación de los linfonodos cervicales (ATA 2015).",
+      "ref": "ata2015"
+    },
+    {
+      "id": "endo-nodulo-tiroideo-t02",
+      "frente": "¿PET-CT con FDG preoperatoria de rutina en cáncer diferenciado?",
+      "reverso": "No se recomienda (ATA 2025, recomendación fuerte).",
+      "ref": "ata2025"
+    },
+    {
+      "id": "endo-nodulo-tiroideo-t03",
+      "frente": "¿Cuándo medir tiroglobulina tras la tiroidectomía total?",
+      "reverso": "A las 6-12 semanas, con levotiroxina o tras estimulación de TSH (ATA 2025).",
+      "ref": "ata2025"
+    },
+    {
+      "id": "endo-nodulo-tiroideo-t04",
+      "frente": "¿Meta de TSH en cáncer de riesgo bajo o intermedio?",
+      "reverso": "Dentro del rango de referencia normal, tras tiroidectomía total o lobectomía (ATA 2025).",
+      "ref": "ata2025"
+    },
+    {
+      "id": "endo-nodulo-tiroideo-t05",
+      "frente": "¿Duración de la dieta pobre en yodo antes del radioyodo?",
+      "reverso": "Aproximadamente 1-2 semanas (ATA 2025).",
+      "ref": "ata2025"
+    },
+    {
+      "id": "endo-nodulo-tiroideo-t06",
+      "frente": "¿PAAF repetidamente no diagnóstica sin patrón de alta sospecha?",
+      "reverso": "Observación estrecha o cirugía para diagnóstico histológico (ATA 2015).",
+      "ref": "ata2015"
+    },
+    {
+      "id": "endo-nodulo-tiroideo-t07",
+      "frente": "¿Varios nódulos con TSH baja o normal-baja?",
+      "reverso": "Cintigrafía comparada con la ecografía; PAAF solo de los nódulos iso o no funcionantes (ATA 2015).",
+      "ref": "ata2015"
+    },
+    {
+      "id": "endo-nodulo-tiroideo-t08",
+      "frente": "¿Cirugía por nódulo durante el embarazo: cuándo?",
+      "reverso": "En el segundo trimestre, antes de las 24 semanas (ATA 2015).",
+      "ref": "ata2015"
     }
   ]
 }

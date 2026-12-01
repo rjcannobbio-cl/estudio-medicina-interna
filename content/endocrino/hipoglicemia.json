@@ -226,7 +226,9 @@
       "fuente": {
         "ref": "ada2026s6",
         "seccion": "Tabla 6.4; Hypoglycemia Definitions and Event Rates",
-        "respaldo": "Nivel 1: glicemia <70 y ≥54 mg/dL. Nivel 2: glicemia <54 mg/dL, umbral de los síntomas neuroglucopénicos, que requiere acción inmediata. Nivel 3: evento severo con alteración mental o física que necesita ayuda de otra persona, cualquiera sea la glicemia."
+        "respaldo": "Nivel 1: glicemia <70 y ≥54 mg/dL. Nivel 2: glicemia <54 mg/dL, umbral de los síntomas neuroglucopénicos, que requiere acción inmediata. Nivel 3: evento severo con alteración mental o física que necesita ayuda de otra persona, cualquiera sea la glicemia.",
+        "cita": "Level 2 hypoglycemia (defined as a blood glucose concentration <54 mg/dL [<3.0 mmol/L]) is the threshold",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
       },
       "puntoClave": "Nivel 1 <70; nivel 2 <54 mg/dL; nivel 3 = necesita ayuda de un tercero."
     },
@@ -259,7 +261,9 @@
       "fuente": {
         "ref": "es2009",
         "seccion": "Tabla 4 (protocolo del ayuno prolongado)",
-        "respaldo": "El ayuno termina cuando la glicemia es <45 mg/dL con síntomas o signos de hipoglicemia, o a las 72 h sin síntomas; también con <55 mg/dL sin síntomas si la tríada de Whipple se documentó antes en forma inequívoca. No debe terminarse solo por una glicemia baja."
+        "respaldo": "El ayuno termina cuando la glicemia es <45 mg/dL con síntomas o signos de hipoglicemia, o a las 72 h sin síntomas; también con <55 mg/dL sin síntomas si la tríada de Whipple se documentó antes en forma inequívoca. No debe terminarse solo por una glicemia baja.",
+        "cita": "End the fast when the plasma glucose concentration is less than 45 mg/dl (2.5 mmol/liter) and the patient has symptoms",
+        "enlace": "https://academic.oup.com/jcem/article/94/3/709/2596247"
       },
       "puntoClave": "Ayuno de 72 h: termina con <45 mg/dL + síntomas, o a las 72 h."
     },
@@ -292,7 +296,9 @@
       "fuente": {
         "ref": "ada2026s6",
         "seccion": "Rec. 6.15; Hypoglycemia Treatment",
-        "respaldo": "En la persona consciente con glicemia <70 mg/dL, la glucosa es el tratamiento preferido; la mayoría debe ingerir 15 g. Se controla a los 15 min y se repite si persiste. Se evitan alimentos ricos en grasa o proteína, y con insulina o secretagogo activos puede recurrir si no se come después."
+        "respaldo": "En la persona consciente con glicemia <70 mg/dL, la glucosa es el tratamiento preferido; la mayoría debe ingerir 15 g. Se controla a los 15 min y se repite si persiste. Se evitan alimentos ricos en grasa o proteína, y con insulina o secretagogo activos puede recurrir si no se come después.",
+        "cita": "Fifteen minutes after initial treatment, repeat the treatment if hypoglycemia persists.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
       },
       "puntoClave": "Regla 15–15: 15 g de glucosa, medir a los 15 min, repetir si sigue <70."
     },
@@ -325,7 +331,9 @@
       "fuente": {
         "ref": "ada2026s6",
         "seccion": "Hypoglycemia Treatment",
-        "respaldo": "Quienes usan acarbosa deben tratar la hipoglicemia solo con glucosa pura, porque la acarbosa inhibe la digestión de la sacarosa y puede retrasar la corrección si se usan carbohidratos con sacarosa."
+        "respaldo": "Quienes usan acarbosa deben tratar la hipoglicemia solo con glucosa pura, porque la acarbosa inhibe la digestión de la sacarosa y puede retrasar la corrección si se usan carbohidratos con sacarosa.",
+        "cita": "People taking acarbose should treat hypoglycemia with only pure glucose",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
       },
       "puntoClave": "Acarbosa: tratar la hipoglicemia solo con glucosa pura."
     },
@@ -358,7 +366,9 @@
       "fuente": {
         "ref": "es2023",
         "seccion": "Recomendación 10; ADA 2026 Rec. 6.16 y Glucagon",
-        "respaldo": "La Endocrine Society recomienda (fuerte, certeza muy baja) usar glucagón que no requiere reconstitución en vez del que sí la requiere para la hipoglicemia severa ambulatoria. ADA indica prescribir glucagón a todo usuario de insulina o de alto riesgo, entrenar a los cercanos y nunca administrar insulina en hipoglicemia."
+        "respaldo": "La Endocrine Society recomienda (fuerte, certeza muy baja) usar glucagón que no requiere reconstitución en vez del que sí la requiere para la hipoglicemia severa ambulatoria. ADA indica prescribir glucagón a todo usuario de insulina o de alto riesgo, entrenar a los cercanos y nunca administrar insulina en hipoglicemia.",
+        "cita": "glucagon preparations that do not have to be reconstituted over glucagon preparations that do have to be reconstituted",
+        "enlace": "https://academic.oup.com/jcem/article/108/3/529/6880627"
       },
       "puntoClave": "Glucagón listo para usar (nasal o prellenado) para todo usuario de insulina."
     },
@@ -391,7 +401,9 @@
       "fuente": {
         "ref": "ada2026s6",
         "seccion": "Rec. 6.11, 6.14; Hypoglycemia Prevention",
-        "respaldo": "Las personas con hipoglicemia inadvertida deben recibir entrenamiento para recuperar la percepción. Varias semanas sin hipoglicemias, habitualmente logradas relajando en forma transitoria las metas glicémicas, pueden mejorar la contrarregulación y la percepción en muchas personas."
+        "respaldo": "Las personas con hipoglicemia inadvertida deben recibir entrenamiento para recuperar la percepción. Varias semanas sin hipoglicemias, habitualmente logradas relajando en forma transitoria las metas glicémicas, pueden mejorar la contrarregulación y la percepción en muchas personas.",
+        "cita": "several weeks of avoidance of hypoglycemia, typically accomplished through a temporary relaxation of glycemic goals, can improve counterregulation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
       },
       "puntoClave": "Hipoglicemia inadvertida: semanas sin hipoglicemias (metas relajadas) restauran la percepción."
     },
@@ -424,7 +436,9 @@
       "fuente": {
         "ref": "ada2026s6",
         "seccion": "Intercurrent Illness; Sec. 9 Tabla 9.2",
-        "respaldo": "Las sulfonilureas interactúan con antimicrobiales de uso común (fluoroquinolonas, claritromicina, cotrimoxazol, metronidazol, fluconazol), que pueden aumentar mucho su dosis efectiva y causar hipoglicemia. Se debe considerar reducir o suspender transitoriamente la sulfonilurea al indicarlos."
+        "respaldo": "Las sulfonilureas interactúan con antimicrobiales de uso común (fluoroquinolonas, claritromicina, cotrimoxazol, metronidazol, fluconazol), que pueden aumentar mucho su dosis efectiva y causar hipoglicemia. Se debe considerar reducir o suspender transitoriamente la sulfonilurea al indicarlos.",
+        "cita": "sulfonylureas interact with a number of commonly used antimicrobials (fluoroquinolones, clarithromycin, sulfamethoxazole-trimethoprim, metronidazole, and fluconazole)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
       },
       "puntoClave": "Sulfonilurea + cotrimoxazol, quinolonas, claritromicina, metronidazol o fluconazol = riesgo de hipoglicemia severa."
     },
@@ -457,7 +471,9 @@
       "fuente": {
         "ref": "ada2026s6",
         "seccion": "Tabla 6.5; Hypoglycemia Risk Assessment",
-        "respaldo": "Son factores mayores la hipoglicemia nivel 2 o 3 reciente (3–6 meses), la insulinoterapia intensiva, la hipoglicemia inadvertida, la falla renal, el deterioro cognitivo y la cirugía metabólica. La edad ≥75 años, el sexo femenino, los β-bloqueadores y la neuropatía son factores menores. Un evento previo de nivel 2 o 3 es el predictor más fuerte de recurrencia."
+        "respaldo": "Son factores mayores la hipoglicemia nivel 2 o 3 reciente (3–6 meses), la insulinoterapia intensiva, la hipoglicemia inadvertida, la falla renal, el deterioro cognitivo y la cirugía metabólica. La edad ≥75 años, el sexo femenino, los β-bloqueadores y la neuropatía son factores menores. Un evento previo de nivel 2 o 3 es el predictor más fuerte de recurrencia.",
+        "cita": "prior hypoglycemic events, especially level 2 or 3 events, are the strongest risk factors for hypoglycemia recurrence",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
       },
       "puntoClave": "El mayor predictor de hipoglicemia es una hipoglicemia nivel 2–3 reciente."
     },
@@ -490,7 +506,9 @@
       "fuente": {
         "ref": "es2023",
         "seccion": "Recomendación 7",
-        "respaldo": "En pacientes ambulatorios con insulina basal y alto riesgo de hipoglicemia, la guía sugiere (condicional, certeza muy baja) análogos de acción prolongada en lugar de NPH. Define alto riesgo como antecedente de hipoglicemia severa, hipoglicemia inadvertida o condiciones como disfunción renal o hepática."
+        "respaldo": "En pacientes ambulatorios con insulina basal y alto riesgo de hipoglicemia, la guía sugiere (condicional, certeza muy baja) análogos de acción prolongada en lugar de NPH. Define alto riesgo como antecedente de hipoglicemia severa, hipoglicemia inadvertida o condiciones como disfunción renal o hepática.",
+        "cita": "We suggest long-acting insulin analogs be used rather than human neutral protamine Hagedorn (NPH) insulin",
+        "enlace": "https://academic.oup.com/jcem/article/108/3/529/6880627"
       },
       "puntoClave": "Alto riesgo de hipoglicemia con NPH: cambiar a análogo basal."
     },
@@ -523,7 +541,9 @@
       "fuente": {
         "ref": "es2009",
         "seccion": "Recomendación 1.1",
-        "respaldo": "Se recomienda evaluar y tratar la hipoglicemia solo en pacientes con tríada de Whipple documentada: síntomas o signos compatibles, glicemia baja medida con método de laboratorio confiable (no con glucómetro) y resolución al subir la glicemia. En una persona sin diabetes, una glicemia plasmática inequívocamente normal durante los síntomas (p. ej., >70 mg/dL) indica que no se deben a hipoglicemia."
+        "respaldo": "Se recomienda evaluar y tratar la hipoglicemia solo en pacientes con tríada de Whipple documentada: síntomas o signos compatibles, glicemia baja medida con método de laboratorio confiable (no con glucómetro) y resolución al subir la glicemia. En una persona sin diabetes, una glicemia plasmática inequívocamente normal durante los síntomas (p. ej., >70 mg/dL) indica que no se deben a hipoglicemia.",
+        "cita": "during a symptomatic episode indicates that those symptoms are not the result of hypoglycemia",
+        "enlace": "https://academic.oup.com/jcem/article/94/3/709/2596247"
       },
       "puntoClave": "Sin tríada de Whipple documentada no se estudia hipoglicemia."
     },
@@ -556,7 +576,9 @@
       "fuente": {
         "ref": "es2009",
         "seccion": "Recomendación 2.1; Tabla 3",
-        "respaldo": "Con glicemia <55 mg/dL, insulina ≥3 µU/mL, péptido C ≥0,6 ng/mL y proinsulina ≥5 pmol/L documentan hiperinsulinismo endógeno; β-hidroxibutirato ≤2,7 mmol/L indica mediación por insulina. Con screening de orales y anticuerpos negativos, corresponde localizar el tumor."
+        "respaldo": "Con glicemia <55 mg/dL, insulina ≥3 µU/mL, péptido C ≥0,6 ng/mL y proinsulina ≥5 pmol/L documentan hiperinsulinismo endógeno; β-hidroxibutirato ≤2,7 mmol/L indica mediación por insulina. Con screening de orales y anticuerpos negativos, corresponde localizar el tumor.",
+        "cita": "plasma C-peptide concentrations of at least 0.6 ng/ml (0.2 nmol/liter), and plasma proinsulin concentrations of at least 5.0 pmol/liter",
+        "enlace": "https://academic.oup.com/jcem/article/94/3/709/2596247"
       },
       "puntoClave": "Insulina, péptido C y proinsulina altos + orales y anticuerpos negativos = insulinoma probable."
     },
@@ -589,9 +611,267 @@
       "fuente": {
         "ref": "es2009",
         "seccion": "Tabla 3; Tabla 1",
-        "respaldo": "En la hipoglicemia por insulina exógena la insulina está muy elevada, con péptido C <0,2 nmol/L (<0,6 ng/mL) y proinsulina <5 pmol/L; el hiperinsulinismo endógeno y las sulfonilureas elevan el péptido C. La hipoglicemia accidental, subrepticia o maliciosa es causa en personas aparentemente sanas."
+        "respaldo": "En la hipoglicemia por insulina exógena la insulina está muy elevada, con péptido C <0,2 nmol/L (<0,6 ng/mL) y proinsulina <5 pmol/L; el hiperinsulinismo endógeno y las sulfonilureas elevan el péptido C. La hipoglicemia accidental, subrepticia o maliciosa es causa en personas aparentemente sanas.",
+        "cita": "is more common in people with knowledge of, and access to, glucose-lowering medications",
+        "enlace": "https://academic.oup.com/jcem/article/94/3/709/2596247"
       },
       "puntoClave": "Insulina alta + péptido C suprimido = insulina exógena."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-hipoglicemia-e01",
+      "tipo": "vf",
+      "afirmacion": "En una persona con diabetes, una glicemia <54 mg/dL sin síntomas adrenérgicos ni neuroglucopénicos sugiere hipoglicemia inadvertida.",
+      "verdadero": true,
+      "explicacion": "Verdadero: la hipoglicemia nivel 2 sin síntomas indica probable alteración de la percepción de hipoglicemia y obliga a investigar y revisar el tratamiento.",
+      "fuente": {
+        "ref": "ada2026s6",
+        "seccion": "Hypoglycemia Definitions and Event Rates",
+        "respaldo": "Si una persona tiene hipoglicemia nivel 2 sin síntomas adrenérgicos ni neuroglucopénicos, probablemente tiene percepción alterada de la hipoglicemia; el escenario debe investigarse.",
+        "cita": "If an individual has level 2 hypoglycemia without adrenergic or neuroglycopenic symptoms, they likely have impaired hypoglycemia awareness",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
+      },
+      "puntoClave": "Nivel 2 asintomático = sospechar hipoglicemia inadvertida."
+    },
+    {
+      "id": "endo-hipoglicemia-e02",
+      "tipo": "vf",
+      "afirmacion": "En adultos con DM1 o DM2 que usan insulina, la Endocrine Society 2023 recomienda un programa estructurado de educación en vez de consejos no estructurados.",
+      "verdadero": true,
+      "explicacion": "Verdadero: es una recomendación fuerte (certeza baja de la evidencia) para pacientes ambulatorios en insulinoterapia.",
+      "fuente": {
+        "ref": "es2023",
+        "seccion": "Recomendación 9",
+        "respaldo": "Para pacientes ambulatorios con DM1 o DM2 en insulina, se recomienda un programa estructurado de educación por sobre consejos no estructurados.",
+        "cita": "We recommend that a structured program of patient education over unstructured advice be used",
+        "enlace": "https://academic.oup.com/jcem/article/108/3/529/6880627"
+      },
+      "puntoClave": "Insulinoterapia: educación estructurada > consejo informal (recomendación fuerte)."
+    },
+    {
+      "id": "endo-hipoglicemia-e03",
+      "tipo": "vf",
+      "afirmacion": "En DM1 con múltiples inyecciones diarias, la Endocrine Society 2023 prefiere la glucometría capilar por sobre el monitoreo continuo de glucosa.",
+      "verdadero": false,
+      "explicacion": "Falso: recomienda (fuerte) el MCG por sobre la glucometría capilar en DM1 con múltiples inyecciones diarias.",
+      "fuente": {
+        "ref": "es2023",
+        "seccion": "Recomendación 1",
+        "respaldo": "En DM1 con múltiples inyecciones diarias se recomienda MCG en vez de automonitoreo capilar con punción digital.",
+        "cita": "We recommend continuous glucose monitoring (CGM) rather than self-monitoring of blood glucose (SMBG) by fingerstick",
+        "enlace": "https://academic.oup.com/jcem/article/108/3/529/6880627"
+      },
+      "puntoClave": "DM1 en MDI: MCG en vez de glucometría capilar."
+    },
+    {
+      "id": "endo-hipoglicemia-e04",
+      "tipo": "vf",
+      "afirmacion": "Ante síntomas posprandiales sin tríada de Whipple documentada, corresponde una PTGO prolongada para buscar \"hipoglicemia reactiva\".",
+      "verdadero": false,
+      "explicacion": "Falso: los síntomas posprandiales sin tríada de Whipple indican un trastorno funcional no causado por hipoglicemia, y la PTGO no está indicada.",
+      "fuente": {
+        "ref": "es2009",
+        "seccion": "Clasificación de la hipoglicemia (sección 2)",
+        "respaldo": "Los síntomas posprandiales sin tríada de Whipple, antes llamados \"hipoglicemia reactiva\", corresponden a un trastorno funcional que no se debe a hipoglicemia y en el que la PTGO no está indicada.",
+        "cita": "for which an oral glucose tolerance test is not indicated",
+        "enlace": "https://academic.oup.com/jcem/article/94/3/709/2596247"
+      },
+      "puntoClave": "Sin tríada de Whipple no hay \"hipoglicemia reactiva\" que estudiar: no pedir PTGO."
+    },
+    {
+      "id": "endo-hipoglicemia-e05",
+      "tipo": "cifra",
+      "texto": "En personas sanas, los síntomas de hipoglicemia aparecen con una glicemia plasmática media de alrededor de ___ mg/dL.",
+      "correcta": "55",
+      "distractores": [
+        "70",
+        "45",
+        "65"
+      ],
+      "explicacion": "En sanos los síntomas aparecen cerca de 55 mg/dL; ese umbral baja en quienes tienen hipoglicemias recurrentes.",
+      "fuente": {
+        "ref": "es2009",
+        "seccion": "Definición de hipoglicemia (sección 1)",
+        "respaldo": "En individuos sanos los síntomas de hipoglicemia aparecen con una glicemia plasmática media de unos 55 mg/dL; los umbrales bajan con hipoglicemias recurrentes.",
+        "cita": "symptoms of hypoglycemia develop at a mean plasma glucose concentration of approximately 55 mg/dl",
+        "enlace": "https://academic.oup.com/jcem/article/94/3/709/2596247"
+      },
+      "puntoClave": "Umbral sintomático en sanos: ~55 mg/dL; más bajo si hay hipoglicemias recurrentes."
+    },
+    {
+      "id": "endo-hipoglicemia-e06",
+      "tipo": "cifra",
+      "texto": "Tras 1 mg de glucagón IV durante la hipoglicemia, un alza de la glicemia ≥ ___ mg/dL indica exceso de insulina (o IGF).",
+      "correcta": "25",
+      "distractores": [
+        "10",
+        "50",
+        "70"
+      ],
+      "explicacion": "Un alza ≥25 mg/dL tras glucagón IV muestra glucógeno hepático preservado, evidencia de exceso de insulina o IGF.",
+      "fuente": {
+        "ref": "es2009",
+        "seccion": "Recomendación 2.1; Tabla 3",
+        "respaldo": "Un β-hidroxibutirato ≤2,7 mmol/L y un alza de la glicemia ≥25 mg/dL tras glucagón IV, que indica reservas hepáticas de glucógeno, son evidencia de exceso de insulina o IGF.",
+        "cita": "an increase in the plasma glucose concentration of at least 25 mg/dl (1.4 mmol/liter) after iv glucagon",
+        "enlace": "https://academic.oup.com/jcem/article/94/3/709/2596247"
+      },
+      "puntoClave": "Glucagón IV: alza ≥25 mg/dL → hipoglicemia mediada por insulina o IGF."
+    },
+    {
+      "id": "endo-hipoglicemia-e07",
+      "tipo": "cifra",
+      "texto": "Con MCG, la meta de tiempo bajo 70 mg/dL en adultos mayores es < ___ %.",
+      "correcta": "1",
+      "distractores": [
+        "4",
+        "5",
+        "10"
+      ],
+      "explicacion": "La meta general de tiempo <70 mg/dL es <4%, pero en adultos mayores es <1%; el tiempo <54 mg/dL debe ser <1%.",
+      "fuente": {
+        "ref": "ada2026s6",
+        "seccion": "Rec. 6.3c; Tabla 6.2",
+        "respaldo": "Con MCG se recomienda un tiempo <70 mg/dL menor de 4% (menor de 1% en adultos mayores) y un tiempo <54 mg/dL menor de 1%.",
+        "cita": "A goal percent time <70 mg/dL (<3.9 mmol/L) of <4% (or <1% for older adults)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
+      },
+      "puntoClave": "Tiempo <70 mg/dL: <4% en general y <1% en adultos mayores."
+    },
+    {
+      "id": "endo-hipoglicemia-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación de alto riesgo de hipoglicemia con lo que sugiere o recomienda la Endocrine Society 2023.",
+      "pares": [
+        [
+          "Insulina basal",
+          "Análogo de acción prolongada"
+        ],
+        [
+          "Insulina prandial en basal-bolo",
+          "Análogo de acción rápida"
+        ],
+        [
+          "DM1 con múltiples inyecciones",
+          "MCG en vez de glucometría"
+        ],
+        [
+          "Hipoglicemia severa ambulatoria",
+          "Glucagón sin reconstitución"
+        ]
+      ],
+      "explicacion": "En alto riesgo: análogos prolongados en vez de NPH, análogos rápidos en vez de insulina regular, MCG en DM1 con MDI y glucagón listo para usar en la hipoglicemia severa.",
+      "fuente": {
+        "ref": "es2023",
+        "seccion": "Recomendaciones 1, 7, 8 y 10",
+        "respaldo": "La guía sugiere análogos de acción prolongada sobre NPH y análogos rápidos sobre insulina regular en alto riesgo, recomienda MCG en DM1 con MDI y glucagón sin reconstitución para la hipoglicemia severa.",
+        "cita": "We suggest that rapid-acting insulin analogs be used rather than regular (short-acting) human insulins",
+        "enlace": "https://academic.oup.com/jcem/article/108/3/529/6880627"
+      },
+      "puntoClave": "Alto riesgo: análogos (basal y prandial), MCG y glucagón listo para usar."
+    },
+    {
+      "id": "endo-hipoglicemia-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada paso del ayuno prolongado (hasta 72 h) con lo que indica la Endocrine Society 2009.",
+      "pares": [
+        [
+          "Muestras al inicio del ayuno",
+          "Cada 6 horas"
+        ],
+        [
+          "Muestras con glicemia <60 mg/dL",
+          "Cada 1 a 2 horas"
+        ],
+        [
+          "Glucagón al terminar el ayuno",
+          "1,0 mg IV"
+        ],
+        [
+          "Glicemia después del glucagón",
+          "10, 20 y 30 min"
+        ]
+      ],
+      "explicacion": "Se toman muestras cada 6 h hasta que la glicemia baja de 60 mg/dL y luego cada 1–2 h; al final se inyecta 1,0 mg de glucagón IV y se mide la glicemia a los 10, 20 y 30 min.",
+      "fuente": {
+        "ref": "es2009",
+        "seccion": "Tabla 4 (protocolo del ayuno prolongado)",
+        "respaldo": "Las muestras se toman cada 6 h hasta glicemia <60 mg/dL y luego cada 1–2 h; al terminar se administra 1,0 mg de glucagón IV y se mide la glicemia a los 10, 20 y 30 min.",
+        "cita": "at that point the frequency of sampling should be increased to every 1 to 2 h",
+        "enlace": "https://academic.oup.com/jcem/article/94/3/709/2596247"
+      },
+      "puntoClave": "Ayuno de 72 h: muestras c/6 h → c/1–2 h bajo 60 mg/dL → glucagón 1 mg IV al final."
+    },
+    {
+      "id": "endo-hipoglicemia-e10",
+      "tipo": "ordenar",
+      "instruccion": "Hipoglicemia en una persona sin diabetes: ordena el estudio según la Endocrine Society 2009.",
+      "pasos": [
+        "Documentar la tríada de Whipple",
+        "Buscar fármacos, enfermedad crítica, déficit hormonal o tumor no insular",
+        "Medir insulina, péptido C, proinsulina y sulfonilureas en hipoglicemia",
+        "Localizar el insulinoma con imágenes"
+      ],
+      "explicacion": "Primero se confirma que hay hipoglicemia (Whipple); luego se buscan causas evidentes; en la persona aparentemente sana se documenta durante la hipoglicemia el hiperinsulinismo endógeno, excluyendo hipoglicemiantes orales y anticuerpos; recién entonces se localiza el tumor.",
+      "fuente": {
+        "ref": "es2009",
+        "seccion": "Recomendaciones 1.1 y 2.1; Localization",
+        "respaldo": "Solo se estudia si hay tríada de Whipple; se buscan primero causas clínicas evidentes, luego se documenta el hiperinsulinismo endógeno con sulfonilureas y anticuerpos negativos, y solo después se intenta localizar el insulinoma.",
+        "cita": "The diagnosis of an insulinoma requires convincing clinical and biochemical evidence before any attempt to regionalize or localize the tumor",
+        "enlace": "https://academic.oup.com/jcem/article/94/3/709/2596247"
+      },
+      "puntoClave": "Whipple → causas evidentes → bioquímica durante la hipoglicemia → imágenes."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-hipoglicemia-t01",
+      "frente": "¿Qué es la tríada de Whipple?",
+      "reverso": "Síntomas o signos de hipoglicemia, glicemia baja medida en laboratorio y resolución al corregirla.",
+      "ref": "es2009"
+    },
+    {
+      "id": "endo-hipoglicemia-t02",
+      "frente": "¿Qué debe incluir un botiquín de primeros auxilios en diabetes?",
+      "reverso": "Glucosa oral para tratar la hipoglicemia.",
+      "ref": "ada2026s6"
+    },
+    {
+      "id": "endo-hipoglicemia-t03",
+      "frente": "¿Cada cuánto tamizar hipoglicemia inadvertida en personas en riesgo?",
+      "reverso": "Al menos una vez al año y cuando sea clínicamente apropiado.",
+      "ref": "ada2026s6"
+    },
+    {
+      "id": "endo-hipoglicemia-t04",
+      "frente": "¿Con qué glicemia debe preocuparse de hipoglicemia una persona con diabetes?",
+      "reverso": "Si cae rápido o es ≤70 mg/dL en el automonitoreo (Endocrine Society 2009).",
+      "ref": "es2009"
+    },
+    {
+      "id": "endo-hipoglicemia-t05",
+      "frente": "¿MCG en DM2 con insulina o sulfonilurea y riesgo de hipoglicemia?",
+      "reverso": "Se sugiere MCG en tiempo real en vez de no usar MCG (Endocrine Society 2023).",
+      "ref": "es2023"
+    },
+    {
+      "id": "endo-hipoglicemia-t06",
+      "frente": "¿Causa más común de hipoglicemia?",
+      "reverso": "Fármacos: insulina y secretagogos, además del alcohol, entre otros.",
+      "ref": "es2009"
+    },
+    {
+      "id": "endo-hipoglicemia-t07",
+      "frente": "¿Qué hacer tras un episodio de hipoglicemia nivel 2 o 3?",
+      "reverso": "Reevaluar el plan de tratamiento: desintensificar o cambiar fármacos si corresponde.",
+      "ref": "ada2026s6"
+    },
+    {
+      "id": "endo-hipoglicemia-t08",
+      "frente": "¿Diabetes con deterioro cognitivo: qué cambia respecto de la hipoglicemia?",
+      "reverso": "Aumentar la vigilancia de hipoglicemia (paciente, cuidador y clínico).",
+      "ref": "ada2026s6"
     }
   ]
 }

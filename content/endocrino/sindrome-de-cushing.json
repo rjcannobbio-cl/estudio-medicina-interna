@@ -190,7 +190,9 @@
       "fuente": {
         "ref": "es2008",
         "seccion": "Recomendación 3.1",
-        "respaldo": "La guía recomienda excluir el uso de glucocorticoides exógenos con una historia farmacológica completa antes de iniciar el estudio bioquímico, recordando productos como cremas, hierbas, inyecciones y megestrol."
+        "respaldo": "La guía recomienda excluir el uso de glucocorticoides exógenos con una historia farmacológica completa antes de iniciar el estudio bioquímico, recordando productos como cremas, hierbas, inyecciones y megestrol.",
+        "cita": "exogenous glucocorticoid exposure leading to iatrogenic Cushing's syndrome before conducting biochemical testing",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
       },
       "puntoClave": "Sospecha de Cushing: primero descartar glucocorticoides exógenos (cremas, inyecciones, productos herbales)."
     },
@@ -223,7 +225,9 @@
       "fuente": {
         "ref": "es2008",
         "seccion": "Recomendaciones 3.4-3.5",
-        "respaldo": "Como prueba inicial se usa una de estas: cortisol libre urinario (al menos dos), cortisol salival nocturno (dos), supresión nocturna con 1 mg o dexametasona 2 mg/día por 48 horas; no se recomiendan cortisol al azar, ACTH, 17-cetoesteroides ni el test de 8 mg."
+        "respaldo": "Como prueba inicial se usa una de estas: cortisol libre urinario (al menos dos), cortisol salival nocturno (dos), supresión nocturna con 1 mg o dexametasona 2 mg/día por 48 horas; no se recomiendan cortisol al azar, ACTH, 17-cetoesteroides ni el test de 8 mg.",
+        "cita": "we recommend that at least two measurements of urine or salivary cortisol be obtained",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
       },
       "puntoClave": "Tamizaje de Cushing: CLU 24 h (≥2), cortisol salival nocturno (≥2) o supresión con dexametasona."
     },
@@ -256,7 +260,9 @@
       "fuente": {
         "ref": "es2008",
         "seccion": "Figura 1 y comentarios a la Recomendación 3.4",
-        "respaldo": "Un cortisol sérico matinal sobre 1,8 µg/dL (50 nmol/L) tras 1 mg de dexametasona nocturna sugiere síndrome de Cushing; bajo ese nivel la supresión es normal."
+        "respaldo": "Un cortisol sérico matinal sobre 1,8 µg/dL (50 nmol/L) tras 1 mg de dexametasona nocturna sugiere síndrome de Cushing; bajo ese nivel la supresión es normal.",
+        "cita": "serum cortisol greater than 1.8 μg/dl (50 nmol/liter) after 1 mg dexamethasone (1-mg DST)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
       },
       "puntoClave": "DST 1 mg: cortisol 8 h >1,8 µg/dL = falta de supresión."
     },
@@ -289,7 +295,9 @@
       "fuente": {
         "ref": "es2008",
         "seccion": "Factores que alteran las pruebas: estrógenos y CBG",
-        "respaldo": "Los estrógenos orales aumentan la globulina transportadora de cortisol y pueden dar falsos positivos en las pruebas con cortisol sérico; cerca de la mitad de las usuarias de anticonceptivos tiene un test de supresión falso positivo. Se aconseja suspenderlos unas 6 semanas antes; el cortisol libre urinario no se altera."
+        "respaldo": "Los estrógenos orales aumentan la globulina transportadora de cortisol y pueden dar falsos positivos en las pruebas con cortisol sérico; cerca de la mitad de las usuarias de anticonceptivos tiene un test de supresión falso positivo. Se aconseja suspenderlos unas 6 semanas antes; el cortisol libre urinario no se altera.",
+        "cita": "false-positive rates for the overnight DST are seen in 50% of women taking the oral contraceptive pill",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
       },
       "puntoClave": "Anticonceptivo oral = CBG alta = DST falso positivo; usar CLU o suspender el estrógeno 6 semanas."
     },
@@ -322,7 +330,9 @@
       "fuente": {
         "ref": "es2008",
         "seccion": "Recomendación 4.2",
-        "respaldo": "En pacientes con epilepsia que reciben anticonvulsivantes inductores (fenitoína, carbamazepina, fenobarbital) se recomienda no usar pruebas con dexametasona y medir cortisol no suprimido en sangre, saliva u orina."
+        "respaldo": "En pacientes con epilepsia que reciben anticonvulsivantes inductores (fenitoína, carbamazepina, fenobarbital) se recomienda no usar pruebas con dexametasona y medir cortisol no suprimido en sangre, saliva u orina.",
+        "cita": "We recommend against the use of dexamethasone testing in patients receiving antiepileptic drugs known to enhance dexamethasone clearance",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
       },
       "puntoClave": "Antiepilépticos inductores: no usar dexametasona; tamizar con CLU o cortisol salival nocturno."
     },
@@ -355,7 +365,9 @@
       "fuente": {
         "ref": "es2008",
         "seccion": "Recomendación 4.1",
-        "respaldo": "En la embarazada se recomienda usar cortisol libre urinario y no pruebas con dexametasona en la evaluación inicial; en el segundo y tercer trimestre solo valores sobre 3 veces el límite superior se consideran indicativos."
+        "respaldo": "En la embarazada se recomienda usar cortisol libre urinario y no pruebas con dexametasona en la evaluación inicial; en el segundo y tercer trimestre solo valores sobre 3 veces el límite superior se consideran indicativos.",
+        "cita": "only UFC values in the second or third trimester greater than 3 times the upper limit of normal",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
       },
       "puntoClave": "Cushing en el embarazo: CLU; significativo solo si >3 veces el límite en el 2.º-3.er trimestre."
     },
@@ -388,7 +400,9 @@
       "fuente": {
         "ref": "pit2021",
         "seccion": "Monitoring for recurrence: clinical considerations and recommendations",
-        "respaldo": "El consenso recomienda vigilancia de por vida; el cortisol salival nocturno es la prueba más sensible para recurrencia, debe hacerse cada año tras la recuperación del eje y suele alterarse antes que la supresión con dexametasona y el cortisol libre urinario."
+        "respaldo": "El consenso recomienda vigilancia de por vida; el cortisol salival nocturno es la prueba más sensible para recurrencia, debe hacerse cada año tras la recuperación del eje y suele alterarse antes que la supresión con dexametasona y el cortisol libre urinario.",
+        "cita": "LNSC is the most sensitive for detecting recurrence and should be done annually after HPA axis recovery postoperatively",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8743006/"
       },
       "puntoClave": "Recurrencia de enfermedad de Cushing: cortisol salival nocturno anual, de por vida."
     },
@@ -421,7 +435,9 @@
       "fuente": {
         "ref": "pit2021",
         "seccion": "Distinguishing between CD and ectopic ACTH-dependent CS: clinical considerations and recommendations",
-        "respaldo": "Si la RM muestra un tumor hipofisario de 10 mm o más y las pruebas dinámicas son compatibles con enfermedad de Cushing, el consenso considera que no se requiere IPSS para el diagnóstico."
+        "respaldo": "Si la RM muestra un tumor hipofisario de 10 mm o más y las pruebas dinámicas son compatibles con enfermedad de Cushing, el consenso considera que no se requiere IPSS para el diagnóstico.",
+        "cita": "If a pituitary tumor ≥10 mm is detected on MRI and dynamic testing results are consistent with CD",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8743006/"
       },
       "puntoClave": "Adenoma ≥10 mm + pruebas dinámicas concordantes: no requiere IPSS."
     },
@@ -454,7 +470,9 @@
       "fuente": {
         "ref": "pit2021",
         "seccion": "Distinguishing between CD and ectopic ACTH-dependent CS: clinical considerations and recommendations",
-        "respaldo": "Hubo consenso en que todos los pacientes con lesiones menores de 6 mm deben realizarse IPSS, mientras que con lesiones de 6-9 mm la mayoría de los expertos lo recomienda para confirmar el diagnóstico."
+        "respaldo": "Hubo consenso en que todos los pacientes con lesiones menores de 6 mm deben realizarse IPSS, mientras que con lesiones de 6-9 mm la mayoría de los expertos lo recomienda para confirmar el diagnóstico.",
+        "cita": "There was consensus that all patients with lesions <6 mm should have IPSS",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8743006/"
       },
       "puntoClave": "SC ACTH-dependiente con RM negativa o lesión <6 mm: IPSS."
     },
@@ -487,7 +505,9 @@
       "fuente": {
         "ref": "pit2021",
         "seccion": "Distinguishing between CD and ectopic ACTH-dependent CS: background",
-        "respaldo": "Un gradiente de ACTH central a periférico menor de 2 antes o menor de 3 después del estímulo sugiere tumor ectópico; la prolactina mejora la exactitud y el paciente debe estar en hipercortisolismo durante el examen."
+        "respaldo": "Un gradiente de ACTH central a periférico menor de 2 antes o menor de 3 después del estímulo sugiere tumor ectópico; la prolactina mejora la exactitud y el paciente debe estar en hipercortisolismo durante el examen.",
+        "cita": "A central-to-peripheral ACTH gradient <2 before or <3 after stimulation suggests an ectopic tumor",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8743006/"
       },
       "puntoClave": "IPSS: gradiente central/periférico <2 basal o <3 post estímulo = sospecha de ectópico."
     },
@@ -520,7 +540,9 @@
       "fuente": {
         "ref": "es2015",
         "seccion": "Postoperative initial remission y Recomendación 5.1",
-        "respaldo": "Un cortisol sérico matinal menor de 5 µg/dL dentro de 7 días de la resección selectiva se asocia a remisión; a los pacientes hipocortisolémicos se les recomienda reemplazo glucocorticoide y educación sobre insuficiencia suprarrenal."
+        "respaldo": "Un cortisol sérico matinal menor de 5 µg/dL dentro de 7 días de la resección selectiva se asocia a remisión; a los pacientes hipocortisolémicos se les recomienda reemplazo glucocorticoide y educación sobre insuficiencia suprarrenal.",
+        "cita": "Remission is generally defined as morning serum cortisol values < 5 μg/dL (<138 nmol/L)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4525003/"
       },
       "puntoClave": "Post cirugía de Cushing: cortisol matinal <5 µg/dL en la primera semana = remisión; dar reemplazo y educar."
     },
@@ -553,9 +575,267 @@
       "fuente": {
         "ref": "pit2021",
         "seccion": "Panel 2 y Initial treatment selection for medical therapy",
-        "respaldo": "Cuando se necesita normalizar rápido el cortisol se recomienda un inhibidor de la esteroidogénesis: osilodrostat y metirapona son los orales más rápidos, y el etomidato puede usarse por vía intravenosa en casos muy graves u hospitalizados sin vía oral."
+        "respaldo": "Cuando se necesita normalizar rápido el cortisol se recomienda un inhibidor de la esteroidogénesis: osilodrostat y metirapona son los orales más rápidos, y el etomidato puede usarse por vía intravenosa en casos muy graves u hospitalizados sin vía oral.",
+        "cita": "Etomidate also works rapidly and could be used if the patient is hospitalized and cannot take oral medications",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8743006/"
       },
       "puntoClave": "Hipercortisolismo grave sin vía oral: etomidato IV."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-sindrome-de-cushing-e01",
+      "tipo": "vf",
+      "afirmacion": "En la insuficiencia renal grave se sugiere la supresión nocturna con 1 mg de dexametasona, en vez del cortisol libre urinario, como prueba inicial.",
+      "verdadero": true,
+      "explicacion": "Verdadero. En la falla renal grave el cortisol libre urinario pierde utilidad, por lo que la guía sugiere la supresión con 1 mg.",
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Recomendación 4.3",
+        "respaldo": "En pacientes con insuficiencia renal grave se sugiere usar la supresión nocturna con 1 mg de dexametasona en lugar del cortisol libre urinario para el estudio inicial.",
+        "cita": "using the 1-mg overnight DST rather than UFC for initial testing for Cushing's syndrome in patients with severe renal failure",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
+      },
+      "puntoClave": "Falla renal grave: supresión con 1 mg, no cortisol libre urinario."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-e02",
+      "tipo": "vf",
+      "afirmacion": "Ante complicaciones del síndrome de Cushing que amenazan la vida (infección, TEP, psicosis aguda), el hipercortisolismo debe tratarse dentro de 24 a 72 horas.",
+      "verdadero": true,
+      "explicacion": "Verdadero. La guía recomienda tratamiento urgente del hipercortisolismo en 24-72 h, además de tratar la complicación (anticoagulación, antibióticos).",
+      "fuente": {
+        "ref": "es2015",
+        "seccion": "Recomendación 8.1",
+        "respaldo": "Se recomienda tratar de urgencia, dentro de 24 a 72 horas, el hipercortisolismo cuando hay complicaciones graves como infección, tromboembolismo pulmonar, complicaciones cardiovasculares o psicosis aguda.",
+        "cita": "We recommend urgent treatment (within 24–72 h) of hypercortisolism if life-threatening complications of CS",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4525003/"
+      },
+      "puntoClave": "Cushing con complicación grave: bajar el cortisol en 24-72 h."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-e03",
+      "tipo": "vf",
+      "afirmacion": "En un incidentaloma suprarrenal con sospecha de Cushing leve, el cortisol libre urinario es la prueba inicial preferida.",
+      "verdadero": false,
+      "explicacion": "Falso. En el incidentaloma con sospecha de Cushing leve se sugiere la supresión con 1 mg de dexametasona o el cortisol nocturno, no el cortisol libre urinario.",
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Recomendación 4.5",
+        "respaldo": "En el incidentaloma suprarrenal con sospecha de Cushing leve se sugiere la supresión con 1 mg o el cortisol nocturno en vez del cortisol libre urinario.",
+        "cita": "the 1-mg DST or late-night cortisol test, rather than UFC, in patients suspected of having mild Cushing's syndrome",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
+      },
+      "puntoClave": "Incidentaloma con sospecha de Cushing leve: supresión con 1 mg o cortisol nocturno."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-e04",
+      "tipo": "vf",
+      "afirmacion": "Tras resecar un adenoma suprarrenal con densidad menor de 10 UH en la TC, se debe buscar recurrencia de por vida.",
+      "verdadero": false,
+      "explicacion": "Falso. La búsqueda de recurrencia es de por vida, salvo en quienes se resecó un adenoma suprarrenal con densidad menor de 10 UH.",
+      "fuente": {
+        "ref": "es2015",
+        "seccion": "Recomendación 7.1",
+        "respaldo": "Se recomienda vigilar la recurrencia de por vida, excepto tras la resección de un adenoma suprarrenal con densidad en TC menor de 10 unidades Hounsfield.",
+        "cita": "who underwent resection of an adrenal adenoma with a computerized tomography (CT) density of < 10 Hounsfield units",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4525003/"
+      },
+      "puntoClave": "Adenoma suprarrenal <10 UH resecado: no requiere vigilancia de recurrencia."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-e05",
+      "tipo": "cifra",
+      "texto": "Según el algoritmo de la Endocrine Society 2008, un cortisol salival nocturno mayor de ___ ng/dL sugiere síndrome de Cushing.",
+      "correcta": "145",
+      "distractores": [
+        "50",
+        "100",
+        "250"
+      ],
+      "explicacion": "En el algoritmo de la guía, el criterio sugerente de Cushing es un cortisol salival nocturno sobre 145 ng/dL (4 nmol/L).",
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Figura 1",
+        "respaldo": "Los criterios diagnósticos de la Figura 1 incluyen cortisol salival nocturno sobre 145 ng/dL (4 nmol/L).",
+        "cita": "late-night salivary cortisol greater than 145 ng/dl (4 nmol/liter)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
+      },
+      "puntoClave": "Cortisol salival nocturno: corte 145 ng/dL."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-e06",
+      "tipo": "cifra",
+      "texto": "La prueba larga de supresión con dosis baja usa dexametasona 2 mg/día durante ___ horas.",
+      "correcta": "48",
+      "distractores": [
+        "24",
+        "72",
+        "12"
+      ],
+      "explicacion": "La supresión con dosis baja prolongada es de 2 mg/día por 48 horas; algunos la prefieren como prueba inicial por su mejor especificidad frente a la de 1 mg.",
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Recomendación 3.4.4",
+        "respaldo": "Algunos endocrinólogos prefieren la prueba de 2 mg/día por 48 horas como prueba inicial por su mayor especificidad que la de 1 mg.",
+        "cita": "Some endocrinologists prefer to use the 48-h, 2 mg/d low-dose DST (LDDST) as an initial test",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
+      },
+      "puntoClave": "Supresión con dosis baja: 2 mg/día por 48 h."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-e07",
+      "tipo": "cifra",
+      "texto": "Según la Endocrine Society 2015, tras la cirugía transesfenoidal se mide el sodio sérico varias veces durante los primeros 5 a ___ días.",
+      "correcta": "14",
+      "distractores": [
+        "7",
+        "10",
+        "30"
+      ],
+      "explicacion": "La guía recomienda controles seriados de sodio en los primeros 5 a 14 días tras la cirugía transesfenoidal.",
+      "fuente": {
+        "ref": "es2015",
+        "seccion": "Recomendación 3.1ci",
+        "respaldo": "Se recomienda medir el sodio sérico varias veces durante los primeros 5 a 14 días después de la cirugía transesfenoidal.",
+        "cita": "We recommend measuring serum sodium several times during the first 5–14 days after transsphenoidal surgery",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4525003/"
+      },
+      "puntoClave": "Postoperatorio transesfenoidal: sodio seriado desde el inicio y durante los primeros 5 a 14 días (diabetes insípida e hiponatremia)."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada escenario con el tratamiento quirúrgico que indica la guía.",
+      "pares": [
+        [
+          "Enfermedad de Cushing",
+          "Adenomectomía transesfenoidal selectiva"
+        ],
+        [
+          "Adenoma suprarrenal unilateral benigno",
+          "Adrenalectomía unilateral"
+        ],
+        [
+          "Tumor ectópico localizado",
+          "Resección con disección ganglionar"
+        ],
+        [
+          "Ectópico oculto o metastásico",
+          "Adrenalectomía bilateral"
+        ]
+      ],
+      "explicacion": "La resección del origen es primera línea: TSS en la enfermedad de Cushing, adrenalectomía unilateral en la enfermedad unilateral benigna y resección del tumor ectópico con ganglios. En el ectópico oculto o metastásico se sugiere adrenalectomía bilateral.",
+      "fuente": {
+        "ref": "es2015",
+        "seccion": "Recomendaciones 3.1a-3.1c y 6.1a",
+        "respaldo": "Se recomienda resecar la lesión primaria (TSS, adrenalectomía unilateral o tumor ectópico con disección ganglionar) y se sugiere adrenalectomía bilateral en la secreción ectópica oculta o metastásica.",
+        "cita": "We recommend localizing and resecting ectopic ACTH-secreting tumors with node dissection as appropriate",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4525003/"
+      },
+      "puntoClave": "Primera línea en todas las etiologías: resecar la lesión primaria."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco con su mecanismo en el síndrome de Cushing.",
+      "pares": [
+        [
+          "Cabergolina",
+          "Agonista dopaminérgico"
+        ],
+        [
+          "Pasireotida",
+          "Ligando del receptor de somatostatina"
+        ],
+        [
+          "Mifepristona",
+          "Bloqueador del receptor glucocorticoide"
+        ],
+        [
+          "Osilodrostat",
+          "Inhibidor de la esteroidogénesis suprarrenal"
+        ]
+      ],
+      "explicacion": "Cabergolina y pasireotida actúan sobre el tumor corticotropo; mifepristona bloquea el receptor glucocorticoide; osilodrostat, como metirapona y ketoconazol, inhibe enzimas suprarrenales.",
+      "fuente": {
+        "ref": "pit2021",
+        "seccion": "Medical therapy",
+        "respaldo": "El consenso describe la cabergolina como agonista dopaminérgico, la pasireotida como ligando del receptor de somatostatina, la mifepristona como bloqueador del receptor glucocorticoide y al osilodrostat entre los inhibidores de la esteroidogénesis.",
+        "cita": "Both the dopamine agonist cabergoline and the somatostatin receptor ligand pasireotide are used in CD patients",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8743006/"
+      },
+      "puntoClave": "Con mifepristona el cortisol no sirve para monitorizar la respuesta."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos del estudio de sospecha de síndrome de Cushing.",
+      "pasos": [
+        "Descartar uso de glucocorticoides exógenos",
+        "Realizar una prueba inicial de alta exactitud",
+        "Si es anormal, hacer otra prueba recomendada",
+        "Con resultados anormales concordantes, estudiar la causa"
+      ],
+      "explicacion": "Tras excluir corticoides exógenos se hace una prueba inicial; si sale alterada, se deriva y se hace una segunda prueba; solo con resultados anormales concordantes se busca la causa.",
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Resumen y Figura 1",
+        "respaldo": "Tras excluir glucocorticoides exógenos, se hace una prueba inicial; si es anormal, otra prueba; con resultados anormales concordantes se estudia la causa.",
+        "cita": "Patients with concordant abnormal results should undergo testing for the cause of Cushing's syndrome",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
+      },
+      "puntoClave": "La causa se estudia solo después de confirmar el hipercortisolismo."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-sindrome-de-cushing-t01",
+      "frente": "¿Qué pruebas no usar para diagnosticar síndrome de Cushing?",
+      "reverso": "Cortisol o ACTH al azar, 17-cetoesteroides urinarios, hipoglicemia insulínica, loperamida y pruebas etiológicas como el test de 8 mg.",
+      "ref": "es2008"
+    },
+    {
+      "id": "endo-sindrome-de-cushing-t02",
+      "frente": "¿A quién se recomienda estudiar por síndrome de Cushing?",
+      "reverso": "Rasgos inusuales para la edad, rasgos múltiples y progresivos, niños con talla que cae y peso que sube, e incidentaloma tipo adenoma.",
+      "ref": "es2008"
+    },
+    {
+      "id": "endo-sindrome-de-cushing-t03",
+      "frente": "¿Qué fármacos aceleran la depuración de dexametasona?",
+      "reverso": "Fenitoína, fenobarbital, carbamazepina, rifampicina y alcohol (CYP3A4): falsos positivos en pruebas de supresión.",
+      "ref": "es2008"
+    },
+    {
+      "id": "endo-sindrome-de-cushing-t04",
+      "frente": "¿Sensibilidad y especificidad del corte 1,8 vs 5 µg/dL tras dexametasona?",
+      "reverso": "1,8 µg/dL: sensibilidad >95%, especificidad ~80%. 5 µg/dL: especificidad >95%, menor sensibilidad.",
+      "ref": "es2008"
+    },
+    {
+      "id": "endo-sindrome-de-cushing-t05",
+      "frente": "¿Sirve el cateterismo de senos petrosos para diagnosticar hipercortisolismo?",
+      "reverso": "No: el gradiente central/periférico de sanos y seudo-Cushing se superpone con el de la enfermedad de Cushing.",
+      "ref": "pit2021"
+    },
+    {
+      "id": "endo-sindrome-de-cushing-t06",
+      "frente": "¿Cómo evaluar la recuperación del eje tras cirugía de Cushing?",
+      "reverso": "Cortisol matinal cada 3 meses; test de ACTH desde ≥7,4 µg/dL; recuperado si basal o estimulado ≥18 µg/dL.",
+      "ref": "es2015"
+    },
+    {
+      "id": "endo-sindrome-de-cushing-t07",
+      "frente": "¿Cuándo preferir mifepristona en el síndrome de Cushing?",
+      "reverso": "Diabetes o intolerancia a la glucosa sin opción quirúrgica o con enfermedad persistente; no se monitoriza con cortisol.",
+      "ref": "es2015"
+    },
+    {
+      "id": "endo-sindrome-de-cushing-t08",
+      "frente": "¿Qué prevención perioperatoria se sugiere en el síndrome de Cushing?",
+      "reverso": "Evaluar riesgo trombótico y dar profilaxis de tromboembolismo venoso.",
+      "ref": "es2015"
     }
   ]
 }

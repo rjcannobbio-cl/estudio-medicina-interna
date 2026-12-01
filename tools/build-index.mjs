@@ -70,6 +70,46 @@ for (const esp of readdirSync(dirContenido).sort()) {
       if (textos.some(x => /todas las anteriores|ninguna de las anteriores/.test(x))) err(`${id}: usa "todas/ninguna de las anteriores" (se barajan las alternativas)`);
       if (/\b[A-E]\s+y\s+[A-E]\b/.test((p.alternativas || []).map(a => a.texto).join(' | '))) aviso(`${id}: una alternativa parece referirse a otras por letra`);
       conteo[p.correcta] = (conteo[p.correcta] || 0) + 1;
+      revisarCita(p.fuente, id);
+    }
+
+    // v2: citas textuales, ejercicios y tarjetas (ver FORMATO-CONTENIDO-V2.md)
+    function revisarCita(fu, id) {
+      if (!fu) return;
+      if (!fu.cita) return aviso(`${id}: sin cita textual`);
+      const palabras = fu.cita.trim().split(/\s+/).length;
+      if (palabras < 5 || palabras > 25) aviso(`${id}: cita de ${palabras} palabras (se esperan 8-20)`);
+      if (/\.\.\.|…/.test(fu.cita)) err(`${id}: la cita tiene puntos suspensivos`);
+      if (!/^https?:\/\//.test(fu.enlace || '')) err(`${id}: cita sin enlace`);
+      if (/:~:text=/.test(fu.enlace || '')) err(`${id}: el enlace no debe traer #:~:text= (lo arma la app)`);
+    }
+    for (const e of t.ejercicios || []) {
+      const id = e.id || '(ejercicio sin id)';
+      if (!e.id) err('ejercicio sin id');
+      if (idsPreguntas.has(e.id)) err(`id repetido ${e.id}`);
+      idsPreguntas.add(e.id);
+      if (!e.explicacion) err(`${id}: sin explicación`);
+      if (!e.fuente || !refs.has(e.fuente.ref)) err(`${id}: fuente.ref inválida`);
+      if (!e.puntoClave) aviso(`${id}: sin puntoClave`);
+      revisarCita(e.fuente, id);
+      if (e.tipo === 'vf') {
+        if (!e.afirmacion || typeof e.verdadero !== 'boolean') err(`${id}: vf necesita afirmacion y verdadero (true/false)`);
+      } else if (e.tipo === 'cifra') {
+        if (!e.texto || e.texto.split('___').length !== 2) err(`${id}: cifra necesita ___ una sola vez en el texto`);
+        const ops = [e.correcta, ...(e.distractores || [])];
+        if (!e.correcta || (e.distractores || []).length !== 3) err(`${id}: cifra necesita correcta y 3 distractores`);
+        if (new Set(ops.map(String)).size !== ops.length) err(`${id}: opciones de cifra repetidas`);
+      } else if (e.tipo === 'emparejar') {
+        const pares = e.pares || [];
+        if (pares.length !== 4 || pares.some(p => !Array.isArray(p) || p.length !== 2 || !p[0] || !p[1])) err(`${id}: emparejar necesita 4 pares [izq, der]`);
+        if (new Set(pares.map(p => p[0])).size !== pares.length || new Set(pares.map(p => p[1])).size !== pares.length) err(`${id}: elementos repetidos en emparejar`);
+      } else if (e.tipo === 'ordenar') {
+        if (!Array.isArray(e.pasos) || e.pasos.length < 3 || e.pasos.length > 6) err(`${id}: ordenar necesita 3 a 6 pasos`);
+      } else err(`${id}: tipo desconocido "${e.tipo}"`);
+    }
+    for (const c of t.tarjetas || []) {
+      if (!c.id || !c.frente || !c.reverso) err(`tarjeta incompleta ${JSON.stringify(c).slice(0, 60)}`);
+      if (c.ref && !refs.has(c.ref)) err(`tarjeta ${c.id}: ref inválida`);
     }
     if ((t.preguntas || []).length < 8) aviso(`solo ${(t.preguntas || []).length} preguntas`);
 
@@ -79,7 +119,9 @@ for (const esp of readdirSync(dirContenido).sort()) {
       orden: t.orden ?? 99,
       archivo: ruta,
       nPreguntas: (t.preguntas || []).length,
-      ids: (t.preguntas || []).map(p => p.id)
+      nEjercicios: (t.ejercicios || []).length,
+      nTarjetas: (t.tarjetas || []).length,
+      ids: (t.preguntas || []).map(p => p.id).concat((t.ejercicios || []).map(e => e.id))
     });
   }
   if (temas.length) {

@@ -144,7 +144,9 @@
       "fuente": {
         "ref": "es2025",
         "seccion": "Recomendación 1",
-        "respaldo": "La guía sugiere tamizar hiperaldosteronismo primario en todas las personas con hipertensión, con una recomendación condicional de baja certeza, adaptando su implementación a los recursos locales."
+        "respaldo": "La guía sugiere tamizar hiperaldosteronismo primario en todas las personas con hipertensión, con una recomendación condicional de baja certeza, adaptando su implementación a los recursos locales.",
+        "cita": "In all individuals with hypertension, we suggest screening for primary aldosteronism (PA)",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "Guía 2025: tamizar HAP en todos los hipertensos."
     },
@@ -177,7 +179,9 @@
       "fuente": {
         "ref": "es2025",
         "seccion": "Recomendación 3",
-        "respaldo": "Un tamizaje positivo suele requerir renina suprimida (actividad ≤1 ng/mL/h o concentración ≤8,2 mU/L) con aldosterona ≥10 ng/dL por inmunoensayo y una razón aldosterona/renina sobre 20 ng/dL por ng/mL/h. Sin retiro de fármacos, solo se sospecha falso positivo si el paciente usa betabloqueadores o agonistas α2 centrales (Tabla 6)."
+        "respaldo": "Un tamizaje positivo suele requerir renina suprimida (actividad ≤1 ng/mL/h o concentración ≤8,2 mU/L) con aldosterona ≥10 ng/dL por inmunoensayo y una razón aldosterona/renina sobre 20 ng/dL por ng/mL/h. Sin retiro de fármacos, solo se sospecha falso positivo si el paciente usa betabloqueadores o agonistas α2 centrales (Tabla 6).",
+        "cita": "is ≤1 ng/mL/h or direct renin concentration (DRC) is ≤8.2 mU/L AND serum/plasma aldosterone concentration is ≥10 ng/dL",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "Tamizaje positivo: renina ≤1 ng/mL/h + aldosterona ≥10 ng/dL + RAR >20."
     },
@@ -210,7 +214,9 @@
       "fuente": {
         "ref": "es2025",
         "seccion": "Recomendación 3, comentarios técnicos",
-        "respaldo": "Los betabloqueadores y los agonistas α2 centrales disminuyen la renina y pueden causar falsos positivos, mientras que antagonistas mineralocorticoides, inhibidores ENaC, diuréticos, IECA y ARA II pueden causar falsos negativos."
+        "respaldo": "Los betabloqueadores y los agonistas α2 centrales disminuyen la renina y pueden causar falsos positivos, mientras que antagonistas mineralocorticoides, inhibidores ENaC, diuréticos, IECA y ARA II pueden causar falsos negativos.",
+        "cita": "β-adrenergic blockers and centrally acting α2-agonists [eg, clonidine, α-methyldopa]) that can lower renin and thereby cause false-positive results",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "Betabloqueadores y agonistas α2 = falsos positivos; ARM, diuréticos, IECA/ARA II = falsos negativos."
     },
@@ -243,7 +249,9 @@
       "fuente": {
         "ref": "es2025",
         "seccion": "Recomendación 3, comentarios técnicos",
-        "respaldo": "Antes de repetir, cuando sea seguro, se sugiere retirar por unas 4 semanas antagonistas mineralocorticoides, inhibidores ENaC y otros diuréticos, y por unas 2 semanas IECA y ARA II, además de corregir la hipokalemia."
+        "respaldo": "Antes de repetir, cuando sea seguro, se sugiere retirar por unas 4 semanas antagonistas mineralocorticoides, inhibidores ENaC y otros diuréticos, y por unas 2 semanas IECA y ARA II, además de corregir la hipokalemia.",
+        "cita": "(for 4 weeks for mineralocorticoid receptor antagonists [MRAs], epithelial sodium-channel [ENaC] inhibitors [eg, amiloride, triamterene], and other diuretics;",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "Tamizaje negativo con alta sospecha: retirar ARM/diuréticos 4 semanas e IECA/ARA II 2 semanas y repetir."
     },
@@ -276,7 +284,9 @@
       "fuente": {
         "ref": "es2025",
         "seccion": "Recomendaciones 4 y 6",
-        "respaldo": "La prueba de supresión no se recomienda en HTA resistente o hipokalemia con producción de aldosterona claramente independiente de renina (actividad <0,2 ng/mL/h con aldosterona >20 ng/dL por inmunoensayo); en quien considera cirugía se sugieren TC y AVS."
+        "respaldo": "La prueba de supresión no se recomienda en HTA resistente o hipokalemia con producción de aldosterona claramente independiente de renina (actividad <0,2 ng/mL/h con aldosterona >20 ng/dL por inmunoensayo); en quien considera cirugía se sugieren TC y AVS.",
+        "cita": "aldosterone suppression testing is not recommended due to the risk of false-negative results",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "Renina <0,2 + aldosterona >20 ng/dL + hipokalemia: omitir confirmación e ir a TC/AVS si desea cirugía."
     },
@@ -309,7 +319,9 @@
       "fuente": {
         "ref": "es2025",
         "seccion": "Tabla 8",
-        "respaldo": "En la prueba de supresión con 2 litros de suero fisiológico en 4 horas en posición sentada, una aldosterona plasmática bajo 7,8 ng/dL por inmunoensayo, o bajo 5,8 ng/dL por LC-MS/MS, hace improbable el hiperaldosteronismo primario."
+        "respaldo": "En la prueba de supresión con 2 litros de suero fisiológico en 4 horas en posición sentada, una aldosterona plasmática bajo 7,8 ng/dL por inmunoensayo, o bajo 5,8 ng/dL por LC-MS/MS, hace improbable el hiperaldosteronismo primario.",
+        "cita": "Plasma aldosterone <217 pmol/L (7.8 ng/dL) via immunoassay assay makes PA unlikely",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "Infusión salina sentado: aldosterona <7,8 ng/dL (inmunoensayo) = HAP improbable."
     },
@@ -342,7 +354,9 @@
       "fuente": {
         "ref": "es2025",
         "seccion": "Recomendación 6",
-        "respaldo": "En quien considera cirugía se sugieren TC y cateterismo de venas suprarrenales para definir lateralización; la TC/RM clasificó mal 37,8% de los casos frente al AVS y los macroadenomas no funcionantes son frecuentes después de los 35 años."
+        "respaldo": "En quien considera cirugía se sugieren TC y cateterismo de venas suprarrenales para definir lateralización; la TC/RM clasificó mal 37,8% de los casos frente al AVS y los macroadenomas no funcionantes son frecuentes después de los 35 años.",
+        "cita": "we suggest adrenal lateralization with computed tomography (CT) scanning and adrenal venous sampling (AVS) prior to deciding the treatment approach",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "HAP con nódulo en TC y >35 años: AVS antes de operar."
     },
@@ -375,7 +389,9 @@
       "fuente": {
         "ref": "es2025",
         "seccion": "Recomendación 6",
-        "respaldo": "El AVS puede no ser necesario cuando la probabilidad de adenoma unilateral es muy alta, por ejemplo en menores de 35 años con HAP marcado, hipokalemia y adenoma unilateral mayor de 1 cm en la TC."
+        "respaldo": "El AVS puede no ser necesario cuando la probabilidad de adenoma unilateral es muy alta, por ejemplo en menores de 35 años con HAP marcado, hipokalemia y adenoma unilateral mayor de 1 cm en la TC.",
+        "cita": "AVS could be considered unnecessary (eg, individual age <35 years with marked PA with hypokalemia",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "<35 años + HAP marcado + hipokalemia + adenoma unilateral >1 cm: adrenalectomía sin AVS."
     },
@@ -408,7 +424,9 @@
       "fuente": {
         "ref": "es2025",
         "seccion": "Recomendación 6, AVS",
-        "respaldo": "Se usa un corte de razón aldosterona corregida por cortisol del lado alto al bajo mayor de 4:1 para lateralizar; bajo 3:1 sugiere enfermedad bilateral. Con cosintropina, la canulación se confirma con un índice de selectividad mayor de 5:1."
+        "respaldo": "Se usa un corte de razón aldosterona corregida por cortisol del lado alto al bajo mayor de 4:1 para lateralizar; bajo 3:1 sugiere enfermedad bilateral. Con cosintropina, la canulación se confirma con un índice de selectividad mayor de 5:1.",
+        "cita": "clinicians use a cutoff of the cortisol-corrected aldosterone ratio from high-side to low-side of more than 4:1",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "AVS: índice de lateralización >4:1 unilateral, <3:1 bilateral."
     },
@@ -441,7 +459,9 @@
       "fuente": {
         "ref": "es2025",
         "seccion": "Recomendaciones 2, 5, 9 y 10",
-        "respaldo": "En HAP bilateral se usa antagonista mineralocorticoide de por vida, prefiriendo espironolactona por costo y disponibilidad; la dosis inicial sugerida es 12,5-25 mg al día, con aumentos graduales según PA, potasio y renina."
+        "respaldo": "En HAP bilateral se usa antagonista mineralocorticoide de por vida, prefiriendo espironolactona por costo y disponibilidad; la dosis inicial sugerida es 12,5-25 mg al día, con aumentos graduales según PA, potasio y renina.",
+        "cita": "Clinicians may start at a relatively low dose MRA (spironolactone 12.5-25 mg/d or eplerenone 25 mg daily or twice daily)",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "HAP bilateral: espironolactona, inicio 12,5-25 mg/día."
     },
@@ -474,7 +494,9 @@
       "fuente": {
         "ref": "es2025",
         "seccion": "Recomendaciones 7 y 9",
-        "respaldo": "En pacientes con tratamiento médico, PA no controlada y renina suprimida se sugiere aumentar la terapia para elevar la renina, comparándola con el valor previo; los aumentos se hacen cada 2-3 meses, vigilando potasio, función renal, renina y PA."
+        "respaldo": "En pacientes con tratamiento médico, PA no controlada y renina suprimida se sugiere aumentar la terapia para elevar la renina, comparándola con el valor previo; los aumentos se hacen cada 2-3 meses, vigilando potasio, función renal, renina y PA.",
+        "cita": "whose hypertension is not controlled and renin is suppressed, we suggest increasing PA-specific medical therapy to raise renin",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "PA no controlada + renina suprimida en ARM: subir la dosis hasta desuprimir la renina."
     },
@@ -507,9 +529,268 @@
       "fuente": {
         "ref": "es2025",
         "seccion": "Recomendación 8",
-        "respaldo": "En pacientes con HAP y adenoma suprarrenal se sugiere un test de supresión con 1 mg de dexametasona; un cortisol sobre 1,8 µg/dL sugiere secreción autónoma de cortisol, que obliga a más estudio y a prever insuficiencia glucocorticoide tras la cirugía."
+        "respaldo": "En pacientes con HAP y adenoma suprarrenal se sugiere un test de supresión con 1 mg de dexametasona; un cortisol sobre 1,8 µg/dL sugiere secreción autónoma de cortisol, que obliga a más estudio y a prever insuficiencia glucocorticoide tras la cirugía.",
+        "cita": "In individuals with primary aldosteronism (PA) and adrenal adenoma, we suggest a dexamethasone suppression test",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "HAP con adenoma: DST 1 mg para descartar cosecreción de cortisol antes de operar."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-hiperaldosteronismo-e01",
+      "tipo": "vf",
+      "afirmacion": "La hipokalemia debe corregirse antes de la infusión salina o de la sobrecarga oral de sodio, porque puede producir falsos negativos.",
+      "verdadero": true,
+      "explicacion": "Verdadero. La Tabla 8 indica normalizar el potasio antes de la sobrecarga oral de sodio y de la infusión salina, porque la hipokalemia puede dar falsos negativos.",
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Tabla 8",
+        "respaldo": "En las filas de infusión salina y de sobrecarga oral de sodio, la Tabla 8 indica normalizar el potasio sérico antes del protocolo porque la hipokalemia puede dar falsos negativos.",
+        "cita": "Because hypokalemia may cause false-negative interpretations, serum potassium should be normalized before the study protocol",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
+      },
+      "puntoClave": "Potasio normal antes de la infusión salina o la sobrecarga oral de sodio."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-e02",
+      "tipo": "vf",
+      "afirmacion": "La ginecomastia por espironolactona depende de la dosis y puede resolverse al bajar a 50 mg/día o menos.",
+      "verdadero": true,
+      "explicacion": "Verdadero. Es dosis dependiente y puede resolverse al reducir a ≤50 mg/día; otra opción es cambiar a eplerenona o usar amilorida.",
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Figura 3, punto 6",
+        "respaldo": "La ginecomastia por espironolactona es dosis dependiente; en algunos casos, sobre todo en hombres jóvenes, bajar a 50 mg/día o menos la resuelve.",
+        "cita": "In some cases (especially in younger males) a dose reduction to ≤50 mg per day resolves gynecomastia",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
+      },
+      "puntoClave": "Ginecomastia: bajar espironolactona a ≤50 mg/día o cambiar a eplerenona."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-e03",
+      "tipo": "vf",
+      "afirmacion": "En el hiperaldosteronismo primario con tratamiento médico se sugiere preferir amilorida por sobre los antagonistas mineralocorticoides.",
+      "verdadero": false,
+      "explicacion": "Falso. Se sugiere usar antagonistas mineralocorticoides en vez de inhibidores ENaC (amilorida, triamtereno); la amilorida queda como alternativa si no se tolera la espironolactona.",
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendación 10",
+        "respaldo": "En el HAP con tratamiento médico se sugiere usar antagonistas mineralocorticoides en lugar de inhibidores del canal ENaC como amilorida o triamtereno.",
+        "cita": "we suggest using mineralocorticoid receptor antagonists (MRAs) rather than epithelial sodium-channel (ENaC) inhibitors (amiloride, triamterene)",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
+      },
+      "puntoClave": "Tratamiento médico del HAP: antagonista mineralocorticoide; amilorida solo como alternativa."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-e04",
+      "tipo": "vf",
+      "afirmacion": "Si la presión está controlada con monoterapia con antagonista mineralocorticoide, debe subirse la dosis hasta desuprimir la renina.",
+      "verdadero": false,
+      "explicacion": "Falso. Con la presión controlada en monoterapia no hay evidencia suficiente para subir la dosis solo porque la renina sigue baja.",
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Figura 3, punto 3",
+        "respaldo": "Si la presión está controlada con monoterapia con antagonista mineralocorticoide, la evidencia no basta para aumentar la dosis solo por renina baja.",
+        "cita": "there is insufficient evidence to suggest further MRA dose increases in response to low renin levels alone",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
+      },
+      "puntoClave": "La renina guía la titulación solo cuando la presión no está controlada."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-e05",
+      "tipo": "cifra",
+      "texto": "En la prueba de captopril se administran ___ mg de captopril y se toma la muestra 2 horas después, con el paciente sentado.",
+      "correcta": "50",
+      "distractores": [
+        "25",
+        "12,5",
+        "100"
+      ],
+      "explicacion": "Tras 1 hora sentado se toma la muestra basal, se dan 50 mg de captopril y se repite a las 2 horas; aldosterona bajo 10 ng/dL (inmunoensayo) con renina suprimida hace improbable el HAP.",
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Tabla 8",
+        "respaldo": "En la prueba de captopril se dan 50 mg y el paciente permanece sentado 2 horas antes de la segunda muestra.",
+        "cita": "Individuals are then given 50 mg of captopril and remain seated for 2 hours following administration",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
+      },
+      "puntoClave": "Prueba de captopril: 50 mg y muestra a las 2 h."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-e06",
+      "tipo": "cifra",
+      "texto": "En un paciente con betabloqueador, se sospecha falso positivo del tamizaje si la aldosterona por inmunoensayo está entre 10 y ___ ng/dL.",
+      "correcta": "15",
+      "distractores": [
+        "20",
+        "12",
+        "25"
+      ],
+      "explicacion": "Con aldosterona de 10 a 15 ng/dL por inmunoensayo (7,5 a 10 por LC-MS/MS) el positivo puede deberse al betabloqueador; sobre esos valores el HAP es probable pese al fármaco.",
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendación 3, comentarios técnicos",
+        "respaldo": "Se debe considerar falso positivo por betabloqueador si la aldosterona está entre 10 y 15 ng/dL por inmunoensayo; sobre ese rango el HAP es probable.",
+        "cita": "Consider potential false positives induced by β-adrenergic blockers when aldosterone is 10 to 15 ng/dL",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
+      },
+      "puntoClave": "Betabloqueador con aldosterona sobre 15 ng/dL: el HAP sigue siendo probable."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-e07",
+      "tipo": "cifra",
+      "texto": "La mayoría de los pacientes logra desuprimir la renina con espironolactona entre 50 y ___ mg/día.",
+      "correcta": "100",
+      "distractores": [
+        "200",
+        "150",
+        "75"
+      ],
+      "explicacion": "Las dosis necesarias para desuprimir la renina suelen ser mayores que las usadas en HTA resistente; la mayoría lo logra con 50 a 100 mg/día.",
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Figura 3, punto 3",
+        "respaldo": "La mayoría de los pacientes desuprime la renina con espironolactona (o equivalentes) entre 50 y 100 mg/día.",
+        "cita": "most individuals will achieve renin de-suppression with spironolactone doses (or spironolactone dose equivalents) between 50 and 100 mg/day",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
+      },
+      "puntoClave": "Dosis eficaz habitual de espironolactona en HAP: 50-100 mg/día."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada índice del cateterismo de venas suprarrenales con su punto de corte.",
+      "pares": [
+        [
+          "Selectividad con cosintropina",
+          "Mayor de 5:1"
+        ],
+        [
+          "Selectividad sin cosintropina",
+          "Mayor de 1,4 a 3,0"
+        ],
+        [
+          "Índice de lateralización",
+          "Mayor de 4:1"
+        ],
+        [
+          "Índice de supresión contralateral",
+          "Menor de 1"
+        ]
+      ],
+      "explicacion": "La selectividad confirma la canulación (>5:1 con cosintropina, >1,4-3,0 sin ella); la lateralización exige >4:1 y una supresión contralateral <1 apoya enfermedad unilateral.",
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Tabla 9 y Recomendación 6",
+        "respaldo": "Con cosintropina, una razón de cortisol vena suprarrenal/vena cava sobre 5:1 confirma la canulación; sin cosintropina se usa 1,4 a 3,0.",
+        "cita": "an adrenal vein to IVC cortisol ratio (referred to as the selectivity index) of more than 5:1",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
+      },
+      "puntoClave": "Sin canulación selectiva confirmada, el resultado del AVS no se interpreta."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco con su efecto sobre renina y aldosterona.",
+      "pares": [
+        [
+          "Clonidina",
+          "Baja renina y aldosterona"
+        ],
+        [
+          "IECA",
+          "Sube renina, baja aldosterona"
+        ],
+        [
+          "Espironolactona",
+          "Sube renina y aldosterona"
+        ],
+        [
+          "AINE",
+          "Solo baja la renina"
+        ]
+      ],
+      "explicacion": "Según la Tabla 7: agonistas α2 centrales bajan renina y aldosterona; IECA y ARA II suben renina y bajan aldosterona; antagonistas mineralocorticoides suben ambas; los AINE bajan la renina.",
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Tabla 7",
+        "respaldo": "La Tabla 7 lista entre los fármacos que suben la renina a antagonistas mineralocorticoides, diuréticos, ARA II, IECA e iSGLT2.",
+        "cita": "MRAs, diuretics including ENaC inhibitors (amiloride, triamterene), ARBs, ACE inhibitors, SGLT2 inhibitors",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
+      },
+      "puntoClave": "Lo que sube la renina da falsos negativos; lo que la baja, falsos positivos."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos para iniciar y titular un antagonista mineralocorticoide en HAP.",
+      "pasos": [
+        "Iniciar espironolactona 12,5-25 mg/día",
+        "Medir electrolitos, función renal y renina a los 2-3 meses",
+        "Subir la dosis hasta desuprimir la renina",
+        "Agregar otros antihipertensivos si la PA sigue alta",
+        "Control anual de potasio y función renal"
+      ],
+      "explicacion": "Se parte con dosis baja, se controla a los 2-3 meses, se titula hasta desuprimir la renina; solo entonces se agregan otros fármacos, y luego se controla potasio y función renal cada año.",
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Figura 3",
+        "respaldo": "Una vez desuprimida la renina, si la presión sigue alta, se agregan o ajustan antihipertensivos distintos del antagonista mineralocorticoide.",
+        "cita": "Once renin is de-suppressed, and if further BP reduction is required, other non-MRA antihypertensives should be added or uptitrated",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
+      },
+      "puntoClave": "Primero desuprimir la renina, después sumar otros antihipertensivos."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-hiperaldosteronismo-t01",
+      "frente": "¿Cómo se toma la muestra para el tamizaje de HAP?",
+      "reverso": "En la mañana, sentado, idealmente sin estasis venosa para no elevar falsamente el potasio.",
+      "ref": "es2025"
+    },
+    {
+      "id": "endo-hiperaldosteronismo-t02",
+      "frente": "¿Corte de RAR con aldosterona en pmol/L y renina en mU/L?",
+      "reverso": "Mayor de 70 (aldosterona por inmunoensayo). Con aldosterona en ng/dL y actividad de renina en ng/mL/h, mayor de 20.",
+      "ref": "es2025"
+    },
+    {
+      "id": "endo-hiperaldosteronismo-t03",
+      "frente": "¿Qué antihipertensivos usar mientras se retiran los interferentes?",
+      "reverso": "Hidralazina, bloqueadores α1, bloqueadores de calcio no dihidropiridínicos y moxonidina.",
+      "ref": "es2025"
+    },
+    {
+      "id": "endo-hiperaldosteronismo-t04",
+      "frente": "¿Qué efecto tienen los iSGLT2 en el tamizaje de HAP?",
+      "reverso": "Elevan la renina (riesgo de falso negativo); en el retiro completo se suspenden 2 semanas antes.",
+      "ref": "es2025"
+    },
+    {
+      "id": "endo-hiperaldosteronismo-t05",
+      "frente": "¿Cuándo no realizar la prueba de infusión salina?",
+      "reverso": "PA basal no controlada o alto riesgo de edema pulmonar (insuficiencia cardiaca, ERC avanzada).",
+      "ref": "es2025"
+    },
+    {
+      "id": "endo-hiperaldosteronismo-t06",
+      "frente": "¿Qué indica un índice de supresión contralateral menor de 1?",
+      "reverso": "Producción de aldosterona suprimida en la suprarrenal contralateral; apoya enfermedad lateralizada.",
+      "ref": "es2025"
+    },
+    {
+      "id": "endo-hiperaldosteronismo-t07",
+      "frente": "¿Dosis máxima de espironolactona en HAP?",
+      "reverso": "Hasta 200 mg/día; eplerenona hasta 200 mg dos veces al día.",
+      "ref": "es2025"
+    },
+    {
+      "id": "endo-hiperaldosteronismo-t08",
+      "frente": "¿Cuándo reducir suplementos de potasio al iniciar un ARM?",
+      "reverso": "Entre el día 2 y el 4: el potasio suele normalizarse en 3 a 5 días.",
+      "ref": "es2025"
     }
   ]
 }

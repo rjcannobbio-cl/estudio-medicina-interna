@@ -155,7 +155,9 @@
       "fuente": {
         "ref": "es2014",
         "seccion": "Recomendación 1.1",
-        "respaldo": "La guía recomienda iniciar el estudio con metanefrinas libres en plasma o metanefrinas fraccionadas en orina, midiendo creatinina urinaria para verificar la recolección de 24 h (recomendación fuerte, alta calidad)."
+        "respaldo": "La guía recomienda iniciar el estudio con metanefrinas libres en plasma o metanefrinas fraccionadas en orina, midiendo creatinina urinaria para verificar la recolección de 24 h (recomendación fuerte, alta calidad).",
+        "cita": "We recommend that initial biochemical testing for PPGLs should include measurements of plasma free metanephrines or urinary fractionated metanephrines",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "El estudio de feocromocitoma parte con metanefrinas libres plasmáticas o fraccionadas en orina de 24 h."
     },
@@ -188,7 +190,9 @@
       "fuente": {
         "ref": "es2014",
         "seccion": "Recomendación 1.3",
-        "respaldo": "Se sugiere extraer la muestra plasmática con el paciente en decúbito supino, tras al menos 30 minutos acostado, y usar intervalos de referencia establecidos en esa misma posición."
+        "respaldo": "Se sugiere extraer la muestra plasmática con el paciente en decúbito supino, tras al menos 30 minutos acostado, y usar intervalos de referencia establecidos en esa misma posición.",
+        "cita": "suggest drawing blood with the patient in the supine position and use of reference intervals established in the same position",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "Metanefrinas plasmáticas en decúbito tras 30 minutos; positivo sentado se repite acostado."
     },
@@ -221,7 +225,9 @@
       "fuente": {
         "ref": "es2014",
         "seccion": "Recomendaciones 1.3 y 1.4; Tabla 7",
-        "respaldo": "Todo resultado positivo requiere seguimiento; un positivo con toma sentada se repite en decúbito. Los antidepresivos tricíclicos, paracetamol, labetalol, sotalol y metildopa figuran entre las causas de falsos positivos, y la prueba de clonidina puede ayudar en casos dudosos."
+        "respaldo": "Todo resultado positivo requiere seguimiento; un positivo con toma sentada se repite en decúbito. Los antidepresivos tricíclicos, paracetamol, labetalol, sotalol y metildopa figuran entre las causas de falsos positivos, y la prueba de clonidina puede ayudar en casos dudosos.",
+        "cita": "We recommend that all patients with positive test results should receive appropriate follow-up",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "Elevación leve de metanefrinas: revisar fármacos (tricíclicos), repetir en decúbito o prueba de clonidina antes de pedir imagen."
     },
@@ -254,7 +260,9 @@
       "fuente": {
         "ref": "es2014",
         "seccion": "Recomendaciones 1.4, 2.1 y 2.2",
-        "respaldo": "Una elevación aislada de normetanefrina o metanefrina de tres o más veces el límite superior suele justificar imagen. Tras la confirmación bioquímica, se sugiere TC con contraste como primera modalidad, partiendo por abdomen y pelvis."
+        "respaldo": "Una elevación aislada de normetanefrina o metanefrina de tres o más veces el límite superior suele justificar imagen. Tras la confirmación bioquímica, se sugiere TC con contraste como primera modalidad, partiendo por abdomen y pelvis.",
+        "cita": "a CT scan of the abdomen and pelvis should be the first option",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "Metanefrinas de 3 o más veces el límite superior: pedir TC con contraste de abdomen y pelvis."
     },
@@ -287,7 +295,9 @@
       "fuente": {
         "ref": "es2014",
         "seccion": "Recomendaciones 2.3, 2.4 y 2.5",
-        "respaldo": "Se recomienda RM cuando hay que reducir la radiación (niños, embarazadas, portadores germinales), además de metástasis y paragangliomas de base de cráneo y cuello. MIBG y PET-FDG están contraindicadas en el embarazo."
+        "respaldo": "Se recomienda RM cuando hay que reducir la radiación (niños, embarazadas, portadores germinales), además de metástasis y paragangliomas de base de cráneo y cuello. MIBG y PET-FDG están contraindicadas en el embarazo.",
+        "cita": "patients in whom radiation exposure should be limited (children, pregnant women, patients with known germline mutations",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "FPG en embarazo: localizar con RM; MIBG y PET-FDG están contraindicadas."
     },
@@ -320,7 +330,9 @@
       "fuente": {
         "ref": "es2014",
         "seccion": "Recomendaciones 2.4 y 2.5",
-        "respaldo": "Se sugiere PET/TC con FDG en pacientes con enfermedad metastásica, preferida sobre la cintigrafía con MIBG; esta última tiene baja sensibilidad en tumores asociados a SDHB y se usa cuando se planifica terapia con 131I-MIBG."
+        "respaldo": "Se sugiere PET/TC con FDG en pacientes con enfermedad metastásica, preferida sobre la cintigrafía con MIBG; esta última tiene baja sensibilidad en tumores asociados a SDHB y se usa cuando se planifica terapia con 131I-MIBG.",
+        "cita": "18F-FDG PET/CT is the preferred imaging modality over 123I-MIBG scintigraphy in patients with known metastatic PPGLs",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "FPG metastásico (especialmente SDHB): PET/TC con FDG sobre MIBG."
     },
@@ -353,7 +365,9 @@
       "fuente": {
         "ref": "es2014",
         "seccion": "Recomendaciones 3.1 a 3.3",
-        "respaldo": "La guía recomienda que todo paciente con FPG participe en una decisión compartida sobre estudio genético, priorizando genes según rasgos clínicos y bioquímicos; sugiere estudiar genes SDH en paraganglioma y SDHB en enfermedad metastásica."
+        "respaldo": "La guía recomienda que todo paciente con FPG participe en una decisión compartida sobre estudio genético, priorizando genes según rasgos clínicos y bioquímicos; sugiere estudiar genes SDH en paraganglioma y SDHB en enfermedad metastásica.",
+        "cita": "We recommend that all patients with PPGLs should be engaged in shared decision making for genetic testing",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "Ofrecer estudio genético a todo paciente con FPG; SDHx en paraganglioma y SDHB si hay metástasis."
     },
@@ -386,7 +400,9 @@
       "fuente": {
         "ref": "es2014",
         "seccion": "Recomendaciones 4.1 y 4.2; Tabla 9",
-        "respaldo": "Todo FPG hormonalmente funcionante debe recibir bloqueo preoperatorio, con alfabloqueador como primera opción, durante 7 a 14 días, asociado a dieta alta en sodio y aumento de líquidos para evitar hipotensión grave tras la cirugía."
+        "respaldo": "Todo FPG hormonalmente funcionante debe recibir bloqueo preoperatorio, con alfabloqueador como primera opción, durante 7 a 14 días, asociado a dieta alta en sodio y aumento de líquidos para evitar hipotensión grave tras la cirugía.",
+        "cita": "We recommend preoperative medical treatment for 7 to 14 days to allow adequate time to normalize blood pressure",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "Preparación de feocromocitoma: alfabloqueo 7-14 días + dieta alta en sodio y líquidos."
     },
@@ -419,7 +435,9 @@
       "fuente": {
         "ref": "es2014",
         "seccion": "Recomendación 4.2; Tabla 9",
-        "respaldo": "Los betabloqueadores (propranolol, atenolol) se agregan solo después de al menos 3 a 4 días de alfabloqueo; el labetalol no debe usarse como tratamiento inicial porque puede causar hipertensión paradójica."
+        "respaldo": "Los betabloqueadores (propranolol, atenolol) se agregan solo después de al menos 3 a 4 días de alfabloqueo; el labetalol no debe usarse como tratamiento inicial porque puede causar hipertensión paradójica.",
+        "cita": "Preoperative coadministration of β-adrenergic receptor blockers is indicated to control tachycardia only after administration of α-adrenergic receptor blockers",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "Betabloqueador solo después de 3-4 días de alfabloqueo; nunca labetalol como terapia inicial."
     },
@@ -452,7 +470,9 @@
       "fuente": {
         "ref": "es2014",
         "seccion": "Recomendación 4.2 (Evidencia)",
-        "respaldo": "Sin ensayos aleatorizados, la experiencia institucional respalda una PA sentado menor a 130/80 mmHg, PAS de pie mayor a 90 mmHg y FC de 60-70 lpm sentado y 70-80 lpm de pie, ajustando según edad y comorbilidad."
+        "respaldo": "Sin ensayos aleatorizados, la experiencia institucional respalda una PA sentado menor a 130/80 mmHg, PAS de pie mayor a 90 mmHg y FC de 60-70 lpm sentado y 70-80 lpm de pie, ajustando según edad y comorbilidad.",
+        "cita": "target blood pressure of less than 130/80 mm Hg while seated and greater than 90 mm Hg systolic while standing",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "Meta preoperatoria: PA sentado menor a 130/80, PAS de pie mayor a 90 y FC 60-70 lpm sentado."
     },
@@ -485,7 +505,9 @@
       "fuente": {
         "ref": "es2014",
         "seccion": "Recomendación 4.3",
-        "respaldo": "Tras la cirugía se recomienda controlar PA, FC y glicemia durante 24 a 48 horas, porque los principales riesgos son hipertensión, hipotensión e hipoglicemia de rebote."
+        "respaldo": "Tras la cirugía se recomienda controlar PA, FC y glicemia durante 24 a 48 horas, porque los principales riesgos son hipertensión, hipotensión e hipoglicemia de rebote.",
+        "cita": "The major potential postoperative complications are hypertension, hypotension, and rebound hypoglycemia",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "Postoperatorio de feocromocitoma: vigilar PA, FC y glicemia 24-48 h (hipotensión e hipoglicemia)."
     },
@@ -518,9 +540,268 @@
       "fuente": {
         "ref": "es2014",
         "seccion": "Recomendación 4.4",
-        "respaldo": "Se sugiere medir metanefrinas en el seguimiento para detectar enfermedad persistente, una vez recuperado de la cirugía (2-4 semanas), y realizar control bioquímico anual de por vida para pesquisar recurrencia o metástasis."
+        "respaldo": "Se sugiere medir metanefrinas en el seguimiento para detectar enfermedad persistente, una vez recuperado de la cirugía (2-4 semanas), y realizar control bioquímico anual de por vida para pesquisar recurrencia o metástasis.",
+        "cita": "We suggest lifelong annual biochemical testing to assess for recurrent or metastatic disease",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "Tras operar un feocromocitoma: metanefrinas a las 2-4 semanas y luego anuales de por vida."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-feocromocitoma-e01",
+      "tipo": "vf",
+      "afirmacion": "Para el diagnóstico bioquímico se sugiere medir metanefrinas por cromatografía líquida con espectrometría de masas o detección electroquímica, por sobre otros métodos de laboratorio.",
+      "verdadero": true,
+      "explicacion": "Verdadero: es la Recomendación 1.2; el rendimiento diagnóstico varía según el método y estos son los preferidos.",
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 1.2",
+        "respaldo": "Se sugiere usar cromatografía líquida con detección por espectrometría de masas o electroquímica, en lugar de otros métodos de laboratorio, para establecer el diagnóstico bioquímico de FPG.",
+        "cita": "We suggest using liquid chromatography with mass spectrometric or electrochemical detection methods rather than other laboratory methods",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "Metanefrinas: preferir cromatografía líquida con espectrometría de masas o detección electroquímica."
+    },
+    {
+      "id": "endo-feocromocitoma-e02",
+      "tipo": "vf",
+      "afirmacion": "Las mutaciones germinales de SDHB se asocian a enfermedad metastásica en 40% o más de los portadores con FPG.",
+      "verdadero": true,
+      "explicacion": "Verdadero: la guía lo destaca como una de las razones para estudiar SDHB en todo paciente con enfermedad metastásica.",
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Definition, Prevalence, and Clinical Significance",
+        "respaldo": "Las mutaciones del gen de la subunidad B de la succinato deshidrogenasa (SDHB) pueden llevar a enfermedad metastásica en 40% o más de los pacientes.",
+        "cita": "gene encoding SDH subunit B (SDHB) can lead to metastatic disease in 40% or more of the patients",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "SDHB: riesgo de metástasis de 40% o más."
+    },
+    {
+      "id": "endo-feocromocitoma-e03",
+      "tipo": "vf",
+      "afirmacion": "En los paragangliomas se prefiere la resección laparoscópica, igual que en la mayoría de los feocromocitomas suprarrenales.",
+      "verdadero": false,
+      "explicacion": "Falso: para paragangliomas se sugiere cirugía abierta; la laparoscopía queda para los pequeños, no invasores y en localización quirúrgica favorable.",
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 5.1",
+        "respaldo": "Se recomienda adrenalectomía mínimamente invasiva para la mayoría de los feocromocitomas suprarrenales y se sugiere resección abierta para los paragangliomas, salvo los pequeños, no invasores y de ubicación favorable.",
+        "cita": "We suggest open resection for paragangliomas, but laparoscopic resection can be performed for small, noninvasive paragangliomas",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "Paraganglioma: resección abierta, salvo tumores pequeños y no invasores."
+    },
+    {
+      "id": "endo-feocromocitoma-e04",
+      "tipo": "vf",
+      "afirmacion": "Antes de una TC con contraste por sospecha de feocromocitoma hay que iniciar alfabloqueo para evitar una crisis.",
+      "verdadero": false,
+      "explicacion": "Falso: el contraste no iónico es seguro y la TC contrastada puede hacerse sin bloqueo adrenérgico.",
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 2.2 (Evidencia)",
+        "respaldo": "El uso de contraste no iónico es seguro, por lo que la TC con contraste puede realizarse en pacientes sin bloqueo de receptores adrenérgicos.",
+        "cita": "The use of nonionic contrast is safe, and therefore, contrast CT can be performed in patients without adrenergic receptor blockade",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "TC con contraste no iónico: no requiere alfabloqueo previo."
+    },
+    {
+      "id": "endo-feocromocitoma-e05",
+      "tipo": "cifra",
+      "texto": "En la prueba de supresión con clonidina, el punto de corte de caída de la normetanefrina a las 3 h es ___% respecto del basal: si cae menos y sigue elevada, el resultado es anormal.",
+      "correcta": "40",
+      "distractores": [
+        "50",
+        "25",
+        "60"
+      ],
+      "explicacion": "La Tabla 6 define como anormal una normetanefrina elevada a las 3 h de la clonidina con una caída menor de 40% frente al basal.",
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Tabla 6 (prueba de supresión con clonidina)",
+        "respaldo": "Un resultado anormal, que indica FPG, incluye normetanefrina plasmática elevada 3 horas después de la clonidina y una disminución menor de 40% respecto del valor basal.",
+        "cita": "plasma normetanephrine at 3 h after clonidine administration and a less than 40% decrease in levels compared with baseline",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "Clonidina: anormal si la normetanefrina sigue alta y cae menos de 40% a las 3 h."
+    },
+    {
+      "id": "endo-feocromocitoma-e06",
+      "tipo": "cifra",
+      "texto": "La guía recomienda resección abierta en feocromocitomas invasores o grandes, y como umbral de tamaño da el ejemplo de más de ___ cm.",
+      "correcta": "6",
+      "distractores": [
+        "4",
+        "8",
+        "10"
+      ],
+      "explicacion": "En tumores grandes (por ejemplo, más de 6 cm) o invasores, la cirugía abierta asegura la resección completa y evita la ruptura y la recurrencia local.",
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 5.1",
+        "respaldo": "Se recomienda resección abierta en feocromocitomas grandes (por ejemplo, mayores de 6 cm) o invasores, para asegurar resección completa, prevenir la ruptura tumoral y evitar la recurrencia local.",
+        "cita": "We recommend open resection for large (eg, >6 cm) or invasive pheochromocytomas",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "Feocromocitoma de más de 6 cm o invasor: cirugía abierta."
+    },
+    {
+      "id": "endo-feocromocitoma-e07",
+      "tipo": "cifra",
+      "texto": "Cerca del ___% de los incidentalomas suprarrenales resulta ser un feocromocitoma.",
+      "correcta": "5",
+      "distractores": [
+        "1",
+        "15",
+        "25"
+      ],
+      "explicacion": "Casi 5% de las masas suprarrenales halladas incidentalmente son feocromocitomas; por eso el incidentaloma, con o sin HTA, se estudia con metanefrinas.",
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Definition, Prevalence, and Clinical Significance; Tabla 1",
+        "respaldo": "Casi 5% de los pacientes con masas suprarrenales descubiertas incidentalmente en imágenes tienen un feocromocitoma. El incidentaloma suprarrenal, con o sin hipertensión, es una indicación de estudio.",
+        "cita": "Nearly 5% of patients with incidentally discovered adrenal masses on anatomical imaging prove to have a pheochromocytoma",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "Incidentaloma suprarrenal: cerca de 5% es feocromocitoma."
+    },
+    {
+      "id": "endo-feocromocitoma-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco con su grupo en la tabla de medicamentos que pueden precipitar una crisis.",
+      "pares": [
+        [
+          "Metoclopramida",
+          "Antagonista dopaminérgico D2"
+        ],
+        [
+          "Amitriptilina",
+          "Inhibidor de recaptación de noradrenalina"
+        ],
+        [
+          "Dexametasona",
+          "Corticoide"
+        ],
+        [
+          "Pseudoefedrina",
+          "Simpaticomimético"
+        ]
+      ],
+      "explicacion": "Los cuatro grupos figuran en la Tabla 2 como capaces de desencadenar una crisis en un paciente con feocromocitoma.",
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Tabla 2",
+        "respaldo": "La guía enumera fármacos que pueden causar reacciones adversas y precipitar una crisis: antagonistas D2 (metoclopramida), simpaticomiméticos (pseudoefedrina), inhibidores de recaptación de noradrenalina como los tricíclicos (amitriptilina) y corticoides (dexametasona), entre otros.",
+        "cita": "Medications That Are Implicated in Adverse Reactions in Patients with Pheochromocytoma and That Can Precipitate a Crisis",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "Metoclopramida, tricíclicos, corticoides y simpaticomiméticos pueden gatillar una crisis."
+    },
+    {
+      "id": "endo-feocromocitoma-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco con su papel en la preparación preoperatoria.",
+      "pares": [
+        [
+          "Fenoxibenzamina",
+          "Alfabloqueo de primera elección"
+        ],
+        [
+          "Nifedipino",
+          "Complemento si falta control de PA"
+        ],
+        [
+          "Propranolol",
+          "Tras 3-4 días de alfabloqueo"
+        ],
+        [
+          "Metirosina",
+          "Inhibe la síntesis de catecolaminas"
+        ]
+      ],
+      "explicacion": "El alfabloqueador es la base; el bloqueador de calcio se agrega si la PA no se controla; el betabloqueador va solo tras 3-4 días de alfabloqueo; la metirosina inhibe la síntesis de catecolaminas.",
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 4.1 (Evidencia) y Tabla 9",
+        "respaldo": "Los bloqueadores de calcio son el complemento más usado cuando el alfabloqueo no basta; el betabloqueador se agrega para la taquicardia solo después del alfabloqueo (al menos 3-4 días según la Tabla 9); la metirosina inhibe la síntesis de catecolaminas y puede asociarse por un período corto antes de la cirugía.",
+        "cita": "Calcium channel blockers are the most often used add-on drug class to further improve blood pressure control",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "Preparación: alfabloqueador de base, calcioantagonista de complemento, betabloqueador al final."
+    },
+    {
+      "id": "endo-feocromocitoma-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de un feocromocitoma suprarrenal según la guía.",
+      "pasos": [
+        "Medir metanefrinas plasmáticas o urinarias",
+        "Confirmar elevación bioquímica clara",
+        "TC con contraste de abdomen y pelvis",
+        "Alfabloqueo 7-14 días con dieta alta en sodio",
+        "Adrenalectomía laparoscópica"
+      ],
+      "explicacion": "La imagen se pide solo con evidencia bioquímica clara; la cirugía se hace después de 7 a 14 días de preparación médica.",
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendaciones 1.1, 2.1, 2.2, 4.2 y 5.1",
+        "respaldo": "El estudio parte con metanefrinas; la localización se inicia cuando hay evidencia bioquímica clara, con TC como primera opción; se indica tratamiento médico de 7 a 14 días antes de la adrenalectomía mínimamente invasiva.",
+        "cita": "imaging studies to locate PPGLs should be initiated once there is clear biochemical evidence",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "Bioquímica, luego imagen, luego 7-14 días de preparación y cirugía."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-feocromocitoma-t01",
+      "frente": "¿Cuándo se ayuna antes de medir metanefrinas plasmáticas?",
+      "reverso": "Solo si se mide 3-metoxitiramina: ayuno nocturno.",
+      "ref": "es2014"
+    },
+    {
+      "id": "endo-feocromocitoma-t02",
+      "frente": "¿Imagen preferida para metástasis pulmonares de FPG?",
+      "reverso": "TC, preferida sobre RM para lesiones pulmonares.",
+      "ref": "es2014"
+    },
+    {
+      "id": "endo-feocromocitoma-t03",
+      "frente": "¿Sensibilidad de la 123I-MIBG en FPG asociados a SDHB?",
+      "reverso": "Menor de 50%.",
+      "ref": "es2014"
+    },
+    {
+      "id": "endo-feocromocitoma-t04",
+      "frente": "¿Qué suspender unas 2 semanas antes de una 123I-MIBG?",
+      "reverso": "Simpaticomiméticos, tricíclicos, bloqueadores de calcio y labetalol: reducen la captación.",
+      "ref": "es2014"
+    },
+    {
+      "id": "endo-feocromocitoma-t05",
+      "frente": "¿Qué proporción de pacientes con FPG porta una mutación germinal?",
+      "reverso": "Al menos un tercio.",
+      "ref": "es2014"
+    },
+    {
+      "id": "endo-feocromocitoma-t06",
+      "frente": "¿A quién se sugiere adrenalectomía parcial?",
+      "reverso": "Casos seleccionados: feocromocitoma hereditario pequeño con adrenalectomía contralateral previa, para evitar hipocortisolismo permanente.",
+      "ref": "es2014"
+    },
+    {
+      "id": "endo-feocromocitoma-t07",
+      "frente": "¿Por qué no usar betabloqueador sin alfabloqueo previo?",
+      "reverso": "Por estimulación alfa sin oposición, con riesgo de crisis hipertensiva.",
+      "ref": "es2014"
+    },
+    {
+      "id": "endo-feocromocitoma-t08",
+      "frente": "¿Prevalencia de FPG en hipertensos de consulta ambulatoria?",
+      "reverso": "Entre 0,2 y 0,6%.",
+      "ref": "es2014"
     }
   ]
 }

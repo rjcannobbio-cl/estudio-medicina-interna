@@ -17,6 +17,13 @@
       "guia": "American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum",
       "anio": 2026,
       "url": "https://pubmed.ncbi.nlm.nih.gov/42219800/"
+    },
+    {
+      "id": "eta2018",
+      "sociedad": "ETA",
+      "guia": "2018 European Thyroid Association Guideline for the Management of Graves' Hyperthyroidism",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
     }
   ],
   "resumen": {
@@ -538,6 +545,263 @@
         "respaldo": "Con TSH persistentemente menor de 0,1 mU/L, la guía recomienda tratar el hipertiroidismo subclínico en mayores de 65 años, con factores de riesgo cardíaco, cardiopatía u osteoporosis, en posmenopáusicas sin estrógenos ni bisfosfonatos y en sintomáticos, según la etiología."
       },
       "puntoClave": "TSH persistentemente menor de 0,1 en 65 años o más: tratar el hipertiroidismo subclínico según su causa."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-hipertiroidismo-e01",
+      "tipo": "vf",
+      "afirmacion": "Según la ETA 2018, el embarazo y la lactancia son contraindicaciones absolutas del yodo radiactivo.",
+      "verdadero": true,
+      "explicacion": "La ETA considera el embarazo y la lactancia contraindicaciones absolutas de la terapia con radioyodo.",
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Recomendación 21",
+        "respaldo": "La guía establece que el embarazo y la lactancia son contraindicaciones absolutas de la terapia con yodo radiactivo.",
+        "cita": "Pregnancy and breast feeding constitute absolute contraindications to RAI therapy.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "Radioyodo: contraindicación absoluta en embarazo y lactancia."
+    },
+    {
+      "id": "endo-hipertiroidismo-e02",
+      "tipo": "vf",
+      "afirmacion": "Según la ETA 2018, ante una reacción alérgica grave a un antitiroideo se puede cambiar al otro antitiroideo.",
+      "verdadero": false,
+      "explicacion": "Falso: tras una reacción alérgica grave no se recomienda indicar el antitiroideo alternativo. Solo las reacciones cutáneas menores se manejan con antihistamínicos o cambiando de fármaco.",
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Efectos adversos de los antitiroideos (discusión de recomendaciones 10 y 11)",
+        "respaldo": "La guía indica que las reacciones cutáneas menores se manejan con antihistamínicos sin suspender el antitiroideo o cambiándolo, pero que ante una reacción alérgica grave no se recomienda prescribir el fármaco alternativo.",
+        "cita": "In the case of a serious allergic reaction, prescribing the alternative drug is not recommended.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "Reacción grave a un antitiroideo: no cambiar al otro."
+    },
+    {
+      "id": "endo-hipertiroidismo-e03",
+      "tipo": "vf",
+      "afirmacion": "Según la ETA 2018, durante la lactancia se recomienda metimazol por la hepatotoxicidad asociada al PTU.",
+      "verdadero": true,
+      "explicacion": "Pasan pocas cantidades de antitiroideo a la leche; la ETA prefiere metimazol en la lactancia por el riesgo hepático del PTU, tomado después de amamantar.",
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Recomendación 43",
+        "respaldo": "La guía recomienda metimazol durante la lactancia por la hepatotoxicidad del PTU; considera seguras dosis bajas (metimazol menor de 20 mg/día) tomadas después de amamantar y en dosis divididas.",
+        "cita": "MMI is recommended during lactation, given the concerns about PTU-mediated hepatotoxicity.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "Lactancia: metimazol en dosis baja, después de amamantar."
+    },
+    {
+      "id": "endo-hipertiroidismo-e04",
+      "tipo": "vf",
+      "afirmacion": "Según la ETA 2018, la TSH es el mejor examen para evaluar la respuesta inicial a los antitiroideos.",
+      "verdadero": false,
+      "explicacion": "Falso: la TSH puede seguir suprimida por varios meses; la respuesta inicial se evalúa y la dosis se titula con T4 libre y T3 libre.",
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Tratamiento con antitiroideos",
+        "respaldo": "La guía señala que la TSH suele permanecer suprimida varios meses y no es un índice sensible de respuesta precoz; la dosis se titula según T4 libre y T3 libre.",
+        "cita": "TSH levels often remain suppressed for several months and therefore do not provide a sensitive index of early treatment response.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "Respuesta precoz a antitiroideos: seguir con T4 libre y T3, no con TSH."
+    },
+    {
+      "id": "endo-hipertiroidismo-e05",
+      "tipo": "cifra",
+      "texto": "Según la ETA 2018, tras el yodo radiactivo la concepción debe postergarse al menos ___ meses, en hombres y mujeres.",
+      "correcta": "6",
+      "distractores": [
+        "3",
+        "12",
+        "24"
+      ],
+      "explicacion": "La ETA recomienda postergar la concepción al menos 6 meses después del radioyodo, tanto en mujeres como en hombres.",
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Recomendación 22",
+        "respaldo": "La guía recomienda postergar la concepción hasta al menos 6 meses después del radioyodo, en ambos sexos.",
+        "cita": "Conception should be postponed until at least 6 months after RAI in both males and females.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "Tras radioyodo: evitar la concepción por al menos 6 meses (ambos sexos)."
+    },
+    {
+      "id": "endo-hipertiroidismo-e06",
+      "tipo": "cifra",
+      "texto": "Según la ETA 2018, la dosis diaria de mantención habitual de metimazol en el régimen de titulación es ___ mg.",
+      "correcta": "2,5-10",
+      "distractores": [
+        "15-20",
+        "30-40",
+        "0,5-1"
+      ],
+      "explicacion": "La dosis de inicio se ajusta a la severidad y se baja gradualmente; la mantención habitual es 2,5-10 mg/día de metimazol (PTU 50-100 mg/día). Ojo: la dosis inicial de la ETA (10-30 mg/día) es menor que la de la ATA 2016 para T4 libre 2-3 veces el límite (30-40 mg/día).",
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Tratamiento con antitiroideos (régimen de titulación)",
+        "respaldo": "La guía indica una dosis inicial de metimazol de 10-30 mg una vez al día según la severidad, que se reduce gradualmente, con mantención habitual de 2,5-10 mg/día de metimazol o 50-100 mg/día de PTU.",
+        "cita": "The usual daily maintenance doses of ATD in the titration regimen are 2.5–10 mg of MMI",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "Metimazol de mantención: 2,5-10 mg/día."
+    },
+    {
+      "id": "endo-hipertiroidismo-e07",
+      "tipo": "cifra",
+      "texto": "Según la ETA 2018, en una embarazada con antecedente de enfermedad tiroidea autoinmune y TRAb elevados al inicio, estos se repiten a las ___ semanas.",
+      "correcta": "18-22",
+      "distractores": [
+        "8-10",
+        "28-32",
+        "36-38"
+      ],
+      "explicacion": "Los TRAb se miden al inicio del embarazo y, si están elevados, otra vez a las 18-22 semanas; si siguen más de 3 veces sobre el corte, se vigila la función tiroidea fetal.",
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Recomendaciones 36 y 37",
+        "respaldo": "La guía recomienda medir TRAb al inicio del embarazo en toda paciente con antecedente de enfermedad tiroidea autoinmune y, si están elevados, repetirlos a las 18-22 semanas; con valores mayores de 3 veces el corte, monitorizar disfunción tiroidea fetal.",
+        "cita": "if they are elevated, again at 18–22 weeks of gestation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "TRAb elevados al inicio del embarazo: repetir a las 18-22 semanas."
+    },
+    {
+      "id": "endo-hipertiroidismo-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada efecto adverso de los antitiroideos con su característica según la ETA 2018.",
+      "pares": [
+        [
+          "Agranulocitosis",
+          "Brusca, en los primeros 3 meses"
+        ],
+        [
+          "Rash o urticaria",
+          "Antihistamínico sin suspender"
+        ],
+        [
+          "Hepatotoxicidad por PTU",
+          "Predomina en niños"
+        ],
+        [
+          "Hepatotoxicidad por metimazol",
+          "Más leve, patrón colestásico"
+        ]
+      ],
+      "explicacion": "La agranulocitosis aparece en forma brusca dentro de los 3 meses de iniciado el fármaco; las reacciones cutáneas menores se tratan con antihistamínicos; la hepatotoxicidad por PTU predomina en niños y la del metimazol suele ser más leve y colestásica.",
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Efectos adversos de los antitiroideos",
+        "respaldo": "La guía describe rash, urticaria y artralgias como efectos comunes manejables con antihistamínicos, la agranulocitosis como de inicio brusco dentro de los 3 meses, la hepatotoxicidad por PTU sobre todo en niños y la del metimazol más leve y colestásica.",
+        "cita": "Agranulocytosis tend to occur abruptly within 3 months after the initiation of ATD therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "Agranulocitosis por antitiroideos: brusca, en los primeros 3 meses."
+    },
+    {
+      "id": "endo-hipertiroidismo-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación en la enfermedad de Graves con la conducta que recomienda la ETA 2018.",
+      "pares": [
+        [
+          "TRAb altos a los 12-18 meses",
+          "Seguir metimazol, repetir TRAb al año"
+        ],
+        [
+          "Antitiroideos durante el embarazo",
+          "Dosis mínima, sin bloqueo-reemplazo"
+        ],
+        [
+          "Antes de la tiroidectomía",
+          "Corregir el déficit de vitamina D"
+        ],
+        [
+          "Radioyodo con orbitopatía leve activa",
+          "Profilaxis con corticoides"
+        ]
+      ],
+      "explicacion": "Con TRAb aún altos a los 12-18 meses se puede seguir con metimazol y repetir TRAb a los 12 meses (u optar por tratamiento definitivo); en el embarazo se usa la menor dosis posible de antitiroideo y se desaconseja el esquema de bloqueo-reemplazo; antes de operar se corrige la vitamina D para reducir la hipocalcemia; y si se da radioyodo con orbitopatía leve activa, se agrega profilaxis esteroidal.",
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Recomendaciones 9, 26, 29 y 38",
+        "respaldo": "La guía indica que con TRAb persistentemente altos a los 12-18 meses se puede continuar metimazol y repetir TRAb tras 12 meses o elegir radioyodo o cirugía; en el embarazo, la menor dosis posible de antitiroideo, desaconsejando el bloqueo-reemplazo; antes de la cirugía, corregir el déficit de vitamina D; y con orbitopatía leve activa, profilaxis esteroidal al indicar radioyodo.",
+        "cita": "persistently high TSH-R-Ab at 12–18 months can continue MMI therapy, repeating the TSH-R-Ab measurement after an additional 12 months",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "TRAb aún altos a los 12-18 meses: seguir metimazol y repetir TRAb al año, o tratamiento definitivo."
+    },
+    {
+      "id": "endo-hipertiroidismo-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el curso de tratamiento con metimazol en la enfermedad de Graves según la ETA 2018.",
+      "pasos": [
+        "Iniciar metimazol en dosis según la severidad",
+        "Revisar T4 libre y T3 libre a las 3-4 semanas",
+        "Reducir gradualmente a dosis de mantención",
+        "Medir TRAb antes de suspender, a los 12-18 meses",
+        "Suspender si TSH y TRAb son normales"
+      ],
+      "explicacion": "Se inicia con una dosis acorde a la severidad (ETA: 10-30 mg/día; la ATA 2016 llega a 30-40 mg/día si la T4 libre es 2-3 veces el límite), se controla a las 3-4 semanas titulando por T4 libre y T3 libre, se mantiene con dosis bajas y a los 12-18 meses se suspende si TSH y TRAb están normales.",
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Tratamiento con antitiroideos; Recomendaciones 7 y 8",
+        "respaldo": "La guía describe inicio con metimazol 10-30 mg/día, control de función tiroidea a las 3-4 semanas con titulación según T4 libre y T3 libre, mantención en dosis baja, duración de 12-18 meses y suspensión si TSH y TRAb son normales.",
+        "cita": "Thyroid function tests are reviewed 3–4 weeks after starting treatment, and the dose is titrated",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "Metimazol en Graves: primer control a las 3-4 semanas y curso de 12-18 meses."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-hipertiroidismo-t01",
+      "frente": "¿Imagen recomendada para apoyar el diagnóstico de Graves (ETA 2018)?",
+      "reverso": "Ecografía tiroidea en escala de grises con Doppler color o power.",
+      "ref": "eta2018"
+    },
+    {
+      "id": "endo-hipertiroidismo-t02",
+      "frente": "¿Cuándo pedir cintigrafía tiroidea en Graves (ETA 2018)?",
+      "reverso": "Si coexisten nódulos con el hipertiroidismo y antes del radioyodo.",
+      "ref": "eta2018"
+    },
+    {
+      "id": "endo-hipertiroidismo-t03",
+      "frente": "¿Síntomas por los que debe consultar quien usa antitiroideos?",
+      "reverso": "Ictericia, acolia, coluria, fiebre, faringitis o cistitis (ETA 2018).",
+      "ref": "eta2018"
+    },
+    {
+      "id": "endo-hipertiroidismo-t04",
+      "frente": "¿Adulto mayor con FA o insuficiencia cardíaca por hipertiroidismo?",
+      "reverso": "Tratamiento definitivo, habitualmente radioyodo (ETA 2018).",
+      "ref": "eta2018"
+    },
+    {
+      "id": "endo-hipertiroidismo-t05",
+      "frente": "¿Cirugía de elección si se opera un Graves (ETA 2018)?",
+      "reverso": "Tiroidectomía total, por un cirujano con alto volumen anual.",
+      "ref": "eta2018"
+    },
+    {
+      "id": "endo-hipertiroidismo-t06",
+      "frente": "¿Antitiroideo de elección en niños y adolescentes con Graves?",
+      "reverso": "Metimazol; el PTU debe evitarse (ETA 2018).",
+      "ref": "eta2018"
+    },
+    {
+      "id": "endo-hipertiroidismo-t07",
+      "frente": "¿Cuándo pasar de PTU a metimazol en el embarazo (ETA 2018)?",
+      "reverso": "Considerarlo si se requieren antitiroideos después de las 16 semanas.",
+      "ref": "eta2018"
+    },
+    {
+      "id": "endo-hipertiroidismo-t08",
+      "frente": "¿Hipertiroidismo subclínico por Graves en mayores de 65 años?",
+      "reverso": "Tratar si la TSH es persistentemente menor de 0,1 mUI/L; antitiroideos como primera elección (ETA 2018).",
+      "ref": "eta2018"
     }
   ]
 }
