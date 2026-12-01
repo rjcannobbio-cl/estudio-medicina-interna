@@ -1,0 +1,552 @@
+{
+  "id": "endo-osteoporosis",
+  "especialidad": "Endocrinología",
+  "tema": "Osteoporosis",
+  "orden": 14,
+  "fuentes": [
+    {
+      "id": "es2019",
+      "sociedad": "Endocrine Society",
+      "guia": "Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society Clinical Practice Guideline (Eastell et al., J Clin Endocrinol Metab 2019;104:1595-1622)",
+      "anio": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30907953/"
+    },
+    {
+      "id": "es2020",
+      "sociedad": "Endocrine Society",
+      "guia": "Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society Guideline Update (Shoback et al., J Clin Endocrinol Metab 2020;105:587-594)",
+      "anio": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32068863/"
+    },
+    {
+      "id": "aace2020",
+      "sociedad": "AACE/ACE",
+      "guia": "Clinical Practice Guidelines for the Diagnosis and Treatment of Postmenopausal Osteoporosis - 2020 Update (Camacho et al., Endocr Pract 2020;26 Suppl 1)",
+      "anio": 2020,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32427503/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La osteoporosis es un trastorno esquelético silente con resistencia ósea disminuida, que integra densidad y calidad ósea, y predispone a fracturas. Existe una relación inversa fuerte entre densidad mineral ósea (DMO) y riesgo de fractura, pero factores distintos de la densidad también influyen. La pérdida de masa ósea no da síntomas hasta que ocurre la fractura, que es la manifestación principal; se produce con traumas de baja energía (caída de la propia altura) y las vertebrales pueden ocurrir en actividades cotidianas. La fractura de cadera es la consecuencia más grave: aumenta la mortalidad 12-20% en los 2 años siguientes y más de la mitad de los sobrevivientes no recupera su independencia. A los 60 años la mitad de las mujeres blancas tiene baja masa ósea u osteoporosis. Los antirresortivos actúan sobre el osteoclasto: los bisfosfonatos se unen a la hidroxiapatita en sitios de remodelado activo y el denosumab bloquea RANKL. Deben buscarse causas secundarias (fármacos como glucocorticoides, hipogonadismo, hiperparatiroidismo, hipertiroidismo, malabsorción, entre otras).",
+      "esquema": [
+        "Factores de riesgo (edad, menopausia, glucocorticoides, causas secundarias)",
+        "Resistencia ósea disminuida por baja densidad y mala calidad ósea, sin síntomas",
+        "Fractura por fragilidad (vertebral, cadera, húmero proximal, pelvis, antebrazo distal) con discapacidad y mayor mortalidad"
+      ],
+      "fuente": "aace2020",
+      "seccion": "Q1.1, Q1.3.1, Q1.3.2, Q5.1 y Tabla 12"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Evaluar riesgo de osteoporosis en toda mujer posmenopáusica de 50 años o más, con historia, examen físico y FRAX u otra herramienta (R1, R2).",
+        "DXA axial: columna lumbar y cadera; radio 1/3 si está indicado (R4).",
+        "Clasificación OMS por T-score: normal -1,0 o más; baja masa ósea (osteopenia) entre -1,0 y -2,5; osteoporosis -2,5 o menos; osteoporosis severa o establecida: -2,5 o menos con fractura por fragilidad (Tabla 5).",
+        "Diagnóstico AACE de osteoporosis (Tabla 6): T-score -2,5 o menos en columna, cuello femoral, cadera total o radio 1/3; fractura de columna o cadera de bajo impacto, con cualquier DMO; T-score entre -1,0 y -2,5 con fractura por fragilidad de húmero proximal, pelvis o antebrazo distal; o T-score entre -1,0 y -2,5 con FRAX alto según umbral del país.",
+        "Una vez diagnosticada por T-score de -2,5 o menos, el diagnóstico persiste aunque una DXA posterior mejore sobre -2,5 (R5).",
+        "FRAX estima la probabilidad a 10 años de fractura de cadera y de fractura osteoporótica mayor; subestima el riesgo con fracturas múltiples o recientes, DMO lumbar mucho menor que la femoral, causas secundarias y caídas."
+      ],
+      "fuente": "aace2020",
+      "seccion": "R1 a R6; Tablas 5 y 6; Q1.4"
+    },
+    "estudio": {
+      "puntos": [
+        "Buscar causas secundarias en toda mujer con osteoporosis (R7) y fracturas vertebrales prevalentes (R8), con radiografía o evaluación de fractura vertebral por DXA si hay pérdida de talla, cifosis, dolor dorsal o uso de glucocorticoides.",
+        "Medir 25-OH vitamina D en pacientes en riesgo de insuficiencia, en especial con osteoporosis (R10)."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Hemograma",
+            "Anemia o citopenias que sugieran mieloma u otra enfermedad medular"
+          ],
+          [
+            "Calcio, fósforo, albúmina, proteínas totales",
+            "Hiper o hipocalcemia, hipofosfemia (osteomalacia)"
+          ],
+          [
+            "Fosfatasa alcalina y pruebas hepáticas",
+            "Osteomalacia, enfermedad hepática; FA alta o baja inexplicada obliga a derivar"
+          ],
+          [
+            "Creatinina y electrolitos",
+            "Insuficiencia renal (limita bisfosfonatos)"
+          ],
+          [
+            "25-OH vitamina D",
+            "Déficit; meta 30 ng/mL o más"
+          ],
+          [
+            "Calcio, sodio y creatinina en orina de 24 h",
+            "Hipercalciuria o malabsorción de calcio"
+          ],
+          [
+            "PTH intacta",
+            "Hiperparatiroidismo primario o secundario (el texto de AACE la incluye en el estudio basal)"
+          ],
+          [
+            "Según clínica: TSH, anticuerpos antitransglutaminasa, electroforesis de proteínas y cadenas livianas, cortisol libre urinario",
+            "Hiperparatiroidismo, hipertiroidismo, enfermedad celíaca, mieloma, hipercortisolismo"
+          ]
+        ]
+      },
+      "fuente": "aace2020",
+      "seccion": "R7, R8, R10; Q2.1 y Tabla 13"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Tratar con fármacos a la mujer posmenopáusica de alto riesgo, sobre todo con fractura reciente (Endocrine Society 1.1).",
+        "Alto riesgo (Endocrine Society): fractura previa de columna o cadera, T-score -2,5 o menos en cadera o columna, o FRAX a 10 años de 3% o más para cadera o 20% o más para fractura mayor. Muy alto riesgo: fracturas vertebrales múltiples y T-score -2,5 o menos.",
+        "Muy alto riesgo (AACE R23): fractura en los últimos 12 meses, fractura en tratamiento, fracturas múltiples, fractura con fármacos que dañan el hueso, T-score menor a -3,0, alto riesgo de caídas o FRAX muy alto (fractura mayor sobre 30% o cadera sobre 4,5%).",
+        "Primera línea en alto riesgo: bisfosfonatos (alendronato, risedronato, ácido zoledrónico; ibandronato no reduce fracturas no vertebrales ni de cadera). Denosumab 60 mg subcutáneo cada 6 meses es alternativa inicial.",
+        "Muy alto riesgo: teriparatida o abaloparatida hasta 2 años, o romosozumab 210 mg mensual por 12 meses; al terminar un anabólico siempre seguir con antirresortivo.",
+        "Romosozumab no debe usarse en mujeres con alto riesgo cardiovascular o de ictus, lo que incluye infarto o ictus previo.",
+        "Raloxifeno o bazedoxifeno: reducen fracturas vertebrales; opción con bajo riesgo de TVP cuando bisfosfonatos o denosumab no son apropiados, o con alto riesgo de cáncer de mama. Terapia hormonal (sugerencia débil): menores de 60 años o con menos de 10 años de menopausia, con síntomas vasomotores, bajo riesgo de TVP, sin contraindicaciones y cuando bisfosfonatos o denosumab no son apropiados.",
+        "Calcio y vitamina D como complemento del tratamiento. Meta de 25-OH vitamina D de 30 ng/mL o más (rango preferible 30-50), habitualmente con 1.000-2.000 UI/día de vitamina D3; ingesta total de calcio de 1.200 mg/día en mujeres de 50 años o más (AACE R11, R12, R14).",
+        "Bisfosfonatos: contraindicados en hipocalcemia o hipersensibilidad; usar con precaución o no usar con filtración glomerular bajo 30 mL/min (risedronato, ibandronato) o bajo 35 mL/min (alendronato); ácido zoledrónico no se administra con clearance de creatinina bajo 35 mL/min. Denosumab no requiere ajuste renal, pero aumenta el riesgo de hipocalcemia en insuficiencia renal significativa."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Mujer posmenopáusica: FRAX, DXA, descartar causas secundarias y fracturas vertebrales"
+        },
+        {
+          "si": "Muy alto riesgo (fracturas vertebrales múltiples con T-score -2,5 o menos, fractura reciente, T-score menor a -3,0)",
+          "entonces": "Anabólico (teriparatida o abaloparatida hasta 2 años; romosozumab 1 año si no hay riesgo cardiovascular alto) y luego antirresortivo",
+          "sino": "Evaluar si es alto riesgo"
+        },
+        {
+          "si": "Alto riesgo (fractura de cadera o columna, T-score -2,5 o menos, FRAX cadera 3% o más o fractura mayor 20% o más)",
+          "entonces": "Bisfosfonato; denosumab como alternativa",
+          "sino": "Medidas generales, calcio, vitamina D y reevaluar"
+        },
+        {
+          "paso": "Bisfosfonato: reevaluar a los 3-5 años (ácido zoledrónico a los 3 años)"
+        },
+        {
+          "si": "Riesgo bajo o moderado al reevaluar",
+          "entonces": "Vacaciones terapéuticas y reevaluar cada 2-4 años",
+          "sino": "Continuar o cambiar de terapia"
+        },
+        {
+          "paso": "Denosumab: no suspender sin transición a otro antirresortivo"
+        }
+      ],
+      "fuente": "es2019",
+      "seccion": "Endocrine Society 2019 Recomendaciones 1.1 a 8.2 y Figura 2; Actualización 2020 A.1-A.2; AACE R11-R26"
+    },
+    "seguimiento": {
+      "puntos": [
+        "DXA de columna y cadera cada 1 a 3 años para evaluar respuesta (Endocrine Society 11.1); AACE propone cada 1 a 2 años hasta estabilidad, idealmente en el mismo equipo. Cambio mínimo significativo de DMO de aprox. 4-5%.",
+        "Marcadores de recambio (CTX para antirresortivos, P1NP para anabólicos) sirven para detectar mala respuesta o mala adherencia.",
+        "Bisfosfonatos: reevaluar riesgo a los 3-5 años; vacaciones de hasta 5 años si el riesgo pasa a bajo-moderado; reevaluar cada 2-4 años y reiniciar antes si baja la DMO, hay fractura o cambia el riesgo. AACE: oral a los 5 años si ya no es alto riesgo (6-10 años si es muy alto riesgo); ácido zoledrónico a los 3 años (hasta 6 años si es muy alto riesgo).",
+        "Denosumab: reevaluar a los 5-10 años; no tiene vacaciones terapéuticas. Al suspenderlo, la DMO cae rápido y se pierde la protección vertebral; se han descrito fracturas vertebrales múltiples. Siempre transicionar a otro antirresortivo.",
+        "Dos o más fracturas por fragilidad en tratamiento se consideran fracaso terapéutico: buscar causas secundarias o cambiar terapia (AACE R33).",
+        "Osteonecrosis mandibular con bisfosfonatos en dosis de osteoporosis: del orden de 1 en 10.000 a 1 en 100.000 pacientes por año (AACE); fractura femoral atípica: rara y aumenta con la duración del bisfosfonato, lo que justifica las vacaciones terapéuticas en riesgo bajo-moderado."
+      ],
+      "fuente": "es2019",
+      "seccion": "Endocrine Society 2019 Recomendaciones 2.2, 3.2, 3.3, 11.1 y secciones de eventos adversos; AACE R27-R41"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-osteoporosis-01",
+      "enunciado": "Mujer de 62 años, sin antecedente de fracturas. DXA: T-score cuello femoral -2,6 y columna lumbar -2,1. ¿Cuál es el diagnóstico densitométrico?",
+      "alternativas": [
+        {
+          "texto": "Osteopenia, porque se considera el sitio con mejor T-score",
+          "explicacion": "El diagnóstico se basa en cualquiera de los sitios con T-score de -2,5 o menos."
+        },
+        {
+          "texto": "Densidad ósea normal para la edad",
+          "explicacion": "El T-score compara con adultos jóvenes; ambos valores están bajo -1,0."
+        },
+        {
+          "texto": "Osteoporosis severa o establecida",
+          "explicacion": "Esa categoría exige además una fractura por fragilidad."
+        },
+        {
+          "texto": "Osteoporosis",
+          "explicacion": "Un T-score de -2,5 o menos en cuello femoral basta para el diagnóstico."
+        },
+        {
+          "texto": "No es posible diagnosticar sin calcular FRAX",
+          "explicacion": "FRAX se usa para estimar riesgo en osteopenia; el T-score de -2,5 o menos ya es diagnóstico."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aace2020",
+        "seccion": "R5; Tablas 5 y 6",
+        "respaldo": "La osteoporosis se diagnostica con un T-score de -2,5 o menos en columna lumbar, cuello femoral, cadera total o radio 1/3, aunque no exista fractura. La forma severa o establecida requiere además fractura por fragilidad."
+      },
+      "puntoClave": "Basta un sitio (columna, cuello femoral, cadera total o radio 1/3) con T-score de -2,5 o menos para diagnosticar osteoporosis."
+    },
+    {
+      "id": "endo-osteoporosis-02",
+      "enunciado": "Mujer de 70 años con fractura vertebral por aplastamiento tras levantar una bolsa de compras. DXA: T-score mínimo -1,7. Estudio de causas secundarias negativo. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Diagnosticar osteoporosis e iniciar tratamiento farmacológico",
+          "explicacion": "La fractura vertebral de bajo impacto diagnostica osteoporosis con cualquier DMO y obliga a tratar."
+        },
+        {
+          "texto": "Diagnosticar osteopenia y repetir DXA en 2 años antes de decidir",
+          "explicacion": "La fractura por fragilidad de columna define osteoporosis aunque el T-score sea mayor a -2,5."
+        },
+        {
+          "texto": "Indicar solo calcio y vitamina D y control clínico",
+          "explicacion": "Con fractura de columna por fragilidad se recomienda fuertemente terapia farmacológica."
+        },
+        {
+          "texto": "Calcular FRAX y tratar solo si fractura mayor es 20% o más",
+          "explicacion": "La fractura vertebral por fragilidad ya es indicación de tratamiento, independiente del FRAX."
+        },
+        {
+          "texto": "Solicitar biopsia ósea con doble marcación antes de decidir",
+          "explicacion": "No es necesaria en este escenario típico."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "aace2020",
+        "seccion": "R5 y R20; Tabla 6",
+        "respaldo": "La osteoporosis se diagnostica por fractura por fragilidad sin otra enfermedad ósea metabólica, aun con T-score normal. Se recomienda fuertemente tratar a pacientes con baja masa ósea y fractura por fragilidad de cadera o columna."
+      },
+      "puntoClave": "Fractura vertebral o de cadera por fragilidad = osteoporosis con cualquier T-score, y se trata."
+    },
+    {
+      "id": "endo-osteoporosis-03",
+      "enunciado": "Mujer de 66 años sin fracturas. T-score cuello femoral -1,9. FRAX a 10 años: fractura de cadera 3,4% y fractura osteoporótica mayor 14%. ¿Qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Observar sin fármacos, porque el T-score no alcanza -2,5",
+          "explicacion": "En osteopenia el FRAX alto también indica tratamiento."
+        },
+        {
+          "texto": "Tratar solo si el riesgo de fractura mayor supera 20%",
+          "explicacion": "Basta cumplir uno de los dos umbrales; el de cadera es 3%."
+        },
+        {
+          "texto": "Tratar, porque el FRAX de cadera es de 3% o más",
+          "explicacion": "FRAX cadera de 3% o más define alto riesgo e indica tratar."
+        },
+        {
+          "texto": "Repetir DXA en 6 meses antes de decidir el tratamiento",
+          "explicacion": "Repetir la DXA no cambia la indicación; el riesgo calculado ya justifica tratar."
+        },
+        {
+          "texto": "Indicar terapia anabólica como primera línea por la edad",
+          "explicacion": "No cumple criterios de muy alto riesgo; la primera línea es un bisfosfonato."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2019",
+        "seccion": "Figura 2 (categorías de riesgo); AACE R22",
+        "respaldo": "Se considera alto riesgo un FRAX a 10 años de 3% o más para cadera o 20% o más para fractura mayor. AACE recomienda tratar con T-score entre -1,0 y -2,5 si se alcanzan esos umbrales en EE.UU. o los específicos del país."
+      },
+      "puntoClave": "Osteopenia con FRAX cadera de 3% o más o fractura mayor de 20% o más: tratar (o umbral del país)."
+    },
+    {
+      "id": "endo-osteoporosis-04",
+      "enunciado": "Mujer de 68 años con osteoporosis (T-score columna -2,8), sin fracturas, función renal normal y sin problemas esofágicos. ¿Cuál es el tratamiento inicial recomendado?",
+      "alternativas": [
+        {
+          "texto": "Teriparatida por 2 años seguida de antirresortivo",
+          "explicacion": "Se reserva para muy alto riesgo, como fracturas vertebrales múltiples o severas."
+        },
+        {
+          "texto": "Calcitonina nasal diaria como primera línea",
+          "explicacion": "Solo se usa si no hay alternativas adecuadas; fue retirada en varios mercados."
+        },
+        {
+          "texto": "Ibandronato mensual para reducir el riesgo de fractura de cadera",
+          "explicacion": "Ibandronato no se recomienda para reducir fractura no vertebral ni de cadera."
+        },
+        {
+          "texto": "Romosozumab mensual por 12 meses",
+          "explicacion": "Se reserva para muy alto riesgo."
+        },
+        {
+          "texto": "Bisfosfonato (alendronato, risedronato o ácido zoledrónico)",
+          "explicacion": "Son el tratamiento inicial de la mujer posmenopáusica de alto riesgo."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "es2019",
+        "seccion": "Recomendación 2.1",
+        "respaldo": "En mujeres posmenopáusicas de alto riesgo se recomiendan bisfosfonatos (alendronato, risedronato, ácido zoledrónico, ibandronato) como tratamiento inicial; ibandronato no se recomienda para reducir fracturas no vertebrales ni de cadera."
+      },
+      "puntoClave": "Alto riesgo sin contraindicaciones: bisfosfonato de primera línea; denosumab es la alternativa."
+    },
+    {
+      "id": "endo-osteoporosis-05",
+      "enunciado": "Mujer de 69 años que completó 5 años de alendronato. No ha tenido fracturas y su T-score actual es -2,1 en cadera. ¿Cuál es la conducta más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Continuar alendronato indefinidamente mientras lo tolere",
+          "explicacion": "Se reevalúa el riesgo; con riesgo bajo-moderado se considera suspender."
+        },
+        {
+          "texto": "Vacaciones terapéuticas y reevaluar el riesgo cada 2-4 años",
+          "explicacion": "Tras 3-5 años, si el riesgo ya no es alto, se sugiere suspensión temporal."
+        },
+        {
+          "texto": "Cambiar a denosumab de inmediato para consolidar la ganancia",
+          "explicacion": "No hay indicación de escalar en una paciente que ya no es de alto riesgo."
+        },
+        {
+          "texto": "Agregar teriparatida al alendronato por 2 años",
+          "explicacion": "AACE no recomienda terapia combinada."
+        },
+        {
+          "texto": "Suspender el alendronato y no volver a controlar",
+          "explicacion": "Durante las vacaciones se reevalúa periódicamente y se reinicia si cambia el riesgo."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2019",
+        "seccion": "Recomendación 2.2; AACE R36",
+        "respaldo": "Tras 3 a 5 años de bisfosfonato se reevalúa el riesgo: si sigue alto se continúa, y si es bajo-moderado se considera una suspensión temporal de hasta 5 años, con reevaluación cada 2-4 años. AACE sugiere vacaciones tras 5 años de oral si el T-score es mayor a -2,5 o no hubo fracturas."
+      },
+      "puntoClave": "Bisfosfonato oral: reevaluar a los 3-5 años; si el riesgo es bajo-moderado, vacaciones terapéuticas."
+    },
+    {
+      "id": "endo-osteoporosis-06",
+      "enunciado": "Mujer en tratamiento con ácido zoledrónico 5 mg endovenoso anual. ¿Cuándo corresponde reevaluar el riesgo para considerar vacaciones terapéuticas si ya no es de alto riesgo?",
+      "alternativas": [
+        {
+          "texto": "Al año de tratamiento",
+          "explicacion": "Es demasiado precoz para evaluar vacaciones."
+        },
+        {
+          "texto": "A los 10 años",
+          "explicacion": "Ese plazo corresponde al extremo máximo para bisfosfonato oral en muy alto riesgo."
+        },
+        {
+          "texto": "Nunca, el ácido zoledrónico no admite vacaciones",
+          "explicacion": "Junto con alendronato, es el que tiene mejor evidencia de efecto residual."
+        },
+        {
+          "texto": "A los 3 años",
+          "explicacion": "Hay efecto residual tras 3 dosis anuales; en muy alto riesgo puede seguirse hasta 6 años."
+        },
+        {
+          "texto": "Solo cuando aparezca una fractura",
+          "explicacion": "La reevaluación es programada, no gatillada por fractura."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aace2020",
+        "seccion": "R38; Endocrine Society 2019 Recomendación 2.2 (comentarios)",
+        "respaldo": "Con ácido zoledrónico se considera la suspensión después de 3 años en alto riesgo o hasta que el riesgo deje de ser alto, y se puede continuar hasta 6 años en muy alto riesgo. La Endocrine Society destaca efecto residual tras 3 años de uso anual."
+      },
+      "puntoClave": "Ácido zoledrónico: reevaluar a los 3 años (hasta 6 en muy alto riesgo)."
+    },
+    {
+      "id": "endo-osteoporosis-07",
+      "enunciado": "Mujer de 72 años con 4 años de denosumab 60 mg cada 6 meses, con mejoría de la DMO. Desea suspenderlo. ¿Qué se recomienda?",
+      "alternativas": [
+        {
+          "texto": "Suspender y pasar a otro antirresortivo, como un bisfosfonato",
+          "explicacion": "Al suspender denosumab sin transición hay rebote del recambio óseo y pérdida rápida de DMO."
+        },
+        {
+          "texto": "Suspender e indicar vacaciones terapéuticas por 2 años con DXA anual",
+          "explicacion": "Las vacaciones no se recomiendan con denosumab."
+        },
+        {
+          "texto": "Espaciar las dosis a cada 12 meses para reducir exposición",
+          "explicacion": "Retrasar dosis revierte el efecto; el esquema es cada 6 meses."
+        },
+        {
+          "texto": "Suspender y controlar con DXA en 2 años",
+          "explicacion": "Se han descrito fracturas vertebrales múltiples tras suspenderlo."
+        },
+        {
+          "texto": "Cambiar a calcio y vitamina D solos",
+          "explicacion": "No previenen el rebote; se necesita un antirresortivo."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2019",
+        "seccion": "Recomendación 3.3; AACE R40-R41",
+        "respaldo": "No se debe retrasar ni suspender denosumab sin transición a otro antirresortivo (bisfosfonato, terapia hormonal o SERM) para evitar el rebote del recambio óseo y la pérdida rápida de DMO; las vacaciones no se recomiendan con este fármaco."
+      },
+      "puntoClave": "Denosumab no tiene vacaciones: al suspender, siempre transicionar a otro antirresortivo."
+    },
+    {
+      "id": "endo-osteoporosis-08",
+      "enunciado": "Mujer de 74 años con 3 fracturas vertebrales por fragilidad y T-score columna -3,2. Sin antecedentes cardiovasculares. ¿Cuál es la estrategia recomendada?",
+      "alternativas": [
+        {
+          "texto": "Raloxifeno como primera línea por su efecto vertebral",
+          "explicacion": "Solo reduce fractura vertebral y no es primera línea en muy alto riesgo."
+        },
+        {
+          "texto": "Teriparatida combinada con denosumab de forma indefinida",
+          "explicacion": "AACE no recomienda terapia combinada y los anabólicos tienen duración limitada."
+        },
+        {
+          "texto": "Teriparatida o abaloparatida hasta 2 años y luego antirresortivo",
+          "explicacion": "Fracturas vertebrales múltiples con T-score de -2,5 o menos definen muy alto riesgo."
+        },
+        {
+          "texto": "Alendronato por 10 años sin reevaluación intermedia",
+          "explicacion": "En muy alto riesgo se prefiere anabólico inicial y todo tratamiento se reevalúa."
+        },
+        {
+          "texto": "Teriparatida por 2 años, sin terapia posterior si la DMO mejora",
+          "explicacion": "Tras el anabólico se recomienda antirresortivo para mantener la ganancia de DMO."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2019",
+        "seccion": "Recomendaciones 4.1 y 4.2; Figura 2",
+        "respaldo": "En mujeres de muy alto riesgo, como fracturas vertebrales múltiples o severas, se recomienda teriparatida o abaloparatida hasta 2 años, y al completar el curso, un antirresortivo para mantener la ganancia de DMO."
+      },
+      "puntoClave": "Muy alto riesgo: anabólico primero (teriparatida/abaloparatida 2 años o romosozumab 1 año) y luego antirresortivo."
+    },
+    {
+      "id": "endo-osteoporosis-09",
+      "enunciado": "Mujer de 71 años con fracturas vertebrales múltiples y T-score -3,0, con infarto agudo al miocardio hace 2 años. ¿Qué fármaco debe evitarse?",
+      "alternativas": [
+        {
+          "texto": "Teriparatida",
+          "explicacion": "Es opción en muy alto riesgo; la restricción cardiovascular de la guía es para romosozumab."
+        },
+        {
+          "texto": "Abaloparatida",
+          "explicacion": "Es opción anabólica en muy alto riesgo."
+        },
+        {
+          "texto": "Alendronato",
+          "explicacion": "El antecedente de infarto no lo contraindica."
+        },
+        {
+          "texto": "Denosumab",
+          "explicacion": "El antecedente de infarto no lo contraindica."
+        },
+        {
+          "texto": "Romosozumab",
+          "explicacion": "No debe considerarse en alto riesgo cardiovascular o de ictus, incluido infarto o ictus previo."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "es2020",
+        "seccion": "Recomendación A.1 (comentarios técnicos)",
+        "respaldo": "Las mujeres con alto riesgo cardiovascular o de ictus no deben recibir romosozumab hasta tener más estudios; la guía precisa que el infarto o ictus previo definen ese alto riesgo. En el estudio ARCH hubo un desbalance de eventos cardiovasculares mayores frente a alendronato durante el primer año."
+      },
+      "puntoClave": "Romosozumab (210 mg mensual por 12 meses) está vetado con infarto o ictus previo."
+    },
+    {
+      "id": "endo-osteoporosis-10",
+      "enunciado": "Mujer de 80 años con osteoporosis y fractura de cadera reciente. Clearance de creatinina (Cockcroft-Gault) 28 mL/min. Calcemia y 25-OH vitamina D normales. ¿Qué antirresortivo es más apropiado?",
+      "alternativas": [
+        {
+          "texto": "Ácido zoledrónico 5 mg endovenoso",
+          "explicacion": "No se administra con clearance de creatinina bajo 35 mL/min."
+        },
+        {
+          "texto": "Denosumab, vigilando la calcemia",
+          "explicacion": "No está contraindicado en insuficiencia renal ni requiere ajuste, pero aumenta el riesgo de hipocalcemia."
+        },
+        {
+          "texto": "Alendronato oral semanal",
+          "explicacion": "Se usa con precaución o no se usa con filtración bajo 35 mL/min."
+        },
+        {
+          "texto": "Risedronato oral",
+          "explicacion": "Se usa con precaución o no se usa con filtración bajo 30 mL/min."
+        },
+        {
+          "texto": "Calcitonina nasal como primera elección",
+          "explicacion": "Solo se usa cuando no hay alternativas adecuadas."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "aace2020",
+        "seccion": "Q5 (contraindicaciones de bisfosfonatos y uso de denosumab)",
+        "respaldo": "Los bisfosfonatos se usan con precaución, si acaso, con filtración bajo 30 mL/min (risedronato, ibandronato) o bajo 35 mL/min (alendronato), y el ácido zoledrónico no se da con clearance bajo 35 mL/min. Denosumab no está contraindicado en insuficiencia renal, aunque el riesgo de hipocalcemia es mayor."
+      },
+      "puntoClave": "Clearance bajo 30-35 mL/min: evitar bisfosfonatos; denosumab es opción, vigilando hipocalcemia."
+    },
+    {
+      "id": "endo-osteoporosis-11",
+      "enunciado": "En una paciente con osteoporosis en tratamiento, ¿cuál es la meta de 25-OH vitamina D y la ingesta de calcio recomendadas por AACE?",
+      "alternativas": [
+        {
+          "texto": "25-OH vitamina D sobre 10 ng/mL y calcio 600 mg/día",
+          "explicacion": "Ambas metas son insuficientes según AACE."
+        },
+        {
+          "texto": "25-OH vitamina D sobre 80 ng/mL y calcio 2.500 mg/día",
+          "explicacion": "Excede el rango preferible (30-50 ng/mL) y la ingesta recomendada."
+        },
+        {
+          "texto": "No se recomienda medir vitamina D en osteoporosis",
+          "explicacion": "AACE recomienda medirla en pacientes con osteoporosis."
+        },
+        {
+          "texto": "25-OH vitamina D de 30 ng/mL o más y calcio total de 1.200 mg/día",
+          "explicacion": "El rango preferible de vitamina D es 30-50 ng/mL y suele requerir 1.000-2.000 UI/día de D3; el calcio total incluye dieta y suplemento."
+        },
+        {
+          "texto": "25-OH vitamina D sobre 20 ng/mL y calcio solo por suplemento de 1.500 mg/día",
+          "explicacion": "La meta es 30 ng/mL y el calcio total de 1.200 mg suma dieta y suplemento."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aace2020",
+        "seccion": "R11, R12 y R14",
+        "respaldo": "AACE recomienda mantener la 25-OH vitamina D en 30 ng/mL o más (rango preferible 30 a 50), habitualmente con 1.000 a 2.000 UI diarias de vitamina D3, y una ingesta total de calcio, entre dieta y suplemento, de 1.200 mg/día en mujeres de 50 años o más."
+      },
+      "puntoClave": "Vitamina D 30 ng/mL o más (1.000-2.000 UI/día de D3) y calcio total de 1.200 mg/día."
+    },
+    {
+      "id": "endo-osteoporosis-12",
+      "enunciado": "Mujer de 58 años con diagnóstico reciente de osteoporosis por DXA. ¿Qué estudio de laboratorio basal corresponde para descartar causas secundarias?",
+      "alternativas": [
+        {
+          "texto": "Hemograma, bioquímica, 25-OH vitamina D, PTH y calciuria de 24 h",
+          "explicacion": "Es el estudio basal que propone AACE (la orina de 24 h incluye calcio, sodio y creatinina); TSH, anticuerpos de enfermedad celíaca o electroforesis se agregan según la sospecha."
+        },
+        {
+          "texto": "Solo marcadores de recambio óseo (CTX y P1NP) y 25-OH vitamina D",
+          "explicacion": "Pueden complementar, pero no bastan para descartar causas secundarias."
+        },
+        {
+          "texto": "Biopsia ósea de cresta ilíaca con doble marcación con tetraciclina",
+          "explicacion": "Se reserva para situaciones específicas como enfermedad ósea con falla renal."
+        },
+        {
+          "texto": "Cintigrafía ósea de cuerpo entero y radiografía de esqueleto completo",
+          "explicacion": "No forman parte del estudio de causas secundarias."
+        },
+        {
+          "texto": "Ningún examen si la paciente está asintomática y con examen normal",
+          "explicacion": "Las causas secundarias son frecuentes incluso en mujeres aparentemente sanas."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "aace2020",
+        "seccion": "R7; Q2.1 y Tabla 13",
+        "respaldo": "Por la alta prevalencia de causas secundarias, se sugiere estudio de laboratorio en toda mujer con osteoporosis: hemograma, perfil bioquímico, 25-OH vitamina D, PTH intacta, fósforo y orina de 24 h para calcio, sodio y creatinina; TSH, anticuerpos de celiaquía o electroforesis de proteínas se agregan según la sospecha."
+      },
+      "puntoClave": "Toda osteoporosis requiere estudio de causas secundarias con laboratorio básico y calciuria de 24 h."
+    }
+  ]
+}

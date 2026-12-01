@@ -60,6 +60,9 @@ function esc(s) {
 function txt(s) {
   return esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 }
+function expl(s) {
+  return txt(String(s || '').replace(/^s*(in)?correctas*[.:,–-]s*/i, ''));
+}
 function plural(n, uno, varios) { return n + ' ' + (n === 1 ? uno : varios); }
 function mezclar(a) {
   const b = a.slice();
@@ -78,6 +81,10 @@ function fuenteDe(tema, ref) {
 }
 function nombreFuente(f) {
   return [f.sociedad, f.guia, f.anio].filter(Boolean).join(' · ');
+}
+// Versión corta para citar dentro de una sección: "ATA 2016".
+function fuenteCorta(f) {
+  return [f.sociedad, f.anio].filter(Boolean).join(' ');
 }
 function ir(hash) {
   if (location.hash === hash) render(); else location.hash = hash;
@@ -211,22 +218,22 @@ function vistaPregunta() {
     html += `<div class="feedback" id="feedback">`;
     if (respondida.ok) {
       html += `<p class="veredicto bien">Correcta</p>
-        <p>${txt(correcta.explicacion)}</p>`;
+        <p>${expl(correcta.explicacion)}</p>`;
     } else {
       const elegida = p.alternativas[respondida.elegida];
       html += `<p class="veredicto mal">Incorrecta</p>
-        <p><span class="rotulo">Elegiste la ${letraDe(respondida.elegida)}.</span> ${txt(elegida.explicacion)}</p>
-        <p><span class="rotulo">La correcta es la ${letraDe(p.correcta)}: ${txt(correcta.texto)}.</span> ${txt(correcta.explicacion)}</p>`;
+        <p><span class="rotulo">Elegiste la ${letraDe(respondida.elegida)}.</span> ${expl(elegida.explicacion)}</p>
+        <p><span class="rotulo">La correcta es la ${letraDe(p.correcta)}.</span> ${expl(correcta.explicacion)}</p>`;
     }
     html += `
       <div class="guia">
-        <p class="cita-fuente">${esc(nombreFuente(fuente))}${f.seccion ? ' · ' + esc(f.seccion) : ''}</p>
+        <p class="cita-fuente">${esc(fuenteCorta(fuente))}${f.seccion ? ' · ' + esc(f.seccion) : ''}</p>
         <p>${txt(f.respaldo)}</p>
         ${fuente.url ? `<a href="${esc(fuente.url)}" target="_blank" rel="noopener">Ver en la guía ↗</a>` : ''}
       </div>
       <details class="todas">
         <summary>Ver por qué cada alternativa</summary>
-        <ol>${orden.map((orig, pos) => `<li><b>${LETRAS[pos]}${orig === p.correcta ? ' ✓' : ''}</b>${txt(p.alternativas[orig].explicacion)}</li>`).join('')}</ol>
+        <ol>${orden.map((orig, pos) => `<li><b>${LETRAS[pos]}${orig === p.correcta ? ' ✓' : ''}</b>${expl(p.alternativas[orig].explicacion)}</li>`).join('')}</ol>
       </details>
       ${yaReportada ? '<p class="reportado">Reportaste esta pregunta. No volverá a aparecer.</p>'
                     : '<button class="reportar" data-accion="reportar">Esto está mal</button>'}
@@ -361,8 +368,8 @@ function listaTemas(destino) {
       const s = estadoTema(t.id);
       return `<li><button data-ir="#/${destino}/${esc(t.id)}">
         ${conPuntos ? `<span class="punto ${s.color}" aria-hidden="true"></span>` : ''}
-        <span class="nombre">${esc(t.tema)}</span>
-        ${conPuntos ? `<span class="estado">${esc(s.etiqueta)}</span>` : '<span class="flecha">›</span>'}
+        <span class="nombre">${esc(t.tema)}${conPuntos ? `<span class="estado">${esc(s.etiqueta)}</span>` : ''}</span>
+        <span class="flecha" aria-hidden="true">›</span>
       </button></li>`;
     }).join('');
     return `${esps.length > 1 ? `<h2 style="margin-top:28px">${esc(e.nombre)}</h2>` : ''}<ul class="lista">${items}</ul>`;
@@ -391,8 +398,9 @@ async function vistaTema(id) {
 /* ---------- Resumen ---------- */
 function lineaFuente(tema, bloque) {
   if (!bloque) return '';
-  const f = fuenteDe(tema, bloque.fuente);
-  const partes = [nombreFuente(f), bloque.seccion].filter(Boolean).join(' · ');
+  const refs = Array.isArray(bloque.fuente) ? bloque.fuente : [bloque.fuente];
+  const nombres = [...new Set(refs.map(r => fuenteCorta(fuenteDe(tema, r))))].join(' y ');
+  const partes = [nombres, bloque.seccion].filter(Boolean).join(' · ');
   return partes ? `<p class="fuente-seccion">${esc(partes)}</p>` : '';
 }
 function lista(puntos) {

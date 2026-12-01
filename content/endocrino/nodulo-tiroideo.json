@@ -1,0 +1,535 @@
+{
+  "id": "endo-nodulo-tiroideo",
+  "especialidad": "Endocrinología",
+  "tema": "Nódulo tiroideo y cáncer diferenciado",
+  "orden": 7,
+  "fuentes": [
+    {
+      "id": "ata2015",
+      "sociedad": "ATA",
+      "guia": "2015 American Thyroid Association Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer (publicada en Thyroid, enero 2016)",
+      "anio": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26462967/"
+    },
+    {
+      "id": "ata2025",
+      "sociedad": "ATA",
+      "guia": "2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer",
+      "anio": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40844370/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Los nódulos tiroideos son muy frecuentes: palpables en cerca de 5% de las mujeres y 1% de los hombres en zonas con suficiente yodo, y detectables por ecografía en 19-68% de la población, más en mujeres y adultos mayores. Su importancia está en descartar cáncer, presente en 7-15% según edad, sexo, radiación, historia familiar y otros factores. El cáncer diferenciado (papilar y folicular) es más del 90% de los cánceres de tiroides, y el aumento de incidencia de las últimas décadas se debe casi por completo al carcinoma papilar. Factores de riesgo: radiación de cabeza y cuello en la infancia, irradiación corporal total, carcinoma tiroideo familiar y síndromes hereditarios. Una TSH más alta, aun dentro del rango normal, se asocia a mayor riesgo de malignidad; los nódulos hiperfuncionantes casi nunca son malignos. La gran mayoría de los cánceres son sólidos.",
+      "esquema": [
+        "Radiación en la infancia, historia familiar o síndromes hereditarios",
+        "Proliferación de células foliculares: casi siempre benigna; si es maligna, cáncer diferenciado en más del 90%",
+        "Nódulo con 7-15% de riesgo de cáncer: estratificar con TSH, ecografía y PAAF"
+      ],
+      "fuente": "ata2015",
+      "seccion": "[A1]-[A3] Introducción y evaluación clínica; [A4] Serum thyrotropin measurement"
+    },
+    "diagnostico": {
+      "puntos": [
+        "PAAF recomendada: patrón de alta o intermedia sospecha desde 1 cm; baja sospecha desde 1,5 cm.",
+        "PAAF opcional: muy baja sospecha (espongiforme) desde 2 cm; observar también es razonable.",
+        "Sin PAAF: nódulos que no cumplen esos criterios y quistes puros (la aspiración se considera solo para alivio sintomático o estético).",
+        "PAAF de linfonodos cervicales ecográficamente sospechosos; en ese caso, también PAAF del nódulo subcentimétrico que parece el primario.",
+        "Reportar la citología con el sistema Bethesda. Riesgo estimado de malignidad: I no diagnóstico 1-4%; II benigno 0-3%; III atipia de significado incierto 5-15%; IV neoplasia folicular 15-30%; V sospechoso de malignidad 60-75%; VI maligno 97-99%.",
+        "Conducta por categoría: I, repetir PAAF guiada por ecografía; II, sin más estudio inmediato; III, repetir PAAF o test molecular y luego vigilancia o cirugía diagnóstica; IV, cirugía diagnóstica (lobectomía) o test molecular; V, manejo similar a maligno; VI, cirugía en general."
+      ],
+      "fuente": "ata2015",
+      "seccion": "Recomendaciones 8, 9, 10, 11, 12, 15, 16, 17 y 19; Tablas 6 y 8"
+    },
+    "estudio": {
+      "puntos": [
+        "Medir TSH en todo nódulo. Si la TSH es subnormal, cintigrafía (de preferencia con I-123): un nódulo hiperfuncionante (caliente) no requiere citología. Si la TSH es normal o alta, no hacer cintigrafía como estudio inicial.",
+        "Ecografía tiroidea con evaluación de linfonodos cervicales en todo nódulo conocido o sospechado.",
+        "No medir tiroglobulina de rutina. Sobre calcitonina, la guía no se pronuncia a favor ni en contra.",
+        "Captación focal en PET-FDG en un nódulo confirmado por ecografía: PAAF si mide 1 cm o más.",
+        "Con varios nódulos, cada uno de 1 cm o más se evalúa por su patrón y tamaño; con TSH baja o normal-baja, cintigrafía para puncionar solo los no funcionantes."
+      ],
+      "tabla": {
+        "columnas": [
+          "Patrón ecográfico ATA",
+          "Riesgo de malignidad",
+          "PAAF"
+        ],
+        "filas": [
+          [
+            "Alta sospecha: sólido hipoecogénico con márgenes irregulares, microcalcificaciones, más alto que ancho, calcificación en anillo con extrusión o extensión extratiroidea",
+            ">70-90%",
+            "Desde 1 cm"
+          ],
+          [
+            "Intermedia: sólido hipoecogénico de márgenes lisos, sin rasgos de alta sospecha",
+            "10-20%",
+            "Desde 1 cm"
+          ],
+          [
+            "Baja: sólido iso o hiperecogénico, o parcialmente quístico con área sólida excéntrica, sin rasgos de sospecha",
+            "5-10%",
+            "Desde 1,5 cm"
+          ],
+          [
+            "Muy baja: espongiforme o parcialmente quístico sin rasgos de sospecha",
+            "<3%",
+            "Considerar desde 2 cm u observar"
+          ],
+          [
+            "Benigno: quiste puro",
+            "<1%",
+            "No"
+          ]
+        ]
+      },
+      "fuente": "ata2015",
+      "seccion": "Recomendaciones 2, 3, 4, 5, 6, 21 y 22; Tabla 6"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Antes de operar un cáncer diferenciado: ecografía cervical de compartimientos central y lateral; PAAF de linfonodos sospechosos de más de 8-10 mm en el menor diámetro si cambia la conducta. No medir tiroglobulina preoperatoria de rutina ni pedir PET-CT de rutina.",
+        "Carcinoma papilar cT1aN0M0 (1 cm o menos, sin extensión ni metástasis): la vigilancia activa con ecografía es una opción, con decisión compartida; la ablación percutánea guiada por ecografía es alternativa en casos seleccionados.",
+        "En vigilancia activa, operar si aparecen metástasis ganglionares comprobadas, crecimiento del primario de 3 mm o más, metástasis a distancia, extensión extratiroidea, crecimiento posterior, ansiedad, imposibilidad de seguimiento o preferencia por cirugía.",
+        "Tumor de 2 cm o menos (cT1N0M0): lobectomía, salvo cáncer bilateral u otra indicación de resecar el lóbulo contralateral.",
+        "Tumor de más de 2 y hasta 4 cm (cT2N0M0) de bajo riesgo: lobectomía puede ser la preferida; tiroidectomía total según características, nódulos contralaterales o preferencia.",
+        "Más de 4 cm, extensión extratiroidea macroscópica, cN1 o cM1: tiroidectomía total con resección de todo el tumor y disección ganglionar.",
+        "Yodo radiactivo: no se recomienda la ablación de remanente de rutina en riesgo bajo ATA; puede considerarse en riesgo bajo-intermedio e intermedio-alto; se recomienda de rutina en riesgo alto y con metástasis a distancia. Preparación preferida con TSH recombinante; meta de TSH >30 mUI/L.",
+        "TSH: en riesgo bajo o intermedio sin evidencia de enfermedad, mantener dentro del rango normal; no se sugiere supresión prolongada.",
+        "Seguimiento del cáncer: tiroglobulina 6-12 semanas después de la tiroidectomía total y luego cada 6-12 meses, siempre con anticuerpos antitiroglobulina; ecografía cervical a los 6-12 meses del tratamiento inicial."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Cáncer diferenciado confirmado (Bethesda VI): ecografía cervical preoperatoria"
+        },
+        {
+          "si": "¿Carcinoma papilar cT1aN0M0?",
+          "entonces": "Ofrecer vigilancia activa (o cirugía o ablación) con decisión compartida",
+          "sino": "Planificar cirugía según tamaño y extensión"
+        },
+        {
+          "si": "¿Más de 4 cm, extensión extratiroidea macroscópica, cN1 o cM1?",
+          "entonces": "Tiroidectomía total más disección ganglionar",
+          "sino": "Lobectomía (2 cm o menos); de 2 a 4 cm, lobectomía o total según el caso"
+        },
+        {
+          "paso": "Estratificar riesgo ATA: radioyodo de rutina solo en riesgo alto o metástasis a distancia"
+        }
+      ],
+      "fuente": "ata2025",
+      "seccion": "Recomendaciones 7-9, 11, 14, 15, 30-32, 34, 46 y 47; Tabla 9"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Citología benigna con patrón de alta sospecha: repetir ecografía y PAAF guiada dentro de 12 meses.",
+        "Citología benigna con patrón de baja a intermedia sospecha: ecografía a los 12-24 meses. Si crece (20% en al menos dos dimensiones con mínimo 2 mm, o más de 50% del volumen) o aparecen rasgos sospechosos, repetir PAAF u observar.",
+        "Muy baja sospecha: la vigilancia es de utilidad limitada; si se repite, a los 24 meses o más.",
+        "Con una segunda PAAF benigna, se suspende la vigilancia ecográfica por riesgo de malignidad.",
+        "Nódulos sin criterio de PAAF: alta sospecha, ecografía en 6-12 meses; baja a intermedia, en 12-24 meses; muy baja sospecha o quiste puro de 1 cm o menos, sin seguimiento rutinario.",
+        "No usar levotiroxina supresora de rutina en nódulos benignos (población con suficiente yodo). Asegurar ingesta de yodo adecuada.",
+        "Nódulo benigno que crece: seguimiento; cirugía si es mayor de 4 cm, compresivo o hay preocupación clínica."
+      ],
+      "fuente": "ata2015",
+      "seccion": "Recomendaciones 23, 24, 25, 26 y 27"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-nodulo-tiroideo-01",
+      "enunciado": "Mujer de 52 años con un nódulo tiroideo palpable de 2,2 cm. TSH 0,06 mUI/L con T4 libre normal. ¿Cuál es el siguiente paso?",
+      "alternativas": [
+        {
+          "texto": "PAAF guiada por ecografía de inmediato",
+          "explicacion": "Con TSH baja primero se define si el nódulo es hiperfuncionante; si lo es, no requiere citología."
+        },
+        {
+          "texto": "Tiroglobulina sérica como marcador",
+          "explicacion": "La ATA no recomienda medir tiroglobulina de rutina en la evaluación inicial de nódulos."
+        },
+        {
+          "texto": "Calcitonina sérica para descartar carcinoma medular",
+          "explicacion": "La guía no recomienda ni a favor ni en contra de la calcitonina rutinaria, y no define el siguiente paso con TSH baja."
+        },
+        {
+          "texto": "Cintigrafía tiroidea con I-123",
+          "explicacion": "Con TSH subnormal se indica cintigrafía, de preferencia con I-123, para documentar si el nódulo es caliente, tibio o frío."
+        },
+        {
+          "texto": "Tiroidectomía total por medir más de 2 cm",
+          "explicacion": "No hay diagnóstico que justifique cirugía; el tamaño por sí solo no la indica y los nódulos calientes rara vez son malignos."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendaciones 2A, 2B y 3",
+        "respaldo": "La guía indica medir TSH en la evaluación inicial y, si es subnormal, hacer una cintigrafía, de preferencia con I-123. Como los nódulos hiperfuncionantes rara vez son malignos, si el nódulo es caliente no se necesita citología."
+      },
+      "puntoClave": "Nódulo con TSH baja: cintigrafía; si es caliente, no requiere PAAF."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-02",
+      "enunciado": "Hombre de 45 años operado con tiroidectomía total por un carcinoma papilar de 1,8 cm, intratiroideo, sin metástasis ganglionares ni a distancia (riesgo bajo ATA). ¿Qué corresponde respecto del yodo radiactivo?",
+      "alternativas": [
+        {
+          "texto": "Ablación con I-131 en todo cáncer diferenciado operado con tiroidectomía total",
+          "explicacion": "La ablación rutinaria no está recomendada en riesgo bajo; el radioyodo se indica según riesgo."
+        },
+        {
+          "texto": "No se recomienda la ablación de remanente de rutina",
+          "explicacion": "En riesgo bajo ATA la guía 2025 recomienda no indicar ablación de rutina (recomendación fuerte, certeza alta)."
+        },
+        {
+          "texto": "I-131 solo si la tiroglobulina postoperatoria es indetectable",
+          "explicacion": "Una tiroglobulina baja apunta a respuesta excelente, no a necesidad de radioyodo; la tiroglobulina postoperatoria orienta decisiones, no lo indica por sí sola."
+        },
+        {
+          "texto": "Dosis terapéutica alta por ser menor de 55 años",
+          "explicacion": "La edad no indica radioyodo; la decisión depende del riesgo de recurrencia."
+        },
+        {
+          "texto": "I-131 y luego TSH bajo 0,1 mUI/L de por vida",
+          "explicacion": "Además de no requerir ablación, en riesgo bajo no se sugiere supresión prolongada de TSH; la meta es el rango normal."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2025",
+        "seccion": "Recomendaciones 32A y 46A",
+        "respaldo": "La guía 2025 recomienda no realizar ablación de remanente de rutina tras tiroidectomía total en cáncer diferenciado de riesgo bajo ATA, y no sugiere supresión prolongada de TSH en riesgo bajo o intermedio sin evidencia de recurrencia."
+      },
+      "puntoClave": "Cáncer diferenciado de riesgo bajo: sin ablación con I-131 de rutina."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-03",
+      "enunciado": "Mujer de 47 años con un nódulo sólido hipoecogénico de 1,2 cm, con microcalcificaciones y márgenes irregulares. TSH normal. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "PAAF guiada por ecografía",
+          "explicacion": "Un patrón de alta sospecha (riesgo >70-90%) de 1 cm o más tiene indicación de PAAF."
+        },
+        {
+          "texto": "Ecografía de control en 12 meses sin PAAF",
+          "explicacion": "Con alta sospecha y 1 cm o más no se difiere la punción."
+        },
+        {
+          "texto": "Cintigrafía tiroidea",
+          "explicacion": "Con TSH normal la cintigrafía no es el estudio inicial."
+        },
+        {
+          "texto": "Levotiroxina para suprimir la TSH",
+          "explicacion": "La terapia supresora no se recomienda en nódulos y no reemplaza el diagnóstico citológico."
+        },
+        {
+          "texto": "PAAF solo si supera 2 cm",
+          "explicacion": "El umbral de 2 cm corresponde al patrón de muy baja sospecha."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendación 8A; Tabla 6",
+        "respaldo": "La guía recomienda PAAF en nódulos de 1 cm o más con patrón ecográfico de alta sospecha: sólido hipoecogénico con márgenes irregulares, microcalcificaciones, forma más alta que ancha o extensión extratiroidea, con riesgo estimado de malignidad mayor de 70-90%."
+      },
+      "puntoClave": "Alta o intermedia sospecha ecográfica: PAAF desde 1 cm."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-04",
+      "enunciado": "Hombre de 55 años con un nódulo sólido isoecogénico de 1,2 cm, márgenes regulares, sin microcalcificaciones. TSH normal y sin linfonodos sospechosos. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "PAAF guiada por ecografía de inmediato",
+          "explicacion": "El patrón de baja sospecha tiene umbral de PAAF de 1,5 cm."
+        },
+        {
+          "texto": "Hemitiroidectomía diagnóstica",
+          "explicacion": "No hay indicación quirúrgica en un nódulo de baja sospecha bajo el umbral de punción."
+        },
+        {
+          "texto": "No puncionar; ecografía en 12-24 meses",
+          "explicacion": "En baja sospecha bajo 1,5 cm no se punciona y se considera control ecográfico a los 12-24 meses."
+        },
+        {
+          "texto": "Cintigrafía tiroidea con I-123",
+          "explicacion": "Con TSH normal no se indica cintigrafía como estudio inicial."
+        },
+        {
+          "texto": "Repetir la ecografía en 1 mes y luego decidir",
+          "explicacion": "El intervalo de seguimiento depende del patrón; en baja sospecha es de 12-24 meses."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendaciones 8C y 24B; Tabla 6",
+        "respaldo": "La guía indica PAAF en nódulos de baja sospecha (sólidos iso o hiperecogénicos sin rasgos sospechosos, riesgo 5-10%) a partir de 1,5 cm, y para nódulos sin criterio de punción con patrón de baja a intermedia sospecha sugiere considerar ecografía a los 12-24 meses."
+      },
+      "puntoClave": "Baja sospecha ecográfica: PAAF desde 1,5 cm."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-05",
+      "enunciado": "Mujer de 36 años con un nódulo espongiforme de 1,6 cm, sin otros rasgos ecográficos. TSH normal. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "PAAF guiada, porque mide más de 1 cm",
+          "explicacion": "El umbral de 1 cm aplica solo a patrones de alta o intermedia sospecha."
+        },
+        {
+          "texto": "PAAF guiada, porque mide más de 1,5 cm",
+          "explicacion": "El umbral de 1,5 cm es del patrón de baja sospecha; el espongiforme es de muy baja sospecha."
+        },
+        {
+          "texto": "Hemitiroidectomía diagnóstica por tamaño",
+          "explicacion": "Un nódulo espongiforme tiene riesgo menor de 3% y no justifica cirugía."
+        },
+        {
+          "texto": "Levotiroxina supresora para reducir su tamaño en 1 año",
+          "explicacion": "La terapia supresora no se recomienda de rutina en nódulos benignos."
+        },
+        {
+          "texto": "Observar; la PAAF se considera recién desde 2 cm",
+          "explicacion": "El patrón de muy baja sospecha tiene umbral de 2 cm, e incluso sobre ese tamaño observar sin punción es razonable."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendación 8D y 8E; Tabla 6",
+        "respaldo": "Para nódulos espongiformes o parcialmente quísticos sin rasgos sospechosos (riesgo menor de 3%), la guía indica que la PAAF puede considerarse desde 2 cm, siendo la observación sin punción también razonable; los nódulos que no cumplen los criterios no requieren PAAF."
+      },
+      "puntoClave": "Espongiforme (muy baja sospecha): considerar PAAF solo desde 2 cm."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-06",
+      "enunciado": "La PAAF de un nódulo de 1,8 cm de sospecha intermedia informa Bethesda III (atipia de significado incierto). ¿Cuál es la conducta según la ATA 2015?",
+      "alternativas": [
+        {
+          "texto": "Tiroidectomía total inmediata",
+          "explicacion": "El riesgo de malignidad en Bethesda III es 5-15%; la tiroidectomía total directa es excesiva."
+        },
+        {
+          "texto": "Repetir la PAAF o hacer un test molecular",
+          "explicacion": "Así se afina el riesgo; si no es concluyente, se elige vigilancia o cirugía diagnóstica según clínica, ecografía y preferencia."
+        },
+        {
+          "texto": "Alta sin seguimiento, como un nódulo benigno",
+          "explicacion": "Bethesda III no equivale a benigno; requiere precisar el riesgo."
+        },
+        {
+          "texto": "Levotiroxina supresora y nueva ecografía en 1 año",
+          "explicacion": "La supresión no está recomendada y no resuelve la indeterminación citológica."
+        },
+        {
+          "texto": "PET-CT con FDG para definir malignidad",
+          "explicacion": "La PET-FDG no se recomienda de rutina para nódulos con citología indeterminada."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendaciones 15A, 15B y 18; Tabla 8",
+        "respaldo": "Para nódulos Bethesda III, la guía propone repetir la PAAF o hacer test molecular para afinar el riesgo, considerando la preferencia del paciente; si no se hacen o no son concluyentes, puede optarse por vigilancia o cirugía diagnóstica según factores clínicos, patrón ecográfico y preferencia. La PET-FDG no se recomienda de rutina."
+      },
+      "puntoClave": "Bethesda III (riesgo 5-15%): repetir PAAF o test molecular; luego vigilancia o cirugía diagnóstica."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-07",
+      "enunciado": "Mujer de 50 años con un nódulo único de 2,5 cm, citología Bethesda IV (neoplasia folicular). No hay test molecular disponible. ¿Cuál es la cirugía inicial recomendada?",
+      "alternativas": [
+        {
+          "texto": "Tiroidectomía total con vaciamiento central profiláctico",
+          "explicacion": "El riesgo de malignidad en Bethesda IV es 15-30%; en nódulo solitario indeterminado el enfoque inicial es menos extenso."
+        },
+        {
+          "texto": "Observación con ecografía anual",
+          "explicacion": "La escisión quirúrgica diagnóstica es el estándar en Bethesda IV si no hay test molecular."
+        },
+        {
+          "texto": "Enucleación del nódulo",
+          "explicacion": "La guía recomienda lobectomía como cirugía inicial, no la resección parcial del nódulo."
+        },
+        {
+          "texto": "Lobectomía tiroidea diagnóstica",
+          "explicacion": "En nódulo solitario citológicamente indeterminado, la lobectomía es el enfoque quirúrgico inicial recomendado."
+        },
+        {
+          "texto": "Repetir la PAAF hasta obtener un resultado benigno",
+          "explicacion": "Repetir punciones no resuelve la categoría folicular, que requiere histología para el diagnóstico."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendaciones 16A, 16B y 19; Tabla 8",
+        "respaldo": "La escisión quirúrgica diagnóstica es el estándar en nódulos Bethesda IV; el test molecular es una alternativa para afinar el riesgo. Si se opera un nódulo solitario indeterminado, la guía recomienda lobectomía como enfoque inicial, modificable según clínica, ecografía o preferencia."
+      },
+      "puntoClave": "Bethesda IV (riesgo 15-30%) en nódulo único: lobectomía diagnóstica."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-08",
+      "enunciado": "Paciente con TSH normal y un nódulo de 1,4 cm de sospecha intermedia cuya PAAF resulta no diagnóstica (Bethesda I). ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Repetir la PAAF guiada por ecografía",
+          "explicacion": "Ante una primera citología no diagnóstica se repite la punción bajo ecografía, idealmente con evaluación citológica en el lugar."
+        },
+        {
+          "texto": "Lobectomía diagnóstica inmediata",
+          "explicacion": "La cirugía se considera si las punciones son repetidamente no diagnósticas y hay alta sospecha, crecimiento o factores de riesgo."
+        },
+        {
+          "texto": "Alta, porque una muestra no diagnóstica sugiere benignidad",
+          "explicacion": "No diagnóstica no equivale a benigna; el riesgo de malignidad no queda definido."
+        },
+        {
+          "texto": "Considerarlo benigno y controlar en 24 meses",
+          "explicacion": "Sin citología válida no se puede asignar seguimiento de nódulo benigno."
+        },
+        {
+          "texto": "Cintigrafía tiroidea con I-123",
+          "explicacion": "Con TSH normal la cintigrafía no aporta al diagnóstico citológico."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendación 10A, 10B y 10C",
+        "respaldo": "Ante una citología inicial no diagnóstica, la guía recomienda repetir la PAAF guiada por ecografía y, si está disponible, con evaluación citológica en el lugar. La cirugía se considera si persiste no diagnóstica con patrón de alta sospecha, crecimiento mayor de 20% o factores de riesgo."
+      },
+      "puntoClave": "Bethesda I: repetir PAAF guiada por ecografía."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-09",
+      "enunciado": "Nódulo de 1,5 cm con patrón ecográfico de alta sospecha y PAAF benigna (Bethesda II). ¿Cómo debe seguirse?",
+      "alternativas": [
+        {
+          "texto": "Sin seguimiento adicional, porque la citología es benigna",
+          "explicacion": "Los falsos negativos se concentran en nódulos con patrón de alta sospecha; por eso requieren nueva punción."
+        },
+        {
+          "texto": "Ecografía a los 24 meses o más",
+          "explicacion": "Ese intervalo corresponde a nódulos de muy baja sospecha."
+        },
+        {
+          "texto": "Repetir ecografía y PAAF guiada dentro de 12 meses",
+          "explicacion": "En citología benigna con alta sospecha ecográfica se repiten ecografía y punción dentro de 12 meses."
+        },
+        {
+          "texto": "Levotiroxina supresora y ecografía anual",
+          "explicacion": "La terapia supresora no está recomendada en nódulos benignos."
+        },
+        {
+          "texto": "Tiroidectomía total por el patrón ecográfico",
+          "explicacion": "Con citología benigna no se requiere tratamiento inmediato; corresponde repetir la punción."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendación 23A",
+        "respaldo": "La guía define el seguimiento de nódulos con citología benigna según el patrón ecográfico: con patrón de alta sospecha se repiten la ecografía y la PAAF guiada dentro de 12 meses, porque los cánceres no detectados se asocian más al patrón que al crecimiento."
+      },
+      "puntoClave": "Citología benigna con alta sospecha ecográfica: repetir PAAF dentro de 12 meses."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-10",
+      "enunciado": "Mujer de 40 años con un nódulo de 2 cm con citología benigna pregunta si debe tomar levotiroxina para que se achique. ¿Qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Sí, con meta de TSH menor de 0,1 mUI/L",
+          "explicacion": "La supresión expone a efectos adversos sin beneficio clínico relevante en nódulos benignos."
+        },
+        {
+          "texto": "Sí, con meta de TSH entre 0,1 y 0,5 mUI/L por un año",
+          "explicacion": "La respuesta es modesta y el daño potencial supera el beneficio en la mayoría."
+        },
+        {
+          "texto": "Solo si el nódulo crece más de 20%",
+          "explicacion": "No hay datos que respalden levotiroxina en nódulos benignos que crecen; se siguen con ecografía."
+        },
+        {
+          "texto": "Sí, si la paciente es posmenopáusica",
+          "explicacion": "En posmenopáusicas la supresión agrega riesgo óseo; no es indicación."
+        },
+        {
+          "texto": "No, la supresión de rutina no está recomendada",
+          "explicacion": "En población con suficiente yodo la ATA no recomienda la supresión de rutina (recomendación fuerte, evidencia de alta calidad): el daño potencial supera el beneficio."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendaciones 25 y 29",
+        "respaldo": "La guía no recomienda la terapia supresora de TSH rutinaria para nódulos benignos en poblaciones con suficiente yodo: aunque hay respuestas modestas, el daño potencial supera el beneficio. No hay datos para recomendar levotiroxina en nódulos benignos que crecen."
+      },
+      "puntoClave": "Nódulo benigno: no indicar levotiroxina supresora."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-11",
+      "enunciado": "Mujer de 38 años con un nódulo de 1,6 cm, citología Bethesda VI (carcinoma papilar). La ecografía cervical no muestra linfonodos sospechosos ni extensión extratiroidea; el lóbulo contralateral es normal. ¿Qué cirugía corresponde?",
+      "alternativas": [
+        {
+          "texto": "Tiroidectomía total con vaciamiento central y lateral",
+          "explicacion": "El vaciamiento terapéutico se indica con compromiso ganglionar clínico; aquí es cN0."
+        },
+        {
+          "texto": "Tiroidectomía total obligatoria para poder administrar I-131",
+          "explicacion": "En tumores de 2 cm o menos cN0M0 la cirugía inicial es la lobectomía; el radioyodo no está indicado de rutina en riesgo bajo."
+        },
+        {
+          "texto": "Lobectomía tiroidea",
+          "explicacion": "En cáncer de 2 cm o menos sin extensión extratiroidea macroscópica ni metástasis, la cirugía inicial es la lobectomía."
+        },
+        {
+          "texto": "Vigilancia activa como única opción",
+          "explicacion": "La vigilancia activa se ofrece en carcinoma papilar cT1a, de 1 cm o menos."
+        },
+        {
+          "texto": "Yodo radiactivo sin cirugía",
+          "explicacion": "El radioyodo no es tratamiento primario del cáncer diferenciado con tiroides intacta."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2025",
+        "seccion": "Recomendaciones 11A y 15A",
+        "respaldo": "La guía 2025 recomienda que, cuando se opera un cáncer de tiroides de 2 cm o menos sin extensión extratiroidea macroscópica y sin metástasis (cT1N0M0), la cirugía inicial sea una lobectomía, salvo cáncer bilateral u otra indicación de resecar el lóbulo contralateral."
+      },
+      "puntoClave": "Cáncer diferenciado de 2 cm o menos cN0M0: lobectomía."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-12",
+      "enunciado": "Hombre de 60 años con microcarcinoma papilar de 7 mm (cT1aN0M0) en vigilancia activa. ¿Cuál de estos hallazgos indica cirugía?",
+      "alternativas": [
+        {
+          "texto": "Crecimiento del tumor primario de 3 mm o más",
+          "explicacion": "Es uno de los criterios de resección en vigilancia activa, junto con metástasis ganglionares comprobadas o extensión extratiroidea."
+        },
+        {
+          "texto": "Aumento progresivo de la tiroglobulina sérica",
+          "explicacion": "En vigilancia activa no se recomienda medir tiroglobulina ni anticuerpos de rutina; el seguimiento es ecográfico."
+        },
+        {
+          "texto": "Aumento de 1 mm en el control anual",
+          "explicacion": "No alcanza el umbral de crecimiento de 3 mm."
+        },
+        {
+          "texto": "Aparición de anticuerpos anti-TPO positivos",
+          "explicacion": "La autoinmunidad tiroidea no es criterio de progresión ni de cirugía."
+        },
+        {
+          "texto": "Haber cumplido 5 años de vigilancia",
+          "explicacion": "El tiempo de seguimiento por sí solo no indica cirugía."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ata2025",
+        "seccion": "Recomendaciones 11A, 12, 13 y 14",
+        "respaldo": "La guía 2025 acepta la vigilancia activa en carcinoma papilar cT1aN0M0, con seguimiento ecográfico y sin tiroglobulina rutinaria. Indica resección ante metástasis ganglionares comprobadas por biopsia, crecimiento del primario de 3 mm o más, metástasis a distancia, extensión extratiroidea, crecimiento posterior, ansiedad, imposibilidad de seguimiento o preferencia del paciente."
+      },
+      "puntoClave": "Vigilancia activa de microcarcinoma: operar si crece 3 mm o más o aparecen ganglios."
+    }
+  ]
+}

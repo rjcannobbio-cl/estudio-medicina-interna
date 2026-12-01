@@ -1,0 +1,543 @@
+{
+  "id": "endo-hipertiroidismo",
+  "especialidad": "Endocrinología",
+  "tema": "Hipertiroidismo y tirotoxicosis",
+  "orden": 6,
+  "fuentes": [
+    {
+      "id": "ata2016",
+      "sociedad": "ATA",
+      "guia": "2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
+      "anio": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27521067/"
+    },
+    {
+      "id": "ata2026emb",
+      "sociedad": "ATA",
+      "guia": "American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum",
+      "anio": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42219800/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La tirotoxicosis ocurre por cuatro mecanismos: estimulación excesiva de la tiroides por factores tróficos, activación constitutiva de la síntesis y secreción hormonal (autonomía), liberación pasiva de hormona preformada por daño autoinmune, infeccioso, químico o mecánico (tiroiditis), o exposición a hormona extratiroidea endógena (struma ovarii, metástasis de cáncer diferenciado de tiroides) o exógena. En la enfermedad de Graves, anticuerpos contra el receptor de TSH (TRAb) lo estimulan y aumentan la producción y liberación de hormona. En el adenoma tóxico la autonomía se debe a mutaciones somáticas activadoras; el bocio nodular tóxico es progresivo y predomina en mayores y en zonas con déficit de yodo. Graves es la causa más frecuente; hasta 30% de los Graves leves remiten sin tratamiento. Hipertiroidismo franco: TSH subnormal con T3 y/o T4 libre elevadas; subclínico: TSH baja con T3 y T4 libre normales.",
+      "esquema": [
+        "TRAb estimulantes, nódulos autónomos o daño inflamatorio del folículo",
+        "Mayor síntesis de T4/T3 (hipertiroidismo) o liberación de hormona preformada (tiroiditis)",
+        "Tirotoxicosis con TSH suprimida"
+      ],
+      "fuente": "ata2016",
+      "seccion": "[A] Background"
+    },
+    "diagnostico": {
+      "puntos": [
+        "La TSH es el mejor examen de tamizaje. Si la sospecha es alta, medir de entrada TSH, T4 libre y T3 total.",
+        "Hipertiroidismo franco: TSH suprimida (habitualmente <0,01 mUI/L) con T4 libre, T3 o ambas elevadas. T3-toxicosis: solo T3 elevada, propia de etapas iniciales de Graves o nódulo autónomo.",
+        "Una TSH normal descarta tirotoxicosis, salvo adenoma hipofisario productor de TSH, resistencia a hormona tiroidea o interferencia de laboratorio.",
+        "Biotina en dosis altas produce TSH falsamente baja y T4 libre falsamente alta: suspenderla y repetir al menos 2 días después.",
+        "Bocio difuso simétrico, orbitopatía reciente e hipertiroidismo moderado a severo hacen probable Graves sin más estudio etiológico.",
+        "Si la etiología no es evidente: TRAb (sensibilidad 96-97%, especificidad 99%), captación de yodo radiactivo o flujo tiroideo por ecografía Doppler. Cintigrafía si se sospecha adenoma tóxico o bocio multinodular tóxico.",
+        "Relación T3 total/T4 total (ng/µg) >20 sugiere hipertiroidismo (Graves, bocio nodular tóxico); <20, tiroiditis indolora o posparto.",
+        "Tiroiditis subaguda: dolorosa, glándula firme, VHS habitualmente >50 mm/h. Tirotoxicosis facticia: tiroglobulina baja y captación cercana a cero."
+      ],
+      "fuente": "ata2016",
+      "seccion": "[B2] Biochemical evaluation; [B3] Determination of etiology (Recomendación 1)"
+    },
+    "estudio": {
+      "puntos": [
+        "Evaluar severidad: pulso, presión arterial, peso, tamaño y nodularidad tiroidea, orbitopatía, función cardíaca y neuromuscular.",
+        "En el adulto mayor puede requerirse estudio cardíaco (ECG, ecocardiograma, Holter), sin retrasar el tratamiento. Anticoagular si corresponde en fibrilación auricular.",
+        "La captación de yodo radiactivo está contraindicada en embarazo y, en general, en lactancia; puede ser baja tras medio de contraste yodado en los 1-2 meses previos."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "TSH",
+            "Suprimida en tirotoxicosis; normal o alta con T4 alta orienta a adenoma productor de TSH o resistencia."
+          ],
+          [
+            "T4 libre y T3 total",
+            "Elevadas en el franco; solo T3 alta en T3-toxicosis; normales en subclínico."
+          ],
+          [
+            "TRAb",
+            "Positivos confirman Graves; basales antes de metimazol si se busca remisión."
+          ],
+          [
+            "Captación de I-131 o Tc a 24 h",
+            "Alta o normal: Graves, adenoma tóxico, bocio multinodular tóxico. Cercana a cero: tiroiditis, yodo exógeno, hormona exógena."
+          ],
+          [
+            "Cintigrafía",
+            "Difusa en Graves; foco con supresión del resto en adenoma tóxico; múltiples focos en bocio multinodular tóxico."
+          ],
+          [
+            "Ecografía Doppler",
+            "Distingue hiperfunción (flujo aumentado) de tiroiditis destructiva; útil si el radioyodo está contraindicado."
+          ],
+          [
+            "VHS y tiroglobulina",
+            "VHS >50 mm/h en tiroiditis subaguda. Tiroglobulina baja en tirotoxicosis facticia."
+          ]
+        ]
+      },
+      "fuente": "ata2016",
+      "seccion": "[B1] Assessment of disease severity; [B3] y Tabla 3"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Beta-bloqueo en toda tirotoxicosis sintomática, en especial adultos mayores, FC en reposo >90 lpm o enfermedad cardiovascular (propranolol 10-40 mg 3-4 veces al día).",
+        "Graves franco: yodo radiactivo, fármacos antitiroideos o tiroidectomía. Contraindicaciones del radioyodo: embarazo, lactancia, cáncer tiroideo coexistente o sospechado e incapacidad de cumplir medidas de radioprotección.",
+        "Metimazol (tiamazol) es el antitiroideo de elección; propiltiouracilo (PTU) solo en primer trimestre del embarazo, tormenta tiroidea o reacciones menores al metimazol en quien rechaza radioyodo o cirugía. En el embarazo, la ATA 2026 sugiere PTU si se inicia antitiroideo antes de las 16 semanas.",
+        "Dosis inicial orientativa de metimazol según T4 libre: 1-1,5 veces el límite superior, 5-10 mg/día; 1,5-2 veces, 10-20 mg/día; 2-3 veces, 30-40 mg/día. Mantención habitual 5-10 mg/día. PTU 50-150 mg tres veces al día.",
+        "Antes de iniciar antitiroideos: hemograma con recuento diferencial y perfil hepático. Recuento absoluto de neutrófilos <1000/mm3 o transaminasas >5 veces el límite superior obligan a reconsiderar.",
+        "Efectos adversos: prurito y rash (frecuentes); agranulocitosis (0,2-0,5%, casi siempre en los primeros 90 días); hepatotoxicidad (necrosis fulminante con PTU); vasculitis ANCA (más con PTU). Tras una reacción grave no usar el otro antitiroideo.",
+        "Radioyodo en Graves: dosis única suficiente para hipotiroidismo (10-15 mCi). Test de embarazo en las 48 horas previas.",
+        "Cirugía en Graves: tiroidectomía total o casi total, con eutiroidismo previo con metimazol y yoduro de potasio en el preoperatorio inmediato. En bocio multinodular o adenoma tóxico, metimazol sin yodo preoperatorio; adenoma tóxico aislado: lobectomía.",
+        "Orbitopatía activa moderada a severa o con riesgo visual: evitar radioyodo; preferir metimazol o cirugía. Suspender tabaco.",
+        "Tormenta tiroidea: PTU 500-1000 mg de carga y luego 250 mg cada 4 horas (o metimazol 60-80 mg/día), propranolol 60-80 mg cada 4 horas, solución saturada de yoduro de potasio 5 gotas cada 6 horas iniciada al menos 1 hora después del antitiroideo, hidrocortisona 300 mg IV de carga y luego 100 mg cada 8 horas, enfriamiento, volumen y UCI.",
+        "Tiroiditis subaguda: beta-bloqueo y AINE; corticoides si no responde o si el dolor o la tirotoxicosis son moderados a severos. Tiroiditis indolora: beta-bloqueo.",
+        "Tirotoxicosis por amiodarona: tipo 1 (nódulos autónomos o Graves) con metimazol; tipo 2 (tiroiditis) con corticoides; terapia combinada si es grave o de etiología incierta.",
+        "Embarazo (ATA 2026): la tirotoxicosis gestacional transitoria y el hipertiroidismo subclínico no se tratan con antitiroideos (propranolol si hay palpitaciones); el hipertiroidismo franco por Graves o nódulo autónomo se trata con meta de T4 libre en o levemente sobre el tercio superior del rango. Cintigrafía y radioyodo contraindicados."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Tirotoxicosis confirmada: beta-bloqueo si hay síntomas"
+        },
+        {
+          "si": "¿Captación de yodo alta o normal, o TRAb positivos?",
+          "entonces": "Hipertiroidismo (Graves, adenoma o bocio multinodular tóxico): metimazol, radioyodo o cirugía",
+          "sino": "Captación cercana a cero: tiroiditis o hormona/yodo exógeno; manejo sintomático o etiológico, sin antitiroideos"
+        },
+        {
+          "si": "¿Graves con orbitopatía activa moderada a severa?",
+          "entonces": "Evitar radioyodo; metimazol o tiroidectomía",
+          "sino": "Elegir modalidad según contexto clínico y preferencia del paciente"
+        },
+        {
+          "paso": "Si se elige metimazol: mantener 12-18 meses y suspender si TSH y TRAb son normales"
+        }
+      ],
+      "fuente": [
+        "ata2016",
+        "ata2026emb"
+      ],
+      "seccion": "ATA 2016: Recomendaciones 2, 3, 8, 9, 13-20, 24, 27, 34, 35, 46, 49, 107, 114, 117 y 118; Tablas 4, 5 y 7. ATA 2026: Tablas de recomendaciones 13, 15 y 17"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Con antitiroideos: T4 libre y T3 total a las 2-6 semanas; la TSH puede seguir suprimida por meses y no sirve para el control inicial.",
+        "Una vez eutiroideo, bajar el metimazol 30-50% y repetir exámenes en 4-6 semanas; luego control cada 2-3 meses (cada 6 meses si el tratamiento supera 18 meses).",
+        "Hemograma con diferencial ante fiebre u odinofagia; pruebas hepáticas ante prurito, ictericia, coluria, acolia, dolor abdominal o náuseas.",
+        "Medir TRAb antes de suspender: niveles normales predicen mayor probabilidad de remisión. Si recae tras el curso, considerar radioyodo o cirugía.",
+        "Después del radioyodo: T4 libre, T3 total y TSH a los 1-2 meses y luego cada 4-6 semanas por 6 meses o hasta hipotiroidismo estable en reemplazo. Si persiste a los 6 meses, repetir radioyodo.",
+        "Después de tiroidectomía total por Graves: levotiroxina 1,6 µg/kg/día y TSH a las 6-8 semanas."
+      ],
+      "fuente": "ata2016",
+      "seccion": "[E6] Monitoring of patients taking ATDs; Recomendaciones 11, 12, 16, 18, 21-23 y 31"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-hipertiroidismo-01",
+      "enunciado": "Mujer de 39 años con dolor cervical anterior y palpitaciones de 10 días. Tiroides firme y sensible. TSH <0,01 mUI/L, T4 libre 2,6 ng/dL, VHS 85 mm/h, captación de I-131 a 24 horas de 2%. El dolor es leve. ¿Cuál es el tratamiento inicial?",
+      "alternativas": [
+        {
+          "texto": "Metimazol 20 mg/día",
+          "explicacion": "En la tiroiditis subaguda la tirotoxicosis se debe a liberación de hormona preformada, no a mayor síntesis; los antitiroideos no están indicados."
+        },
+        {
+          "texto": "Yodo radiactivo",
+          "explicacion": "Con captación cercana a cero el radioyodo no tiene efecto y la tiroiditis es transitoria."
+        },
+        {
+          "texto": "Propranolol y un antiinflamatorio no esteroidal",
+          "explicacion": "La tiroiditis subaguda leve se trata con beta-bloqueo y AINE."
+        },
+        {
+          "texto": "Prednisona como primera línea en todos los casos",
+          "explicacion": "Los corticoides se reservan para falta de respuesta o dolor y tirotoxicosis moderados a severos."
+        },
+        {
+          "texto": "Tiroidectomía",
+          "explicacion": "No hay indicación quirúrgica en una tiroiditis subaguda."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2016",
+        "seccion": "Recomendación 117; Tabla 3",
+        "respaldo": "La guía indica tratar la tiroiditis subaguda leve sintomática con beta-bloqueadores y AINE, y usar corticoides si no hay respuesta o si el cuadro inicial tiene dolor o síntomas tirotóxicos moderados a severos. La captación es casi nula en la tiroiditis subaguda."
+      },
+      "puntoClave": "Tiroiditis subaguda leve: beta-bloqueo + AINE; corticoides si no responde o es moderada a severa."
+    },
+    {
+      "id": "endo-hipertiroidismo-02",
+      "enunciado": "Mujer de 66 años con bocio multinodular tóxico y síntomas compresivos, programada para tiroidectomía total. TSH <0,01 mUI/L, T4 libre 2,2 ng/dL. ¿Cómo debe prepararse?",
+      "alternativas": [
+        {
+          "texto": "Metimazol hasta el eutiroidismo, sin yodo preoperatorio",
+          "explicacion": "En bocio multinodular o adenoma tóxico se prepara con metimazol, con o sin beta-bloqueo, y no se usa yodo preoperatorio."
+        },
+        {
+          "texto": "Solución de Lugol por 10 días, igual que en la enfermedad de Graves",
+          "explicacion": "El yoduro preoperatorio es propio de la cirugía por Graves; en bocio nodular tóxico la guía indica no usarlo."
+        },
+        {
+          "texto": "Operar sin preparación para no retrasar la cirugía",
+          "explicacion": "Los pacientes con hipertiroidismo franco deben llegar eutiroideos a la cirugía para evitar descompensación."
+        },
+        {
+          "texto": "Yodo radiactivo una semana antes como preparación",
+          "explicacion": "El radioyodo es una alternativa de tratamiento definitivo, no una preparación para la cirugía."
+        },
+        {
+          "texto": "Propiltiouracilo, el antitiroideo de elección preoperatorio",
+          "explicacion": "El metimazol es el antitiroideo de elección fuera del primer trimestre del embarazo, la tormenta tiroidea o reacciones menores al metimazol."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ata2016",
+        "seccion": "Recomendaciones 24 y 46",
+        "respaldo": "Si se opera un bocio multinodular tóxico o un adenoma tóxico con hipertiroidismo franco, la guía indica llevar al paciente a eutiroidismo con metimazol, con o sin beta-bloqueo, sin usar yodo preoperatorio. En Graves, en cambio, se da una preparación con yoduro de potasio en el preoperatorio inmediato."
+      },
+      "puntoClave": "Bocio nodular tóxico a cirugía: metimazol sin yodo; el yoduro preoperatorio es para Graves."
+    },
+    {
+      "id": "endo-hipertiroidismo-03",
+      "enunciado": "Mujer de 29 años, no embarazada, con enfermedad de Graves; opta por antitiroideos. Su T4 libre es 2,7 veces el límite superior normal. ¿Cuál es la dosis inicial orientativa de metimazol?",
+      "alternativas": [
+        {
+          "texto": "2,5 mg/día",
+          "explicacion": "Dosis insuficiente para restaurar el eutiroidismo en una enfermedad de esta severidad."
+        },
+        {
+          "texto": "5-10 mg/día",
+          "explicacion": "Corresponde a T4 libre de 1 a 1,5 veces el límite superior normal."
+        },
+        {
+          "texto": "10-20 mg/día",
+          "explicacion": "Corresponde a T4 libre de 1,5 a 2 veces el límite superior normal."
+        },
+        {
+          "texto": "100 mg/día",
+          "explicacion": "Dosis excesiva; las reacciones adversas son más frecuentes con dosis altas y ni siquiera la tormenta tiroidea requiere esa cantidad."
+        },
+        {
+          "texto": "30-40 mg/día",
+          "explicacion": "Para T4 libre de 2 a 3 veces el límite superior la ATA sugiere 30-40 mg/día, ajustando según síntomas, bocio y T3."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ata2016",
+        "seccion": "[E1] Initiation of ATD therapy for the treatment of GD",
+        "respaldo": "Como guía aproximada, la ATA sugiere metimazol 5-10 mg/día si la T4 libre es 1-1,5 veces el límite superior, 10-20 mg/día si es 1,5-2 veces y 30-40 mg/día si es 2-3 veces, adaptando a síntomas, tamaño del bocio y T3."
+      },
+      "puntoClave": "Metimazol inicial según T4 libre: 1-1,5x LSN 5-10 mg; 1,5-2x 10-20 mg; 2-3x 30-40 mg."
+    },
+    {
+      "id": "endo-hipertiroidismo-04",
+      "enunciado": "Hombre de 34 años con Graves, en metimazol 30 mg/día desde hace 6 semanas. Consulta por fiebre de 38,9 °C y odinofagia. ¿Cuál es la conducta inmediata?",
+      "alternativas": [
+        {
+          "texto": "Continuar el metimazol e indicar amoxicilina por faringitis",
+          "explicacion": "Fiebre y faringitis con antitiroideos obligan a descartar agranulocitosis antes de seguir con el fármaco."
+        },
+        {
+          "texto": "Suspender el metimazol y pedir hemograma con diferencial",
+          "explicacion": "Ante síntomas sugerentes de agranulocitosis el paciente debe suspender el fármaco y debe medirse el recuento diferencial de urgencia."
+        },
+        {
+          "texto": "Cambiar a propiltiouracilo mientras se obtiene el hemograma",
+          "explicacion": "Si se confirma agranulocitosis, el otro antitiroideo está contraindicado por reactividad cruzada."
+        },
+        {
+          "texto": "Reducir la dosis de metimazol a la mitad",
+          "explicacion": "La agranulocitosis es una reacción idiosincrática grave; reducir la dosis no protege."
+        },
+        {
+          "texto": "Esperar el cultivo faríngeo antes de decidir",
+          "explicacion": "La agranulocitosis es de inicio súbito y potencialmente fatal; no se espera para suspender y medir neutrófilos."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2016",
+        "seccion": "Recomendaciones 14 y 16; [E3] Agranulocytosis",
+        "respaldo": "La guía pide advertir al paciente que suspenda el antitiroideo y consulte ante síntomas de agranulocitosis, y obtener recuento diferencial de leucocitos durante cuadros febriles y al inicio de una faringitis. Tras agranulocitosis con un antitiroideo, el otro está contraindicado por reactividad cruzada."
+      },
+      "puntoClave": "Fiebre u odinofagia con antitiroideos: suspender y hemograma con diferencial; no cambiar al otro fármaco."
+    },
+    {
+      "id": "endo-hipertiroidismo-05",
+      "enunciado": "Hombre de 68 años con amiodarona por fibrilación auricular hace 3 años. Presenta tirotoxicosis franca; no tiene bocio ni nódulos, TRAb negativos, y se plantea tiroiditis inducida por amiodarona (tipo 2). ¿Cuál es el tratamiento indicado?",
+      "alternativas": [
+        {
+          "texto": "Metimazol en monoterapia",
+          "explicacion": "El metimazol es el tratamiento de la forma tipo 1, asociada a nódulos autónomos o Graves."
+        },
+        {
+          "texto": "Yodo radiactivo",
+          "explicacion": "Con exposición a yodo, como en el uso de amiodarona, la captación suele ser baja y el radioyodo no es útil."
+        },
+        {
+          "texto": "Suspender siempre la amiodarona, sin evaluación cardiológica",
+          "explicacion": "La decisión de suspenderla es individual y se toma con el cardiólogo según la arritmia y las alternativas disponibles."
+        },
+        {
+          "texto": "Corticoides",
+          "explicacion": "La tiroiditis por amiodarona (tipo 2) se trata con corticoides."
+        },
+        {
+          "texto": "Tiroidectomía de urgencia como primera línea",
+          "explicacion": "La cirugía se indica si no hay respuesta a tratamiento médico agresivo con metimazol y corticoides."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ata2016",
+        "seccion": "Recomendaciones 112, 114, 115 y 116",
+        "respaldo": "La guía indica metimazol para la tirotoxicosis por amiodarona tipo 1 y corticoides para la tiroiditis por amiodarona (tipo 2), terapia combinada si el paciente está inestable o la etiología es incierta, y tiroidectomía si no responde. Suspender la amiodarona se decide caso a caso con cardiología."
+      },
+      "puntoClave": "Amiodarona tipo 1: metimazol; tipo 2 (tiroiditis): corticoides."
+    },
+    {
+      "id": "endo-hipertiroidismo-06",
+      "enunciado": "Mujer de 40 años con Graves en tratamiento con metimazol, eutiroidea con 5 mg/día. ¿Cuándo y con qué criterio se suspende el fármaco?",
+      "alternativas": [
+        {
+          "texto": "Tras unos 12-18 meses de tratamiento, si TSH y TRAb son normales",
+          "explicacion": "La ATA recomienda un curso de 12-18 meses y suspender con TSH y TRAb normales, que predicen mayor probabilidad de remisión."
+        },
+        {
+          "texto": "A los 3 meses de eutiroidismo, sin exámenes adicionales",
+          "explicacion": "Un curso tan corto aumenta las recaídas; la duración recomendada es de 12-18 meses."
+        },
+        {
+          "texto": "Nunca: el metimazol es de por vida",
+          "explicacion": "Se busca la remisión; el tratamiento prolongado en dosis baja es una opción solo en quienes no remiten y lo prefieren."
+        },
+        {
+          "texto": "Cuando desaparezca el bocio, independiente de los TRAb",
+          "explicacion": "El criterio de suspensión es bioquímico (TSH y TRAb), no el tamaño del bocio."
+        },
+        {
+          "texto": "A los 6 meses si la T4 libre es normal, aunque los TRAb sigan altos",
+          "explicacion": "TRAb persistentemente elevados predicen recaída; la duración también es insuficiente."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ata2016",
+        "seccion": "Recomendaciones 21, 22 y 23",
+        "respaldo": "Si se elige metimazol, la guía recomienda mantenerlo unos 12-18 meses y suspenderlo si TSH y TRAb son normales; sugiere medir TRAb antes de suspender porque niveles normales indican mayor probabilidad de remisión."
+      },
+      "puntoClave": "Metimazol en Graves: 12-18 meses; suspender si TSH y TRAb son normales."
+    },
+    {
+      "id": "endo-hipertiroidismo-07",
+      "enunciado": "Mujer de 45 años con Graves que abandonó el metimazol y cursa una neumonía. T° 39,5 °C, FC 136 lpm en fibrilación auricular, delirio y diarrea, sin insuficiencia cardíaca. ¿Cómo se interpreta según la escala de Burch-Wartofsky?",
+      "alternativas": [
+        {
+          "texto": "Menos de 25 puntos: tormenta improbable, manejo ambulatorio",
+          "explicacion": "Sumando temperatura (25), FC (20), fibrilación auricular (10), delirio (20) y diarrea (10) se obtienen 85 puntos."
+        },
+        {
+          "texto": "Entre 25 y 44 puntos: tormenta inminente, observar",
+          "explicacion": "El puntaje supera ampliamente 44; además hay descompensación sistémica."
+        },
+        {
+          "texto": "45 o más puntos: tormenta tiroidea, tratar en forma agresiva",
+          "explicacion": "Con 85 puntos y descompensación sistémica corresponde tratamiento agresivo y multimodal, idealmente en UCI."
+        },
+        {
+          "texto": "La escala no es aplicable porque hay una neumonía",
+          "explicacion": "Las infecciones son desencadenantes frecuentes; la escala se aplica a pacientes con tirotoxicosis severa y descompensación, como este caso."
+        },
+        {
+          "texto": "El diagnóstico requiere T4 libre mayor de 5 ng/dL",
+          "explicacion": "El diagnóstico de tormenta tiroidea es clínico, apoyado por la escala; no depende de un umbral de T4 libre."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2016",
+        "seccion": "Recomendación 34; Tabla 6",
+        "respaldo": "La guía establece que el diagnóstico de tormenta tiroidea es clínico en un paciente con tirotoxicosis severa y descompensación sistémica. Un puntaje de Burch-Wartofsky de 45 o más exige tratamiento agresivo; entre 25 y 44 se decide por juicio clínico."
+      },
+      "puntoClave": "Burch-Wartofsky: 45 o más, tormenta; 25-44, inminente (juicio clínico); menos de 25, improbable."
+    },
+    {
+      "id": "endo-hipertiroidismo-08",
+      "enunciado": "Respecto del tratamiento farmacológico de la tormenta tiroidea, ¿cuál afirmación es correcta según la ATA 2016?",
+      "alternativas": [
+        {
+          "texto": "El metimazol es preferible al PTU porque bloquea la conversión periférica de T4 a T3",
+          "explicacion": "Es al revés: el PTU bloquea la conversión de T4 a T3 y por eso se prefiere en la tormenta."
+        },
+        {
+          "texto": "Los corticoides están contraindicados por el riesgo de infección",
+          "explicacion": "Se indica hidrocortisona 300 mg IV de carga y luego 100 mg cada 8 horas, que bloquea la conversión de T4 a T3 y cubre una insuficiencia suprarrenal relativa."
+        },
+        {
+          "texto": "El yodo debe darse antes de la tionamida para frenar rápido la liberación hormonal",
+          "explicacion": "El yodo se inicia después del antitiroideo, nunca antes."
+        },
+        {
+          "texto": "Los beta-bloqueadores están contraindicados si hay taquicardia sinusal",
+          "explicacion": "El propranolol (60-80 mg cada 4 horas) es parte del tratamiento; en insuficiencia cardíaca se considera monitorización invasiva."
+        },
+        {
+          "texto": "El yoduro de potasio se inicia al menos 1 hora después del antitiroideo",
+          "explicacion": "El yodo (solución saturada, 5 gotas cada 6 horas) bloquea síntesis y liberación hormonal, pero se inicia al menos 1 hora después de la tionamida."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ata2016",
+        "seccion": "Tabla 7 (Thyroid storm: drugs and doses); Recomendación 35",
+        "respaldo": "La tabla de la guía indica PTU 500-1000 mg de carga y luego 250 mg cada 4 horas (o metimazol 60-80 mg/día), propranolol 60-80 mg cada 4 horas, yoduro de potasio 5 gotas cada 6 horas sin iniciarlo hasta 1 hora después del antitiroideo, e hidrocortisona 300 mg IV de carga y luego 100 mg cada 8 horas."
+      },
+      "puntoClave": "Tormenta tiroidea: antitiroideo primero (PTU preferido), yodo al menos 1 hora después."
+    },
+    {
+      "id": "endo-hipertiroidismo-09",
+      "enunciado": "Mujer de 44 años, fumadora, con Graves y orbitopatía activa moderada a severa (proptosis y diplopía). ¿Qué tratamiento del hipertiroidismo debe evitarse?",
+      "alternativas": [
+        {
+          "texto": "Metimazol",
+          "explicacion": "Los antitiroideos son una opción preferida en orbitopatía activa moderada a severa."
+        },
+        {
+          "texto": "Yodo radiactivo",
+          "explicacion": "La ATA recomienda no usar radioyodo en orbitopatía activa moderada a severa o con riesgo visual."
+        },
+        {
+          "texto": "Tiroidectomía total",
+          "explicacion": "La cirugía es una opción preferida en este escenario."
+        },
+        {
+          "texto": "Propranolol",
+          "explicacion": "El beta-bloqueo está indicado en tirotoxicosis sintomática."
+        },
+        {
+          "texto": "Derivación a un programa de cesación tabáquica",
+          "explicacion": "Está recomendada: el tabaquismo, activo o pasivo, aumenta el riesgo de orbitopatía."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2016",
+        "seccion": "Recomendaciones 99, 100 y 107",
+        "respaldo": "En orbitopatía activa moderada a severa o con amenaza visual, la guía recomienda no indicar radioyodo y prefiere cirugía o antitiroideos. Además recomienda lograr pronto el eutiroidismo y derivar a cesación tabáquica."
+      },
+      "puntoClave": "Orbitopatía activa moderada a severa: no usar radioyodo."
+    },
+    {
+      "id": "endo-hipertiroidismo-10",
+      "enunciado": "Mujer de 27 años con 7 semanas de embarazo y diagnóstico nuevo de Graves: TSH <0,01 mUI/L, T4 libre elevada y TRAb positivos. ¿Cuál es el tratamiento indicado?",
+      "alternativas": [
+        {
+          "texto": "Metimazol en la menor dosis que mantenga la T4 libre en rango normal",
+          "explicacion": "Antes de las 16 semanas el metimazol se asocia a anomalías congénitas más graves que el PTU; se usa solo si no hay PTU, en la menor dosis posible."
+        },
+        {
+          "texto": "Yodo radiactivo tras confirmar con captación tiroidea",
+          "explicacion": "El radioyodo y los estudios con radioisótopos están contraindicados en el embarazo."
+        },
+        {
+          "texto": "Tiroidectomía total programada para el segundo trimestre",
+          "explicacion": "La tiroidectomía en el embarazo se reserva para casos excepcionales, como intolerancia grave o fracaso de los antitiroideos."
+        },
+        {
+          "texto": "Propiltiouracilo, con T4 libre en o algo sobre el tercio superior",
+          "explicacion": "Antes de las 16 semanas se prefiere PTU, con meta de T4 libre en o levemente sobre el tercio superior del rango, porque valores menores arriesgan hipotiroidismo fetal."
+        },
+        {
+          "texto": "Observar sin tratamiento hasta el segundo trimestre",
+          "explicacion": "El hipertiroidismo franco no debido a tirotoxicosis gestacional transitoria debe tratarse para acortar la tirotoxicosis."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tablas de recomendaciones 15 y 17; Tabla 4",
+        "respaldo": "La guía 2026 indica tratar el hipertiroidismo franco no gestacional en el embarazo, con meta de T4 libre en o levemente sobre el tercio superior del rango, y sugiere PTU si se inicia antitiroideo antes de las 16 semanas; las anomalías congénitas son más graves con metimazol."
+      },
+      "puntoClave": "Graves en embarazo antes de las 16 semanas: PTU; meta T4 libre en o levemente sobre el tercio superior."
+    },
+    {
+      "id": "endo-hipertiroidismo-11",
+      "enunciado": "Mujer de 24 años con 9 semanas de embarazo e hiperémesis gravídica. TSH 0,05 mUI/L, T4 libre levemente elevada, TRAb negativos, sin bocio ni orbitopatía. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "No dar antitiroideos; propranolol solo si hay palpitaciones",
+          "explicacion": "La tirotoxicosis gestacional transitoria mediada por hCG no se trata con antitiroideos; se maneja la hiperémesis."
+        },
+        {
+          "texto": "Propiltiouracilo en dosis baja hasta la semana 16",
+          "explicacion": "Los antitiroideos no están indicados en la tirotoxicosis gestacional transitoria y exponen al feto sin beneficio."
+        },
+        {
+          "texto": "Metimazol en dosis baja hasta normalizar la T4 libre",
+          "explicacion": "No hay indicación de antitiroideos y el metimazol además es teratogénico en el primer trimestre."
+        },
+        {
+          "texto": "Cintigrafía tiroidea para descartar Graves",
+          "explicacion": "Los estudios con radioisótopos están contraindicados en el embarazo."
+        },
+        {
+          "texto": "Ecografía tiroidea con Doppler para diferenciarla de Graves",
+          "explicacion": "La guía 2026 no sugiere la ecografía para distinguir tirotoxicosis gestacional de Graves; ayudan la clínica y los TRAb."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tablas de recomendaciones 13 y 15; Tabla 2",
+        "respaldo": "La guía 2026 recomienda no tratar con antitiroideos el hipertiroidismo subclínico ni la tirotoxicosis gestacional transitoria, permitiendo propranolol para las palpitaciones; contraindica la cintigrafía en el embarazo y no sugiere ecografía para diferenciarla de Graves."
+      },
+      "puntoClave": "Tirotoxicosis gestacional transitoria (hCG): sin antitiroideos; propranolol si hay palpitaciones."
+    },
+    {
+      "id": "endo-hipertiroidismo-12",
+      "enunciado": "Mujer de 70 años, posmenopáusica, sin estrógenos ni bisfosfonatos. TSH <0,1 mUI/L en dos controles con T4 libre y T3 normales; asintomática. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Observar sin estudiar la causa",
+          "explicacion": "La observación sin estudio se acepta con TSH de 0,1 o más en menores de 65 años sin cardiopatía ni osteoporosis."
+        },
+        {
+          "texto": "Estudiar la causa y tratar según la etiología",
+          "explicacion": "Con TSH persistentemente menor de 0,1 se recomienda tratar el hipertiroidismo subclínico, según su causa, a toda persona de 65 años o más y a posmenopáusicas sin estrógenos ni bisfosfonatos."
+        },
+        {
+          "texto": "Tratar solo si aparece fibrilación auricular",
+          "explicacion": "La guía recomienda tratar antes de las complicaciones en este grupo de riesgo."
+        },
+        {
+          "texto": "Indicar yodo radiactivo sin determinar la etiología",
+          "explicacion": "El tratamiento debe basarse en la causa, que primero hay que determinar."
+        },
+        {
+          "texto": "Beta-bloqueo indefinido como único tratamiento",
+          "explicacion": "El beta-bloqueo es sintomático y la paciente está asintomática; no trata la causa."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2016",
+        "seccion": "Recomendaciones 73, 76 y 77",
+        "respaldo": "Con TSH persistentemente menor de 0,1 mU/L, la guía recomienda tratar el hipertiroidismo subclínico en mayores de 65 años, con factores de riesgo cardíaco, cardiopatía u osteoporosis, en posmenopáusicas sin estrógenos ni bisfosfonatos y en sintomáticos, según la etiología."
+      },
+      "puntoClave": "TSH persistentemente menor de 0,1 en 65 años o más: tratar el hipertiroidismo subclínico según su causa."
+    }
+  ]
+}

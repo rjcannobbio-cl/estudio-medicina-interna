@@ -39,7 +39,7 @@ for (const esp of readdirSync(dirContenido).sort()) {
     const r = t.resumen || {};
     for (const s of ['fisiopatologia', 'diagnostico', 'estudio', 'tratamiento', 'seguimiento']) {
       if (!r[s]) { err(`resumen sin sección ${s}`); continue; }
-      if (r[s].fuente && !refs.has(r[s].fuente)) err(`resumen.${s}.fuente "${r[s].fuente}" no está en fuentes`);
+      for (const ref of [].concat(r[s].fuente || [])) if (!refs.has(ref)) err(`resumen.${s}.fuente "${ref}" no está en fuentes`);
     }
     if (r.fisiopatologia && !r.fisiopatologia.texto) err('fisiopatología sin texto');
     for (const s of ['diagnostico', 'estudio', 'tratamiento', 'seguimiento']) {

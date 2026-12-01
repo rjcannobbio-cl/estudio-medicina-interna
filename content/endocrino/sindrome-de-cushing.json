@@ -1,0 +1,561 @@
+{
+  "id": "endo-sindrome-de-cushing",
+  "especialidad": "Endocrinología",
+  "tema": "Síndrome de Cushing",
+  "orden": 9,
+  "fuentes": [
+    {
+      "id": "es2008",
+      "sociedad": "Endocrine Society",
+      "guia": "The Diagnosis of Cushing's Syndrome",
+      "anio": 2008,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
+    },
+    {
+      "id": "es2015",
+      "sociedad": "Endocrine Society",
+      "guia": "Treatment of Cushing's Syndrome",
+      "anio": 2015,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4525003/"
+    },
+    {
+      "id": "pit2021",
+      "sociedad": "Pituitary Society",
+      "guia": "Consensus on diagnosis and management of Cushing's disease: a guideline update (Lancet Diabetes Endocrinol)",
+      "anio": 2021,
+      "url": "https://doi.org/10.1016/S2213-8587(21)00235-7"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El síndrome de Cushing (SC) es la exposición crónica a exceso de glucocorticoides. Siempre se descarta primero el uso de glucocorticoides exógenos; la forma endógena puede ser ACTH-dependiente (adenoma corticotropo hipofisario, es decir, enfermedad de Cushing, o tumor ectópico productor de ACTH) o suprarrenal. Las pruebas diagnósticas detectan tres alteraciones: pérdida del nadir nocturno del cortisol (cortisol salival nocturno), falla de la retroalimentación negativa (supresión con dexametasona) y aumento del cortisol biodisponible (cortisol libre urinario). Los adenomas corticotropos suelen conservar la inhibición con dosis altas de dexametasona y sobreexpresan receptores de CRH y V1b, por lo que responden a CRH y desmopresina; la mayoría de los tumores ectópicos no lo hacen, aunque los neuroendocrinos bien diferenciados pueden dar falsos positivos. El hipercortisolismo produce hipercoagulabilidad (riesgo de tromboembolismo más de 10 veces mayor que en cirugía de adenomas no funcionantes), diabetes, HTA, osteoporosis con fracturas y miopatía.",
+      "esquema": [
+        "Adenoma corticotropo, tumor ectópico productor de ACTH o tumor suprarrenal",
+        "Cortisol elevado sin ritmo circadiano y sin supresión por retroalimentación",
+        "Fenotipo cushingoide, diabetes, HTA, osteoporosis, infecciones y tromboembolismo"
+      ],
+      "fuente": "pit2021",
+      "seccion": "Diagnosis of CS: laboratory tests; Distinguishing between CD and ectopic ACTH-dependent CS; Complications of CD"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Antes de cualquier examen, **historia farmacológica completa** para excluir glucocorticoides exógenos: cremas, productos herbales, inyecciones y acetato de megestrol (Rec. 3.1).",
+        "Estudiar a: pacientes con rasgos inusuales para su edad (osteoporosis, HTA), con múltiples rasgos progresivos (sobre todo los más discriminantes), niños con caída del percentil de talla y aumento de peso, e incidentaloma suprarrenal compatible con adenoma (Rec. 3.2). No se recomienda el tamizaje masivo (Rec. 3.3).",
+        "Rasgos que mejor discriminan: equimosis fáciles, plétora facial, miopatía proximal y estrías rojo-violáceas de más de 1 cm (Tabla 1).",
+        "Prueba inicial (una de ellas): cortisol libre urinario de 24 h (≥2 muestras), cortisol salival nocturno (≥2 muestras), supresión nocturna con 1 mg de dexametasona o dexametasona 2 mg/día por 48 h (Rec. 3.4).",
+        "No usar para el diagnóstico: cortisol sérico al azar, ACTH plasmática, 17-cetoesteroides urinarios, test de tolerancia a la insulina, test de loperamida ni pruebas etiológicas como imágenes o supresión con 8 mg (Rec. 3.5).",
+        "Resultado anormal: segundo test recomendado; si ambos son anormales y concordantes, estudio etiológico; si son discordantes, más estudio y seguimiento (Rec. 3.9).",
+        "Situaciones especiales: embarazo → cortisol libre urinario (solo cuenta si supera 3 veces el límite en 2.º-3.er trimestre); antiepilépticos inductores → no usar dexametasona; insuficiencia renal grave → dexametasona 1 mg; SC cíclico → cortisol libre urinario o salival nocturno; incidentaloma → dexametasona 1 mg o salival nocturno (Rec. 4.1-4.5).",
+        "Los estrógenos orales elevan la CBG y dan falsos positivos en pruebas de cortisol sérico; si es posible, suspenderlos 6 semanas antes. El cortisol libre urinario no se afecta."
+      ],
+      "tabla": {
+        "columnas": [
+          "Prueba",
+          "Resultado anormal"
+        ],
+        "filas": [
+          [
+            "Dexametasona 1 mg a las 23-24 h; cortisol sérico a las 8 h",
+            "Cortisol >1,8 µg/dL (50 nmol/L)"
+          ],
+          [
+            "Cortisol salival nocturno (23-24 h, 2 noches)",
+            ">145 ng/dL (4 nmol/L)"
+          ],
+          [
+            "Cortisol libre urinario de 24 h (≥2 recolecciones)",
+            "Sobre el límite superior del ensayo; verificar volumen y creatinina urinaria"
+          ],
+          [
+            "Cortisol sérico de medianoche (segundo test)",
+            "Dormido >1,8 µg/dL o despierto >7,5 µg/dL"
+          ]
+        ]
+      },
+      "fuente": "es2008",
+      "seccion": "Recomendaciones 3.1-4.5, Tabla 1 y Figura 1"
+    },
+    "estudio": {
+      "puntos": [
+        "La resonancia magnética es el examen de elección para el adenoma corticotropo; se sugiere 3T sobre 1,5T. Cerca de un tercio de las RM resulta negativa en enfermedad de Cushing.",
+        "Ninguna prueba aislada ni combinación distingue con certeza origen hipofisario de ectópico: decidir con clínica y exámenes en conjunto.",
+        "**Adenoma ≥10 mm** con pruebas dinámicas concordantes con enfermedad de Cushing: **no se necesita cateterismo de senos petrosos (IPSS)**. Lesión <6 mm o sin lesión: IPSS en todos. Lesión de 6-9 mm: la mayoría de los expertos recomienda IPSS.",
+        "IPSS: gradiente de ACTH central/periférico **<2 basal o <3 tras estímulo** sugiere tumor ectópico. Debe hacerse en centro especializado y con el paciente en fase de hipercortisolismo; la prolactina ayuda a descartar falsos negativos.",
+        "El IPSS no sirve para diagnosticar hipercortisolismo (el gradiente se superpone con sanos y pseudo-Cushing) ni es fiable para lateralizar el tumor dentro de la hipófisis.",
+        "Si no hay acceso rápido a RM y la sospecha de ectópico es alta (hombre con cortisol libre urinario muy alto o hipokalemia profunda): TC de cuello a pelvis de cortes finos. El 68Ga-DOTATATE PET localiza cerca del 65% de los tumores ectópicos.",
+        "Pseudo-Cushing (depresión, alcoholismo, obesidad, SOP): alteraciones leves, cortisol libre urinario casi siempre bajo 3 veces el límite superior; considerar la duración de los síntomas y repetir pruebas, con control a 3-6 meses."
+      ],
+      "tabla": {
+        "columnas": [
+          "Hallazgo en SC ACTH-dependiente",
+          "Conducta"
+        ],
+        "filas": [
+          [
+            "RM con adenoma ≥10 mm y pruebas dinámicas concordantes",
+            "Cirugía transesfenoidal sin IPSS"
+          ],
+          [
+            "RM con lesión de 6-9 mm",
+            "IPSS sugerido por la mayoría de los expertos"
+          ],
+          [
+            "RM sin lesión o lesión <6 mm",
+            "IPSS"
+          ],
+          [
+            "Gradiente IPSS <2 basal o <3 post estímulo",
+            "Sospechar tumor ectópico: TC de cuello a pelvis, 68Ga-DOTATATE PET"
+          ]
+        ]
+      },
+      "fuente": "pit2021",
+      "seccion": "Imaging and tumor localization; Distinguishing between CD and ectopic ACTH-dependent CS; Ruling out pseudo-CS"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Objetivo en SC manifiesto: normalizar el cortisol o su acción y tratar las comorbilidades (Rec. 1.1). No tratar sin diagnóstico confirmado ni con alteraciones limítrofes sin signos específicos (Rec. 1.2-1.3).",
+        "Primera línea: **resecar la lesión primaria** (Rec. 3.1): adrenalectomía unilateral en enfermedad suprarrenal benigna unilateral (3.1a), resección del tumor ectópico (3.1b) y **adenomectomía selectiva transesfenoidal** en enfermedad de Cushing (3.1c).",
+        "Tras cirugía hipofisaria: sodio varias veces entre los días 5 y 14 (hiponatremia típica días 5-10), T4 libre y prolactina en 1-2 semanas, RM a los 1-3 meses (Rec. 3.1ci-ciii).",
+        "Remisión según ES 2015: cortisol matinal **<5 µg/dL (138 nmol/L)** (o cortisol libre urinario 10-20 µg/día) dentro de 7 días de la resección selectiva; tras adenoma suprarrenal suele ser <1,8 µg/dL. El consenso de la Pituitary Society 2021 usa un corte más estricto (<2 µg/dL) tras cirugía hipofisaria. Hipocortisolémicos: reemplazo glucocorticoide y educación en insuficiencia suprarrenal (Rec. 5.1).",
+        "Comorbilidades: tratar diabetes, HTA, hipokalemia, infecciones, dislipidemia, osteoporosis y trastornos psiquiátricos (Rec. 2.2); evaluar riesgo de tromboembolismo y considerar profilaxis perioperatoria (Rec. 2.4-2.5); vacunas contra influenza, herpes zóster y neumococo (Rec. 2.6).",
+        "Segunda línea en ACTH-dependiente no curado: decisión compartida entre reoperación, radioterapia, fármacos y adrenalectomía bilateral (Rec. 6.1).",
+        "Inhibidores de la esteroidogénesis (ketoconazol, metirapona, mitotano; etomidato IV en el paciente grave que no puede tomar fármacos orales): segunda línea en enfermedad de Cushing, primaria en ectópico y adyuvante en carcinoma suprarrenal (Rec. 6.4). Ketoconazol: vigilar transaminasas.",
+        "Mifepristona (antagonista del receptor glucocorticoide): sugerida en diabetes o intolerancia a la glucosa; se titula por clínica porque el cortisol no sirve para monitorizar; produce hipokalemia.",
+        "Adrenalectomía bilateral: en ectópico oculto o metastásico, o como rescate cuando no se logra control médico (Rec. 6.1a); luego, vigilancia de progresión corticotropa (síndrome de Nelson) con RM y ACTH (Rec. 6.1b)."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Hipercortisolismo confirmado: definir origen"
+        },
+        {
+          "si": "¿Lesión suprarrenal unilateral benigna?",
+          "entonces": "Adrenalectomía unilateral por cirujano experimentado",
+          "sino": "Estudiar SC ACTH-dependiente (RM, pruebas dinámicas, IPSS)"
+        },
+        {
+          "si": "¿Enfermedad de Cushing?",
+          "entonces": "Adenomectomía transesfenoidal selectiva",
+          "sino": "Localizar y resecar el tumor ectópico"
+        },
+        {
+          "si": "¿Cortisol matinal <5 µg/dL en los primeros 7 días?",
+          "entonces": "Remisión: reemplazo glucocorticoide, educación y seguimiento de por vida",
+          "sino": "Hipercortisolismo persistente: reoperación, radioterapia, fármacos o adrenalectomía bilateral"
+        }
+      ],
+      "fuente": "es2015",
+      "seccion": "Recomendaciones 1.1-6.4"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Remisión tras cirugía hipofisaria según la Pituitary Society 2021, definida como cortisol postoperatorio <2 µg/dL (55 nmol/L): cerca del 80% de los microadenomas y el 60% de los macroadenomas con cirujano experimentado (la guía ES 2015, con su corte de <5 µg/dL, reporta 73-76% y ~43%). Requiere glucocorticoides hasta que se recupere el eje, habitualmente 6-12 meses (ES 2015).",
+        "La recurrencia va del 5% al 35%: la mitad aparece en los primeros 5 años y el resto hasta 10 años o más. **Vigilancia de por vida.**",
+        "**Cortisol salival nocturno anual** desde la recuperación del eje: es la prueba más sensible para recurrencia y se altera antes que la supresión con dexametasona y el cortisol libre urinario.",
+        "Con inhibidores de la esteroidogénesis: RM a los 6-12 meses de iniciar y luego cada pocos años; controlar ACTH, porque alzas progresivas pueden indicar crecimiento tumoral.",
+        "Tras adrenalectomía bilateral: ACTH plasmática y RM seriadas desde los 6 meses para pesquisar progresión del tumor corticotropo.",
+        "Evaluar riesgo óseo y de fractura en todos; considerar bisfosfonatos en enfermedad persistente aunque la densitometría sea normal. Rehabilitación física por la miopatía, que no se resuelve sola."
+      ],
+      "fuente": "pit2021",
+      "seccion": "Pituitary surgery; Monitoring for recurrence; Medical therapy; Bilateral adrenalectomy; Panel 1"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-sindrome-de-cushing-01",
+      "enunciado": "Mujer de 41 años con HTA y diabetes de reciente diagnóstico, estrías rojo-violáceas de 1,5 cm en el abdomen, equimosis fáciles y debilidad proximal. Se sospecha síndrome de Cushing. ¿Cuál es el primer paso antes de solicitar exámenes?",
+      "alternativas": [
+        {
+          "texto": "RM de hipófisis con contraste para buscar un microadenoma",
+          "explicacion": "Las imágenes son estudio etiológico y no deben usarse para diagnosticar el síndrome."
+        },
+        {
+          "texto": "Medir ACTH plasmática matinal para orientar el origen",
+          "explicacion": "La ACTH no se usa para diagnosticar el síndrome; se reserva para el estudio etiológico."
+        },
+        {
+          "texto": "Historia dirigida a glucocorticoides exógenos (cremas, inyecciones)",
+          "explicacion": "Hay que excluir el uso exógeno antes de cualquier prueba bioquímica."
+        },
+        {
+          "texto": "Test de supresión con 8 mg de dexametasona a medianoche",
+          "explicacion": "Es una prueba etiológica que la guía desaconseja para el diagnóstico."
+        },
+        {
+          "texto": "TC de abdomen con protocolo suprarrenal para buscar un adenoma productor",
+          "explicacion": "Buscar una lesión suprarrenal antes de confirmar hipercortisolismo puede llevar a hallazgos incidentales sin relación."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Recomendación 3.1",
+        "respaldo": "La guía recomienda excluir el uso de glucocorticoides exógenos con una historia farmacológica completa antes de iniciar el estudio bioquímico, recordando productos como cremas, hierbas, inyecciones y megestrol."
+      },
+      "puntoClave": "Sospecha de Cushing: primero descartar glucocorticoides exógenos (cremas, inyecciones, productos herbales)."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-02",
+      "enunciado": "¿Cuál de las siguientes es una prueba inicial recomendada para el diagnóstico de síndrome de Cushing?",
+      "alternativas": [
+        {
+          "texto": "Cortisol plasmático matinal aislado",
+          "explicacion": "La guía recomienda no usar cortisol sérico al azar para el diagnóstico."
+        },
+        {
+          "texto": "ACTH plasmática",
+          "explicacion": "No sirve para diagnosticar hipercortisolismo; se usa después, para definir la causa."
+        },
+        {
+          "texto": "Test de supresión con 8 mg de dexametasona",
+          "explicacion": "Es una prueba etiológica y no de tamizaje."
+        },
+        {
+          "texto": "17-cetoesteroides urinarios",
+          "explicacion": "La guía recomienda expresamente no usarlos."
+        },
+        {
+          "texto": "Cortisol salival nocturno en dos noches",
+          "explicacion": "Es una de las cuatro pruebas iniciales recomendadas, junto con el cortisol libre urinario y las supresiones con dexametasona."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Recomendaciones 3.4-3.5",
+        "respaldo": "Como prueba inicial se usa una de estas: cortisol libre urinario (al menos dos), cortisol salival nocturno (dos), supresión nocturna con 1 mg o dexametasona 2 mg/día por 48 horas; no se recomiendan cortisol al azar, ACTH, 17-cetoesteroides ni el test de 8 mg."
+      },
+      "puntoClave": "Tamizaje de Cushing: CLU 24 h (≥2), cortisol salival nocturno (≥2) o supresión con dexametasona."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-03",
+      "enunciado": "En la prueba de supresión nocturna con 1 mg de dexametasona, ¿sobre qué valor de cortisol sérico matinal se considera que no hubo supresión normal?",
+      "alternativas": [
+        {
+          "texto": "1,8 µg/dL (50 nmol/L)",
+          "explicacion": "Bajo 1,8 µg/dL es una supresión normal y sobre ese valor sugiere Cushing."
+        },
+        {
+          "texto": "5 µg/dL (138 nmol/L)",
+          "explicacion": "La guía menciona que un corte de 5 µg/dL sube la especificidad sobre 95%, pero a costa de perder sensibilidad; por eso recomienda 1,8 µg/dL."
+        },
+        {
+          "texto": "7,5 µg/dL (207 nmol/L)",
+          "explicacion": "Es el corte del cortisol sérico de medianoche con el paciente despierto, otra prueba."
+        },
+        {
+          "texto": "10 µg/dL (276 nmol/L)",
+          "explicacion": "No es un corte del test de dexametasona; dejaría sin diagnóstico a muchos pacientes."
+        },
+        {
+          "texto": "18 µg/dL (497 nmol/L)",
+          "explicacion": "Es el corte del peak de cortisol en el test de ACTH para insuficiencia suprarrenal."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Figura 1 y comentarios a la Recomendación 3.4",
+        "respaldo": "Un cortisol sérico matinal sobre 1,8 µg/dL (50 nmol/L) tras 1 mg de dexametasona nocturna sugiere síndrome de Cushing; bajo ese nivel la supresión es normal."
+      },
+      "puntoClave": "DST 1 mg: cortisol 8 h >1,8 µg/dL = falta de supresión."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-04",
+      "enunciado": "Mujer de 32 años, obesa, usuaria de anticonceptivo oral combinado. Por sospecha de Cushing se realiza supresión con 1 mg de dexametasona: cortisol matinal 4,2 µg/dL. No tiene rasgos discriminantes de Cushing. ¿Cuál es la interpretación más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Confirma síndrome de Cushing; corresponde medir ACTH y pedir RM de hipófisis",
+          "explicacion": "Un solo test anormal no confirma el diagnóstico y las imágenes no se piden antes de confirmar."
+        },
+        {
+          "texto": "Confirma Cushing ACTH-independiente; corresponde TC suprarrenal de cortes finos",
+          "explicacion": "La prueba no define el origen y puede ser un falso positivo."
+        },
+        {
+          "texto": "Es normal, porque el corte es 5 µg/dL",
+          "explicacion": "El corte de supresión es 1,8 µg/dL; el problema aquí es un probable falso positivo, no un valor normal."
+        },
+        {
+          "texto": "Posible falso positivo por estrógenos (CBG alta): usar cortisol libre urinario",
+          "explicacion": "Los estrógenos orales elevan la CBG y alteran las pruebas de cortisol sérico; el cortisol libre urinario no se afecta."
+        },
+        {
+          "texto": "Debe repetirse con 8 mg de dexametasona para confirmar el hipercortisolismo",
+          "explicacion": "La supresión con 8 mg es etiológica y no resuelve si existe hipercortisolismo."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Factores que alteran las pruebas: estrógenos y CBG",
+        "respaldo": "Los estrógenos orales aumentan la globulina transportadora de cortisol y pueden dar falsos positivos en las pruebas con cortisol sérico; cerca de la mitad de las usuarias de anticonceptivos tiene un test de supresión falso positivo. Se aconseja suspenderlos unas 6 semanas antes; el cortisol libre urinario no se altera."
+      },
+      "puntoClave": "Anticonceptivo oral = CBG alta = DST falso positivo; usar CLU o suspender el estrógeno 6 semanas."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-05",
+      "enunciado": "Hombre de 36 años con epilepsia en tratamiento con carbamazepina, con aumento de peso, HTA y plétora facial. ¿Qué prueba inicial es la más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Supresión nocturna con 1 mg de dexametasona, con corte de 1,8 µg/dL",
+          "explicacion": "Los anticonvulsivantes inductores aceleran el metabolismo de la dexametasona y dan falsos positivos."
+        },
+        {
+          "texto": "Cortisol libre urinario de 24 h o cortisol salival nocturno",
+          "explicacion": "Con antiepilépticos inductores se usan mediciones de cortisol sin supresión."
+        },
+        {
+          "texto": "Dexametasona 2 mg/día por 48 horas",
+          "explicacion": "También depende de la dexametasona y se afecta igual por la inducción enzimática."
+        },
+        {
+          "texto": "Test de supresión con 8 mg de dexametasona",
+          "explicacion": "Es una prueba etiológica y además se altera con inductores."
+        },
+        {
+          "texto": "ACTH plasmática matinal",
+          "explicacion": "No es una prueba diagnóstica de hipercortisolismo."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Recomendación 4.2",
+        "respaldo": "En pacientes con epilepsia que reciben anticonvulsivantes inductores (fenitoína, carbamazepina, fenobarbital) se recomienda no usar pruebas con dexametasona y medir cortisol no suprimido en sangre, saliva u orina."
+      },
+      "puntoClave": "Antiepilépticos inductores: no usar dexametasona; tamizar con CLU o cortisol salival nocturno."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-06",
+      "enunciado": "Embarazada de 26 semanas con HTA de inicio precoz, estrías violáceas anchas y miopatía proximal. ¿Qué prueba se recomienda y cómo se interpreta?",
+      "alternativas": [
+        {
+          "texto": "Supresión con 1 mg de dexametasona con el corte habitual de 1,8 µg/dL",
+          "explicacion": "En el embarazo se recomienda no usar inicialmente pruebas con dexametasona."
+        },
+        {
+          "texto": "Cortisol sérico matinal aislado",
+          "explicacion": "El cortisol al azar no sirve para el diagnóstico, menos con la CBG elevada del embarazo."
+        },
+        {
+          "texto": "Cortisol libre urinario; solo cuenta si supera 3 veces el límite (2.º-3.er trimestre)",
+          "explicacion": "El cortisol libre urinario sube normalmente hacia el término, por eso se exige más de 3 veces el límite."
+        },
+        {
+          "texto": "Cortisol libre urinario de 24 h, interpretado con el límite superior habitual de no embarazadas",
+          "explicacion": "Generaría falsos positivos, porque el cortisol urinario aumenta fisiológicamente en el embarazo."
+        },
+        {
+          "texto": "IPSS para definir el diagnóstico",
+          "explicacion": "El IPSS no diagnostica hipercortisolismo; solo localiza el origen una vez confirmado."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Recomendación 4.1",
+        "respaldo": "En la embarazada se recomienda usar cortisol libre urinario y no pruebas con dexametasona en la evaluación inicial; en el segundo y tercer trimestre solo valores sobre 3 veces el límite superior se consideran indicativos."
+      },
+      "puntoClave": "Cushing en el embarazo: CLU; significativo solo si >3 veces el límite en el 2.º-3.er trimestre."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-07",
+      "enunciado": "Mujer de 44 años operada de enfermedad de Cushing hace 3 años, en remisión y con el eje ya recuperado. ¿Cómo se recomienda vigilar la recurrencia?",
+      "alternativas": [
+        {
+          "texto": "No requiere más estudio si el cortisol postoperatorio fue indetectable",
+          "explicacion": "Un cortisol postoperatorio muy bajo define remisión, pero no excluye una recurrencia tardía."
+        },
+        {
+          "texto": "RM de hipófisis anual como única herramienta",
+          "explicacion": "La recurrencia se pesquisa con pruebas bioquímicas; la RM no reemplaza el estudio hormonal."
+        },
+        {
+          "texto": "Cortisol libre urinario cada 5 años por 10 años",
+          "explicacion": "La vigilancia es de por vida y el cortisol libre urinario suele ser la última prueba en alterarse."
+        },
+        {
+          "texto": "ACTH plasmática cada 6 meses",
+          "explicacion": "La ACTH no es la prueba recomendada para detectar recurrencia."
+        },
+        {
+          "texto": "Cortisol salival nocturno anual, de por vida",
+          "explicacion": "Es la prueba más sensible para recurrencia y se recomienda anualmente tras la recuperación del eje."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "pit2021",
+        "seccion": "Monitoring for recurrence: clinical considerations and recommendations",
+        "respaldo": "El consenso recomienda vigilancia de por vida; el cortisol salival nocturno es la prueba más sensible para recurrencia, debe hacerse cada año tras la recuperación del eje y suele alterarse antes que la supresión con dexametasona y el cortisol libre urinario."
+      },
+      "puntoClave": "Recurrencia de enfermedad de Cushing: cortisol salival nocturno anual, de por vida."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-08",
+      "enunciado": "Hombre de 47 años con síndrome de Cushing ACTH-dependiente confirmado. La RM de hipófisis muestra un adenoma de 12 mm y las pruebas de estímulo con CRH y desmopresina son concordantes con origen hipofisario. ¿Cuál es el paso siguiente?",
+      "alternativas": [
+        {
+          "texto": "Cirugía transesfenoidal sin cateterismo de senos petrosos",
+          "explicacion": "Con adenoma de 10 mm o más y pruebas dinámicas concordantes, el IPSS no es necesario."
+        },
+        {
+          "texto": "Cateterismo de senos petrosos inferiores antes de operar",
+          "explicacion": "El consenso lo reserva para lesiones menores de 10 mm o resultados discordantes."
+        },
+        {
+          "texto": "68Ga-DOTATATE PET para descartar un tumor ectópico productor de ACTH",
+          "explicacion": "Se usa cuando se sospecha origen ectópico, no con un estudio concordante con enfermedad de Cushing."
+        },
+        {
+          "texto": "Adrenalectomía bilateral",
+          "explicacion": "Es un tratamiento de último recurso, no la primera línea en enfermedad de Cushing."
+        },
+        {
+          "texto": "Radioterapia hipofisaria como primera opción",
+          "explicacion": "La radioterapia se usa principalmente tras cirugía fallida o recurrencia."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "pit2021",
+        "seccion": "Distinguishing between CD and ectopic ACTH-dependent CS: clinical considerations and recommendations",
+        "respaldo": "Si la RM muestra un tumor hipofisario de 10 mm o más y las pruebas dinámicas son compatibles con enfermedad de Cushing, el consenso considera que no se requiere IPSS para el diagnóstico."
+      },
+      "puntoClave": "Adenoma ≥10 mm + pruebas dinámicas concordantes: no requiere IPSS."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-09",
+      "enunciado": "Mujer de 35 años con síndrome de Cushing ACTH-dependiente confirmado. La RM de hipófisis 3T muestra una imagen dudosa de 4 mm. ¿Cuál es la conducta recomendada para distinguir origen hipofisario de ectópico?",
+      "alternativas": [
+        {
+          "texto": "Cirugía transesfenoidal directa, ya que hay lesión visible",
+          "explicacion": "Una lesión menor de 6 mm puede ser un incidentaloma; el consenso indica IPSS en todos estos casos."
+        },
+        {
+          "texto": "Repetir la RM en un resonador de 7T",
+          "explicacion": "El consenso no justifica reimágenes en 7T cuando la RM 1,5T/3T es negativa o dudosa."
+        },
+        {
+          "texto": "Supresión con 8 mg de dexametasona como prueba definitiva",
+          "explicacion": "Tiene baja exactitud global y ninguna prueba aislada distingue con certeza el origen."
+        },
+        {
+          "texto": "Cateterismo bilateral de senos petrosos inferiores",
+          "explicacion": "Con lesión menor de 6 mm o sin lesión, todos los pacientes deben ir a IPSS."
+        },
+        {
+          "texto": "Adrenalectomía bilateral para control definitivo",
+          "explicacion": "No es la conducta inicial; primero se define el origen para resecar la lesión primaria."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "pit2021",
+        "seccion": "Distinguishing between CD and ectopic ACTH-dependent CS: clinical considerations and recommendations",
+        "respaldo": "Hubo consenso en que todos los pacientes con lesiones menores de 6 mm deben realizarse IPSS, mientras que con lesiones de 6-9 mm la mayoría de los expertos lo recomienda para confirmar el diagnóstico."
+      },
+      "puntoClave": "SC ACTH-dependiente con RM negativa o lesión <6 mm: IPSS."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-10",
+      "enunciado": "En un paciente con síndrome de Cushing ACTH-dependiente que se somete a cateterismo de senos petrosos inferiores, ¿qué resultado sugiere un tumor ectópico productor de ACTH?",
+      "alternativas": [
+        {
+          "texto": "Gradiente de ACTH entre ambos senos petrosos mayor de 1,4",
+          "explicacion": "El gradiente entre lados intenta lateralizar el adenoma y no es fiable; no orienta a origen ectópico."
+        },
+        {
+          "texto": "Gradiente de ACTH central/periférico <2 basal o <3 tras estímulo",
+          "explicacion": "Un gradiente bajo esos valores sugiere origen ectópico, aunque existen falsos negativos y positivos."
+        },
+        {
+          "texto": "Gradiente central/periférico ≥3 tras estímulo con CRH o desmopresina",
+          "explicacion": "Un gradiente de ese nivel apoya origen hipofisario."
+        },
+        {
+          "texto": "Cortisol periférico suprimido durante el procedimiento",
+          "explicacion": "Al revés: el paciente debe estar hipercortisolémico al momento del IPSS para que el resultado sea válido."
+        },
+        {
+          "texto": "Prolactina elevada en los senos petrosos",
+          "explicacion": "La prolactina sirve para verificar el cateterismo y descartar falsos negativos, no indica origen ectópico."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "pit2021",
+        "seccion": "Distinguishing between CD and ectopic ACTH-dependent CS: background",
+        "respaldo": "Un gradiente de ACTH central a periférico menor de 2 antes o menor de 3 después del estímulo sugiere tumor ectópico; la prolactina mejora la exactitud y el paciente debe estar en hipercortisolismo durante el examen."
+      },
+      "puntoClave": "IPSS: gradiente central/periférico <2 basal o <3 post estímulo = sospecha de ectópico."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-11",
+      "enunciado": "Hombre de 39 años operado por adenomectomía transesfenoidal por enfermedad de Cushing. Al tercer día postoperatorio el cortisol sérico matinal es 1,4 µg/dL y presenta astenia y náuseas. ¿Cuál es la interpretación y conducta?",
+      "alternativas": [
+        {
+          "texto": "Remisión: reemplazo glucocorticoide y educación en insuficiencia suprarrenal",
+          "explicacion": "Un cortisol bajo en la primera semana indica remisión; el paciente hipocortisolémico requiere reemplazo y educación."
+        },
+        {
+          "texto": "Cirugía fallida: iniciar ketoconazol",
+          "explicacion": "Un cortisol bajo indica remisión, no persistencia; un inhibidor de esteroidogénesis empeoraría el déficit."
+        },
+        {
+          "texto": "Es esperable tras la cirugía; observar sin tratamiento hasta el control en 3 meses",
+          "explicacion": "Con cortisol bajo y síntomas se debe dar reemplazo glucocorticoide."
+        },
+        {
+          "texto": "Indicar adrenalectomía bilateral por riesgo de recurrencia",
+          "explicacion": "No hay indicación; la adrenalectomía bilateral se reserva para enfermedad no controlada."
+        },
+        {
+          "texto": "Iniciar fludrocortisona como único tratamiento",
+          "explicacion": "El déficit es de cortisol por supresión del eje; requiere glucocorticoide."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2015",
+        "seccion": "Postoperative initial remission y Recomendación 5.1",
+        "respaldo": "Un cortisol sérico matinal menor de 5 µg/dL dentro de 7 días de la resección selectiva se asocia a remisión; a los pacientes hipocortisolémicos se les recomienda reemplazo glucocorticoide y educación sobre insuficiencia suprarrenal."
+      },
+      "puntoClave": "Post cirugía de Cushing: cortisol matinal <5 µg/dL en la primera semana = remisión; dar reemplazo y educar."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-12",
+      "enunciado": "Mujer de 58 años con síndrome de Cushing ectópico grave, hospitalizada en UCI con sepsis, hipokalemia profunda y sin posibilidad de vía oral. Se necesita bajar el cortisol con rapidez. ¿Qué fármaco es el más adecuado?",
+      "alternativas": [
+        {
+          "texto": "Cabergolina oral",
+          "explicacion": "Es menos eficaz y de inicio lento; se considera en enfermedad leve con tumor hipofisario residual."
+        },
+        {
+          "texto": "Mifepristona oral",
+          "explicacion": "Es oral, puede agravar la hipokalemia y el cortisol no sirve para monitorizar su efecto."
+        },
+        {
+          "texto": "Etomidato intravenoso",
+          "explicacion": "Actúa rápido y es la opción intravenosa en el paciente grave que no puede tomar fármacos orales."
+        },
+        {
+          "texto": "Pasireotida subcutánea",
+          "explicacion": "Aunque no es oral, actúa sobre el adenoma corticotropo hipofisario, no logra un control rápido y causa hiperglicemia frecuente; no sirve en el ectópico."
+        },
+        {
+          "texto": "Mitotano oral",
+          "explicacion": "Su inicio de acción es lento."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "pit2021",
+        "seccion": "Panel 2 y Initial treatment selection for medical therapy",
+        "respaldo": "Cuando se necesita normalizar rápido el cortisol se recomienda un inhibidor de la esteroidogénesis: osilodrostat y metirapona son los orales más rápidos, y el etomidato puede usarse por vía intravenosa en casos muy graves u hospitalizados sin vía oral."
+      },
+      "puntoClave": "Hipercortisolismo grave sin vía oral: etomidato IV."
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "id": "endo-hiponatremia",
+  "especialidad": "Endocrinología",
+  "tema": "Hiponatremia",
+  "orden": 13,
+  "fuentes": [
+    {
+      "id": "ese2014",
+      "sociedad": "ESE/ESICM/ERBP",
+      "guia": "Clinical practice guideline on diagnosis and treatment of hyponatraemia (Eur J Endocrinol 2014;170(3):G1-G47)",
+      "anio": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24569125/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La natremia refleja el agua corporal en relación con el sodio y el potasio totales, y la retención de agua depende de la vasopresina. Por eso la hiponatremia suele ser un exceso relativo de agua más que una pérdida de sodio. La vasopresina se libera por estímulo osmótico, pero también por caída del volumen arterial efectivo, que detectan los barorreceptores cardíacos y arteriales y que puede imponerse a la regulación osmótica. Con volumen extracelular normal, la hiponatremia aparece cuando la ingesta de agua supera una excreción de agua libre limitada, ya sea por secreción inapropiada de vasopresina o por baja ingesta de solutos. La hipotonicidad hincha las células cerebrales; en 24-48 h el cerebro expulsa potasio y osmolitos orgánicos para adaptarse, y por eso 48 h separa la forma aguda de la crónica. En la hiponatremia crónica, una corrección demasiado rápida se asocia a síndrome de desmielinización osmótica.",
+      "esquema": [
+        "Exceso de agua relativo al sodio: vasopresina inapropiada (SIADH), volumen arterial efectivo bajo, exceso de agua o baja ingesta de solutos",
+        "Menor excreción de agua libre e hipotonicidad; edema celular cerebral con adaptación en 24-48 h",
+        "Síntomas neurológicos (aguda o severa); desmielinización osmótica si la forma crónica se corrige demasiado rápido"
+      ],
+      "fuente": "ese2014",
+      "seccion": "Sección 5 (Fisiopatología) y Sección 6.1 (Clasificación)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Por natremia: leve 130-135 mEq/L, moderada 125-129 mEq/L y profunda <125 mEq/L.",
+        "Por tiempo: aguda si se documenta <48 h; crónica si dura ≥48 h. Si no se puede clasificar, se asume crónica salvo evidencia en contrario.",
+        "Por síntomas: moderadamente severos (náuseas sin vómitos, confusión, cefalea) o severos (vómitos, compromiso cardiorrespiratorio, somnolencia profunda, convulsiones, coma con Glasgow ≤8).",
+        "Confirmar que es hipotónica: descartar la hiponatremia hiperglicémica midiendo la glicemia. Una osmolalidad plasmática medida <275 mOsm/kg siempre indica hiponatremia hipotónica.",
+        "Paso 1: osmolalidad urinaria en muestra aislada. Si es ≤100 mOsm/kg, hay exceso relativo de agua (polidipsia, potomanía o baja ingesta de solutos).",
+        "Paso 2: si la osmolalidad urinaria es >100 mOsm/kg, medir el Na urinario en muestra aislada. Si es ≤30 mEq/L, hay volumen arterial efectivo bajo; si es >30 mEq/L, evaluar el volumen extracelular y el uso de diuréticos.",
+        "Con Na urinario >30 mEq/L y euvolemia, la causa principal es el SIADH; considerar también insuficiencia suprarrenal secundaria. El hipotiroidismo es causa muy rara, salvo en el coma mixedematoso.",
+        "Con diuréticos, un Na urinario >30 mEq/L es poco específico y debe interpretarse con cautela.",
+        "No se recomienda medir vasopresina para confirmar el SIADH."
+      ],
+      "fuente": "ese2014",
+      "seccion": "Recomendaciones 6.1.1-6.1.3, 6.2.1, 6.3.1 y Tabla 5"
+    },
+    "estudio": {
+      "puntos": [
+        "Criterios esenciales de SIADH: osmolalidad efectiva <275 mOsm/kg, osmolalidad urinaria >100 mOsm/kg, euvolemia clínica, Na urinario >30 mEq/L con ingesta normal de sal y agua, ausencia de insuficiencia suprarrenal, tiroidea, hipofisaria o renal, y sin diuréticos recientes.",
+        "Criterios suplementarios de SIADH: ácido úrico <4 mg/dL, urea plasmática <21,6 mg/dL (equivale a BUN <10 mg/dL), falta de corrección con suero fisiológico, FENa >0,5%, excreción fraccional de urea >55% o de ácido úrico >12%, y corrección con restricción hídrica.",
+        "Causas de SIADH: neoplasias (pulmón, digestivas, genitourinarias, linfomas), enfermedades pulmonares (neumonía, tuberculosis, ventilación a presión positiva), del SNC (meningitis, encefalitis, hemorragia subaracnoidea, AVE, TEC, tumores), fármacos (ISRS y otros antidepresivos, carbamazepina, antipsicóticos, AINE, IBP, opioides, citotóxicos), dolor, náuseas, estrés y anestesia general."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Glicemia",
+            "Descartar hiponatremia hiperglicémica (translocacional)"
+          ],
+          [
+            "Osmolalidad plasmática",
+            "<275 mOsm/kg confirma hiponatremia hipotónica"
+          ],
+          [
+            "Osmolalidad urinaria (muestra aislada)",
+            "≤100 mOsm/kg: exceso de agua o baja ingesta de solutos; >100 mOsm/kg: seguir con el Na urinario"
+          ],
+          [
+            "Na urinario (muestra aislada)",
+            "≤30 mEq/L: volumen arterial efectivo bajo; >30 mEq/L: evaluar volemia y diuréticos"
+          ],
+          [
+            "Evaluación del volumen extracelular",
+            "Con Na urinario >30: euvolemia (SIADH) o volumen bajo (diuréticos, pérdida renal de sal)"
+          ],
+          [
+            "Ácido úrico y urea plasmática",
+            "Ácido úrico <4 mg/dL y urea <21,6 mg/dL apoyan SIADH (criterios suplementarios)"
+          ]
+        ]
+      },
+      "fuente": "ese2014",
+      "seccion": "Tablas 6 y 7; Sección 6.3"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Síntomas severos (aguda o crónica): 150 mL de NaCl 3% EV en 20 min; medir Na a los 20 min mientras se repite otra infusión de 150 mL. Repetir hasta dos veces o hasta lograr un alza de 5 mEq/L. Manejo con monitoreo estrecho.",
+        "Si los síntomas mejoran con +5 mEq/L: suspender el NaCl 3%, mantener la vía con el menor volumen posible de SF 0,9% e iniciar el tratamiento específico de la causa. Medir Na a las 6 y 12 h, y luego diariamente.",
+        "Si no mejoran con +5 mEq/L: seguir con NaCl 3% buscando +1 mEq/L por hora, y detenerlo cuando mejoren los síntomas, cuando el Na haya subido 10 mEq/L en total o cuando llegue a 130 mEq/L (lo primero que ocurra). Na cada 4 h y buscar otras causas de los síntomas.",
+        "Síntomas moderadamente severos: estudio inmediato, suspender fármacos causales, tratar la causa y una sola infusión de 150 mL de NaCl 3% en 20 min. Meta de +5 mEq/L en 24 h.",
+        "Límite de corrección en todos los escenarios: no más de 10 mEq/L en las primeras 24 h ni más de 8 mEq/L en cada 24 h siguientes, hasta llegar a 130 mEq/L.",
+        "Aguda sin síntomas graves: si la caída supera 10 mEq/L, una infusión de 150 mL de NaCl 3%; repetir el Na a las 4 h con la misma técnica.",
+        "Crónica sin síntomas graves: suspender fluidos y fármacos no esenciales y tratar la causa. En la forma leve no se trata solo para subir el Na. En las formas moderada y profunda, Na cada 6 h.",
+        "SIADH moderado o profundo: restricción hídrica como primera línea. Segunda línea, equivalentes entre sí: urea 0,25-0,50 g/kg/día, o diurético de asa en dosis baja con NaCl oral. No usar litio ni demeclociclina. Vaptanes: no recomendados en la forma moderada y desaconsejados en la profunda.",
+        "Volumen extracelular bajo: SF 0,9% o cristaloide balanceado a 0,5-1,0 mL/kg/h. Si hay inestabilidad hemodinámica, la reanimación prima sobre el riesgo de corrección rápida.",
+        "Volumen extracelular expandido (insuficiencia cardíaca, cirrosis): no tratar solo para subir el Na en las formas leve o moderada; restricción hídrica para evitar más sobrecarga. No usar vaptanes ni demeclociclina."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Confirmar hiponatremia hipotónica (glicemia, osmolalidad <275 mOsm/kg) y clasificar por síntomas y tiempo"
+        },
+        {
+          "si": "Síntomas severos",
+          "entonces": "150 mL de NaCl 3% en 20 min, repetir hasta 2 veces o hasta +5 mEq/L",
+          "sino": "Evaluar síntomas moderadamente severos: 150 mL de NaCl 3% una vez y meta de +5 mEq/L en 24 h"
+        },
+        {
+          "si": "Mejoran los síntomas con +5 mEq/L",
+          "entonces": "Suspender NaCl 3%, SF 0,9% en volumen mínimo y tratar la causa",
+          "sino": "Seguir con NaCl 3% a +1 mEq/L/h hasta mejoría, +10 mEq/L o Na 130"
+        },
+        {
+          "paso": "Sin síntomas graves: osmolalidad urinaria ≤100 (exceso de agua) o >100 (medir Na urinario: ≤30 volumen arterial efectivo bajo; >30 evaluar volemia y diuréticos)"
+        },
+        {
+          "paso": "Tratar según causa: SIADH con restricción hídrica, luego urea o asa + NaCl oral; hipovolemia con SF 0,9% 0,5-1,0 mL/kg/h; hipervolemia con restricción hídrica"
+        },
+        {
+          "paso": "Límite: ≤10 mEq/L en las primeras 24 h y ≤8 mEq/L en cada 24 h siguientes"
+        }
+      ],
+      "fuente": "ese2014",
+      "seccion": "Recomendaciones 7.1.1-7.1.3, 7.2.1, 7.3.1, 7.4.1-7.4.4"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Tras el NaCl 3% en síntomas severos con mejoría: Na a las 6 y 12 h y luego diario hasta estabilizarse. Mientras siga el NaCl 3%: Na cada 4 h.",
+        "Síntomas moderadamente severos: Na a la 1, 6 y 12 h. Si el Na sigue bajando, manejar como forma severa.",
+        "Hiponatremia crónica moderada o profunda: Na cada 6 h hasta estabilizar con tratamiento estable.",
+        "Sobrecorrección (>10 mEq/L en 24 h o >8 mEq/L en cualquier período de 24 h posterior): intervenir de inmediato para volver a bajar el Na. Suspender el tratamiento activo y, con un experto, considerar agua libre de electrolitos (suero glucosado) 10 mL/kg en 1 h con control de diuresis y balance, más desmopresina 2 µg EV, no más seguido que cada 8 h.",
+        "Factores de riesgo de desmielinización osmótica descritos: velocidad de corrección, alcoholismo, daño hepático, uso de tiazidas o antidepresivos, mayor profundidad de la hiponatremia y mayor duración.",
+        "Si la hiponatremia no se resuelve, revisar el algoritmo diagnóstico y pedir ayuda experta."
+      ],
+      "fuente": "ese2014",
+      "seccion": "Recomendaciones 7.1.2.5, 7.1.3.4, 7.2.1.7, 7.2.1.9, 7.4.1.5, 7.4.1.6 y 7.5.1.1-7.5.1.4"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-hiponatremia-01",
+      "enunciado": "Mujer de 74 años con Na plasmático de 123 mEq/L, que consulta por cefalea, náuseas sin vómitos y confusión de 4 días de evolución. Según la guía europea, ¿cómo se clasifica su hiponatremia?",
+      "alternativas": [
+        {
+          "texto": "Moderada, aguda y severamente sintomática",
+          "explicacion": "Un Na <125 mEq/L es profundo, la evolución mayor de 48 h la hace crónica, y estos síntomas son moderadamente severos."
+        },
+        {
+          "texto": "Leve, crónica y asintomática",
+          "explicacion": "La forma leve es 130-135 mEq/L, y la paciente tiene síntomas."
+        },
+        {
+          "texto": "Profunda, crónica, moderadamente sintomática",
+          "explicacion": "Na <125 mEq/L es profunda, más de 48 h es crónica, y náuseas sin vómitos, confusión y cefalea son síntomas moderadamente severos."
+        },
+        {
+          "texto": "Profunda, aguda y severamente sintomática",
+          "explicacion": "Tiene más de 48 h de evolución y no presenta vómitos, convulsiones, somnolencia profunda ni coma."
+        },
+        {
+          "texto": "Moderada, crónica y moderadamente sintomática",
+          "explicacion": "La moderada corresponde a 125-129 mEq/L; con 123 mEq/L es profunda."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 6.1.1-6.1.3 y Tabla 5",
+        "respaldo": "La guía define hiponatremia leve (130-135), moderada (125-129) y profunda (<125 mmol/L); aguda si dura <48 h y crónica si dura ≥48 h. Son síntomas moderadamente severos las náuseas sin vómitos, la confusión y la cefalea."
+      },
+      "puntoClave": "Profunda <125 mEq/L; crónica ≥48 h; náuseas sin vómitos, confusión y cefalea = moderadamente severa."
+    },
+    {
+      "id": "endo-hiponatremia-02",
+      "enunciado": "Hombre de 66 años con Na de 127 mEq/L, glicemia normal y osmolalidad plasmática de 262 mOsm/kg. ¿Cuál es el primer examen recomendado para diferenciar la causa?",
+      "alternativas": [
+        {
+          "texto": "Vasopresina plasmática",
+          "explicacion": "La guía sugiere no medir vasopresina para confirmar el SIADH."
+        },
+        {
+          "texto": "Na urinario en orina de 24 h con dieta habitual",
+          "explicacion": "El Na urinario se mide en muestra aislada y en un segundo paso, si la osmolalidad urinaria es >100 mOsm/kg."
+        },
+        {
+          "texto": "Ácido úrico plasmático",
+          "explicacion": "Es un criterio suplementario del SIADH, no el primer paso del algoritmo."
+        },
+        {
+          "texto": "TC de cerebro",
+          "explicacion": "No es parte del algoritmo inicial para establecer la causa de la hiponatremia hipotónica."
+        },
+        {
+          "texto": "Osmolalidad urinaria en muestra aislada",
+          "explicacion": "Es el primer paso tras confirmar la hiponatremia hipotónica."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 6.2.1.2, 6.3.1.1 y 6.3.1.6",
+        "respaldo": "Una osmolalidad medida <275 mOsm/kg siempre indica hiponatremia hipotónica. Como primer paso se recomienda interpretar la osmolalidad de una muestra aislada de orina, y se desaconseja medir vasopresina para confirmar el SIADH."
+      },
+      "puntoClave": "Primer paso en hiponatremia hipotónica: osmolalidad urinaria en muestra aislada."
+    },
+    {
+      "id": "endo-hiponatremia-03",
+      "enunciado": "Hombre de 45 años, bebedor de gran cantidad de cerveza y con mala alimentación. Na 121 mEq/L, osmolalidad plasmática 255 mOsm/kg y osmolalidad urinaria 70 mOsm/kg. ¿Cuál es la interpretación?",
+      "alternativas": [
+        {
+          "texto": "Exceso relativo de agua por baja ingesta de solutos",
+          "explicacion": "Con osmolalidad urinaria ≤100 mOsm/kg se acepta el exceso relativo de agua como causa."
+        },
+        {
+          "texto": "SIADH",
+          "explicacion": "El SIADH exige osmolalidad urinaria >100 mOsm/kg; aquí la orina está máximamente diluida."
+        },
+        {
+          "texto": "Volumen arterial efectivo bajo por cirrosis alcohólica",
+          "explicacion": "Ese análisis corresponde cuando la osmolalidad urinaria es >100 mOsm/kg y el Na urinario ≤30 mEq/L."
+        },
+        {
+          "texto": "Pseudohiponatremia por hipertrigliceridemia",
+          "explicacion": "En la pseudohiponatremia la osmolalidad plasmática es normal; aquí es baja, lo que confirma hipotonicidad."
+        },
+        {
+          "texto": "Pérdida renal de sal por diuréticos",
+          "explicacion": "Los diuréticos se evalúan cuando la osmolalidad urinaria es >100 y el Na urinario >30 mEq/L."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendación 6.3.1.2",
+        "respaldo": "Si la osmolalidad urinaria es ≤100 mOsm/kg, se recomienda aceptar el exceso relativo de agua como causa de la hiponatremia hipotónica, como en la polidipsia o la potomanía con baja ingesta de solutos."
+      },
+      "puntoClave": "Osmolalidad urinaria ≤100 mOsm/kg = exceso relativo de agua (polidipsia, potomanía)."
+    },
+    {
+      "id": "endo-hiponatremia-04",
+      "enunciado": "Mujer de 80 años con Na de 126 mEq/L, osmolalidad plasmática de 260 mOsm/kg, osmolalidad urinaria de 480 mOsm/kg y Na urinario de 15 mEq/L, sin diuréticos. ¿Qué indica este patrón?",
+      "alternativas": [
+        {
+          "texto": "SIADH",
+          "explicacion": "El SIADH requiere Na urinario >30 mEq/L con ingesta normal de sal y agua."
+        },
+        {
+          "texto": "Volumen arterial efectivo bajo",
+          "explicacion": "Con osmolalidad urinaria >100 y Na urinario ≤30 mEq/L se acepta el volumen arterial efectivo bajo como causa (por ejemplo, depleción de volumen, insuficiencia cardíaca o cirrosis)."
+        },
+        {
+          "texto": "Polidipsia primaria",
+          "explicacion": "En la polidipsia la osmolalidad urinaria es ≤100 mOsm/kg."
+        },
+        {
+          "texto": "Insuficiencia suprarrenal primaria",
+          "explicacion": "Suele cursar con natriuresis (Na urinario >30 mEq/L), no con Na urinario bajo."
+        },
+        {
+          "texto": "Síndrome cerebral perdedor de sal",
+          "explicacion": "Se caracteriza por natriuresis profunda, con Na urinario alto."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 6.3.1.3 y 6.3.1.4",
+        "respaldo": "Si la osmolalidad urinaria es >100 mOsm/kg se interpreta el Na urinario en muestra aislada. Si es ≤30 mmol/L, se sugiere aceptar el volumen arterial efectivo bajo como causa. El Na urinario también puede ser bajo en la insuficiencia cardíaca o la cirrosis."
+      },
+      "puntoClave": "Osmolalidad urinaria >100 + Na urinario ≤30 mEq/L = volumen arterial efectivo bajo."
+    },
+    {
+      "id": "endo-hiponatremia-05",
+      "enunciado": "¿Cuál de los siguientes es un criterio ESENCIAL para el diagnóstico de SIADH según la guía europea de hiponatremia?",
+      "alternativas": [
+        {
+          "texto": "Ácido úrico plasmático <4 mg/dL",
+          "explicacion": "Es un criterio suplementario, no esencial."
+        },
+        {
+          "texto": "Vasopresina plasmática elevada",
+          "explicacion": "No es criterio y la guía sugiere no medirla."
+        },
+        {
+          "texto": "Excreción fraccional de ácido úrico >12%",
+          "explicacion": "Es un criterio suplementario."
+        },
+        {
+          "texto": "Na urinario >30 mEq/L con ingesta normal de sal y agua",
+          "explicacion": "Es esencial junto con osmolalidad efectiva <275, osmolalidad urinaria >100, euvolemia, ausencia de insuficiencia suprarrenal, tiroidea, hipofisaria o renal, y sin diuréticos recientes."
+        },
+        {
+          "texto": "Falta de corrección del Na tras infusión de suero fisiológico",
+          "explicacion": "Es un criterio suplementario."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Tabla 6 (criterios diagnósticos de SIADH)",
+        "respaldo": "Los criterios esenciales son osmolalidad efectiva <275 mOsm/kg, osmolalidad urinaria >100 mOsm/kg, euvolemia clínica, Na urinario >30 mmol/L con ingesta normal, sin insuficiencia suprarrenal, tiroidea, hipofisaria o renal y sin diuréticos recientes. Ácido úrico y urea bajos son suplementarios."
+      },
+      "puntoClave": "SIADH esencial: osmolalidad <275, osmolalidad urinaria >100, euvolemia, Na urinario >30, sin endocrinopatía, nefropatía ni diuréticos."
+    },
+    {
+      "id": "endo-hiponatremia-06",
+      "enunciado": "Mujer de 32 años, maratonista, llega convulsionando tras una carrera. Na 118 mEq/L. ¿Cuál es el tratamiento inmediato recomendado?",
+      "alternativas": [
+        {
+          "texto": "Restricción hídrica a 800 mL/día y control de Na en 6 h",
+          "explicacion": "Con síntomas severos se necesita suero hipertónico de inmediato; la restricción no corrige a tiempo el edema cerebral."
+        },
+        {
+          "texto": "Suero fisiológico 0,9% a 150 mL/h y control de Na cada 4 h",
+          "explicacion": "La guía indica suero hipertónico al 3% en bolos ante síntomas severos."
+        },
+        {
+          "texto": "150 mL de NaCl 3% en 20 min; repetir hasta dos veces o hasta +5 mEq/L",
+          "explicacion": "Se controla el Na a los 20 min mientras se pasa la segunda infusión."
+        },
+        {
+          "texto": "NaCl 3% en infusión continua para subir 12 mEq/L en las primeras 24 horas",
+          "explicacion": "Supera el límite de 10 mEq/L en las primeras 24 h y no corresponde al esquema en bolos."
+        },
+        {
+          "texto": "Tolvaptán 15 mg oral",
+          "explicacion": "Los vaptanes no son tratamiento de la hiponatremia con síntomas severos."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 7.1.1.1-7.1.1.3",
+        "respaldo": "Ante síntomas severos se recomienda infundir de inmediato 150 mL de salino hipertónico al 3% en 20 min, medir el Na a los 20 min mientras se repite la infusión, y repetir hasta dos veces o hasta lograr un alza de 5 mmol/L."
+      },
+      "puntoClave": "Hiponatremia con síntomas severos: 150 mL de NaCl 3% en 20 min, hasta 2 repeticiones o +5 mEq/L."
+    },
+    {
+      "id": "endo-hiponatremia-07",
+      "enunciado": "Paciente con hiponatremia severamente sintomática recibe dos bolos de 150 mL de NaCl 3%. El Na sube de 116 a 121 mEq/L y la paciente despierta y deja de vomitar. ¿Cuál es el paso siguiente?",
+      "alternativas": [
+        {
+          "texto": "Continuar NaCl 3% hasta normalizar el Na (135 mEq/L) en las primeras 24 h",
+          "explicacion": "Superaría ampliamente el límite de 10 mEq/L en 24 h y aumentaría el riesgo de desmielinización osmótica."
+        },
+        {
+          "texto": "Iniciar NaCl 3% en infusión continua a +1 mEq/L por hora",
+          "explicacion": "Ese esquema se usa cuando los síntomas no mejoran con el alza de 5 mEq/L."
+        },
+        {
+          "texto": "Suspender toda vía venosa y controlar el Na en 48 h",
+          "explicacion": "Se mantiene una vía con el mínimo de SF 0,9% y el Na se controla a las 6 y 12 h."
+        },
+        {
+          "texto": "Administrar desmopresina de inmediato para frenar el alza",
+          "explicacion": "La desmopresina se considera ante sobrecorrección (>10 mEq/L en 24 h), que aquí no ocurre."
+        },
+        {
+          "texto": "Suspender el NaCl 3%, dejar vía con mínimo SF 0,9% y tratar la causa",
+          "explicacion": "El alza se limita a 10 mEq/L en las primeras 24 h y a 8 mEq/L en cada 24 h siguientes hasta 130 mEq/L, con Na a las 6 y 12 h."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 7.1.2.1-7.1.2.5",
+        "respaldo": "Si los síntomas mejoran tras subir 5 mmol/L, se suspende el salino hipertónico, se mantiene la vía con el mínimo volumen de SF 0,9% y se inicia el tratamiento específico. El alza se limita a 10 mmol/L en las primeras 24 h y a 8 mmol/L en cada 24 h siguientes hasta 130 mmol/L."
+      },
+      "puntoClave": "Mejoría con +5 mEq/L: cortar el NaCl 3% y no superar +10 mEq/L en las primeras 24 h."
+    },
+    {
+      "id": "endo-hiponatremia-08",
+      "enunciado": "En la hiponatremia crónica moderada o profunda, ¿cuál es el límite de corrección recomendado por la guía europea?",
+      "alternativas": [
+        {
+          "texto": "No más de 12 mEq/L en 24 h ni más de 18 mEq/L en 48 h",
+          "explicacion": "No son los límites de esta guía, que es más estricta."
+        },
+        {
+          "texto": "No más de 10 mEq/L las primeras 24 h ni de 8 en cada 24 h siguientes",
+          "explicacion": "Busca reducir el riesgo de desmielinización osmótica."
+        },
+        {
+          "texto": "No más de 0,5 mEq/L por hora, sin límite total diario",
+          "explicacion": "La guía expresa el límite como alza total por cada 24 h."
+        },
+        {
+          "texto": "No más de 5 mEq/L en las primeras 24 h",
+          "explicacion": "5 mEq/L es la meta inicial en la forma sintomática, no el límite máximo."
+        },
+        {
+          "texto": "No hay límite si el paciente está asintomático y la causa ya fue corregida",
+          "explicacion": "En la forma crónica el riesgo de desmielinización existe aunque no haya síntomas, y el límite se aplica igual."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendación 7.4.1.4",
+        "respaldo": "En la hiponatremia moderada o profunda se recomienda evitar un alza del Na mayor de 10 mmol/L en las primeras 24 h y mayor de 8 mmol/L en cada 24 h siguientes."
+      },
+      "puntoClave": "Límite de corrección: ≤10 mEq/L en las primeras 24 h y ≤8 mEq/L en cada 24 h siguientes."
+    },
+    {
+      "id": "endo-hiponatremia-09",
+      "enunciado": "Hombre de 58 años, alcohólico, con hiponatremia crónica de 112 mEq/L. A las 16 h de tratamiento el Na es 124 mEq/L. ¿Cuál es la conducta recomendada?",
+      "alternativas": [
+        {
+          "texto": "Suspender el tratamiento, agua libre 10 mL/kg en 1 h y considerar desmopresina 2 µg EV",
+          "explicacion": "Subió 12 mEq/L en menos de 24 h: hay que volver a bajar el Na de inmediato. El agua libre de electrolitos y la desmopresina se deciden con un experto, y la desmopresina no se repite antes de 8 h."
+        },
+        {
+          "texto": "Continuar el tratamiento actual, porque el paciente está asintomático y aún bajo 130 mEq/L",
+          "explicacion": "La guía recomienda intervenir ante cualquier sobrecorrección, haya o no síntomas, y este paciente además es alcohólico, un factor de riesgo de desmielinización."
+        },
+        {
+          "texto": "Cambiar a SF 0,9% a 150 mL/h para estabilizar la natremia",
+          "explicacion": "Aporta sodio y no revierte la sobrecorrección."
+        },
+        {
+          "texto": "Indicar tolvaptán 15 mg oral para estabilizar la natremia en las próximas horas",
+          "explicacion": "El vaptán aumenta la excreción de agua libre y subiría aún más el Na."
+        },
+        {
+          "texto": "Restricción hídrica estricta a 500 mL/día y control de Na en 6 h",
+          "explicacion": "La restricción eleva el Na; se necesita aportar agua libre para bajarlo."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 7.5.1.1-7.5.1.4",
+        "respaldo": "Si el Na sube más de 10 mmol/L en las primeras 24 h, se recomienda intervenir de inmediato: suspender el tratamiento activo y, con un experto, infundir agua libre de electrolitos 10 mL/kg en 1 h y considerar desmopresina 2 µg EV, no más seguido que cada 8 h."
+      },
+      "puntoClave": "Sobrecorrección: suspender, agua libre 10 mL/kg en 1 h y desmopresina 2 µg EV (cada 8 h como máximo)."
+    },
+    {
+      "id": "endo-hiponatremia-10",
+      "enunciado": "Mujer de 68 años con SIADH secundario a ISRS (ya suspendido), Na de 124 mEq/L y sin síntomas. ¿Cuál es el tratamiento de primera línea?",
+      "alternativas": [
+        {
+          "texto": "Tolvaptán",
+          "explicacion": "En la hiponatremia profunda la guía desaconseja los vaptanes."
+        },
+        {
+          "texto": "Demeclociclina",
+          "explicacion": "La guía recomienda no usar litio ni demeclociclina."
+        },
+        {
+          "texto": "Urea oral 0,25-0,50 g/kg/día",
+          "explicacion": "Es una opción de segunda línea, equivalente a diurético de asa en dosis baja con NaCl oral."
+        },
+        {
+          "texto": "Restricción hídrica",
+          "explicacion": "Es la primera línea en el SIADH con hiponatremia moderada o profunda."
+        },
+        {
+          "texto": "Suero fisiológico 0,9% EV",
+          "explicacion": "En el SIADH el sodio se excreta y no corrige la hiponatremia; es útil cuando el volumen extracelular está bajo."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 7.4.3.1-7.4.3.5",
+        "respaldo": "En el SIADH con hiponatremia moderada o profunda se sugiere restricción hídrica como primera línea. Son segunda línea equivalentes la urea 0,25-0,50 g/kg/día o el diurético de asa en dosis baja con NaCl oral. Se desaconsejan litio, demeclociclina y, en la forma profunda, los vaptanes."
+      },
+      "puntoClave": "SIADH: restricción hídrica primero; luego urea o asa + NaCl oral; evitar litio, demeclociclina y vaptanes."
+    },
+    {
+      "id": "endo-hiponatremia-11",
+      "enunciado": "Hombre de 75 años con diarrea de 5 días, mucosas secas, sin inestabilidad hemodinámica. Na 125 mEq/L y Na urinario 12 mEq/L. ¿Cuál es el tratamiento recomendado?",
+      "alternativas": [
+        {
+          "texto": "Restricción hídrica a 1 L/día hasta normalizar el Na",
+          "explicacion": "En la hipovolemia la restricción empeora la depleción; se debe restaurar el volumen."
+        },
+        {
+          "texto": "NaCl 3% en bolo de 150 mL en 20 minutos",
+          "explicacion": "El hipertónico se reserva para síntomas severos o moderadamente severos, que el paciente no tiene."
+        },
+        {
+          "texto": "SF 0,9% o cristaloide balanceado a 0,5-1 mL/kg/h",
+          "explicacion": "Restaura el volumen extracelular, lo que frena el estímulo de vasopresina."
+        },
+        {
+          "texto": "Furosemida en dosis baja con NaCl oral",
+          "explicacion": "Es una opción de segunda línea para el SIADH, no para la hipovolemia."
+        },
+        {
+          "texto": "Urea oral 0,25-0,50 g/kg/día",
+          "explicacion": "Está indicada en el SIADH, no en la hiponatremia con volumen extracelular bajo."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendación 7.4.4.1",
+        "respaldo": "En la hiponatremia con volumen extracelular reducido se recomienda restaurarlo con SF 0,9% o cristaloide balanceado EV a 0,5-1,0 mL/kg/h. Con inestabilidad hemodinámica, la reanimación prima sobre el riesgo de corrección rápida."
+      },
+      "puntoClave": "Hiponatremia hipovolémica: SF 0,9% o balanceado a 0,5-1,0 mL/kg/h."
+    },
+    {
+      "id": "endo-hiponatremia-12",
+      "enunciado": "Hombre de 70 años con insuficiencia cardíaca y edema, Na 128 mEq/L y asintomático. ¿Qué recomienda la guía europea?",
+      "alternativas": [
+        {
+          "texto": "Tolvaptán para normalizar la natremia antes del alta",
+          "explicacion": "La guía recomienda no usar vaptanes en la hiponatremia con volumen extracelular expandido."
+        },
+        {
+          "texto": "NaCl 3% para llevar el Na a 135 mEq/L",
+          "explicacion": "No hay síntomas que lo justifiquen y agravaría la sobrecarga de volumen."
+        },
+        {
+          "texto": "Demeclociclina",
+          "explicacion": "La guía la desaconseja en este escenario."
+        },
+        {
+          "texto": "SF 0,9% para expandir el volumen arterial efectivo",
+          "explicacion": "El paciente ya tiene sobrecarga de volumen; el aporte de sodio y agua la empeora."
+        },
+        {
+          "texto": "No tratar solo para subir el Na; restringir líquidos",
+          "explicacion": "En las formas leve o moderada con volumen expandido no se trata con el único fin de subir el Na."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 7.4.2.1-7.4.2.4",
+        "respaldo": "Con volumen extracelular expandido se recomienda no tratar las formas leve o moderada con el único objetivo de subir el Na. Se sugiere restricción hídrica para evitar más sobrecarga y se desaconsejan los vaptanes y la demeclociclina."
+      },
+      "puntoClave": "Hiponatremia hipervolémica leve o moderada: restricción hídrica, sin vaptanes ni demeclociclina."
+    }
+  ]
+}

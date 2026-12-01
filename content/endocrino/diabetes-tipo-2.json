@@ -1,0 +1,629 @@
+{
+  "id": "endo-diabetes-tipo-2",
+  "especialidad": "Endocrinología",
+  "tema": "Diabetes mellitus tipo 2",
+  "orden": 1,
+  "fuentes": [
+    {
+      "id": "ada2026s2",
+      "sociedad": "ADA",
+      "guia": "Standards of Care in Diabetes—2026. 2. Diagnosis and Classification of Diabetes (Diabetes Care 2026;49 Suppl 1:S27–S49)",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690183/"
+    },
+    {
+      "id": "ada2026s4",
+      "sociedad": "ADA",
+      "guia": "Standards of Care in Diabetes—2026. 4. Comprehensive Medical Evaluation and Assessment of Comorbidities",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690184/"
+    },
+    {
+      "id": "ada2026s6",
+      "sociedad": "ADA",
+      "guia": "Standards of Care in Diabetes—2026. 6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
+    },
+    {
+      "id": "ada2026s9",
+      "sociedad": "ADA",
+      "guia": "Standards of Care in Diabetes—2026. 9. Pharmacologic Approaches to Glycemic Treatment",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"
+    },
+    {
+      "id": "ada2026s10",
+      "sociedad": "ADA",
+      "guia": "Standards of Care in Diabetes—2026. 10. Cardiovascular Disease and Risk Management",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690187/"
+    },
+    {
+      "id": "ada2026s11",
+      "sociedad": "ADA",
+      "guia": "Standards of Care in Diabetes—2026. 11. Chronic Kidney Disease and Risk Management",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690176/"
+    },
+    {
+      "id": "ada2026s12",
+      "sociedad": "ADA",
+      "guia": "Standards of Care in Diabetes—2026. 12. Retinopathy, Neuropathy, and Foot Care",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690177/"
+    },
+    {
+      "id": "viaclinicachile",
+      "sociedad": "OPS/HEARTS Chile",
+      "guia": "Vía clínica de diabetes mellitus tipo 2 para la Atención Primaria de Salud – Chile",
+      "anio": 2026,
+      "url": "https://www.paho.org/es/documentos/clinica-diabetes-tipo-2-chile"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La DM2 explica el 90–95% de los casos de diabetes. Se produce por una pérdida progresiva y no autoinmune de la secreción de insulina por la célula β, casi siempre sobre un fondo de resistencia a la insulina: el déficit es relativo, no absoluto. Contribuyen la predisposición genética, cambios epigenéticos, inflamación y estrés metabólico. Más del 90% tiene obesidad, y quienes no cumplen el criterio de IMC suelen tener grasa abdominal o ectópica (hígado graso asociado a disfunción metabólica, músculo). La hiperglicemia se instala en forma gradual y a menudo sin síntomas clásicos, por lo que la enfermedad puede pasar años sin diagnóstico mientras avanzan las complicaciones micro y macrovasculares. La cetoacidosis espontánea es rara (aparece con estrés agudo, cocaína, glucocorticoides o iSGLT2); la crisis típica de la DM2 es el estado hiperglicémico hiperosmolar.",
+      "esquema": [
+        "Predisposición genética y epigenética + obesidad visceral o ectópica",
+        "Resistencia a la insulina + pérdida progresiva no autoinmune de la secreción de la célula β (déficit relativo de insulina)",
+        "Hiperglicemia gradual, a menudo asintomática por años → complicaciones micro y macrovasculares; crisis típica: estado hiperglicémico hiperosmolar"
+      ],
+      "fuente": [
+        "ada2026s2",
+        "ada2026s9"
+      ],
+      "seccion": "Sec. 2: Classification; Type 2 Diabetes (obesidad >90%: Sec. 9, Glucose-Lowering Therapy for People With Metabolic Comorbidities)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Diabetes en no embarazadas con cualquiera de: HbA1c ≥6,5% (método certificado NGSP y trazable a DCCT), glicemia en ayunas ≥126 mg/dL (ayuno ≥8 h), glicemia a las 2 h de PTGO con 75 g ≥200 mg/dL, o glicemia al azar ≥200 mg/dL con síntomas clásicos (poliuria, polidipsia, baja de peso) o crisis hiperglicémica.",
+        "Sin hiperglicemia inequívoca se necesitan 2 resultados alterados: dos exámenes distintos en la misma muestra (p. ej., HbA1c + glicemia de ayunas) o el mismo examen repetido en otro momento.",
+        "Si dos exámenes distintos son discordantes, se repite el que salió sobre el umbral y el diagnóstico se basa en el examen confirmado (HbA1c ≥6,5% dos veces con glicemia de ayunas <126 mg/dL = diabetes).",
+        "Prediabetes: HbA1c 5,7–6,4%, glicemia de ayunas 100–125 mg/dL (glicemia de ayuno alterada) o glicemia a las 2 h de PTGO 140–199 mg/dL (intolerancia a la glucosa).",
+        "Usar criterios de glicemia y no HbA1c cuando la relación HbA1c–glicemia está alterada: algunas hemoglobinopatías, embarazo, déficit de G6PD, VIH, anemia, eritropoyetina, hemodiálisis o recambio eritrocitario alterado.",
+        "Antes de una PTGO, asegurar ≥150 g/día de carbohidratos los 3 días previos: la restricción previa eleva falsamente la glicemia poscarga.",
+        "Tamizaje ADA: adultos con IMC ≥25 kg/m² (≥23 en asiáticos) y ≥1 factor de riesgo (familiar de primer grado con diabetes, etnia de alto riesgo como la latina, ECV, HTA ≥130/80, HDL <35 o TG >250 mg/dL, SOP, sedentarismo, acantosis o MASLD); en el resto, desde los 35 años. Si es normal, repetir al menos cada 3 años; prediabetes, anual; antecedente de diabetes gestacional, cada 1–3 años.",
+        "Vía clínica APS Chile: tamizaje anual con glicemia de ayunas en toda persona mayor de 40 años y entre 18 y 40 años con ≥1 factor de riesgo; cada 3 años entre 20 y 40 años sin factores de riesgo. Glicemia de ayunas 100–125 mg/dL se completa con nueva glicemia de ayunas + HbA1c (o PTGO si la HbA1c del laboratorio no está certificada NGSP)."
+      ],
+      "fuente": [
+        "ada2026s2",
+        "viaclinicachile"
+      ],
+      "seccion": "Sec. 2: Tabla 2.1, Tabla 2.2, Tabla 2.5, Rec. 2.1–2.4, 2.12–2.14, Confirming the Diagnosis; Vía clínica APS Chile, bloque A"
+    },
+    "estudio": {
+      "puntos": [
+        "No buscar enfermedad coronaria en asintomáticos si se tratan los factores de riesgo; estudiarla ante síntomas, soplo carotídeo, AIT, claudicación o ECG anormal (ondas Q patológicas).",
+        "Considerar péptido natriurético (BNP o NT-proBNP) para detectar insuficiencia cardiaca estadio B; si está alterado, ecocardiograma.",
+        "Índice tobillo-brazo en asintomáticos ≥65 años, con daño microvascular o complicaciones del pie, si el diagnóstico de EAP cambiaría el manejo.",
+        "Autoanticuerpos anti-islote estandarizados si hay rasgos que se superponen con DM1 (edad joven, baja de peso no intencionada, cetoacidosis, necesidad precoz de insulina).",
+        "Vía clínica APS Chile: no solicitar insulinemia ni HOMA."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar / para qué"
+        ],
+        "filas": [
+          [
+            "HbA1c",
+            "Grado de hiperglicemia y punto de partida para la meta (repetir si no hay valor de los últimos 3 meses)"
+          ],
+          [
+            "Perfil lipídico",
+            "Riesgo CV; define intensidad de estatina"
+          ],
+          [
+            "Creatinina con VFGe y RAC en orina aislada",
+            "Enfermedad renal crónica (albuminuria ≥30 mg/g); orienta iSGLT2, arGLP-1, IECA o ARA II y ajuste de metformina"
+          ],
+          [
+            "Pruebas hepáticas con FIB-4",
+            "Riesgo de fibrosis por hígado graso (MASLD)"
+          ],
+          [
+            "Hemograma con plaquetas; vitamina B12 si usa metformina hace >5 años",
+            "Anemia (altera la HbA1c); déficit de B12 asociado a metformina"
+          ],
+          [
+            "Potasio",
+            "Si usa IECA, ARA II o diuréticos"
+          ],
+          [
+            "Fondo de ojo con pupila dilatada",
+            "Retinopatía: en DM2 se hace al momento del diagnóstico"
+          ],
+          [
+            "Examen de pies: monofilamento 10 g + temperatura o pinchazo + diapasón 128 Hz; pulsos",
+            "Neuropatía periférica, pie en riesgo de úlcera y EAP; se evalúa desde el diagnóstico"
+          ]
+        ]
+      },
+      "fuente": [
+        "ada2026s4",
+        "ada2026s10",
+        "ada2026s12",
+        "ada2026s2",
+        "viaclinicachile"
+      ],
+      "seccion": "Sec. 4: tabla de evaluación médica inicial y de seguimiento; Sec. 10 Rec. 10.37–10.39; Sec. 12 Rec. 12.4, 12.17–12.24; Sec. 2 Rec. 2.10; Vía clínica APS Chile, bloque D"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Iniciar fármacos al momento del diagnóstico, junto con estilo de vida y educación (DSMES). La elección es centrada en la persona: comorbilidad cardiorrenal y hepática, peso, riesgo de hipoglicemia, costo y preferencias.",
+        "ECV aterosclerótica establecida o alto riesgo: arGLP-1 y/o iSGLT2 con beneficio CV demostrado, independiente de la HbA1c y de si usa metformina.",
+        "Insuficiencia cardiaca (FE reducida o preservada): iSGLT2. Obesidad + ICFEp sintomática: tirzepatida o arGLP-1 con beneficio demostrado.",
+        "ERC (VFGe 20–60 y/o albuminuria): iSGLT2 (iniciar con VFGe ≥20 y mantener hasta diálisis o trasplante) o arGLP-1 con beneficio renal (semaglutida). Con VFGe <30, el arGLP-1 es el preferido para el control glicémico. El efecto hipoglicemiante del iSGLT2 es mínimo con VFGe <45.",
+        "Metformina: no iniciar con VFGe <45; si ya la usa, reducir dosis bajo 45 y suspender bajo 30. Efectos adversos: gastrointestinales (titular, formulación de liberación prolongada) y déficit de vitamina B12.",
+        "Sin ECV, IC ni ERC: elegir según metas de glicemia y peso. La metformina es la base histórica (eficaz, barata, sin hipoglicemia); semaglutida y tirzepatida tienen la mayor eficacia en glucosa y peso.",
+        "Terapia combinada inicial si la HbA1c está 1,5–2,0% sobre la meta individual.",
+        "Insulina si hay síntomas o catabolismo (baja de peso, cetosis) o HbA1c >10% o glicemia ≥300 mg/dL; simplificar al ceder la glucotoxicidad. Sin hiperglicemia severa, preferir terapia basada en GLP-1 antes que insulina.",
+        "Insulina basal: 0,1–0,2 U/kg/día, titulada según glicemia de ayunas. Para agregar prandial: 4 U o 10% de la dosis basal en la comida principal. Mantener metformina, iSGLT2 y arGLP-1; limitar sulfonilureas, meglitinidas e iDPP-4. Sospechar sobrebasalización si la diferencia noche–mañana es ≥50 mg/dL.",
+        "No combinar iDPP-4 con arGLP-1 o tirzepatida (no agrega descenso glicémico). Pioglitazona: no usar en insuficiencia cardiaca.",
+        "Presión arterial: meta <130/80 mmHg (sistólica <120 si alto riesgo CV o renal). IECA o ARA II de primera línea si hay albuminuria o enfermedad coronaria; con PA ≥150/90, dos fármacos desde el inicio. No combinar IECA + ARA II.",
+        "Lípidos: 40–75 años sin ECV, estatina de intensidad moderada; con ≥1 factor de riesgo adicional, alta intensidad (LDL <70 mg/dL y descenso ≥50%); con ECV, alta intensidad con LDL <55 mg/dL. Aspirina 75–162 mg/día en prevención secundaria.",
+        "Albuminuria pese a IECA o ARA II en dosis máxima: agregar finerenona (ARM no esteroidal) si VFGe ≥25; controlar potasio al mes."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Diagnóstico confirmado: estilo de vida + educación + iniciar fármacos sin demora"
+        },
+        {
+          "si": "¿Síntomas catabólicos, HbA1c >10% o glicemia ≥300 mg/dL?",
+          "entonces": "Insulina asociada a otros hipoglicemiantes; simplificar cuando ceda la glucotoxicidad",
+          "sino": "Evaluar comorbilidad cardiorrenal"
+        },
+        {
+          "si": "¿ECV aterosclerótica o alto riesgo CV?",
+          "entonces": "arGLP-1 y/o iSGLT2 con beneficio CV, independiente de la HbA1c",
+          "sino": "Seguir evaluando comorbilidades"
+        },
+        {
+          "si": "¿Insuficiencia cardiaca?",
+          "entonces": "iSGLT2 (con obesidad + ICFEp sintomática: tirzepatida o arGLP-1)",
+          "sino": "Evaluar función renal y albuminuria"
+        },
+        {
+          "si": "¿ERC (VFGe 20–60 y/o albuminuria)?",
+          "entonces": "iSGLT2 (VFGe ≥20) o arGLP-1 con beneficio renal + IECA o ARA II en dosis máxima; considerar finerenona",
+          "sino": "Elegir según metas de glicemia y peso: metformina; arGLP-1 o tirzepatida si el peso es prioridad"
+        },
+        {
+          "si": "¿HbA1c 1,5–2,0% sobre la meta?",
+          "entonces": "Terapia combinada desde el inicio",
+          "sino": "Monoterapia y control de HbA1c a los 3 meses"
+        },
+        {
+          "paso": "Si no se logra la meta, intensificar sin inercia: arGLP-1 o tirzepatida antes que insulina; luego insulina basal 0,1–0,2 U/kg/día y, si persiste sobre la meta, prandial"
+        }
+      ],
+      "fuente": [
+        "ada2026s9",
+        "ada2026s10",
+        "ada2026s11"
+      ],
+      "seccion": "Sec. 9: Rec. 9.5–9.23, Fig. 9.4, Tabla 9.2, Choice of Glucose-Lowering Therapy, Combination Therapy, Insulin Therapy; Sec. 10 Rec. 10.4, 10.6–10.9, 10.18–10.20, 10.26–10.27, 10.33; Sec. 11 Rec. 11.7–11.8"
+    },
+    "seguimiento": {
+      "puntos": [
+        "HbA1c al menos 2 veces al año si está en meta; cada 3 meses si no está en meta o hubo cambios de tratamiento.",
+        "Metas: HbA1c <7% para la mayoría de los adultos; <6,5% si se logra con seguridad (buena salud, bajo riesgo de hipoglicemia); menos estricta (hasta 8%) con fragilidad, deterioro cognitivo o funcional, o expectativa de vida limitada. Glicemia capilar preprandial 80–130 mg/dL y peak posprandial <180 mg/dL.",
+        "Con monitoreo continuo (MCG): tiempo en rango 70–180 mg/dL >70%, tiempo <70 mg/dL <4% (<1% en adultos mayores) y <54 mg/dL <1%.",
+        "Reevaluar el plan farmacológico cada 3–6 meses; no retrasar la intensificación ni la desintensificación.",
+        "RAC y VFGe al menos una vez al año en toda persona con DM2; con ERC, 1 a 4 veces al año según etapa.",
+        "Fondo de ojo: si no hay retinopatía en ≥1 control anual y la glicemia está en meta, cada 1–2 años; con cualquier grado de retinopatía, al menos anual.",
+        "Neuropatía y pie: evaluación al menos anual con monofilamento de 10 g; si hay pérdida de sensibilidad, úlcera o amputación previa, inspeccionar los pies en cada control.",
+        "Perfil lipídico al diagnóstico y luego anual; 4–12 semanas después de iniciar o cambiar la estatina. Presión arterial en cada control.",
+        "Vía clínica APS Chile: si cumple meta, 3 controles al año (médico, enfermería, nutricionista); control semestral con HbA1c, glicemia de ayunas, hematocrito y hemoglobina, perfil lipídico, creatinina y RAC; anual con transaminasas y ECG."
+      ],
+      "fuente": [
+        "ada2026s6",
+        "ada2026s9",
+        "ada2026s11",
+        "ada2026s12",
+        "ada2026s10",
+        "viaclinicachile"
+      ],
+      "seccion": "Sec. 6: Rec. 6.2–6.5, Tabla 6.3; Sec. 9 Rec. 9.14–9.15; Sec. 11 Rec. 11.1; Sec. 12 Rec. 12.5, 12.17–12.25; Sec. 10 Rec. 10.1, 10.16–10.17; Vía clínica APS Chile, bloque D"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-diabetes-tipo-2-01",
+      "enunciado": "Hombre de 52 años, asintomático, IMC 31 kg/m². En un control de salud se obtienen, en la misma muestra, HbA1c 6,8% y glicemia de ayunas 134 mg/dL. ¿Cuál es la conducta correcta?",
+      "alternativas": [
+        {
+          "texto": "Repetir ambos exámenes en 3 meses antes de diagnosticar",
+          "explicacion": "Dos exámenes distintos alterados en la misma muestra ya confirman el diagnóstico; repetir solo retrasa el tratamiento."
+        },
+        {
+          "texto": "Solicitar PTGO con 75 g para confirmar",
+          "explicacion": "La PTGO no es necesaria cuando dos criterios distintos ya están sobre el umbral."
+        },
+        {
+          "texto": "Diagnosticar diabetes mellitus",
+          "explicacion": "HbA1c ≥6,5% y glicemia de ayunas ≥126 mg/dL en la misma muestra cumplen el requisito de dos resultados alterados."
+        },
+        {
+          "texto": "Diagnosticar prediabetes, porque la HbA1c es menor de 7%",
+          "explicacion": "El umbral diagnóstico de HbA1c es 6,5%; prediabetes corresponde a 5,7–6,4%."
+        },
+        {
+          "texto": "Pedir una glicemia al azar y diagnosticar si es ≥200 mg/dL",
+          "explicacion": "La glicemia al azar ≥200 mg/dL diagnostica solo si hay síntomas clásicos o crisis hiperglicémica."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ada2026s2",
+        "seccion": "Tabla 2.1; Rec. 2.1b; Confirming the Diagnosis",
+        "respaldo": "Sin hiperglicemia inequívoca, el diagnóstico exige dos resultados alterados, que pueden ser dos exámenes distintos obtenidos al mismo tiempo (p. ej., HbA1c y glicemia de ayunas) o el mismo examen en dos momentos distintos."
+      },
+      "puntoClave": "Dos exámenes distintos alterados en la misma muestra confirman diabetes; no hay que repetir."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-02",
+      "enunciado": "Mujer de 47 años, asintomática, con hemograma normal. En la misma muestra: HbA1c 6,6% y glicemia de ayunas 109 mg/dL. ¿Qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Repetir la HbA1c y, si es ≥6,5% otra vez, diagnosticar diabetes",
+          "explicacion": "Ante resultados discordantes se repite el examen que salió alterado y el diagnóstico se basa en ese examen confirmado."
+        },
+        {
+          "texto": "Diagnosticar diabetes con estos resultados, porque basta una HbA1c ≥6,5% en una muestra",
+          "explicacion": "Solo un examen está sobre el umbral; sin hiperglicemia inequívoca se necesita confirmación."
+        },
+        {
+          "texto": "Descartar diabetes porque la glicemia de ayunas es normal para diabetes",
+          "explicacion": "Una glicemia de ayunas bajo 126 mg/dL no anula una HbA1c alterada; hay que confirmar la HbA1c."
+        },
+        {
+          "texto": "Repetir solo la glicemia de ayunas, por ser el examen de referencia para el diagnóstico",
+          "explicacion": "Se repite el examen que superó el punto de corte, no el normal; ningún examen es el de referencia."
+        },
+        {
+          "texto": "Medir fructosamina para decidir el diagnóstico",
+          "explicacion": "La fructosamina es un marcador alternativo para monitorear el control glicémico, no un criterio diagnóstico."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ada2026s2",
+        "seccion": "Confirming the Diagnosis",
+        "respaldo": "Si dos exámenes distintos son discordantes, se repite el que está sobre el punto de corte. Si la HbA1c es ≥6,5% en dos ocasiones pero la glicemia de ayunas es <126 mg/dL, la persona igualmente tiene diabetes."
+      },
+      "puntoClave": "Resultados discordantes: repetir el examen alterado; el diagnóstico se basa en el examen confirmado."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-03",
+      "enunciado": "Hombre de 36 años, IMC 23 kg/m², sin antecedentes familiares ni comorbilidades, consulta por examen preventivo. Según ADA 2026, respecto del tamizaje de diabetes:",
+      "alternativas": [
+        {
+          "texto": "No corresponde tamizar hasta los 45 años si no tiene factores de riesgo",
+          "explicacion": "ADA indica comenzar el tamizaje a los 35 años en las personas sin factores de riesgo."
+        },
+        {
+          "texto": "Solo se tamiza si tiene sobrepeso u obesidad",
+          "explicacion": "El sobrepeso con factores de riesgo adelanta el tamizaje, pero en el resto igual se inicia a los 35 años."
+        },
+        {
+          "texto": "Tamizar con glicemia de ayunas y, si es normal, repetirla cada año desde ahora",
+          "explicacion": "Con resultado normal basta repetir al menos cada 3 años; el control anual es para prediabetes."
+        },
+        {
+          "texto": "Tamizar solo con PTGO por ser el examen más sensible",
+          "explicacion": "Glicemia de ayunas, PTGO y HbA1c son igualmente apropiadas para tamizaje."
+        },
+        {
+          "texto": "Corresponde tamizar y, si es normal, repetir al menos cada 3 años",
+          "explicacion": "En personas sin factores de riesgo el tamizaje empieza a los 35 años y se repite como mínimo cada 3 años. La vía clínica APS chilena también indica cada 3 años entre 20 y 40 años sin factores de riesgo."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ada2026s2",
+        "seccion": "Rec. 2.12b, 2.12c, 2.13; Tabla 2.5",
+        "respaldo": "En personas sin otros criterios, el tamizaje debe comenzar a los 35 años; si no hay prediabetes ni diabetes, es razonable repetirlo al menos cada 3 años, antes si cambian los síntomas o el riesgo. Glicemia de ayunas, PTGO y HbA1c son apropiadas."
+      },
+      "puntoClave": "Tamizaje universal desde los 35 años (ADA); si es normal, repetir cada 3 años como mínimo."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-04",
+      "enunciado": "Hombre de 58 años en hemodiálisis por nefropatía no diabética, en tratamiento con eritropoyetina. Se quiere descartar diabetes. ¿Qué examen corresponde usar para el diagnóstico?",
+      "alternativas": [
+        {
+          "texto": "HbA1c, porque no requiere ayuno y tiene menor variabilidad diaria",
+          "explicacion": "La HbA1c puede no ser adecuada en hemodiálisis o con eritropoyetina porque el recambio eritrocitario altera su relación con la glicemia."
+        },
+        {
+          "texto": "Criterios de glicemia plasmática (ayunas o PTGO)",
+          "explicacion": "Cuando la relación HbA1c–glicemia está alterada, el diagnóstico se hace con glicemia plasmática."
+        },
+        {
+          "texto": "Monitoreo continuo de glucosa por 14 días",
+          "explicacion": "No hay evidencia suficiente para usar MCG en el tamizaje o diagnóstico de diabetes."
+        },
+        {
+          "texto": "HbA1c con punto de corte ajustado a 6,0% por la anemia renal",
+          "explicacion": "No existe un punto de corte de HbA1c corregido para estas condiciones; se cambia de examen."
+        },
+        {
+          "texto": "Fructosamina como examen diagnóstico",
+          "explicacion": "La fructosamina sirve para monitorear el control en personas con diabetes, no para diagnosticarla."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ada2026s2",
+        "seccion": "Rec. 2.4; Use of A1C for Screening and Diagnosis of Diabetes",
+        "respaldo": "En condiciones que alteran la relación entre HbA1c y glicemia (algunas hemoglobinopatías, embarazo, déficit de G6PD, VIH, recambio eritrocitario alterado) se usan criterios de glicemia. La HbA1c puede no ser adecuada con anemia, eritropoyetina, hemodiálisis o tratamiento del VIH."
+      },
+      "puntoClave": "Anemia, eritropoyetina, hemodiálisis, embarazo o hemoglobinopatías: diagnosticar con glicemia, no con HbA1c."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-05",
+      "enunciado": "Hombre de 63 años con DM2 de 8 años e infarto agudo al miocardio hace 1 año. Usa metformina 2 g/día. HbA1c 6,9%, VFGe 75 mL/min/1,73 m², RAC 12 mg/g. ¿Qué conducta corresponde respecto de su tratamiento hipoglicemiante?",
+      "alternativas": [
+        {
+          "texto": "Mantener el tratamiento porque está en meta de HbA1c",
+          "explicacion": "El beneficio CV de arGLP-1 e iSGLT2 no depende de la HbA1c; con ECV se indican aunque esté en meta."
+        },
+        {
+          "texto": "Agregar glimepirida para llevar la HbA1c bajo 6,5%",
+          "explicacion": "Las sulfonilureas tienen efecto CV neutro y aumentan hipoglicemia y peso."
+        },
+        {
+          "texto": "Agregar sitagliptina por su neutralidad cardiovascular",
+          "explicacion": "Los iDPP-4 son neutros en eventos CV; no cumplen el objetivo de reducir eventos."
+        },
+        {
+          "texto": "Agregar un arGLP-1 o un iSGLT2 con beneficio cardiovascular demostrado",
+          "explicacion": "Con ECV aterosclerótica establecida se recomiendan estos fármacos, independiente de la HbA1c y del uso de metformina."
+        },
+        {
+          "texto": "Cambiar metformina por insulina basal",
+          "explicacion": "No hay indicación de insulina con HbA1c en meta; además no reduce eventos CV."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ada2026s9",
+        "seccion": "Rec. 9.7; Tabla 9.2; Sec. 6 Glucose Lowering and Cardiovascular Disease Outcomes",
+        "respaldo": "En adultos con DM2 y ECV aterosclerótica establecida o de alto riesgo, el plan debe incluir fármacos con beneficio demostrado en eventos CV (arGLP-1 y/o iSGLT2), independiente de la HbA1c. En personas con ECV que ya están en meta se recomienda introducirlos por su beneficio CV."
+      },
+      "puntoClave": "ECV aterosclerótica: arGLP-1 y/o iSGLT2 con beneficio CV, aunque la HbA1c esté en meta."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-06",
+      "enunciado": "Mujer de 70 años con DM2 e insuficiencia cardiaca con fracción de eyección de 50%, hospitalizada dos veces el último año por descompensación. VFGe 52 mL/min/1,73 m². HbA1c 7,2% con metformina. ¿Qué fármaco corresponde agregar?",
+      "alternativas": [
+        {
+          "texto": "Pioglitazona, por su efecto sensibilizador de insulina",
+          "explicacion": "Aumenta el riesgo de insuficiencia cardiaca y retención de líquido; no se usa en IC."
+        },
+        {
+          "texto": "Un iSGLT2 (empagliflozina o dapagliflozina)",
+          "explicacion": "En DM2 con IC de FE reducida o preservada, el iSGLT2 se recomienda para control glicémico y para prevenir hospitalizaciones por IC."
+        },
+        {
+          "texto": "Saxagliptina, por su bajo riesgo de hipoglicemia",
+          "explicacion": "Es el iDPP-4 con riesgo potencial de insuficiencia cardiaca."
+        },
+        {
+          "texto": "Glibenclamida",
+          "explicacion": "Efecto neutro en IC, causa hipoglicemia y no se recomienda en ERC."
+        },
+        {
+          "texto": "Insulina NPH nocturna",
+          "explicacion": "No reduce hospitalizaciones por IC y no hay hiperglicemia severa que la justifique."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ada2026s9",
+        "seccion": "Rec. 9.8; Tabla 9.2",
+        "respaldo": "En adultos con DM2 e insuficiencia cardiaca, con fracción de eyección reducida o preservada, se recomienda un iSGLT2 tanto para el control glicémico como para prevenir hospitalizaciones por IC, independiente de la HbA1c. La pioglitazona aumenta el riesgo de IC y no debe usarse en ese contexto."
+      },
+      "puntoClave": "DM2 + insuficiencia cardiaca (FEr o FEp): iSGLT2; evitar pioglitazona."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-07",
+      "enunciado": "Hombre de 66 años con DM2, HTA y ERC: VFGe 38 mL/min/1,73 m² (estable en 2 controles) y RAC 420 mg/g. Usa metformina 2.000 mg/día y losartán 100 mg/día. HbA1c 7,4%. ¿Cuál es el mejor ajuste?",
+      "alternativas": [
+        {
+          "texto": "Suspender la metformina y agregar glibenclamida para mantener el control",
+          "explicacion": "La metformina se suspende recién con VFGe <30, y la glibenclamida en general no se recomienda en ERC por riesgo de hipoglicemia."
+        },
+        {
+          "texto": "Mantener la metformina en dosis plena y agregar insulina basal nocturna",
+          "explicacion": "Con VFGe <45 la metformina debe reducirse, y la insulina no protege el riñón."
+        },
+        {
+          "texto": "Agregar enalapril al losartán para potenciar el bloqueo",
+          "explicacion": "Se debe evitar combinar IECA con ARA II."
+        },
+        {
+          "texto": "Suspender losartán por la caída de la VFGe",
+          "explicacion": "El ARA II en dosis máxima tolerada es la base del tratamiento con albuminuria ≥300 mg/g."
+        },
+        {
+          "texto": "Reducir la metformina y agregar un iSGLT2 con beneficio renal",
+          "explicacion": "La metformina se reduce bajo VFGe 45 y el iSGLT2 se inicia con VFGe ≥20 para frenar la progresión de la ERC y reducir eventos CV. Si persiste la albuminuria, considerar finerenona."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ada2026s9",
+        "seccion": "Rec. 9.10; Glucose-Lowering Therapy for People With CKD; Sec. 11 Rec. 11.7a; Sec. 10 Rec. 10.9",
+        "respaldo": "En DM2 con ERC se recomienda un iSGLT2 con beneficio demostrado, iniciado con VFGe ≥20 y mantenido hasta la falla renal. En usuarios de metformina, la dosis se reduce con VFGe <45 y se suspende con VFGe <30. Debe evitarse la combinación de IECA y ARA II."
+      },
+      "puntoClave": "VFGe 30–44: bajar metformina; iSGLT2 desde VFGe ≥20; nunca IECA + ARA II."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-08",
+      "enunciado": "Hombre de 45 años con poliuria, polidipsia y baja de 6 kg en 2 meses. Glicemia 342 mg/dL, HbA1c 11,8%, cetonemia negativa, hemodinámicamente estable. Se diagnostica DM2. ¿Cuál es la conducta inicial más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Insulina basal junto con otros hipoglicemiantes; simplificar al ceder la glucotoxicidad",
+          "explicacion": "Con síntomas, catabolismo, glicemia ≥300 mg/dL o HbA1c >10% se recomienda considerar insulina. La vía clínica APS chilena indica insulina basal + metformina en DM2 sintomática con baja de peso o HbA1c >10%."
+        },
+        {
+          "texto": "Metformina en monoterapia en dosis plena y control de HbA1c en 3 meses",
+          "explicacion": "La monoterapia oral es insuficiente con hiperglicemia severa y signos catabólicos."
+        },
+        {
+          "texto": "Solo cambios de estilo de vida por 3 meses",
+          "explicacion": "La farmacoterapia debe iniciarse al diagnóstico, sin demora."
+        },
+        {
+          "texto": "Sitagliptina en monoterapia por su bajo riesgo de hipoglicemia y buena tolerancia",
+          "explicacion": "Los iDPP-4 tienen eficacia hipoglicemiante intermedia; en monoterapia no bastan con síntomas catabólicos y HbA1c de 11,8%."
+        },
+        {
+          "texto": "Diferir el tratamiento farmacológico hasta confirmar el diagnóstico con una segunda HbA1c",
+          "explicacion": "Síntomas clásicos con glicemia al azar ≥200 mg/dL ya confirman el diagnóstico."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ada2026s9",
+        "seccion": "Rec. 9.20; Choice of Glucose-Lowering Therapy; Basal Insulin",
+        "respaldo": "Debe considerarse iniciar insulina, cualquiera sea el tratamiento previo, si hay síntomas de hiperglicemia o HbA1c >10% o glicemia ≥300 mg/dL, sobre todo con rasgos catabólicos. Al resolverse la glucotoxicidad se puede simplificar el esquema. La dosis basal inicial se estima por peso (0,1–0,2 U/kg/día) y grado de hiperglicemia."
+      },
+      "puntoClave": "Síntomas catabólicos, HbA1c >10% o glicemia ≥300 mg/dL: insulina desde el inicio."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-09",
+      "enunciado": "Mujer de 55 años con DM2 de 6 años, IMC 34 kg/m², sin ECV, IC ni ERC. Con metformina 2 g/día y sitagliptina 100 mg/día tiene HbA1c 8,1% (meta <7%), sin síntomas catabólicos. ¿Cuál es la mejor intensificación?",
+      "alternativas": [
+        {
+          "texto": "Agregar insulina basal 0,2 U/kg/día manteniendo la sitagliptina",
+          "explicacion": "Sin hiperglicemia severa se prefiere terapia basada en GLP-1 antes que insulina, por menor hipoglicemia y efecto en peso."
+        },
+        {
+          "texto": "Agregar un arGLP-1 semanal manteniendo la sitagliptina y la metformina",
+          "explicacion": "La combinación iDPP-4 + arGLP-1 no se recomienda porque no agrega descenso glicémico."
+        },
+        {
+          "texto": "Suspender sitagliptina e iniciar un arGLP-1 o tirzepatida",
+          "explicacion": "Es la opción de mayor eficacia en glucosa y peso, con bajo riesgo de hipoglicemia, y evita la combinación con iDPP-4."
+        },
+        {
+          "texto": "Agregar glibenclamida",
+          "explicacion": "Aumenta peso e hipoglicemia en una paciente con obesidad."
+        },
+        {
+          "texto": "Agregar pioglitazona",
+          "explicacion": "Produce aumento de peso; con obesidad se priorizan fármacos que bajan peso."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ada2026s9",
+        "seccion": "Rec. 9.18, 9.21; Combination Therapy; Glucose-Lowering Therapy for People With Metabolic Comorbidities",
+        "respaldo": "Sin hiperglicemia severa ni crisis, la terapia basada en GLP-1 se prefiere a la insulina como terapia inicial o agregada. No se recomienda usar iDPP-4 junto con arGLP-1 o tirzepatida. Con obesidad, se priorizan fármacos que bajan peso; tirzepatida y semaglutida tienen la mayor eficacia."
+      },
+      "puntoClave": "Intensificar con arGLP-1 o tirzepatida antes que insulina; suspender el iDPP-4."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-10",
+      "enunciado": "Hombre de 84 años con DM2, demencia moderada y dependencia para varias actividades básicas; vive en un establecimiento de larga estadía. Usa glibenclamida 10 mg/día y metformina. HbA1c 6,4%. La cuidadora relata episodios matinales de sudoración y confusión. ¿Qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Mantener el tratamiento porque la HbA1c está en meta",
+          "explicacion": "Los episodios sugieren hipoglicemia; con sus comorbilidades la meta debe ser menos estricta."
+        },
+        {
+          "texto": "Agregar insulina NPH nocturna",
+          "explicacion": "Aumentaría aún más el riesgo de hipoglicemia."
+        },
+        {
+          "texto": "Bajar la meta a HbA1c <6,5% para prevenir complicaciones microvasculares",
+          "explicacion": "Las metas estrictas se reservan para personas sanas con bajo riesgo de hipoglicemia y larga expectativa de vida."
+        },
+        {
+          "texto": "Desintensificar: suspender la sulfonilurea y relajar la meta",
+          "explicacion": "Con deterioro cognitivo, dependencia y alto riesgo de hipoglicemia se desintensifican los fármacos hipoglicemiantes y se relaja la meta."
+        },
+        {
+          "texto": "Cambiar glibenclamida por glimepirida en dosis máxima",
+          "explicacion": "Sigue siendo una sulfonilurea en dosis alta, con riesgo de hipoglicemia."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ada2026s6",
+        "seccion": "Rec. 6.5, 6.6, 6.19; Fig. 6.1; Setting and Modifying Glycemic Goals",
+        "respaldo": "En personas con limitación cognitiva o funcional importante, fragilidad o comorbilidad severa, pueden ser apropiadas metas menos estrictas (p. ej., HbA1c hasta 8%). En quienes tienen alto riesgo de hipoglicemia se deben desintensificar insulina, sulfonilureas o meglitinidas, o cambiar a fármacos de menor riesgo."
+      },
+      "puntoClave": "Adulto mayor frágil con hipoglicemias: suspender sulfonilurea y relajar la meta de HbA1c."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-11",
+      "enunciado": "Hombre de 50 años con diagnóstico reciente de DM2, asintomático. ¿Cuándo debe realizarse el primer examen oftalmológico con pupila dilatada?",
+      "alternativas": [
+        {
+          "texto": "Al momento del diagnóstico de la diabetes",
+          "explicacion": "En DM2 el primer examen oftalmológico completo se hace al diagnóstico, porque la enfermedad suele llevar años sin diagnosticarse."
+        },
+        {
+          "texto": "A los 5 años del diagnóstico",
+          "explicacion": "Ese plazo corresponde a los adultos con DM1."
+        },
+        {
+          "texto": "Solo si refiere disminución de la agudeza visual",
+          "explicacion": "La retinopatía puede ser asintomática; el tamizaje es sistemático."
+        },
+        {
+          "texto": "Al año del diagnóstico, si la HbA1c es mayor de 8%",
+          "explicacion": "El primer examen no depende del control glicémico."
+        },
+        {
+          "texto": "A los 3 años, junto con el primer control de RAC",
+          "explicacion": "En DM2 tanto el fondo de ojo como la RAC se evalúan desde el diagnóstico."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ada2026s12",
+        "seccion": "Rec. 12.3, 12.4, 12.5",
+        "respaldo": "Las personas con DM2 deben tener un examen oftalmológico completo con pupila dilatada al momento del diagnóstico; en DM1 del adulto, a los 5 años del inicio. Sin retinopatía y con glicemia en meta, el control puede espaciarse a cada 1–2 años."
+      },
+      "puntoClave": "Fondo de ojo dilatado: DM2 al diagnóstico; DM1 a los 5 años del inicio."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-12",
+      "enunciado": "Hombre de 55 años con DM2, HTA y tabaquismo activo, sin ECV establecida. LDL 128 mg/dL. Según ADA 2026, ¿qué terapia hipolipemiante está indicada?",
+      "alternativas": [
+        {
+          "texto": "Solo dieta, porque no tiene ECV establecida",
+          "explicacion": "Entre 40 y 75 años toda persona con diabetes tiene indicación de estatina, aun sin ECV."
+        },
+        {
+          "texto": "Estatina de intensidad moderada con meta LDL <100 mg/dL",
+          "explicacion": "La intensidad moderada es para quienes no tienen factores de riesgo adicionales; él tiene HTA y tabaquismo."
+        },
+        {
+          "texto": "Fibrato, por ser diabético",
+          "explicacion": "Agregar fibrato a la estatina no reduce eventos CV; la base del tratamiento del LDL en diabetes es la estatina."
+        },
+        {
+          "texto": "Ezetimiba en monoterapia como primera línea",
+          "explicacion": "La ezetimiba se agrega a la estatina en dosis máxima tolerada si no se logra la meta."
+        },
+        {
+          "texto": "Estatina de alta intensidad para reducir el LDL ≥50% y llegar a menos de 70 mg/dL",
+          "explicacion": "Entre 40 y 75 años con ≥1 factor de riesgo CV adicional se recomienda alta intensidad con esa meta."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ada2026s10",
+        "seccion": "Rec. 10.18, 10.20, 10.21, 10.32",
+        "respaldo": "En personas con diabetes de 40 a 75 años con mayor riesgo CV, incluidas las que tienen uno o más factores de riesgo adicionales, se recomienda estatina de alta intensidad para bajar el LDL ≥50% y alcanzar <70 mg/dL. Agregar fibrato a la estatina no reduce el riesgo CV."
+      },
+      "puntoClave": "Diabetes 40–75 años + factor de riesgo: estatina de alta intensidad, LDL <70 mg/dL (con ECV, <55)."
+    }
+  ]
+}

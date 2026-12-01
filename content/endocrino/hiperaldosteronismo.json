@@ -1,0 +1,515 @@
+{
+  "id": "endo-hiperaldosteronismo",
+  "especialidad": "Endocrinología",
+  "tema": "Hiperaldosteronismo primario",
+  "orden": 10,
+  "fuentes": [
+    {
+      "id": "es2025",
+      "sociedad": "Endocrine Society",
+      "guia": "Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline",
+      "anio": 2025,
+      "url": "https://doi.org/10.1210/clinem/dgaf284"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "En el hiperaldosteronismo primario (HAP) la glándula suprarrenal produce aldosterona de forma independiente de la renina, que queda suprimida; esa combinación (aldosterona inapropiadamente normal-alta con renina baja) es la base del tamizaje. Puede ser lateralizado (unilateral, a menudo curable con adrenalectomía) o bilateral (tratamiento médico). Es frecuente: cerca del 6% de los hipertensos en atención primaria y 11-29% de los que tienen HTA resistente. La hipokalemia está presente solo en 9-37% de los casos, por lo que un potasio normal no lo descarta. Comparado con HTA primaria de igual nivel, el HAP no tratado tiene más complicaciones cardiovasculares, cerebrovasculares y renales; ese exceso de riesgo baja con tratamiento específico. La hipokalemia puede bajar falsamente la aldosterona, y la restricción de sal es clave para la respuesta a los antagonistas mineralocorticoides.",
+      "esquema": [
+        "Adenoma productor de aldosterona o enfermedad bilateral",
+        "Aldosterona autónoma, independiente de renina; renina suprimida",
+        "HTA (a menudo resistente), hipokalemia inconstante y mayor daño cardiovascular y renal"
+      ],
+      "fuente": "es2025",
+      "seccion": "Introducción, Recomendaciones 1-3 y Pregunta 4"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Se sugiere **tamizar a todas las personas con hipertensión** (Rec. 1; condicional, certeza baja), según recursos locales.",
+        "Tamizaje: aldosterona, renina (actividad o concentración) y razón aldosterona/renina (RAR), en la mañana, sentado y sin restricción reciente de sodio. El potasio ayuda a interpretar, pero no es tamizaje (Rec. 1 y 3).",
+        "Tamizaje positivo (habitualmente se exigen ambos): **renina suprimida** (actividad de renina ≤1 ng/mL/h o concentración ≤8,2 mU/L) con **aldosterona ≥10 ng/dL** (inmunoensayo; ≥7,5 ng/dL por LC-MS/MS), y **RAR >20 ng/dL por ng/mL/h** (>70 pmol/L por mU/L) (Rec. 3). Preferir cortes del laboratorio local.",
+        "Falsos negativos (suben la renina): antagonistas mineralocorticoides, inhibidores ENaC (amilorida, triamtereno), otros diuréticos, IECA, ARA II e iSGLT2. Si es seguro, suspender 4 semanas los primeros tres grupos y 2 semanas IECA/ARA II antes de repetir.",
+        "Bloqueadores de calcio dihidropiridínicos (amlodipino): la guía no los lista entre los fármacos que alteran renina o aldosterona (Tabla 7); solo en la estrategia de retiro completo ideal se suspenden 2 semanas (Tabla 6). Un tamizaje positivo con ellos es probablemente verdadero.",
+        "Falsos positivos (bajan la renina): betabloqueadores y agonistas α2 centrales (clonidina, metildopa). Con betabloqueador, una aldosterona de 10-15 ng/dL (inmunoensayo) puede ser falso positivo; sobre 15 ng/dL el HAP es probable igual.",
+        "Corregir la hipokalemia antes de repetir un tamizaje negativo. Repetir en otro día si la probabilidad pretest es moderada-alta o si la renina está suprimida con aldosterona de 5-10 ng/dL.",
+        "Volver a tamizar ante HTA que empeora o se hace resistente, hipokalemia nueva o fibrilación auricular sin cardiopatía estructural ni hipertiroidismo."
+      ],
+      "fuente": "es2025",
+      "seccion": "Recomendaciones 1 y 3 y sus comentarios técnicos; Tablas 5-7"
+    },
+    "estudio": {
+      "puntos": [
+        "Prueba de supresión (confirmatoria): se sugiere solo con probabilidad intermedia de HAP lateralizado en quien desea cirugía (Rec. 4). Ningún punto de corte es perfecto: interpretar según la probabilidad pretest y los cortes del laboratorio local; normalizar antes el potasio.",
+        "**Omitir la supresión** si: HTA resistente o hipokalemia con producción de aldosterona claramente independiente de renina (actividad de renina <0,2 ng/mL/h o concentración <2 mU/L con aldosterona >20 ng/dL por inmunoensayo); paciente que no hará cateterismo ni cirugía (iniciar antagonista mineralocorticoide); hiperaldosteronismo familiar con mutación conocida; o probabilidad muy baja de lateralización (normokalemia con aldosterona <11 ng/dL).",
+        "Si se considera cirugía: **TC y cateterismo de venas suprarrenales (AVS)** para definir lateralización (Rec. 6). La TC/RM se equivocó en 37,8% de los casos frente al AVS; los macroadenomas no funcionantes son comunes después de los 35 años.",
+        "Se puede omitir el AVS cuando el adenoma unilateral es muy probable: **menor de 35 años, HAP marcado, hipokalemia y adenoma unilateral >1 cm en TC** (Rec. 6).",
+        "AVS: con cosintropina, índice de selectividad (cortisol vena suprarrenal/vena cava) >5:1 confirma la canulación. **Índice de lateralización >4:1: enfermedad unilateral; <3:1: bilateral**; entre 3 y 4 interpretar con la clínica y la TC. Debe hacerse en centros con experiencia.",
+        "Con adenoma suprarrenal: **supresión con 1 mg de dexametasona**; cortisol >1,8 µg/dL sugiere secreción autónoma de cortisol y obliga a estudiar Cushing (Rec. 8)."
+      ],
+      "tabla": {
+        "columnas": [
+          "Prueba de supresión",
+          "HAP improbable si"
+        ],
+        "filas": [
+          [
+            "Infusión de suero fisiológico: 2 L en 4 h, sentado",
+            "Aldosterona post infusión <7,8 ng/dL (inmunoensayo) o <5,8 ng/dL (LC-MS/MS)"
+          ],
+          [
+            "Captopril 50 mg, sentado, aldosterona a las 2 h",
+            "Con renina suprimida, aldosterona <10 ng/dL (inmunoensayo) o <7,5 ng/dL (LC-MS/MS)"
+          ],
+          [
+            "Sobrecarga oral de sodio: 4-5 g de sodio al día por 3-4 días, orina de 24 h el último día (natriuria idealmente >200 mEq/24 h)",
+            "Aldosterona urinaria <10 µg/24 h"
+          ]
+        ]
+      },
+      "fuente": "es2025",
+      "seccion": "Recomendaciones 4, 6 y 8; Tabla 8"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Se sugiere **tratamiento específico del HAP** (médico o quirúrgico) por sobre antihipertensivos inespecíficos (Rec. 2).",
+        "HAP lateralizado en candidato que desea cirugía: **adrenalectomía unilateral total, habitualmente laparoscópica** (Rec. 5).",
+        "HAP bilateral, lateralización desconocida, no candidato o rechaza cirugía: **antagonista mineralocorticoide de por vida** (Rec. 5). HAP leve o comorbilidad importante puede ir directo a tratamiento médico sin AVS.",
+        "Se prefiere **espironolactona** por costo y disponibilidad (Rec. 9). Inicio: espironolactona 12,5-25 mg/día o eplerenona 25 mg una o dos veces al día (en HAP más grave con hipokalemia profunda: espironolactona 50 mg/día o eplerenona 50 mg cada 12 h). Subir gradualmente; la dosis máxima posible de espironolactona es 200 mg/día.",
+        "Espironolactona produce ginecomastia, disfunción sexual e irregularidad menstrual dependientes de dosis; la eplerenona tiene menos efectos adversos. Se sugieren antagonistas mineralocorticoides por sobre inhibidores ENaC (Rec. 10); la amilorida es alternativa si no se tolera la espironolactona y no hay otro antagonista disponible.",
+        "Restricción de sal (<5 g de sal al día), clave para la respuesta al tratamiento médico."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Hipertenso: aldosterona, renina y RAR"
+        },
+        {
+          "si": "¿Renina suprimida, aldosterona ≥10 ng/dL y RAR >20?",
+          "entonces": "Tamizaje positivo",
+          "sino": "Repetir si la sospecha es alta (corregir potasio, retirar fármacos interferentes si es seguro)"
+        },
+        {
+          "si": "¿Desea y puede operarse?",
+          "entonces": "Prueba de supresión si la probabilidad es intermedia; luego TC y AVS",
+          "sino": "Antagonista mineralocorticoide de por vida, sin más estudio"
+        },
+        {
+          "si": "¿AVS lateraliza (índice >4:1)?",
+          "entonces": "Adrenalectomía unilateral laparoscópica",
+          "sino": "Antagonista mineralocorticoide (espironolactona)"
+        }
+      ],
+      "fuente": "es2025",
+      "seccion": "Recomendaciones 2, 5, 6, 9 y 10; Figura 1"
+    },
+    "seguimiento": {
+      "puntos": [
+        "En tratamiento médico con PA no controlada y renina suprimida: **aumentar el antagonista mineralocorticoide para elevar la renina** (Rec. 7). No hay meta fija de renina; se compara con el valor basal.",
+        "Con PA controlada, no hay evidencia suficiente para seguir subiendo la dosis solo porque la renina siga baja.",
+        "Subir la dosis cada 2-3 meses (o antes si la clínica lo exige), guiándose por potasio, función renal, renina y PA. En ERC etapa 3 o más cuesta elevar la renina y las dosis altas aumentan el riesgo de hiperkalemia.",
+        "En cohortes observacionales, lograr una renina >1 ng/mL/h con el tratamiento se asoció a menos eventos cardiovasculares; la renina persistentemente suprimida se asoció a más mortalidad, ACV y fibrilación auricular.",
+        "Tras adrenalectomía por adenoma que cosecreta cortisol, medir cortisol matinal: puede haber insuficiencia suprarrenal transitoria.",
+        "Estudio genético a familiares de primer grado de casos familiares y a quienes debutan antes de los 20 años."
+      ],
+      "fuente": "es2025",
+      "seccion": "Recomendaciones 7-9 y comentarios técnicos"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-hiperaldosteronismo-01",
+      "enunciado": "Según la guía de la Endocrine Society 2025, ¿a quiénes se sugiere tamizar para hiperaldosteronismo primario?",
+      "alternativas": [
+        {
+          "texto": "Solo a hipertensos con hipokalemia",
+          "explicacion": "La hipokalemia está presente en solo 9-37% de los casos; restringir el tamizaje a ellos deja sin diagnóstico a la mayoría."
+        },
+        {
+          "texto": "Solo a pacientes con HTA resistente",
+          "explicacion": "Es un grupo de alta prevalencia, pero la guía 2025 amplió el tamizaje a todos los hipertensos."
+        },
+        {
+          "texto": "Solo a hipertensos menores de 40 años",
+          "explicacion": "La edad no limita la indicación de tamizaje en la guía 2025."
+        },
+        {
+          "texto": "A todas las personas con hipertensión",
+          "explicacion": "Es la recomendación 1 (condicional, certeza baja), sujeta a recursos locales."
+        },
+        {
+          "texto": "Solo a hipertensos con incidentaloma suprarrenal",
+          "explicacion": "La guía no restringe el tamizaje a quienes tienen una lesión suprarrenal."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendación 1",
+        "respaldo": "La guía sugiere tamizar hiperaldosteronismo primario en todas las personas con hipertensión, con una recomendación condicional de baja certeza, adaptando su implementación a los recursos locales."
+      },
+      "puntoClave": "Guía 2025: tamizar HAP en todos los hipertensos."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-02",
+      "enunciado": "Hombre de 52 años con HTA en tratamiento con amlodipino. K 3,9 mEq/L. Muestra matinal, sentado: aldosterona 18 ng/dL (inmunoensayo), actividad de renina plasmática 0,3 ng/mL/h. ¿Cómo se interpreta?",
+      "alternativas": [
+        {
+          "texto": "Tamizaje positivo: renina suprimida, aldosterona ≥10 ng/dL y RAR de 60",
+          "explicacion": "Cumple renina ≤1 ng/mL/h, aldosterona ≥10 ng/dL y RAR >20."
+        },
+        {
+          "texto": "Tamizaje negativo porque el potasio es normal",
+          "explicacion": "El potasio no es tamizaje; la mayoría de los pacientes con HAP es normokalémica."
+        },
+        {
+          "texto": "No interpretable: debe suspender el amlodipino 4 semanas y repetir el tamizaje",
+          "explicacion": "La guía no lista los dihidropiridínicos entre los fármacos que alteran renina o aldosterona; solo los retira 2 semanas (no 4) en la estrategia de retiro completo. Un tamizaje positivo sin betabloqueadores ni agonistas α2 se considera probablemente verdadero."
+        },
+        {
+          "texto": "Tamizaje negativo porque la RAR debe superar 100",
+          "explicacion": "El corte sugerido es RAR >20 ng/dL por ng/mL/h por inmunoensayo."
+        },
+        {
+          "texto": "Confirma el diagnóstico y permite operar sin más estudio",
+          "explicacion": "El tamizaje positivo no define lateralización; si se considera cirugía se necesitan TC y AVS."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendación 3",
+        "respaldo": "Un tamizaje positivo suele requerir renina suprimida (actividad ≤1 ng/mL/h o concentración ≤8,2 mU/L) con aldosterona ≥10 ng/dL por inmunoensayo y una razón aldosterona/renina sobre 20 ng/dL por ng/mL/h. Sin retiro de fármacos, solo se sospecha falso positivo si el paciente usa betabloqueadores o agonistas α2 centrales (Tabla 6)."
+      },
+      "puntoClave": "Tamizaje positivo: renina ≤1 ng/mL/h + aldosterona ≥10 ng/dL + RAR >20."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-03",
+      "enunciado": "¿Cuál de los siguientes fármacos puede producir un resultado falsamente positivo en el tamizaje de hiperaldosteronismo primario?",
+      "alternativas": [
+        {
+          "texto": "Espironolactona",
+          "explicacion": "Eleva la renina y produce falsos negativos."
+        },
+        {
+          "texto": "Enalapril",
+          "explicacion": "Los IECA elevan la renina y pueden dar falsos negativos."
+        },
+        {
+          "texto": "Propranolol",
+          "explicacion": "Los betabloqueadores bajan la renina y pueden elevar falsamente la RAR."
+        },
+        {
+          "texto": "Hidroclorotiazida",
+          "explicacion": "Los diuréticos elevan la renina y pueden dar falsos negativos."
+        },
+        {
+          "texto": "Amilorida",
+          "explicacion": "Los inhibidores ENaC también se asocian a falsos negativos."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendación 3, comentarios técnicos",
+        "respaldo": "Los betabloqueadores y los agonistas α2 centrales disminuyen la renina y pueden causar falsos positivos, mientras que antagonistas mineralocorticoides, inhibidores ENaC, diuréticos, IECA y ARA II pueden causar falsos negativos."
+      },
+      "puntoClave": "Betabloqueadores y agonistas α2 = falsos positivos; ARM, diuréticos, IECA/ARA II = falsos negativos."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-04",
+      "enunciado": "Mujer de 47 años con HTA de difícil manejo en tratamiento con espironolactona, losartán y amlodipino. Tamizaje: aldosterona 9 ng/dL, renina no suprimida. La sospecha clínica es alta. ¿Qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Descartar hiperaldosteronismo primario",
+          "explicacion": "Con alta sospecha y fármacos que elevan la renina, un tamizaje negativo no descarta el diagnóstico."
+        },
+        {
+          "texto": "Solicitar TC suprarrenal",
+          "explicacion": "La TC no reemplaza la confirmación bioquímica ni define el diagnóstico."
+        },
+        {
+          "texto": "Agregar un betabloqueador para controlar la PA y repetir el tamizaje",
+          "explicacion": "Los betabloqueadores introducen falsos positivos; no corrigen el problema."
+        },
+        {
+          "texto": "Hacer prueba de infusión salina con la terapia actual para confirmar el diagnóstico",
+          "explicacion": "Primero hay que optimizar las condiciones del tamizaje; la prueba de supresión se reserva para casos seleccionados."
+        },
+        {
+          "texto": "Si es seguro, retirar espironolactona 4 semanas y losartán 2, y repetir",
+          "explicacion": "Es el plazo de retiro sugerido para estos fármacos antes de repetir un tamizaje negativo."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendación 3, comentarios técnicos",
+        "respaldo": "Antes de repetir, cuando sea seguro, se sugiere retirar por unas 4 semanas antagonistas mineralocorticoides, inhibidores ENaC y otros diuréticos, y por unas 2 semanas IECA y ARA II, además de corregir la hipokalemia."
+      },
+      "puntoClave": "Tamizaje negativo con alta sospecha: retirar ARM/diuréticos 4 semanas e IECA/ARA II 2 semanas y repetir."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-05",
+      "enunciado": "Hombre de 44 años con HTA resistente y K 2,9 mEq/L. Aldosterona 32 ng/dL (inmunoensayo), actividad de renina <0,2 ng/mL/h. Desea operarse si corresponde. ¿Cuál es el paso siguiente?",
+      "alternativas": [
+        {
+          "texto": "Prueba de infusión salina para confirmar",
+          "explicacion": "Con producción de aldosterona claramente independiente de renina, la guía sugiere omitir la prueba de supresión."
+        },
+        {
+          "texto": "TC y cateterismo de venas suprarrenales, sin prueba de supresión",
+          "explicacion": "El fenotipo es inequívoco; se pasa directamente a definir lateralización."
+        },
+        {
+          "texto": "Prueba de captopril y, si es positiva, iniciar espironolactona",
+          "explicacion": "No necesita confirmación, y como desea cirugía debe estudiarse la lateralización."
+        },
+        {
+          "texto": "Repetir el tamizaje tras suspender sus antihipertensivos 4 semanas",
+          "explicacion": "El resultado ya es positivo y claro; suspender fármacos en HTA resistente con hipokalemia no se justifica."
+        },
+        {
+          "texto": "Adrenalectomía bilateral",
+          "explicacion": "No es tratamiento del HAP; la cirugía indicada es unilateral cuando hay lateralización."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendaciones 4 y 6",
+        "respaldo": "La prueba de supresión no se recomienda en HTA resistente o hipokalemia con producción de aldosterona claramente independiente de renina (actividad <0,2 ng/mL/h con aldosterona >20 ng/dL por inmunoensayo); en quien considera cirugía se sugieren TC y AVS."
+      },
+      "puntoClave": "Renina <0,2 + aldosterona >20 ng/dL + hipokalemia: omitir confirmación e ir a TC/AVS si desea cirugía."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-06",
+      "enunciado": "Mujer de 50 años normokalémica con tamizaje positivo y probabilidad intermedia de HAP lateralizado. Desea cirugía. Se realiza infusión de 2 L de suero fisiológico en 4 horas, sentada. Aldosterona post infusión: 5 ng/dL (inmunoensayo). ¿Cómo se interpreta?",
+      "alternativas": [
+        {
+          "texto": "Confirma hiperaldosteronismo primario",
+          "explicacion": "Una aldosterona que se suprime bajo 7,8 ng/dL hace improbable el diagnóstico."
+        },
+        {
+          "texto": "Indica HAP bilateral; iniciar espironolactona",
+          "explicacion": "La prueba de supresión no distingue unilateral de bilateral."
+        },
+        {
+          "texto": "Obliga a hacer cateterismo de venas suprarrenales",
+          "explicacion": "Con HAP improbable no corresponde estudiar lateralización."
+        },
+        {
+          "texto": "Hace improbable el hiperaldosteronismo primario",
+          "explicacion": "Bajo 7,8 ng/dL por inmunoensayo (5,8 ng/dL por LC-MS/MS) el HAP es improbable."
+        },
+        {
+          "texto": "No es interpretable sin medir cortisol en la muestra",
+          "explicacion": "La interpretación se basa en la aldosterona post infusión."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Tabla 8",
+        "respaldo": "En la prueba de supresión con 2 litros de suero fisiológico en 4 horas en posición sentada, una aldosterona plasmática bajo 7,8 ng/dL por inmunoensayo, o bajo 5,8 ng/dL por LC-MS/MS, hace improbable el hiperaldosteronismo primario."
+      },
+      "puntoClave": "Infusión salina sentado: aldosterona <7,8 ng/dL (inmunoensayo) = HAP improbable."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-07",
+      "enunciado": "Hombre de 58 años con HAP confirmado y K 3,2 mEq/L. La TC muestra un nódulo suprarrenal izquierdo de 1,5 cm, compatible con adenoma. Desea cirugía. ¿Cuál es la conducta recomendada?",
+      "alternativas": [
+        {
+          "texto": "Cateterismo de venas suprarrenales antes de decidir la cirugía",
+          "explicacion": "Sobre los 35 años los adenomas no funcionantes son comunes y la TC puede no identificar el lado productor."
+        },
+        {
+          "texto": "Adrenalectomía izquierda directamente",
+          "explicacion": "Omitir el AVS se acepta en menores de 35 años con fenotipo marcado; a esta edad la TC puede equivocarse."
+        },
+        {
+          "texto": "Gammagrafía con 68Ga-DOTATATE",
+          "explicacion": "No es parte del estudio de lateralización del HAP."
+        },
+        {
+          "texto": "Espironolactona de por vida sin más estudio, aunque quiera operarse",
+          "explicacion": "Si es candidato y desea cirugía, se debe definir la lateralización."
+        },
+        {
+          "texto": "Repetir la TC en 6 meses",
+          "explicacion": "Repetir la imagen no aclara si el nódulo es el que produce aldosterona."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendación 6",
+        "respaldo": "En quien considera cirugía se sugieren TC y cateterismo de venas suprarrenales para definir lateralización; la TC/RM clasificó mal 37,8% de los casos frente al AVS y los macroadenomas no funcionantes son frecuentes después de los 35 años."
+      },
+      "puntoClave": "HAP con nódulo en TC y >35 años: AVS antes de operar."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-08",
+      "enunciado": "Mujer de 29 años con HTA grave, K 2,7 mEq/L, aldosterona muy elevada y renina suprimida. La TC muestra un adenoma suprarrenal derecho de 1,8 cm y glándula izquierda normal. Desea cirugía. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Cateterismo de venas suprarrenales obligatorio antes de operar",
+          "explicacion": "En menores de 35 años con este fenotipo el AVS puede omitirse."
+        },
+        {
+          "texto": "Prueba de captopril antes de cualquier decisión",
+          "explicacion": "Con hipokalemia y producción de aldosterona claramente independiente de renina no se necesita confirmación."
+        },
+        {
+          "texto": "Adrenalectomía derecha laparoscópica sin cateterismo",
+          "explicacion": "Menor de 35 años, HAP marcado, hipokalemia y adenoma unilateral >1 cm: el adenoma unilateral es muy probable."
+        },
+        {
+          "texto": "Eplerenona de por vida",
+          "explicacion": "Si hay lateralización y desea cirugía, se prefiere la adrenalectomía, potencialmente curativa."
+        },
+        {
+          "texto": "Adrenalectomía bilateral",
+          "explicacion": "La glándula contralateral es normal y el HAP no se trata con cirugía bilateral."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendación 6",
+        "respaldo": "El AVS puede no ser necesario cuando la probabilidad de adenoma unilateral es muy alta, por ejemplo en menores de 35 años con HAP marcado, hipokalemia y adenoma unilateral mayor de 1 cm en la TC."
+      },
+      "puntoClave": "<35 años + HAP marcado + hipokalemia + adenoma unilateral >1 cm: adrenalectomía sin AVS."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-09",
+      "enunciado": "En el cateterismo de venas suprarrenales con cosintropina, ¿qué resultado indica enfermedad lateralizada?",
+      "alternativas": [
+        {
+          "texto": "Índice de selectividad >5:1 en ambos lados",
+          "explicacion": "Solo confirma que ambas venas fueron canuladas; no indica lateralización."
+        },
+        {
+          "texto": "Índice de lateralización <3:1",
+          "explicacion": "Bajo 3:1 sugiere hipersecreción bilateral."
+        },
+        {
+          "texto": "Índice de lateralización entre 3:1 y 4:1",
+          "explicacion": "Es una zona gris que debe interpretarse con la clínica y la TC."
+        },
+        {
+          "texto": "Aldosterona periférica mayor que la medida en ambas venas suprarrenales",
+          "explicacion": "No es un criterio de lateralización."
+        },
+        {
+          "texto": "Razón aldosterona/cortisol del lado alto sobre el lado bajo >4:1",
+          "explicacion": "Un índice de lateralización sobre 4:1 indica enfermedad unilateral."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendación 6, AVS",
+        "respaldo": "Se usa un corte de razón aldosterona corregida por cortisol del lado alto al bajo mayor de 4:1 para lateralizar; bajo 3:1 sugiere enfermedad bilateral. Con cosintropina, la canulación se confirma con un índice de selectividad mayor de 5:1."
+      },
+      "puntoClave": "AVS: índice de lateralización >4:1 unilateral, <3:1 bilateral."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-10",
+      "enunciado": "Hombre de 61 años con HAP bilateral demostrado por AVS. ¿Cuál es el tratamiento inicial recomendado?",
+      "alternativas": [
+        {
+          "texto": "Adrenalectomía del lado con mayor producción",
+          "explicacion": "La cirugía se reserva para enfermedad lateralizada."
+        },
+        {
+          "texto": "Espironolactona 12,5-25 mg/día, titulando según PA, potasio y renina",
+          "explicacion": "Se prefiere espironolactona y se inicia con dosis bajas para limitar efectos adversos."
+        },
+        {
+          "texto": "Amilorida como primera elección",
+          "explicacion": "La guía sugiere antagonistas mineralocorticoides por sobre inhibidores ENaC; la amilorida queda como alternativa si no se tolera la espironolactona y no hay otro antagonista."
+        },
+        {
+          "texto": "Espironolactona 200 mg/día desde el inicio",
+          "explicacion": "Se inicia con 12,5-25 mg/día y se sube gradualmente; 200 mg/día es la dosis máxima posible, no la inicial."
+        },
+        {
+          "texto": "Antihipertensivos convencionales, sin agregar antagonista mineralocorticoide",
+          "explicacion": "Se sugiere tratamiento específico del HAP por sobre antihipertensivos inespecíficos."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendaciones 2, 5, 9 y 10",
+        "respaldo": "En HAP bilateral se usa antagonista mineralocorticoide de por vida, prefiriendo espironolactona por costo y disponibilidad; la dosis inicial sugerida es 12,5-25 mg al día, con aumentos graduales según PA, potasio y renina."
+      },
+      "puntoClave": "HAP bilateral: espironolactona, inicio 12,5-25 mg/día."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-11",
+      "enunciado": "Mujer de 55 años con HAP bilateral en espironolactona 25 mg/día hace 3 meses. PA 152/94 mmHg, K 4,4 mEq/L, función renal normal y renina aún suprimida respecto de su basal. ¿Qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Agregar amlodipino 5 mg y mantener la misma dosis de espironolactona",
+          "explicacion": "Con renina suprimida, la guía sugiere primero intensificar el tratamiento específico."
+        },
+        {
+          "texto": "Cambiar a amilorida",
+          "explicacion": "Se prefieren antagonistas mineralocorticoides; la amilorida se plantea solo si no se tolera la espironolactona y no hay otro antagonista."
+        },
+        {
+          "texto": "Suspender la espironolactona y derivar a cirugía",
+          "explicacion": "La enfermedad es bilateral; la adrenalectomía no está indicada."
+        },
+        {
+          "texto": "Subir la espironolactona para elevar la renina y reevaluar en 2-3 meses",
+          "explicacion": "Con PA no controlada y renina suprimida se sube la dosis buscando desuprimir la renina."
+        },
+        {
+          "texto": "Mantener la dosis, porque con potasio normal el tratamiento ya es suficiente",
+          "explicacion": "La PA sigue alta y la renina suprimida indica tratamiento insuficiente, aunque el potasio sea normal."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendaciones 7 y 9",
+        "respaldo": "En pacientes con tratamiento médico, PA no controlada y renina suprimida se sugiere aumentar la terapia para elevar la renina, comparándola con el valor previo; los aumentos se hacen cada 2-3 meses, vigilando potasio, función renal, renina y PA."
+      },
+      "puntoClave": "PA no controlada + renina suprimida en ARM: subir la dosis hasta desuprimir la renina."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-12",
+      "enunciado": "Hombre de 49 años con HAP lateralizado a un adenoma izquierdo de 2,5 cm, programado para adrenalectomía. ¿Qué examen adicional sugiere la guía antes de la cirugía?",
+      "alternativas": [
+        {
+          "texto": "Supresión con 1 mg de dexametasona",
+          "explicacion": "Busca cosecreción autónoma de cortisol, que puede causar insuficiencia suprarrenal tras la cirugía."
+        },
+        {
+          "texto": "Metanefrinas plasmáticas como única evaluación hormonal",
+          "explicacion": "La guía 2025 sugiere específicamente evaluar cosecreción de cortisol con dexametasona en adenomas."
+        },
+        {
+          "texto": "Cateterismo de senos petrosos inferiores",
+          "explicacion": "Se usa en Cushing ACTH-dependiente, no en HAP."
+        },
+        {
+          "texto": "Repetir la prueba de infusión salina",
+          "explicacion": "El diagnóstico ya está establecido; no aporta antes de operar."
+        },
+        {
+          "texto": "Test de ACTH 250 µg",
+          "explicacion": "Evalúa insuficiencia suprarrenal, no la cosecreción autónoma de cortisol."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendación 8",
+        "respaldo": "En pacientes con HAP y adenoma suprarrenal se sugiere un test de supresión con 1 mg de dexametasona; un cortisol sobre 1,8 µg/dL sugiere secreción autónoma de cortisol, que obliga a más estudio y a prever insuficiencia glucocorticoide tras la cirugía."
+      },
+      "puntoClave": "HAP con adenoma: DST 1 mg para descartar cosecreción de cortisol antes de operar."
+    }
+  ]
+}

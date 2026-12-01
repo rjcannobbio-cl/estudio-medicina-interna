@@ -1,0 +1,526 @@
+{
+  "id": "endo-feocromocitoma",
+  "especialidad": "Endocrinología",
+  "tema": "Feocromocitoma y paraganglioma",
+  "orden": 11,
+  "fuentes": [
+    {
+      "id": "es2014",
+      "sociedad": "Endocrine Society",
+      "guia": "Pheochromocytoma and Paraganglioma: An Endocrine Society Clinical Practice Guideline (Lenders et al., J Clin Endocrinol Metab 2014;99:1915-42)",
+      "anio": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24893135/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Feocromocitoma y paraganglioma (FPG) son tumores de células cromafines que producen catecolaminas. El feocromocitoma nace de la médula suprarrenal (80-85% de los casos) y el paraganglioma de ganglios simpáticos paravertebrales extraadrenales de tórax, abdomen y pelvis (15-20%); los paragangliomas de cabeza y cuello derivan de ganglios parasimpáticos y en general no secretan. La liberación de catecolaminas explica los síntomas, típicamente paroxísticos, que pueden gatillarse por fármacos con interacción conocida. Al menos un tercio de los pacientes porta una mutación germinal causal (RET, VHL, NF1, genes SDHx, entre otros). La malignidad se define por metástasis en tejido no cromafín y ocurre en 10-17%; las mutaciones de SDHB elevan ese riesgo a 40% o más. Cerca de 5% de los incidentalomas suprarrenales resulta ser un feocromocitoma. El fenotipo bioquímico (metanefrina, normetanefrina, 3-metoxitiramina) orienta el gen implicado: los tumores SDHx suelen elevar normetanefrina y 3-metoxitiramina.",
+      "esquema": [
+        "Tumor de células cromafines (suprarrenal o paraganglios simpáticos), esporádico o con mutación germinal en al menos 1/3",
+        "Secreción episódica o continua de catecolaminas (adrenalina, noradrenalina, dopamina)",
+        "Crisis paroxísticas de hipertensión y síntomas adrenérgicos; riesgo de metástasis según genotipo (SDHB)"
+      ],
+      "fuente": "es2014",
+      "seccion": "Definition, Prevalence, and Clinical Significance; Reasons to suspect PPGL; 3.0 Genetic Testing"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Sospechar y estudiar ante: síntomas o signos sugerentes (sobre todo si son paroxísticos), síntomas gatillados por fármacos de interacción conocida, incidentaloma suprarrenal (con o sin HTA), predisposición hereditaria o rasgos sindrómicos, y antecedente de FPG.",
+        "Examen inicial: metanefrinas libres plasmáticas o metanefrinas fraccionadas en orina de 24 h (medir creatinina urinaria para verificar recolección completa). Recomendación fuerte.",
+        "Preferir cromatografía líquida con espectrometría de masas en tándem o con detección electroquímica sobre inmunoensayo.",
+        "Muestra plasmática con paciente en decúbito supino al menos 30 minutos y con valores de referencia para decúbito; la toma sentada aumenta los falsos positivos (aprox. 2,8 veces). Un positivo sentado se repite en decúbito.",
+        "Todo resultado positivo requiere seguimiento. Una elevación aislada de normetanefrina o metanefrina de 3 o más veces el límite superior normal suele justificar imagen.",
+        "Elevaciones menores: descartar interferencia por fármacos (paracetamol, labetalol, sotalol, metildopa, antidepresivos tricíclicos; Tabla 7) y considerar prueba de supresión con clonidina (normetanefrina que cae menos de 40% y sigue elevada a las 3 h es anormal)."
+      ],
+      "fuente": "es2014",
+      "seccion": "Reasons to suspect PPGL (Tabla 1); Recomendaciones 1.1 a 1.4"
+    },
+    "estudio": {
+      "puntos": [
+        "La imagen se pide solo después de evidencia bioquímica clara de FPG (Recomendación 2.1).",
+        "TC con contraste de abdomen y pelvis es la primera imagen; detecta lesiones de aprox. 5 mm o más. La ecografía en general no se recomienda.",
+        "Estudio genético: ofrecerlo a todos los pacientes mediante decisión compartida, con priorización de genes según presentación clínica y fenotipo bioquímico, y consejería pre y post test."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Cuándo / qué buscar"
+        ],
+        "filas": [
+          [
+            "Metanefrinas libres plasmáticas (decúbito) o fraccionadas en orina 24 h",
+            "Primer examen. Elevación de 3 o más veces el límite superior normal: alta probabilidad, pasar a imagen"
+          ],
+          [
+            "Prueba de supresión con clonidina",
+            "Elevaciones dudosas. Anormal si normetanefrina sigue alta y cae menos de 40% a las 3 h"
+          ],
+          [
+            "TC con contraste abdomen-pelvis",
+            "Primera imagen tras confirmación bioquímica"
+          ],
+          [
+            "RM",
+            "Metástasis, paraganglioma de base de cráneo y cuello, clips quirúrgicos, alergia al contraste, o cuando hay que limitar radiación (embarazo, niños, portadores germinales)"
+          ],
+          [
+            "PET/TC con 18F-FDG",
+            "Enfermedad metastásica conocida; preferida sobre MIBG (sensibilidad 74-100%)"
+          ],
+          [
+            "Cintigrafía con 123I-MIBG",
+            "Metástasis cuando se planifica terapia con 131I-MIBG; sensibilidad baja en tumores SDHB"
+          ],
+          [
+            "Estudio genético",
+            "Ofrecer a todos; SDHx en paraganglioma y SDHB en enfermedad metastásica"
+          ]
+        ]
+      },
+      "fuente": "es2014",
+      "seccion": "Recomendaciones 2.1 a 2.5 y 3.1 a 3.4"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Todo FPG funcionante debe recibir bloqueo preoperatorio; el alfabloqueador es la primera elección (Recomendación 4.1).",
+        "Tratamiento médico 7 a 14 días antes de la cirugía para normalizar presión arterial y frecuencia cardíaca, junto con dieta alta en sodio y aporte de líquidos para prevenir hipotensión postoperatoria grave (Recomendación 4.2).",
+        "Metas orientativas: PA sentado bajo 130/80 mmHg, PAS de pie sobre 90 mmHg, FC 60-70 lpm sentado y 70-80 lpm de pie, ajustadas a edad y comorbilidad.",
+        "Fármacos (Tabla 9): fenoxibenzamina desde 10 mg cada 12 h, o doxazosina desde 2 mg/día; bloqueadores de calcio solo como complemento; betabloqueador solo después de al menos 3-4 días de alfabloqueo. Labetalol no se usa como terapia inicial (riesgo de HTA paradójica).",
+        "Cirugía: adrenalectomía mínimamente invasiva (laparoscópica) para la mayoría de los feocromocitomas; abierta en tumores grandes (más de 6 cm) o invasores.",
+        "Postoperatorio: monitorizar PA, FC y glicemia por 24-48 h (riesgo de hipotensión e hipoglicemia de rebote) (Recomendación 4.3)."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Sospecha clínica, incidentaloma suprarrenal o predisposición hereditaria"
+        },
+        {
+          "paso": "Metanefrinas libres plasmáticas en decúbito o fraccionadas en orina de 24 h"
+        },
+        {
+          "si": "Elevación de 3 o más veces el límite superior normal",
+          "entonces": "TC con contraste de abdomen y pelvis (RM si embarazo, cabeza-cuello o limitar radiación)",
+          "sino": "Revisar fármacos interferentes, repetir en decúbito o prueba de clonidina"
+        },
+        {
+          "paso": "Ofrecer estudio genético"
+        },
+        {
+          "paso": "Alfabloqueo 7-14 días + dieta alta en sodio y líquidos; betabloqueo solo después del alfabloqueo"
+        },
+        {
+          "paso": "Adrenalectomía laparoscópica (abierta si más de 6 cm o invasor); monitorizar PA, FC y glicemia 24-48 h"
+        }
+      ],
+      "fuente": "es2014",
+      "seccion": "Recomendaciones 4.1 a 4.3, 5.1 y Tabla 9"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Medir metanefrinas tras la recuperación quirúrgica (2-4 semanas después) para detectar enfermedad persistente.",
+        "Control bioquímico anual de por vida para pesquisar recurrencia o metástasis (Recomendación 4.4).",
+        "En portadores de mutaciones, seguimiento personalizado según genotipo, con bioquímica anual (Recomendación 6.1).",
+        "Derivar a equipos multidisciplinarios con experiencia en embarazo, enfermedad metastásica, estudio genético o preparación quirúrgica compleja (Recomendación 6.2)."
+      ],
+      "fuente": "es2014",
+      "seccion": "Recomendaciones 4.4, 6.1 y 6.2"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-feocromocitoma-01",
+      "enunciado": "Mujer de 38 años con crisis de cefalea, sudoración y palpitaciones acompañadas de PA de 190/110 mmHg, que ceden espontáneamente. Entre crisis está normotensa. ¿Cuál es el examen inicial de elección?",
+      "alternativas": [
+        {
+          "texto": "TC de abdomen y pelvis con contraste como primer examen",
+          "explicacion": "La imagen se solicita solo después de confirmar bioquímicamente el diagnóstico."
+        },
+        {
+          "texto": "Metanefrinas plasmáticas libres o urinarias fraccionadas",
+          "explicacion": "Son los exámenes iniciales recomendados con evidencia de alta calidad."
+        },
+        {
+          "texto": "Ácido vanililmandélico y catecolaminas urinarias de 24 h",
+          "explicacion": "La guía prefiere metanefrinas por su mayor sensibilidad frente a catecolaminas y ácido vanililmandélico urinarios."
+        },
+        {
+          "texto": "Cintigrafía con 123I-MIBG de cuerpo entero",
+          "explicacion": "Es un examen funcional reservado para casos seleccionados con enfermedad metastásica."
+        },
+        {
+          "texto": "Cromogranina A sérica y catecolaminas plasmáticas",
+          "explicacion": "Ninguna es el examen inicial recomendado; la guía indica metanefrinas plasmáticas o urinarias."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 1.1",
+        "respaldo": "La guía recomienda iniciar el estudio con metanefrinas libres en plasma o metanefrinas fraccionadas en orina, midiendo creatinina urinaria para verificar la recolección de 24 h (recomendación fuerte, alta calidad)."
+      },
+      "puntoClave": "El estudio de feocromocitoma parte con metanefrinas libres plasmáticas o fraccionadas en orina de 24 h."
+    },
+    {
+      "id": "endo-feocromocitoma-02",
+      "enunciado": "Respecto de la toma de metanefrinas libres plasmáticas, ¿qué condición recomienda la guía para reducir falsos positivos?",
+      "alternativas": [
+        {
+          "texto": "Ayuno de 12 horas y dieta sin cafeína en todos los pacientes",
+          "explicacion": "Las consideraciones dietéticas solo importan si se mide 3-metoxitiramina."
+        },
+        {
+          "texto": "Toma sentado tras 15 minutos de reposo en sala tranquila",
+          "explicacion": "La toma sentada aumenta los falsos positivos unas 2,8 veces."
+        },
+        {
+          "texto": "Suspender todos los antihipertensivos 2 semanas antes de la muestra",
+          "explicacion": "La guía no indica suspender todos los antihipertensivos; se revisan fármacos interferentes específicos."
+        },
+        {
+          "texto": "Decúbito supino al menos 30 minutos, con valores de referencia para decúbito",
+          "explicacion": "Es la condición recomendada; un positivo obtenido sentado debe repetirse en decúbito."
+        },
+        {
+          "texto": "Muestra a medianoche para captar el nadir circadiano de catecolaminas",
+          "explicacion": "Esto corresponde al estudio de hipercortisolismo, no de FPG."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 1.3",
+        "respaldo": "Se sugiere extraer la muestra plasmática con el paciente en decúbito supino, tras al menos 30 minutos acostado, y usar intervalos de referencia establecidos en esa misma posición."
+      },
+      "puntoClave": "Metanefrinas plasmáticas en decúbito tras 30 minutos; positivo sentado se repite acostado."
+    },
+    {
+      "id": "endo-feocromocitoma-03",
+      "enunciado": "Mujer de 45 años en tratamiento con amitriptilina, estudiada por HTA lábil. Metanefrinas plasmáticas tomadas sentada: normetanefrina 1,6 veces el límite superior normal, metanefrina normal. ¿Cuál es la conducta más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Repetir la muestra en decúbito y, si sigue dudosa, prueba de supresión con clonidina",
+          "explicacion": "Todo positivo requiere seguimiento; la toma sentada y los antidepresivos tricíclicos causan falsos positivos."
+        },
+        {
+          "texto": "Solicitar TC de abdomen y pelvis con contraste de inmediato para localizar el tumor",
+          "explicacion": "La elevación es menor de 3 veces el límite y la muestra fue sentada; primero se aclara el resultado."
+        },
+        {
+          "texto": "Iniciar fenoxibenzamina y derivar a cirugía tras 14 días de alfabloqueo",
+          "explicacion": "No hay diagnóstico bioquímico ni localización."
+        },
+        {
+          "texto": "Descartar el diagnóstico porque la metanefrina es normal y la elevación es menor de 2 veces",
+          "explicacion": "La guía indica que todo resultado positivo debe seguirse; la normetanefrina aislada puede elevarse en FPG."
+        },
+        {
+          "texto": "Solicitar estudio genético de SDHx y VHL antes de repetir los exámenes",
+          "explicacion": "El estudio genético se ofrece a pacientes con FPG, no antes de confirmar el diagnóstico."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendaciones 1.3 y 1.4; Tabla 7",
+        "respaldo": "Todo resultado positivo requiere seguimiento; un positivo con toma sentada se repite en decúbito. Los antidepresivos tricíclicos, paracetamol, labetalol, sotalol y metildopa figuran entre las causas de falsos positivos, y la prueba de clonidina puede ayudar en casos dudosos."
+      },
+      "puntoClave": "Elevación leve de metanefrinas: revisar fármacos (tricíclicos), repetir en decúbito o prueba de clonidina antes de pedir imagen."
+    },
+    {
+      "id": "endo-feocromocitoma-04",
+      "enunciado": "Hombre de 52 años con crisis hipertensivas. Normetanefrina plasmática en decúbito 4 veces el límite superior normal. ¿Cuál es el siguiente paso?",
+      "alternativas": [
+        {
+          "texto": "Ecografía abdominal",
+          "explicacion": "La guía en general no recomienda ecografía para localizar FPG."
+        },
+        {
+          "texto": "PET/TC con 18F-FDG como primera imagen",
+          "explicacion": "La PET-FDG se reserva para enfermedad metastásica."
+        },
+        {
+          "texto": "TC con contraste de abdomen y pelvis",
+          "explicacion": "Con elevación de 3 o más veces el límite, se pasa a imagen, y la TC es la primera elección."
+        },
+        {
+          "texto": "Repetir metanefrinas en 6 meses",
+          "explicacion": "Una elevación de esta magnitud suele justificar imagen sin demora."
+        },
+        {
+          "texto": "Cateterismo selectivo de venas suprarrenales",
+          "explicacion": "No forma parte de la localización recomendada de FPG."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendaciones 1.4, 2.1 y 2.2",
+        "respaldo": "Una elevación aislada de normetanefrina o metanefrina de tres o más veces el límite superior suele justificar imagen. Tras la confirmación bioquímica, se sugiere TC con contraste como primera modalidad, partiendo por abdomen y pelvis."
+      },
+      "puntoClave": "Metanefrinas de 3 o más veces el límite superior: pedir TC con contraste de abdomen y pelvis."
+    },
+    {
+      "id": "endo-feocromocitoma-05",
+      "enunciado": "Embarazada de 22 semanas con crisis hipertensivas y metanefrinas plasmáticas en decúbito 5 veces el límite superior normal. ¿Qué examen de localización corresponde?",
+      "alternativas": [
+        {
+          "texto": "TC de abdomen con contraste",
+          "explicacion": "En embarazo se busca limitar la exposición a radiación."
+        },
+        {
+          "texto": "Cintigrafía con 123I-MIBG",
+          "explicacion": "La guía la contraindica en el embarazo."
+        },
+        {
+          "texto": "PET/TC con 18F-FDG",
+          "explicacion": "También está contraindicada en el embarazo."
+        },
+        {
+          "texto": "Ecografía doppler renal",
+          "explicacion": "La ecografía en general no se recomienda para localizar FPG."
+        },
+        {
+          "texto": "Resonancia magnética",
+          "explicacion": "La RM se recomienda cuando debe limitarse la radiación, como en el embarazo."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendaciones 2.3, 2.4 y 2.5",
+        "respaldo": "Se recomienda RM cuando hay que reducir la radiación (niños, embarazadas, portadores germinales), además de metástasis y paragangliomas de base de cráneo y cuello. MIBG y PET-FDG están contraindicadas en el embarazo."
+      },
+      "puntoClave": "FPG en embarazo: localizar con RM; MIBG y PET-FDG están contraindicadas."
+    },
+    {
+      "id": "endo-feocromocitoma-06",
+      "enunciado": "Paciente con paraganglioma abdominal resecado y mutación de SDHB, que ahora presenta lesiones óseas sospechosas de metástasis. ¿Qué estudio funcional prefiere la guía?",
+      "alternativas": [
+        {
+          "texto": "PET/TC con 18F-FDG",
+          "explicacion": "Es preferida sobre MIBG en enfermedad metastásica, con sensibilidad de 74-100%."
+        },
+        {
+          "texto": "Cintigrafía con 123I-MIBG como examen de elección",
+          "explicacion": "Su sensibilidad en tumores SDHB es inferior a 50%; se reserva para planificar terapia con 131I-MIBG."
+        },
+        {
+          "texto": "Cintigrafía ósea con tecnecio como único estudio",
+          "explicacion": "No es el estudio funcional recomendado por la guía para FPG metastásico."
+        },
+        {
+          "texto": "Ecografía de partes blandas",
+          "explicacion": "No tiene rol en la estadificación de FPG metastásico."
+        },
+        {
+          "texto": "Repetir solo TC de abdomen",
+          "explicacion": "En metástasis la guía recomienda RM y estudio funcional con PET-FDG."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendaciones 2.4 y 2.5",
+        "respaldo": "Se sugiere PET/TC con FDG en pacientes con enfermedad metastásica, preferida sobre la cintigrafía con MIBG; esta última tiene baja sensibilidad en tumores asociados a SDHB y se usa cuando se planifica terapia con 131I-MIBG."
+      },
+      "puntoClave": "FPG metastásico (especialmente SDHB): PET/TC con FDG sobre MIBG."
+    },
+    {
+      "id": "endo-feocromocitoma-07",
+      "enunciado": "Sobre el estudio genético en feocromocitoma y paraganglioma, ¿cuál afirmación es correcta según la guía?",
+      "alternativas": [
+        {
+          "texto": "Solo se estudia a menores de 20 años o con tumores bilaterales",
+          "explicacion": "La edad joven y la bilateralidad priorizan genes, pero el estudio se ofrece a todos."
+        },
+        {
+          "texto": "Solo se estudia si hay antecedentes familiares de FPG o de síndromes asociados",
+          "explicacion": "Al menos un tercio porta mutación germinal, muchas veces sin historia familiar evidente."
+        },
+        {
+          "texto": "Se secuencia siempre RET primero en todos los casos, por su mayor frecuencia",
+          "explicacion": "La priorización de genes depende de la presentación clínica y el fenotipo bioquímico."
+        },
+        {
+          "texto": "Se ofrece a todos los pacientes, y en enfermedad metastásica se estudia SDHB",
+          "explicacion": "Al menos 1/3 tiene mutación germinal; SDHB se asocia a metástasis."
+        },
+        {
+          "texto": "No se recomienda en paragangliomas extraadrenales por su baja tasa de mutaciones",
+          "explicacion": "En paragangliomas se sugiere estudiar genes SDH; la frecuencia de mutaciones germinales es alta."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendaciones 3.1 a 3.3",
+        "respaldo": "La guía recomienda que todo paciente con FPG participe en una decisión compartida sobre estudio genético, priorizando genes según rasgos clínicos y bioquímicos; sugiere estudiar genes SDH en paraganglioma y SDHB en enfermedad metastásica."
+      },
+      "puntoClave": "Ofrecer estudio genético a todo paciente con FPG; SDHx en paraganglioma y SDHB si hay metástasis."
+    },
+    {
+      "id": "endo-feocromocitoma-08",
+      "enunciado": "Mujer de 41 años con feocromocitoma suprarrenal derecho de 4 cm confirmado. Se programa adrenalectomía laparoscópica. ¿Cuál es la preparación preoperatoria recomendada?",
+      "alternativas": [
+        {
+          "texto": "Betabloqueador desde 3 días antes de la cirugía para controlar la FC",
+          "explicacion": "El betabloqueador nunca se inicia antes del alfabloqueo."
+        },
+        {
+          "texto": "Alfabloqueador 7 a 14 días, con dieta alta en sodio y líquidos",
+          "explicacion": "Normaliza PA y FC y la expansión de volumen previene la hipotensión postoperatoria grave."
+        },
+        {
+          "texto": "Restricción de sodio y diurético tiazídico para controlar la PA",
+          "explicacion": "Se recomienda lo contrario: dieta alta en sodio y líquidos."
+        },
+        {
+          "texto": "Sin preparación farmacológica si la paciente está normotensa",
+          "explicacion": "Todo FPG funcionante debe recibir bloqueo preoperatorio."
+        },
+        {
+          "texto": "Bloqueador de calcio en monoterapia como primera elección",
+          "explicacion": "Se usa como complemento; en monoterapia solo para HTA muy leve."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendaciones 4.1 y 4.2; Tabla 9",
+        "respaldo": "Todo FPG hormonalmente funcionante debe recibir bloqueo preoperatorio, con alfabloqueador como primera opción, durante 7 a 14 días, asociado a dieta alta en sodio y aumento de líquidos para evitar hipotensión grave tras la cirugía."
+      },
+      "puntoClave": "Preparación de feocromocitoma: alfabloqueo 7-14 días + dieta alta en sodio y líquidos."
+    },
+    {
+      "id": "endo-feocromocitoma-09",
+      "enunciado": "Paciente con feocromocitoma en preparación preoperatoria que presenta taquicardia de 110 lpm. ¿Cuándo es apropiado agregar un betabloqueador?",
+      "alternativas": [
+        {
+          "texto": "Antes del alfabloqueador, para controlar la taquicardia primero",
+          "explicacion": "La guía indica betabloqueador solo una vez establecido el alfabloqueo, nunca antes."
+        },
+        {
+          "texto": "Como monoterapia con labetalol desde el diagnóstico",
+          "explicacion": "El labetalol no se recomienda como terapia inicial por riesgo de HTA paradójica."
+        },
+        {
+          "texto": "Solo después de al menos 3-4 días de alfabloqueo",
+          "explicacion": "La Tabla 9 indica betabloqueo solo tras 3-4 días de alfabloqueo adecuado."
+        },
+        {
+          "texto": "Nunca, los betabloqueadores están proscritos en feocromocitoma",
+          "explicacion": "Se pueden usar para control de FC una vez establecido el alfabloqueo."
+        },
+        {
+          "texto": "El mismo día de la cirugía, junto con la primera dosis de alfabloqueador",
+          "explicacion": "El alfabloqueo debe estar establecido varios días antes."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 4.2; Tabla 9",
+        "respaldo": "Los betabloqueadores (propranolol, atenolol) se agregan solo después de al menos 3 a 4 días de alfabloqueo; el labetalol no debe usarse como tratamiento inicial porque puede causar hipertensión paradójica."
+      },
+      "puntoClave": "Betabloqueador solo después de 3-4 días de alfabloqueo; nunca labetalol como terapia inicial."
+    },
+    {
+      "id": "endo-feocromocitoma-10",
+      "enunciado": "Durante la preparación con doxazosina de un paciente de 50 años con feocromocitoma, ¿cuál es la meta hemodinámica orientativa propuesta por la guía?",
+      "alternativas": [
+        {
+          "texto": "PA sentado bajo 160/100 mmHg y FC bajo 100 lpm en reposo",
+          "explicacion": "La meta propuesta es más estricta."
+        },
+        {
+          "texto": "PA sentado bajo 110/70 mmHg y FC bajo 50 lpm, aunque haya ortostatismo",
+          "explicacion": "Esa meta excede lo propuesto y arriesga hipotensión y bradicardia."
+        },
+        {
+          "texto": "Solo eliminar las crisis, sin metas numéricas de PA ni de FC",
+          "explicacion": "La guía propone metas de PA y FC basadas en experiencia institucional."
+        },
+        {
+          "texto": "Normalizar la PA de pie, aunque la PAS de pie caiga bajo 80 mmHg",
+          "explicacion": "La PAS de pie debe mantenerse sobre 90 mmHg."
+        },
+        {
+          "texto": "PA sentado bajo 130/80, PAS de pie sobre 90 y FC 60-70 lpm sentado",
+          "explicacion": "Son las metas orientativas, individualizadas por edad y comorbilidad cardiovascular."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 4.2 (Evidencia)",
+        "respaldo": "Sin ensayos aleatorizados, la experiencia institucional respalda una PA sentado menor a 130/80 mmHg, PAS de pie mayor a 90 mmHg y FC de 60-70 lpm sentado y 70-80 lpm de pie, ajustando según edad y comorbilidad."
+      },
+      "puntoClave": "Meta preoperatoria: PA sentado menor a 130/80, PAS de pie mayor a 90 y FC 60-70 lpm sentado."
+    },
+    {
+      "id": "endo-feocromocitoma-11",
+      "enunciado": "Mujer de 47 años operada hace 4 horas de adrenalectomía por feocromocitoma. Se encuentra somnolienta y sudorosa, PA 100/60 mmHg. ¿Qué complicación debe buscarse activamente según la guía?",
+      "alternativas": [
+        {
+          "texto": "Hipoglicemia de rebote",
+          "explicacion": "La guía indica monitorizar glicemia, PA y FC por 24-48 h por riesgo de hipoglicemia de rebote."
+        },
+        {
+          "texto": "Hipercalcemia por hiperparatiroidismo asociado",
+          "explicacion": "No es una complicación postoperatoria inmediata descrita en la guía."
+        },
+        {
+          "texto": "Crisis tirotóxica",
+          "explicacion": "No se relaciona con la resección de un feocromocitoma."
+        },
+        {
+          "texto": "Hiperkalemia por hipoaldosteronismo",
+          "explicacion": "La guía no la describe como riesgo principal tras adrenalectomía unilateral."
+        },
+        {
+          "texto": "Diabetes insípida",
+          "explicacion": "Es una complicación de cirugía hipofisaria, no suprarrenal."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 4.3",
+        "respaldo": "Tras la cirugía se recomienda controlar PA, FC y glicemia durante 24 a 48 horas, porque los principales riesgos son hipertensión, hipotensión e hipoglicemia de rebote."
+      },
+      "puntoClave": "Postoperatorio de feocromocitoma: vigilar PA, FC y glicemia 24-48 h (hipotensión e hipoglicemia)."
+    },
+    {
+      "id": "endo-feocromocitoma-12",
+      "enunciado": "Paciente operado de feocromocitoma esporádico con evolución favorable. ¿Cuál es el seguimiento bioquímico recomendado?",
+      "alternativas": [
+        {
+          "texto": "No requiere control si la histología fue benigna",
+          "explicacion": "La guía sugiere control anual de por vida por riesgo de recurrencia o metástasis."
+        },
+        {
+          "texto": "Metanefrinas al día siguiente de la cirugía y alta definitiva si son normales",
+          "explicacion": "Se miden tras la recuperación (2-4 semanas) y luego anualmente."
+        },
+        {
+          "texto": "Metanefrinas 2-4 semanas tras la cirugía y luego control anual de por vida",
+          "explicacion": "Permite detectar enfermedad persistente y pesquisar recurrencia o metástasis."
+        },
+        {
+          "texto": "TC de abdomen cada 6 meses por 5 años, sin bioquímica",
+          "explicacion": "El seguimiento recomendado es bioquímico."
+        },
+        {
+          "texto": "Metanefrinas solo si reaparecen síntomas",
+          "explicacion": "Se sugiere control anual aunque esté asintomático."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 4.4",
+        "respaldo": "Se sugiere medir metanefrinas en el seguimiento para detectar enfermedad persistente, una vez recuperado de la cirugía (2-4 semanas), y realizar control bioquímico anual de por vida para pesquisar recurrencia o metástasis."
+      },
+      "puntoClave": "Tras operar un feocromocitoma: metanefrinas a las 2-4 semanas y luego anuales de por vida."
+    }
+  ]
+}

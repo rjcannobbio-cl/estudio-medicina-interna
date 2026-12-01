@@ -1,0 +1,550 @@
+{
+  "id": "endo-patologia-hipofisaria",
+  "especialidad": "Endocrinología",
+  "tema": "Patología hipofisaria",
+  "orden": 15,
+  "fuentes": [
+    {
+      "id": "ps2023",
+      "sociedad": "Pituitary Society",
+      "guia": "Diagnosis and management of prolactin-secreting pituitary adenomas: a Pituitary Society international Consensus Statement (Petersenn et al., Nat Rev Endocrinol 2023;19:722-740)",
+      "anio": 2023,
+      "url": "https://doi.org/10.1038/s41574-023-00886-5"
+    },
+    {
+      "id": "es2011",
+      "sociedad": "Endocrine Society",
+      "guia": "Pituitary Incidentaloma: An Endocrine Society Clinical Practice Guideline (Freda et al., J Clin Endocrinol Metab 2011;96:894-904)",
+      "anio": 2011,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5393422/"
+    },
+    {
+      "id": "es2016",
+      "sociedad": "Endocrine Society",
+      "guia": "Hormonal Replacement in Hypopituitarism in Adults: An Endocrine Society Clinical Practice Guideline (Fleseriu et al., J Clin Endocrinol Metab 2016;101:3888-3921)",
+      "anio": 2016,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27736313/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La prolactina está bajo inhibición crónica de la dopamina hipotalámica, que llega por el tallo hipofisario y actúa en receptores D2 del lactotropo; estrógenos, TRH y VIP la estimulan y el riñón la depura. Por eso, además del prolactinoma (50% de los adenomas hipofisarios), elevan la prolactina las lesiones que comprimen el tallo (efecto tallo, habitualmente hasta 6 veces el límite superior normal), los fármacos antagonistas D2 (antipsicóticos, metoclopramida, domperidona), el hipotiroidismo primario, la insuficiencia renal, la cirrosis y el embarazo. La hiperprolactinemia inhibe las neuronas de kisspeptina y la secreción de GnRH, y causa hipogonadismo hipogonadotrópico: oligo-amenorrea, galactorrea, disfunción eréctil, baja de libido e infertilidad, con riesgo de fractura. Los microprolactinomas (menos de 10 mm) rara vez crecen; los macroprolactinomas (10 mm o más), que predominan y son más agresivos en hombres, y los gigantes (más de 40 mm) pueden causar déficit de GH, TSH y ACTH y compromiso visual. El incidentaloma hipofisario es una lesión no sospechada que aparece en una imagen pedida por otro motivo (micro menos de 1 cm, macro 1 cm o más).",
+      "esquema": [
+        "Prolactinoma, compresión del tallo, fármacos antagonistas D2, hipotiroidismo primario o insuficiencia renal",
+        "Hiperprolactinemia que inhibe kisspeptina y GnRH; el macroadenoma además comprime hipófisis y quiasma",
+        "Hipogonadismo hipogonadotrópico (amenorrea, galactorrea, disfunción eréctil, osteoporosis), hipopituitarismo y defecto visual"
+      ],
+      "fuente": "ps2023",
+      "seccion": "Background; Clinical presentation; Initial assessment (Fig. 1 y Box 2)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Medir prolactina ante galactorrea (salvo causa fisiológica), oligo-amenorrea, baja de libido, infertilidad, disfunción eréctil, hipogonadismo hipogonadotrópico o masa selar. La ausencia de galactorrea no descarta hiperprolactinemia.",
+        "Prolactina menor de 5 veces el límite superior normal: repetir la medición, con muestra canulada si se sospecha estrés (la venopunción puede elevarla 2 a 4 veces por menos de 1 hora).",
+        "Prolactina sobre 200 ng/mL hace más probable un prolactinoma; con valores de 200 ng/mL o menos considerar estrés, fármacos, hipotiroidismo, insuficiencia renal, daño hepático, embarazo y efecto tallo.",
+        "Discrepancia entre tamaño del adenoma y prolactina: en un adenoma grande con prolactina levemente elevada, considerar efecto tallo de un adenoma no funcionante o efecto gancho (hook); en adenoma gigante, remedir con dilución 1:100.",
+        "Macroprolactina: evaluarla con elevaciones moderadas (menos de 200 ng/mL), al menos si la clínica o la imagen son discordantes; se identifica con precipitación con polietilenglicol.",
+        "Antipsicóticos: medir prolactina antes de iniciarlos; valores sobre 10 veces el límite superior son poco habituales por fármaco y deben hacer sospechar prolactinoma.",
+        "RM con gadolinio dinámico al confirmar hiperprolactinemia, si no hay otra causa no adenomatosa evidente. Medir IGF-1 basal para descartar cosecreción de GH.",
+        "Insuficiencia suprarrenal central: cortisol a las 8-9 h; menor de 3 µg/dL la indica y mayor de 15 µg/dL probablemente la descarta; entre 3 y 15, prueba de estímulo con corticotropina (pico menor de 18,1 µg/dL a los 30 o 60 min indica insuficiencia). No usar cortisol al azar.",
+        "Hipotiroidismo central: T4 libre bajo el rango con TSH baja, normal o levemente elevada en contexto de enfermedad hipofisaria."
+      ],
+      "fuente": "ps2023",
+      "seccion": "Pituitary Society: Clinical presentation, Initial assessment, Biochemical evaluation, Imaging, Patients with psychiatric disorder (Fig. 2); Endocrine Society 2016: Recomendaciones 1.1 a 1.6"
+    },
+    "estudio": {
+      "puntos": [
+        "Incidentaloma hipofisario: a todos, aunque estén asintomáticos, historia, examen y laboratorio para hipersecreción (prolactina e IGF-1; estudio de hipercortisolismo sugerido si hay sospecha clínica; no medir ACTH de rutina) y para hipopituitarismo (Endocrine Society 2011, 1.1-1.1.2).",
+        "Campo visual formal si la lesión contacta o comprime los nervios ópticos o el quiasma (1.1.3); RM si la lesión se vio solo en TC (1.1.4)."
+      ],
+      "tabla": {
+        "columnas": [
+          "Situación",
+          "Qué hacer"
+        ],
+        "filas": [
+          [
+            "Prolactina menor de 5 veces el límite superior",
+            "Repetir; muestra canulada si se sospecha estrés"
+          ],
+          [
+            "Prolactina menor de 200 ng/mL con clínica discordante",
+            "Buscar macroprolactina (polietilenglicol)"
+          ],
+          [
+            "Adenoma gigante con prolactina normal o levemente alta",
+            "Remedir con dilución 1:100 (efecto gancho)"
+          ],
+          [
+            "Macroadenoma con prolactina moderada que no se reduce con agonista dopaminérgico",
+            "Reconsiderar efecto tallo por adenoma no funcionante"
+          ],
+          [
+            "Hiperprolactinemia con antipsicótico",
+            "Reducir dosis o cambiar a aripiprazol junto a psiquiatría; RM si prolactina sobre 10 veces el límite, síntomas de masa u otros déficits hipofisarios"
+          ],
+          [
+            "Incidentaloma (micro o macro)",
+            "Prolactina, IGF-1 y evaluación de hipopituitarismo"
+          ],
+          [
+            "Lesión que contacta o comprime el quiasma",
+            "Campo visual formal"
+          ]
+        ]
+      },
+      "fuente": "ps2023",
+      "seccion": "Pituitary Society: Biochemical evaluation, Imaging, Patients with an underlying psychiatric disorder; Endocrine Society 2011: 1.1 a 1.1.4"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Cabergolina es el agonista dopaminérgico preferido por su vida media larga, mayor eficacia y buena tolerancia; dosis habituales 0,5-3,5 mg/semana.",
+        "En microprolactinomas y macroprolactinomas bien delimitados (Knosp 0-1), discutir la cirugía transesfenoidal por neurocirujano experto como alternativa de primera línea; con Knosp 2 se trata con cabergolina.",
+        "Microprolactinoma en mujer premenopáusica que no busca embarazo: es válido el reemplazo con hormonas sexuales sin otra intervención. Posmenopáusica con microprolactinoma: puede observarse con prolactina anual.",
+        "Resistencia: no normalizar prolactina o no reducir al menos 30% el diámetro máximo con dosis estándar (cabergolina 2 mg/semana o bromocriptina 7,5-10 mg/día) por al menos 6 meses.",
+        "Efectos adversos: digestivos, mareo y fatiga; trastornos del control de impulsos (más en hombres), que obligan a reducir dosis o suspender. Ecocardiograma basal si se anticipan dosis sobre 2 mg/semana a largo plazo, y repetir cada 2-3 años.",
+        "Embarazo: suspender el agonista dopaminérgico al confirmar el embarazo; en macroprolactinomas grandes mantenerlo es una opción. No usar prolactina para evaluar crecimiento tumoral durante el embarazo.",
+        "Incidentaloma: cirugía si hay defecto de campo visual, otra compresión visual o neurológica, lesión que contacta o comprime el quiasma, apoplejía con alteración visual o tumor hipersecretor distinto de prolactinoma (Endocrine Society 2011, 3.1).",
+        "Hipopituitarismo: hidrocortisona 15-20 mg/día en una o varias dosis, a la menor dosis tolerada; no usar fludrocortisona en insuficiencia suprarrenal secundaria; educar en dosis de estrés y crisis (hidrocortisona parenteral 50-100 mg).",
+        "Evaluar y tratar la insuficiencia suprarrenal antes de iniciar levotiroxina en hipotiroidismo central; si no es posible, dar glucocorticoide empírico hasta evaluarla (Endocrine Society 2016, 2.20).",
+        "Levotiroxina con meta de T4 libre en la mitad superior del rango (promedio aprox. 1,6 µg/kg/día); no usar TSH para ajustar la dosis.",
+        "GH en déficit comprobado: iniciar 0,2-0,4 mg/día en menores de 60 años y 0,1-0,2 mg/día en mayores, ajustando para mantener IGF-1 bajo el límite superior normal."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Hiperprolactinemia confirmada (repetir si es menor de 5 veces el límite superior)"
+        },
+        {
+          "si": "Fármaco, embarazo, hipotiroidismo primario o insuficiencia renal explican el cuadro",
+          "entonces": "Tratar la causa (en antipsicóticos, reducir dosis o cambiar a aripiprazol con psiquiatría)",
+          "sino": "RM hipofisaria con gadolinio"
+        },
+        {
+          "si": "Prolactinoma",
+          "entonces": "Cabergolina; discutir cirugía si es micro o Knosp 0-1",
+          "sino": "Adenoma no funcionante con efecto tallo u otra lesión selar: manejo según incidentaloma"
+        },
+        {
+          "paso": "Evaluar función hipofisaria (cortisol 8-9 h, T4 libre y TSH, gonadotropinas, IGF-1)"
+        },
+        {
+          "si": "Insuficiencia suprarrenal e hipotiroidismo central",
+          "entonces": "Primero hidrocortisona, luego levotiroxina",
+          "sino": "Reemplazar el eje deficitario y monitorizar con T4 libre"
+        }
+      ],
+      "fuente": "ps2023",
+      "seccion": "Pituitary Society: Treatment, Pregnancy and fertility (Fig. 3); Endocrine Society 2011: 3.1-3.2; Endocrine Society 2016: Recomendaciones 2.1 a 2.20"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Macroprolactinoma: RM a los 3-6 meses de iniciada la cabergolina. Microprolactinoma: RM según evolución, por ejemplo al año o al plantear la suspensión.",
+        "Suspensión de cabergolina: factores favorables son dosis baja, tratamiento por más de 2 años y gran reducción tumoral (idealmente sin masa visible en RM). Tras suspender, prolactina cada 3 meses el primer año y luego anual de por vida.",
+        "Microprolactinoma en embarazo: control clínico cada 3 meses; macroprolactinoma: control mensual y RM sin gadolinio si hay cefalea o alteración visual.",
+        "Incidentaloma sin indicación quirúrgica: RM a los 6 meses si es macro y al año si es micro; si está estable, macro anual por 3 años y micro cada 1-2 años por 3 años. Macro: evaluación hormonal a los 6 meses y luego anual; micro estable no requiere repetirla.",
+        "Hipopituitarismo: al iniciar GH, vigilar aparición de hipotiroidismo central (T4 libre) y evaluar el eje suprarrenal; los estrógenos orales pueden requerir más GH y elevan el cortisol total; el glucocorticoide puede desenmascarar una diabetes insípida parcial.",
+        "Evitar el sobrerreemplazo de glucocorticoide y de levotiroxina por riesgo de fractura."
+      ],
+      "fuente": "ps2023",
+      "seccion": "Pituitary Society: Imaging, Dopamine agonists treatment withdrawal, Pregnancy and fertility; Endocrine Society 2011: 2.1.1-2.1.3; Endocrine Society 2016: 2.19-2.29"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-patologia-hipofisaria-01",
+      "enunciado": "Mujer de 28 años con ciclos menstruales regulares, estudiada por cefalea. Una prolactina aislada resulta 38 ng/mL (límite superior 25 ng/mL). La toma fue difícil y la paciente estaba ansiosa. ¿Cuál es el siguiente paso?",
+      "alternativas": [
+        {
+          "texto": "Iniciar cabergolina 0,25 mg dos veces por semana",
+          "explicacion": "Aún no hay hiperprolactinemia confirmada."
+        },
+        {
+          "texto": "Solicitar RM hipofisaria con gadolinio de inmediato",
+          "explicacion": "Con elevación leve primero se confirma la hiperprolactinemia."
+        },
+        {
+          "texto": "Repetir la prolactina con muestra canulada",
+          "explicacion": "Con prolactina menor de 5 veces el límite superior se repite, canulada si se sospecha estrés."
+        },
+        {
+          "texto": "Medir macroprolactina como primer paso obligatorio",
+          "explicacion": "Primero se confirma la elevación; la macroprolactina se busca en elevaciones moderadas con clínica discordante."
+        },
+        {
+          "texto": "Prueba de estímulo con TRH para confirmar autonomía",
+          "explicacion": "Las pruebas de estímulo y supresión son inespecíficas y se abandonaron."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Initial assessment: Causes of hyperprolactinaemia",
+        "respaldo": "Con prolactina menor de cinco veces el límite superior normal se recomienda repetir la medición, usando muestra canulada si se sospecha influencia del estrés; la venopunción puede elevarla 2 a 4 veces durante menos de una hora."
+      },
+      "puntoClave": "Prolactina menor de 5 veces el límite superior: repetir, canulada si hay estrés."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-02",
+      "enunciado": "Mujer de 32 años con esquizofrenia en tratamiento con risperidona desde hace 4 meses, con amenorrea. Prolactina 95 ng/mL (límite superior 25), sin cefalea ni alteración visual, TSH y creatinina normales, test de embarazo negativo. ¿Cuál es la conducta más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Iniciar cabergolina y mantener la risperidona en igual dosis",
+          "explicacion": "Primero se aclara si es un efecto del fármaco; el agonista dopaminérgico requiere cautela en enfermedad psiquiátrica."
+        },
+        {
+          "texto": "Suspender la risperidona sin consultar a psiquiatría y remedir en 1 mes",
+          "explicacion": "El manejo exige colaboración con psiquiatría."
+        },
+        {
+          "texto": "Cirugía transesfenoidal por neurocirujano experto",
+          "explicacion": "No hay diagnóstico de prolactinoma."
+        },
+        {
+          "texto": "RM hipofisaria con gadolinio obligatoria antes de cualquier cambio terapéutico",
+          "explicacion": "La RM se indica con prolactina sobre 10 veces el límite, síntomas de masa u otros déficits hipofisarios."
+        },
+        {
+          "texto": "Con psiquiatría, reducir la dosis o cambiar a aripiprazol y volver a medir",
+          "explicacion": "Esto distingue en la mayoría de los casos hiperprolactinemia por fármaco de prolactinoma."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Special situations: Patients with an underlying psychiatric disorder",
+        "respaldo": "Reducir la dosis o cambiar a un antipsicótico de segunda generación que no cause hiperprolactinemia, como aripiprazol, permite distinguir la causa farmacológica del prolactinoma en la mayoría de los pacientes. Valores sobre diez veces el límite superior son poco habituales con antipsicóticos y deben hacer sospechar prolactinoma."
+      },
+      "puntoClave": "Hiperprolactinemia por antipsicótico: reducir dosis o cambiar a aripiprazol con psiquiatría; sobre 10 veces el límite superior, sospechar prolactinoma."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-03",
+      "enunciado": "Hombre de 45 años con hemianopsia bitemporal y cefalea. RM: masa selar de 4,5 cm con extensión supraselar. Prolactina 55 ng/mL. ¿Cuál es el siguiente paso?",
+      "alternativas": [
+        {
+          "texto": "Repetir la prolactina con dilución 1:100",
+          "explicacion": "En un adenoma gigante con prolactina solo levemente alta hay que descartar el efecto gancho."
+        },
+        {
+          "texto": "Diagnosticar adenoma no funcionante y operar sin más estudio",
+          "explicacion": "Si es un prolactinoma gigante, se trata con cabergolina; antes hay que excluir el efecto gancho."
+        },
+        {
+          "texto": "Medir macroprolactina",
+          "explicacion": "La macroprolactina causa falsos positivos, no prolactina falsamente baja."
+        },
+        {
+          "texto": "Iniciar bromocriptina en dosis bajas",
+          "explicacion": "Aún no se ha establecido el diagnóstico y la cabergolina es el agonista preferido."
+        },
+        {
+          "texto": "Radioterapia estereotáctica",
+          "explicacion": "Se reserva para casos refractarios a medicamentos y cirugía."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Biochemical evaluation: Hook effect",
+        "respaldo": "En adenomas gigantes con clínica de hiperprolactinemia pero prolactina normal o levemente elevada, la muestra debe remedirse tras dilución 1:100 para excluir el efecto gancho de dosis alta."
+      },
+      "puntoClave": "Macroadenoma gigante con prolactina baja: remedir con dilución 1:100 (efecto gancho)."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-04",
+      "enunciado": "Mujer de 50 años con macroadenoma hipofisario de 2,2 cm. Prolactina 48 ng/mL, sin cambios con muestra diluida. Tras 6 meses de cabergolina la prolactina se normalizó, pero el adenoma no se redujo. ¿Cuál es la explicación más probable?",
+      "alternativas": [
+        {
+          "texto": "Prolactinoma resistente que requiere duplicar la dosis",
+          "explicacion": "La prolactina normalizó; la discordancia sugiere que el tumor no es un prolactinoma."
+        },
+        {
+          "texto": "Macroprolactinemia",
+          "explicacion": "La macroprolactina no explica un macroadenoma sin respuesta de tamaño."
+        },
+        {
+          "texto": "Efecto gancho persistente",
+          "explicacion": "La muestra diluida no mostró cambios."
+        },
+        {
+          "texto": "Adenoma no funcionante con efecto tallo",
+          "explicacion": "La compresión del tallo eleva moderadamente la prolactina; sin reducción tumoral con cabergolina, debe reconsiderarse este diagnóstico."
+        },
+        {
+          "texto": "Hipotiroidismo primario no diagnosticado",
+          "explicacion": "No explica un macroadenoma que no responde al tratamiento."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Initial assessment; Imaging: Timing after medical therapy",
+        "respaldo": "Masas que comprimen el tallo, incluidos adenomas no secretores, elevan la prolactina (hasta unas seis veces el límite superior). Si con agonista dopaminérgico no hay reducción tumoral y la prolactina inicial no era claramente de prolactinoma, debe reconsiderarse un efecto tallo."
+      },
+      "puntoClave": "Macroadenoma con prolactina moderada que no se reduce con cabergolina: pensar en efecto tallo."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-05",
+      "enunciado": "Hombre de 38 años con disfunción eréctil. Prolactina 850 ng/mL. RM: macroadenoma de 25 mm que invade parcialmente el seno cavernoso (Knosp 2), sin compromiso visual. ¿Cuál es el tratamiento inicial?",
+      "alternativas": [
+        {
+          "texto": "Cirugía transesfenoidal como primera línea",
+          "explicacion": "Con Knosp 2 la probabilidad de remisión quirúrgica es baja y se prefiere tratamiento médico."
+        },
+        {
+          "texto": "Cabergolina",
+          "explicacion": "Es el agonista preferido y la primera línea en prolactinomas Knosp 2."
+        },
+        {
+          "texto": "Testosterona sin tratar el adenoma",
+          "explicacion": "Primero se trata la hiperprolactinemia; la testosterona se considera si el hipogonadismo persiste más de 6 meses."
+        },
+        {
+          "texto": "Radioterapia",
+          "explicacion": "Se reserva para mala respuesta a agonistas con restos no resecables o contraindicación quirúrgica."
+        },
+        {
+          "texto": "Bromocriptina como agonista de elección",
+          "explicacion": "La cabergolina es superior en eficacia y tolerancia."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Treatment: Dopamine agonists, efficacy",
+        "respaldo": "La cabergolina es el agonista dopaminérgico preferido por su vida media larga, alta eficacia y buena tolerancia; los prolactinomas Knosp grado 2 deben tratarse con cabergolina."
+      },
+      "puntoClave": "Prolactinoma (sobre todo macro o Knosp 2): cabergolina de primera línea."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-06",
+      "enunciado": "Mujer de 58 años, posmenopáusica, con microprolactinoma de 6 mm hallado en estudio de cefalea. Prolactina 60 ng/mL, sin galactorrea ni otros síntomas. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Cirugía transesfenoidal",
+          "explicacion": "No tiene indicación en una paciente asintomática con microadenoma."
+        },
+        {
+          "texto": "Cabergolina por al menos 2 años",
+          "explicacion": "En posmenopáusicas con microprolactinoma puede no requerirse intervención."
+        },
+        {
+          "texto": "Observación con prolactina anual",
+          "explicacion": "Las posmenopáusicas con microprolactinoma y elevación leve a moderada pueden observarse."
+        },
+        {
+          "texto": "RM hipofisaria cada 3 meses el primer año",
+          "explicacion": "Los microadenomas rara vez crecen; la RM se repite si hay sospecha de crecimiento."
+        },
+        {
+          "texto": "Radioterapia estereotáctica",
+          "explicacion": "No tiene rol en este escenario."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Complications: Hypogonadism",
+        "respaldo": "Las mujeres posmenopáusicas con microprolactinoma, que suelen tener elevaciones leves a moderadas, pueden no necesitar intervención y seguirse con prolactina anual."
+      },
+      "puntoClave": "Microprolactinoma en posmenopáusica asintomática: observar con prolactina anual."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-07",
+      "enunciado": "Mujer de 40 años con microprolactinoma, tratada con cabergolina 0,5 mg/semana por 3 años. Prolactina normal y RM sin adenoma visible. ¿Qué se recomienda?",
+      "alternativas": [
+        {
+          "texto": "Suspender y controlar prolactina cada 3 meses el primer año, luego anual",
+          "explicacion": "Dosis baja, más de 2 años y ausencia de masa en RM predicen remisión sostenida."
+        },
+        {
+          "texto": "Mantener cabergolina de por vida en la misma dosis",
+          "explicacion": "Cumple los criterios favorables para intentar suspender."
+        },
+        {
+          "texto": "Suspender la cabergolina y controlar solo si reaparecen síntomas",
+          "explicacion": "Tras suspender se requiere control de prolactina de por vida."
+        },
+        {
+          "texto": "Aumentar la dosis a 1 mg/semana para asegurar la curación",
+          "explicacion": "No hay indicación de aumentar; está controlada con dosis baja."
+        },
+        {
+          "texto": "Cirugía transesfenoidal exploradora para evitar la recaída tras suspender",
+          "explicacion": "No hay tumor visible que resecar."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Treatment: Dopamine agonists, treatment withdrawal",
+        "respaldo": "Predicen una suspensión exitosa la dosis baja de mantención, más de 2 años de tratamiento y una gran reducción del adenoma; sin masa visible en RM se debe estimular la suspensión. Después, prolactina cada 3 meses el primer año y luego anual de por vida."
+      },
+      "puntoClave": "Suspender cabergolina si lleva más de 2 años con dosis baja, prolactina normal y gran reducción o desaparición del tumor."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-08",
+      "enunciado": "Mujer de 31 años con microprolactinoma en tratamiento con cabergolina. Acaba de confirmar un embarazo de 5 semanas. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Mantener la cabergolina todo el embarazo y medir prolactina mensual",
+          "explicacion": "En micro se suspende, y la prolactina no sirve para evaluar crecimiento en el embarazo."
+        },
+        {
+          "texto": "Cambiar a bromocriptina hasta el parto",
+          "explicacion": "En microprolactinoma el agonista se suspende; no se cambia de fármaco."
+        },
+        {
+          "texto": "RM con gadolinio cada trimestre",
+          "explicacion": "La RM, sin gadolinio, se reserva para síntomas de crecimiento."
+        },
+        {
+          "texto": "Interrumpir el embarazo por riesgo teratogénico",
+          "explicacion": "No hay indicación de interrumpir el embarazo."
+        },
+        {
+          "texto": "Suspender la cabergolina y hacer control clínico cada 3 meses",
+          "explicacion": "Se suspende al confirmar el embarazo; el embarazo con microprolactinoma suele ser sin incidentes."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Special situations: Pregnancy and fertility",
+        "respaldo": "Para reducir la exposición fetal, los agonistas dopaminérgicos deben suspenderse apenas se confirme el embarazo. En microprolactinomas el embarazo suele transcurrir sin problemas y basta control clínico trimestral; la prolactina no debe usarse para evaluar crecimiento tumoral."
+      },
+      "puntoClave": "Microprolactinoma y embarazo: suspender el agonista al confirmarlo y controlar clínicamente cada 3 meses, sin medir prolactina."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-09",
+      "enunciado": "Hombre de 55 años con hipopituitarismo posquirúrgico, en tratamiento con hidrocortisona y levotiroxina 100 µg/día, asintomático. T4 libre en la mitad superior del rango normal y TSH 0,02 mUI/L. ¿Qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Reducir la levotiroxina hasta normalizar la TSH",
+          "explicacion": "En hipotiroidismo central la TSH no sirve para ajustar la dosis."
+        },
+        {
+          "texto": "Cambiar a liotironina (T3)",
+          "explicacion": "La guía recomienda no usar T3 ni extractos tiroideos en hipotiroidismo central."
+        },
+        {
+          "texto": "Suspender la levotiroxina por hipertiroidismo subclínico",
+          "explicacion": "La TSH baja es esperable por el déficit central, no indica exceso."
+        },
+        {
+          "texto": "Mantener la dosis, porque se ajusta por T4 libre",
+          "explicacion": "La meta es T4 libre en la mitad superior del rango; la TSH no sirve para ajustar la dosis."
+        },
+        {
+          "texto": "Solicitar prueba de TRH para ajustar la dosis",
+          "explicacion": "No se recomiendan pruebas dinámicas de TSH."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendaciones 2.6, 2.7 y 2.8",
+        "respaldo": "En hipotiroidismo central se recomienda dosificar levotiroxina para lograr T4 libre en la mitad superior del rango de referencia (promedio cercano a 1,6 µg/kg/día), no usar T3 ni extractos, y no usar TSH para ajustar la dosis."
+      },
+      "puntoClave": "Hipotiroidismo central: ajustar levotiroxina por T4 libre (mitad superior del rango), nunca por TSH."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-10",
+      "enunciado": "Mujer de 44 años asintomática, a quien una RM de cerebro por mareo muestra una lesión hipofisaria de 7 mm alejada del quiasma. ¿Cuál es el manejo inicial recomendado?",
+      "alternativas": [
+        {
+          "texto": "No estudiar ni controlar, porque es un microincidentaloma asintomático",
+          "explicacion": "Todos los incidentalomas, incluso asintomáticos, requieren estudio de hipersecreción e hipopituitarismo."
+        },
+        {
+          "texto": "Prolactina, IGF-1, evaluación de hipopituitarismo y RM al año",
+          "explicacion": "Es el estudio basal recomendado, y en microincidentalomas la RM de control es al año."
+        },
+        {
+          "texto": "Campo visual formal, prolactina y RM de control a los 3 meses",
+          "explicacion": "El campo visual se pide si la lesión contacta o comprime el quiasma, y en micro la RM de control es al año."
+        },
+        {
+          "texto": "Derivar a cirugía transesfenoidal",
+          "explicacion": "No cumple ninguna indicación quirúrgica."
+        },
+        {
+          "texto": "Medir ACTH y cortisol al azar a todas las pacientes",
+          "explicacion": "La guía no recomienda medir ACTH de rutina; el estudio de hipercortisolismo se sugiere ante sospecha clínica, y el cortisol al azar no sirve."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2011",
+        "seccion": "Recomendaciones 1.1.1, 1.1.2 y 2.1.1",
+        "respaldo": "A todo paciente con incidentaloma, aun sin síntomas, se le estudia hipersecreción (prolactina e IGF-1) e hipopituitarismo. Si no se opera, la RM se repite a los 6 meses en macroincidentalomas y al año en microincidentalomas."
+      },
+      "puntoClave": "Incidentaloma hipofisario: prolactina, IGF-1 y evaluación de hipopituitarismo; RM al año si es micro y a los 6 meses si es macro."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-11",
+      "enunciado": "Hombre de 60 años con macroincidentaloma hipofisario de 15 mm que no contacta el quiasma. Campo visual normal, prolactina 22 ng/mL, IGF-1 y evaluación de ejes normales. Sin cefalea. ¿Cuál es el seguimiento recomendado?",
+      "alternativas": [
+        {
+          "texto": "RM y ejes hormonales a los 6 meses; si está estable, RM anual por 3 años",
+          "explicacion": "Es el seguimiento no quirúrgico recomendado para macroincidentalomas."
+        },
+        {
+          "texto": "Cirugía transesfenoidal por tratarse de un macroadenoma mayor de 1 cm",
+          "explicacion": "El tamaño mayor a 1 cm no es por sí solo indicación quirúrgica."
+        },
+        {
+          "texto": "Cabergolina empírica en dosis baja por 6 meses",
+          "explicacion": "La prolactina es normal; no hay indicación."
+        },
+        {
+          "texto": "RM de control recién a los 5 años si sigue asintomático",
+          "explicacion": "En macroincidentalomas la primera RM de control es a los 6 meses."
+        },
+        {
+          "texto": "Campo visual cada 3 meses de por vida",
+          "explicacion": "Si la lesión es estable y alejada del quiasma, no se requiere campo visual rutinario."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2011",
+        "seccion": "Recomendaciones 2.1.1 a 2.1.3 y 3.1",
+        "respaldo": "En macroincidentalomas sin indicación quirúrgica se sugiere RM a los 6 meses y, si están estables, anual durante 3 años, con evaluación de hipopituitarismo a los 6 meses y luego anual. La cirugía se indica por compromiso visual, contacto o compresión del quiasma, apoplejía con alteración visual o hipersecreción distinta de prolactinoma."
+      },
+      "puntoClave": "Macroincidentaloma sin criterios quirúrgicos: RM y ejes hormonales a los 6 meses, luego RM anual por 3 años."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-12",
+      "enunciado": "Mujer de 47 años, 6 semanas después de resecar un macroadenoma no funcionante. Refiere astenia. T4 libre 0,6 ng/dL (normal 0,9-1,7), TSH 1,2 mUI/L, cortisol a las 8 h 2,5 µg/dL. ¿Cuál es la conducta correcta?",
+      "alternativas": [
+        {
+          "texto": "Iniciar levotiroxina y reevaluar el cortisol en 3 meses",
+          "explicacion": "La guía indica evaluar y tratar la insuficiencia suprarrenal antes de iniciar levotiroxina."
+        },
+        {
+          "texto": "Prueba de estímulo con corticotropina antes de tratar",
+          "explicacion": "Un cortisol menor de 3 µg/dL ya indica insuficiencia suprarrenal; la prueba se usa con valores de 3-15."
+        },
+        {
+          "texto": "Iniciar hidrocortisona 15-20 mg/día y luego levotiroxina",
+          "explicacion": "La insuficiencia suprarrenal se trata antes de iniciar levotiroxina en hipotiroidismo central."
+        },
+        {
+          "texto": "Iniciar fludrocortisona e hidrocortisona",
+          "explicacion": "La fludrocortisona no se usa en insuficiencia suprarrenal secundaria."
+        },
+        {
+          "texto": "Observar y repetir exámenes en 3 meses, porque la TSH es normal",
+          "explicacion": "En hipotiroidismo central la TSH puede ser normal; T4 libre baja con TSH no elevada confirma el diagnóstico."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendaciones 1.3, 1.6, 2.1, 2.4 y 2.20",
+        "respaldo": "Un cortisol matinal menor de 3 µg/dL indica insuficiencia suprarrenal. Se recomienda evaluarla antes de iniciar levotiroxina en hipotiroidismo central y, si no es posible, dar glucocorticoide empírico. Hidrocortisona habitual de 15-20 mg/día, sin fludrocortisona en la forma secundaria."
+      },
+      "puntoClave": "Hipopituitarismo: corticoide antes que levotiroxina; cortisol 8 h menor de 3 µg/dL confirma insuficiencia suprarrenal."
+    }
+  ]
+}

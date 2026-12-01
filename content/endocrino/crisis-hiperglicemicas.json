@@ -1,0 +1,545 @@
+{
+  "id": "endo-crisis-hiperglicemicas",
+  "especialidad": "Endocrinología",
+  "tema": "Cetoacidosis diabética y estado hiperosmolar",
+  "orden": 3,
+  "fuentes": [
+    {
+      "id": "ada2024",
+      "sociedad": "ADA/EASD/JBDS/AACE/DTS",
+      "guia": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (Diabetes Care 2024;47(8):1257-1275)",
+      "anio": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39052901/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La diferencia central entre cetoacidosis diabética (CAD) y estado hiperglicémico hiperosmolar (EHH) es el grado de déficit de insulina. En la CAD hay déficit severo de insulina y alza de hormonas contrarreguladoras (glucagón, cortisol, catecolaminas y hormona de crecimiento): aumentan la gluconeogénesis y la glucogenólisis, cae la utilización periférica de glucosa y la lipólisis libera ácidos grasos que el hígado oxida a cuerpos cetónicos, con cetonemia y acidosis metabólica. En el EHH persiste insulina suficiente para frenar la cetogénesis, pero no la hiperglicemia; la diuresis osmótica lleva a depleción de volumen, hemoconcentración, hiperosmolalidad, falla renal y deterioro cognitivo. Los precipitantes más frecuentes son las infecciones (ITU y neumonía) y la omisión de insulina; los iSGLT2 aumentan el riesgo de CAD, a menudo con glicemia casi normal. La mortalidad de la CAD tratada es <1%, mientras que la del EHH es 5 a 10 veces mayor.",
+      "esquema": [
+        "Déficit absoluto o relativo de insulina + alza de hormonas contrarreguladoras",
+        "Gluconeogénesis y glucogenólisis aumentadas; lipólisis y cetogénesis hepática (CAD) o insulina residual que frena la cetogénesis (EHH)",
+        "Hiperglicemia y diuresis osmótica con deshidratación; cetoacidosis (CAD) o hiperosmolalidad con compromiso de conciencia (EHH)"
+      ],
+      "fuente": "ada2024",
+      "seccion": "Introducción; Sección 1 (Factores de riesgo); Sección 2 (Patogenia)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "CAD exige los tres criterios: D, glicemia ≥200 mg/dL o diabetes conocida (cualquiera sea la glicemia); K, β-hidroxibutirato ≥3,0 mmol/L o cetonuria ≥2+; A, pH <7,3 y/o HCO3 <18 mEq/L.",
+        "CAD euglicémica (~10% de los casos): glicemia <200 mg/dL con cetosis y acidosis. Hoy la mayoría se asocia a iSGLT2; otras causas son embarazo, baja ingesta, alcohol e insuficiencia hepática.",
+        "Severidad de la CAD: leve con pH >7,25 a <7,30 o HCO3 15-18 mEq/L y paciente alerta; moderada con pH 7,0-7,25 o HCO3 10 a <15 mEq/L; severa con pH <7,0, HCO3 <10 mEq/L, β-hidroxibutirato >6,0 mmol/L o estupor/coma. No se exige cumplir todas las variables.",
+        "EHH exige los cuatro criterios: glicemia ≥600 mg/dL; osmolalidad efectiva >300 mOsm/kg [2×Na + glicemia/18] u osmolalidad total >320 mOsm/kg; β-hidroxibutirato <3,0 mmol/L o cetonuria <2+; pH ≥7,3 y HCO3 ≥15 mEq/L.",
+        "Para diagnóstico y monitoreo se recomienda β-hidroxibutirato en sangre venosa o capilar. La cetonuria por nitroprusiato mide acetoacetato: subestima la cetosis al inicio, la sobreestima en la recuperación y da falsos positivos con captopril o valproato.",
+        "Un anion gap >12 mEq/L es compatible con CAD, pero no se recomienda como criterio de primera línea: un tercio tiene trastornos ácido-base mixtos y la acidosis hiperclorémica tras el tratamiento lo distorsiona.",
+        "Hay superposición CAD/EHH en más de un tercio de los pacientes; la forma mixta tiene la mayor mortalidad intrahospitalaria.",
+        "Diagnóstico diferencial de cetosis: cetosis de ayuno (ingesta <500 kcal/día), cetoacidosis alcohólica y cetosis del embarazo o hiperémesis."
+      ],
+      "fuente": "ada2024",
+      "seccion": "Sección 3, Figura 2 y Tabla 2"
+    },
+    "estudio": {
+      "puntos": [
+        "Ante sospecha, tomar glicemia, electrolitos, gases venosos, hemograma y cetonas en sangre u orina.",
+        "Evaluar volemia con signos vitales: taquicardia e hipotensión se correlacionan con hipovolemia severa.",
+        "Buscar infección, isquemia y otros precipitantes; tomar ECG para pesquisar ondas T picudas por hiperkalemia o isquemia."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Glicemia",
+            "≥200 mg/dL o diabetes conocida (CAD); ≥600 mg/dL (EHH). Control capilar cada 1-2 h durante el tratamiento"
+          ],
+          [
+            "β-hidroxibutirato en sangre",
+            "≥3,0 mmol/L apoya CAD; <0,6 mmol/L es criterio de resolución"
+          ],
+          [
+            "Gases venosos",
+            "pH <7,3 y/o HCO3 <18 mEq/L; definen la severidad"
+          ],
+          [
+            "Na, K, Cl, fósforo y creatinina",
+            "El K inicial decide si se puede partir con insulina; el Na permite calcular la osmolalidad"
+          ],
+          [
+            "Osmolalidad efectiva",
+            "2×Na + glicemia/18 >300 mOsm/kg en EHH"
+          ],
+          [
+            "Hemograma y búsqueda de foco",
+            "Infección, principal precipitante (ITU y neumonía)"
+          ],
+          [
+            "ECG",
+            "Ondas T picudas por hiperkalemia; isquemia como precipitante"
+          ]
+        ]
+      },
+      "fuente": "ada2024",
+      "seccion": "Sección 3 (Presentación clínica) y Sección 4"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Lugar: la CAD leve o moderada no complicada puede tratarse en urgencia o en unidad intermedia. La CAD severa, el EHH, la enfermedad crítica como precipitante o el compromiso de conciencia van a UCI.",
+        "Fluidos: sin compromiso cardíaco ni renal, suero fisiológico 0,9% o cristaloide balanceado (Ringer lactato, Plasmalyte) a 500-1.000 mL/h las primeras 2-4 h, corrigiendo el déficit en 24-48 h. Los balanceados se asocian a resolución más rápida y menos acidosis hiperclorémica. En adultos mayores, insuficiencia cardíaca o diálisis: bolos de 250 mL.",
+        "Cuando la glicemia baja de 250 mg/dL (suele ocurrir a las 4-8 h, antes de resolver la cetosis), agregar dextrosa al 5-10% y bajar la insulina a 0,05 U/kg/h. En CAD la meta es glicemia de 150-200 mg/dL hasta la resolución (Figura 4; el texto dice ~200 mg/dL). En CAD euglicémica la dextrosa va desde el inicio.",
+        "Insulina: infusión EV de insulina cristalina a 0,1 U/kg/h; bolo de 0,1 U/kg (EV o IM) si se retrasa el acceso venoso. En CAD leve o moderada no complicada sirve el análogo rápido SC (0,1 U/kg cada 1 h o 0,2 U/kg cada 2 h). La vía SC no se usa en CAD severa o complicada ni en EHH.",
+        "EHH: insulina EV 0,05 U/kg/h si no hay cetosis significativa; 0,1 U/kg/h si es mixta (β-hidroxibutirato ≥3,0, pH <7,30 o HCO3 <18). La glicemia no debe caer más de 90-120 mg/dL/h, el Na no más de 10 mEq/L en 24 h y la osmolalidad no más de 3-8 mOsm/kg/h. Meta de glicemia durante la infusión: 200-250 mg/dL (Figura 4).",
+        "En EHH el alza inicial del Na al bajar la glicemia es esperable y no indica fluidos hipotónicos; el NaCl 0,45% solo se usa si la osmolalidad no baja pese a balance positivo e insulina adecuada.",
+        "Potasio: déficit corporal de 3-6 mEq/kg aunque el K sérico sea normal o alto. Con K <3,5 mEq/L: reponer 10 mEq/h (la Figura 4 da 10-20 mEq/h) y diferir la insulina hasta K >3,5. Con K 3,5-5,0: agregar K a los fluidos para mantenerlo entre 4 y 5; el texto indica que 20-30 mEq por litro suele bastar (la Figura 4 da 10-20 mEq por litro). Con K >5,0: iniciar insulina sin K y controlar el K cada 2 h.",
+        "Bicarbonato: no rutinario. Considerarlo solo con pH <7,0: 100 mEq de NaHCO3 al 8,4% en 400 mL de agua estéril cada 2 h hasta pH >7,0.",
+        "Fosfato: no rutinario. Solo si hay debilidad muscular, compromiso respiratorio o cardíaco y fosfato <1,0 mmol/L; en ese caso 20-30 mEq de fosfato de potasio en los fluidos.",
+        "Suspender los iSGLT2 al ingreso."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Confirmar CAD (D-K-A) o EHH (4 criterios), clasificar severidad, decidir lugar de atención y buscar precipitante"
+        },
+        {
+          "paso": "Fluidos: SF 0,9% o cristaloide balanceado 500-1.000 mL/h por 2-4 h (bolos de 250 mL si insuficiencia cardíaca, diálisis o adulto mayor)"
+        },
+        {
+          "si": "K <3,5 mEq/L",
+          "entonces": "Reponer K 10 mEq/h y diferir la insulina hasta K >3,5",
+          "sino": "Iniciar insulina; con K 3,5-5,0 agregar 20-30 mEq de K por litro, con K >5,0 no agregar K"
+        },
+        {
+          "si": "CAD leve o moderada no complicada",
+          "entonces": "Análogo rápido SC 0,1 U/kg cada 1 h o 0,2 U/kg cada 2 h",
+          "sino": "Insulina cristalina EV 0,1 U/kg/h (EHH sin cetosis significativa: 0,05 U/kg/h)"
+        },
+        {
+          "si": "Glicemia <250 mg/dL",
+          "entonces": "Agregar dextrosa 5-10%, bajar insulina a 0,05 U/kg/h y mantener 150-200 mg/dL (CAD) o 200-250 mg/dL (EHH)",
+          "sino": "Mantener el esquema con glicemia capilar cada 1-2 h"
+        },
+        {
+          "si": "pH <7,0",
+          "entonces": "Considerar bicarbonato 100 mEq en 400 mL de agua estéril cada 2 h hasta pH >7,0",
+          "sino": "No dar bicarbonato"
+        },
+        {
+          "paso": "Resolución (cetonemia <0,6 mmol/L y pH ≥7,3 o HCO3 ≥18 mEq/L): insulina basal SC 1-2 h antes de suspender la infusión EV"
+        }
+      ],
+      "fuente": "ada2024",
+      "seccion": "Sección 4 (Fluid therapy, Insulin, Potassium, Bicarbonate, Phosphate) y Figura 4"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Glicemia capilar cada 1-2 h. Electrolitos, fósforo, creatinina, β-hidroxibutirato y pH venoso cada 4 h hasta la resolución. K a las 2 h de iniciada la insulina y luego cada 4 h. En EHH, osmolalidad cada 4 h.",
+        "Resolución de CAD: cetonemia <0,6 mmol/L y pH venoso ≥7,3 o HCO3 ≥18 mEq/L; idealmente glicemia <200 mg/dL. No usar el anion gap ni la cetonuria como criterio.",
+        "Resolución de EHH: osmolalidad <300 mOsm/kg, hiperglicemia corregida, diuresis >0,5 mL/kg/h, mejoría cognitiva y glicemia <250 mg/dL.",
+        "Transición a SC: basal 1-2 h antes de suspender la infusión. Dosis diaria total 0,5-0,6 U/kg/día en pacientes sin insulina previa, o ~0,3 U/kg/día si hay riesgo de hipoglicemia (ERC, fragilidad); 40-60% como basal y el resto como prandial en tres dosis. Si ya usaba insulina, retomar su dosis previa. Se prefiere esquema basal-bolo con análogos.",
+        "La basal SC en dosis baja (0,15-0,3 U/kg) durante la infusión EV acorta la CAD y evita el rebote, sin más hipoglicemia.",
+        "Complicaciones del tratamiento: hipoglicemia (16-28%), hipokalemia (~55% en CAD), acidosis hiperclorémica autolimitada, trombosis (HBPM profiláctica), edema cerebral (raro en adultos), desmielinización osmótica en EHH y LRA (~50%).",
+        "iSGLT2: no se recomiendan en DM1; en DM2 no se reinician de rutina tras la CAD.",
+        "Al alta: educación estructurada, reglas para días de enfermedad, medición de cetonas en domicilio, ofrecer monitoreo continuo de glucosa, control en 2-4 semanas y tamizaje de salud mental."
+      ],
+      "fuente": "ada2024",
+      "seccion": "Sección 4 (Criteria for resolution; Transition), Figura 5, Tabla 3, Tabla 4 y Sección 7"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-crisis-hiperglicemicas-01",
+      "enunciado": "Mujer de 52 años con DM2 en tratamiento con metformina y empagliflozina consulta por vómitos de 2 días. Glicemia 180 mg/dL, pH venoso 7,18, HCO3 11 mEq/L, β-hidroxibutirato 5,2 mmol/L, alerta. ¿Cuál es el diagnóstico?",
+      "alternativas": [
+        {
+          "texto": "Cetosis de ayuno",
+          "explicacion": "La cetosis de ayuno se plantea con ingesta <500 kcal/día. Esta paciente tiene diabetes conocida, cetonemia ≥3 mmol/L y acidosis franca: cumple los tres criterios de CAD."
+        },
+        {
+          "texto": "CAD euglicémica moderada asociada a iSGLT2",
+          "explicacion": "Con diabetes conocida no se exige glicemia ≥200 mg/dL. pH 7,0-7,25 y HCO3 10 a <15 la clasifican como moderada."
+        },
+        {
+          "texto": "Estado hiperglicémico hiperosmolar",
+          "explicacion": "El EHH requiere glicemia ≥600 mg/dL y ausencia de acidosis (pH ≥7,3 y HCO3 ≥15)."
+        },
+        {
+          "texto": "No es CAD porque la glicemia es menor de 200 mg/dL",
+          "explicacion": "El consenso 2024 acepta como criterio D la diabetes conocida, cualquiera sea la glicemia."
+        },
+        {
+          "texto": "CAD euglicémica severa",
+          "explicacion": "La CAD severa se define por pH <7,0, HCO3 <10 mEq/L, cetonemia >6 mmol/L o estupor/coma; nada de eso está presente."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 3, Figura 2 y Tabla 2",
+        "respaldo": "El criterio de hiperglicemia de la CAD es glicemia ≥200 mg/dL o diabetes previa con cualquier glicemia. Cerca del 10% se presenta como CAD euglicémica, hoy mayoritariamente por iSGLT2. La CAD moderada corresponde a pH 7,0-7,25 o bicarbonato 10 a <15."
+      },
+      "puntoClave": "Con diabetes conocida, cetonemia ≥3 mmol/L y acidosis basta para diagnosticar CAD, aunque la glicemia sea <200 mg/dL."
+    },
+    {
+      "id": "endo-crisis-hiperglicemicas-02",
+      "enunciado": "Según el consenso ADA/EASD 2024, ¿qué combinación corresponde a los criterios diagnósticos del estado hiperglicémico hiperosmolar?",
+      "alternativas": [
+        {
+          "texto": "Glicemia ≥250 mg/dL, osmolalidad efectiva >320 mOsm/kg, β-hidroxibutirato <3 mmol/L y pH ≥7,3",
+          "explicacion": "250 mg/dL es el umbral en que se agrega dextrosa durante el tratamiento, no el criterio de EHH, que exige glicemia ≥600 mg/dL."
+        },
+        {
+          "texto": "Glicemia ≥600 mg/dL, osmolalidad efectiva >320 mOsm/kg, β-hidroxibutirato <3 mmol/L y HCO3 ≥18 mEq/L",
+          "explicacion": "El corte de osmolalidad efectiva es >300 mOsm/kg (320 corresponde a la osmolalidad total) y el de bicarbonato es ≥15 mEq/L."
+        },
+        {
+          "texto": "Glicemia ≥200 mg/dL, osmolalidad efectiva >300 mOsm/kg y β-hidroxibutirato <3 mmol/L",
+          "explicacion": "200 mg/dL es el umbral de glicemia para la CAD, no para el EHH."
+        },
+        {
+          "texto": "Glicemia ≥600 mg/dL, osmolalidad efectiva >300 mOsm/kg, β-hidroxibutirato <3 mmol/L, pH ≥7,3 y HCO3 ≥15",
+          "explicacion": "Son los cuatro componentes de la Figura 2b y deben estar todos presentes."
+        },
+        {
+          "texto": "Glicemia ≥600 mg/dL, osmolalidad efectiva >300 mOsm/kg, cetonuria negativa, pH ≥7,35 y HCO3 ≥18 mEq/L",
+          "explicacion": "En el EHH puede haber cetonemia leve: el criterio es β-hidroxibutirato <3,0 mmol/L o cetonuria <2+, con pH ≥7,3 y HCO3 ≥15 mEq/L."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 3, Figura 2b",
+        "respaldo": "El EHH requiere cuatro componentes: glicemia ≥600 mg/dL, osmolalidad efectiva >300 mOsm/kg (o total >320), β-hidroxibutirato <3,0 mmol/L o cetonuria <2+, y pH ≥7,3 con bicarbonato ≥15 mmol/L."
+      },
+      "puntoClave": "EHH: glicemia ≥600, osmolalidad efectiva >300, β-hidroxibutirato <3, pH ≥7,3 y HCO3 ≥15."
+    },
+    {
+      "id": "endo-crisis-hiperglicemicas-03",
+      "enunciado": "Hombre de 28 años con DM1 ingresa con CAD moderada. Tras iniciar fluidos, el potasio plasmático es 3,1 mEq/L. ¿Cuál es la conducta respecto de la insulina?",
+      "alternativas": [
+        {
+          "texto": "Reponer K a 10 mEq/h y diferir la insulina hasta K >3,5 mEq/L",
+          "explicacion": "La insulina desplaza K al intracelular y con K bajo puede provocar arritmias y debilidad de músculos respiratorios. El texto del consenso indica 10 mEq/h; la Figura 4 da un rango de 10-20 mEq/h."
+        },
+        {
+          "texto": "Iniciar insulina a 0,1 U/kg/h y agregar 20 mEq de K por litro de suero fisiológico",
+          "explicacion": "Ese esquema corresponde a K entre 3,5 y 5,0 mEq/L. Con K <3,5 la insulina se difiere."
+        },
+        {
+          "texto": "Iniciar insulina a 0,05 U/kg/h para limitar el descenso del potasio",
+          "explicacion": "Reducir la dosis no está recomendado: con K <3,5 mEq/L la insulina se posterga hasta corregirlo."
+        },
+        {
+          "texto": "Administrar bicarbonato para corregir la acidosis antes de la insulina",
+          "explicacion": "El bicarbonato no es rutinario y además aumenta el riesgo de hipokalemia."
+        },
+        {
+          "texto": "Iniciar insulina y controlar el potasio recién a las 6 h de iniciada la infusión",
+          "explicacion": "Iniciar insulina con K bajo es peligroso; además, el K se controla a las 2 h de iniciada la insulina y luego cada 4 h."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 4, Potassium",
+        "respaldo": "Entre el 5% y el 10% ingresa con K <3,5 mmol/L. En ellos la reposición debe partir a 10 mmol/h y la insulina se retrasa hasta que el K supere 3,5, para evitar arritmias y debilidad respiratoria."
+      },
+      "puntoClave": "K <3,5 mEq/L: primero potasio, después insulina."
+    },
+    {
+      "id": "endo-crisis-hiperglicemicas-04",
+      "enunciado": "En un adulto con CAD, ¿en qué situación se debe considerar la administración de bicarbonato de sodio?",
+      "alternativas": [
+        {
+          "texto": "pH <7,20",
+          "explicacion": "Con pH entre 7,0 y 7,2 los fluidos y la insulina bastan para resolver la acidosis."
+        },
+        {
+          "texto": "Toda CAD severa",
+          "explicacion": "La CAD severa también se define por HCO3 <10 mEq/L o compromiso de conciencia; el criterio para considerar bicarbonato es específicamente pH <7,0."
+        },
+        {
+          "texto": "HCO3 <10 mEq/L con pH 7,05",
+          "explicacion": "El umbral es de pH, no de bicarbonato; con pH ≥7,0 no se indica."
+        },
+        {
+          "texto": "K >5,5 mEq/L al ingreso",
+          "explicacion": "La hiperkalemia inicial de la CAD se corrige con insulina e hidratación; el bicarbonato no está indicado por ese motivo."
+        },
+        {
+          "texto": "pH <7,0",
+          "explicacion": "Se puede dar 100 mEq de NaHCO3 al 8,4% en 400 mL de agua estéril cada 2 h hasta lograr pH >7,0."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 4, Bicarbonate",
+        "respaldo": "El bicarbonato no se recomienda de rutina porque no mejora los desenlaces y puede causar hipokalemia y edema cerebral. Se debe considerar solo si el pH es menor de 7,0, con 100 mmol en 400 mL de agua estéril cada 2 h hasta pH >7,0."
+      },
+      "puntoClave": "Bicarbonato en CAD solo con pH <7,0."
+    },
+    {
+      "id": "endo-crisis-hiperglicemicas-05",
+      "enunciado": "Mujer de 35 años con CAD en infusión de insulina a 0,1 U/kg/h. A las 5 h la glicemia es 240 mg/dL, pH 7,15 y β-hidroxibutirato 4,1 mmol/L. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Suspender la infusión y pasar a insulina SC porque la glicemia ya es menor de 250 mg/dL",
+          "explicacion": "La cetoacidosis persiste. La glicemia baja antes que la cetosis, y la infusión sigue hasta cumplir los criterios de resolución."
+        },
+        {
+          "texto": "Mantener insulina a 0,1 U/kg/h con suero fisiológico sin dextrosa",
+          "explicacion": "Sin dextrosa ni ajuste de dosis hay alto riesgo de hipoglicemia, complicación frecuente que se asocia a mayor mortalidad."
+        },
+        {
+          "texto": "Agregar dextrosa al 5-10% y bajar la insulina a 0,05 U/kg/h",
+          "explicacion": "Permite seguir con insulina hasta corregir la cetonemia, manteniendo la glicemia en 150-200 mg/dL."
+        },
+        {
+          "texto": "Cambiar a NaCl 0,45% y suspender la insulina hasta que la glicemia vuelva a subir",
+          "explicacion": "Suspender la insulina perpetúa la cetogénesis. El NaCl 0,45% tiene una indicación restringida en el EHH."
+        },
+        {
+          "texto": "Reducir la insulina a 0,02 U/kg/h sin agregar dextrosa",
+          "explicacion": "El consenso indica bajar a 0,05 U/kg/h y agregar dextrosa, para mantener la insulina hasta corregir la cetonemia sin provocar hipoglicemia; reducir más la dosis en vez de aportar glucosa retrasa la resolución de la cetoacidosis."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 4, Fluid therapy e Insulin; Figura 4",
+        "respaldo": "La glicemia suele bajar de 250 mg/dL en 4 a 8 h, antes de que se resuelva la cetoacidosis. En ese momento se agrega dextrosa al 5-10% y la infusión baja a 0,05 U/kg/h, ajustándola para mantener glicemia cercana a 200 mg/dL (150-200 mg/dL en la Figura 4) hasta la resolución."
+      },
+      "puntoClave": "Glicemia <250 mg/dL en CAD: agregar dextrosa y bajar insulina a 0,05 U/kg/h, sin suspenderla."
+    },
+    {
+      "id": "endo-crisis-hiperglicemicas-06",
+      "enunciado": "¿Cuál de los siguientes define la resolución de la CAD según el consenso 2024?",
+      "alternativas": [
+        {
+          "texto": "Cetonemia <0,6 mmol/L y pH venoso ≥7,3 o HCO3 ≥18 mEq/L",
+          "explicacion": "Idealmente además con glicemia <200 mg/dL."
+        },
+        {
+          "texto": "Anion gap ≤12 mEq/L con glicemia <200 mg/dL",
+          "explicacion": "El anion gap no se recomienda como criterio porque la acidosis hiperclorémica por suero fisiológico lo hace engañoso."
+        },
+        {
+          "texto": "Cetonuria negativa en dos muestras consecutivas",
+          "explicacion": "La cetonuria debe evitarse como criterio: el β-hidroxibutirato se convierte en acetoacetato durante la recuperación y la cetonuria persiste."
+        },
+        {
+          "texto": "Glicemia <200 mg/dL por 2 h consecutivas, aunque persista la acidosis",
+          "explicacion": "La glicemia se normaliza antes que la cetoacidosis; por sí sola no define resolución."
+        },
+        {
+          "texto": "HCO3 ≥15 mEq/L y glicemia <250 mg/dL con tolerancia oral",
+          "explicacion": "El corte de bicarbonato es ≥18 mEq/L y se exige además cetonemia <0,6 mmol/L."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 4, Criteria for resolution of DKA and HHS",
+        "respaldo": "La CAD se considera resuelta con cetonemia <0,6 mmol/L y pH venoso ≥7,3 o bicarbonato ≥18 mmol/L, idealmente con glicemia <200 mg/dL. No deben usarse el anion gap ni la cetonuria."
+      },
+      "puntoClave": "Resolución de CAD: cetonemia <0,6 + pH ≥7,3 o HCO3 ≥18."
+    },
+    {
+      "id": "endo-crisis-hiperglicemicas-07",
+      "enunciado": "Hombre de 30 años, 70 kg, sin cardiopatía ni nefropatía, con CAD moderada. ¿Cuál es la hidratación inicial recomendada?",
+      "alternativas": [
+        {
+          "texto": "NaCl 0,45% a 250-500 mL/h desde el inicio para no subir el sodio",
+          "explicacion": "Los fluidos hipotónicos no son la reanimación inicial; se usa solución isotónica o cristaloide balanceado."
+        },
+        {
+          "texto": "Suero glucosado al 5% a 500 mL/h",
+          "explicacion": "La dextrosa se agrega cuando la glicemia baja de 250 mg/dL (o desde el inicio solo en CAD euglicémica), no como fluido único de reanimación."
+        },
+        {
+          "texto": "Bolos de 250 mL de SF 0,9% con reevaluación hemodinámica tras cada bolo",
+          "explicacion": "Esa estrategia se reserva para adultos mayores, insuficiencia cardíaca o ERC en diálisis."
+        },
+        {
+          "texto": "SF 0,9% o balanceado a 500-1.000 mL/h las primeras 2-4 h",
+          "explicacion": "Luego se ajusta según hidratación, balance y natremia, corrigiendo el déficit en 24-48 h."
+        },
+        {
+          "texto": "Restringir fluidos hasta iniciar la insulina para evitar edema cerebral",
+          "explicacion": "La hidratación es el primer pilar: restaura la perfusión, favorece la excreción renal de glucosa y cetonas y reduce las hormonas contrarreguladoras."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 4, Fluid therapy",
+        "respaldo": "En adultos con CAD o EHH sin compromiso renal ni cardíaco se recomienda iniciar salino isotónico o cristaloide balanceado a 500-1.000 mL/h durante 2 a 4 h, y corregir el déficit en 24 a 48 h. En pacientes en riesgo de sobrecarga se usan bolos de 250 mL."
+      },
+      "puntoClave": "Reanimación inicial en CAD/EHH: 500-1.000 mL/h de cristaloide isotónico o balanceado por 2-4 h."
+    },
+    {
+      "id": "endo-crisis-hiperglicemicas-08",
+      "enunciado": "Mujer de 22 años, 70 kg, con DM1 de debut y CAD ya resuelta, tolera la vía oral y no tiene factores de riesgo de hipoglicemia. ¿Cuál es el esquema de transición más adecuado?",
+      "alternativas": [
+        {
+          "texto": "Suspender la infusión y administrar solo correcciones de insulina rápida según glicemia",
+          "explicacion": "Las correcciones aisladas no dan cobertura de 24 h; se recomienda esquema basal-bolo con basal antes de suspender la infusión."
+        },
+        {
+          "texto": "35-42 U/día (40-60% basal), con la basal 1-2 h antes de suspender la infusión",
+          "explicacion": "Corresponde a 0,5-0,6 U/kg/día en una paciente sin insulina previa, con superposición de 1-2 h para evitar el rebote."
+        },
+        {
+          "texto": "Dosis diaria total de 21 U, administrando la basal al momento de suspender la infusión",
+          "explicacion": "0,3 U/kg/día se reserva para pacientes con riesgo de hipoglicemia, y sin superposición de 1-2 h se arriesga la recurrencia."
+        },
+        {
+          "texto": "Dosis diaria total de 70 U (1 U/kg/día) en NPH una vez al día",
+          "explicacion": "La dosis es excesiva para una paciente sin insulina previa, y el esquema preferido es basal-bolo con análogos."
+        },
+        {
+          "texto": "Iniciar un iSGLT2 junto con la insulina basal para mejorar el control",
+          "explicacion": "Los iSGLT2 no se recomiendan en DM1 y no se inician durante la hospitalización."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 4, Transition to maintenance insulin therapy; Figura 5",
+        "respaldo": "En pacientes sin insulina previa la dosis diaria total se estima en 0,5-0,6 U/kg/día (cerca de 0,3 si hay riesgo de hipoglicemia). Se usa basal-bolo con 40-60% como basal, iniciada 1 a 2 h antes de suspender la insulina EV."
+      },
+      "puntoClave": "Transición: 0,5-0,6 U/kg/día, 40-60% basal, basal 1-2 h antes de cortar la infusión."
+    },
+    {
+      "id": "endo-crisis-hiperglicemicas-09",
+      "enunciado": "Hombre de 78 años con DM2 ingresa somnoliento. Glicemia 850 mg/dL, Na 150 mEq/L, pH 7,36, HCO3 22 mEq/L, β-hidroxibutirato 0,8 mmol/L. Tras 3 h de suero fisiológico e insulina, la glicemia baja y el Na sube a 153 mEq/L, con osmolalidad efectiva en descenso. ¿Qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Cambiar de inmediato a NaCl 0,45% para corregir la hipernatremia en curso",
+          "explicacion": "El NaCl 0,45% solo está indicado si la osmolalidad no baja pese a balance positivo e insulina adecuada, y aquí está bajando."
+        },
+        {
+          "texto": "Suspender la insulina y administrar suero glucosado al 5%",
+          "explicacion": "El suero glucosado es hipotónico y no está indicado con glicemia de cientos de mg/dL: la dextrosa se agrega recién bajo 250 mg/dL. Suspender la insulina impide seguir bajando la glicemia de forma controlada."
+        },
+        {
+          "texto": "Administrar furosemida para eliminar el exceso de sodio",
+          "explicacion": "El paciente está depletado de volumen; un diurético agravaría la deshidratación."
+        },
+        {
+          "texto": "Aumentar la insulina a 0,1 U/kg/h con bolo para acelerar el descenso de la glicemia",
+          "explicacion": "Sin cetosis significativa la dosis es 0,05 U/kg/h, y la glicemia no debe caer más de 90-120 mg/dL/h."
+        },
+        {
+          "texto": "Continuar con suero fisiológico: el alza del Na es esperable",
+          "explicacion": "La salida de agua al intracelular al bajar la glucosa sube el Na, y eso no es indicación de fluidos hipotónicos."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 4, Fluid therapy (HHS)",
+        "respaldo": "Al bajar la glicemia el agua pasa al intracelular y el Na sube unos 1,6 mmol/L por cada 100 mg/dL de descenso de glucosa. Esa alza inicial no indica fluidos hipotónicos; el NaCl 0,45% se reserva para cuando la osmolalidad no desciende pese a balance positivo e insulina adecuada."
+      },
+      "puntoClave": "En EHH, el Na sube al bajar la glicemia: no es motivo para pasar a fluidos hipotónicos si la osmolalidad está bajando."
+    },
+    {
+      "id": "endo-crisis-hiperglicemicas-10",
+      "enunciado": "Paciente con EHH: glicemia 920 mg/dL, β-hidroxibutirato 1,2 mmol/L, pH 7,34, HCO3 20 mEq/L. ¿Con qué dosis de insulina EV se recomienda iniciar?",
+      "alternativas": [
+        {
+          "texto": "Bolo de 0,1 U/kg seguido de 0,1 U/kg/h",
+          "explicacion": "0,1 U/kg/h corresponde a la CAD o al cuadro mixto (β-hidroxibutirato ≥3, pH <7,30 o HCO3 <18)."
+        },
+        {
+          "texto": "0,14 U/kg/h sin bolo",
+          "explicacion": "No es la dosis recomendada para el EHH en el consenso 2024."
+        },
+        {
+          "texto": "Infusión fija de 0,05 U/kg/h",
+          "explicacion": "Con cetonemia leve-moderada (≥1,0 a <3,0 mmol/L) y sin acidosis, la infusión fija parte en 0,05 U/kg/h."
+        },
+        {
+          "texto": "Análogo rápido SC 0,2 U/kg cada 2 h",
+          "explicacion": "La vía SC no se recomienda en el EHH, solo en la CAD leve o moderada no complicada."
+        },
+        {
+          "texto": "0,2 U/kg/h para corregir rápido la hiperosmolalidad",
+          "explicacion": "Una corrección rápida aumenta el riesgo de complicaciones neurológicas; se buscan descensos graduales de glicemia y osmolalidad."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 4, Insulin (HHS)",
+        "respaldo": "En el EHH sin cetosis o con cetonemia leve a moderada (β-hidroxibutirato ≥1,0 a <3,0 mmol/L) y sin acidosis, la infusión fija se inicia a 0,05 U/kg/h. Si la cetonemia es significativa (cuadro mixto) se usa 0,1 U/kg/h."
+      },
+      "puntoClave": "EHH sin cetosis significativa: insulina EV 0,05 U/kg/h; cuadro mixto: 0,1 U/kg/h."
+    },
+    {
+      "id": "endo-crisis-hiperglicemicas-11",
+      "enunciado": "En el tratamiento del estado hiperglicémico hiperosmolar, ¿cuál de las siguientes metas de corrección es la recomendada?",
+      "alternativas": [
+        {
+          "texto": "Descenso de la glicemia no mayor a 90-120 mg/dL por hora",
+          "explicacion": "El consenso lo indica para prevenir el edema cerebral; la hiperglicemia suele resolverse en 8-10 h."
+        },
+        {
+          "texto": "Descenso del Na de hasta 20 mEq/L en 24 h",
+          "explicacion": "El Na no debería descender más de 10 mEq/L en 24 h."
+        },
+        {
+          "texto": "Descenso de la osmolalidad de 10-15 mOsm/kg por hora",
+          "explicacion": "El límite es 3-8 mOsm/kg/h para reducir el riesgo de complicaciones neurológicas."
+        },
+        {
+          "texto": "Normalizar la glicemia (<140 mg/dL) en las primeras 4 h",
+          "explicacion": "Un descenso tan rápido supera el límite recomendado; durante la infusión la meta en EHH es 200-250 mg/dL."
+        },
+        {
+          "texto": "Mantener la glicemia en 140-180 mg/dL durante la infusión",
+          "explicacion": "En el EHH la meta durante la infusión es 200-250 mg/dL hasta la resolución."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 4, Fluid therapy (HHS); Figura 4",
+        "respaldo": "En el EHH la glicemia no debe bajar más de 90-120 mg/dL por hora, el Na no más de 10 mmol/L en 24 h y la osmolalidad no más de 3-8 mOsm/kg por hora, para minimizar las complicaciones neurológicas."
+      },
+      "puntoClave": "EHH: glicemia ≤90-120 mg/dL/h, Na ≤10 mEq/L en 24 h, osmolalidad 3-8 mOsm/kg/h."
+    },
+    {
+      "id": "endo-crisis-hiperglicemicas-12",
+      "enunciado": "Hombre de 40 años con DM1, alerta, con glicemia 380 mg/dL, pH 7,27, HCO3 17 mEq/L y β-hidroxibutirato 3,8 mmol/L, sin comorbilidad ni precipitante grave. ¿Cuál es el manejo más adecuado?",
+      "alternativas": [
+        {
+          "texto": "Ingreso obligatorio a UCI con infusión EV de insulina",
+          "explicacion": "La CAD leve no complicada puede manejarse fuera de la UCI; ingresarla a UCI aumenta exámenes y costos sin beneficio demostrado."
+        },
+        {
+          "texto": "Insulina NPH SC cada 12 h y alta a domicilio con control al día siguiente",
+          "explicacion": "La CAD requiere hidratación y análogo rápido SC frecuente o insulina EV, con monitoreo estrecho hasta la resolución."
+        },
+        {
+          "texto": "Bicarbonato EV y fluidos, sin insulina hasta la normalización del pH",
+          "explicacion": "El bicarbonato solo se considera con pH <7,0 y la insulina es la base del tratamiento."
+        },
+        {
+          "texto": "Urgencia o unidad intermedia, con fluidos y análogo rápido SC cada 1-2 h",
+          "explicacion": "Es una CAD leve (pH >7,25 a <7,30, HCO3 15-18, alerta). El consenso permite tratarla en urgencia o en unidad intermedia, y el análogo SC cada 1-2 h es una alternativa eficaz a la infusión EV."
+        },
+        {
+          "texto": "Solo hidratación EV, sin insulina, porque la acidosis es leve y se corrige con fluidos",
+          "explicacion": "La insulina es la piedra angular y debe iniciarse lo antes posible tras el diagnóstico."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 4 (Insulin) y Tabla 2",
+        "respaldo": "La CAD leve o moderada no complicada puede tratarse en urgencia o en unidades intermedias con análogo rápido SC cada 1-2 h, alternativa eficaz a la infusión EV. La vía SC no se recomienda en CAD severa ni en EHH."
+      },
+      "puntoClave": "CAD leve o moderada no complicada: análogo rápido SC cada 1-2 h fuera de la UCI es válido."
+    }
+  ]
+}

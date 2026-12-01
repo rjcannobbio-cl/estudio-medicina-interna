@@ -1,0 +1,539 @@
+{
+  "id": "endo-hiperparatiroidismo-hipercalcemia",
+  "especialidad": "Endocrinología",
+  "tema": "Hiperparatiroidismo e hipercalcemia",
+  "orden": 12,
+  "fuentes": [
+    {
+      "id": "iwphpt2022",
+      "sociedad": "Fifth International Workshop on Primary Hyperparathyroidism",
+      "guia": "Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop (J Bone Miner Res 2022;37(11):2293-2314)",
+      "anio": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36245251/"
+    },
+    {
+      "id": "es2023",
+      "sociedad": "Endocrine Society",
+      "guia": "Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline (J Clin Endocrinol Metab 2023;108(3):507-528)",
+      "anio": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36545746/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El hiperparatiroidismo primario (HPTP) es la secreción autónoma de PTH con calcio alto y PTH elevada o inapropiadamente normal. El HPTP esporádico se debe a un adenoma único en el 85% de los casos, a enfermedad multiglandular en cerca del 15% y a carcinoma paratiroideo en menos del 1%. El exceso de PTH afecta sobre todo el hueso cortical (tercio distal del radio), con más fracturas vertebrales y no vertebrales, y el riñón, con hipercalciuria, nefrolitiasis, nefrocalcinosis y caída de la filtración. Hoy la mayoría de los casos son asintomáticos y se detectan por una calcemia alta en exámenes de rutina. En la hipercalcemia maligna, una proporción importante se debe a PTHrP, que activa los osteoclastos sin metástasis óseas; otros mecanismos son la osteólisis local, el mieloma, el calcitriol producido por linfomas y el carcinoma paratiroideo.",
+      "esquema": [
+        "Adenoma paratiroideo (85%), enfermedad multiglandular o carcinoma; o tumor productor de PTHrP o calcitriol, u osteólisis",
+        "Exceso de PTH o PTHrP con activación osteoclástica y resorción ósea; o mayor absorción intestinal de calcio (calcitriol)",
+        "Hipercalcemia, pérdida de hueso cortical y fracturas, hipercalciuria, litiasis, nefrocalcinosis y caída de la filtración glomerular"
+      ],
+      "fuente": "iwphpt2022",
+      "seccion": "Introducción y manifestaciones clásicas (hueso y riñón); es2023, Introducción"
+    },
+    "diagnostico": {
+      "puntos": [
+        "HPTP hipercalcémico: calcio corregido elevado con PTH intacta elevada o inapropiadamente normal, en dos ocasiones separadas por al menos 2 semanas (ensayo de PTH de 2ª o 3ª generación).",
+        "Otras causas de hipercalcemia con PTH alta: hipercalcemia hipocalciúrica familiar (HHF), tiazidas, litio y, muy rara vez, PTH ectópica.",
+        "Sospechar HHF en pacientes jóvenes con índice de depuración calcio/creatinina urinario <0,01 o con antecedente familiar de hipercalcemia. Hasta 20% de los HPTP también tiene índice <0,01.",
+        "Con tiazidas o litio, si se suspende el fármaco y se repite la calcemia meses después, la hipercalcemia suele persistir y el diagnóstico más frecuente es HPTP.",
+        "HPTP normocalcémico: calcio total corregido e iónico normales con PTH elevada en al menos dos ocasiones en 3-6 meses, tras descartar todas las causas de hiperparatiroidismo secundario (déficit de vitamina D, ERC, malabsorción de calcio, uso de bisfosfonatos o denosumab).",
+        "Hipercalcemia maligna, severidad por calcio corregido por albúmina: leve <12 mg/dL, moderada 12-14 mg/dL y severa >14 mg/dL."
+      ],
+      "fuente": "iwphpt2022",
+      "seccion": "Recomendaciones 1.1-1.3; es2023, definición de severidad"
+    },
+    "estudio": {
+      "puntos": [
+        "No se recomienda la evaluación rutinaria de manifestaciones neurocognitivas, calidad de vida o cardiovasculares.",
+        "Considerar estudio genético si el paciente tiene menos de 30 años, enfermedad multiglandular, antecedente familiar de hipercalcemia o una enfermedad sindrómica.",
+        "Las imágenes de localización (ecografía cervical, cintigrafía con sestamibi-Tc99m, TC 4D) no sirven para diagnosticar: se piden solo cuando ya se decidió operar."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Calcio corregido (iónico si se sospecha forma normocalcémica), fósforo y PTH intacta",
+            "Confirmar HPTP: calcio alto con PTH alta o inapropiadamente normal"
+          ],
+          [
+            "25-OH vitamina D",
+            "Déficit que confunde el diagnóstico; meta >30 ng/mL"
+          ],
+          [
+            "Creatinina y clearance de creatinina (preferible a la VFG estimada)",
+            "Clearance <60 mL/min es indicación quirúrgica"
+          ],
+          [
+            "Calciuria de 24 h",
+            ">250 mg/día en mujeres o >300 mg/día en hombres; índice calcio/creatinina <0,01 orienta a HHF"
+          ],
+          [
+            "Densitometría de 3 sitios (columna, cadera, tercio distal del radio)",
+            "T-score ≤-2,5 en cualquier sitio; el radio refleja el hueso cortical"
+          ],
+          [
+            "Radiografía de columna o VFA (± TBS)",
+            "Fracturas vertebrales asintomáticas"
+          ],
+          [
+            "Imagen renal",
+            "Nefrolitiasis o nefrocalcinosis silentes (hasta 22% de los asintomáticos tiene cálculos)"
+          ]
+        ]
+      },
+      "fuente": "iwphpt2022",
+      "seccion": "Recomendaciones 3.1-3.5 y 6.1-6.3"
+    },
+    "tratamiento": {
+      "puntos": [
+        "La paratiroidectomía es el tratamiento curativo (curación bioquímica de 97,8% en asintomáticos) y es una opción para todo paciente sin contraindicaciones, aunque no cumpla criterios.",
+        "Se recomienda operar si hay cualquiera de estos criterios: calcio >1 mg/dL sobre el límite superior; fractura vertebral en radiografía o VFA, o T-score ≤-2,5 en cualquier sitio; clearance o VFG <60 mL/min; nefrolitiasis o nefrocalcinosis; hipercalciuria (>250 mg/día en mujeres, >300 mg/día en hombres); edad <50 años.",
+        "La cirugía no se recomienda para mejorar la función neurocognitiva, la calidad de vida ni los índices cardiovasculares, porque la evidencia no es concluyente.",
+        "Si cumple criterios pero no se opera: cinacalcet para normalizar el calcio (no mejora la densidad mineral ósea); alendronato o denosumab para aumentarla (no bajan el calcio de forma confiable); se pueden combinar. Ingesta de calcio normal según recomendación poblacional; 25-OH vitamina D >30 ng/mL y bajo el límite superior. El raloxifeno no se recomienda.",
+        "Hipercalcemia maligna: hidratación EV como primera línea mientras actúa el antirresortivo, ajustada a la función cardíaca. Luego bisfosfonato EV o denosumab (recomendación fuerte), con preferencia sugerida por denosumab.",
+        "Hipercalcemia maligna severa (>14 mg/dL): calcitonina más bisfosfonato EV o denosumab, limitando la calcitonina a 48-72 h por taquifilaxia.",
+        "Refractaria o recurrente pese a bisfosfonato EV: denosumab. Mediada por calcitriol (linfomas, granulomatosis): glucocorticoides; si persiste severa o sintomática, agregar bisfosfonato EV o denosumab. Carcinoma paratiroideo: calcimimético o antirresortivo, combinables, más evaluación quirúrgica.",
+        "Los diuréticos de asa no se usan de rutina: solo tras reponer volumen y si hay riesgo de sobrecarga (insuficiencia cardíaca o renal).",
+        "Dosis: ácido zoledrónico 3-4 mg EV en 15-30 min (en 30-60 min si el clearance es <60 mL/min), inicio de acción en 48-72 h; denosumab 120 mg SC, repetido a la 1ª, 2ª y 4ª semana y luego mensual, inicio en 3-10 días (más hipocalcemia; considerar dosis menor si la VFG es <30); calcitonina 4-8 UI/kg IM o SC cada 6-12 h, inicio en 4-6 h."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Hipercalcemia confirmada: medir PTH intacta"
+        },
+        {
+          "si": "PTH elevada o inapropiadamente normal",
+          "entonces": "Plantear HPTP; descartar HHF (índice Ca/Cr <0,01, familia), tiazidas o litio",
+          "sino": "Buscar neoplasia y otras causas; en cáncer, clasificar severidad"
+        },
+        {
+          "si": "HPTP con algún criterio (Ca >1 mg/dL sobre el límite, T ≤-2,5 o fractura vertebral, clearance <60, litiasis o nefrocalcinosis, hipercalciuria, edad <50)",
+          "entonces": "Paratiroidectomía por cirujano experto, con imagen de localización preoperatoria",
+          "sino": "Cirugía como opción, o seguimiento anual sin fármacos"
+        },
+        {
+          "si": "Cumple criterios pero no se opera",
+          "entonces": "Cinacalcet para el calcio y alendronato o denosumab para el hueso; 25-OH vitamina D >30 ng/mL",
+          "sino": "Monitorizar calcio, 25-OH vitamina D, clearance y densitometría"
+        },
+        {
+          "paso": "Hipercalcemia maligna: hidratación EV y luego denosumab o bisfosfonato EV; si es >14 mg/dL, agregar calcitonina por 48-72 h"
+        }
+      ],
+      "fuente": "iwphpt2022",
+      "seccion": "Recomendaciones 4, 5.1-5.3, 7.1-7.6 y 11; es2023, Recomendaciones 1-8, UGPS 1-8 y Tabla 1"
+    },
+    "seguimiento": {
+      "puntos": [
+        "HPTP no operado: calcio y 25-OH vitamina D anuales; PTH según clínica.",
+        "Clearance de creatinina anual (preferible a la VFG); imagen abdominal y calciuria de 24 h según clínica.",
+        "Densitometría de 3 sitios cada 1-2 años; radiografía de columna, VFA o TBS según clínica.",
+        "Reconsiderar la cirugía si el calcio queda persistentemente >1 mg/dL sobre el límite, aparece una fractura por fragilidad o un cálculo renal, el T-score cae a ≤-2,5 o el clearance baja de forma significativa (>3 mL/min promedio en 1-2 años, hasta <60 mL/min).",
+        "En el HPTP normocalcémico todavía no hay criterios quirúrgicos validados.",
+        "Antirresortivos en cáncer: evaluar función renal antes del bisfosfonato EV, vigilar la salud oral, monitorizar magnesio, fósforo y vitamina D, y pedir evaluación oncológica de la neoplasia de base. Tras suspender denosumab puede haber rebote osteoclástico."
+      ],
+      "fuente": "iwphpt2022",
+      "seccion": "Recomendaciones 8, 9.1-9.3 y 10; es2023, UGPS 2-7"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-01",
+      "enunciado": "Mujer de 58 años con calcio corregido de 11,2 mg/dL (normal hasta 10,2) y PTH intacta de 58 pg/mL (rango normal 15-65), confirmados en dos mediciones separadas por 3 semanas. No usa fármacos. ¿Cuál es la interpretación más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Una PTH en rango normal descarta el hiperparatiroidismo primario",
+          "explicacion": "Con hipercalcemia, una PTH normal es inapropiada: la PTH debería estar suprimida. Ese patrón es compatible con HPTP."
+        },
+        {
+          "texto": "Sugiere hipercalcemia maligna mediada por PTHrP",
+          "explicacion": "La PTH no suprimida frente a la hipercalcemia orienta a una causa paratiroidea."
+        },
+        {
+          "texto": "Corresponde a hiperparatiroidismo secundario",
+          "explicacion": "El hiperparatiroidismo secundario cursa con calcio normal o bajo, no con hipercalcemia."
+        },
+        {
+          "texto": "Es compatible con hiperparatiroidismo primario hipercalcémico",
+          "explicacion": "Calcio alto con PTH elevada o inapropiadamente normal en dos ocasiones separadas por al menos 2 semanas define el HPTP."
+        },
+        {
+          "texto": "Corresponde a hiperparatiroidismo primario normocalcémico",
+          "explicacion": "La forma normocalcémica exige calcio total e iónico normales con PTH elevada."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Recomendación 1.1",
+        "respaldo": "El HPTP hipercalcémico se diagnostica con calcio corregido elevado y PTH intacta elevada o inapropiadamente normal, en dos ocasiones separadas por al menos 2 semanas."
+      },
+      "puntoClave": "Hipercalcemia con PTH alta o inapropiadamente normal = HPTP."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-02",
+      "enunciado": "En un paciente con hiperparatiroidismo primario asintomático, ¿cuál de los siguientes hallazgos es indicación de paratiroidectomía según el Quinto Workshop Internacional?",
+      "alternativas": [
+        {
+          "texto": "Calcio sérico más de 1 mg/dL sobre el límite superior normal",
+          "explicacion": "Es uno de los criterios del panel (recomendación 5.1)."
+        },
+        {
+          "texto": "Calcio sérico 0,5 mg/dL sobre el límite superior normal en dos mediciones",
+          "explicacion": "El umbral es >1 mg/dL (0,25 mmol/L) sobre el límite superior."
+        },
+        {
+          "texto": "T-score de -2,0 en columna lumbar con densitometría de tres sitios",
+          "explicacion": "El criterio óseo es T-score ≤-2,5 en cualquier sitio o fractura vertebral."
+        },
+        {
+          "texto": "Edad menor de 60 años",
+          "explicacion": "El criterio etario es edad menor de 50 años."
+        },
+        {
+          "texto": "Deterioro neurocognitivo leve",
+          "explicacion": "La cirugía no se recomienda para mejorar la función neurocognitiva porque la evidencia no es concluyente."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Recomendaciones 5.1 y 5.3",
+        "respaldo": "Se recomienda paratiroidectomía si el calcio supera en más de 1 mg/dL el límite normal, hay fractura vertebral o T-score ≤-2,5, filtración <60 mL/min, litiasis o nefrocalcinosis, hipercalciuria o edad <50 años. No se recomienda operar para mejorar la función neurocognitiva, la calidad de vida o los índices cardiovasculares."
+      },
+      "puntoClave": "Criterios quirúrgicos: Ca >1 sobre el límite, T ≤-2,5 o fractura vertebral, clearance <60, litiasis o nefrocalcinosis, hipercalciuria, edad <50."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-03",
+      "enunciado": "Hombre de 45 años con HPTP confirmado en un examen de rutina. Calcio 10,9 mg/dL (normal hasta 10,4), densitometría normal, clearance de creatinina 95 mL/min, calciuria de 220 mg/24 h y ecografía renal normal. ¿Cuál es la conducta recomendada?",
+      "alternativas": [
+        {
+          "texto": "Seguimiento anual sin tratamiento porque no tiene daño de órgano blanco",
+          "explicacion": "La edad menor de 50 años es por sí sola criterio quirúrgico, aunque no haya compromiso óseo ni renal."
+        },
+        {
+          "texto": "Cinacalcet para normalizar el calcio",
+          "explicacion": "El cinacalcet se reserva para quienes cumplen criterios y no se operan; la cirugía es curativa."
+        },
+        {
+          "texto": "Paratiroidectomía",
+          "explicacion": "Tener menos de 50 años basta como indicación."
+        },
+        {
+          "texto": "Alendronato y control en 2 años",
+          "explicacion": "La densitometría es normal y el alendronato no baja el calcio de forma confiable; además cumple criterio quirúrgico."
+        },
+        {
+          "texto": "Cintigrafía con sestamibi para decidir si tiene la enfermedad",
+          "explicacion": "Las imágenes no tienen rol diagnóstico: localizan la glándula una vez decidida la cirugía."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Recomendaciones 4 y 5.1",
+        "respaldo": "La cirugía es el tratamiento curativo recomendado del HPTP asintomático, con 97,8% de curación bioquímica. Entre los criterios del panel, la edad menor de 50 años basta por sí sola para recomendarla."
+      },
+      "puntoClave": "Edad <50 años es por sí sola indicación de paratiroidectomía en el HPTP."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-04",
+      "enunciado": "En la evaluación esquelética del HPTP se recomienda densitometría de tres sitios. ¿Qué sitio se incluye específicamente porque refleja el compromiso del hueso cortical, el más afectado por el exceso de PTH?",
+      "alternativas": [
+        {
+          "texto": "Cuerpo total",
+          "explicacion": "No forma parte de la densitometría de tres sitios recomendada."
+        },
+        {
+          "texto": "Columna lumbar",
+          "explicacion": "Se incluye, pero es predominantemente trabecular; el sitio más cortical es el tercio distal del radio."
+        },
+        {
+          "texto": "Calcáneo",
+          "explicacion": "No forma parte de la evaluación recomendada."
+        },
+        {
+          "texto": "Cuello femoral contralateral",
+          "explicacion": "La cadera se incluye, pero el sitio de mayor proporción cortical es el tercio distal del radio."
+        },
+        {
+          "texto": "Tercio distal del radio",
+          "explicacion": "La baja densidad es especialmente prevalente en los sitios con alta proporción de hueso cortical, como el tercio distal del radio."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Recomendación 3.2; manifestaciones esqueléticas",
+        "respaldo": "La evaluación esquelética incluye densitometría de columna lumbar, cadera y tercio distal del radio, más imagen vertebral. La baja densidad predomina en sitios corticales como el tercio distal del radio."
+      },
+      "puntoClave": "Densitometría en HPTP: columna, cadera y tercio distal del radio."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-05",
+      "enunciado": "Mujer de 26 años con calcio de 10,8 mg/dL, PTH levemente elevada y madre con hipercalcemia. El índice de depuración calcio/creatinina urinario es 0,006. ¿Cuál es el diagnóstico que debe plantearse primero?",
+      "alternativas": [
+        {
+          "texto": "HPTP con indicación quirúrgica por edad menor de 50 años",
+          "explicacion": "Antes de operar hay que descartar la HHF: el índice bajo y el antecedente familiar la sugieren, y la cirugía no la cura."
+        },
+        {
+          "texto": "Hipercalcemia hipocalciúrica familiar",
+          "explicacion": "Un índice <0,01 en una paciente joven con historia familiar de hipercalcemia orienta a HHF; corresponde además considerar estudio genético."
+        },
+        {
+          "texto": "HPTP normocalcémico",
+          "explicacion": "La paciente tiene hipercalcemia, no calcio normal."
+        },
+        {
+          "texto": "Hipercalcemia por tiazidas",
+          "explicacion": "No usa fármacos; además el índice bajo con historia familiar apunta a HHF."
+        },
+        {
+          "texto": "Hipercalcemia maligna",
+          "explicacion": "La PTH no suprimida y el antecedente familiar no orientan a neoplasia."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Recomendaciones 1.2.1 y 3.5",
+        "respaldo": "La HHF debe considerarse en pacientes jóvenes con índice de depuración calcio/creatinina <0,01 o historia familiar de hipercalcemia. Ese índice está en 70-80% de las HHF, aunque también en hasta 20% de los HPTP. Se sugiere estudio genético en menores de 30 años o con historia familiar."
+      },
+      "puntoClave": "Índice Ca/Cr urinario <0,01 + joven + familia con hipercalcemia: pensar en HHF antes de operar."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-06",
+      "enunciado": "¿Cuál es el rol de las imágenes paratiroideas (ecografía cervical, cintigrafía con sestamibi, TC 4D) en el HPTP?",
+      "alternativas": [
+        {
+          "texto": "Una cintigrafía positiva es necesaria para confirmar el diagnóstico",
+          "explicacion": "El diagnóstico es bioquímico; las imágenes no se usan con fines diagnósticos."
+        },
+        {
+          "texto": "Una cintigrafía negativa descarta el HPTP",
+          "explicacion": "Las imágenes no confirman ni descartan el diagnóstico, que se basa en el calcio y la PTH."
+        },
+        {
+          "texto": "La TC 4D es el examen de primera línea antes de pedir PTH",
+          "explicacion": "Primero se confirma bioquímicamente; la imagen se pide solo si se va a operar."
+        },
+        {
+          "texto": "Se piden solo una vez decidida la cirugía, para localizar la glándula",
+          "explicacion": "Permiten la paratiroidectomía selectiva, con altas tasas de curación en manos expertas."
+        },
+        {
+          "texto": "Deben repetirse anualmente en los pacientes en seguimiento sin cirugía",
+          "explicacion": "El seguimiento se hace con calcio, 25-OH vitamina D, clearance y densitometría, no con imágenes paratiroideas."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Recomendaciones 6.1-6.4",
+        "respaldo": "Las imágenes preoperatorias no se recomiendan con fines diagnósticos. Se recomiendan en quienes serán operados, para localizar las glándulas anormales, con ecografía cervical, cintigrafía con sestamibi o TC 4D."
+      },
+      "puntoClave": "Las imágenes paratiroideas localizan, no diagnostican: se piden solo si se va a operar."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-07",
+      "enunciado": "Mujer de 70 años con HPTP, calcio 11,8 mg/dL (normal hasta 10,4) y T-score de -2,8 en el radio, que rechaza la cirugía. ¿Cuál es el manejo médico más adecuado?",
+      "alternativas": [
+        {
+          "texto": "Cinacalcet para el calcio y alendronato o denosumab para el hueso",
+          "explicacion": "El cinacalcet normaliza el calcio sin efecto sobre la densidad mineral ósea, y los antirresortivos la aumentan; se pueden combinar."
+        },
+        {
+          "texto": "Cinacalcet solo, porque normaliza el calcio y además mejora la densidad ósea",
+          "explicacion": "El cinacalcet no mejora la densidad mineral ósea; se necesita un antirresortivo para el hueso."
+        },
+        {
+          "texto": "Raloxifeno como primera opción",
+          "explicacion": "Los datos sobre raloxifeno son insuficientes y no se recomienda."
+        },
+        {
+          "texto": "Restringir el calcio de la dieta a menos de 400 mg/día",
+          "explicacion": "Se recomienda una ingesta de calcio según las guías poblacionales, no restringirla."
+        },
+        {
+          "texto": "Suspender toda suplementación de vitamina D",
+          "explicacion": "Se recomienda mantener la 25-OH vitamina D sobre 30 ng/mL."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Recomendaciones 7.1-7.6 y 11.1-11.5",
+        "respaldo": "En quienes cumplen criterios y no se operan, el cinacalcet reduce el calcio, alendronato o denosumab aumentan la densidad mineral ósea y pueden combinarse. El raloxifeno no se recomienda por falta de datos."
+      },
+      "puntoClave": "HPTP no operado: cinacalcet baja el calcio, bisfosfonato o denosumab protegen el hueso."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-08",
+      "enunciado": "En un paciente con HPTP y 25-OH vitamina D de 14 ng/mL, ¿qué recomienda el Quinto Workshop?",
+      "alternativas": [
+        {
+          "texto": "No suplementar porque la vitamina D agrava la hipercalcemia",
+          "explicacion": "Un metaanálisis no mostró empeoramiento de la hipercalcemia y la PTH bajó en promedio con la suplementación."
+        },
+        {
+          "texto": "Indicar calcitriol en vez de colecalciferol",
+          "explicacion": "La meta se refiere a la 25-OH vitamina D y el Workshop aconseja suplementar con cautela con formas nativas como el colecalciferol, no con calcitriol."
+        },
+        {
+          "texto": "Suplementar hasta 25-OH vitamina D >30 ng/mL, bajo el límite superior",
+          "explicacion": "Es la meta recomendada en los pacientes con HPTP."
+        },
+        {
+          "texto": "Suplementar hasta 25-OH vitamina D sobre 20 ng/mL, sin superar 30 ng/mL",
+          "explicacion": "La meta del Workshop es más de 30 ng/mL."
+        },
+        {
+          "texto": "Suplementar hasta 25-OH vitamina D sobre 60 ng/mL para suprimir la PTH",
+          "explicacion": "Se recomienda mantenerla bajo el límite superior del laboratorio (por ejemplo, <50 ng/mL)."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Recomendaciones 7.3 y 11.2",
+        "respaldo": "Se recomienda mantener la 25-OH vitamina D sobre 30 ng/mL y bajo el límite superior del laboratorio. La suplementación no se asoció a empeoramiento de la hipercalcemia."
+      },
+      "puntoClave": "HPTP: 25-OH vitamina D >30 ng/mL; suplementar es seguro."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-09",
+      "enunciado": "Hombre de 66 años con HPTP asintomático que no cumple criterios quirúrgicos y prefiere observación. ¿Cuál es el esquema de seguimiento recomendado?",
+      "alternativas": [
+        {
+          "texto": "Calcio y PTH cada 3 meses, densitometría anual y clearance semestral",
+          "explicacion": "El calcio se controla anualmente y la PTH solo según clínica; la densitometría, cada 1-2 años."
+        },
+        {
+          "texto": "Cintigrafía paratiroidea anual, calcio semestral y densitometría cada 2 años",
+          "explicacion": "Las imágenes paratiroideas no se usan en el seguimiento."
+        },
+        {
+          "texto": "Solo calcio anual; densitometría únicamente si aparece una fractura",
+          "explicacion": "Se recomienda densitometría de 3 sitios cada 1-2 años y clearance anual."
+        },
+        {
+          "texto": "Calciuria de 24 h y ecografía renal cada 6 meses, con calcio anual",
+          "explicacion": "La calciuria y la imagen abdominal se piden según clínica, no de rutina semestral."
+        },
+        {
+          "texto": "Calcio, 25-OH vitamina D y clearance anuales; densitometría cada 1-2 años",
+          "explicacion": "Es el esquema de monitoreo del Quinto Workshop."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Recomendaciones 9.1-9.3",
+        "respaldo": "En pacientes no operados se recomienda calcio y 25-OH vitamina D anuales, clearance de creatinina anual y densitometría de tres sitios cada 1 a 2 años. La imagen renal, la calciuria y la PTH, según clínica."
+      },
+      "puntoClave": "Seguimiento del HPTP no operado: calcio, 25-OH vitamina D y clearance anuales; densitometría cada 1-2 años."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-10",
+      "enunciado": "Hombre de 64 años con cáncer pulmonar consulta por compromiso del estado general. Calcio corregido 13,1 mg/dL, deshidratado, clearance de creatinina 70 mL/min. Además de la hidratación con suero fisiológico, ¿qué recomienda la guía de la Endocrine Society 2023?",
+      "alternativas": [
+        {
+          "texto": "Furosemida en dosis altas antes de completar la hidratación",
+          "explicacion": "Los diuréticos de asa no se usan de rutina y, si se indican por sobrecarga, es solo tras reponer volumen."
+        },
+        {
+          "texto": "Denosumab, que se sugiere preferir sobre los bisfosfonatos EV",
+          "explicacion": "Se recomienda tratar con un antirresortivo (bisfosfonato EV o denosumab) y se sugiere preferir denosumab (recomendación condicional)."
+        },
+        {
+          "texto": "Calcitonina como terapia única por 2 semanas, sin antirresortivo",
+          "explicacion": "La calcitonina se agrega en la hipercalcemia severa y se limita a 48-72 h por taquifilaxia."
+        },
+        {
+          "texto": "Prednisona 60 mg/día como tratamiento de primera línea",
+          "explicacion": "Los glucocorticoides son para la hipercalcemia mediada por calcitriol (linfomas, granulomatosis), no para la tumoral en general."
+        },
+        {
+          "texto": "Pamidronato, preferido sobre ácido zoledrónico",
+          "explicacion": "En el ensayo citado por la guía, el ácido zoledrónico tuvo mayor tasa y duración de respuesta que el pamidronato."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2023",
+        "seccion": "Recomendaciones 1 y 2; UGPS 1",
+        "respaldo": "La hidratación EV es primera línea mientras actúa el antirresortivo. Se recomienda bisfosfonato EV o denosumab (recomendación fuerte) y se sugiere denosumab sobre bisfosfonato EV (condicional, certeza muy baja)."
+      },
+      "puntoClave": "Hipercalcemia maligna: hidratación + antirresortivo; la guía 2023 sugiere denosumab sobre bisfosfonato EV."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-11",
+      "enunciado": "Mujer de 59 años con cáncer de mama metastásico, somnolienta, con calcio corregido de 15,2 mg/dL. ¿Cuál es el tratamiento farmacológico inicial sugerido junto con la hidratación?",
+      "alternativas": [
+        {
+          "texto": "Calcitonina sola cada 6-12 h, mantenida hasta normalizar el calcio",
+          "explicacion": "Pierde efecto por taquifilaxia después de 48-72 h; debe acompañarse de un antirresortivo."
+        },
+        {
+          "texto": "Cinacalcet en dosis creciente hasta normalizar el calcio",
+          "explicacion": "Los calcimiméticos están indicados en el carcinoma paratiroideo, no en la hipercalcemia de origen tumoral no paratiroideo."
+        },
+        {
+          "texto": "Furosemida 40 mg cada 6 h como pilar del tratamiento",
+          "explicacion": "Hay muy poca evidencia de eficacia y seguridad de los diuréticos de asa, y no se usan de rutina."
+        },
+        {
+          "texto": "Calcitonina (máximo 48-72 h) más bisfosfonato EV o denosumab",
+          "explicacion": "En la hipercalcemia severa (>14 mg/dL) la calcitonina actúa en horas mientras el antirresortivo tarda días."
+        },
+        {
+          "texto": "Hidrocortisona EV en dosis altas como tratamiento inicial",
+          "explicacion": "Los glucocorticoides se reservan para la hipercalcemia mediada por calcitriol, como en linfomas."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2023",
+        "seccion": "Recomendación 3 y Tabla 1",
+        "respaldo": "En la hipercalcemia maligna severa (>14 mg/dL) se sugiere calcitonina más bisfosfonato EV o denosumab como tratamiento inicial. La calcitonina actúa en 4-6 h y se limita a 48-72 h por taquifilaxia."
+      },
+      "puntoClave": "Hipercalcemia maligna >14 mg/dL: calcitonina (48-72 h) + antirresortivo."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-12",
+      "enunciado": "Hombre de 55 años con linfoma no Hodgkin presenta calcio corregido de 12,6 mg/dL con 1,25-dihidroxivitamina D elevada. ¿Cuál es el tratamiento dirigido al mecanismo?",
+      "alternativas": [
+        {
+          "texto": "Glucocorticoides y, si no bastan, bisfosfonato EV o denosumab",
+          "explicacion": "Los glucocorticoides reducen la absorción intestinal de calcio e inhiben la 1α-hidroxilasa en la hipercalcemia mediada por calcitriol."
+        },
+        {
+          "texto": "Cinacalcet como primera línea para reducir el calcio sérico",
+          "explicacion": "El calcimimético está indicado en el carcinoma paratiroideo, no en la hipercalcemia mediada por calcitriol."
+        },
+        {
+          "texto": "Paratiroidectomía tras localizar con cintigrafía",
+          "explicacion": "El mecanismo es extraparatiroideo (calcitriol producido por el linfoma); la cirugía paratiroidea no corresponde."
+        },
+        {
+          "texto": "Calcitonina de forma indefinida hasta controlar el linfoma",
+          "explicacion": "La calcitonina pierde efecto en 48-72 h por taquifilaxia."
+        },
+        {
+          "texto": "Colecalciferol en dosis altas para frenar la PTH",
+          "explicacion": "Aportar vitamina D en una hipercalcemia mediada por calcitriol no tiene indicación."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2023",
+        "seccion": "Recomendación 5 y Tabla 1",
+        "respaldo": "En la hipercalcemia mediada por calcitriol (linfomas, granulomatosis) se usan glucocorticoides, que reducen la absorción intestinal de calcio e inhiben la 1α-hidroxilasa. Si la hipercalcemia es severa o sintomática pese a ellos, se sugiere agregar bisfosfonato EV o denosumab."
+      },
+      "puntoClave": "Hipercalcemia por calcitriol (linfoma): glucocorticoides; si no basta, agregar antirresortivo."
+    }
+  ]
+}

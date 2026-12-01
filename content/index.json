@@ -1,4 +1,326 @@
 {
- "version": "da39a3ee5e-b60da1",
- "especialidades": []
+ "version": "f42cbe3f82-c5ec52",
+ "especialidades": [
+  {
+   "id": "endocrino",
+   "nombre": "Endocrinología",
+   "temas": [
+    {
+     "id": "endo-diabetes-tipo-2",
+     "tema": "Diabetes mellitus tipo 2",
+     "orden": 1,
+     "archivo": "content/endocrino/diabetes-tipo-2.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-diabetes-tipo-2-01",
+      "endo-diabetes-tipo-2-02",
+      "endo-diabetes-tipo-2-03",
+      "endo-diabetes-tipo-2-04",
+      "endo-diabetes-tipo-2-05",
+      "endo-diabetes-tipo-2-06",
+      "endo-diabetes-tipo-2-07",
+      "endo-diabetes-tipo-2-08",
+      "endo-diabetes-tipo-2-09",
+      "endo-diabetes-tipo-2-10",
+      "endo-diabetes-tipo-2-11",
+      "endo-diabetes-tipo-2-12"
+     ]
+    },
+    {
+     "id": "endo-diabetes-tipo-1",
+     "tema": "Diabetes mellitus tipo 1",
+     "orden": 2,
+     "archivo": "content/endocrino/diabetes-tipo-1.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-diabetes-tipo-1-01",
+      "endo-diabetes-tipo-1-02",
+      "endo-diabetes-tipo-1-03",
+      "endo-diabetes-tipo-1-04",
+      "endo-diabetes-tipo-1-05",
+      "endo-diabetes-tipo-1-06",
+      "endo-diabetes-tipo-1-07",
+      "endo-diabetes-tipo-1-08",
+      "endo-diabetes-tipo-1-09",
+      "endo-diabetes-tipo-1-10",
+      "endo-diabetes-tipo-1-11",
+      "endo-diabetes-tipo-1-12"
+     ]
+    },
+    {
+     "id": "endo-crisis-hiperglicemicas",
+     "tema": "Cetoacidosis diabética y estado hiperosmolar",
+     "orden": 3,
+     "archivo": "content/endocrino/crisis-hiperglicemicas.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-crisis-hiperglicemicas-01",
+      "endo-crisis-hiperglicemicas-02",
+      "endo-crisis-hiperglicemicas-03",
+      "endo-crisis-hiperglicemicas-04",
+      "endo-crisis-hiperglicemicas-05",
+      "endo-crisis-hiperglicemicas-06",
+      "endo-crisis-hiperglicemicas-07",
+      "endo-crisis-hiperglicemicas-08",
+      "endo-crisis-hiperglicemicas-09",
+      "endo-crisis-hiperglicemicas-10",
+      "endo-crisis-hiperglicemicas-11",
+      "endo-crisis-hiperglicemicas-12"
+     ]
+    },
+    {
+     "id": "endo-hipoglicemia",
+     "tema": "Hipoglicemia",
+     "orden": 4,
+     "archivo": "content/endocrino/hipoglicemia.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-hipoglicemia-01",
+      "endo-hipoglicemia-02",
+      "endo-hipoglicemia-03",
+      "endo-hipoglicemia-04",
+      "endo-hipoglicemia-05",
+      "endo-hipoglicemia-06",
+      "endo-hipoglicemia-07",
+      "endo-hipoglicemia-08",
+      "endo-hipoglicemia-09",
+      "endo-hipoglicemia-10",
+      "endo-hipoglicemia-11",
+      "endo-hipoglicemia-12"
+     ]
+    },
+    {
+     "id": "endo-hipotiroidismo",
+     "tema": "Hipotiroidismo",
+     "orden": 5,
+     "archivo": "content/endocrino/hipotiroidismo.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-hipotiroidismo-01",
+      "endo-hipotiroidismo-02",
+      "endo-hipotiroidismo-03",
+      "endo-hipotiroidismo-04",
+      "endo-hipotiroidismo-05",
+      "endo-hipotiroidismo-06",
+      "endo-hipotiroidismo-07",
+      "endo-hipotiroidismo-08",
+      "endo-hipotiroidismo-09",
+      "endo-hipotiroidismo-10",
+      "endo-hipotiroidismo-11",
+      "endo-hipotiroidismo-12"
+     ]
+    },
+    {
+     "id": "endo-hipertiroidismo",
+     "tema": "Hipertiroidismo y tirotoxicosis",
+     "orden": 6,
+     "archivo": "content/endocrino/hipertiroidismo.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-hipertiroidismo-01",
+      "endo-hipertiroidismo-02",
+      "endo-hipertiroidismo-03",
+      "endo-hipertiroidismo-04",
+      "endo-hipertiroidismo-05",
+      "endo-hipertiroidismo-06",
+      "endo-hipertiroidismo-07",
+      "endo-hipertiroidismo-08",
+      "endo-hipertiroidismo-09",
+      "endo-hipertiroidismo-10",
+      "endo-hipertiroidismo-11",
+      "endo-hipertiroidismo-12"
+     ]
+    },
+    {
+     "id": "endo-nodulo-tiroideo",
+     "tema": "Nódulo tiroideo y cáncer diferenciado",
+     "orden": 7,
+     "archivo": "content/endocrino/nodulo-tiroideo.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-nodulo-tiroideo-01",
+      "endo-nodulo-tiroideo-02",
+      "endo-nodulo-tiroideo-03",
+      "endo-nodulo-tiroideo-04",
+      "endo-nodulo-tiroideo-05",
+      "endo-nodulo-tiroideo-06",
+      "endo-nodulo-tiroideo-07",
+      "endo-nodulo-tiroideo-08",
+      "endo-nodulo-tiroideo-09",
+      "endo-nodulo-tiroideo-10",
+      "endo-nodulo-tiroideo-11",
+      "endo-nodulo-tiroideo-12"
+     ]
+    },
+    {
+     "id": "endo-insuficiencia-suprarrenal",
+     "tema": "Insuficiencia suprarrenal",
+     "orden": 8,
+     "archivo": "content/endocrino/insuficiencia-suprarrenal.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-insuficiencia-suprarrenal-01",
+      "endo-insuficiencia-suprarrenal-02",
+      "endo-insuficiencia-suprarrenal-03",
+      "endo-insuficiencia-suprarrenal-04",
+      "endo-insuficiencia-suprarrenal-05",
+      "endo-insuficiencia-suprarrenal-06",
+      "endo-insuficiencia-suprarrenal-07",
+      "endo-insuficiencia-suprarrenal-08",
+      "endo-insuficiencia-suprarrenal-09",
+      "endo-insuficiencia-suprarrenal-10",
+      "endo-insuficiencia-suprarrenal-11",
+      "endo-insuficiencia-suprarrenal-12"
+     ]
+    },
+    {
+     "id": "endo-sindrome-de-cushing",
+     "tema": "Síndrome de Cushing",
+     "orden": 9,
+     "archivo": "content/endocrino/sindrome-de-cushing.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-sindrome-de-cushing-01",
+      "endo-sindrome-de-cushing-02",
+      "endo-sindrome-de-cushing-03",
+      "endo-sindrome-de-cushing-04",
+      "endo-sindrome-de-cushing-05",
+      "endo-sindrome-de-cushing-06",
+      "endo-sindrome-de-cushing-07",
+      "endo-sindrome-de-cushing-08",
+      "endo-sindrome-de-cushing-09",
+      "endo-sindrome-de-cushing-10",
+      "endo-sindrome-de-cushing-11",
+      "endo-sindrome-de-cushing-12"
+     ]
+    },
+    {
+     "id": "endo-hiperaldosteronismo",
+     "tema": "Hiperaldosteronismo primario",
+     "orden": 10,
+     "archivo": "content/endocrino/hiperaldosteronismo.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-hiperaldosteronismo-01",
+      "endo-hiperaldosteronismo-02",
+      "endo-hiperaldosteronismo-03",
+      "endo-hiperaldosteronismo-04",
+      "endo-hiperaldosteronismo-05",
+      "endo-hiperaldosteronismo-06",
+      "endo-hiperaldosteronismo-07",
+      "endo-hiperaldosteronismo-08",
+      "endo-hiperaldosteronismo-09",
+      "endo-hiperaldosteronismo-10",
+      "endo-hiperaldosteronismo-11",
+      "endo-hiperaldosteronismo-12"
+     ]
+    },
+    {
+     "id": "endo-feocromocitoma",
+     "tema": "Feocromocitoma y paraganglioma",
+     "orden": 11,
+     "archivo": "content/endocrino/feocromocitoma.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-feocromocitoma-01",
+      "endo-feocromocitoma-02",
+      "endo-feocromocitoma-03",
+      "endo-feocromocitoma-04",
+      "endo-feocromocitoma-05",
+      "endo-feocromocitoma-06",
+      "endo-feocromocitoma-07",
+      "endo-feocromocitoma-08",
+      "endo-feocromocitoma-09",
+      "endo-feocromocitoma-10",
+      "endo-feocromocitoma-11",
+      "endo-feocromocitoma-12"
+     ]
+    },
+    {
+     "id": "endo-hiperparatiroidismo-hipercalcemia",
+     "tema": "Hiperparatiroidismo e hipercalcemia",
+     "orden": 12,
+     "archivo": "content/endocrino/hiperparatiroidismo-hipercalcemia.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-hiperparatiroidismo-hipercalcemia-01",
+      "endo-hiperparatiroidismo-hipercalcemia-02",
+      "endo-hiperparatiroidismo-hipercalcemia-03",
+      "endo-hiperparatiroidismo-hipercalcemia-04",
+      "endo-hiperparatiroidismo-hipercalcemia-05",
+      "endo-hiperparatiroidismo-hipercalcemia-06",
+      "endo-hiperparatiroidismo-hipercalcemia-07",
+      "endo-hiperparatiroidismo-hipercalcemia-08",
+      "endo-hiperparatiroidismo-hipercalcemia-09",
+      "endo-hiperparatiroidismo-hipercalcemia-10",
+      "endo-hiperparatiroidismo-hipercalcemia-11",
+      "endo-hiperparatiroidismo-hipercalcemia-12"
+     ]
+    },
+    {
+     "id": "endo-hiponatremia",
+     "tema": "Hiponatremia",
+     "orden": 13,
+     "archivo": "content/endocrino/hiponatremia.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-hiponatremia-01",
+      "endo-hiponatremia-02",
+      "endo-hiponatremia-03",
+      "endo-hiponatremia-04",
+      "endo-hiponatremia-05",
+      "endo-hiponatremia-06",
+      "endo-hiponatremia-07",
+      "endo-hiponatremia-08",
+      "endo-hiponatremia-09",
+      "endo-hiponatremia-10",
+      "endo-hiponatremia-11",
+      "endo-hiponatremia-12"
+     ]
+    },
+    {
+     "id": "endo-osteoporosis",
+     "tema": "Osteoporosis",
+     "orden": 14,
+     "archivo": "content/endocrino/osteoporosis.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-osteoporosis-01",
+      "endo-osteoporosis-02",
+      "endo-osteoporosis-03",
+      "endo-osteoporosis-04",
+      "endo-osteoporosis-05",
+      "endo-osteoporosis-06",
+      "endo-osteoporosis-07",
+      "endo-osteoporosis-08",
+      "endo-osteoporosis-09",
+      "endo-osteoporosis-10",
+      "endo-osteoporosis-11",
+      "endo-osteoporosis-12"
+     ]
+    },
+    {
+     "id": "endo-patologia-hipofisaria",
+     "tema": "Patología hipofisaria",
+     "orden": 15,
+     "archivo": "content/endocrino/patologia-hipofisaria.json",
+     "nPreguntas": 12,
+     "ids": [
+      "endo-patologia-hipofisaria-01",
+      "endo-patologia-hipofisaria-02",
+      "endo-patologia-hipofisaria-03",
+      "endo-patologia-hipofisaria-04",
+      "endo-patologia-hipofisaria-05",
+      "endo-patologia-hipofisaria-06",
+      "endo-patologia-hipofisaria-07",
+      "endo-patologia-hipofisaria-08",
+      "endo-patologia-hipofisaria-09",
+      "endo-patologia-hipofisaria-10",
+      "endo-patologia-hipofisaria-11",
+      "endo-patologia-hipofisaria-12"
+     ]
+    }
+   ]
+  }
+ ]
 }

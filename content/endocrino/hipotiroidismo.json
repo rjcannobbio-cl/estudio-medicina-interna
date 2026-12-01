@@ -1,0 +1,542 @@
+{
+  "id": "endo-hipotiroidismo",
+  "especialidad": "Endocrinología",
+  "tema": "Hipotiroidismo",
+  "orden": 5,
+  "fuentes": [
+    {
+      "id": "ata2014",
+      "sociedad": "ATA",
+      "guia": "Guidelines for the Treatment of Hypothyroidism (ATA Task Force on Thyroid Hormone Replacement)",
+      "anio": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25266247/"
+    },
+    {
+      "id": "minsal2020",
+      "sociedad": "MINSAL",
+      "guia": "Guía de Práctica Clínica Hipotiroidismo en personas de 15 años y más (GES N°76). Resumen ejecutivo",
+      "anio": 2020,
+      "url": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/hipotiroidismo-en-personas-de-15-anos-y-mas/resumen-ejecutivo/"
+    },
+    {
+      "id": "ata2026emb",
+      "sociedad": "ATA",
+      "guia": "American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum",
+      "anio": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42219800/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El hipotiroidismo es la acción deficitaria de las hormonas tiroideas en las células. El primario (95% de los casos) se debe a menor síntesis hormonal de la glándula; el secundario, a déficit de TSH hipofisaria, y el terciario, a déficit de TRH hipotalámica. En el mundo las principales causas son el déficit de yodo y la autoinmunidad; en Chile, tras la yodación de la sal (1979), la tiroiditis de Hashimoto es la primera causa. Otras causas son iatrogénicas: fármacos, tiroidectomía y radioterapia. En el hipotiroidismo autoinmune los anticuerpos anti-TPO son positivos, pero su sola presencia no basta para el diagnóstico. El hipotiroidismo central cursa con TSH baja o normal-baja y hormonas tiroideas disminuidas; su principal causa son los adenomas hipofisarios. El subclínico progresa a clínico en 2-5% por año, y el extremo de gravedad es el coma mixedematoso.",
+      "esquema": [
+        "Tiroiditis de Hashimoto, tiroidectomía, radioterapia o fármacos",
+        "Menor síntesis de T4 y T3 por la tiroides",
+        "TSH elevada y déficit de acción hormonal en los tejidos"
+      ],
+      "fuente": "minsal2020",
+      "seccion": "Antecedentes: definición, clasificación y causas"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Hipotiroidismo clínico: TSH elevada con T4 libre baja (en la ENS se usaron como corte, en mayores de 20 años, TSH >4,2 µUI/mL y T4L <0,93 ng/dL).",
+        "Hipotiroidismo subclínico: TSH elevada (5-20 mUI/L) con tiroxina normal; un tercio es asintomático. Es persistente si se confirma en 2 o más mediciones.",
+        "Hipotiroidismo central: TSH baja o normal-baja con hormonas tiroideas bajas.",
+        "Toda TSH alterada debe repetirse: tiene ritmo circadiano (mayor en la tarde) y sube con estrés, enfermedad aguda y edad; en adultos mayores el límite superior puede llegar a 7-8 mUI/L.",
+        "Anti-TPO positivo indica autoinmunidad tiroidea, no enfermedad. No se piden de rutina ni en serie; se sugieren en subclínico persistente, sobre todo en mujeres con infertilidad o abortos recurrentes.",
+        "Embarazo, primer trimestre: límite superior de TSH 4,0 mUI/L.",
+        "Coma mixedematoso: compromiso de conciencia variable, hipotermia, bradicardia severa y falla multiorgánica en hipotiroidismo severo."
+      ],
+      "fuente": "minsal2020",
+      "seccion": "Antecedentes, Manifestaciones clínicas y Diagnóstico: consideraciones de TSH"
+    },
+    "estudio": {
+      "puntos": [
+        "Pedir TSH ante síntomas sugerentes y en: estudio de demencia reversible, depresión, infertilidad, aborto recurrente, hipercolesterolemia, alto riesgo cardiovascular, uso crónico de amiodarona o litio, irradiación cervical, bocio, antecedente familiar tiroideo, otras autoinmunidades, síndrome de Down o Turner.",
+        "Ante sospecha de hipotiroidismo clínico, agregar T4 libre (o total) a la TSH.",
+        "No hacer tamizaje rutinario con TSH por obesidad aislada; sí en riesgo cardiovascular aumentado.",
+        "MINSAL sugiere tamizaje universal con TSH en el primer trimestre del embarazo (recomendación condicional). La ATA 2026, en cambio, sugiere ofrecer TSH al confirmar el embarazo solo a quienes tienen mayor riesgo de disfunción tiroidea."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "TSH",
+            "Examen central. Elevada en hipotiroidismo primario; repetir si es anormal."
+          ],
+          [
+            "T4 libre",
+            "Baja en hipotiroidismo clínico, normal en subclínico; baja con TSH baja o normal sugiere origen central."
+          ],
+          [
+            "Anti-TPO",
+            "Autoinmunidad (Hashimoto). Útil en subclínico persistente; no se repite en serie."
+          ],
+          [
+            "TSH en embarazo",
+            "Primer trimestre: límite superior 4,0 mUI/L si no hay rango local."
+          ]
+        ]
+      },
+      "fuente": [
+        "minsal2020",
+        "ata2026emb"
+      ],
+      "seccion": "MINSAL: Recomendaciones 1, 3, 4 y 5 y Tamizaje de hipotiroidismo; ATA 2026: Tabla de recomendaciones 2"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Levotiroxina en monoterapia es el tratamiento de elección (recomendación fuerte). Metas: resolver síntomas, normalizar TSH y evitar sobretratamiento, sobre todo en adultos mayores.",
+        "Dosis plena en adulto joven o de mediana edad sano con TSH muy elevada: 1,6 µg/kg/día. En hipotiroidismo leve (TSH ≤10 mUI/L) o subclínico: 25-50 µg/día.",
+        "Cardiopatía coronaria conocida: iniciar con 12,5-25 µg/día y subir gradualmente según síntomas y TSH.",
+        "MINSAL (menores de 65 años) dosifica según la TSH: 4,5-10 mUI/L, 25-50 µg/día; 10-20 mUI/L, 50-100 µg/día; >20 mUI/L, 1,0-1,6 µg/kg/día. En coronarios o con múltiples comorbilidades parte con 25-50 µg/día.",
+        "Tomar en ayunas 60 minutos antes del desayuno o al acostarse (3 o más horas después de cenar). Separar de carbonato de calcio y sulfato ferroso (4 horas, por tradición).",
+        "Ajustes de 12,5-25 µg/día según TSH. Meta habitual de TSH 0,5 a 3,5-4 mUI/L; en mayores de 70-80 años es razonable 4-6 mUI/L. MINSAL propone TSH 2-4 mUI/L en adultos y 3-6 mUI/L en adultos mayores.",
+        "Evitar TSH subnormal, especialmente <0,1 mUI/L, en adultos mayores y posmenopáusicas: riesgo de fibrilación auricular y osteoporosis.",
+        "No se recomienda de rutina la combinación levotiroxina + liotironina ni los extractos tiroideos.",
+        "Levotiroxina IV: la dosis equivalente es cerca del 75% de la oral.",
+        "Coma mixedematoso: hidrocortisona IV en dosis de estrés antes de la levotiroxina; levotiroxina IV con carga de 200-400 µg (menor en pacientes pequeños, mayores o coronarios) y luego 1,6 µg/kg/día al 75% mientras sea IV. Puede agregarse liotironina IV en dosis bajas (carga 5-20 µg, luego 2,5-10 µg cada 8 horas)."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Hipotiroidismo primario confirmado (TSH alta, T4 libre baja)"
+        },
+        {
+          "si": "¿Cardiopatía coronaria conocida o adulto mayor con riesgo cardiovascular?",
+          "entonces": "Levotiroxina 12,5-25 µg/día y aumentos graduales",
+          "sino": "Dosis plena 1,6 µg/kg/día (25-50 µg/día si TSH ≤10 mUI/L)"
+        },
+        {
+          "paso": "TSH a las 4-6 semanas; ajustar 12,5-25 µg/día"
+        },
+        {
+          "si": "¿TSH en meta para la edad?",
+          "entonces": "TSH a los 4-6 meses y luego anual",
+          "sino": "Ajustar dosis y revisar adherencia, horario de toma, fármacos y causas digestivas de malabsorción"
+        }
+      ],
+      "fuente": [
+        "ata2014",
+        "minsal2020"
+      ],
+      "seccion": "ATA 2014: Recomendaciones 1a, 1b, 3a, 3b, 4b, 4c, 13b, 20c, 21a-21c; MINSAL: Tratamiento y seguimiento"
+    },
+    "seguimiento": {
+      "puntos": [
+        "ATA 2014: TSH 4-6 semanas después de iniciar o cambiar la dosis, hasta alcanzar la meta; luego a los 4-6 meses y después una vez al año. MINSAL: controlar no antes de 6-8 semanas tras iniciar o modificar la dosis; en meta, TSH cada 6 meses y, si está estable, anual.",
+        "Reevaluar TSH al iniciar o suspender estrógenos o andrógenos, y al iniciar inhibidores de tirosina quinasa, fenobarbital, fenitoína, carbamazepina, rifampicina o sertralina.",
+        "Al cambiar de marca o de genérico de levotiroxina, controlar TSH en estado estable.",
+        "Si el requerimiento es mucho mayor al esperado, buscar gastritis por H. pylori, gastritis atrófica y enfermedad celíaca.",
+        "Embarazo con levotiroxina: subir cerca de 25% con el test positivo; TSH cada 4 semanas hasta la mitad de la gestación y al menos una vez cerca de las 30 semanas, con meta de TSH normal bajo 2,5 mUI/L.",
+        "Hipotiroidismo central: la meta es T4 libre en la mitad superior del rango de referencia, no la TSH."
+      ],
+      "fuente": [
+        "ata2014",
+        "minsal2020",
+        "ata2026emb"
+      ],
+      "seccion": "ATA 2014: Recomendaciones 3c, 3d, 3e, 4b y 8a; MINSAL: Tratamiento y seguimiento; ATA 2026: Recuadro 3 y Tablas de recomendaciones 2 y 10"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-hipotiroidismo-01",
+      "enunciado": "Mujer de 42 años, 62 kg, sin enfermedad cardiovascular. Consulta por fatiga y constipación. TSH 58 mUI/L, T4 libre 0,4 ng/dL. ¿Cuál es la dosis inicial de levotiroxina más adecuada?",
+      "alternativas": [
+        {
+          "texto": "12,5 µg/día con aumentos cada 2 semanas",
+          "explicacion": "El inicio con 12,5-25 µg/día se reserva para pacientes con cardiopatía coronaria; en una paciente joven y sana retrasa innecesariamente la normalización."
+        },
+        {
+          "texto": "100 µg/día (aproximadamente 1,6 µg/kg/día)",
+          "explicacion": "En adultos jóvenes o de mediana edad sanos con TSH muy elevada se puede partir con la dosis plena calculada por peso."
+        },
+        {
+          "texto": "200 µg/día",
+          "explicacion": "Equivale a más de 3 µg/kg/día: sobretratamiento. Dosis de 2,1-2,7 µg/kg se usan solo para suprimir TSH en cáncer de tiroides."
+        },
+        {
+          "texto": "Levotiroxina 25 µg/día más liotironina 5 µg/día",
+          "explicacion": "La ATA recomienda no usar de rutina la combinación con liotironina; la levotiroxina en monoterapia es el estándar."
+        },
+        {
+          "texto": "50 µg/día, porque la dosis plena se reserva para TSH mayor de 100 mUI/L",
+          "explicacion": "No existe ese umbral. Las dosis de 25-50 µg se usan en hipotiroidismo leve (TSH ≤10 mUI/L) o subclínico."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2014",
+        "seccion": "Recomendación 4b (discusión)",
+        "respaldo": "La guía describe que cuando la TSH está muy elevada se requiere dosis plena de reemplazo, cercana a 1,6 µg/kg de peso, que puede indicarse desde el inicio en pacientes jóvenes o de mediana edad sanos; en grados leves (TSH ≤10 mUI/L o subclínico) bastan 25-50 µg."
+      },
+      "puntoClave": "Dosis plena de levotiroxina: 1,6 µg/kg/día en el adulto joven sano con hipotiroidismo franco."
+    },
+    {
+      "id": "endo-hipotiroidismo-02",
+      "enunciado": "Hombre de 74 años con cardiopatía coronaria (angioplastía hace 2 años). TSH 24 mUI/L y T4 libre 0,6 ng/dL. ¿Cómo debe iniciarse el tratamiento según la ATA 2014?",
+      "alternativas": [
+        {
+          "texto": "Levotiroxina 1,6 µg/kg/día desde el primer día",
+          "explicacion": "La hormona tiroidea tiene efecto inotrópico y cronotrópico y puede desencadenar angina; en coronarios conocidos no se parte con dosis plena."
+        },
+        {
+          "texto": "Diferir el tratamiento hasta contar con una prueba de esfuerzo normal",
+          "explicacion": "El hipotiroidismo franco no tratado empeora el perfil lipídico y la progresión cardiovascular; se trata con dosis baja, sin diferir."
+        },
+        {
+          "texto": "Liotironina 25 µg/día por su inicio de acción más rápido",
+          "explicacion": "La ATA no respalda la liotironina sola para uso rutinario y en un coronario aumentaría el riesgo cardíaco."
+        },
+        {
+          "texto": "Levotiroxina 12,5-25 µg/día, con aumentos graduales",
+          "explicacion": "Con enfermedad coronaria conocida se inicia con dosis baja y se titula lentamente según síntomas y TSH. MINSAL, en coronarios, parte con 25-50 µg/día."
+        },
+        {
+          "texto": "Levotiroxina 50 µg una vez a la semana",
+          "explicacion": "Una dosis semanal no es un esquema de inicio en coronarios; se parte con dosis diaria baja y titulación lenta."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ata2014",
+        "seccion": "Recomendación 4b (discusión) y 5b",
+        "respaldo": "Según la guía, los pacientes con enfermedad coronaria conocida deben comenzar siempre con dosis bajas de levotiroxina (12,5-25 µg/día) e ir aumentando de forma gradual según síntomas y TSH, considerando las comorbilidades para fijar metas realistas."
+      },
+      "puntoClave": "Coronario conocido: levotiroxina en dosis baja y titulación lenta (ATA 12,5-25 µg/día; MINSAL 25-50 µg/día)."
+    },
+    {
+      "id": "endo-hipotiroidismo-03",
+      "enunciado": "Según la ATA 2014, en un paciente con hipotiroidismo primario al que se le ajusta la dosis de levotiroxina, ¿cuándo corresponde controlar la TSH?",
+      "alternativas": [
+        {
+          "texto": "A las 48-72 horas",
+          "explicacion": "La levotiroxina tiene vida media larga; a los pocos días la TSH no refleja el efecto de la nueva dosis."
+        },
+        {
+          "texto": "A las 2 semanas",
+          "explicacion": "Aún no se alcanza el estado estable ni el nadir de TSH."
+        },
+        {
+          "texto": "A las 4-6 semanas",
+          "explicacion": "A las 4-6 semanas la levotiroxina alcanza estado estable. Ojo: la guía MINSAL indica controlar no antes de 6-8 semanas."
+        },
+        {
+          "texto": "A los 6 meses",
+          "explicacion": "Durante la titulación es demasiado tardío; el control a los 4-6 meses aplica una vez alcanzada la meta."
+        },
+        {
+          "texto": "Solo si reaparecen síntomas",
+          "explicacion": "Los síntomas son poco sensibles y específicos; la adecuación del reemplazo se juzga con TSH."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2014",
+        "seccion": "Recomendación 4b",
+        "respaldo": "La guía indica ajustar la dosis con cambios de peso, edad y embarazo, controlando la TSH 4-6 semanas después de cualquier cambio de dosis, tiempo en que la levotiroxina llega a estado estable."
+      },
+      "puntoClave": "ATA 2014: TSH de control 4-6 semanas después de cada cambio de dosis (MINSAL: no antes de 6-8 semanas)."
+    },
+    {
+      "id": "endo-hipotiroidismo-04",
+      "enunciado": "Mujer de 58 años, hipotiroidea estable con levotiroxina 88 µg. Hace 3 meses inició carbonato de calcio y sulfato ferroso, que toma junto con la levotiroxina al desayuno. La TSH subió de 2,1 a 7,8 mUI/L. ¿Cuál es la primera conducta?",
+      "alternativas": [
+        {
+          "texto": "Tomarla en ayunas o al acostarse, separada del calcio y el hierro",
+          "explicacion": "Los alimentos, el calcio y el hierro reducen la absorción. La ATA sugiere tomarla 60 minutos antes del desayuno o al acostarse y separar los suplementos (4 horas, por tradición); luego se controla TSH."
+        },
+        {
+          "texto": "Subir la dosis a 150 µg/día y mantener la toma con el desayuno",
+          "explicacion": "No corrige la causa y, si luego se separan los suplementos, deja a la paciente sobretratada."
+        },
+        {
+          "texto": "Cambiar a levotiroxina más liotironina para compensar la absorción",
+          "explicacion": "La combinación no está recomendada de rutina y no resuelve un problema de absorción."
+        },
+        {
+          "texto": "Suspender calcio y hierro y estudiar enfermedad celíaca",
+          "explicacion": "El estudio digestivo se plantea cuando el requerimiento es mucho mayor al esperado sin causa evidente; aquí la toma junto a calcio y hierro explica el alza y basta con separarlos."
+        },
+        {
+          "texto": "Cambiar a extracto tiroideo desecado y controlar TSH en 6 semanas",
+          "explicacion": "La ATA prefiere levotiroxina sobre los extractos, por falta de datos de superioridad y niveles suprafisiológicos de T3; además no corrige la interacción."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ata2014",
+        "seccion": "Recomendaciones 3a y 3b",
+        "respaldo": "La guía recomienda tomar la levotiroxina de forma constante 60 minutos antes del desayuno o al acostarse, al menos 3 horas después de cenar, y separarla de fármacos que interfieren como carbonato de calcio y sulfato ferroso; la separación de 4 horas es tradicional aunque no probada."
+      },
+      "puntoClave": "Levotiroxina en ayunas 60 minutos antes del desayuno o al acostarse; separar calcio y hierro."
+    },
+    {
+      "id": "endo-hipotiroidismo-05",
+      "enunciado": "Mujer de 35 años con hipotiroidismo por Hashimoto que necesita 2,8 µg/kg/día de levotiroxina para normalizar la TSH, pese a adherencia comprobada, toma en ayunas y ausencia de fármacos interferentes. ¿Qué corresponde estudiar?",
+      "alternativas": [
+        {
+          "texto": "Polimorfismos del gen de la deyodinasa tipo 2 (DIO2)",
+          "explicacion": "La ATA no recomienda el estudio genético para guiar la terapia."
+        },
+        {
+          "texto": "Marcadores tisulares de acción de la hormona tiroidea",
+          "explicacion": "No sirven para guiar el reemplazo: la ATA 2014 señala que no hay pruebas clínicas disponibles del estado tiroideo tisular."
+        },
+        {
+          "texto": "Anticuerpos anti-TPO seriados para medir actividad",
+          "explicacion": "Los anti-TPO no se piden en serie y no explican un requerimiento alto de levotiroxina."
+        },
+        {
+          "texto": "Cambiar a cápsulas blandas de levotiroxina sin otra evaluación",
+          "explicacion": "Cambiar de formulación sin buscar la causa deja sin diagnosticar una malabsorción tratable."
+        },
+        {
+          "texto": "Gastritis por H. pylori, gastritis atrófica y celiaquía",
+          "explicacion": "Ante requerimientos mucho mayores a lo esperado se deben buscar estas causas digestivas y reevaluar la dosis tras tratarlas."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ata2014",
+        "seccion": "Recomendación 3c",
+        "respaldo": "Cuando la dosis requerida de levotiroxina es mucho mayor que la esperada, la guía recomienda considerar gastritis asociada a H. pylori, gastritis atrófica o enfermedad celíaca y, si se tratan, reevaluar función tiroidea y dosis."
+      },
+      "puntoClave": "Requerimiento de levotiroxina muy alto: buscar H. pylori, gastritis atrófica y celiaquía."
+    },
+    {
+      "id": "endo-hipotiroidismo-06",
+      "enunciado": "Mujer de 84 años, hipotiroidea, con levotiroxina 50 µg/día, asintomática. TSH 5,4 mUI/L y T4 libre normal. ¿Cuál es la conducta más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Subir a 75 µg/día para llevar la TSH bajo 2,5 mUI/L",
+          "explicacion": "En adultos mayores el exceso de hormona tiroidea aumenta el riesgo de fibrilación auricular y fracturas; no se busca una TSH baja."
+        },
+        {
+          "texto": "Mantener la dosis, porque la TSH está en meta para su edad",
+          "explicacion": "La TSH normal sube con la edad: la ATA considera razonable una meta de 4-6 mUI/L sobre los 70-80 años y MINSAL propone 3-6 mUI/L en el adulto mayor."
+        },
+        {
+          "texto": "Suspender la levotiroxina, porque la TSH es normal para su edad",
+          "explicacion": "Tiene hipotiroidismo diagnosticado y en tratamiento; la meta es evitar tanto el sub como el sobretratamiento, no suspender."
+        },
+        {
+          "texto": "Agregar liotironina 5 µg/día para optimizar el reemplazo",
+          "explicacion": "La combinación no está indicada y en adultos mayores agrega riesgo de tirotoxicosis."
+        },
+        {
+          "texto": "Controlar TSH cada 4 semanas en forma indefinida",
+          "explicacion": "Con dosis estable y TSH en meta, el control es anual."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2014",
+        "seccion": "Recomendación 6a (discusión)",
+        "respaldo": "La guía señala que los rangos normales de TSH son más altos en mayores de 65 años y que, aunque no hay ensayos que comparen metas, es razonable elevar la TSH objetivo a 4-6 mUI/L en personas de más de 70-80 años, evitando la tirotoxicosis iatrogénica."
+      },
+      "puntoClave": "En mayores de 70-80 años, meta de TSH razonable de 4-6 mUI/L."
+    },
+    {
+      "id": "endo-hipotiroidismo-07",
+      "enunciado": "Mujer de 46 años con hipotiroidismo primario tratado con levotiroxina, TSH 1,8 mUI/L en controles repetidos. Persiste con cansancio y pide agregar T3. ¿Qué recomienda la ATA?",
+      "alternativas": [
+        {
+          "texto": "Agregar liotironina 10 µg/día como prueba terapéutica",
+          "explicacion": "No hay evidencia consistente de superioridad de la combinación y la ATA no apoya su uso rutinario ni como prueba fuera de un ensayo clínico."
+        },
+        {
+          "texto": "Cambiar a extracto tiroideo desecado",
+          "explicacion": "La ATA prefiere la levotiroxina; los extractos producen T3 suprafisiológica y carecen de datos de seguridad a largo plazo."
+        },
+        {
+          "texto": "Subir la dosis hasta TSH menor de 0,1 mUI/L",
+          "explicacion": "La TSH suprimida se asocia a fibrilación auricular y osteoporosis, y no hay evidencia de beneficio de metas bajo-normales."
+        },
+        {
+          "texto": "Buscar otras causas del cansancio y mantener la monoterapia",
+          "explicacion": "Con TSH normal y síntomas persistentes, la ATA recomienda reconocer los síntomas y buscar causas alternativas, sin agregar T3 de rutina."
+        },
+        {
+          "texto": "Medir el polimorfismo de deyodinasa tipo 2 para decidir la combinación",
+          "explicacion": "El estudio genético no se recomienda para elegir la terapia."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ata2014",
+        "seccion": "Recomendaciones 9b, 13b y 13c",
+        "respaldo": "Ante síntomas persistentes con TSH normal, la guía recomienda reconocer los síntomas y evaluar causas alternativas. Recomienda no usar de rutina la combinación levotiroxina más liotironina y considera insuficiente la evidencia para ensayarla fuera de estudios formales."
+      },
+      "puntoClave": "Síntomas con TSH normal: buscar otras causas; no agregar T3 de rutina."
+    },
+    {
+      "id": "endo-hipotiroidismo-08",
+      "enunciado": "Mujer de 79 años con hipotiroidismo no tratado, traída por sopor. T° 33,8 °C, FC 44 lpm, sodio 126 mEq/L. TSH 92 mUI/L y T4 libre indetectable. ¿Cuál es el manejo inicial?",
+      "alternativas": [
+        {
+          "texto": "Hidrocortisona IV y luego carga de levotiroxina IV en rango bajo",
+          "explicacion": "En coma mixedematoso el corticoide IV empírico precede a la levotiroxina IV (carga de 200-400 µg), que se reduce en pacientes mayores, pequeños o coronarios."
+        },
+        {
+          "texto": "Levotiroxina oral 25 µg/día con aumentos semanales según TSH",
+          "explicacion": "La terapia inicial del coma mixedematoso es levotiroxina intravenosa; la vía oral se reinicia cuando hay mejoría clínica."
+        },
+        {
+          "texto": "Liotironina IV en dosis altas como monoterapia, por acción rápida",
+          "explicacion": "La T3 alta durante el tratamiento se asocia a mortalidad; la liotironina IV es un complemento opcional en dosis bajas."
+        },
+        {
+          "texto": "Levotiroxina IV 300 µg sin corticoides, para no retrasar el tratamiento",
+          "explicacion": "La guía indica cobertura empírica con glucocorticoides IV antes de la levotiroxina."
+        },
+        {
+          "texto": "Esperar cortisol basal y test de ACTH antes de la hormona tiroidea",
+          "explicacion": "No se debe retrasar el tratamiento; la cobertura con glucocorticoides es empírica."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ata2014",
+        "seccion": "Recomendaciones 21a, 21b y 21c",
+        "respaldo": "La guía indica levotiroxina IV como reemplazo inicial, con carga de 200-400 µg (menor en pacientes pequeños, mayores o con enfermedad coronaria o arritmia), precedida por glucocorticoides IV en dosis de estrés. La liotironina IV puede agregarse en dosis bajas, evitando dosis altas."
+      },
+      "puntoClave": "Coma mixedematoso: hidrocortisona IV primero, luego levotiroxina IV 200-400 µg de carga."
+    },
+    {
+      "id": "endo-hipotiroidismo-09",
+      "enunciado": "Mujer de 31 años con hipotiroidismo post tiroidectomía, en levotiroxina 88 µg/día con TSH 2,2 mUI/L. Tiene test de embarazo positivo (5 semanas). ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Mantener la dosis y controlar TSH al final del primer trimestre",
+          "explicacion": "El requerimiento aumenta desde temprano en el embarazo; esperar arriesga hipotiroidismo materno en el primer trimestre."
+        },
+        {
+          "texto": "Suspender la levotiroxina durante el primer trimestre",
+          "explicacion": "Sin tiroides, la suspensión produce hipotiroidismo franco, asociado a complicaciones maternas y fetales."
+        },
+        {
+          "texto": "Subir la dosis cerca de 25% y controlar TSH cada 4 semanas",
+          "explicacion": "La mayoría necesita cerca de 25% más a la semana 12 y 50% a la semana 20, por lo que se sube con el test positivo (dosis diaria mayor o dos dosis extra por semana)."
+        },
+        {
+          "texto": "Cambiar a liotironina en dosis equivalente",
+          "explicacion": "En el embarazo el hipotiroidismo se trata con levotiroxina en monoterapia; no se usan liotironina ni extractos."
+        },
+        {
+          "texto": "Duplicar la dosis y controlar en el tercer trimestre",
+          "explicacion": "Duplicar de entrada arriesga sobretratamiento y el control debe ser cada 4 semanas en la primera mitad."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Recuadro de manejo gestacional del hipotiroidismo; Tablas de recomendaciones 2 y 9",
+        "respaldo": "La guía 2026 indica que la mayoría de las mujeres con levotiroxina requiere un aumento cercano a 25% a la semana 12 y a 50% a la semana 20, por lo que sugiere aumentar alrededor de 25% al confirmar el embarazo (dosis diaria mayor o dos dosis extra por semana), con TSH cada 4 semanas hasta mitad de la gestación y al menos una vez cerca de las 30 semanas."
+      },
+      "puntoClave": "Embarazada con levotiroxina: subir cerca de 25% al test positivo y controlar TSH cada 4 semanas."
+    },
+    {
+      "id": "endo-hipotiroidismo-10",
+      "enunciado": "Mujer de 28 años con 9 semanas de embarazo. TSH 11,5 mUI/L con T4 libre normal. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "No tratar y repetir TSH en el segundo trimestre",
+          "explicacion": "Una TSH mayor de 10 mUI/L en el embarazo es hipotiroidismo subclínico profundo y debe tratarse."
+        },
+        {
+          "texto": "Tratar solo si los anti-TPO son positivos",
+          "explicacion": "Con TSH mayor de 10 mUI/L la indicación de levotiroxina no depende de los anticuerpos."
+        },
+        {
+          "texto": "Iniciar liotironina",
+          "explicacion": "En el embarazo se usa levotiroxina en monoterapia."
+        },
+        {
+          "texto": "Confirmar con cintigrafía tiroidea antes de tratar",
+          "explicacion": "Los estudios con radioisótopos están contraindicados en el embarazo."
+        },
+        {
+          "texto": "Iniciar levotiroxina",
+          "explicacion": "El hipotiroidismo subclínico profundo (TSH >10 mUI/L) en el embarazo debe tratarse. MINSAL también sugiere tratar el subclínico en embarazadas."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tabla de recomendaciones 10 (declaración de buena práctica)",
+        "respaldo": "La guía 2026 establece que el hipotiroidismo subclínico materno profundo, definido como TSH mayor de 10 mUI/L, debe tratarse con levotiroxina durante el embarazo."
+      },
+      "puntoClave": "Embarazo con TSH mayor de 10 mUI/L: iniciar levotiroxina."
+    },
+    {
+      "id": "endo-hipotiroidismo-11",
+      "enunciado": "Hombre de 71 años, asintomático. TSH 7,4 y 7,9 mUI/L en dos mediciones separadas, T4 libre normal. Según la guía GES/MINSAL, ¿qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "No tratar con levotiroxina",
+          "explicacion": "En personas de 65 años o más con hipotiroidismo subclínico, MINSAL recomienda no tratar (recomendación fuerte, certeza moderada)."
+        },
+        {
+          "texto": "Levotiroxina 1,6 µg/kg/día",
+          "explicacion": "Es la dosis plena para hipotiroidismo franco en adulto joven; no aplica a un subclínico en adulto mayor."
+        },
+        {
+          "texto": "Levotiroxina 25 µg/día para llevar la TSH bajo 4 mUI/L",
+          "explicacion": "MINSAL recomienda no tratar en este grupo; además la TSH sube con la edad y en adultos mayores el límite superior puede llegar a 7-8 mUI/L."
+        },
+        {
+          "texto": "Cintigrafía tiroidea",
+          "explicacion": "La confirmación diagnóstica del hipotiroidismo es bioquímica; la cintigrafía no aporta."
+        },
+        {
+          "texto": "Iniciar levotiroxina si se demuestra hipercolesterolemia",
+          "explicacion": "MINSAL sugiere no tratar con levotiroxina el hipotiroidismo subclínico asociado a hipercolesterolemia."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "minsal2020",
+        "seccion": "Recomendaciones 2, 7 y 8",
+        "respaldo": "MINSAL recomienda no tratar con levotiroxina a personas de 65 años o más con hipotiroidismo subclínico (fuerte, certeza moderada) y sugiere no tratar a menores de 65 años (condicional) ni a quienes tienen hipercolesterolemia asociada."
+      },
+      "puntoClave": "MINSAL: hipotiroidismo subclínico en 65 años o más, no tratar (recomendación fuerte)."
+    },
+    {
+      "id": "endo-hipotiroidismo-12",
+      "enunciado": "Mujer de 50 años operada de un macroadenoma hipofisario, en levotiroxina 75 µg/día. TSH 0,04 mUI/L y T4 libre en el límite inferior normal. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Reducir la dosis, porque la TSH suprimida indica exceso",
+          "explicacion": "En hipotiroidismo central la TSH no refleja la adecuación del reemplazo; reducir la dosis agravaría el déficit."
+        },
+        {
+          "texto": "Mantener la dosis: la TSH baja confirma que es suficiente",
+          "explicacion": "La TSH no es confiable tras cirugía hipofisaria; con T4 libre en el límite inferior la paciente está subtratada."
+        },
+        {
+          "texto": "Subir la dosis hasta T4 libre en la mitad superior del rango",
+          "explicacion": "En hipotiroidismo secundario la meta bioquímica es la T4 libre en la mitad superior del rango, con metas más bajas en mayores o con comorbilidad."
+        },
+        {
+          "texto": "Agregar liotironina 5 µg/día manteniendo la dosis actual",
+          "explicacion": "No hay indicación de T3; el problema es una dosis insuficiente de levotiroxina."
+        },
+        {
+          "texto": "Ajustar la dosis solo según síntomas y frecuencia cardíaca",
+          "explicacion": "Los parámetros clínicos por sí solos carecen de sensibilidad y especificidad; son apoyo secundario a la T4 libre."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2014",
+        "seccion": "Recomendaciones 8a, 8b y 20b",
+        "respaldo": "En hipotiroidismo secundario la guía fija como meta mantener la T4 libre en la mitad superior del rango de referencia, aceptando metas menores en mayores o con comorbilidad. Titular por T4 libre corresponde cuando la TSH no es confiable, como tras cirugía hipofisaria."
+      },
+      "puntoClave": "Hipotiroidismo central: titular por T4 libre (mitad superior del rango), no por TSH."
+    }
+  ]
+}
