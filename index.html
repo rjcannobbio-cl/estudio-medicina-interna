@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Estudio Medicina Interna</title>
+  <meta name="description" content="Preguntas y resúmenes basados en guías clínicas oficiales.">
+  <meta name="theme-color" content="#f7f5f0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161614" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Estudio">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app" aria-live="polite">
+    <p class="cargando">Cargando…</p>
+  </main>
+
+  <dialog id="reporte">
+    <form method="dialog" class="hoja">
+      <h2>¿Qué está mal en esta pregunta?</h2>
+      <p class="tenue">Se envía por WhatsApp a quien tú elijas, con la pregunta incluida.</p>
+      <textarea id="reporte-texto" rows="4" placeholder="Ej: la respuesta correcta debería ser la C (opcional)"></textarea>
+      <button type="button" class="btn primario" id="reporte-enviar">Enviar por WhatsApp</button>
+      <button value="cancelar" class="btn texto">Cancelar</button>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
