@@ -518,3 +518,20 @@ dialog.hoja-completa[open] { display: flex; animation: sube .25s ease; }
 .hoja-titulo { font-family: var(--serif); font-size: 22px; font-weight: 600; line-height: 1.25; }
 .hoja-cuerpo { flex: 1; overflow-y: auto; padding: 4px 20px calc(32px + env(safe-area-inset-bottom)); -webkit-overflow-scrolling: touch; }
 @media (min-width: 700px) { dialog.hoja-completa { height: calc(100dvh - 48px); margin-top: 24px; border-radius: 18px; } }
+
+/* Resultado: preguntas falladas */
+.falladas { margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--linea); display: flex; flex-direction: column; gap: 10px; }
+.falladas h2 { margin-bottom: 0; }
+.falladas > .btn { margin-top: 8px; }
+details.fallada { background: var(--fondo-2); border-radius: 14px; }
+details.fallada summary { list-style: none; cursor: pointer; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; position: relative; padding-right: 40px; }
+details.fallada summary::-webkit-details-marker { display: none; }
+details.fallada summary::after { content: "›"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%); color: var(--tenue); font-size: 22px; transition: transform .2s; }
+details.fallada[open] summary::after { transform: translateY(-50%) rotate(90deg); }
+details.fallada .tema-actual { margin: 0; }
+.txt-fallada { font-size: 17px; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+details.fallada[open] .txt-fallada { display: block; }
+.detalle-fallada { padding: 0 16px 16px; display: flex; flex-direction: column; gap: 10px; font-size: 17px; }
+.detalle-fallada .guia { background: var(--fondo); }
+.tu-resp b { color: var(--mal); }
+.resp-correcta b { color: var(--bien); }

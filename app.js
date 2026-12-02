@@ -380,11 +380,43 @@ async function empezar(modo, temaId, extra) {
   } else if (modo === 'dificil') {
     items = mezclar(dificiles(await cargarTema(temaId)));
     titulo = 'Repaso difícil';
+  } else if (modo === 'repetir') {
+    await cargarTodos();
+    const ids = new Set(extra || []);
+    items = mezclar(Object.values(temas).flatMap(t => t.items).filter(it => ids.has(it.id)));
+    titulo = 'Las que fallaste';
   }
   if (!items.length) { ir(temaId ? `#/tema/${temaId}` : '#/'); return; }
-  ronda = { modo, temaId: temaId || null, leccion: extra, titulo, items: items.map(prepararItem), i: 0, combo: 0, puntos: 0, metaRecien: false };
+  ronda = { modo, temaId: temaId || null, leccion: modo === 'leccion' ? extra : null, titulo, items: items.map(prepararItem), i: 0, combo: 0, puntos: 0, metaRecien: false, celebrado: false };
+  guardarRonda();
   arriba();
   ir('#/ronda');
+}
+
+/* ---------- La ronda se guarda en el celular ----------
+   Si la app se recarga (por ejemplo, al volver de abrir la guía en el navegador),
+   se retoma la pregunta o el resultado donde estaba. */
+const CLAVE_RONDA = 'estudio-mi.ronda';
+function guardarRonda() {
+  if (!ronda) return;
+  try {
+    const items = ronda.items.map(x => { const { it, ...resto } = x; return Object.assign({ id: it.id }, resto); });
+    localStorage.setItem(CLAVE_RONDA, JSON.stringify(Object.assign({}, ronda, { items })));
+  } catch (e) { /* sin espacio */ }
+}
+async function recuperarRonda() {
+  try {
+    const g = JSON.parse(localStorage.getItem(CLAVE_RONDA));
+    if (!g || !g.items || !g.items.length) return false;
+    await cargarTodos();
+    const porId = {};
+    Object.values(temas).forEach(t => t.items.forEach(it => { porId[it.id] = it; }));
+    if (g.items.some(x => !porId[x.id])) return false;
+    g.items = g.items.map(({ id, ...resto }) => Object.assign({ it: porId[id] }, resto));
+    g.metaRecien = false;
+    ronda = g;
+    return true;
+  } catch (e) { return false; }
 }
 
 /* ---------- Pantalla de un ítem ---------- */
@@ -531,6 +563,7 @@ function cerrarItem(x, ok, datos) {
   ronda.puntos += pts;
   x.r = Object.assign({ ok, pts, combo: ronda.combo }, datos);
   if (registrarRespuesta(x.it, ok, pts)) ronda.metaRecien = true;
+  guardarRonda();
   ok ? sonidoBien() : sonidoMal();
   vistaRonda();
   const fb = document.getElementById('feedback');
@@ -577,8 +610,8 @@ function comprobarOrden() {
   cerrarItem(x, x.puestos.every((p, i) => p === i), { puestos: x.puestos.slice() });
 }
 function siguiente() {
-  if (ronda.i + 1 < ronda.items.length) { ronda.i++; vistaRonda(); arriba(); }
-  else ir('#/resultado');
+  if (ronda.i + 1 < ronda.items.length) { ronda.i++; guardarRonda(); vistaRonda(); arriba(); }
+  else { ronda.terminada = true; guardarRonda(); ir('#/resultado'); }
 }
 
 /* ---------- Resultado ---------- */
@@ -621,6 +654,15 @@ function vistaResultado() {
       <p class="ganado">+${ronda.puntos} puntos · meta de hoy ${Math.min(dia.n, progreso.meta)} de ${progreso.meta}${racha.n ? ` · racha de ${plural(racha.n, 'día', 'días')}` : ''}</p>
     </div>
     <div class="repaso">`;
+  const falladas = hechas.filter(x => !x.r.ok);
+  if (falladas.length) {
+    html += `<section class="falladas">
+        <h2>${falladas.length === 1 ? 'La que fallaste' : `Las ${falladas.length} que fallaste`}</h2>
+        <p class="tenue">Toca cada una para ver la respuesta y la cita de la guía.</p>
+        ${falladas.map(htmlFallada).join('')}
+        <button class="btn primario" data-accion="repetir">${falladas.length === 1 ? 'Responderla de nuevo' : `Responder de nuevo las ${falladas.length}`}</button>
+      </section>`;
+  }
   for (const g of grupos) {
     const tema = temas[g.id];
     const claves = [];
@@ -635,16 +677,19 @@ function vistaResultado() {
         <ul>${claves.map(c => `<li>${txt(c)}</li>`).join('')}</ul>
         <p class="tenue">${esc([...new Set(fuentes.map(fuenteCorta))].join(' · '))}</p>
         <div class="acciones">
-          <button data-accion="practicar" data-tema="${esc(g.id)}">Repasar este tema</button>
-          <button data-ir="#/resumen/${esc(g.id)}">Ver resumen</button>
+          <button data-accion="ver-resumen" data-tema="${esc(g.id)}">Leer el resumen</button>
+          <button data-accion="practicar" data-tema="${esc(g.id)}">Hacer una ronda de este tema</button>
         </div>
       </div>`;
   }
-  let otra = `<button class="btn primario" data-accion="practicar" data-tema="${esc(ronda.temaId || '')}">Otra ronda</button>`;
+  let otra = `<button class="btn ${falladas.length ? 'secundario' : 'primario'}" data-accion="practicar" data-tema="${esc(ronda.temaId || '')}">Otra ronda</button>`;
   if (ronda.modo === 'leccion' || ronda.modo === 'saltar') otra = `<button class="btn primario" data-ir="#/tema/${esc(ronda.temaId)}">Volver al tema</button>`;
   if (ronda.modo === 'errores') otra = errores().length ? '<button class="btn primario" data-accion="errores">Seguir con mis errores</button>' : '';
   html += `</div><div class="fin-botones">${otra}<button class="btn secundario" data-ir="#/">Inicio</button></div>`;
   app.innerHTML = html;
+  if (ronda.celebrado) return;   // al volver a esta pantalla no se repite la celebración
+  ronda.celebrado = true;
+  guardarRonda();
   arriba();
   if (ronda.metaRecien) {
     ronda.metaRecien = false;
@@ -652,6 +697,38 @@ function vistaResultado() {
   } else if (malas === 0 || titular.includes('completada') || titular.startsWith('Aprobaste')) {
     setTimeout(() => { confeti(); sonidoMeta(); }, 250);
   }
+}
+
+// Una pregunta fallada en el resultado: se abre para ver la respuesta, la explicación y la cita.
+function htmlFallada(x) {
+  const it = x.it, r = x.r, tema = temas[it.temaId];
+  let tuya = '', correcta = '';
+  if (it.tipo === 'opcion') {
+    tuya = it.alternativas[r.elegida].texto;
+    correcta = it.alternativas[it.correcta].texto;
+  } else if (it.tipo === 'vf') {
+    tuya = r.elegida ? 'Verdadero' : 'Falso';
+    correcta = it.verdadero ? 'Verdadero' : 'Falso';
+  } else if (it.tipo === 'cifra') {
+    tuya = r.elegida; correcta = it.correcta;
+  } else if (it.tipo === 'emparejar') {
+    correcta = it.pares.map(p => p[0] + ' = ' + p[1]).join(' · ');
+  } else if (it.tipo === 'ordenar') {
+    tuya = (r.puestos || []).map(i => it.pasos[i]).join(' → ');
+    correcta = it.pasos.join(' → ');
+  }
+  const expTuya = it.tipo === 'opcion' ? it.alternativas[r.elegida].explicacion : '';
+  const expCorrecta = it.tipo === 'opcion' ? it.alternativas[it.correcta].explicacion : it.explicacion;
+  return `<details class="fallada">
+      <summary><span class="tema-actual">${esc(tema.tema)}</span><span class="txt-fallada">${txt(textoItem(it))}</span></summary>
+      <div class="detalle-fallada">
+        ${tuya ? `<p class="tu-resp"><b>Respondiste:</b> ${txt(tuya)}${expTuya ? ` — ${expl(expTuya)}` : ''}</p>` : ''}
+        <p class="resp-correcta"><b>Correcta:</b> ${txt(correcta)}</p>
+        <p>${expl(expCorrecta)}</p>
+        ${htmlCita(it, tema)}
+        ${tema.resumen ? `<button class="enlace-resumen" data-accion="ver-resumen" data-tema="${esc(tema.id)}">Leer el resumen de ${esc(tema.tema)}</button>` : ''}
+      </div>
+    </details>`;
 }
 
 function mostrarAviso(texto) {
@@ -1032,6 +1109,7 @@ app.addEventListener('click', e => {
     case 'practicar': return empezar('practica', a.dataset.tema || null);
     case 'leccion': return empezar('leccion', a.dataset.tema, Number(a.dataset.leccion));
     case 'errores': return empezar('errores');
+    case 'repetir': return empezar('repetir', null, ronda.items.filter(x => x.r && !x.r.ok).map(x => x.it.id));
     case 'saltar': return empezar('saltar', a.dataset.tema);
     case 'dificil': return empezar('dificil', a.dataset.tema);
     case 'tarjetas': return empezarTarjetas(a.dataset.tema);
@@ -1098,7 +1176,12 @@ window.addEventListener('hashchange', () => { navegado = true; render(); });
     app.innerHTML = '<p class="vacio">No se pudo cargar el contenido. Revisa tu conexión e intenta de nuevo.</p>';
     return;
   }
-  if (['#/ronda', '#/resultado', '#/tarjetas'].includes(location.hash)) history.replaceState(null, '', '#/');
+  if (['#/ronda', '#/resultado'].includes(location.hash)) {
+    const ok = await recuperarRonda();
+    if (ok && ronda.terminada && location.hash === '#/ronda') history.replaceState(null, '', '#/resultado');
+    if (!ok) history.replaceState(null, '', '#/');
+  }
+  if (location.hash === '#/tarjetas') history.replaceState(null, '', '#/');
   render();
   cargarTodos().catch(() => {});
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
