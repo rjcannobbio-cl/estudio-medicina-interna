@@ -507,6 +507,11 @@ function htmlFeedback(x, tema) {
     h += `<p>${expl(it.explicacion)}</p>`;
   }
   h += htmlCita(it, tema);
+  if (tema.resumen) {
+    h += r.ok
+      ? `<button class="enlace-resumen" data-accion="ver-resumen" data-tema="${esc(tema.id)}">Ver el resumen de ${esc(tema.tema)}</button>`
+      : `<button class="btn secundario" data-accion="ver-resumen" data-tema="${esc(tema.id)}">Repasar el resumen del tema</button>`;
+  }
   if (it.tipo === 'opcion') {
     h += `<details class="todas"><summary>Ver por qué cada alternativa</summary>
       <ol>${x.orden.map((orig, pos) => `<li><b>${LETRAS[pos]}${orig === it.correcta ? ' ✓' : ''}</b>${expl(it.alternativas[orig].explicacion)}</li>`).join('')}</ol>
@@ -857,9 +862,7 @@ function algoritmo(pasos) {
     ? `<li><p class="decision">${txt(p.si)}</p><div class="rama"><b>Sí</b><span>${txt(p.entonces)}</span>${p.sino ? `<b>No</b><span>${txt(p.sino)}</span>` : ''}</div></li>`
     : `<li>${txt(p.paso)}</li>`).join('')}</ol>`;
 }
-async function vistaResumen(id) {
-  if (!metaTema(id)) return ir('#/resumenes');
-  const t = await cargarTema(id);
+function htmlResumen(t) {
   const r = t.resumen || {};
   const fp = r.fisiopatologia || {};
   const secciones = [
@@ -870,14 +873,19 @@ async function vistaResumen(id) {
     r.tratamiento && `<section><h2>Tratamiento</h2>${lista(r.tratamiento.puntos)}${tabla(r.tratamiento.tabla)}${algoritmo(r.tratamiento.algoritmo)}${lineaFuente(t, r.tratamiento)}</section>`,
     r.seguimiento && `<section><h2>Seguimiento</h2>${lista(r.seguimiento.puntos)}${lineaFuente(t, r.seguimiento)}</section>`
   ].filter(Boolean).join('');
+  return `${secciones}
+      <div class="fuentes-lista">Guías usadas
+        <ul>${(t.fuentes || []).map(f => `<li>${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(nombreFuente(f))}</a>` : esc(nombreFuente(f))}</li>`).join('')}</ul>
+      </div>`;
+}
+async function vistaResumen(id) {
+  if (!metaTema(id)) return ir('#/resumenes');
+  const t = await cargarTema(id);
   app.innerHTML = `
     <article class="resumen">
       <button class="volver" data-accion="atras" data-respaldo="#/resumenes">‹ Volver</button>
       <h1>${esc(t.tema)}</h1>
-      ${secciones}
-      <div class="fuentes-lista">Guías usadas
-        <ul>${(t.fuentes || []).map(f => `<li>${f.url ? `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(nombreFuente(f))}</a>` : esc(nombreFuente(f))}</li>`).join('')}</ul>
-      </div>
+      ${htmlResumen(t)}
       <div class="fin-botones">
         <button class="btn primario" data-accion="practicar" data-tema="${esc(id)}">Practicar este tema</button>
         ${(t.tarjetas || []).length ? `<button class="btn secundario" data-accion="tarjetas" data-tema="${esc(id)}">Tarjetas de repaso</button>` : ''}
@@ -950,6 +958,28 @@ function vistaProgreso() {
 }
 
 /* =========================================================
+   Resumen del tema encima de la pregunta (sin salir de la ronda)
+   ========================================================= */
+const hojaResumen = document.getElementById('hoja-resumen');
+async function abrirResumen(temaId) {
+  const t = await cargarTema(temaId);
+  hojaResumen.querySelector('.hoja-titulo').textContent = t.tema;
+  hojaResumen.querySelector('.hoja-cuerpo').innerHTML = `<article class="resumen">${htmlResumen(t)}</article>`;
+  hojaResumen.showModal();
+  hojaResumen.querySelector('.hoja-cuerpo').scrollTop = 0;
+  // El botón "atrás" del celular cierra la hoja en vez de salir de la ronda.
+  history.pushState({ hoja: true }, '', location.hash);
+}
+function cerrarResumen() {
+  if (!hojaResumen.open) return;
+  hojaResumen.close();
+  if (history.state && history.state.hoja) history.back();
+}
+hojaResumen.querySelector('[data-cerrar]').addEventListener('click', cerrarResumen);
+hojaResumen.addEventListener('cancel', e => { e.preventDefault(); cerrarResumen(); });
+window.addEventListener('popstate', () => { if (hojaResumen.open) hojaResumen.close(); });
+
+/* =========================================================
    Reporte "Esto está mal"
    ========================================================= */
 const dialogo = document.getElementById('reporte');
@@ -1012,6 +1042,7 @@ app.addEventListener('click', e => {
     case 'siguiente': return siguiente();
     case 'salir-ronda': return ronda.items.some(x => x.r) ? ir('#/resultado') : (ronda = null, ir('#/'));
     case 'reportar': return abrirReporte();
+    case 'ver-resumen': return abrirResumen(a.dataset.tema);
     case 'atras': return navegado ? history.back() : ir(a.dataset.respaldo || '#/');
     case 'mes': mesVisto = new Date(mesVisto.getFullYear(), mesVisto.getMonth() + Number(a.dataset.delta), 1); return vistaProgreso();
     case 'meta':
