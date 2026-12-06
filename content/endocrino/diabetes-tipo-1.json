@@ -623,6 +623,70 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
       },
       "puntoClave": "MCG: <70 mg/dL <4% y <54 mg/dL <1% pesan más que un buen tiempo en rango."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 36 años con DM1 de 22 años de evolución, retinopatía proliferativa tratada con láser y neuropatía periférica. Es derivada desde atención primaria por 4 meses de saciedad precoz, plenitud posprandial y vómitos de alimentos ingeridos horas antes, con baja de 3 kg. El MCG muestra glicemias erráticas, con hipoglicemias 1 a 2 horas después de los bolos prandiales. No usa opioides ni agonistas GLP-1. ¿Qué examen solicita en primer lugar?",
+      "alternativas": [
+        {
+          "texto": "Cintigrama de vaciamiento gástrico de sólidos",
+          "explicacion": "Es el estándar diagnóstico de gastroparesia, pero se pide después de descartar obstrucción del vaciamiento gástrico o úlcera péptica."
+        },
+        {
+          "texto": "Test de aire espirado con ácido octanoico",
+          "explicacion": "Es la alternativa aprobada al cintigrama y ocupa su mismo lugar en el algoritmo: después de excluir causas orgánicas."
+        },
+        {
+          "texto": "Pruebas de función autonómica cardiovascular",
+          "explicacion": "Evalúan la neuropatía autonómica cardiovascular; no estudian los síntomas digestivos ni descartan una obstrucción."
+        },
+        {
+          "texto": "Endoscopía digestiva alta",
+          "explicacion": "Correcta. La gastroparesia es un diagnóstico de exclusión: antes de las pruebas especializadas hay que descartar obstrucción del vaciamiento o úlcera péptica con endoscopía o imágenes."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ada2026s12",
+        "seccion": "Diagnosis – Gastrointestinal Neuropathies",
+        "respaldo": "La neuropatía gastrointestinal es un diagnóstico de exclusión. Antes de plantear gastroparesia o pedir pruebas especializadas deben descartarse fármacos (opioides, algunas terapias basadas en GLP-1) y causas orgánicas como obstrucción del vaciamiento gástrico o úlcera péptica, con endoscopía y/o imágenes. El estándar diagnóstico es el cintigrama de vaciamiento de sólidos cada 15 min por 4 h; el test de aire espirado con ácido octanoico-13C es una alternativa aprobada.",
+        "cita": "organic causes of gastric outlet obstruction or peptic ulcer disease (endoscopy and/or imaging) is needed before considering",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690177/"
+      },
+      "puntoClave": "Sospecha de gastroparesia: primero endoscopía para descartar obstrucción; después cintigrama de vaciamiento a 4 h."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 28 años con DM1 de 11 años de evolución, HbA1c 7,1%, sin otros antecedentes. En su control anual: PA 116/72 mmHg, VFGe 112 mL/min/1,73 m² y razón albúmina/creatinina urinaria (RAC) de 58 mg/g (VN: <30), en una muestra tomada la mañana siguiente a correr una media maratón. Sus RAC previas fueron normales. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Repetir la RAC en 3 a 6 meses",
+          "explicacion": "Correcta. Por la variabilidad biológica se exigen 2 de 3 RAC alteradas en 3 a 6 meses; además, el ejercicio en las 24 h previas eleva la RAC sin daño renal."
+        },
+        {
+          "texto": "Iniciar enalapril y controlar la RAC en 3 meses",
+          "explicacion": "La albuminuria no está confirmada y la paciente es normotensa. ADA indica IECA o ARA-II en personas con hipertensión y albuminuria."
+        },
+        {
+          "texto": "Iniciar dapagliflozina como nefroprotección",
+          "explicacion": "La recomendación de iSGLT2 en ERC es para DM2. En DM1 aumentan el riesgo de cetoacidosis, y aquí ni siquiera hay ERC confirmada."
+        },
+        {
+          "texto": "Derivar a nefrología para biopsia renal",
+          "explicacion": "La derivación se reserva para alza rápida de la albuminuria, caída rápida de la VFGe, VFGe <30 o etiología incierta. Nada de eso ocurre aquí."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ada2026s11",
+        "seccion": "Screening and Diagnosis (albuminuria); Rec. 11.1a, 11.6a, 11.12a",
+        "respaldo": "Por la variabilidad biológica de la excreción de albúmina (>20% entre mediciones), deben estar alteradas 2 de 3 muestras de RAC tomadas en 3 a 6 meses antes de catalogar albuminuria. El ejercicio en las 24 h previas, infecciones, fiebre, insuficiencia cardiaca, hiperglicemia marcada, menstruación e hipertensión marcada pueden elevar la RAC sin daño renal.",
+        "cita": "two of three specimens of UACR collected within a 3- to 6-month period should be abnormal",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690176/"
+      },
+      "puntoClave": "Una RAC alterada no basta: confirmar con 2 de 3 muestras en 3 a 6 meses, sin ejercicio en las 24 h previas."
     }
   ],
   "ejercicios": [

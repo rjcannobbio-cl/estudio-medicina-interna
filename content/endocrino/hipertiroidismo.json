@@ -24,6 +24,13 @@
       "guia": "2018 European Thyroid Association Guideline for the Management of Graves' Hyperthyroidism",
       "anio": 2018,
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+    },
+    {
+      "id": "eta2015hsc",
+      "sociedad": "ETA",
+      "guia": "The 2015 European Thyroid Association Guidelines on Diagnosis and Treatment of Endogenous Subclinical Hyperthyroidism",
+      "anio": 2015,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637513/"
     }
   ],
   "resumen": {
@@ -545,6 +552,198 @@
         "respaldo": "Con TSH persistentemente menor de 0,1 mU/L, la guía recomienda tratar el hipertiroidismo subclínico en mayores de 65 años, con factores de riesgo cardíaco, cardiopatía u osteoporosis, en posmenopáusicas sin estrógenos ni bisfosfonatos y en sintomáticos, según la etiología."
       },
       "puntoClave": "TSH persistentemente menor de 0,1 en 65 años o más: tratar el hipertiroidismo subclínico según su causa."
+    },
+    {
+      "id": "endo-hipertiroidismo-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 33 años con 2 meses de palpitaciones, temblor y baja de 4 kg, sin dolor cervical ni fármacos. Tiroides aumentada en forma difusa, indolora, sin nódulos; sin signos oculares. TSH <0,01 mUI/L, T4 libre 2,8 ng/dL (VN: 0,9-1,7). No hay TRAb disponibles. Cintigrama con captación de 24 horas: normal alta, difusa y homogénea. El diagnóstico más probable es:",
+      "alternativas": [
+        {
+          "texto": "Tiroiditis silente",
+          "explicacion": "En las tiroiditis la captación de 24 horas es baja o ausente; no calza con una captación normal alta y difusa."
+        },
+        {
+          "texto": "Ingesta de hormona tiroidea exógena",
+          "explicacion": "Con hormona exógena la captación también es baja o ausente; no calza con una captación normal alta."
+        },
+        {
+          "texto": "Bocio multinodular tóxico",
+          "explicacion": "Mostraría nódulos tibios o calientes, no una captación difusa y homogénea, y el examen no encuentra nódulos."
+        },
+        {
+          "texto": "Enfermedad de Graves",
+          "explicacion": "La captación difusa, homogénea y normal o normal alta en un paciente tirotóxico es el patrón de Graves."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "eta2015hsc",
+        "seccion": "Diagnosing and Determining the Aetiology of Endo SHyper",
+        "respaldo": "La ETA 2015 indica que el cintigrama con captación de yodo radiactivo a 24 horas diferencia la captación difusa normal o normal alta de la enfermedad de Graves, los nódulos tibios o calientes del bocio multinodular y del nódulo autónomo, y la captación baja o ausente de las tiroiditis y de la ingesta de hormona tiroidea exógena o de preparados con yodo.",
+        "cita": "can differentiate between: (1) normal diffuse and high normal uptake in patients with GD",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637513/"
+      },
+      "puntoClave": "Captación de 24 h: difusa normal alta en Graves; nódulos calientes en BMN o adenoma tóxico; baja o ausente en tiroiditis y hormona exógena."
+    },
+    {
+      "id": "endo-hipertiroidismo-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 64 años derivado por 3 meses de palpitaciones y baja de peso. Al examen: nódulo de 3 cm en el lóbulo derecho, sin adenopatías ni signos oculares. TSH <0,01 mUI/L y T4 libre 2,0 ng/dL (VN: 0,9-1,7). Ecografía: nódulo sólido único de 3,1 cm, resto del parénquima normal. ¿Qué examen solicita para confirmar que el nódulo es la causa del hipertiroidismo?",
+      "alternativas": [
+        {
+          "texto": "PAAF del nódulo",
+          "explicacion": "Con TSH suprimida primero se define la función del nódulo; si es hiperfuncionante, no corresponde puncionarlo."
+        },
+        {
+          "texto": "TRAb séricos",
+          "explicacion": "Los TRAb apoyan el diagnóstico de Graves, pero no demuestran que el nódulo sea autónomo."
+        },
+        {
+          "texto": "Cintigrama tiroideo",
+          "explicacion": "Muestra si el nódulo capta más que el tejido vecino (nódulo caliente), lo que confirma el nódulo tóxico."
+        },
+        {
+          "texto": "Ecografía Doppler color",
+          "explicacion": "El Doppler apoya el diagnóstico de Graves; no demuestra que el nódulo sea hiperfuncionante."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Imaging; Recomendaciones 3 y 4",
+        "respaldo": "La ETA 2018 sugiere cintigrama tiroideo cuando coexisten nódulos e hipertiroidismo, y antes del radioyodo. La ecografía con Doppler y los TRAb apoyan el diagnóstico de Graves, pero no definen si un nódulo es autónomo.",
+        "cita": "Scintigraphy of the thyroid is suggested when thyroid nodularity coexists with hyperthyroidism, and prior to RAI therapy.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "Tirotoxicosis con nódulo: cintigrama; el nódulo caliente (capta más que el tejido vecino) confirma el nódulo tóxico y no se punciona."
+    },
+    {
+      "id": "endo-hipertiroidismo-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 38 años que, 3 semanas después de un cuadro respiratorio alto, presenta dolor cervical anterior irradiado al oído, fiebre de 38 °C y palpitaciones. Tiroides aumentada, firme y muy sensible. VHS 82 mm/h. TSH <0,01 mUI/L y T4 libre 2,5 ng/dL (VN: 0,9-1,7). Para confirmar el diagnóstico de tiroiditis subaguda, usted solicita:",
+      "alternativas": [
+        {
+          "texto": "Captación de yodo radiactivo a las 24 horas",
+          "explicacion": "En la tiroiditis la captación es baja o ausente, lo que la separa de Graves y del nódulo tóxico."
+        },
+        {
+          "texto": "Anticuerpos antirreceptor de TSH (TRAb)",
+          "explicacion": "Unos TRAb positivos apoyan Graves; negativos no confirman una tiroiditis."
+        },
+        {
+          "texto": "Punción con aguja fina de la zona dolorosa",
+          "explicacion": "La punción se usa para estudiar nódulos sospechosos, no para confirmar la causa de una tirotoxicosis."
+        },
+        {
+          "texto": "TAC de cuello con contraste yodado",
+          "explicacion": "La TAC no tiene indicación habitual en el estudio de la tirotoxicosis."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "eta2015hsc",
+        "seccion": "Diagnosing and Determining the Aetiology of Endo SHyper",
+        "respaldo": "La ETA 2015 señala que la captación de yodo radiactivo a 24 horas es baja o ausente en las tiroiditis y con hormona tiroidea exógena, a diferencia de la captación difusa de Graves y de los nódulos calientes. La ETA 2018 agrega que la TAC no tiene indicación habitual en el estudio tiroideo.",
+        "cita": "low or absent uptake in patients with thyroiditis and in those taking exogenous thyroid hormone",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637513/"
+      },
+      "puntoClave": "Tirotoxicosis con captación de 24 h baja o ausente: tiroiditis (o hormona exógena), no Graves ni nódulo tóxico."
+    },
+    {
+      "id": "endo-hipertiroidismo-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 36 años con enfermedad de Graves, que abandonó el tiamazol hace 5 meses. Al segundo día de una apendicectomía presenta fiebre de 39,8 °C, agitación y desorientación, diarrea e ictericia. FC 152 lpm en fibrilación auricular, PA 105/60 mmHg, crepitaciones en ambas bases. TSH <0,01 mUI/L y T4 libre 5,6 ng/dL. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Tiamazol y propranolol orales, con control en 48 horas",
+          "explicacion": "Hay descompensación multiorgánica (conciencia, fiebre, falla cardíaca, ictericia): es una tormenta tiroidea y no se maneja en forma ambulatoria."
+        },
+        {
+          "texto": "UCI con antitiroideo, corticoide, betabloqueo y soporte",
+          "explicacion": "La ETA 2018 indica tratamiento multimodal desde el inicio, con monitorización en UCI."
+        },
+        {
+          "texto": "Radioyodo apenas se controle la frecuencia cardíaca",
+          "explicacion": "El radioyodo no es tratamiento de la tormenta tiroidea, que exige manejo multimodal inmediato."
+        },
+        {
+          "texto": "Tiroidectomía total de urgencia en las primeras 24 horas",
+          "explicacion": "Antes de operar hay que restaurar el eutiroidismo con antitiroideos para no exacerbar la tirotoxicosis."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Thyroid Storm; Recomendaciones 16 y 25",
+        "respaldo": "La ETA 2018 describe la tormenta tiroidea como descompensación multiorgánica con compromiso de conciencia, fiebre alta, insuficiencia cardíaca, diarrea e ictericia, con mortalidad cercana al 10%. Recomienda manejo multimodal: antitiroideos, glucocorticoides, betabloqueo, enfriamiento, volemización, apoyo nutricional y respiratorio, y monitorización en UCI.",
+        "cita": "A multimodality treatment approach to GD patients with thyroid storm should be used, including ATD therapy, glucocorticoid administration",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "Tormenta tiroidea: UCI y tratamiento multimodal (antitiroideo, corticoide, betabloqueo, soporte) desde el inicio."
+    },
+    {
+      "id": "endo-hipertiroidismo-p05",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 74 años, hipertenso, hospitalizado por fibrilación auricular de inicio reciente. Se diagnostica enfermedad de Graves: TSH <0,01 mUI/L, T4 libre 2,6 ng/dL, TRAb positivos, bocio difuso, sin orbitopatía. Se anticoagula y se inician propranolol y tiamazol; a las 8 semanas está eutiroideo. Respecto del hipertiroidismo, la conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Tiamazol 12 a 18 meses y luego suspender",
+          "explicacion": "Con fibrilación auricular precipitada por el hipertiroidismo, la recidiva tras suspender expone a nuevas complicaciones cardíacas."
+        },
+        {
+          "texto": "Radioyodo como tratamiento definitivo",
+          "explicacion": "En el adulto mayor con fibrilación auricular, falla cardíaca o isquemia por hipertiroidismo, la ETA 2018 indica terapia definitiva, habitualmente radioyodo."
+        },
+        {
+          "texto": "Tiroidectomía subtotal programada",
+          "explicacion": "Si se elige cirugía, la ETA 2018 indica tiroidectomía total; y en este escenario la opción habitual es el radioyodo."
+        },
+        {
+          "texto": "Suspender tiamazol y mantener propranolol",
+          "explicacion": "El betabloqueo controla síntomas pero no trata el hipertiroidismo."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Elderly; Recomendaciones 24 y 44",
+        "respaldo": "En adultos mayores con fibrilación auricular, insuficiencia cardíaca o isquemia precipitadas por el hipertiroidismo, la ETA 2018 recomienda terapia definitiva temprana, habitualmente radioyodo, tras lograr el eutiroidismo con antitiroideos, para evitar complicaciones cardíacas por recidiva. Si se opera, la técnica es la tiroidectomía total.",
+        "cita": "Older patients who have had atrial fibrillation, cardiac failure, or cardiac ischemic symptoms precipitated by hyperthyroidism should undergo definitive therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "Graves en adulto mayor con fibrilación auricular o falla cardíaca: eutiroidismo con tiamazol y luego radioyodo."
+    },
+    {
+      "id": "endo-hipertiroidismo-p06",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 30 años, 4 meses posparto, con lactancia materna exclusiva. Tuvo enfermedad de Graves, en remisión desde hace 2 años. Consulta por palpitaciones, temblor y baja de peso. TSH <0,01 mUI/L, T4 libre 2,4 ng/dL (VN: 0,9-1,7) y TRAb elevados. Desea seguir amamantando. Según la ETA 2018, el tratamiento de elección es:",
+      "alternativas": [
+        {
+          "texto": "Propiltiouracilo, por su menor paso a la leche",
+          "explicacion": "La ETA 2018 prefiere tiamazol en la lactancia por la hepatotoxicidad del propiltiouracilo."
+        },
+        {
+          "texto": "Radioyodo, suspendiendo la lactancia una semana",
+          "explicacion": "El embarazo y la lactancia son contraindicaciones absolutas del radioyodo. La ATA 2026 exige suspender la lactancia al menos 3 meses antes de darlo."
+        },
+        {
+          "texto": "Tiamazol en dosis bajas, tomado después de amamantar",
+          "explicacion": "Pasa poco a la leche; dosis menores de 20 mg/día se consideran seguras, tomadas después de amamantar. La ATA 2026 coincide en preferir metimazol (hasta 20 mg/día)."
+        },
+        {
+          "texto": "Suspender la lactancia antes de iniciar tiamazol",
+          "explicacion": "No es necesario: a la mujer que amamanta se le ofrecen los mismos tratamientos y el tiamazol en dosis bajas es seguro."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "eta2018",
+        "seccion": "Postpartum Phase; Recomendaciones 21, 42 y 43",
+        "respaldo": "La ETA 2018 indica ofrecer a la mujer que amamanta los mismos tratamientos que al resto, salvo el radioyodo (contraindicación absoluta en embarazo y lactancia), y recomienda tiamazol por la hepatotoxicidad del propiltiouracilo. Solo pequeñas cantidades pasan a la leche: tiamazol bajo 20 mg se considera seguro, tomado después de amamantar y en dosis divididas.",
+        "cita": "MMI is recommended during lactation, given the concerns about PTU-mediated hepatotoxicity.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
+      },
+      "puntoClave": "Graves en lactancia: tiamazol bajo 20 mg/día, después de amamantar; radioyodo contraindicado."
     }
   ],
   "ejercicios": [

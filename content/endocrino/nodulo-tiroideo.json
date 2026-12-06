@@ -1,7 +1,7 @@
 {
   "id": "endo-nodulo-tiroideo",
   "especialidad": "Endocrinología",
-  "tema": "Nódulo tiroideo y cáncer diferenciado",
+  "tema": "Nódulo tiroideo y cáncer de tiroides",
   "orden": 7,
   "fuentes": [
     {
@@ -17,6 +17,20 @@
       "guia": "2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer",
       "anio": 2025,
       "url": "https://pubmed.ncbi.nlm.nih.gov/40844370/"
+    },
+    {
+      "id": "eta2023",
+      "sociedad": "ETA",
+      "guia": "2023 European Thyroid Association Clinical Practice Guidelines for thyroid nodule management",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/"
+    },
+    {
+      "id": "ata2015cmt",
+      "sociedad": "ATA",
+      "guia": "Revised American Thyroid Association Guidelines for the Management of Medullary Thyroid Carcinoma",
+      "anio": 2015,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
     }
   ],
   "resumen": {
@@ -554,6 +568,262 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
       },
       "puntoClave": "Vigilancia activa de microcarcinoma: operar si crece 3 mm o más o aparecen ganglios."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 46 años, eutiroidea (TSH 2,0 mUI/L), derivada por un nódulo en el lóbulo izquierdo. Ecografía: nódulo sólido, levemente hipoecogénico, de 1,9 cm, sin microcalcificaciones ni márgenes irregulares (EU-TIRADS 4), sin adenopatías. La PAAF informa Bethesda III. No hay test molecular disponible. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Lobectomía izquierda como cirugía diagnóstica",
+          "explicacion": "La cirugía se ofrece si la segunda PAAF vuelve a ser Bethesda III; primero se repite la punción."
+        },
+        {
+          "texto": "Repetir la PAAF del nódulo",
+          "explicacion": "En Bethesda III la ETA 2023 indica repetir la PAAF, cualquiera sea la clase EU-TIRADS."
+        },
+        {
+          "texto": "Control ecográfico en 3 a 5 años",
+          "explicacion": "Ese plazo corresponde a nódulos EU-TIRADS 3 o 4 con citología benigna (Bethesda II), no a una citología indeterminada."
+        },
+        {
+          "texto": "Cintigrama tiroideo para decidir conducta",
+          "explicacion": "El cintigrama se indica con TSH subnormal; esta paciente tiene TSH normal."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eta2023",
+        "seccion": "Tabla 1: manejo según citología (Bethesda III)",
+        "respaldo": "La ETA 2023 recomienda repetir la PAAF en todo nódulo Bethesda III, cualquiera sea su clase EU-TIRADS. Si un EU-TIRADS 4 o 5 vuelve a ser Bethesda III, se ofrece cirugía o vigilancia activa, con test molecular si está disponible. El cintigrama se reserva para TSH subnormal.",
+        "cita": "Repeat FNA should be considered in case of a first non-diagnostic sample (excluding the solitary cyst), a Bethesda class III",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/"
+      },
+      "puntoClave": "Bethesda III: repetir la PAAF; cirugía o vigilancia solo si vuelve a ser indeterminado."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 51 años, TSH 1,7 mUI/L, con un nódulo único de 2,6 cm en el lóbulo derecho: sólido, isoecogénico, sin rasgos de alta sospecha (EU-TIRADS 3). Lóbulo izquierdo normal, sin adenopatías. Sin antecedentes de radiación ni familiares con cáncer tiroideo. La PAAF informa Bethesda IV (neoplasia folicular). No hay test molecular disponible. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Control ecográfico en 3 a 5 años",
+          "explicacion": "Es el seguimiento de un EU-TIRADS 3 con citología benigna; Bethesda IV no es benigno aunque la ecografía sea de bajo riesgo."
+        },
+        {
+          "texto": "Repetir la PAAF en 3 meses",
+          "explicacion": "La repetición corresponde a Bethesda I o III; en Bethesda IV la citología no resuelve la duda."
+        },
+        {
+          "texto": "Lobectomía derecha como cirugía diagnóstica",
+          "explicacion": "En Bethesda IV se ofrece cirugía cualquiera sea la clase EU-TIRADS; con enfermedad limitada a un lóbulo, lobectomía."
+        },
+        {
+          "texto": "Tiroidectomía total seguida de radioyodo",
+          "explicacion": "No hay diagnóstico de cáncer: la cirugía inicial es diagnóstica y limitada al lóbulo comprometido."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "eta2023",
+        "seccion": "Tabla 1 (Bethesda IV) y sección de cirugía",
+        "respaldo": "La ETA 2023 indica ofrecer cirugía a todo nódulo Bethesda IV, independiente de su clase EU-TIRADS (con test molecular si existe). En la citología de potencial maligno incierto la cirugía da el diagnóstico definitivo y, si la enfermedad está limitada a un lóbulo, se recomienda lobectomía o hemitiroidectomía.",
+        "cita": "For diseases limited to one lobe, lobectomy/hemithyroidectomy is recommended.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/"
+      },
+      "puntoClave": "Bethesda IV: cirugía diagnóstica aunque la ecografía sea de bajo riesgo; lobectomía si está limitado a un lóbulo."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 58 años, eutiroidea, con un nódulo de 2,3 cm en el lóbulo derecho de sospecha ecográfica intermedia según ATA. Su primera PAAF, hace 2 años, fue Bethesda II. Por un crecimiento leve se repitió la PAAF guiada por ecografía hace 6 meses: nuevamente Bethesda II. Está asintomática. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Ecografía y nueva PAAF cada 12 meses",
+          "explicacion": "Con dos citologías benignas el riesgo de malignidad es prácticamente nulo y no se justifica rebiopsiar."
+        },
+        {
+          "texto": "Suspender la vigilancia ecográfica del nódulo",
+          "explicacion": "Tras una segunda PAAF guiada por ecografía benigna, la ATA 2015 indica que ya no corresponde vigilar el nódulo por riesgo de cáncer."
+        },
+        {
+          "texto": "Lobectomía por el crecimiento del nódulo",
+          "explicacion": "El crecimiento de un nódulo con dos citologías benignas y sin síntomas no es indicación de cirugía."
+        },
+        {
+          "texto": "Levotiroxina para frenar el crecimiento",
+          "explicacion": "La terapia supresora no se recomienda para nódulos benignos en zonas con aporte de yodo suficiente."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendaciones 23D y 25",
+        "respaldo": "Si un nódulo tuvo una segunda PAAF guiada por ecografía con citología benigna, la ATA 2015 indica que ya no corresponde la vigilancia ecográfica por riesgo de malignancia, porque ese riesgo es prácticamente nulo. Tampoco recomienda la supresión con levotiroxina de nódulos benignos.",
+        "cita": "US surveillance for this nodule for continued risk of malignancy is no longer indicated",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
+      },
+      "puntoClave": "Dos PAAF benignas (la segunda guiada por ecografía): se suspende la vigilancia del nódulo por riesgo de cáncer."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 44 años con tiroidectomía total hace 8 meses por un carcinoma papilar de 1,7 cm, intratiroideo, sin compromiso ganglionar (riesgo bajo ATA). No recibió radioyodo. Usa levotiroxina, con TSH 1,4 mUI/L, y está asintomática. Para su seguimiento, ¿qué exámenes solicita?",
+      "alternativas": [
+        {
+          "texto": "Rastreo corporal total con yodo radiactivo",
+          "explicacion": "Sin radioyodo previo no corresponde rastreo de vigilancia; en riesgo bajo con buena respuesta tampoco es rutinario."
+        },
+        {
+          "texto": "Tiroglobulina sin anticuerpos y TAC de tórax",
+          "explicacion": "Los anticuerpos antitiroglobulina deben medirse con cada tiroglobulina, y la imagen de vigilancia preferida es la ecografía cervical."
+        },
+        {
+          "texto": "Tiroglobulina, anticuerpos antitiroglobulina y ecografía cervical",
+          "explicacion": "Es el seguimiento que indica la ATA 2025: tiroglobulina con anticuerpos y ecografía del lecho y de los linfonodos cervicales."
+        },
+        {
+          "texto": "Calcitonina, CEA y ecografía cervical",
+          "explicacion": "Calcitonina y CEA son los marcadores del carcinoma medular, no del papilar."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2025",
+        "seccion": "Recomendaciones 31A, 47 y 49",
+        "respaldo": "La ATA 2025 recomienda medir tiroglobulina en terapia con levotiroxina tras la tiroidectomía total, con o sin radioyodo, siempre junto a anticuerpos antitiroglobulina cuantitativos, y usar la ecografía del lecho tiroideo y de los compartimentos cervicales como imagen de vigilancia preferida. Sin radioyodo previo no corresponde el rastreo corporal total.",
+        "cita": "Tg antibodies should be quantitatively assessed with every measurement of serum Tg.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
+      },
+      "puntoClave": "Papilar operado: tiroglobulina con anticuerpos antitiroglobulina en cada control y ecografía cervical."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-p05",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 63 años derivado por su hematólogo. En la etapificación de un linfoma, el PET-CT con FDG mostró una captación focal en el lóbulo tiroideo derecho. La ecografía confirma un nódulo sólido hipoecogénico de 1,4 cm, sin adenopatías cervicales sospechosas. TSH 2,1 mUI/L. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Repetir el PET-CT al terminar la quimioterapia",
+          "explicacion": "La captación focal ya aumenta el riesgo de cáncer; repetir el PET no reemplaza la citología."
+        },
+        {
+          "texto": "Control ecográfico en 12 meses",
+          "explicacion": "Postergar el estudio no corresponde en un nódulo de 1 cm o más con captación focal."
+        },
+        {
+          "texto": "Cintigrama tiroideo para definir funcionalidad",
+          "explicacion": "Con TSH normal el cintigrama no es el estudio inicial del nódulo."
+        },
+        {
+          "texto": "Punción con aguja fina del nódulo",
+          "explicacion": "La captación focal en un nódulo de 1 cm o más confirmado por ecografía indica PAAF."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendaciones 2C y 5A",
+        "respaldo": "Según la ATA 2015, la captación focal en el PET-FDG dentro de un nódulo confirmado por ecografía aumenta el riesgo de cáncer y se recomienda PAAF si mide 1 cm o más; la captación difusa con tiroiditis no requiere más estudio. Con TSH normal o alta, el cintigrama no es la imagen inicial.",
+        "cita": "conveys an increased risk of thyroid cancer, and FNA is recommended for those nodules ≥1 cm",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
+      },
+      "puntoClave": "Captación focal en PET-FDG con nódulo de 1 cm o más: PAAF; la captación difusa por tiroiditis no se estudia."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-p06",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 37 años operada hace 3 meses con tiroidectomía total y disección del compartimento central por un carcinoma medular de 1,8 cm. Sin antecedentes familiares de cáncer tiroideo, feocromocitoma ni hiperparatiroidismo. No se hizo estudio genético antes de la cirugía. Además de la TSH, ¿qué exámenes solicita?",
+      "alternativas": [
+        {
+          "texto": "Tiroglobulina y anticuerpos antitiroglobulina",
+          "explicacion": "Son marcadores del cáncer diferenciado de origen folicular; el medular se sigue con calcitonina y CEA."
+        },
+        {
+          "texto": "Calcitonina y CEA, sin estudio genético por ser esporádico",
+          "explicacion": "Entre 1% y 7% de los medulares aparentemente esporádicos son hereditarios; la falta de historia familiar no descarta RET."
+        },
+        {
+          "texto": "Rastreo corporal total con yodo radiactivo",
+          "explicacion": "El radioyodo no está indicado después de la tiroidectomía por carcinoma medular."
+        },
+        {
+          "texto": "Calcitonina, CEA y estudio de mutación germinal de RET",
+          "explicacion": "Calcitonina y CEA a los 3 meses de la cirugía, y RET germinal en todo medular aparentemente esporádico."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "Recomendaciones 6, 46 y 51",
+        "respaldo": "La guía ATA de carcinoma medular indica estudiar la mutación germinal de RET en todo carcinoma medular presuntamente esporádico, porque 1% a 7% son hereditarios. Calcitonina y CEA se miden a los 3 meses de la cirugía; si son indetectables o normales, cada 6 meses durante un año y luego anualmente. El radioyodo posoperatorio no está indicado.",
+        "cita": "Patients with presumed sporadic MTC should have genetic testing to detect a germline RET mutation.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "Carcinoma medular: calcitonina y CEA a los 3 meses de la cirugía, y RET germinal aunque parezca esporádico."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-p07",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 55 años con tiroidectomía total y disección cervical central y lateral derecha hace 3 meses por un carcinoma medular pT3N1b. RET germinal negativo. Asintomático y sin masas cervicales palpables. Control: calcitonina 640 pg/mL y CEA 21 ng/mL. ¿Qué estudio de imágenes corresponde solicitar?",
+      "alternativas": [
+        {
+          "texto": "Solo ecografía cervical y control en 6 meses",
+          "explicacion": "Basta con ecografía cervical cuando la calcitonina posoperatoria está elevada pero bajo 150 pg/mL."
+        },
+        {
+          "texto": "Rastreo corporal total con yodo radiactivo",
+          "explicacion": "El radioyodo no tiene indicación en el seguimiento del carcinoma medular."
+        },
+        {
+          "texto": "Ecografía cervical, TAC de tórax, RM hepática y estudio óseo",
+          "explicacion": "Con calcitonina sobre 150 pg/mL hay que buscar metástasis a distancia: cuello, tórax, hígado y hueso."
+        },
+        {
+          "texto": "Cintigrafía con MIBG como estudio inicial",
+          "explicacion": "Las cintigrafías con MIBG u otros trazadores tienen baja sensibilidad en el carcinoma medular."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "Recomendaciones 47 y 48",
+        "respaldo": "Si la calcitonina posoperatoria supera 150 pg/mL, la guía ATA de carcinoma medular indica imágenes para buscar metástasis: ecografía cervical, TAC de tórax, RM con contraste o TAC trifásica de hígado, y cintigrama óseo con RM de pelvis y esqueleto axial. Si está elevada pero bajo 150 pg/mL, examen físico y ecografía cervical, porque la enfermedad suele limitarse al cuello.",
+        "cita": "If the postoperative serum Ctn level exceeds 150 pg/mL patients should be evaluated by imaging procedures",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "Medular operado: calcitonina sobre 150 pg/mL obliga a buscar metástasis a distancia; bajo 150, ecografía cervical."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-p08",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 39 años, eutiroidea, sin antecedentes de radiación ni familiares con cáncer tiroideo. Una ecografía pedida por cervicalgia muestra un nódulo sólido, levemente hipoecogénico, de 13 mm, de márgenes regulares y sin microcalcificaciones (EU-TIRADS 4), con linfonodos normales. Según la ETA 2023, la conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "PAAF del nódulo ahora",
+          "explicacion": "En EU-TIRADS 4 la ETA 2023 indica PAAF sobre 15 mm; mide 13 mm y los linfonodos son normales. Ojo: con el patrón ATA 2015 (sospecha intermedia) se puncionaría desde 1 cm."
+        },
+        {
+          "texto": "Control ecográfico en 1 año",
+          "explicacion": "Un EU-TIRADS 4 bajo 15 mm, asintomático, se reevalúa con ecografía en 1 año."
+        },
+        {
+          "texto": "Control ecográfico en 3 a 5 años",
+          "explicacion": "Ese plazo corresponde a nódulos EU-TIRADS 2 o 3 que no se puncionan, no a un EU-TIRADS 4."
+        },
+        {
+          "texto": "Alta sin más controles",
+          "explicacion": "Solo los nódulos EU-TIRADS 2 o 3 de 5 a 10 mm no requieren más evaluación."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eta2023",
+        "seccion": "Tabla 1: indicación de PAAF y manejo de nódulos que no se puncionan; Tabla 3",
+        "respaldo": "La ETA 2023 indica PAAF según tamaño y clase EU-TIRADS: más de 10 mm en EU-TIRADS 5, más de 15 mm en EU-TIRADS 4 y más de 20 mm en EU-TIRADS 3, o ante adenopatías patológicas o sospecha de extensión extratiroidea. Un EU-TIRADS 4 asintomático menor de 15 mm se reevalúa en 1 año; los EU-TIRADS 2 y 3 de 10 a 20 mm, en 3 a 5 años.",
+        "cita": "FNA indication should be based on the following size cut-offs:",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/"
+      },
+      "puntoClave": "EU-TIRADS: PAAF sobre 10 mm (5), 15 mm (4) o 20 mm (3); un EU-TIRADS 4 bajo 15 mm se controla en 1 año."
     }
   ],
   "ejercicios": [

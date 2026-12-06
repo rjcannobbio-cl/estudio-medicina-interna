@@ -24,6 +24,13 @@
       "guia": "Clinical Practice Guidelines for the Diagnosis and Treatment of Postmenopausal Osteoporosis - 2020 Update (Camacho et al., Endocr Pract 2020;26 Suppl 1)",
       "anio": 2020,
       "url": "https://pubmed.ncbi.nlm.nih.gov/32427503/"
+    },
+    {
+      "id": "acr2022",
+      "sociedad": "American College of Rheumatology",
+      "guia": "2022 American College of Rheumatology Guideline for the Prevention and Treatment of Glucocorticoid-Induced Osteoporosis (Humphrey et al., Arthritis Care Res 2023;75:2405-2419)",
+      "anio": 2022,
+      "url": "https://rheumatology.org/glucocorticoid-induced-osteoporosis-guideline"
     }
   ],
   "resumen": {
@@ -571,6 +578,166 @@
         "enlace": "https://pro.aace.com/sites/default/files/2020-05/Vol%2026%20Supplement%201%20(May%202020)%20GL-2019-0524_0.pdf#page=14"
       },
       "puntoClave": "Toda osteoporosis requiere estudio de causas secundarias con laboratorio básico y calciuria de 24 h."
+    },
+    {
+      "id": "endo-osteoporosis-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 53 años, menopausia a los 50 años, sin fármacos ni fracturas, IMC 24. La ginecóloga le solicitó una densitometría y la deriva a medicina interna. Columna lumbar (T-score / Z-score): L1 -2,6 / -2,2; L2 -2,9 / -2,5; L3 -3,1 / -2,6; L4 -2,8 / -2,4. Cuello femoral: T-score -2,0. La interpretación más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Osteoporosis con Z-score bajo: buscar causa secundaria",
+          "explicacion": "Correcta. Un T-score de -2,5 o menos en columna diagnostica osteoporosis, y un Z-score muy bajo en una posmenopáusica obliga a una evaluación completa de causas secundarias."
+        },
+        {
+          "texto": "Osteoporosis posmenopáusica primaria, sin más estudio",
+          "explicacion": "Incorrecta. Las posmenopáusicas con Z-score muy bajo suelen tener osteoporosis secundaria y deben estudiarse."
+        },
+        {
+          "texto": "Osteopenia, porque el cuello femoral está en -2,0",
+          "explicacion": "Incorrecta. Basta un T-score de -2,5 o menos en columna lumbar, cuello femoral, fémur proximal total o radio 1/3 para diagnosticar osteoporosis."
+        },
+        {
+          "texto": "Densidad esperada para la edad; no requiere estudio",
+          "explicacion": "Incorrecta. Un Z-score de -2,0 o menos se define como bajo el rango esperado para la edad."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "aace2020",
+        "seccion": "Q1.5.1 (puntajes de densidad ósea) y Tabla 6",
+        "respaldo": "El T-score se usa para el diagnóstico en posmenopáusicas: osteoporosis con T-score de -2,5 o menos en columna lumbar, cuello femoral, fémur proximal total o radio 1/3. Un Z-score de -2,0 o menos está bajo el rango esperado para la edad, y las posmenopáusicas con Z-score muy bajo suelen tener osteoporosis secundaria y deben estudiarse de forma completa.",
+        "cita": "Postmenopausal women with very low Z-scores often have secondary osteoporosis and should undergo comprehensive evaluation for these causes",
+        "enlace": "https://pro.aace.com/sites/default/files/2020-05/Vol%2026%20Supplement%201%20(May%202020)%20GL-2019-0524_0.pdf#page=11"
+      },
+      "puntoClave": "T-score define osteoporosis; un Z-score muy bajo en una posmenopáusica sugiere osteoporosis secundaria y obliga a buscar la causa."
+    },
+    {
+      "id": "endo-osteoporosis-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 55 años con artritis reumatoide, en tratamiento con metotrexato y prednisona 10 mg/día desde hace 8 meses, derivado por reumatología. Sin fracturas; radiografía de columna sin fracturas vertebrales. Densitometría: T-score columna lumbar -2,8 y cuello femoral -2,1. FRAX ajustado por corticoides a 10 años: fractura osteoporótica mayor 16% y cadera 2,4%. Calcemia y 25-OH vitamina D normales. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Riesgo moderado: calcio, vitamina D y DMO en 1-2 años",
+          "explicacion": "Incorrecta. El FRAX cae en rango moderado, pero un T-score entre -2,5 y -3,5 lo clasifica como alto riesgo; y aun en riesgo moderado la guía ofrece tratamiento farmacológico."
+        },
+        {
+          "texto": "Riesgo muy alto: teriparatida como única opción",
+          "explicacion": "Incorrecta. No cumple criterios de muy alto riesgo: no tiene fracturas, su T-score no llega a -3,5, el FRAX no alcanza 30% o 4,5% y la dosis es menor de 30 mg/día."
+        },
+        {
+          "texto": "Riesgo alto: fármaco antiosteoporótico, más calcio y vitamina D",
+          "explicacion": "Correcta. En adultos de 40 años o más con riesgo alto se recomienda fuertemente tratamiento farmacológico por sobre calcio y vitamina D solos."
+        },
+        {
+          "texto": "Riesgo bajo: sin tratamiento mientras no se fracture",
+          "explicacion": "Incorrecta. El riesgo bajo exige T-score sobre -1,0 y FRAX de fractura mayor bajo 10% y de cadera bajo 1%."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "acr2022",
+        "seccion": "Tabla 1 y recomendaciones de tratamiento inicial",
+        "respaldo": "En adultos de 40 años o más que usan glucocorticoides, un T-score de -2,5 o menos pero mayor de -3,5 (o un FRAX ajustado de fractura mayor entre 20% y 30% o de cadera entre 3% y 4,5%) define alto riesgo; el muy alto riesgo exige fractura previa, T-score de -3,5 o menos, FRAX mayor o dosis altas de corticoides. En riesgo alto o muy alto se recomienda fuertemente tratamiento farmacológico por sobre calcio y vitamina D solos.",
+        "cita": "we strongly recommended treatment with OP therapy over treatment with calcium and vitamin D alone",
+        "enlace": "https://assets.contentstack.io/v3/assets/bltee37abb6b278ab2c/blt819db9d198ddff2f/giop-guideline-manuscript-2022.pdf#page=6"
+      },
+      "puntoClave": "Osteoporosis por corticoides: un T-score de -2,5 o menos ya es alto riesgo aunque el FRAX salga moderado, y se trata con fármaco."
+    },
+    {
+      "id": "endo-osteoporosis-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 61 años con osteoporosis posmenopáusica en tratamiento con alendronato 70 mg semanal. La deriva urología tras su tercer episodio de litiasis renal cálcica. Consume dos lácteos al día y no usa suplementos. Calcemia, PTH y creatinina normales, 25-OH vitamina D 34 ng/mL. Calciuria de 24 horas 380 mg con oxaluria normal. Para su litiasis, además de mantener el alendronato, la conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Restringir el calcio de la dieta",
+          "explicacion": "Incorrecta. La guía prefiere el calcio de la dieta por sobre los suplementos y recomienda 1.200 mg/día de calcio total en mujeres de 51 años o más."
+        },
+        {
+          "texto": "Agregar carbonato de calcio 1.000 mg/día",
+          "explicacion": "Incorrecta. La hipercalciuria puede empeorar con suplementos de calcio; en litiasis primero se estudia la causa antes de suplementar."
+        },
+        {
+          "texto": "Indicar citrato de calcio 1.000 mg/día",
+          "explicacion": "Incorrecta. El citrato de calcio se indica en litiasis con hiperoxaluria, y esta paciente tiene oxaluria normal."
+        },
+        {
+          "texto": "Indicar un diurético tiazídico",
+          "explicacion": "Correcta. Con calcemia y PTH normales, la hipercalciuria es idiopática, y la guía plantea tratarla con tiazidas."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aace2020",
+        "seccion": "Q3.3 (calcio)",
+        "respaldo": "En pacientes con litiasis renal hay que estudiar la causa del cálculo o la hipercalciuria antes de decidir el suplemento de calcio. La hipercalciuria idiopática puede tratarse con tiazidas y los cálculos con hiperoxaluria con citrato de calcio. Se prefiere el calcio de la dieta y el total no debe superar 1.500 mg/día.",
+        "cita": "Patients who are found to have idiopathic hypercalciuria may be treated with thiazide diuretics",
+        "enlace": "https://pro.aace.com/sites/default/files/2020-05/Vol%2026%20Supplement%201%20(May%202020)%20GL-2019-0524_0.pdf#page=18"
+      },
+      "puntoClave": "Osteoporosis con litiasis por hipercalciuria idiopática: tiazida, privilegiando el calcio de la dieta en vez de suplementos."
+    },
+    {
+      "id": "endo-osteoporosis-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 56 años con osteoporosis por densitometría (T-score columna -3,0 y Z-score -2,4), derivada por su ginecólogo antes de iniciar tratamiento. Refiere distensión abdominal y deposiciones blandas de años y baja de 4 kg en el último año. Hemoglobina 10,8 g/dL, VCM 74 fL, ferritina baja. Calcemia 8,6 mg/dL (VN: 8,5-10,5), fosfatasa alcalina levemente elevada, 25-OH vitamina D 14 ng/mL, PTH 92 pg/mL y calciuria de 24 horas baja. Proteínas totales y TSH normales. ¿Qué examen solicita para precisar la causa?",
+      "alternativas": [
+        {
+          "texto": "Electroforesis de proteínas y cadenas livianas",
+          "explicacion": "Incorrecta. Se pide ante sospecha de mieloma; la anemia microcítica con ferritina baja, las proteínas normales y la calciuria baja no apuntan a ese diagnóstico."
+        },
+        {
+          "texto": "Anticuerpos antitransglutaminasa",
+          "explicacion": "Correcta. Diarrea, baja de peso, ferropenia, déficit de vitamina D y calciuria baja sugieren malabsorción por enfermedad celíaca."
+        },
+        {
+          "texto": "Cortisol libre urinario",
+          "explicacion": "Incorrecta. Se pide ante sospecha de hipercortisolismo, y el cuadro no tiene elementos que lo sugieran."
+        },
+        {
+          "texto": "Triptasa sérica",
+          "explicacion": "Incorrecta. Se usa ante sospecha de mastocitosis sistémica, que no tiene apoyo clínico en este caso."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "aace2020",
+        "seccion": "Q2.1 y Tablas 12-13 (osteoporosis secundaria)",
+        "respaldo": "Los síndromes de malabsorción, incluida la enfermedad celíaca, son causa de osteoporosis secundaria. El estudio incluye calciuria de 24 horas para detectar malabsorción de calcio o hipercalciuria, y según la sospecha clínica se agregan anticuerpos de enfermedad celíaca (antitransglutaminasa), electroforesis de proteínas, cortisol libre urinario o triptasa.",
+        "cita": "Celiac antibodies or serum/urine protein electrophoresis could also be obtained.",
+        "enlace": "https://pro.aace.com/sites/default/files/2020-05/Vol%2026%20Supplement%201%20(May%202020)%20GL-2019-0524_0.pdf#page=14"
+      },
+      "puntoClave": "Osteoporosis con ferropenia, déficit de vitamina D y calciuria baja: pedir antitransglutaminasa por sospecha de enfermedad celíaca."
+    },
+    {
+      "id": "endo-osteoporosis-p05",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 67 años con acalasia en control por gastroenterología y antecedente de trombosis venosa profunda hace 3 años. Sin fracturas. Densitometría: T-score columna lumbar -2,9 y cadera total -2,6. Clearance de creatinina 68 mL/min, calcemia y 25-OH vitamina D normales. ¿Cuál es el tratamiento más adecuado para su osteoporosis?",
+      "alternativas": [
+        {
+          "texto": "Alendronato 70 mg oral semanal",
+          "explicacion": "Incorrecta. Las alteraciones esofágicas que retrasan el tránsito del comprimido, como la acalasia, contraindican los bisfosfonatos orales."
+        },
+        {
+          "texto": "Ibandronato 150 mg oral mensual",
+          "explicacion": "Incorrecta. Comparte la contraindicación de los bisfosfonatos orales en la acalasia."
+        },
+        {
+          "texto": "Ácido zoledrónico 5 mg endovenoso anual",
+          "explicacion": "Correcta. Es una opción para quienes no pueden usar terapia oral, y su clearance permite usarlo (no se da bajo 35 mL/min)."
+        },
+        {
+          "texto": "Raloxifeno 60 mg oral diario",
+          "explicacion": "Incorrecta. Está contraindicado con antecedente de enfermedad tromboembólica venosa y no ha demostrado reducir la fractura de cadera."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "aace2020",
+        "seccion": "R25, Q5.1 (contraindicaciones de bisfosfonatos orales) y Q5.4 (raloxifeno)",
+        "respaldo": "Abaloparatida, denosumab, romosozumab, teriparatida y zoledronato deben considerarse en pacientes que no pueden usar terapia oral. Las alteraciones anatómicas o funcionales del esófago que retrasan el tránsito del comprimido (acalasia, estenosis, dismotilidad) contraindican los bisfosfonatos orales, y el raloxifeno está contraindicado con antecedente de enfermedad tromboembólica venosa.",
+        "cita": "Abaloparatide, denosumab, romosozumab, teriparatide, and zoledronate should be considered for patients unable to use oral therapy",
+        "enlace": "https://pro.aace.com/sites/default/files/2020-05/Vol%2026%20Supplement%201%20(May%202020)%20GL-2019-0524_0.pdf#page=7"
+      },
+      "puntoClave": "Acalasia u otra alteración esofágica: evitar bisfosfonatos orales y usar un inyectable como ácido zoledrónico."
     }
   ],
   "ejercicios": [

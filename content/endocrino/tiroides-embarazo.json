@@ -1,0 +1,893 @@
+{
+  "id": "endo-tiroides-embarazo",
+  "especialidad": "Endocrinología",
+  "tema": "Tiroides y embarazo",
+  "orden": 17,
+  "fuentes": [
+    {
+      "id": "ata2026emb",
+      "sociedad": "ATA",
+      "guia": "American Thyroid Association 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum (Thyroid 2026;36(5):481-)",
+      "anio": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42219800/"
+    },
+    {
+      "id": "eta2014",
+      "sociedad": "ETA",
+      "guia": "2014 European Thyroid Association Guidelines for the Management of Subclinical Hypothyroidism in Pregnancy and in Children (Eur Thyroid J 2014;3:76-94)",
+      "anio": 2014,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25114871/"
+    },
+    {
+      "id": "minsal2020",
+      "sociedad": "MINSAL",
+      "guia": "Guía de Práctica Clínica Hipotiroidismo en personas de 15 años y más (GES N°76). Resumen ejecutivo",
+      "anio": 2020,
+      "url": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/hipotiroidismo-en-personas-de-15-anos-y-mas/resumen-ejecutivo/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El embarazo cambia la fisiología tiroidea y por eso las pruebas se interpretan distinto. La hCG estimula el receptor de TSH, con efecto máximo hacia el final del primer trimestre: la T4 libre sube levemente y la TSH baja, de modo que una TSH bajo 0,4 mUI/L es frecuente en embarazadas sanas. Los estrógenos aumentan la TBG desde la semana 7, con un máximo cerca de la semana 16; la T4 y la T3 totales siguen ese mismo patrón. A medida que avanza la gestación aumentan el paso de T4 al feto, la degradación de T4 por la desyodasa tipo 3 placentaria y la excreción renal de yodo, lo que eleva la demanda de hormona tiroidea; una tiroides sana se adapta, pero una con autoinmunidad o una paciente sin tiroides necesita más levotiroxina. La tolerancia inmune del embarazo baja los anticuerpos (Graves puede aquietarse) y el rebote inmune del posparto precipita la tiroiditis posparto y las recaídas de Graves. Los TRAb, el yodo, el radioyodo, los antitiroideos y las hormonas tiroideas cruzan la placenta; la TSH materna no.",
+      "esquema": [
+        "hCG, estrógenos (TBG), desyodasa placentaria, paso de T4 al feto y mayor excreción de yodo",
+        "TSH baja al final del primer trimestre, T4 total alta y mayor demanda de hormona tiroidea",
+        "Rangos propios del embarazo, más levotiroxina en hipotiroideas y rebote autoinmune en el posparto"
+      ],
+      "fuente": "ata2026emb",
+      "seccion": "Sección C: Thyroid physiology before, during, and after pregnancy (Fig. 1 y 2)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Antes del embarazo y en el posparto se usan los rangos de referencia habituales del laboratorio.",
+        "En el embarazo lo ideal son rangos de TSH y T4 libre propios del laboratorio y del trimestre. Si no existen, la ATA 2026 acepta TSH 0,1-4,0 mUI/L en el primer y segundo trimestre; en el tercero suele bastar el rango no gestacional. MINSAL usa 4,0 mUI/L como límite superior del primer trimestre. La ETA 2014 proponía límites superiores de 2,5, 3,0 y 3,5 mUI/L por trimestre.",
+        "Hipotiroidismo franco: TSH sobre el percentil 97,5 con T4 libre bajo el percentil 2,5. Subclínico: TSH alta con T4 libre normal. Hipotiroxinemia aislada: T4 libre baja con TSH normal.",
+        "Hipertiroidismo franco: TSH baja con T4 libre y/o T3 altas. Subclínico: TSH baja con T4 libre y T3 normales.",
+        "La TSH es el mejor marcador de la función tiroidea materna. Los inmunoensayos de T4 libre pueden dar valores falsamente bajos, sobre todo en la segunda mitad del embarazo; si hay dudas, manda la TSH.",
+        "Alternativa a la T4 libre: T4 total, subiendo el rango no gestacional 5% por semana desde la semana 7, hasta +50% desde la semana 16.",
+        "El hipotiroidismo leve suele ser transitorio: el subclínico persiste en solo 41% de las no tratadas al repetir el examen a las ~3 semanas.",
+        "Tirotoxicosis gestacional transitoria (hCG): TSH suprimida y T4 libre levemente alta, frecuente con hiperémesis, embarazo gemelar y al final del primer trimestre; sin bocio ni orbitopatía, TRAb negativos, relación T3 total/T4 total <20 y TSH que suele normalizarse al tercer trimestre. Graves: síntomas desde antes del embarazo, bocio difuso, orbitopatía, TRAb positivos y relación >20.",
+        "Tiroiditis posparto: disfunción autoinmune transitoria dentro de los 12 meses tras el parto (o una pérdida). Fase tirotóxica entre el 1.er y 6.º mes, fase hipotiroidea entre el 4.º y 8.º mes y recuperación en 2-3 meses más. Frente a Graves posparto: inicio más precoz, TRAb negativos, síntomas leves y tirotoxicosis de 0-3 meses."
+      ],
+      "fuente": [
+        "ata2026emb",
+        "minsal2020",
+        "eta2014"
+      ],
+      "seccion": "ATA 2026: Tabla de recomendaciones 1, Recuadro 1, Tablas 2 y 9, Sección C (Analytical considerations); MINSAL: Antecedentes; ETA 2014: Diagnosis of SCH in Pregnancy"
+    },
+    "estudio": {
+      "puntos": [
+        "ATA 2026: ofrecer TSH al confirmar el embarazo a quienes tienen riesgo: antecedente de hipo o hipertiroidismo o de tiroiditis posparto, anticuerpos positivos, síntomas o bocio, fármacos (amiodarona, litio y otros), autoinmunidad, 2 o más abortos, infertilidad, Down o Turner, radiación cervical o radioyodo, cirugía tiroidea, familiar con autoinmunidad tiroidea o déficit severo de yodo. MINSAL, en cambio, sugiere tamizaje universal con TSH en el primer trimestre.",
+        "TSH elevada: medir T4 libre y anti-TPO. En la ATA 2026 los anti-TPO ya no deciden el tratamiento del subclínico, pero orientan la causa, el riesgo de tiroiditis posparto y el seguimiento.",
+        "TSH baja: medir T4 libre y, si está alta, TRAb o TSI. Si el cuadro es claramente una tirotoxicosis gestacional (hiperémesis o embarazo gemelar sin signos de Graves), es razonable repetir TSH y T4 libre en 2-4 semanas antes de pedir TRAb.",
+        "En la hiperémesis sin otros signos de hipertiroidismo no se piden pruebas tiroideas. La ecografía no sirve para distinguir tirotoxicosis gestacional de Graves y la cintigrafía está contraindicada en el embarazo.",
+        "La T3 ayuda a caracterizar el hipertiroidismo, pero no se usa para monitorizar el tratamiento: buscar una T3 normal puede causar hipotiroidismo fetal.",
+        "Antecedente de Graves: TSH, T4 libre y TRAb en el primer trimestre. Si los TRAb superan 3 veces el límite superior, repetirlos a las 18-22 y 30-34 semanas y vigilar hipertiroidismo fetal."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "TSH",
+            "Mejor marcador materno; rango del trimestre o 0,1-4,0 mUI/L en 1.er y 2.º trimestre"
+          ],
+          [
+            "T4 libre",
+            "Puede salir falsamente baja en la segunda mitad por el ensayo"
+          ],
+          [
+            "T4 total",
+            "Sube con la TBG: hasta 1,5 veces el rango no gestacional desde la semana 16"
+          ],
+          [
+            "Anti-TPO",
+            "Riesgo de hipotiroidismo y de tiroiditis posparto; no decide la levotiroxina"
+          ],
+          [
+            "TRAb o TSI",
+            "Graves vs tirotoxicosis gestacional; >3 veces el límite superior = riesgo fetal"
+          ],
+          [
+            "Relación T3 total/T4 total",
+            ">20 sugiere Graves; <20, tirotoxicosis gestacional o tiroiditis posparto"
+          ]
+        ]
+      },
+      "fuente": [
+        "ata2026emb",
+        "minsal2020"
+      ],
+      "seccion": "ATA 2026: Tablas de recomendaciones 2, 13 y 16, Tabla 1, Recuadro 5, Flowchart 4; MINSAL: Recomendación 1"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Hipotiroidismo previo con levotiroxina: subir cerca de 25% con el test de embarazo positivo (dosis diaria mayor o dos dosis extra por semana); la mayoría necesita +25% a la semana 12 y +50% a la semana 20. Ojo con el sobretratamiento si la TSH previa era <1,5 mUI/L o la dosis >100 µg/día.",
+        "Hipotiroidismo franco nuevo: con TSH ≥6 mUI/L, levotiroxina (dosis plena 1,5-1,7 µg/kg/día más 20-30%). Con TSH <6 mUI/L se puede confirmar en 3 semanas antes de tratar.",
+        "Subclínico (ATA 2026): TSH >10 mUI/L, tratar. Leve en el primer trimestre: considerar levotiroxina en dosis baja (25-75 µg/día), pudiendo antes confirmar la TSH en 1-3 semanas. Leve después del primer trimestre: no ofrecer levotiroxina y repetir TSH en 4-6 semanas.",
+        "Subclínico según otras guías: MINSAL sugiere tratar con levotiroxina a la embarazada con hipotiroidismo subclínico, y la ETA 2014 recomendaba tratarlo con dosis inicial de 1,20 µg/kg/día.",
+        "Siempre levotiroxina sola: no usar liotironina ni extracto tiroideo en el embarazo.",
+        "Eutiroidea con anti-TPO positivos: sin levotiroxina, selenio, corticoides ni inmunoglobulina. Hipotiroxinemia aislada: sin levotiroxina (ATA 2026); evaluar hierro y riesgo de déficit de yodo.",
+        "Tirotoxicosis gestacional e hipertiroidismo subclínico: sin antitiroideos; hidratación, manejo de la hiperémesis y propranolol si hay palpitaciones.",
+        "Graves franco: tratar, con meta de T4 libre en el tercio superior del rango o levemente sobre él. PTU si se inicia antitiroideo antes de las 16 semanas; quien usa metimazol puede cambiar a PTU (relación 1:20, metimazol 5 mg = PTU 50 mg cada 12 h). Sin PTU, metimazol en la menor dosis y por el menor tiempo. Después de las 16 semanas no hay preferencia establecida.",
+        "Considerar suspender el antitiroideo al confirmar el embarazo si la paciente está eutiroidea con dosis baja (metimazol <5-10 mg/día o PTU <100-200 mg/día) desde hace más de 6 meses.",
+        "Al iniciar antitiroideo: pruebas hepáticas y hemograma basales. Bloqueo-reemplazo solo para tratar hipertiroidismo fetal en una madre hipotiroidea tras radioyodo o tiroidectomía. Tiroidectomía solo en casos excepcionales, idealmente en el segundo trimestre.",
+        "Tiroiditis posparto: en la fase tirotóxica, betabloqueador en la menor dosis eficaz (propranolol o metoprolol en lactancia) y nunca antitiroideos. En la fase hipotiroidea, levotiroxina si hay síntomas, lactancia o deseo de embarazo dentro de 6 meses; intentar retirarla a los 6-12 meses."
+      ],
+      "algoritmo": [
+        {
+          "paso": "TSH elevada en el embarazo: medir T4 libre y anti-TPO"
+        },
+        {
+          "si": "T4 libre baja (hipotiroidismo franco)",
+          "entonces": "TSH ≥6 mUI/L: iniciar levotiroxina; TSH <6: considerar confirmar en 1-3 semanas",
+          "sino": "Hipotiroidismo subclínico: si TSH >10 mUI/L, iniciar levotiroxina"
+        },
+        {
+          "si": "Subclínico leve diagnosticado en el primer trimestre",
+          "entonces": "Considerar confirmar en 1-3 semanas; si persiste, levotiroxina en dosis baja",
+          "sino": "Segundo o tercer trimestre: no tratar y repetir TSH en 4-6 semanas"
+        },
+        {
+          "paso": "Con levotiroxina: TSH cada 4 semanas hasta la mitad del embarazo y cerca de las 30 semanas; meta TSH normal y bajo 2,5 mUI/L"
+        }
+      ],
+      "fuente": [
+        "ata2026emb",
+        "minsal2020",
+        "eta2014"
+      ],
+      "seccion": "ATA 2026: Tablas de recomendaciones 9-12, 15, 17-19 y 24, Recuadro 3, Flowchart 2; MINSAL: Recomendación 9; ETA 2014: Recomendaciones 10, 14 y 16"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Con levotiroxina: TSH al confirmar el embarazo, cada ~4 semanas hasta la mitad de la gestación, al menos una vez en el tercer trimestre (cerca de las 30 semanas) y 4-6 semanas después de cada cambio de dosis. Meta: TSH normal y bajo 2,5 mUI/L. La ETA 2014 controlaba cada 4-6 semanas en el primer trimestre y una vez en el segundo y tercero.",
+        "Posparto en hipotiroidismo franco: volver a la dosis previa al embarazo y medir TSH a las 6 semanas (ATA 2026) o a las 6-8 semanas (MINSAL).",
+        "Levotiroxina iniciada en el embarazo por subclínico: MINSAL sugiere suspenderla tras el parto; la ATA 2026 propone una prueba de suspensión decidida con la paciente.",
+        "Hipertiroidismo subclínico con TSH <0,1 mUI/L: TSH y T4 libre cada 2-4 semanas, sin tratamiento.",
+        "Graves con antitiroideos: TSH y T4 libre cada 2-4 semanas y ecografía fetal mensual desde las 18-20 semanas. Si se suspendió el antitiroideo: control cada 1-2 semanas en el primer trimestre y cada 2-4 semanas después.",
+        "Graves en remisión por más de 1 año: pruebas tiroideas cada trimestre y a las 4-6 semanas y 4-6 meses posparto. El riesgo de recaída de Graves tras el parto es de 25-55%.",
+        "Tiroiditis posparto: sin levotiroxina en la fase hipotiroidea, repetir pruebas cada 4-8 semanas hasta normalizar. Una vez normal, TSH al año o antes si hay síntomas: 10-50% desarrolla hipotiroidismo permanente y la recurrencia en un embarazo siguiente es de 70%."
+      ],
+      "fuente": [
+        "ata2026emb",
+        "minsal2020",
+        "eta2014"
+      ],
+      "seccion": "ATA 2026: Tablas de recomendaciones 2, 10, 15-17, 24 y 25, Recuadro 3; MINSAL: Recomendación 10; ETA 2014: Recomendación 19"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-tiroides-embarazo-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 27 años, primigesta de 8 semanas, sin antecedentes mórbidos ni familiares de enfermedad tiroidea. Es derivada por la matrona por TSH de 6,8 mUI/L (VN: 0,4-4,5) con T4 libre normal. Asintomática, sin bocio. Se repite el examen a las 2 semanas: TSH 3,2 mUI/L, T4 libre normal y anti-TPO negativos. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Iniciar levotiroxina 50 µg/día y controlar TSH en 4 semanas",
+          "explicacion": "La segunda TSH está dentro del rango del primer trimestre (hasta 4,0 mUI/L): el subclínico no se confirmó y no hay indicación de tratar."
+        },
+        {
+          "texto": "Controlar TSH cada 4 semanas hasta las 20 semanas",
+          "explicacion": "Ese control seriado se reserva para quienes tienen factores de riesgo, como anticuerpos positivos; ella no los tiene."
+        },
+        {
+          "texto": "No iniciar levotiroxina ni controles adicionales de TSH",
+          "explicacion": "Una TSH levemente alta se normaliza a menudo al repetirla. Si se normaliza y no hay factores de riesgo, no se requiere más seguimiento."
+        },
+        {
+          "texto": "Solicitar ecografía tiroidea para decidir el tratamiento",
+          "explicacion": "La ecografía no define la indicación de levotiroxina en el embarazo; la decisión se basa en la TSH confirmada."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Subclinical hypothyroidism in preconception and pregnancy; Flowchart 2",
+        "respaldo": "La guía muestra que el hipotiroidismo subclínico del embarazo persiste en solo 41% de las no tratadas al repetir el examen a las ~3 semanas. En su algoritmo, si la TSH se normaliza al confirmar, no se indica seguimiento adicional salvo factores de riesgo.",
+        "cita": "subclinical hypothyroidism during pregnancy only persists in 41% of all untreated women upon rechecking thyroid function tests",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=25"
+      },
+      "puntoClave": "TSH alta que se normaliza al repetir, sin factores de riesgo: no tratar ni seguir controlando."
+    },
+    {
+      "id": "endo-tiroides-embarazo-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 33 años con hipotiroidismo por tiroiditis de Hashimoto, estable con levotiroxina 75 µg/día. Consulta porque tiene un test de embarazo positivo, con 5 semanas de amenorrea. Trae TSH de esta semana de 2,3 mUI/L (VN: 0,4-4,5). Asintomática, sin bocio. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Subir levotiroxina ~25% y TSH en 4 semanas",
+          "explicacion": "La mayoría necesita cerca de 25% más a la semana 12 y 50% más a la semana 20, por lo que se sube al confirmar el embarazo y se controla cada 4 semanas hasta la mitad de la gestación."
+        },
+        {
+          "texto": "Mantener la dosis, TSH bajo 2,5; control en 4 semanas",
+          "explicacion": "La TSH actual refleja el estado previo; el requerimiento sube desde temprano y esperar arriesga hipotiroidismo en el primer trimestre."
+        },
+        {
+          "texto": "Subir levotiroxina ~25% y TSH a las 30 semanas",
+          "explicacion": "El aumento es correcto, pero el control debe ser cada 4 semanas hasta la mitad del embarazo, no solo en el tercer trimestre."
+        },
+        {
+          "texto": "Mantener la dosis y pedir anti-TPO y ecografía",
+          "explicacion": "La causa ya es conocida; lo urgente es ajustar la dosis al mayor requerimiento del embarazo."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Recuadro 3 y Tabla de recomendaciones 2",
+        "respaldo": "La guía indica que la mayoría requiere un aumento de levotiroxina de ~25% a la semana 12 y ~50% a la semana 20, por lo que se debe subir cerca de 25% con el test positivo, con TSH cada 4 semanas hasta la mitad del embarazo y al menos una vez cerca de las 30 semanas.",
+        "cita": "the levothyroxine dose should thus be increased by about 25% upon a positive pregnancy test",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=21"
+      },
+      "puntoClave": "Hipotiroidea en tratamiento con test positivo: +25% de levotiroxina y TSH cada 4 semanas."
+    },
+    {
+      "id": "endo-tiroides-embarazo-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años, cursando embarazo de 30 semanas, sin antecedentes tiroideos y asintomática. En el control obstétrico: TSH 1,6 mUI/L, T4 libre 1,0 ng/dL (VN: 0,8-1,8) y T4 total 15,8 µg/dL (VN no gestacional: 5,0-12,0). Examen físico normal, sin bocio. La causa más probable de la T4 total elevada es:",
+      "alternativas": [
+        {
+          "texto": "Tirotoxicosis gestacional transitoria por hCG",
+          "explicacion": "El efecto de la hCG es máximo al final del primer trimestre y cursa con TSH baja; aquí la TSH es normal a las 30 semanas."
+        },
+        {
+          "texto": "Enfermedad de Graves de inicio en el embarazo",
+          "explicacion": "Graves daría TSH suprimida y T4 libre alta; ambas son normales."
+        },
+        {
+          "texto": "Interferencia del inmunoensayo de T4 libre",
+          "explicacion": "La interferencia afecta la T4 libre (tiende a subestimarla), no explica una T4 total alta."
+        },
+        {
+          "texto": "Aumento de la TBG inducido por estrógenos",
+          "explicacion": "La TBG sube desde la semana 7 hasta cerca de la semana 16 y la T4 total la acompaña; desde ahí se espera hasta 1,5 veces el rango no gestacional (18 µg/dL)."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Sección C: Thyroid physiology y Analytical considerations; Tabla de recomendaciones 1 (nota c)",
+        "respaldo": "La guía explica que la TBG aumenta desde la semana 7, alcanza su máximo cerca de la semana 16 y luego se estabiliza, y que las hormonas totales siguen el mismo patrón; el rango de T4 total puede ajustarse +5% por semana hasta +50% desde la semana 16.",
+        "cita": "TBG increases from week 7 of gestation to reach a peak by approximately week 16 and stabilizes thereafter",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=7"
+      },
+      "puntoClave": "La TBG sube desde la semana 7 hasta la 16: T4 total alta con TSH y T4 libre normales es fisiológica."
+    },
+    {
+      "id": "endo-tiroides-embarazo-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 23 años, primigesta de 9 semanas, sin antecedentes tiroideos, derivada desde la urgencia de maternidad por hiperémesis gravídica con baja de 3 kg en 2 semanas. Ingresó con FC 108 lpm, que bajó a 86 lpm tras hidratación y antieméticos. Sin bocio, orbitopatía ni temblor. TSH 0,03 mUI/L y T4 libre 2,0 ng/dL (VN: 0,8-1,8). La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Iniciar propiltiouracilo en dosis baja hasta las 16 semanas",
+          "explicacion": "La tirotoxicosis gestacional no se trata con antitiroideos; expondría al feto sin beneficio."
+        },
+        {
+          "texto": "Repetir TSH y T4 libre en 2-4 semanas",
+          "explicacion": "Es una presentación clara de tirotoxicosis gestacional por hCG: se maneja la hiperémesis y se repiten TSH y T4 libre en 2-4 semanas antes de pedir TRAb."
+        },
+        {
+          "texto": "Ecografía tiroidea con Doppler para descartar enfermedad de Graves",
+          "explicacion": "La ATA 2026 no sugiere la ecografía para distinguir tirotoxicosis gestacional de Graves."
+        },
+        {
+          "texto": "Solicitar cintigrafía tiroidea con tecnecio para definir la causa",
+          "explicacion": "La cintigrafía está contraindicada en el embarazo."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Flowchart 4 (nota a) y Tablas de recomendaciones 13 y 15",
+        "respaldo": "Ante una presentación clara de hipertiroidismo por hCG, como hiperémesis sin signos de Graves, la guía considera razonable repetir TSH y T4 libre en 2-4 semanas antes de medir TRAb. La tirotoxicosis gestacional no se trata con antitiroideos, la ecografía no se sugiere para diferenciarla de Graves y la cintigrafía está contraindicada.",
+        "cita": "it is reasonable to follow up with a TSH and fT4 in two to four weeks",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=29"
+      },
+      "puntoClave": "Hiperémesis con T4 libre alta sin signos de Graves: soporte y repetir pruebas en 2-4 semanas."
+    },
+    {
+      "id": "endo-tiroides-embarazo-p05",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 31 años con enfermedad de Graves diagnosticada hace 2 años, en metimazol 5 mg/día desde hace 14 meses. Sin orbitopatía y con tiroides de tamaño normal. TSH 1,4 mUI/L hace un mes y TRAb negativos hace 3 meses. Consulta con test de embarazo positivo y 5 semanas de amenorrea; asintomática. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Mantener metimazol 5 mg/día durante todo el embarazo",
+          "explicacion": "El metimazol en el primer trimestre se asocia a malformaciones más graves; con bajo riesgo de recaída conviene suspenderlo."
+        },
+        {
+          "texto": "Mantener metimazol y agregar levotiroxina para evitar hipotiroidismo",
+          "explicacion": "El esquema de bloqueo-reemplazo no se usa en el embarazo, salvo para tratar hipertiroidismo fetal en madre hipotiroidea."
+        },
+        {
+          "texto": "Programar una tiroidectomía total durante el segundo trimestre del embarazo",
+          "explicacion": "La cirugía se reserva para casos excepcionales, como intolerancia grave o falla de los antitiroideos."
+        },
+        {
+          "texto": "Suspender metimazol y controlar función tiroidea cada 1-2 semanas",
+          "explicacion": "Está eutiroidea con dosis baja por más de 6 meses y TRAb negativos: puede suspenderse, con TSH, T4 libre y examen cada 1-2 semanas en el primer trimestre."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tabla de recomendaciones 17 y Figura 5",
+        "respaldo": "La guía sugiere considerar suspender el antitiroideo al confirmar el embarazo si la mujer está eutiroidea con dosis baja (metimazol <5-10 mg/día o PTU <100-200 mg/día) por más de 6 meses, con TSH, T4 libre y examen cada 1-2 semanas en el primer trimestre y cada 2-4 semanas después.",
+        "cita": "Consider discontinuing ATD therapy for Graves’ disease upon confirmed pregnancy if the woman is euthyroid on low dose ATD",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=35"
+      },
+      "puntoClave": "Graves eutiroidea con dosis baja de antitiroideo por más de 6 meses: suspender al confirmar el embarazo y vigilar."
+    },
+    {
+      "id": "endo-tiroides-embarazo-p06",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 29 años, 3 meses posparto, con lactancia materna exclusiva. Consulta por palpitaciones y ansiedad de 2 semanas. Sin antecedentes tiroideos. FC 104 lpm, tiroides de tamaño normal sin soplo, sin orbitopatía. TSH <0,01 mUI/L, T4 libre 2,2 ng/dL (VN: 0,8-1,8), TRAb negativos y anti-TPO positivos. El tratamiento de elección es:",
+      "alternativas": [
+        {
+          "texto": "Propranolol en la menor dosis eficaz",
+          "explicacion": "Es la fase tirotóxica de una tiroiditis posparto (inicio precoz, TRAb negativos, anti-TPO positivos): solo control de síntomas con betabloqueador, compatible con lactancia."
+        },
+        {
+          "texto": "Metimazol 10 mg/día hasta normalizar la T4 libre",
+          "explicacion": "La tirotoxicosis es destructiva, no por mayor síntesis hormonal: los antitiroideos no sirven."
+        },
+        {
+          "texto": "Propiltiouracilo 100 mg cada 8 horas",
+          "explicacion": "Ningún antitiroideo está indicado en la fase tirotóxica de la tiroiditis posparto."
+        },
+        {
+          "texto": "Yodo radiactivo tras suspender la lactancia",
+          "explicacion": "No hay hiperfunción que ablacionar y el radioyodo no se ofrece en la lactancia."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tabla de recomendaciones 24, Tabla 9 y Flowchart 5",
+        "respaldo": "En la fase tirotóxica de la tiroiditis posparto, las mujeres con síntomas deben tratarse con la menor dosis eficaz de betabloqueador (propranolol o metoprolol en lactancia). No se usan antitiroideos porque el mecanismo no es un aumento de la producción hormonal.",
+        "cita": "women with hyperthyroidism-related symptoms should be treated with the lowest effective dose of a beta-blocker",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=47"
+      },
+      "puntoClave": "Tiroiditis posparto en fase tirotóxica: betabloqueador; nunca antitiroideos."
+    },
+    {
+      "id": "endo-tiroides-embarazo-01",
+      "enunciado": "Según la ATA 2026, si el laboratorio no tiene rangos de referencia por trimestre, ¿qué intervalo de TSH puede usarse en el primer y segundo trimestre del embarazo?",
+      "alternativas": [
+        {
+          "texto": "0,4-4,5 mUI/L, igual que fuera del embarazo",
+          "explicacion": "La TSH baja en el primer trimestre por efecto de la hCG; el rango no gestacional se usa en preconcepción, posparto y, en general, en el tercer trimestre."
+        },
+        {
+          "texto": "0,1-4,0 mUI/L",
+          "explicacion": "Equivale a bajar 0,4 el límite inferior y 0,5 el superior respecto del rango no gestacional."
+        },
+        {
+          "texto": "0,1-2,5 mUI/L",
+          "explicacion": "Era el rango del primer trimestre que citaba la ETA 2014; la ATA 2026 lo reemplazó."
+        },
+        {
+          "texto": "0,2-3,0 mUI/L",
+          "explicacion": "Corresponde al antiguo rango del segundo trimestre citado por la ETA 2014."
+        },
+        {
+          "texto": "0,5-2,5 mUI/L",
+          "explicacion": "Es la meta preconcepcional de TSH en mujeres tratadas con levotiroxina, no un rango de referencia."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tabla de recomendaciones 1",
+        "respaldo": "La guía prefiere rangos propios del laboratorio y del trimestre; si no existen, acepta un intervalo de TSH de 0,1-4,0 mUI/L en el primer y segundo trimestre, y en el tercero el rango no gestacional suele bastar.",
+        "cita": "a TSH reference interval of 0.1-4.0 mU/L can be used during the first and second trimesters",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=9"
+      },
+      "puntoClave": "Sin rango propio: TSH 0,1-4,0 mUI/L en primer y segundo trimestre (ATA 2026)."
+    },
+    {
+      "id": "endo-tiroides-embarazo-02",
+      "enunciado": "Mujer de 30 años con 22 semanas de embarazo, asintomática. TSH 5,4 mUI/L con T4 libre normal en dos mediciones separadas por 3 semanas; anti-TPO positivos. Según la ATA 2026, ¿cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Iniciar levotiroxina 1,2 µg/kg/día",
+          "explicacion": "Era la dosis de inicio que proponía la ETA 2014; la ATA 2026 no trata el subclínico leve diagnosticado después del primer trimestre."
+        },
+        {
+          "texto": "Iniciar levotiroxina porque los anti-TPO son positivos",
+          "explicacion": "En la ATA 2026 los anti-TPO ya no deciden el tratamiento del hipotiroidismo subclínico."
+        },
+        {
+          "texto": "Iniciar levotiroxina 25-50 µg/día y controlar TSH cada 4 semanas",
+          "explicacion": "La dosis baja se considera solo si el subclínico leve se diagnostica en el primer trimestre."
+        },
+        {
+          "texto": "Solicitar T3 libre para decidir el tratamiento",
+          "explicacion": "La T3 no tiene utilidad en la decisión del hipotiroidismo subclínico del embarazo."
+        },
+        {
+          "texto": "No ofrecer levotiroxina y repetir TSH en 4-6 semanas",
+          "explicacion": "Los ensayos clínicos no muestran beneficio de tratar después del primer trimestre. Ojo: MINSAL sugiere tratar el subclínico en embarazadas."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tabla de recomendaciones 10",
+        "respaldo": "Para el hipotiroidismo subclínico leve diagnosticado después del primer trimestre, la guía recomienda no ofrecer levotiroxina y repetir la TSH a las 4-6 semanas (recomendación fuerte, evidencia alta). Con TSH >10 mUI/L sí se trata.",
+        "cita": "levothyroxine treatment should not be offered and follow-up TSH testing can be performed after 4-6 weeks",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=23"
+      },
+      "puntoClave": "ATA 2026: subclínico leve después del primer trimestre, sin levotiroxina y TSH en 4-6 semanas."
+    },
+    {
+      "id": "endo-tiroides-embarazo-03",
+      "enunciado": "Mujer de 32 años con Graves tratado con yodo radiactivo hace 18 meses, hoy hipotiroidea y eutiroidea con levotiroxina. Cursa 11 semanas de embarazo y tiene TRAb 4 veces sobre el límite superior normal. Según la ATA 2026, ¿qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Repetir TRAb a las 18-22 y 30-34 semanas",
+          "explicacion": "Con TRAb >3 veces el límite se repiten a las 18-22 y 30-34 semanas y se vigila hipertiroidismo fetal: el feto puede hacerse hipertiroideo aunque la madre ya no tenga tiroides funcionante."
+        },
+        {
+          "texto": "No repetir TRAb porque la tiroides materna ya fue ablacionada",
+          "explicacion": "Los TRAb cruzan la placenta y estimulan la tiroides fetal; tras radioyodo pueden seguir altos por 1-3 años."
+        },
+        {
+          "texto": "Agregar metimazol a la levotiroxina desde ahora",
+          "explicacion": "El antitiroideo se agrega solo si hay que tratar o prevenir hipertiroidismo fetal, no de entrada."
+        },
+        {
+          "texto": "Suspender la levotiroxina para disminuir los TRAb",
+          "explicacion": "La levotiroxina no modifica los TRAb y suspenderla produciría hipotiroidismo materno."
+        },
+        {
+          "texto": "Solicitar cordocentesis a las 12 semanas",
+          "explicacion": "La toma de sangre fetal se considera solo si hay bocio fetal con diagnóstico dudoso, a las 20-24 semanas, por su riesgo de muerte fetal de 1-2%."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tablas de recomendaciones 16 y 19; Tabla 5",
+        "respaldo": "En embarazadas con antecedente de Graves que no usan antitiroideos y tienen TRAb o TSI >3 veces el límite en el primer trimestre, la guía recomienda repetirlos a las 18-22 y 30-34 semanas y vigilar signos de hipertiroidismo fetal; incluye a quienes recibieron radioyodo o tiroidectomía.",
+        "cita": "TRAb and/or TSI measurements should be repeated at 18-22 and 30-34 weeks",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=33"
+      },
+      "puntoClave": "Graves ablacionado con TRAb >3 veces el límite: repetir TRAb a las 18-22 y 30-34 semanas y vigilar al feto."
+    },
+    {
+      "id": "endo-tiroides-embarazo-04",
+      "enunciado": "Embarazada de 10 semanas con TSH 1,8 mUI/L y T4 libre bajo el percentil 2,5 del laboratorio, anti-TPO negativos, sin síntomas ni antecedentes hipofisarios. Según la ATA 2026, ¿cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Iniciar levotiroxina 25-50 µg/día",
+          "explicacion": "La ATA 2026 sugiere no ofrecer levotiroxina en la hipotiroxinemia aislada del primer trimestre (la ETA 2014 permitía considerarla)."
+        },
+        {
+          "texto": "Resonancia de hipófisis por sospecha de hipotiroidismo central",
+          "explicacion": "Sin antecedentes ni síntomas hipofisarios no se justifica estudio adicional de rutina."
+        },
+        {
+          "texto": "Levotiroxina solo si la T4 libre sigue baja en el segundo trimestre",
+          "explicacion": "Después del primer trimestre la levotiroxina no debe ofrecerse en la hipotiroxinemia (recomendación fuerte)."
+        },
+        {
+          "texto": "No dar levotiroxina; evaluar ferritina y riesgo de déficit de yodo",
+          "explicacion": "El déficit de hierro o yodo son factores de riesgo; se puede repetir la función tiroidea en 2-6 semanas para descartar progresión."
+        },
+        {
+          "texto": "Medir T3 total y tratar si está baja",
+          "explicacion": "La T3 no se usa para decidir tratamiento en la hipotiroxinemia del embarazo."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tabla de recomendaciones 12 e Isolated hypothyroxinemia",
+        "respaldo": "La guía sugiere no ofrecer levotiroxina en la hipotiroxinemia aislada del primer trimestre y recomienda no ofrecerla después. Propone evaluar hierro y riesgo de déficit de yodo, y repetir pruebas en 2-6 semanas si se diagnostica temprano.",
+        "cita": "For maternal isolated hypothyroxinemia diagnosed in the first trimester, do not offer levothyroxine treatment.",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=26"
+      },
+      "puntoClave": "Hipotiroxinemia aislada: sin levotiroxina; buscar déficit de hierro y de yodo."
+    },
+    {
+      "id": "endo-tiroides-embarazo-05",
+      "enunciado": "Mujer de 35 años con 7 semanas de embarazo y 2 abortos previos. TSH 2,8 mUI/L, T4 libre normal y anti-TPO positivos. Según la ATA 2026, ¿qué se recomienda?",
+      "alternativas": [
+        {
+          "texto": "Levotiroxina 50 µg/día para reducir el riesgo de aborto",
+          "explicacion": "Tres ensayos mostraron que la levotiroxina no mejora los resultados obstétricos en eutiroideas con anti-TPO positivos."
+        },
+        {
+          "texto": "Selenio 200 µg/día",
+          "explicacion": "La guía sugiere no ofrecer selenio en este escenario."
+        },
+        {
+          "texto": "No tratar y controlar TSH cada 4-6 semanas",
+          "explicacion": "Los anticuerpos positivos son factor de riesgo de hipotiroidismo y justifican el control seriado, no el tratamiento."
+        },
+        {
+          "texto": "Prednisona en dosis bajas durante el primer trimestre",
+          "explicacion": "La guía sugiere no ofrecer corticoides en eutiroideas con anticuerpos positivos."
+        },
+        {
+          "texto": "Inmunoglobulina endovenosa",
+          "explicacion": "Tampoco se recomienda; no mejora los resultados obstétricos."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tabla de recomendaciones 11 y Tabla 1",
+        "respaldo": "En embarazadas eutiroideas con anti-TPO o anti-Tg positivos la guía recomienda no ofrecer levotiroxina y sugiere no usar selenio, corticoides ni inmunoglobulina. La positividad conocida de anticuerpos indica TSH cada 4-6 semanas hasta la mitad del embarazo.",
+        "cita": "For euthyroid TPOAb and/or TgAb positive pregnant women, levothyroxine treatment should not be offered.",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=25"
+      },
+      "puntoClave": "Eutiroidea con anti-TPO positivos: sin levotiroxina; TSH seriada hasta la mitad del embarazo."
+    },
+    {
+      "id": "endo-tiroides-embarazo-06",
+      "enunciado": "Mujer de 29 años con hipotiroidismo en levotiroxina, cursando 32 semanas de embarazo, asintomática. Control: TSH 1,9 mUI/L y T4 libre por inmunoensayo 0,72 ng/dL (VN no gestacional: 0,8-1,8). ¿Cuál es la interpretación más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Hipotiroxinemia por subdosificación: aumentar la dosis de levotiroxina en 25%",
+          "explicacion": "Con TSH normal no hay subdosificación; subir la dosis arriesga sobretratamiento."
+        },
+        {
+          "texto": "Hipotiroidismo central: solicitar cortisol y ACTH",
+          "explicacion": "Una T4 libre levemente baja en la segunda mitad del embarazo con TSH normal se explica mejor por el ensayo."
+        },
+        {
+          "texto": "Malabsorción de levotiroxina: cambiar a liotironina",
+          "explicacion": "La liotironina no debe usarse en el embarazo y la TSH normal descarta malabsorción relevante."
+        },
+        {
+          "texto": "Hipotiroidismo franco: duplicar la dosis",
+          "explicacion": "El hipotiroidismo franco exige TSH elevada."
+        },
+        {
+          "texto": "Artefacto del ensayo de T4 libre: guiarse por la TSH",
+          "explicacion": "Los inmunoensayos de T4 libre pueden dar valores falsamente bajos, sobre todo en la segunda mitad; la TSH es el mejor marcador materno."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Sección C: Analytical considerations",
+        "respaldo": "La guía explica que la caída de la albúmina y el alza de ácidos grasos libres pueden dar T4 libre falsamente baja, sobre todo en la segunda mitad del embarazo, que la TSH sigue siendo el mejor marcador y que, si hay dudas con la T4 libre, debe priorizarse la TSH.",
+        "cita": "when there is concern over the correct interpretation of fT4 concentrations, the TSH result should be prioritized during evaluation",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=8"
+      },
+      "puntoClave": "Segunda mitad del embarazo: la T4 libre por inmunoensayo puede salir baja; decide la TSH."
+    },
+    {
+      "id": "endo-tiroides-embarazo-07",
+      "enunciado": "Mujer de 31 años que tuvo una tiroiditis posparto hace 10 meses, con fase hipotiroidea leve que no requirió levotiroxina. Hoy asintomática, con TSH 2,1 mUI/L. No planea otro embarazo. Según la ATA 2026, ¿qué seguimiento corresponde?",
+      "alternativas": [
+        {
+          "texto": "Alta sin controles, porque la tiroiditis posparto fue transitoria",
+          "explicacion": "Hasta la mitad de quienes se recuperan desarrolla hipotiroidismo permanente; se requiere control."
+        },
+        {
+          "texto": "TSH al año o ante síntomas de hipotiroidismo",
+          "explicacion": "Tras normalizarse, la guía indica repetir las pruebas al año o ante síntomas."
+        },
+        {
+          "texto": "TSH cada 4-8 semanas en forma indefinida",
+          "explicacion": "Ese control corresponde a la fase hipotiroidea no tratada, hasta que se normalice."
+        },
+        {
+          "texto": "Anti-TPO cada 6 meses",
+          "explicacion": "Los anticuerpos no se siguen en serie; el seguimiento es con TSH."
+        },
+        {
+          "texto": "Ecografía tiroidea anual",
+          "explicacion": "La ecografía no es el examen de seguimiento de la tiroiditis posparto."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tabla de recomendaciones 24 y Postpartum thyroiditis",
+        "respaldo": "Tras normalizarse la función tiroidea después de una tiroiditis posparto, la guía indica repetir las pruebas al año o si aparecen síntomas de hipotiroidismo, porque 10-50% evoluciona a hipotiroidismo permanente.",
+        "cita": "thyroid function testing should be repeated after one year or upon the development of any hypothyroidism-related symptoms",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=47"
+      },
+      "puntoClave": "Después de una tiroiditis posparto resuelta: TSH al año o ante síntomas."
+    },
+    {
+      "id": "endo-tiroides-embarazo-08",
+      "enunciado": "Puérpera de 30 años que inició levotiroxina 50 µg/día por hipotiroidismo subclínico diagnosticado en el primer trimestre. Según la guía GES/MINSAL 2020, ¿qué corresponde tras el parto?",
+      "alternativas": [
+        {
+          "texto": "Mantener la misma dosis durante toda la lactancia",
+          "explicacion": "En el subclínico tratado durante el embarazo, el panel MINSAL sugiere suspender la levotiroxina."
+        },
+        {
+          "texto": "Aumentar la dosis por la mayor demanda de la lactancia",
+          "explicacion": "El requerimiento baja tras el parto; no sube por la lactancia."
+        },
+        {
+          "texto": "Mantener la dosis y controlar TSH en 6 meses",
+          "explicacion": "MINSAL sugiere suspender y controlar antes, a las 6-8 semanas."
+        },
+        {
+          "texto": "Suspender la levotiroxina y controlar TSH a las 6-8 semanas",
+          "explicacion": "Es la sugerencia del panel MINSAL. La ATA 2026 propone algo equivalente: una prueba de suspensión decidida con la paciente."
+        },
+        {
+          "texto": "Reducir la dosis a la mitad y controlar TSH al año",
+          "explicacion": "No es lo que plantea la guía y el control sería demasiado tardío."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "minsal2020",
+        "seccion": "Recomendación 10 y comentarios del panel",
+        "respaldo": "MINSAL sugiere que las puérperas tratadas por hipotiroidismo clínico vuelvan a la dosis previa al embarazo; para las tratadas por subclínico, el panel sugiere suspender la levotiroxina, y en ambos casos controlar TSH a las 6-8 semanas posparto.",
+        "cita": "que recibieron levotiroxina en el contexto de un hipotiroidismo subclínico, el panel sugiere que se suspenda la levotiroxina",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2020/11/Resumen-ejecutivo-Hipotiroidismo-201928ago.pdf#page=4"
+      },
+      "puntoClave": "MINSAL: subclínico tratado en el embarazo, suspender levotiroxina tras el parto y TSH a las 6-8 semanas."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-tiroides-embarazo-e01",
+      "tipo": "vf",
+      "afirmacion": "La guía GES/MINSAL 2020 sugiere tamizaje universal con TSH en el primer trimestre del embarazo, en vez de tamizaje selectivo en grupos de riesgo.",
+      "verdadero": true,
+      "explicacion": "Es una recomendación condicional de MINSAL. La ATA 2026, en cambio, sugiere ofrecer TSH solo a las embarazadas con factores de riesgo.",
+      "fuente": {
+        "ref": "minsal2020",
+        "seccion": "Recomendación 1",
+        "respaldo": "MINSAL sugiere realizar tamizaje universal con TSH en embarazadas durante el primer trimestre por sobre el tamizaje selectivo en grupos de riesgo (condicional, certeza moderada).",
+        "cita": "el Ministerio de Salud SUGIERE realizar tamizaje universal con TSH por sobre realizar tamizaje selectivo en grupos de riesgo",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2020/11/Resumen-ejecutivo-Hipotiroidismo-201928ago.pdf#page=3"
+      },
+      "puntoClave": "Tamizaje tiroideo en el embarazo: universal según MINSAL, por riesgo según ATA 2026."
+    },
+    {
+      "id": "endo-tiroides-embarazo-e02",
+      "tipo": "vf",
+      "afirmacion": "Según la ATA 2026, la ecografía tiroidea es útil para distinguir la tirotoxicosis gestacional transitoria de la enfermedad de Graves.",
+      "verdadero": false,
+      "explicacion": "La guía no la sugiere para esa distinción. Se usan la clínica (síntomas previos, bocio, orbitopatía), los TRAb o TSI y la evolución de la TSH.",
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tabla de recomendaciones 13",
+        "respaldo": "La guía sugiere no usar la ecografía tiroidea para distinguir tirotoxicosis gestacional de Graves en embarazadas, y contraindica la cintigrafía.",
+        "cita": "Thyroid ultrasonography is not suggested as a method to distinguish GTT from Graves’ disease in pregnant women.",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=27"
+      },
+      "puntoClave": "Tirotoxicosis gestacional vs Graves: clínica y TRAb, no ecografía."
+    },
+    {
+      "id": "endo-tiroides-embarazo-e03",
+      "tipo": "vf",
+      "afirmacion": "En un embarazo normal es frecuente encontrar una TSH bajo 0,4 mUI/L, sobre todo hacia el final del primer trimestre.",
+      "verdadero": true,
+      "explicacion": "La hCG estimula el receptor de TSH con efecto máximo al final del primer trimestre: sube levemente la T4 libre y baja la TSH.",
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Sección C: Thyroid physiology before, during, and after pregnancy",
+        "respaldo": "El efecto neto de los cambios fisiológicos es un leve aumento transitorio de la T4 libre y un descenso de la TSH, máximo al final del primer trimestre; por eso una TSH bajo 0,4 mUI/L es frecuente.",
+        "cita": "Thus, in normal physiology, a TSH below 0.4 mU/L occurs frequently.",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=7"
+      },
+      "puntoClave": "TSH baja al final del primer trimestre por la hCG: puede ser fisiológica."
+    },
+    {
+      "id": "endo-tiroides-embarazo-e04",
+      "tipo": "vf",
+      "afirmacion": "En la embarazada hipotiroidea, la combinación de levotiroxina con T3 o el extracto tiroideo son alternativas aceptables a la levotiroxina sola.",
+      "verdadero": false,
+      "explicacion": "Se usa solo levotiroxina oral. Las preparaciones con T3 bajan la T4 sérica, y el cerebro fetal depende de la T4 materna.",
+      "fuente": {
+        "ref": "eta2014",
+        "seccion": "Recomendación 14",
+        "respaldo": "La ETA 2014 recomienda tratar el hipotiroidismo materno con levotiroxina oral y no usar combinaciones de levotiroxina con T3 ni extracto tiroideo. La ATA 2026 coincide.",
+        "cita": "The use of levothyroxine-T3 combinations or desiccated thyroid is not recommended.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4109520/"
+      },
+      "puntoClave": "Embarazo: solo levotiroxina; nada de T3 ni extracto tiroideo."
+    },
+    {
+      "id": "endo-tiroides-embarazo-e05",
+      "tipo": "cifra",
+      "texto": "Según la ATA 2026, si se inicia un antitiroideo en el embarazo antes de las ___ semanas, puede usarse PTU.",
+      "correcta": "16",
+      "distractores": [
+        "12",
+        "20",
+        "28"
+      ],
+      "explicacion": "Las malformaciones asociadas al metimazol son más graves que con PTU; la semana 16 marca el cierre de la piel. Después no hay preferencia establecida.",
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tabla de recomendaciones 17",
+        "respaldo": "La guía sugiere PTU si se inicia antitiroideo antes de las 16 semanas; si se requiere después, no está claro si conviene seguir con PTU o cambiar a metimazol.",
+        "cita": "PTU may be used if initiating ATD for the treatment of hyperthyroidism before 16 weeks of pregnancy.",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=35"
+      },
+      "puntoClave": "PTU antes de las 16 semanas; después, sin preferencia definida."
+    },
+    {
+      "id": "endo-tiroides-embarazo-e06",
+      "tipo": "cifra",
+      "texto": "Según la ATA 2026, al cambiar de metimazol a PTU en el embarazo se usa una relación de dosis de aproximadamente 1:___.",
+      "correcta": "20",
+      "distractores": [
+        "10",
+        "5",
+        "50"
+      ],
+      "explicacion": "Por ejemplo, metimazol 5 mg/día equivale a PTU 50 mg cada 12 horas.",
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "ATD treatment of Graves’ disease in preconception and pregnancy",
+        "respaldo": "La guía indica que al pasar de metimazol a PTU puede usarse una relación aproximada de 1:20 (metimazol 5 mg/día equivale a PTU 50 mg dos veces al día).",
+        "cita": "When switching from MMI to PTU, a dose ratio of approximately 1:20 can be used",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=37"
+      },
+      "puntoClave": "Metimazol a PTU: 1:20 (5 mg de metimazol = 50 mg de PTU cada 12 h)."
+    },
+    {
+      "id": "endo-tiroides-embarazo-e07",
+      "tipo": "cifra",
+      "texto": "Según la ATA 2026, el hipotiroidismo franco de diagnóstico nuevo en el embarazo con TSH igual o mayor de ___ mUI/L se trata sin esperar confirmación.",
+      "correcta": "6",
+      "distractores": [
+        "4",
+        "10",
+        "2,5"
+      ],
+      "explicacion": "Con TSH menor de 6 mUI/L (forma leve) puede repetirse el examen dentro de 3 semanas, porque muchas veces se normaliza.",
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tabla de recomendaciones 9",
+        "respaldo": "La guía recomienda tratar con levotiroxina el hipotiroidismo franco materno de inicio en el embarazo con TSH ≥6 mUI/L o el que persiste al repetir; con TSH <6 mUI/L sugiere que puede confirmarse en 3 semanas.",
+        "cita": "New onset maternal overt hypothyroidism during pregnancy with a TSH equal or above 6 mU/L",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=20"
+      },
+      "puntoClave": "Hipotiroidismo franco nuevo con TSH ≥6 mUI/L: levotiroxina de inmediato."
+    },
+    {
+      "id": "endo-tiroides-embarazo-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada hallazgo del primer año posparto con la conducta del algoritmo de la ATA 2026.",
+      "pares": [
+        [
+          "Hipotiroidismo franco posparto",
+          "Iniciar levotiroxina"
+        ],
+        [
+          "Hipertiroidismo subclínico posparto",
+          "Sin tratamiento, repetir en 4-8 semanas"
+        ],
+        [
+          "Tirotoxicosis, TRAb negativos, anti-TPO positivos",
+          "Betabloqueador y control clínico"
+        ],
+        [
+          "Tirotoxicosis con TRAb y anti-TPO negativos",
+          "Estudiar bocio nodular tóxico"
+        ]
+      ],
+      "explicacion": "Con tirotoxicosis y TRAb negativos se piden anti-TPO: si son positivos es tiroiditis posparto, que se maneja con betabloqueador y sin antitiroideos; si son negativos, se buscan otras causas.",
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Flowchart 5 y Postpartum thyroiditis: Treatment and management",
+        "respaldo": "En el algoritmo posparto, el hipotiroidismo franco se trata con levotiroxina, el hipertiroidismo subclínico se repite en 4-8 semanas sin tratar, la tirotoxicosis con TRAb negativos y anti-TPO positivos es tiroiditis posparto (betabloqueador) y con anti-TPO negativos se estudia bocio nodular tóxico. No se usan antitiroideos en la fase tirotóxica.",
+        "cita": "ATDs should not be used in the treatment of the thyrotoxic phase of PPT",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=49"
+      },
+      "puntoClave": "Tirotoxicosis posparto: TRAb y luego anti-TPO ordenan el diagnóstico."
+    },
+    {
+      "id": "endo-tiroides-embarazo-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada elemento del manejo de Graves en el embarazo con la indicación de la ATA 2026.",
+      "pares": [
+        [
+          "PTU",
+          "Preferido antes de 16 semanas"
+        ],
+        [
+          "Metimazol sin PTU disponible",
+          "Menor dosis por el menor tiempo"
+        ],
+        [
+          "Usuaria de antitiroideos",
+          "Ecografía fetal mensual desde 18-20 semanas"
+        ],
+        [
+          "Meta de T4 libre",
+          "Tercio superior o levemente sobre"
+        ]
+      ],
+      "explicacion": "Una T4 libre materna bajo el tercio superior se asocia a hipotiroidismo fetal, porque los antitiroideos cruzan la placenta.",
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tabla 4 y Tablas de recomendaciones 15 y 17",
+        "respaldo": "La guía prefiere PTU antes de las 16 semanas; si no hay PTU, metimazol en la menor dosis y por el menor tiempo; con antitiroideos, ecografía fetal mensual desde las 18-20 semanas; y meta de T4 libre en o levemente sobre el tercio superior del rango.",
+        "cita": "Fetal ultrasound monitoring should be performed monthly starting at 18-20 weeks gestation if the mother uses ATDs during pregnancy",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=34"
+      },
+      "puntoClave": "Graves en el embarazo: PTU temprano, T4 libre en el tercio superior y ecografía fetal mensual."
+    },
+    {
+      "id": "endo-tiroides-embarazo-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el estudio de una embarazada sin enfermedad tiroidea conocida con TSH menor de 0,1 mUI/L.",
+      "pasos": [
+        "Medir T4 libre (y T3 si cambia la conducta)",
+        "Si la T4 libre está alta, medir TRAb o TSI",
+        "Si los TRAb son positivos, iniciar antitiroideo",
+        "Con antitiroideo, controlar TSH y T4 libre cada 2-4 semanas"
+      ],
+      "explicacion": "Si la T4 libre y la T3 son normales es un hipertiroidismo subclínico: se repiten las pruebas cada 2-4 semanas sin tratar.",
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Clinical presentation and evaluation; Flowchart 4",
+        "respaldo": "La guía indica medir primero la T4 libre en la embarazada con TSH suprimida y luego TRAb o TSI si la T4 libre está alta; con Graves se trata y se controla TSH y T4 libre cada 2-4 semanas.",
+        "cita": "should initially have a fT4 concentration measured, followed by serum TRAb or TSI levels if the fT4 concentration is elevated",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=30"
+      },
+      "puntoClave": "TSH suprimida en el embarazo: T4 libre primero, TRAb después."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-tiroides-embarazo-t01",
+      "frente": "¿Cuándo sube la TBG en el embarazo?",
+      "reverso": "Desde la semana 7, con máximo cerca de la semana 16 y luego estable; la T4 y T3 totales la siguen.",
+      "ref": "ata2026emb"
+    },
+    {
+      "id": "endo-tiroides-embarazo-t02",
+      "frente": "¿Cómo ajustar el rango de T4 total en el embarazo?",
+      "reverso": "Límites no gestacionales +5% por semana desde la semana 7, hasta +50% desde la semana 16.",
+      "ref": "ata2026emb"
+    },
+    {
+      "id": "endo-tiroides-embarazo-t03",
+      "frente": "¿Riesgo de tiroiditis posparto con anti-TPO positivos?",
+      "reverso": "33-50%. Si ya tuvo una tiroiditis posparto, la recurrencia en otro embarazo es de 70%.",
+      "ref": "ata2026emb"
+    },
+    {
+      "id": "endo-tiroides-embarazo-t04",
+      "frente": "¿Meta de TSH preconcepcional en mujer tratada con levotiroxina?",
+      "reverso": "0,5-2,5 mUI/L (ATA 2026), con TSH cada 3-6 meses mientras busca embarazo.",
+      "ref": "ata2026emb"
+    },
+    {
+      "id": "endo-tiroides-embarazo-t05",
+      "frente": "¿Cuándo considerar suspender el antitiroideo al confirmar el embarazo?",
+      "reverso": "Eutiroidea con dosis baja (metimazol <5-10 mg/día o PTU <100-200 mg/día) por más de 6 meses.",
+      "ref": "ata2026emb"
+    },
+    {
+      "id": "endo-tiroides-embarazo-t06",
+      "frente": "¿Dosis de antitiroideos compatibles con lactancia (ATA 2026)?",
+      "reverso": "Hasta 20 mg/día de metimazol o 450 mg/día de PTU no afectan la función tiroidea ni el neurodesarrollo del lactante.",
+      "ref": "ata2026emb"
+    },
+    {
+      "id": "endo-tiroides-embarazo-t07",
+      "frente": "¿Ingesta de yodo recomendada en embarazo y lactancia?",
+      "reverso": "250 µg/día; suplemento de 150 µg/día si hay riesgo de déficit; evitar más de 500 µg/día.",
+      "ref": "ata2026emb"
+    },
+    {
+      "id": "endo-tiroides-embarazo-t08",
+      "frente": "¿Límites superiores de TSH por trimestre según la ETA 2014?",
+      "reverso": "Sin rango local: 2,5 mUI/L (1.er), 3,0 (2.º) y 3,5 (3.er trimestre). La ATA 2026 usa 4,0 en 1.er y 2.º trimestre.",
+      "ref": "eta2014"
+    }
+  ]
+}

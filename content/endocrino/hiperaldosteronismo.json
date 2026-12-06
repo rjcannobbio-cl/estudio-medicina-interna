@@ -534,6 +534,102 @@
         "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "HAP con adenoma: DST 1 mg para descartar cosecreción de cortisol antes de operar."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 46 años derivado desde el consultorio por HTA de 4 años en tratamiento con losartán 100 mg/día y amlodipino 10 mg/día, sin diuréticos. PA 156/98 mmHg, IMC 27 kg/m². K 3,2 mEq/L, creatinina 0,9 mg/dL. Sin otros antecedentes. ¿Qué examen solicita para evaluar hiperaldosteronismo primario?",
+      "alternativas": [
+        {
+          "texto": "TC de abdomen con protocolo suprarrenal",
+          "explicacion": "Es un paso de lateralización: va después de un tamizaje positivo y solo si se considera cirugía."
+        },
+        {
+          "texto": "Prueba de infusión salina",
+          "explicacion": "Es una prueba de supresión (confirmación). Se usa tras un tamizaje positivo con probabilidad intermedia, no como primer examen."
+        },
+        {
+          "texto": "Aldosterona y renina plasmáticas",
+          "explicacion": "Correcta. El tamizaje se hace con aldosterona y renina (concentración o actividad); un tamizaje positivo es el primer paso del estudio."
+        },
+        {
+          "texto": "Cateterismo de venas suprarrenales",
+          "explicacion": "Es el último paso de lateralización, en pacientes con diagnóstico establecido que desean cirugía."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendación 3",
+        "respaldo": "En personas con hipertensión se sugiere tamizar hiperaldosteronismo primario con aldosterona sérica o plasmática y renina plasmática (concentración o actividad). El tamizaje positivo es el primer paso; las pruebas de supresión, la TC y el cateterismo vienen después.",
+        "cita": "we suggest primary aldosteronism (PA) screening with serum/plasma aldosterone concentration and plasma renin",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
+      },
+      "puntoClave": "Primer examen ante sospecha de hiperaldosteronismo primario: aldosterona y renina plasmáticas; supresión e imágenes vienen después."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 41 años derivado desde medicina general por HTA de 3 años, controlada con amlodipino 10 mg/día (PA 132/84 mmHg). K 4,1 mEq/L. Tamizaje matinal: aldosterona 15 ng/dL (inmunoensayo) y actividad de renina plasmática 0,5 ng/mL/h. Tras conversar las opciones, desea operarse si la enfermedad fuera unilateral. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "TC suprarrenal y cateterismo de venas suprarrenales",
+          "explicacion": "Se puede ir directo a lateralizar cuando la probabilidad de enfermedad lateralizada es alta (HTA resistente o hipokalemia con exceso evidente). Este paciente normokalémico, con HTA controlada y aldosterona moderada, está en probabilidad intermedia."
+        },
+        {
+          "texto": "Prueba de supresión con infusión salina",
+          "explicacion": "Correcta. Con tamizaje positivo, probabilidad intermedia y deseo de cirugía, la guía sugiere una prueba de supresión de aldosterona antes de lateralizar."
+        },
+        {
+          "texto": "Espironolactona empírica sin más estudio",
+          "explicacion": "Es válida en quien no quiere o no puede ir a cateterismo y cirugía. Este paciente sí busca cirugía."
+        },
+        {
+          "texto": "Repetir aldosterona y renina en tres meses",
+          "explicacion": "El tamizaje ya es positivo (renina ≤1 ng/mL/h y aldosterona ≥10 ng/dL). Repetirlo solo retrasa la decisión."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendación 4 y comentarios técnicos",
+        "respaldo": "En quienes tienen tamizaje positivo se sugiere una prueba de supresión de aldosterona cuando el tamizaje indica una probabilidad intermedia de enfermedad lateralizada y el paciente quiere optar a cirugía. No se recomienda en HTA resistente o hipokalemia con exceso evidente de aldosterona, por riesgo de falsos negativos.",
+        "cita": "In individuals who screen positive for primary aldosteronism (PA), we suggest aldosterone suppression testing",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
+      },
+      "puntoClave": "Tamizaje positivo con probabilidad intermedia y deseo de cirugía: prueba de supresión de aldosterona antes de lateralizar."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 76 años con EPOC grave oxígeno-dependiente, derivada por neumología por HTA resistente con tres fármacos. K 3,3 mEq/L, creatinina 0,8 mg/dL. Aldosterona 24 ng/dL (inmunoensayo) y actividad de renina plasmática <0,2 ng/mL/h. Anestesia la considera de alto riesgo quirúrgico y ella no desea operarse. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Prueba de infusión salina para confirmar",
+          "explicacion": "Con HTA resistente e hipokalemia y exceso evidente de aldosterona, la prueba de supresión no se recomienda por falsos negativos. Además no cambiaría la conducta."
+        },
+        {
+          "texto": "TC suprarrenal y cateterismo de venas suprarrenales",
+          "explicacion": "La lateralización sirve para decidir una cirugía. Si la paciente no se operará, no cambia el manejo."
+        },
+        {
+          "texto": "Iniciar amilorida sin más estudio",
+          "explicacion": "La guía sugiere antagonistas mineralocorticoides por sobre los inhibidores del ENaC como la amilorida."
+        },
+        {
+          "texto": "Iniciar espironolactona sin más estudio",
+          "explicacion": "Correcta. Quien no quiere o no puede ir a cateterismo y adrenalectomía puede tratarse empíricamente con un antagonista mineralocorticoide según el tamizaje; la espironolactona es el de elección."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Recomendaciones 4, 5, 9 y 10 (comentarios técnicos)",
+        "respaldo": "Las personas que no quieren o no pueden someterse a cateterismo y adrenalectomía pueden tratarse empíricamente con antagonistas mineralocorticoides según el tamizaje, sin prueba de supresión. Se sugiere espironolactona por sobre otros antagonistas y antagonistas mineralocorticoides por sobre inhibidores del ENaC.",
+        "cita": "Individuals unwilling or unable to pursue adrenal venous sampling (AVS) and adrenalectomy can be empirically treated",
+        "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
+      },
+      "puntoClave": "Hiperaldosteronismo primario sin opción quirúrgica: espironolactona empírica; no hacen falta prueba de supresión ni cateterismo."
     }
   ],
   "ejercicios": [

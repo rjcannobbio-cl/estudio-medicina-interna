@@ -451,7 +451,9 @@
       "fuente": {
         "ref": "ata2026emb",
         "seccion": "Recuadro de manejo gestacional del hipotiroidismo; Tablas de recomendaciones 2 y 9",
-        "respaldo": "La guía 2026 indica que la mayoría de las mujeres con levotiroxina requiere un aumento cercano a 25% a la semana 12 y a 50% a la semana 20, por lo que sugiere aumentar alrededor de 25% al confirmar el embarazo (dosis diaria mayor o dos dosis extra por semana), con TSH cada 4 semanas hasta mitad de la gestación y al menos una vez cerca de las 30 semanas."
+        "respaldo": "La guía 2026 indica que la mayoría de las mujeres con levotiroxina requiere un aumento cercano a 25% a la semana 12 y a 50% a la semana 20, por lo que sugiere aumentar alrededor de 25% al confirmar el embarazo (dosis diaria mayor o dos dosis extra por semana), con TSH cada 4 semanas hasta mitad de la gestación y al menos una vez cerca de las 30 semanas.",
+        "cita": "the levothyroxine dose should thus be increased by about 25% upon a positive pregnancy test",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=21"
       },
       "puntoClave": "Embarazada con levotiroxina: subir cerca de 25% al test positivo y controlar TSH cada 4 semanas."
     },
@@ -484,7 +486,9 @@
       "fuente": {
         "ref": "ata2026emb",
         "seccion": "Tabla de recomendaciones 10 (declaración de buena práctica)",
-        "respaldo": "La guía 2026 establece que el hipotiroidismo subclínico materno profundo, definido como TSH mayor de 10 mUI/L, debe tratarse con levotiroxina durante el embarazo."
+        "respaldo": "La guía 2026 establece que el hipotiroidismo subclínico materno profundo, definido como TSH mayor de 10 mUI/L, debe tratarse con levotiroxina durante el embarazo.",
+        "cita": "Profound maternal subclinical hypothyroidism (i.e. a TSH >10 mU/L) during pregnancy should be treated with levothyroxine.",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=23"
       },
       "puntoClave": "Embarazo con TSH mayor de 10 mUI/L: iniciar levotiroxina."
     },
@@ -557,6 +561,198 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267409/"
       },
       "puntoClave": "Hipotiroidismo central: titular por T4 libre (mitad superior del rango), no por TSH."
+    },
+    {
+      "id": "endo-hipotiroidismo-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 79 años, hipertensa, derivada desde el CESFAM por un examen de rutina: TSH 7,8 mUI/L (VN: 0,4-4,2) y T4 libre 1,1 ng/dL (VN: 0,9-1,7). Es su primera medición de TSH. Está asintomática y no tiene bocio. Colesterol LDL 168 mg/dL. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Iniciar levotiroxina 25 µg/día por la dislipidemia",
+          "explicacion": "MINSAL sugiere no tratar con levotiroxina el hipotiroidismo subclínico asociado a hipercolesterolemia y recomienda no tratarlo en personas de 65 años o más."
+        },
+        {
+          "texto": "Repetir TSH y T4 libre, sin iniciar levotiroxina",
+          "explicacion": "Una TSH alterada siempre se repite antes de rotular. En adultos mayores puede esperarse un límite superior de 7-8 mUI/L, y aun si persiste elevada, MINSAL recomienda no tratar sobre 65 años."
+        },
+        {
+          "texto": "Iniciar levotiroxina en dosis plena de 1,6 µg/kg/día",
+          "explicacion": "Es la dosis de reemplazo completo, pensada para una TSH marcadamente elevada. Aquí la T4 libre es normal, la TSH no está confirmada y la paciente tiene 79 años."
+        },
+        {
+          "texto": "Solicitar ecografía tiroidea antes de decidir",
+          "explicacion": "La ecografía no cambia la conducta: el paso es confirmar la alteración bioquímica, y en mayores de 65 años el subclínico no se trata."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "minsal2020",
+        "seccion": "Diagnóstico: consideraciones de TSH; Recomendaciones 2 y 8",
+        "respaldo": "MINSAL indica que la TSH siempre debe repetirse ante un resultado anormal y que con la edad es esperable un límite superior de hasta 7-8 mIU/L. Además recomienda no tratar con levotiroxina el hipotiroidismo subclínico en personas de 65 años o más y sugiere no tratarlo cuando se asocia a hipercolesterolemia.",
+        "cita": "siendo incluso esperable un corte superior hasta 7-8 mIU/L en adultos mayores",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2020/11/Resumen-ejecutivo-Hipotiroidismo-201928ago.pdf#page=7"
+      },
+      "puntoClave": "TSH alterada en adulto mayor: repetir antes de rotular; sobre 65 años el subclínico no se trata (MINSAL)."
+    },
+    {
+      "id": "endo-hipotiroidismo-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años con radioterapia hipofisaria hace 5 años por un adenoma. Consulta por 4 meses de fatiga, intolerancia al frío y constipación. Al examen: piel seca, FC 56 lpm, tiroides no palpable. ¿Qué perfil tiroideo es compatible con hipotiroidismo de origen central? (VN: TSH 0,4-4,2 mUI/L; T4 libre 0,9-1,7 ng/dL)",
+      "alternativas": [
+        {
+          "texto": "TSH 14,6 mUI/L y T4 libre 0,6 ng/dL",
+          "explicacion": "TSH alta con T4 libre baja: hipotiroidismo primario, con la hipófisis respondiendo al déficit."
+        },
+        {
+          "texto": "TSH 7,1 mUI/L y T4 libre 1,2 ng/dL",
+          "explicacion": "TSH alta con T4 libre normal: hipotiroidismo subclínico, que es de origen primario."
+        },
+        {
+          "texto": "TSH 1,0 mUI/L y T4 libre 0,5 ng/dL",
+          "explicacion": "T4 libre baja con TSH normal (inapropiada para el déficit): perfil del hipotiroidismo central."
+        },
+        {
+          "texto": "TSH 0,05 mUI/L y T4 libre 1,3 ng/dL",
+          "explicacion": "TSH baja con T4 libre normal no es hipotiroidismo: en el central la T4 libre está disminuida."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "minsal2020",
+        "seccion": "Clasificación del hipotiroidismo",
+        "respaldo": "MINSAL describe el hipotiroidismo central (secundario o terciario) con TSH baja o normal-baja y hormonas tiroideas disminuidas; excepcionalmente la TSH puede estar levemente elevada pero con menor actividad biológica. La principal causa son los adenomas hipofisarios, y también la cirugía y la radioterapia.",
+        "cita": "Se caracteriza por tener TSH baja o normal límite bajo y hormonas tiroideas disminuidas.",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2020/11/Resumen-ejecutivo-Hipotiroidismo-201928ago.pdf#page=6"
+      },
+      "puntoClave": "Hipotiroidismo central: T4 libre baja con TSH baja o inapropiadamente normal; la TSH sola no lo detecta."
+    },
+    {
+      "id": "endo-hipotiroidismo-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 47 años con hipotiroidismo por tiroidectomía total (bocio multinodular benigno), estable con levotiroxina 125 µg/día y TSH 1,6 mUI/L hace 6 meses. Hace 3 meses el urólogo inició testosterona por hipogonadismo. Consulta por palpitaciones leves. TSH 0,12 mUI/L (VN: 0,4-4,2) y T4 libre 1,9 ng/dL (VN: 0,9-1,7). La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Suspender la testosterona y repetir TSH en 6 meses",
+          "explicacion": "Lo que se ajusta es la levotiroxina, no el tratamiento indicado del hipogonadismo; y 6 meses es un plazo excesivo para controlar un ajuste."
+        },
+        {
+          "texto": "Mantener la dosis y solicitar TRAb y cintigrama",
+          "explicacion": "No tiene tiroides: la tirotoxicosis leve se explica por exceso relativo de levotiroxina, no por Graves ni por un nódulo."
+        },
+        {
+          "texto": "Reducir la levotiroxina y controlar TSH en 6 semanas",
+          "explicacion": "Los andrógenos bajan la TBG y disminuyen el requerimiento de levotiroxina; se reduce la dosis y se controla la TSH en estado estable."
+        },
+        {
+          "texto": "Aumentar la levotiroxina por mayor unión a TBG",
+          "explicacion": "Es el efecto de los estrógenos, que suben la TBG. Los andrógenos la bajan, y la TSH suprimida indica exceso, no déficit."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2014",
+        "seccion": "Recomendación 3e",
+        "respaldo": "La ATA 2014 indica reevaluar la TSH en estado estable al iniciar o suspender estrógenos o andrógenos. Los estrógenos (y otros como tamoxifeno o raloxifeno) aumentan la TBG y pueden obligar a subir la levotiroxina; los andrógenos bajan la TBG y obligan a reducirla. Los ajustes de dosis se evalúan a las 4-6 semanas.",
+        "cita": "Androgens have the opposite effect and decrease the serum TBG concentrations, thus necessitating a decrease in LT4 dose",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267409/"
+      },
+      "puntoClave": "TBG: estrógenos (embarazo, terapia oral, tamoxifeno) la suben y piden más levotiroxina; andrógenos la bajan y piden menos."
+    },
+    {
+      "id": "endo-hipotiroidismo-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 41 años, sin antecedentes, consulta en el CESFAM por 5 meses de cansancio, intolerancia al frío, constipación y aumento de 3 kg de peso. Al examen: piel seca, retraso en la relajación de los reflejos aquilianos, FC 58 lpm, tiroides no palpable. IMC 26. ¿Qué examen solicita para confirmar su sospecha?",
+      "alternativas": [
+        {
+          "texto": "TSH como único examen",
+          "explicacion": "MINSAL sugiere no quedarse solo con la TSH cuando se sospecha hipotiroidismo clínico."
+        },
+        {
+          "texto": "TSH y T4 libre",
+          "explicacion": "Ante sospecha de hipotiroidismo clínico, MINSAL sugiere agregar T4 libre (o T4 total) a la TSH."
+        },
+        {
+          "texto": "TSH y anticuerpos anti-TPO",
+          "explicacion": "Los anti-TPO no se piden de rutina; su positividad indica autoinmunidad y no diagnostica hipotiroidismo."
+        },
+        {
+          "texto": "Ecografía tiroidea y TSH",
+          "explicacion": "La confirmación del hipotiroidismo es bioquímica; la ecografía no mide la función tiroidea."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "minsal2020",
+        "seccion": "Recomendación 5",
+        "respaldo": "En personas con sospecha de hipotiroidismo clínico, MINSAL sugiere medir T4 libre o T4 total además de la TSH, en vez de solo TSH. La confirmación diagnóstica es predominantemente bioquímica y los anti-TPO no se solicitan de rutina.",
+        "cita": "SUGIERE adicionar una medición de T4 libre o T4 total a la medición de TSH",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2020/11/Resumen-ejecutivo-Hipotiroidismo-201928ago.pdf#page=3"
+      },
+      "puntoClave": "Sospecha de hipotiroidismo clínico: TSH más T4 libre (MINSAL); la TSH sola no basta."
+    },
+    {
+      "id": "endo-hipotiroidismo-p05",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años derivada por su ginecólogo tras 3 abortos espontáneos de primer trimestre; hoy no está embarazada. Asintomática, tiroides de tamaño normal. TSH 6,9 mUI/L y, 2 meses después, 7,3 mUI/L (VN: 0,4-4,2), con T4 libre normal en ambas mediciones. ¿Qué examen solicita para completar el estudio?",
+      "alternativas": [
+        {
+          "texto": "Anticuerpos antiperoxidasa (anti-TPO)",
+          "explicacion": "Hipotiroidismo subclínico persistente en una mujer con abortos recurrentes: es el grupo en que MINSAL sugiere medir anti-TPO."
+        },
+        {
+          "texto": "Anticuerpos antirreceptor de TSH",
+          "explicacion": "Los TRAb son marcadores de enfermedad de Graves, no del hipotiroidismo autoinmune."
+        },
+        {
+          "texto": "Captación tiroidea de 24 horas",
+          "explicacion": "La captación se usa para diferenciar causas de tirotoxicosis; no aporta en el hipotiroidismo subclínico."
+        },
+        {
+          "texto": "Ecografía tiroidea con Doppler",
+          "explicacion": "No es el examen que la guía indica para completar el estudio del subclínico persistente."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "minsal2020",
+        "seccion": "Recomendación 6 y comentario del panel",
+        "respaldo": "En hipotiroidismo subclínico persistente (TSH elevada en 2 o más mediciones con T4 libre normal), MINSAL sugiere medir anticuerpos anti-TPO; el panel precisa que se benefician las mujeres con antecedente de infertilidad o abortos recurrentes.",
+        "cita": "que se beneficiarían de realizar examen anti-TPO son mujeres con antecedentes de infertilidad o con abortos recurrentes",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2020/11/Resumen-ejecutivo-Hipotiroidismo-201928ago.pdf#page=3"
+      },
+      "puntoClave": "Subclínico persistente con infertilidad o abortos a repetición: pedir anti-TPO (MINSAL)."
+    },
+    {
+      "id": "endo-hipotiroidismo-p06",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 29 años, 3 semanas posparto, con lactancia materna. En el primer trimestre se le diagnosticó hipotiroidismo subclínico (TSH 6,2 mUI/L con T4 libre normal) y recibió levotiroxina 50 µg/día durante el embarazo, con TSH en meta. Antes del embarazo no usaba fármacos. Según la guía GES/MINSAL 2020, respecto de la levotiroxina la conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Mantenerla mientras dure la lactancia",
+          "explicacion": "MINSAL sugiere suspenderla en el subclínico tratado durante el embarazo, sin excepción por lactancia. La ATA 2026 sí pondera la lactancia al decidir con la paciente cuándo hacer la prueba de suspensión."
+        },
+        {
+          "texto": "Suspenderla y controlar TSH a las 6-8 semanas posparto",
+          "explicacion": "Es lo que sugiere el panel de MINSAL para el subclínico tratado en el embarazo, con TSH de control a las 6-8 semanas. La ATA 2026 también propone una prueba de suspensión, con TSH unas 6 semanas después."
+        },
+        {
+          "texto": "Mantenerla de por vida por riesgo de progresión",
+          "explicacion": "No hay indicación de tratamiento indefinido: el subclínico fuera del embarazo no se trata de rutina."
+        },
+        {
+          "texto": "Reducirla a la mitad y controlar TSH en 6 meses",
+          "explicacion": "Volver a la dosis previa corresponde al hipotiroidismo clínico; esta paciente no usaba levotiroxina antes del embarazo."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "minsal2020",
+        "seccion": "Recomendación 10 y comentarios del panel",
+        "respaldo": "MINSAL sugiere que la puérpera tratada por hipotiroidismo clínico vuelva a la dosis previa al embarazo; si recibió levotiroxina por hipotiroidismo subclínico, el panel sugiere suspenderla. En ambos casos considera útil un control de TSH a las 6-8 semanas posparto.",
+        "cita": "que recibieron levotiroxina en el contexto de un hipotiroidismo subclínico, el panel sugiere que se suspenda la levotiroxina",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2020/11/Resumen-ejecutivo-Hipotiroidismo-201928ago.pdf#page=4"
+      },
+      "puntoClave": "Posparto: subclínico tratado en el embarazo → suspender levotiroxina; clínico → volver a la dosis previa. TSH a las 6-8 semanas."
     }
   ],
   "ejercicios": [

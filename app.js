@@ -124,7 +124,9 @@ function textoItem(it) {
 function enlaceProfundo(f, fuente) {
   const base = (f && f.enlace) || fuente.url || '';
   if (!base || !f || !f.cita || /\.pdf($|[#?])/i.test(base) || /#page=/i.test(base)) return base;
-  const palabras = f.cita.replace(/\s+/g, ' ').trim().split(' ');
+  // Solo los espacios normales separan palabras: los espacios finos o duros
+  // (entre número y unidad) se conservan para que calcen con la página.
+  const palabras = f.cita.replace(/[ \t\r\n]+/g, ' ').trim().split(' ');
   const cod = s => encodeURIComponent(s).replace(/-/g, '%2D');
   const directiva = palabras.length > 10
     ? 'text=' + cod(palabras.slice(0, 5).join(' ')) + ',' + cod(palabras.slice(-4).join(' '))
@@ -251,8 +253,8 @@ function nLecciones(n) {
   const llenas = Math.floor(n / POR_LECCION);
   return n % POR_LECCION >= 3 ? llenas + 1 : llenas;
 }
-function leccionesDe(t) {
-  const orden = mezclar(t.items, azarConSemilla(t.id));
+function partirEnLecciones(orden) {
+  if (!orden.length) return [];
   const total = nLecciones(orden.length);
   const grupos = [];
   for (let i = 0; i < total; i++) {
@@ -260,6 +262,21 @@ function leccionesDe(t) {
     grupos.push(orden.slice(i * POR_LECCION, fin));
   }
   return grupos;
+}
+// Las preguntas estilo prueba van en lecciones aparte, al final del camino,
+// para que agregarlas no cambie las lecciones que ya existían.
+function leccionesDe(t) {
+  const base = t.items.filter(it => it.estilo !== 'prueba');
+  const prueba = t.items.filter(it => it.estilo === 'prueba');
+  const grupos = partirEnLecciones(mezclar(base, azarConSemilla(t.id)));
+  const inicioPrueba = grupos.length;
+  grupos.push(...partirEnLecciones(mezclar(prueba, azarConSemilla(t.id + ':prueba'))));
+  grupos.inicioPrueba = inicioPrueba;
+  return grupos;
+}
+function totalLecciones(meta) {
+  const nPrueba = meta.nPrueba || 0;
+  return nLecciones(totalItems(meta) - nPrueba) + (nPrueba ? nLecciones(nPrueba) : 0);
 }
 function leccionesHechas(id) { return progreso.lecciones[id] || 0; }
 
@@ -380,6 +397,10 @@ async function empezar(modo, temaId, extra) {
   } else if (modo === 'dificil') {
     items = mezclar(dificiles(await cargarTema(temaId)));
     titulo = 'Repaso difícil';
+  } else if (modo === 'prueba') {
+    await cargarTodos();
+    items = elegirItems(Object.values(temas).flatMap(t => t.items).filter(it => it.estilo === 'prueba'), PREGUNTAS_POR_RONDA);
+    titulo = 'Estilo prueba';
   } else if (modo === 'repetir') {
     await cargarTodos();
     const ids = new Set(extra || []);
@@ -441,7 +462,7 @@ function vistaRonda() {
 
 function htmlOpcion(x) {
   const it = x.it, r = x.r;
-  return `<p class="enunciado">${txt(it.enunciado)}</p>
+  return `${it.estilo === 'prueba' && ronda.modo !== 'prueba' ? '<p class="consigna">Estilo prueba</p>' : ''}<p class="enunciado">${txt(it.enunciado)}</p>
     <ol class="alternativas">${x.orden.map((orig, pos) => {
       let c = '';
       if (r) c = orig === it.correcta ? 'correcta' : orig === r.elegida ? 'elegida-mal' : 'apagada';
@@ -821,7 +842,7 @@ function siguienteLeccion() {
   let mejor = null;
   for (const t of todosLosTemas()) {
     const hechas = leccionesHechas(t.id);
-    const total = nLecciones(totalItems(t));
+    const total = totalLecciones(t);
     if (hechas > 0 && hechas < total) {
       const ult = Math.max(0, ...t.ids.map(q => (progreso.q[q] || {}).last || 0));
       if (!mejor || ult > mejor.ult) mejor = { t, hechas, ult };
@@ -870,7 +891,7 @@ function listaTemas(destino) {
       let detalle = '';
       if (conNivel) {
         const { nivel } = nivelTema(t.id);
-        const hechas = leccionesHechas(t.id), total = nLecciones(totalItems(t));
+        const hechas = leccionesHechas(t.id), total = totalLecciones(t);
         detalle = `<span class="estado">${barraNivel(nivel)} Nivel ${nivel} · ${hechas >= total ? 'lecciones completas' : `lección ${hechas + 1} de ${total}`}</span>`;
       }
       return `<li><button data-ir="#/${destino}/${esc(t.id)}">
@@ -881,7 +902,11 @@ function listaTemas(destino) {
     return `${esps.length > 1 ? `<h2 style="margin-top:28px">${esc(e.nombre)}</h2>` : ''}<ul class="lista">${items}</ul>`;
   }).join('');
   const sub = esps.length === 1 ? `<p class="tenue" style="margin-top:6px">${esc(esps[0].nombre)}</p>` : '';
-  app.innerHTML = `<h1>${destino === 'tema' ? 'Temas' : 'Resúmenes'}</h1>${sub}${bloques}`;
+  const nPrueba = todosLosTemas().reduce((n, t) => n + (t.nPrueba || 0), 0);
+  const accesoPrueba = destino === 'tema' && nPrueba
+    ? `<button class="btn secundario acceso-prueba" data-accion="prueba">Preguntas estilo prueba<small>${Math.min(PREGUNTAS_POR_RONDA, nPrueba)} casos clínicos de todos los temas, con 4 alternativas</small></button>`
+    : '';
+  app.innerHTML = `<h1>${destino === 'tema' ? 'Temas' : 'Resúmenes'}</h1>${sub}${accesoPrueba}${bloques}`;
 }
 
 async function vistaTema(id) {
@@ -897,7 +922,7 @@ async function vistaTema(id) {
     return `<li class="${estado}">
       <button data-accion="leccion" data-tema="${esc(id)}" data-leccion="${i}" ${estado === 'bloqueada' ? 'disabled' : ''}>
         <span class="nodo">${estado === 'hecha' ? '✓' : i + 1}</span>
-        <span class="txt-leccion">Lección ${i + 1}<small>${plural(l.length, 'ejercicio', 'ejercicios')} · ${etiqueta}</small></span>
+        <span class="txt-leccion">Lección ${i + 1}${i >= lecciones.inicioPrueba ? ' · estilo prueba' : ''}<small>${plural(l.length, 'ejercicio', 'ejercicios')} · ${etiqueta}</small></span>
       </button></li>`;
   }).join('');
   const nTarjetas = (t.tarjetas || []).length;
@@ -1109,6 +1134,7 @@ app.addEventListener('click', e => {
     case 'practicar': return empezar('practica', a.dataset.tema || null);
     case 'leccion': return empezar('leccion', a.dataset.tema, Number(a.dataset.leccion));
     case 'errores': return empezar('errores');
+    case 'prueba': return empezar('prueba');
     case 'repetir': return empezar('repetir', null, ronda.items.filter(x => x.r && !x.r.ok).map(x => x.it.id));
     case 'saltar': return empezar('saltar', a.dataset.tema);
     case 'dificil': return empezar('dificil', a.dataset.tema);

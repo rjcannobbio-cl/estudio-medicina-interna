@@ -105,3 +105,46 @@ Reglas:
 ```
 
 - `frente` máximo 12 palabras, `reverso` máximo 25 palabras. Sin repetir textualmente un `puntoClave`.
+
+## 4. Preguntas estilo prueba (`estilo: "prueba"`)
+
+Preguntas de opción múltiple que imitan el formato de las pruebas reales del concurso. Van en el mismo
+arreglo `preguntas`, con el mismo esquema, más el campo `"estilo": "prueba"`. Id: `<id-del-tema>-p01`, `-p02`…
+
+Cómo es una pregunta de la prueba (ejemplo real, no copiar):
+> Mujer de 32 años, sin fármacos. Menarquia a los 12 años, ciclos de 50 a 90 días desde entonces,
+> Ferriman de 18 puntos, IMC 35. Ecografía ginecológica normal y perfil androgénico normal.
+> El diagnóstico más probable es: a) Hiperplasia suprarrenal congénita b) Hiperandrogenismo periférico
+> c) SOP fenotipo B d) Prolactinoma
+
+Reglas:
+- **Exactamente 4 alternativas.** `correcta` de 0 a 3. Variar su posición.
+- **Caso clínico breve con datos que hay que integrar**: edad, sexo, antecedentes, síntomas con su
+  evolución en el tiempo, examen físico con cifras (IMC, PA, puntajes), laboratorio e imágenes con valores.
+  Incluir datos normales que sirven para descartar diagnósticos (como "ecografía normal").
+- La pregunta va al final y es una de estas: "¿El diagnóstico más probable es?", "¿La conducta más
+  adecuada es?", "¿El examen que corresponde solicitar es?", "¿El tratamiento de elección es?",
+  "¿La causa más probable es?".
+- Distractores = diagnósticos diferenciales o conductas que un estudiante podría elegir si integra mal
+  un dato. Nada absurdo. Una sola alternativa defendible según la guía.
+- Sin pistas de forma: largos parecidos, misma estructura gramatical.
+- Texto en minúsculas normales (no en mayúsculas como la prueba original).
+- Explicación por alternativa, `fuente` con `cita` + `enlace` (reglas de la sección 1) y `puntoClave`, igual que el resto.
+
+### Rasgos de las pruebas reales (de 59 preguntas de pruebas anteriores)
+- Tipos: conducta 27%, examen a pedir 25%, dato puntual o definición 20%, diagnóstico más probable 14%,
+  interpretación de laboratorio 7%, tratamiento 7%. Repartir así, priorizando conducta y examen a pedir.
+- 7 de cada 10 son casos clínicos, en este orden: edad y sexo, antecedentes, quién deriva (matrona,
+  consultorio, urólogo, radiólogo), síntomas, examen físico, exámenes. La lectora es la internista que recibe la derivación.
+- Valor normal entre paréntesis solo cuando el dato está cerca del límite y hay que interpretarlo
+  ("TSH 8,4 uUI/mL (VN: 0,5-5,0)"); se omite si es evidente (calcio 14, sodio 123). Unidades chilenas,
+  coma decimal. Vocabulario de informe: TIRADS, Bethesda, unidades Hounsfield, T-score y Z-score por vértebra.
+- Cierre con fórmula corta: "La conducta más adecuada es:", "¿Qué examen solicita para…?",
+  "El diagnóstico más probable es:", "Usted:". Ocasionalmente pregunta negativa con la palabra clave en mayúscula ("NO").
+- Distractores típicos: pasos del mismo algoritmo en otro orden (tamizaje vs confirmación vs localización);
+  conductas escaladas hasta un exceso (repetir / tratar / cirugía / PET-CT o biopsia); alternativas que
+  difieren solo en plazo o dosis; diferenciales del mismo cuadro; alternativas que son minicasos (cada una
+  un paciente distinto, solo uno cumple); cuatro perfiles de laboratorio para elegir el compatible.
+- Largo: casos de 40 a 90 palabras; preguntas directas de 12 a 25; alternativas de 2 a 10 palabras
+  (minicasos 15 a 25).
+- Las preguntas deben ser ORIGINALES: inspiradas en este estilo, nunca copiadas de una prueba real.

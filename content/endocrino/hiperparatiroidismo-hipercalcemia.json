@@ -558,6 +558,134 @@
         "enlace": "https://academic.oup.com/jcem/article/108/3/507/6916871"
       },
       "puntoClave": "Hipercalcemia por calcitriol (linfoma): glucocorticoides; si no basta, agregar antirresortivo."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-p01",
+      "estilo": "prueba",
+      "enunciado": "¿Cuál de los siguientes pacientes con hiperparatiroidismo primario asintomático cumple un criterio de paratiroidectomía según el Quinto Workshop Internacional? Todos tienen imagen renal sin litiasis y evaluación vertebral sin fracturas. (Calcio VN: 8,5-10,2 mg/dL)",
+      "alternativas": [
+        {
+          "texto": "Mujer de 62 años, calcio 10,9 mg/dL, T-score mínimo -2,2, clearance de creatinina 72 mL/min y calciuria 210 mg/24 h",
+          "explicacion": "No cumple ninguno: el calcio está 0,7 mg/dL sobre el límite, el T-score no llega a -2,5, el clearance es ≥60 y la calciuria no supera 250 mg/24 h."
+        },
+        {
+          "texto": "Hombre de 58 años, calcio 10,8 mg/dL, T-score mínimo -1,9, clearance de creatinina 68 mL/min y calciuria 280 mg/24 h",
+          "explicacion": "No cumple: en hombres la hipercalciuria se define sobre 300 mg/24 h; 280 solo alcanzaría el umbral femenino."
+        },
+        {
+          "texto": "Mujer de 64 años, calcio 10,6 mg/dL, T-score -1,7 en columna y -2,6 en tercio distal del radio, clearance de creatinina 75 mL/min",
+          "explicacion": "Correcta. Un T-score ≤-2,5 en cualquier sitio, incluido el tercio distal del radio, es criterio quirúrgico aunque la columna y el calcio no lo sean."
+        },
+        {
+          "texto": "Hombre de 52 años, calcio 11,1 mg/dL, T-score mínimo -1,5, clearance de creatinina 64 mL/min y calciuria 240 mg/24 h",
+          "explicacion": "No cumple: el calcio está 0,9 mg/dL sobre el límite (se exige más de 1), tiene más de 50 años y el resto es normal."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Recomendación 5.1 (indicaciones quirúrgicas en HPTP asintomático) y Tabla 2",
+        "respaldo": "Son criterios de cirugía: calcio >1 mg/dL sobre el límite superior; T-score ≤-2,5 en cualquier sitio (columna lumbar, cadera total, cuello femoral o tercio distal del radio) o fractura vertebral; clearance o VFG <60 mL/min, litiasis o nefrocalcinosis, calciuria >250 mg/día en mujeres o >300 mg/día en hombres; y edad <50 años.",
+        "cita": "Bone mineral density (BMD) by T‐score ≤ −2.5 at any site",
+        "enlace": "https://academic.oup.com/jbmr/article/37/11/2293/7512381"
+      },
+      "puntoClave": "T-score ≤-2,5 en cualquier sitio, incluido el radio distal, basta para indicar cirugía en el HPTP asintomático."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 66 años, derivada desde consultorio por PTH elevada en el estudio de una osteopenia. Sin litiasis ni fármacos. Calcio corregido 9,0 mg/dL (VN: 8,5-10,2), fósforo 2,9 mg/dL, PTH 118 pg/mL (VN: 15-65), 25-OH vitamina D 11 ng/mL, creatinina 0,8 mg/dL y calciuria 60 mg/24 h. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Reponer vitamina D y luego repetir calcio y PTH",
+          "explicacion": "Correcta. Con calcio normal y 25-OH vitamina D muy baja, la PTH alta es secundaria al déficit; hay que corregirlo antes de plantear un HPTP normocalcémico."
+        },
+        {
+          "texto": "Plantear HPTP normocalcémico y pedir cintigrafía con sestamibi",
+          "explicacion": "El HPTP normocalcémico solo se diagnostica tras descartar las causas secundarias, entre ellas el déficit de vitamina D; además, las imágenes son para localizar antes de una cirugía ya decidida."
+        },
+        {
+          "texto": "Derivar a paratiroidectomía por la PTH elevada",
+          "explicacion": "No hay diagnóstico de HPTP: la paciente es normocalcémica y tiene una causa clara de hiperparatiroidismo secundario."
+        },
+        {
+          "texto": "Iniciar cinacalcet y controlar el calcio en un mes",
+          "explicacion": "Bajar la PTH con un calcimimético no trata la causa, que es el déficit de vitamina D."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Recomendación 1.3 y diagnóstico diferencial del HPTP normocalcémico",
+        "respaldo": "El HPTP normocalcémico exige calcio total e iónico normales con PTH elevada en al menos dos ocasiones en 3 a 6 meses, después de descartar todas las causas de hiperparatiroidismo secundario, como la enfermedad renal crónica, el déficit de vitamina D y la malabsorción de calcio.",
+        "cita": "after all alternative causes for secondary hyperparathyroidism have been ruled out",
+        "enlace": "https://academic.oup.com/jbmr/article/37/11/2293/7512381"
+      },
+      "puntoClave": "PTH alta con calcio normal y vitamina D baja: reponer vitamina D y repetir antes de hablar de HPTP normocalcémico."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 57 años con hiperparatiroidismo primario pesquisado en un control: calcio 10,9 mg/dL (VN: 8,5-10,2) y PTH 96 pg/mL. Asintomático, sin cólicos renales previos. DMO de tres sitios con T-score mínimo de -1,8, VFA sin fracturas, clearance de creatinina 82 mL/min y calciuria 210 mg/24 h. ¿Qué examen solicita para completar la evaluación?",
+      "alternativas": [
+        {
+          "texto": "Cintigrafía paratiroidea con sestamibi",
+          "explicacion": "Las imágenes paratiroideas no hacen el diagnóstico ni deciden la cirugía; se piden para localizar cuando ya se decidió operar."
+        },
+        {
+          "texto": "PTHrP plasmático",
+          "explicacion": "Con PTH elevada la hipercalcemia es mediada por PTH; la PTHrP orienta a hipercalcemia maligna con PTH suprimida."
+        },
+        {
+          "texto": "1,25-dihidroxivitamina D sérica",
+          "explicacion": "La evaluación recomendada incluye 25-OH vitamina D, no 1,25-dihidroxivitamina D."
+        },
+        {
+          "texto": "Imagen renal: ecografía, TC o radiografía",
+          "explicacion": "Correcta. Hasta 22% de los HPTP asintomáticos tiene litiasis silente, que sería indicación quirúrgica; por eso se recomienda imagen renal a todos."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Recomendación 3.3 (evaluación renal) y manifestaciones renales",
+        "respaldo": "La evaluación renal del HPTP incluye VFG o clearance de creatinina, calciuria de 24 horas e imagen para litiasis o nefrocalcinosis. Como hasta un 22% de los pacientes asintomáticos tiene cálculos silentes, se recomienda imagen renal (TC, ecografía o radiografía) en todos.",
+        "cita": "renal imaging is recommended in patients with PHPT",
+        "enlace": "https://academic.oup.com/jbmr/article/37/11/2293/7512381"
+      },
+      "puntoClave": "Todo HPTP, aunque sea asintomático, necesita imagen renal: la litiasis silente es criterio quirúrgico."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 49 años operado hace 2 años de un carcinoma paratiroideo, derivado desde oncología por recidiva con metástasis pulmonares no resecables. Refiere poliuria, constipación y fatiga. Calcio corregido 13,1 mg/dL, PTH 1.150 pg/mL y creatinina 1,0 mg/dL. Ya inició hidratación con suero fisiológico. El tratamiento hipocalcemiante inicial más adecuado es:",
+      "alternativas": [
+        {
+          "texto": "Cinacalcet oral en monoterapia",
+          "explicacion": "El calcimimético se sugiere para iniciar en la hipercalcemia leve (<12 mg/dL). Con 13,1 mg/dL y síntomas, el inicio debe ser un bisfosfonato EV o denosumab."
+        },
+        {
+          "texto": "Ácido zoledrónico EV o denosumab",
+          "explicacion": "Correcta. En el carcinoma paratiroideo con hipercalcemia moderada a severa y síntomas, la guía indica bisfosfonato EV o denosumab como terapia inicial, por su acción más rápida y mejor tolerancia."
+        },
+        {
+          "texto": "Prednisona oral 40 a 60 mg al día",
+          "explicacion": "Los glucocorticoides sirven en la hipercalcemia mediada por calcitriol (linfomas, granulomatosis), no en la mediada por PTH."
+        },
+        {
+          "texto": "Calcitonina subcutánea como mantención",
+          "explicacion": "La calcitonina es un puente de acción rápida y debe limitarse a 48-72 horas por taquifilaxia."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2023",
+        "seccion": "Recomendación 6 y observaciones (carcinoma paratiroideo)",
+        "respaldo": "En la hipercalcemia por carcinoma paratiroideo se sugiere un calcimimético o un bisfosfonato EV o denosumab. Con hipercalcemia leve y síntomas se puede iniciar el calcimimético; con hipercalcemia moderada (12-14 mg/dL) a severa y síntomas, la terapia inicial debe ser bisfosfonato EV o denosumab.",
+        "cita": "for adults with moderate to severe HCM and related symptoms, an IV BP or Dmab should be the initial therapy",
+        "enlace": "https://academic.oup.com/jcem/article/108/3/507/6916871"
+      },
+      "puntoClave": "Carcinoma paratiroideo con calcio ≥12 mg/dL y síntomas: partir con bisfosfonato EV o denosumab; cinacalcet si es leve."
     }
   ],
   "ejercicios": [

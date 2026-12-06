@@ -616,6 +616,70 @@
         "enlace": "https://academic.oup.com/jcem/article/94/3/709/2596247"
       },
       "puntoClave": "Insulina alta + péptido C suprimido = insulina exógena."
+    },
+    {
+      "id": "endo-hipoglicemia-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 63 años, sin diabetes, derivada desde urgencia por dos episodios de confusión y sudoración al despertar en el último mes. En el último, la glicemia plasmática fue 38 mg/dL y los síntomas cedieron con glucosa EV. Vive con su esposo, que tiene DM2 tratada con glibenclamida e insulina glargina. En la muestra del episodio: insulina 14 µU/mL, péptido C 2,6 ng/mL, proinsulina 19 pmol/L y β-hidroxibutirato 0,3 mmol/L. Anticuerpos anti-insulina negativos. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Solicitar TC trifásica de páncreas",
+          "explicacion": "La localización del tumor va después de confirmar hiperinsulinismo endógeno sin hipoglicemiantes orales; con sulfonilurea el perfil es idéntico al del insulinoma."
+        },
+        {
+          "texto": "Medir sulfonilureas y glinidas en plasma",
+          "explicacion": "Correcta. Tríada de Whipple con insulina, péptido C y proinsulina inapropiados = hiperinsulinismo endógeno. Insulinoma y sulfonilurea dan el mismo perfil; solo el screening de orales los separa, y hay glibenclamida en la casa."
+        },
+        {
+          "texto": "Realizar un ayuno supervisado de 72 horas",
+          "explicacion": "El ayuno sirve para provocar un episodio que no se ha podido observar. Aquí ya hay muestras tomadas durante una hipoglicemia espontánea."
+        },
+        {
+          "texto": "Confrontarla por uso subrepticio de insulina",
+          "explicacion": "La insulina exógena suprime el péptido C y la proinsulina. Con péptido C 2,6 ng/mL, la glargina del esposo no explica el cuadro."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2009",
+        "seccion": "Rec. 2.1; Evaluation of hypoglycemia in seemingly well individuals; Tabla 3",
+        "respaldo": "En una persona sin diabetes con tríada de Whipple, durante la hipoglicemia espontánea se miden glicemia, insulina, péptido C, proinsulina, β-hidroxibutirato e hipoglicemiantes orales circulantes (idealmente todas las sulfonilureas y glinidas). El perfil por hipoglicemiante oral es igual al del insulinoma, salvo por el screening positivo; el insulinoma se plantea con orales no detectables y sin anticuerpos anti-insulina, y solo entonces se busca el tumor.",
+        "cita": "circulating oral hypoglycemic agents (ideally all available sulfonylureas and glinides)",
+        "enlace": "https://academic.oup.com/jcem/article/94/3/709/2596247"
+      },
+      "puntoClave": "Hiperinsulinismo endógeno sin diabetes: descartar sulfonilureas y glinidas en plasma antes de buscar el insulinoma con imágenes."
+    },
+    {
+      "id": "endo-hipoglicemia-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 59 años, conductor de bus interurbano, con DM2 de 7 años en tratamiento con metformina 1 g cada 12 horas y glibenclamida 5 mg cada 12 horas. Consultó en urgencia por sudoración, temblor y confusión mientras manejaba, tras omitir el almuerzo; glicemia capilar 46 mg/dL, que se corrigió con glucosa oral. HbA1c 6,4%, VFGe 74 mL/min/1,73 m², sin enfermedad cardiovascular. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Mantener el esquema y educar para no omitir comidas",
+          "explicacion": "Un episodio nivel 2 (<54 mg/dL) obliga a reevaluar el tratamiento; la educación es un complemento, no la única medida."
+        },
+        {
+          "texto": "Cambiar la glibenclamida por insulina NPH nocturna",
+          "explicacion": "La insulina también causa hipoglicemia, y con HbA1c 6,4% no hay que intensificar."
+        },
+        {
+          "texto": "Suspender la glibenclamida y usar una clase de menor riesgo",
+          "explicacion": "Correcta. La hipoglicemia nivel 2 reciente es factor de riesgo mayor. ADA indica desintensificar sulfonilureas o cambiarlas a una clase con menor riesgo de hipoglicemia, dentro de su meta."
+        },
+        {
+          "texto": "Solicitar insulina, péptido C y ayuno de 72 horas",
+          "explicacion": "Ese estudio es para hipoglicemia sin causa aparente en personas sin diabetes; aquí la sulfonilurea explica el episodio."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ada2026s6",
+        "seccion": "Rec. 6.6, 6.19; Tabla 6.5",
+        "respaldo": "La hipoglicemia nivel 2 o 3 en los últimos 3 a 6 meses es un factor de riesgo mayor. En personas de alto riesgo se debe desintensificar la insulina, las sulfonilureas o las meglitinidas, o cambiarlas a una clase con menor riesgo de hipoglicemia, dentro de metas individualizadas; uno o más episodios nivel 2 o 3 obligan a reevaluar el plan de tratamiento.",
+        "cita": "Deintensify hypoglycemia-causing medications (insulin, sulfonylureas, or meglitinides), or switch to a medication class with lower hypoglycemia risk",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
+      },
+      "puntoClave": "DM2 con sulfonilurea e hipoglicemia nivel 2: suspender o cambiar la sulfonilurea por una clase de bajo riesgo."
     }
   ],
   "ejercicios": [

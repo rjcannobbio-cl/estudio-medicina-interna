@@ -1,0 +1,544 @@
+{
+  "id": "endo-amenorrea-menopausia",
+  "especialidad": "Endocrinología",
+  "tema": "Amenorrea, insuficiencia ovárica y menopausia",
+  "orden": 20,
+  "fuentes": [
+    {
+      "id": "eshre2024",
+      "sociedad": "ESHRE/ASRM/CRE-WHiRL/IMS",
+      "guia": "Evidence-based guideline: premature ovarian insufficiency (Hum Reprod Open 2024;2024(4):hoae065)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11631070/"
+    },
+    {
+      "id": "es2017",
+      "sociedad": "Endocrine Society",
+      "guia": "Functional Hypothalamic Amenorrhea: An Endocrine Society Clinical Practice Guideline (J Clin Endocrinol Metab 2017;102(5):1413-1439)",
+      "anio": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28368518/"
+    },
+    {
+      "id": "nams2022",
+      "sociedad": "NAMS",
+      "guia": "The 2022 hormone therapy position statement of The North American Menopause Society (Menopause 2022;29(7):767-794)",
+      "anio": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35797481/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La amenorrea secundaria aparece cuando falla algún nivel del eje hipotálamo-hipófisis-ovario. Fuera del embarazo, la amenorrea hipotalámica funcional (AHF) y el SOP son sus causas más frecuentes. La AHF es una anovulación crónica sin causa orgánica identificable, gatillada por baja de peso, ejercicio intenso o estrés: disminuye el impulso de GnRH y la frecuencia de pulsos de LH, con LH baja o normal-baja, FSH normal y estradiol bajo. Se acompaña de activación del eje adrenal con hipercortisolismo, leptina baja y un patrón tiroideo con T3 baja. En la insuficiencia ovárica prematura (IOP) la falla es ovárica y ocurre antes de los 40 años: amenorrea u oligomenorrea con gonadotropinas elevadas y estradiol bajo. Su prevalencia, según datos recientes, llega a 3,5%. Ambos cuadros producen hipoestrogenismo; el riesgo crónico principal de la AHF es la pérdida ósea o no alcanzar el peak de masa ósea, y la IOP sin terapia hormonal se asocia a menor expectativa de vida, sobre todo por enfermedad cardiovascular. La menopausia natural ocurre en promedio cerca de los 52 años.",
+      "esquema": [
+        "AHF: déficit energético, ejercicio o estrés. IOP: pérdida de la actividad ovárica antes de los 40 años",
+        "AHF: menos pulsos de GnRH y LH, gonadotropinas bajas o normales. IOP: gonadotropinas elevadas",
+        "Estradiol bajo: amenorrea, síntomas de hipoestrogenismo, pérdida ósea y, en la IOP, más riesgo cardiovascular"
+      ],
+      "fuente": ["es2017", "eshre2024", "nams2022"],
+      "seccion": "ES 2017: introducción y fisiopatología de la AHF; ESHRE 2024: definición y secuelas de la IOP; NAMS 2022: IOP y menopausia prematura"
+    },
+    "diagnostico": {
+      "puntos": [
+        "En toda amenorrea, descartar primero el embarazo (β-hCG).",
+        "Estudiar AHF si los ciclos duran persistentemente más de 45 días o si hay amenorrea de 3 meses o más.",
+        "La AHF es diagnóstico de exclusión: solo se plantea tras descartar causas anatómicas u orgánicas (hiperprolactinemia, enfermedad tiroidea, lesiones hipofisarias, SOP, IOP).",
+        "Anamnesis dirigida en sospecha de AHF: dieta, trastornos alimentarios, ejercicio y entrenamiento, perfeccionismo, cambios de peso, sueño, estrés, ánimo, patrón menstrual, fracturas y consumo de sustancias. Antecedentes familiares de trastornos alimentarios y reproductivos. Tamizar estresores psicológicos.",
+        "IOP: pérdida de la actividad ovárica antes de los 40 años. El cese de la función ovárica entre los 40 y 44 años se llama menopausia precoz.",
+        "Criterios de IOP (ESHRE 2024): alteración menstrual espontánea (amenorrea o ciclos irregulares) por al menos 4 meses y FSH >25 UI/L. La FSH no requiere un día específico del ciclo.",
+        "Cambio respecto de la guía 2015: ya no se exigen dos FSH. Una sola FSH elevada con el cuadro clínico característico basta; se repite a las 4-6 semanas solo si hay duda diagnóstica.",
+        "Los anticonceptivos hormonales pueden ocultar o causar amenorrea y bajar la FSH; a veces hay que suspenderlos para confirmar la IOP. La salpingo-ooforectomía bilateral antes de los 40 años ya es IOP y no requiere más exámenes.",
+        "No se diagnostica IOP por el estradiol, aunque un estradiol bajo con FSH alta la confirma. La AMH no es el examen diagnóstico primario; sirve si la FSH no es concluyente."
+      ],
+      "fuente": ["es2017", "eshre2024"],
+      "seccion": "ES 2017: recomendaciones 1.1-1.3, 2.1 y 2.2; ESHRE 2024: definición y diagnóstico de la IOP"
+    },
+    "estudio": {
+      "puntos": [
+        "Laboratorio general en sospecha de AHF: β-hCG, hemograma, electrolitos, glicemia, bicarbonato, BUN, creatinina, pruebas hepáticas y, si corresponde, VHS o PCR.",
+        "Estudio endocrino inicial: TSH, T4 libre, prolactina, LH, FSH, estradiol y AMH. Testosterona total y DHEA-S si hay hiperandrogenismo clínico; 17-OH progesterona a las 8 AM si se sospecha hiperplasia suprarrenal congénita no clásica.",
+        "Prueba de progestágeno (tras descartar embarazo): el sangrado por deprivación indica exposición estrogénica crónica y tracto de salida permeable.",
+        "RM de cerebro con cortes hipofisarios y contraste si hay cefalea severa o persistente, vómitos no autoinducidos, cambios en la visión, sed o diuresis no explicados, signos neurológicos focales, o datos de déficit o exceso hipofisario.",
+        "IOP no iatrogénica: cariotipo y premutación FMR1 a todas. La FMR1 se pide como examen específico, porque los paneles multigénicos y la NGS no la detectan. NGS adicional si está disponible, tras consejería genética.",
+        "IOP de causa desconocida: anticuerpos anti-21-hidroxilasa; si son positivos, derivar a endocrinología para evaluar la función suprarrenal. TSH al diagnóstico.",
+        "No usar anticuerpos antiovario para diagnosticar IOP autoinmune ni pedir anti-TPO de rutina."
+      ],
+      "tabla": {
+        "columnas": ["Diagnóstico", "LH y FSH", "Estradiol", "Prolactina, TSH y otros"],
+        "filas": [
+          ["Amenorrea hipotalámica funcional", "Ambas <10 UI/L, razón LH/FSH cercana a 1 (LH baja o normal-baja)", "<50 pg/mL", "Prolactina y TSH normales-bajas; AMH >1 ng/mL; déficit energético, ejercicio o estrés"],
+          ["Hiperprolactinemia", "Ambas <10 UI/L, con LH menor que FSH", "<50 pg/mL", "Prolactina elevada; TSH normal o alta"],
+          ["Insuficiencia ovárica prematura", "Elevadas, FSH mayor que LH; FSH >25 UI/L confirma (ESHRE)", "Bajo", "AMH <0,5 ng/mL; TSH normal o alta; edad <40 años"],
+          ["SOP (diferencial)", "LH <15 y FSH <10 UI/L, con LH mayor que FSH; más altas que en la AHF", "<50 pg/mL en la tabla de la guía (no discrimina)", "AMH normal o alta; testosterona normal-alta o algo elevada; prolactina normal-alta"]
+        ]
+      },
+      "fuente": ["es2017", "eshre2024"],
+      "seccion": "ES 2017: recomendaciones 2.3-2.6 y Tabla 2; ESHRE 2024: causas de la IOP no iatrogénica"
+    },
+    "tratamiento": {
+      "puntos": [
+        "AHF con bradicardia severa, hipotensión, ortostatismo o alteración electrolítica: evaluar hospitalización.",
+        "AHF, pilar del manejo: corregir el déficit energético (más calorías, mejor nutrición, menos ejercicio), lo que suele requerir subir de peso. Sumar apoyo psicológico, como terapia cognitivo-conductual.",
+        "AHF: no usar anticonceptivos orales solo para recuperar las menstruaciones o mejorar la DMO. Si los usa como anticonceptivo, advertir que ocultan el retorno de las reglas y que la pérdida ósea puede seguir.",
+        "AHF sin retorno de reglas tras un intento razonable de intervención nutricional, psicológica o de ejercicio: estradiol transdérmico por corto plazo con progestágeno oral cíclico (no anticonceptivos ni etinilestradiol).",
+        "AHF: no usar bifosfonatos, denosumab, testosterona ni leptina para mejorar la DMO. En adultas con fracturas que no consolidan y DMO muy baja, PTH recombinante 1-34 por corto plazo es una opción excepcional.",
+        "AHF con deseo de embarazo: GnRH pulsátil de primera línea. Inducir ovulación solo con IMC ≥18,5 kg/m² y tras intentar normalizar el balance energético.",
+        "IOP: terapia hormonal (TH) hasta la edad habitual de menopausia, con o sin síntomas, para reducir morbimortalidad cardiovascular, ósea y cognitiva. Dosis para proteger el hueso: no menos de 2 mg/día de estradiol oral o 100 µg/día transdérmico, o equivalente.",
+        "IOP: si usa anticonceptivo combinado, en régimen continuo o extendido. Progestágeno junto al estrógeno en toda mujer con útero. La TH no es anticonceptiva; puede haber actividad ovárica intermitente y embarazo espontáneo. La ovodonación es la opción establecida para embarazarse.",
+        "IOP: la migraña no contraindica la TH; con aura, preferir estrógeno transdérmico. La TH en general no se recomienda con antecedente de cáncer de mama. Bifosfonatos u otros fármacos óseos solo con asesoría de un especialista.",
+        "Menopausia: la TH es el tratamiento más eficaz de los síntomas vasomotores y del síndrome genitourinario, y previene la pérdida ósea y las fracturas.",
+        "Menor de 60 años o dentro de 10 años desde la menopausia, sin contraindicaciones: balance beneficio-riesgo favorable para síntomas vasomotores molestos y prevención de pérdida ósea. Si se inicia después de 10 años desde la menopausia o desde los 60 años, el balance es menos favorable (más enfermedad coronaria, AVE, TEV y demencia).",
+        "Contraindicaciones de la TH oral y transdérmica: sangrado vaginal no explicado, enfermedad hepática, cáncer estrógeno-sensible previo (incluido mama), enfermedad coronaria, AVE, IAM o TEV previos, o riesgo trombótico alto personal o hereditario.",
+        "Mujer con útero que usa estrógeno sistémico: progestágeno adecuado, salvo que use estrógenos conjugados con bazedoxifeno.",
+        "La TH tiene indicación de prevención, no de tratamiento, de la osteoporosis; para tratar una osteoporosis establecida se prefieren fármacos no estrogénicos. Solo síntomas genitourinarios: estrógeno vaginal en dosis baja u otras terapias aprobadas.",
+        "Menopausia prematura o precoz: TH al menos hasta la edad promedio de menopausia (~52 años); los resultados del WHI en mujeres mayores no se aplican a ellas."
+      ],
+      "algoritmo": [
+        { "paso": "Amenorrea secundaria: descartar embarazo con β-hCG" },
+        { "paso": "Medir prolactina, TSH y T4 libre, LH, FSH y estradiol" },
+        { "si": "Prolactina elevada", "entonces": "Confirmar y descartar fármacos, hipotiroidismo e insuficiencia renal; sin otra causa, RM hipofisaria con gadolinio (ver Patología hipofisaria)", "sino": "Seguir según las gonadotropinas" },
+        { "si": "FSH >25 UI/L con 4 meses o más de alteración menstrual en menor de 40 años", "entonces": "IOP: cariotipo, FMR1, anti-21-hidroxilasa, TSH y DXA; TH hasta la edad habitual de menopausia", "sino": "Gonadotropinas bajas o normales con estradiol bajo: considerar AHF" },
+        { "si": "Hiperandrogenismo clínico o LH mayor que FSH", "entonces": "Considerar SOP o HSC no clásica: testosterona, DHEA-S y 17-OH progesterona", "sino": "AHF por exclusión: corregir el déficit energético y apoyo psicológico" },
+        { "paso": "AHF sin retorno de reglas tras un intento razonable: estradiol transdérmico con progestágeno oral cíclico" }
+      ],
+      "fuente": ["es2017", "eshre2024", "nams2022"],
+      "seccion": "ES 2017: recomendaciones 3.1-3.10; ESHRE 2024: terapia hormonal en la IOP; NAMS 2022: indicaciones, seguridad y conclusiones"
+    },
+    "seguimiento": {
+      "puntos": [
+        "AHF: DXA basal con 6 meses o más de amenorrea, y antes si hay déficit nutricional severo, otro estado de déficit energético o fragilidad esquelética.",
+        "AHF: explicar que durante la recuperación los ciclos pueden ser irregulares, que esto no requiere estudio inmediato y que no impide concebir.",
+        "IOP: DXA al diagnóstico. Si es normal y la TH se cumple, repetirla antes de 5 años aporta poco. Con baja densidad u osteoporosis, cada 1-3 años. Una caída de la DMO obliga a revisar la TH y otros factores.",
+        "IOP: presión arterial, peso y tabaquismo al menos una vez al año; perfil lipídico y tamizaje de diabetes al diagnóstico.",
+        "IOP: TSH cada 5 años o si hay síntomas. Anti-21-hidroxilasa negativos no se repiten, salvo síntomas de insuficiencia suprarrenal.",
+        "IOP: al llegar a la edad habitual de menopausia, decidir si continuar la TH según una evaluación individual de riesgo-beneficio. Todo sangrado no programado con TH requiere evaluación.",
+        "TH de la menopausia: reevaluación periódica; las duraciones más largas deben tener una indicación documentada (síntomas vasomotores persistentes) y decisión compartida. No hay datos que apoyen suspenderla de rutina a los 65 años.",
+        "Al suspender la TH la DMO vuelve a valores previos en 1 a 2 años, aunque en el WHI no hubo exceso de fracturas tras suspenderla."
+      ],
+      "fuente": ["es2017", "eshre2024", "nams2022"],
+      "seccion": "ES 2017: recomendaciones 1.4 y 2.7; ESHRE 2024: salud ósea, cardiovascular y monitoreo de la TH; NAMS 2022: osteoporosis y resumen"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-amenorrea-menopausia-01",
+      "enunciado": "Mujer de 26 años con amenorrea de 5 meses, β-hCG negativa, sin galactorrea ni hirsutismo. Según la Endocrine Society, ¿qué estudio hormonal inicial corresponde?",
+      "alternativas": [
+        { "texto": "Solo FSH y estradiol", "explicacion": "Es incompleto: omite prolactina y función tiroidea, que son causas que hay que descartar antes de plantear una AHF." },
+        { "texto": "Cortisol plasmático y ACTH a las 8 AM", "explicacion": "No forman parte del estudio endocrino inicial de la amenorrea según la guía." },
+        { "texto": "Testosterona, DHEA-S y 17-OH progesterona a todas", "explicacion": "Se piden solo si hay hiperandrogenismo clínico o sospecha de hiperplasia suprarrenal congénita no clásica." },
+        { "texto": "TSH, T4 libre, prolactina, LH, FSH, estradiol y AMH", "explicacion": "Es el panel inicial que recomienda la guía para orientar entre AHF, hiperprolactinemia, enfermedad tiroidea, SOP e IOP." },
+        { "texto": "IGF-1 y prolactina", "explicacion": "La IGF-1 no es parte del estudio inicial y faltan gonadotropinas, estradiol y función tiroidea." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2017",
+        "seccion": "Recomendación 2.4",
+        "respaldo": "Como estudio endocrino inicial se recomienda medir TSH, T4 libre, prolactina, LH, FSH, estradiol y AMH. Testosterona total y DHEA-S solo con hiperandrogenismo clínico, y 17-OH progesterona a las 8 AM si se sospecha HSC de inicio tardío.",
+        "cita": "As part of an initial endocrine evaluation for patients with FHA, we recommend obtaining the following laboratory tests",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea"
+      },
+      "puntoClave": "Amenorrea: β-hCG y luego TSH, T4 libre, prolactina, LH, FSH, estradiol y AMH."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-02",
+      "enunciado": "Mujer de 34 años con amenorrea de 5 meses y bochornos, sin anticonceptivos. β-hCG negativa, FSH 58 UI/L y estradiol bajo. Según la guía ESHRE 2024, ¿qué se necesita para confirmar la insuficiencia ovárica prematura?",
+      "alternativas": [
+        { "texto": "Repetir la FSH a las 4 semanas en todos los casos", "explicacion": "Era el criterio de 2015. Hoy la FSH se repite a las 4-6 semanas solo si hay duda diagnóstica." },
+        { "texto": "Nada más: con este cuadro, una FSH >25 UI/L basta", "explicacion": "Una sola FSH elevada con el cuadro clínico característico es suficiente para el diagnóstico." },
+        { "texto": "Medir AMH como examen diagnóstico principal", "explicacion": "La AMH no debe usarse como examen diagnóstico primario; sirve si la FSH no es concluyente." },
+        { "texto": "Repetir la FSH en el día 3 del ciclo", "explicacion": "La FSH para diagnosticar IOP no necesita tomarse en un día específico del ciclo." },
+        { "texto": "Confirmar con un estradiol menor de 20 pg/mL", "explicacion": "La guía no recomienda diagnosticar IOP por el estradiol; un valor bajo solo apoya el diagnóstico." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eshre2024",
+        "seccion": "Diagnóstico de la IOP y Discusión",
+        "respaldo": "Los criterios son alteración menstrual por al menos 4 meses y FSH >25 UI/L. A diferencia de la guía 2015, que pedía dos mediciones, una sola FSH con el cuadro clínico característico basta; se repite solo si hay incertidumbre.",
+        "cita": "a single FSH assessment in combination with the characteristic clinical picture is now considered sufficient for POI diagnosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11631070/"
+      },
+      "puntoClave": "IOP 2024: una FSH >25 UI/L con 4 meses de alteración menstrual basta; repetir solo si hay duda."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-03",
+      "enunciado": "Mujer de 27 años con amenorrea de 4 meses tras bajar 6 kg, con sospecha de AHF. Refiere cefalea persistente y visión borrosa de 2 meses. LH y FSH bajas, prolactina normal. ¿Qué examen corresponde?",
+      "alternativas": [
+        { "texto": "RM de cerebro con cortes hipofisarios y contraste", "explicacion": "La cefalea persistente y el cambio visual obligan a descartar una lesión hipotálamo-hipofisaria antes de aceptar una AHF." },
+        { "texto": "DXA de columna y cadera", "explicacion": "La DXA basal se sugiere con 6 meses o más de amenorrea y no aclara los síntomas neurológicos." },
+        { "texto": "Cariotipo y premutación FMR1", "explicacion": "Se piden en la IOP, que cursa con FSH elevada, no con gonadotropinas bajas." },
+        { "texto": "TC de silla turca sin contraste", "explicacion": "La guía recomienda RM con cortes hipofisarios y contraste." },
+        { "texto": "Ninguno, porque la AHF es un diagnóstico clínico", "explicacion": "La AHF es un diagnóstico de exclusión y estos síntomas exigen estudio de imagen." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2017",
+        "seccion": "Recomendación 2.6",
+        "respaldo": "Se recomienda RM de cerebro con cortes hipofisarios y contraste en sospecha de AHF si hay cefalea severa o persistente, vómitos no autoinducidos, cambios en la visión, sed o diuresis no explicados, signos neurológicos focales o datos de déficit o exceso hipofisario.",
+        "cita": "We recommend a brain magnetic resonance imaging (MRI) (with pituitary cuts and contrast) in adolescents or women with presumed FHA",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea"
+      },
+      "puntoClave": "Sospecha de AHF con cefalea, cambios visuales o focalidad: RM hipofisaria con contraste."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-04",
+      "enunciado": "Mujer de 19 años, corredora de fondo, con AHF: IMC 17,5, amenorrea de 10 meses y Z-score lumbar -2,1. Hemodinámicamente estable y con electrolitos normales. ¿Cuál es la conducta inicial?",
+      "alternativas": [
+        { "texto": "Anticonceptivos orales combinados para recuperar las reglas", "explicacion": "La guía sugiere no usarlos solo para recuperar menstruaciones o mejorar la DMO: ocultan el retorno de las reglas y la pérdida ósea puede continuar." },
+        { "texto": "Alendronato oral semanal", "explicacion": "La guía sugiere no usar bifosfonatos para mejorar la DMO en la AHF." },
+        { "texto": "Denosumab subcutáneo cada 6 meses", "explicacion": "La guía sugiere no usar denosumab en la AHF." },
+        { "texto": "Testosterona transdérmica en dosis bajas", "explicacion": "La guía sugiere no usar testosterona para mejorar la DMO en la AHF." },
+        { "texto": "Aumentar la ingesta y reducir el ejercicio, con apoyo psicológico", "explicacion": "Corregir el déficit energético mejora la función del eje y suele requerir subir de peso; se suma terapia cognitivo-conductual." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "es2017",
+        "seccion": "Recomendaciones 3.2-3.4 y 3.7",
+        "respaldo": "Se recomienda corregir el déficit energético (más calorías, mejor nutrición o menos ejercicio) para mejorar la función del eje hipotálamo-hipófisis-ovario, con apoyo psicológico. Se desaconsejan los anticonceptivos orales solo para recuperar reglas o DMO, y los bifosfonatos, denosumab, testosterona y leptina.",
+        "cita": "we recommend correcting the energy imbalance to improve hypothalamic–pituitary–ovarian (HPO) axis function",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea"
+      },
+      "puntoClave": "AHF: el tratamiento es corregir el déficit energético, no fármacos óseos ni anticonceptivos."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-05",
+      "enunciado": "Mujer de 24 años con AHF y útero intacto. Tras un año de intervención nutricional, psicológica y reducción del ejercicio, sigue en amenorrea. ¿Qué sugiere la Endocrine Society?",
+      "alternativas": [
+        { "texto": "Anticonceptivo oral con etinilestradiol en uso continuo", "explicacion": "La guía excluye expresamente los anticonceptivos orales y el etinilestradiol para este fin." },
+        { "texto": "Estradiol transdérmico solo, sin progestágeno", "explicacion": "Con útero intacto el estrógeno debe acompañarse de progestágeno cíclico." },
+        { "texto": "Estradiol transdérmico por corto plazo con progestágeno oral cíclico", "explicacion": "Es lo que sugiere la guía cuando las reglas no vuelven tras un intento razonable de corregir la causa." },
+        { "texto": "Leptina recombinante subcutánea", "explicacion": "La guía sugiere no usar leptina en la AHF." },
+        { "texto": "Ácido zoledrónico anual", "explicacion": "Los bifosfonatos no se recomiendan para mejorar la DMO en la AHF." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2017",
+        "seccion": "Recomendación 3.6",
+        "respaldo": "Se sugiere estradiol transdérmico por corto plazo con progestágeno oral cíclico, no anticonceptivos ni etinilestradiol, en quienes no recuperan las reglas tras un intento razonable de intervención nutricional, psicológica o de ejercicio.",
+        "cita": "We suggest short-term use of transdermal E2 therapy with cyclic oral progestin (not oral contraceptives or ethinyl E2)",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea"
+      },
+      "puntoClave": "AHF refractaria: estradiol transdérmico + progestágeno oral cíclico, no anticonceptivos."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-06",
+      "enunciado": "Mujer de 31 años con IOP idiopática, útero intacto y sin síntomas vasomotores. Pregunta si necesita terapia hormonal. Según la guía ESHRE 2024, ¿qué le indica?",
+      "alternativas": [
+        { "texto": "No, la terapia hormonal solo se indica si tiene bochornos", "explicacion": "La TH se recomienda en la IOP para prevención primaria, haya o no síntomas de déficit estrogénico." },
+        { "texto": "Sí, estrógeno con progestágeno hasta la edad habitual de menopausia", "explicacion": "Reduce la morbimortalidad cardiovascular, ósea y cognitiva; el progestágeno protege el endometrio." },
+        { "texto": "Sí, pero solo por 5 años para limitar el riesgo de cáncer de mama", "explicacion": "La duración es hasta la edad habitual de menopausia, y no hay evidencia de más cáncer de mama que en mujeres de su edad sin IOP." },
+        { "texto": "Sí, estrógeno solo, porque a su edad no necesita progestágeno", "explicacion": "Toda mujer con útero necesita progestágeno junto al estrógeno para prevenir hiperplasia y cáncer endometrial." },
+        { "texto": "No, basta con calcio y vitamina D", "explicacion": "El calcio y la vitamina D no reemplazan la TH, que es la recomendada para mantener la densidad ósea." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eshre2024",
+        "seccion": "Secuelas de la IOP y terapia hormonal: principios e indicaciones",
+        "respaldo": "Se recomienda TH en la IOP hasta la edad habitual de menopausia, como prevención primaria de morbilidad y mortalidad, tenga o no síntomas. En mujeres con útero se debe asociar un progestágeno.",
+        "cita": "HT is recommended for women with POI until the usual age of menopause for primary prevention",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11631070/"
+      },
+      "puntoClave": "IOP: TH aunque no haya síntomas, hasta la edad de menopausia natural."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-07",
+      "enunciado": "Mujer de 52 años con bochornos molestos que desea terapia hormonal sistémica. ¿Cuál de estos antecedentes la contraindica?",
+      "alternativas": [
+        { "texto": "Diabetes tipo 2 bien controlada", "explicacion": "La NAMS señala que la TH puede considerarse en mujeres sintomáticas con diabetes tipo 2." },
+        { "texto": "Histerectomía previa por miomas", "explicacion": "No la contraindica; solo hace innecesario el progestágeno." },
+        { "texto": "Osteopenia en la densitometría", "explicacion": "No es contraindicación; la TH previene la pérdida ósea." },
+        { "texto": "Trombosis venosa profunda hace 3 años", "explicacion": "El TEV previo contraindica la TH oral y transdérmica." },
+        { "texto": "Ooforectomía bilateral a los 45 años", "explicacion": "No la contraindica; el estrógeno está indicado tras ooforectomía antes de la edad promedio de menopausia." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "nams2022",
+        "seccion": "Formulación, dosis, vías y seguridad",
+        "respaldo": "Son contraindicaciones de la TH oral y transdérmica el sangrado vaginal no explicado, la enfermedad hepática, el cáncer estrógeno-sensible previo, la enfermedad coronaria, AVE, IAM o TEV previos, y el riesgo tromboembólico alto personal o hereditario.",
+        "cita": "Contraindications for oral and transdermal hormone therapy include unexplained vaginal bleeding; liver disease",
+        "enlace": "https://menopause.org/wp-content/uploads/professional/nams-2022-hormone-therapy-position-statement.pdf#page=4"
+      },
+      "puntoClave": "TEV, AVE, IAM o enfermedad coronaria previos contraindican la TH, sea oral o transdérmica."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-08",
+      "enunciado": "Mujer de 53 años con útero, menopausia hace 2 años, inicia estradiol transdérmico por bochornos. ¿Qué corresponde indicar además?",
+      "alternativas": [
+        { "texto": "Un progestágeno para proteger el endometrio", "explicacion": "Toda mujer con útero que usa estrógeno sistémico debe recibir progestágeno, salvo que use estrógenos conjugados con bazedoxifeno." },
+        { "texto": "Nada, porque la vía transdérmica no estimula el endometrio", "explicacion": "La protección endometrial se requiere con estrógeno sistémico por cualquier vía." },
+        { "texto": "Progestágeno solo si presenta sangrado", "explicacion": "El progestágeno es preventivo desde el inicio; el sangrado no programado se estudia." },
+        { "texto": "Progestágeno solo después de 5 años de uso", "explicacion": "El estrógeno sin oposición aumenta el riesgo de hiperplasia y cáncer endometrial desde el inicio." },
+        { "texto": "Ecografía transvaginal cada 6 meses en lugar de progestágeno", "explicacion": "La vigilancia ecográfica no reemplaza la protección endometrial con progestágeno." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "nams2022",
+        "seccion": "Indicación de progestágeno: protección endometrial",
+        "respaldo": "La exposición crónica del endometrio a estrógeno sin oposición aumenta el riesgo de hiperplasia o cáncer. Las mujeres con útero que usan estrógeno sistémico deben recibir un progestágeno adecuado, salvo con estrógenos conjugados más bazedoxifeno.",
+        "cita": "Women with an intact uterus using systemic ET should receive adequate progestogen",
+        "enlace": "https://menopause.org/wp-content/uploads/professional/nams-2022-hormone-therapy-position-statement.pdf#page=2"
+      },
+      "puntoClave": "Útero intacto + estrógeno sistémico = progestágeno siempre."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 42 años, derivada desde el consultorio por amenorrea de 12 meses y bochornos nocturnos. Sin cirugías ginecológicas ni quimioterapia, no usa anticonceptivos. β-hCG negativa, FSH 68 UI/L, estradiol 14 pg/mL, TSH 2,1 uUI/mL y prolactina 11 ng/mL. Según la guía ESHRE 2024, este cuadro corresponde a:",
+      "alternativas": [
+        { "texto": "Insuficiencia ovárica prematura", "explicacion": "La IOP se define por pérdida de la actividad ovárica antes de los 40 años; la paciente tiene 42." },
+        { "texto": "Menopausia precoz", "explicacion": "El cese de la función ovárica entre los 40 y 44 años se denomina menopausia precoz." },
+        { "texto": "Menopausia natural", "explicacion": "La menopausia natural ocurre a la edad habitual, en promedio cerca de los 52 años." },
+        { "texto": "Hipogonadismo central funcional", "explicacion": "La FSH elevada indica falla ovárica, no hipotalámica." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eshre2024",
+        "seccion": "Definición de la IOP",
+        "respaldo": "La IOP es la pérdida de actividad ovárica antes de los 40 años, con amenorrea o ciclos irregulares, gonadotropinas elevadas y estradiol bajo. Entre los 40 y 44 años, el cese de la función ovárica se denomina menopausia precoz.",
+        "cita": "In this guideline, cessation of ovarian function in women aged from 40 and <45",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11631070/"
+      },
+      "puntoClave": "Falla ovárica antes de 40 años = IOP; entre 40 y 44 años = menopausia precoz."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 23 años, estudiante y corredora de fondo, con amenorrea de 8 meses. Bajó 7 kg en el último año. IMC 17,8, sin galactorrea, Ferriman 3. β-hCG negativa, FSH 4,1 UI/L, LH 1,2 UI/L, estradiol 18 pg/mL, prolactina 9 ng/mL, TSH 1,6 uUI/mL. Ecografía transvaginal normal. El diagnóstico más probable es:",
+      "alternativas": [
+        { "texto": "Insuficiencia ovárica prematura", "explicacion": "La IOP cursa con FSH elevada (>25 UI/L); aquí la FSH es normal." },
+        { "texto": "Síndrome de ovario poliquístico", "explicacion": "No hay hiperandrogenismo y la LH es baja; en la AHF las gonadotropinas son más bajas que en el SOP." },
+        { "texto": "Hipogonadismo central funcional", "explicacion": "LH baja, FSH normal y estradiol bajo con déficit energético y ejercicio intenso, tras descartar embarazo, prolactina y tiroides, corresponden a una AHF." },
+        { "texto": "Prolactinoma", "explicacion": "La prolactina es normal." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2017",
+        "seccion": "Recomendación 1.1 y Tabla 2",
+        "respaldo": "La AHF se diagnostica solo tras excluir causas anatómicas u orgánicas. Su patrón es LH baja o normal-baja, FSH normal y estradiol bajo, con prolactina y TSH normales-bajas; en la IOP las gonadotropinas están altas y en el SOP la LH supera a la FSH.",
+        "cita": "We suggest that clinicians only make the diagnosis of functional hypothalamic amenorrhea (FHA) after excluding the anatomic or organic pathology",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea"
+      },
+      "puntoClave": "LH baja, FSH normal, estradiol bajo, prolactina y TSH normales con déficit energético: AHF."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 29 años, derivada por matrona por amenorrea de 6 meses y bochornos. Nunca ha recibido quimioterapia ni radioterapia y no tiene cirugías pélvicas. β-hCG negativa, FSH 62 UI/L, estradiol 12 pg/mL, TSH 1,8 uUI/mL, prolactina 8 ng/mL. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "Cariotipo y estudio de premutación FMR1", "explicacion": "Se recomiendan en toda IOP no iatrogénica, junto con anti-21-hidroxilasa si la causa es desconocida." },
+        { "texto": "Anticuerpos antiovario", "explicacion": "La guía recomienda no usarlos para diagnosticar una IOP autoinmune." },
+        { "texto": "AMH para confirmar el diagnóstico", "explicacion": "El diagnóstico ya está hecho con la FSH y la clínica; la AMH solo sirve si la FSH no es concluyente." },
+        { "texto": "Resonancia magnética de silla turca", "explicacion": "La FSH elevada indica falla ovárica primaria, no un origen hipofisario." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "eshre2024",
+        "seccion": "Causas de la IOP no iatrogénica",
+        "respaldo": "En toda IOP no iatrogénica se recomienda cariotipo y estudio de premutación FMR1, además de anti-21-hidroxilasa si la causa es desconocida y TSH al diagnóstico. No se deben usar anticuerpos antiovario para diagnosticar IOP autoinmune.",
+        "cita": "Chromosomal analysis testing is recommended for all women with non-iatrogenic POI.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11631070/"
+      },
+      "puntoClave": "IOP no iatrogénica: cariotipo y FMR1 a todas; anti-21-hidroxilasa si la causa es desconocida."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-p04",
+      "estilo": "prueba",
+      "enunciado": "¿Cuál de estas mujeres, sin otras contraindicaciones en su estudio, es la mejor candidata a iniciar terapia hormonal sistémica?",
+      "alternativas": [
+        { "texto": "63 años, menopausia a los 49, bochornos leves y sequedad vaginal, mamografía y ecografía transvaginal normales", "explicacion": "Tiene más de 60 años y más de 10 años desde la menopausia, con balance menos favorable; para síntomas genitourinarios se prefiere estrógeno vaginal en dosis baja." },
+        { "texto": "51 años, menopausia hace 1 año, sin bochornos, con osteoporosis densitométrica severa y fractura vertebral", "explicacion": "La TH previene la pérdida ósea, pero no tiene indicación para tratar una osteoporosis establecida; se prefieren fármacos no estrogénicos." },
+        { "texto": "50 años, menopausia hace 1 año, bochornos intensos y trombosis venosa profunda hace 4 años", "explicacion": "El TEV previo contraindica la TH oral y transdérmica." },
+        { "texto": "54 años, menopausia hace 3 años, bochornos que la despiertan cada noche, mamografía normal", "explicacion": "Menor de 60 años, dentro de 10 años de la menopausia y con síntomas vasomotores molestos: el balance beneficio-riesgo es favorable." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "nams2022",
+        "seccion": "Resumen (abstract) y conclusiones",
+        "respaldo": "En menores de 60 años o dentro de 10 años desde la menopausia, sin contraindicaciones, el balance beneficio-riesgo es favorable para síntomas vasomotores molestos y prevención de pérdida ósea. Si se inicia después, el balance es menos favorable por mayor riesgo absoluto coronario, de AVE, TEV y demencia.",
+        "cita": "For women aged younger than 60 years or who are within 10 years of menopause onset and have no contraindications",
+        "enlace": "https://menopause.org/wp-content/uploads/professional/nams-2022-hormone-therapy-position-statement.pdf#page=1"
+      },
+      "puntoClave": "Candidata ideal a TH: menor de 60 años o menos de 10 años de menopausia, con bochornos y sin contraindicaciones."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-amenorrea-menopausia-e01",
+      "tipo": "vf",
+      "afirmacion": "En la IOP la terapia hormonal está indicada hasta la edad habitual de menopausia, aunque la paciente no tenga síntomas de déficit estrogénico.",
+      "verdadero": true,
+      "explicacion": "La TH en la IOP es prevención primaria de morbilidad y mortalidad, no solo tratamiento de síntomas.",
+      "fuente": {
+        "ref": "eshre2024",
+        "seccion": "Terapia hormonal en la IOP: principios e indicaciones",
+        "respaldo": "Se recomienda TH en la IOP hasta la edad habitual de menopausia para reducir la morbilidad y la mortalidad, haya o no síntomas de déficit estrogénico.",
+        "cita": "reduce the risk of morbidity and mortality, whether there are estrogen deficiency symptoms or not",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11631070/"
+      },
+      "puntoClave": "IOP asintomática también recibe terapia hormonal."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-e02",
+      "tipo": "vf",
+      "afirmacion": "Los anticuerpos antiovario son el examen recomendado para diagnosticar una IOP autoinmune.",
+      "verdadero": false,
+      "explicacion": "La guía recomienda no usarlos. En la IOP de causa desconocida se piden anticuerpos anti-21-hidroxilasa.",
+      "fuente": {
+        "ref": "eshre2024",
+        "seccion": "Causas de la IOP no iatrogénica",
+        "respaldo": "El tamizaje de anticuerpos antiovario no debe usarse para diagnosticar IOP autoinmune; sí se recomiendan anticuerpos anti-21-hidroxilasa en la IOP de causa desconocida.",
+        "cita": "Screening for anti-ovarian autoantibodies should not be used to diagnose autoimmune POI.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11631070/"
+      },
+      "puntoClave": "IOP autoinmune: anti-21-hidroxilasa, no anticuerpos antiovario."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-e03",
+      "tipo": "vf",
+      "afirmacion": "En la amenorrea hipotalámica funcional se recomiendan los anticonceptivos orales para recuperar las menstruaciones y mejorar la densidad mineral ósea.",
+      "verdadero": false,
+      "explicacion": "La guía sugiere no usarlos con ese fin: ocultan el retorno espontáneo de las reglas y la pérdida ósea puede continuar. El tratamiento es corregir el déficit energético.",
+      "fuente": {
+        "ref": "es2017",
+        "seccion": "Recomendaciones 3.4 y 3.5",
+        "respaldo": "Se sugiere no usar anticonceptivos orales con el único fin de recuperar las menstruaciones o mejorar la DMO, porque pueden ocultar el retorno de las reglas y la pérdida ósea puede seguir si persiste el déficit energético.",
+        "cita": "patients with FHA using oral contraceptive pills (OCPs) for the sole purpose of regaining menses or improving BMD",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea"
+      },
+      "puntoClave": "AHF: los anticonceptivos no recuperan el eje ni protegen el hueso."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-e04",
+      "tipo": "vf",
+      "afirmacion": "En la IOP la migraña no contraindica la terapia hormonal; si hay aura, se aconseja estrógeno transdérmico.",
+      "verdadero": true,
+      "explicacion": "La vía transdérmica podría ser la de menor riesgo; si la migraña empeora, se ajusta dosis, vía o régimen.",
+      "fuente": {
+        "ref": "eshre2024",
+        "seccion": "Riesgos de la terapia hormonal",
+        "respaldo": "La migraña no debe considerarse contraindicación de la TH en la IOP. Con migraña con aura se aconseja estrógeno transdérmico, posiblemente la vía de menor riesgo.",
+        "cita": "Women with POI and migraine with aura should be advised to use transdermal estrogen",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11631070/"
+      },
+      "puntoClave": "IOP con migraña con aura: TH por vía transdérmica."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-e05",
+      "tipo": "cifra",
+      "texto": "Para diagnosticar IOP, la alteración menstrual espontánea debe durar al menos ___ meses, junto con una FSH elevada.",
+      "correcta": "4",
+      "distractores": ["3", "6", "12"],
+      "explicacion": "La guía ESHRE 2024 exige al menos 4 meses de amenorrea o ciclos irregulares y FSH >25 UI/L.",
+      "fuente": {
+        "ref": "eshre2024",
+        "seccion": "Diagnóstico de la IOP",
+        "respaldo": "Los criterios diagnósticos son ciclos alterados (amenorrea espontánea o ciclos irregulares) por al menos 4 meses y FSH >25 UI/L.",
+        "cita": "disordered menstrual cycles (spontaneous amenorrhea or irregular menstrual cycles) for at least 4",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11631070/"
+      },
+      "puntoClave": "IOP: 4 meses de alteración menstrual y FSH >25 UI/L."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-e06",
+      "tipo": "cifra",
+      "texto": "En la AHF se sugiere DXA basal con ___ meses o más de amenorrea.",
+      "correcta": "6",
+      "distractores": ["3", "12", "24"],
+      "explicacion": "Se adelanta si hay déficit nutricional severo, otro estado de déficit energético o fragilidad esquelética.",
+      "fuente": {
+        "ref": "es2017",
+        "seccion": "Recomendación 2.7",
+        "respaldo": "Se sugiere DMO basal por DXA en toda adolescente o mujer con 6 meses o más de amenorrea, y antes si hay déficit nutricional severo u otra fragilidad esquelética.",
+        "cita": "from any adolescent or woman with 6 or more months of amenorrhea",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea"
+      },
+      "puntoClave": "AHF: DXA basal desde los 6 meses de amenorrea."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-e07",
+      "tipo": "cifra",
+      "texto": "Para optimizar la DMO en la IOP, la TH debe aportar al día no menos de 2 mg de estradiol oral o ___ µg de estradiol transdérmico.",
+      "correcta": "100",
+      "distractores": ["25", "50", "200"],
+      "explicacion": "Dosis menores pueden no proteger el hueso; también hay que evitar iniciar tarde y la mala adherencia.",
+      "fuente": {
+        "ref": "eshre2024",
+        "seccion": "Opciones para proteger el hueso",
+        "respaldo": "Se sugiere una dosis diaria de TH de no menos de 2 mg de estradiol oral o 100 µg de estradiol transdérmico, o equivalente, para optimizar la densidad mineral ósea.",
+        "cita": "A daily dose of hormone replacement therapy (HRT) containing no less than 2",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11631070/"
+      },
+      "puntoClave": "IOP: estradiol ≥2 mg oral o ≥100 µg transdérmico al día para el hueso."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada perfil hormonal con el diagnóstico más compatible.",
+      "pares": [
+        ["FSH >25 UI/L, estradiol bajo", "Insuficiencia ovárica prematura"],
+        ["LH-FSH bajas, prolactina normal-baja", "Amenorrea hipotalámica funcional"],
+        ["Prolactina elevada, LH menor que FSH", "Hiperprolactinemia"],
+        ["LH mayor que FSH, AMH alta", "Síndrome de ovario poliquístico"]
+      ],
+      "explicacion": "Por eso el panel inicial incluye prolactina, TSH, LH, FSH, estradiol y AMH: el patrón conjunto orienta la causa.",
+      "fuente": {
+        "ref": "es2017",
+        "seccion": "Recomendación 2.4 y Tabla 2",
+        "respaldo": "La guía pide TSH, T4 libre, prolactina, LH, FSH, estradiol y AMH. En su tabla, la AHF tiene LH y FSH bajas con prolactina normal-baja; la hiperprolactinemia, prolactina alta con LH menor que FSH; la insuficiencia ovárica, FSH alta; y el SOP, LH mayor que FSH con AMH normal o alta.",
+        "cita": "serum thyroid-stimulating hormone (TSH), free thyroxine (T4), prolactin, luteinizing hormone (LH), follicle-stimulating hormone (FSH), estradiol (E2)",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea"
+      },
+      "puntoClave": "FSH alta: ovario. LH-FSH bajas: hipotálamo. Prolactina alta: hiperprolactinemia. LH > FSH: SOP."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con la conducta sobre terapia hormonal según la NAMS 2022.",
+      "pares": [
+        ["Útero intacto con estrógeno sistémico", "Agregar progestágeno"],
+        ["Solo síntomas genitourinarios", "Estrógeno vaginal en dosis baja"],
+        ["Trombosis venosa previa", "Terapia hormonal contraindicada"],
+        ["Menopausia a los 38 años", "TH al menos hasta ~52 años"]
+      ],
+      "explicacion": "Los síntomas genitourinarios que no responden a terapias no hormonales se tratan con estrógeno vaginal en dosis baja u otras terapias aprobadas, sin necesidad de TH sistémica.",
+      "fuente": {
+        "ref": "nams2022",
+        "seccion": "Conclusiones; IOP y menopausia prematura; seguridad",
+        "respaldo": "Con útero intacto se agrega progestágeno; el TEV previo contraindica la TH; en la menopausia prematura la TH se recomienda al menos hasta la edad promedio de menopausia; y para el síndrome genitourinario sin otra indicación se usa estrógeno vaginal en dosis baja.",
+        "cita": "For GSM symptoms not relieved with nonhormone therapies, low-dose vaginal ET or other government-approved therapies",
+        "enlace": "https://menopause.org/wp-content/uploads/professional/nams-2022-hormone-therapy-position-statement.pdf#page=19"
+      },
+      "puntoClave": "Síndrome genitourinario aislado: estrógeno vaginal en dosis baja, no TH sistémica."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de una amenorrea hipotalámica funcional según la Endocrine Society.",
+      "pasos": [
+        "Descartar embarazo y causas orgánicas de amenorrea",
+        "Plantear AHF como diagnóstico de exclusión",
+        "Corregir el déficit energético con apoyo psicológico",
+        "Esperar un plazo razonable de respuesta",
+        "Sin reglas: estradiol transdérmico con progestágeno oral cíclico"
+      ],
+      "explicacion": "El estradiol transdérmico se reserva para quienes no recuperan las reglas tras un intento razonable de intervención nutricional, psicológica o de ejercicio.",
+      "fuente": {
+        "ref": "es2017",
+        "seccion": "Recomendaciones 1.1, 3.2, 3.3 y 3.6",
+        "respaldo": "La AHF se diagnostica tras excluir causas orgánicas; luego se corrige el déficit energético con apoyo psicológico, y si las reglas no vuelven tras un intento razonable, se sugiere estradiol transdérmico con progestágeno oral cíclico.",
+        "cita": "who have not had return of menses after a reasonable trial of nutritional, psychological, and/or modified exercise intervention",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea"
+      },
+      "puntoClave": "AHF: excluir, corregir energía, esperar y solo después estradiol transdérmico."
+    }
+  ],
+  "tarjetas": [
+    { "id": "endo-amenorrea-menopausia-t01", "frente": "¿Criterio de FSH para diagnosticar IOP (ESHRE 2024)?", "reverso": "FSH >25 UI/L en una medición; repetir a las 4-6 semanas solo si hay duda diagnóstica.", "ref": "eshre2024" },
+    { "id": "endo-amenorrea-menopausia-t02", "frente": "¿Qué rol tiene la AMH en la IOP?", "reverso": "No es el examen diagnóstico primario; sirve para confirmar si la FSH no es concluyente.", "ref": "eshre2024" },
+    { "id": "endo-amenorrea-menopausia-t03", "frente": "¿Estudio etiológico de toda IOP no iatrogénica?", "reverso": "Cariotipo y premutación FMR1 (examen específico); anti-21-hidroxilasa si la causa es desconocida; TSH al diagnóstico.", "ref": "eshre2024" },
+    { "id": "endo-amenorrea-menopausia-t04", "frente": "¿Qué fármacos NO usar para la DMO en AHF?", "reverso": "Bifosfonatos, denosumab, testosterona y leptina; tampoco anticonceptivos solo para recuperar reglas o DMO.", "ref": "es2017" },
+    { "id": "endo-amenorrea-menopausia-t05", "frente": "¿Contraindicaciones de la TH de la menopausia?", "reverso": "Sangrado vaginal no explicado, hepatopatía, cáncer estrógeno-sensible, enfermedad coronaria, AVE, IAM o TEV previos, alto riesgo trombótico.", "ref": "nams2022" },
+    { "id": "endo-amenorrea-menopausia-t06", "frente": "¿Cuándo el inicio de TH tiene balance menos favorable?", "reverso": "Desde los 60 años o con más de 10 años desde la menopausia: más riesgo coronario, AVE, TEV y demencia.", "ref": "nams2022" },
+    { "id": "endo-amenorrea-menopausia-t07", "frente": "¿Hasta cuándo TH en menopausia prematura o precoz?", "reverso": "Al menos hasta la edad promedio de menopausia, cerca de los 52 años; luego reevaluar.", "ref": "nams2022" },
+    { "id": "endo-amenorrea-menopausia-t08", "frente": "¿Cuándo pedir RM hipofisaria en sospecha de AHF?", "reverso": "Cefalea severa o persistente, vómitos no autoinducidos, cambios visuales, sed o diuresis inexplicadas, focalidad, o datos de exceso o déficit hipofisario.", "ref": "es2017" }
+  ]
+}

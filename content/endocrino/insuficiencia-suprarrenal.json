@@ -558,6 +558,134 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
       },
       "puntoClave": "ISP en varón joven con anticuerpos negativos: medir ácidos grasos de cadena muy larga (adrenoleucodistrofia)."
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 44 años con tuberculosis pulmonar tratada hace 3 años, derivado desde el consultorio por 4 meses de astenia, anorexia y baja de 6 kg. Al examen: hiperpigmentación de mucosa oral y pliegues palmares, PA 104/66 mmHg sin ortostatismo. Na 132 mEq/L, K 5,3 mEq/L, glicemia 74 mg/dL. Cortisol plasmático a las 8 h: 8 µg/dL (VN: 5-25). Está estable y ambulatorio. ¿Qué examen solicita para confirmar el diagnóstico?",
+      "alternativas": [
+        {
+          "texto": "Cortisol plasmático matinal repetido",
+          "explicacion": "La guía usa el cortisol matinal solo como prueba preliminar (<5 µg/dL junto a ACTH) cuando el test de estímulo no es factible. Un valor de 8 µg/dL no confirma ni descarta, y repetirlo no resuelve la duda."
+        },
+        {
+          "texto": "Test de Nugent (1 mg de dexametasona)",
+          "explicacion": "Es una prueba de supresión para tamizaje de hipercortisolismo (síndrome de Cushing). No mide la reserva suprarrenal."
+        },
+        {
+          "texto": "Test de estímulo con ACTH 250 µg",
+          "explicacion": "Correcta. Con clínica sugerente y paciente estable, la guía recomienda confirmar con el test de estímulo con corticotropina: un peak de cortisol <18 µg/dL a los 30 o 60 minutos indica insuficiencia suprarrenal."
+        },
+        {
+          "texto": "Cortisol salival nocturno",
+          "explicacion": "Evalúa la pérdida del nadir nocturno de cortisol: es un tamizaje de síndrome de Cushing, no sirve para demostrar déficit."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendaciones 1.2 y 2.1",
+        "respaldo": "En pacientes con síntomas o signos sugerentes de insuficiencia suprarrenal primaria se recomienda confirmar con el test de estímulo con corticotropina cuando la condición del paciente lo permite. Con 250 µg IV, un peak de cortisol bajo 18 µg/dL a los 30 o 60 minutos indica insuficiencia suprarrenal.",
+        "cita": "We recommend confirmatory testing with the corticotropin stimulation test in patients with clinical symptoms or signs suggesting PAI",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
+      },
+      "puntoClave": "Sospecha de insuficiencia suprarrenal en paciente estable: se confirma con test de estímulo con ACTH 250 µg; Nugent y cortisol salival son pruebas de Cushing."
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 52 años hospitalizada en un hospital regional por 2 semanas de vómitos, dolor abdominal y baja de peso. Al examen: melanodermia, PA 96/60 mmHg, FC 98 lpm, lúcida. Na 127 mEq/L, K 5,8 mEq/L, glicemia 66 mg/dL. No usa corticoides. El hospital no dispone de corticotropina sintética y no es razonable diferir el tratamiento. ¿Qué examen solicita como estudio de sospecha antes de iniciar hidrocortisona?",
+      "alternativas": [
+        {
+          "texto": "Cortisol plasmático matinal con ACTH simultánea",
+          "explicacion": "Correcta. Si el test de estímulo no es factible y no se puede esperar, la guía sugiere un cortisol matinal <5 µg/dL junto con ACTH como prueba preliminar; un ACTH mayor al doble del límite superior apoya el origen primario. Se confirma después con el test de estímulo."
+        },
+        {
+          "texto": "Cortisol libre urinario de 24 horas",
+          "explicacion": "Es una prueba para detectar exceso de cortisol (tamizaje de Cushing), no déficit. Además exige 24 horas de recolección en una paciente que necesita tratamiento."
+        },
+        {
+          "texto": "Test de Nugent (1 mg de dexametasona)",
+          "explicacion": "Busca falta de supresión del cortisol, propia del síndrome de Cushing. No orienta a insuficiencia suprarrenal."
+        },
+        {
+          "texto": "Cortisol salival nocturno",
+          "explicacion": "Tamizaje de hipercortisolismo por pérdida del nadir nocturno. No tiene rol en el diagnóstico de insuficiencia suprarrenal."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendaciones 2.3 y 2.4",
+        "respaldo": "Si el test de estímulo con corticotropina no es factible, la guía sugiere usar un cortisol matinal menor de 5 µg/dL junto con ACTH como prueba preliminar, hasta poder confirmar. Se reserva para situaciones agudas en que esperar el test retrasaría el tratamiento. En déficit de cortisol confirmado, un ACTH mayor al doble del límite superior es compatible con insuficiencia suprarrenal primaria.",
+        "cita": "we suggest using a morning cortisol <140 nmol/L (5 μg/dL) in combination with ACTH as a preliminary test",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
+      },
+      "puntoClave": "Sin test de ACTH disponible y sin poder esperar: cortisol matinal con ACTH antes de la hidrocortisona; cortisol <5 µg/dL con ACTH alta orienta a insuficiencia suprarrenal primaria."
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 57 años sin antecedentes conocidos, traído a urgencias por 4 días de vómitos, dolor abdominal difuso y somnolencia. En los últimos meses bajó 8 kg y se notó la piel más oscura. PA 72/40 mmHg, FC 124 lpm, temperatura 37,9 °C. Na 123 mEq/L, K 6,0 mEq/L, glicemia 54 mg/dL. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Test de ACTH 250 µg y luego hidrocortisona",
+          "explicacion": "En una crisis no se retrasa el tratamiento por un test dinámico. La confirmación con corticotropina puede hacerse después, con el paciente estable."
+        },
+        {
+          "texto": "Cortisol y ACTH; hidrocortisona según resultado",
+          "explicacion": "Tomar la muestra es correcto, pero esperar el resultado retrasa un tratamiento que salva la vida. La guía indica tratar antes de tener los resultados."
+        },
+        {
+          "texto": "Volumen y fludrocortisona, sin glucocorticoides",
+          "explicacion": "La fludrocortisona no reemplaza el cortisol. El tratamiento de la crisis es hidrocortisona IV en dosis de estrés más volumen."
+        },
+        {
+          "texto": "Cortisol y ACTH, e hidrocortisona 100 mg IV inmediata",
+          "explicacion": "Correcta. Ante una crisis suprarrenal se toma una muestra basal de cortisol y ACTH y se inicia de inmediato hidrocortisona IV en dosis de estrés (100 mg), sin esperar resultados."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendaciones 1.3 y 4.1, Tabla 3",
+        "respaldo": "En síntomas graves o crisis suprarrenal se recomienda tratar de inmediato con hidrocortisona IV en dosis de estrés, antes de tener los resultados. Es importante tomar antes una muestra de cortisol y ACTH; la confirmación con corticotropina se puede hacer después, cuando el paciente esté estable. La tabla de crisis indica hidrocortisona 100 mg IV inmediata.",
+        "cita": "immediate therapy with iv hydrocortisone at an appropriate stress dose prior to the availability of the results",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880116/"
+      },
+      "puntoClave": "Crisis suprarrenal sospechada: muestra de cortisol y ACTH y, sin esperar el resultado, hidrocortisona 100 mg IV; se confirma cuando esté estable."
+    },
+    {
+      "id": "endo-insuficiencia-suprarrenal-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 63 años con artritis reumatoide en remisión, derivada por su reumatóloga. Usa prednisona hace 2 años; tras un descenso gradual hoy recibe 5 mg/día y la enfermedad ya no requiere corticoides. Está asintomática, PA 128/78 mmHg, Na 139 mEq/L, K 4,2 mEq/L. Se desea confirmar la recuperación del eje antes de suspender. ¿Qué examen solicita?",
+      "alternativas": [
+        {
+          "texto": "Test de estímulo con ACTH 250 µg",
+          "explicacion": "La guía sugiere no hacer de rutina pruebas dinámicas al retirar corticoides. Se pueden considerar si el cortisol matinal queda indeterminado (entre 5 y 10 µg/dL) en mediciones repetidas."
+        },
+        {
+          "texto": "Cortisol sérico matinal, 24 h sin prednisona",
+          "explicacion": "Correcta. Ya en dosis fisiológica, el primer examen es el cortisol sérico entre las 8 y 9 h, al menos 24 horas después de la última dosis. Valores más altos indican mayor recuperación del eje."
+        },
+        {
+          "texto": "Test de Nugent (1 mg de dexametasona)",
+          "explicacion": "Es una prueba de supresión para buscar hipercortisolismo endógeno. No evalúa la recuperación del eje."
+        },
+        {
+          "texto": "Cortisol salival nocturno",
+          "explicacion": "Mide el nadir nocturno para tamizaje de Cushing. No evalúa la reserva suprarrenal tras corticoides."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ese2024",
+        "seccion": "R 2.6 a R 2.8",
+        "respaldo": "En pacientes con dosis fisiológica que buscan suspender el corticoide, si se quiere confirmar la recuperación del eje se recomienda el cortisol sérico matinal como primer examen, medido entre las 8 y 9 h y al menos 24 horas después de la última dosis. Se sugiere no hacer pruebas dinámicas de rutina.",
+        "cita": "If confirmation of recovery of the HPA axis is desired, we recommend morning serum cortisol as the first test",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11180513/"
+      },
+      "puntoClave": "Retiro de corticoides en dosis fisiológica: el primer examen para ver recuperación del eje es el cortisol sérico matinal, 24 h sin la dosis."
     }
   ],
   "ejercicios": [

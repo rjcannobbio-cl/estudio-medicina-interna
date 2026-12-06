@@ -1,0 +1,589 @@
+{
+  "id": "endo-sop-hiperandrogenismo",
+  "especialidad": "Endocrinología",
+  "tema": "SOP, hirsutismo e hiperplasia suprarrenal no clásica",
+  "orden": 16,
+  "fuentes": [
+    {
+      "id": "teede2023",
+      "sociedad": "Monash University / NHMRC, con ASRM, Endocrine Society, ESHRE y ESE",
+      "guia": "Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome (J Clin Endocrinol Metab 2023;108(10):2447-2469)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+    },
+    {
+      "id": "es2018hirs",
+      "sociedad": "Endocrine Society (con AE-PCOS Society y ESE)",
+      "guia": "Evaluation and Treatment of Hirsutism in Premenopausal Women (J Clin Endocrinol Metab 2018;103(4):1233-1257). Leída en el resumen oficial de recomendaciones y el material educativo de endocrine.org",
+      "anio": 2018,
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/hirsutism"
+    },
+    {
+      "id": "es2018cah",
+      "sociedad": "Endocrine Society",
+      "guia": "Congenital Adrenal Hyperplasia Due to Steroid 21-Hydroxylase Deficiency (J Clin Endocrinol Metab 2018;103(11):4043-4088)",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6456929/"
+    },
+    {
+      "id": "es2015pcos",
+      "sociedad": "Endocrine Society (declaración científica)",
+      "guia": "Scientific Statement on the Diagnostic Criteria, Epidemiology, Pathophysiology, and Molecular Genetics of Polycystic Ovary Syndrome (Endocr Rev 2015;36(5):487-525)",
+      "anio": 2015,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4591526/"
+    },
+    {
+      "id": "chang2021",
+      "sociedad": "Revisión (Chang y Dunaif, Endocrinol Metab Clin North Am)",
+      "guia": "Diagnosis of Polycystic Ovary Syndrome: Which Criteria to Use When? (Endocrinol Metab Clin North Am 2021;50(1):11-23). Solo para la nomenclatura de fenotipos A-D",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7860982/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "En el SOP, defectos neuroendocrinos aumentan la frecuencia y la amplitud de los pulsos de LH, con FSH relativamente baja, y eso estimula la producción de andrógenos en la teca ovárica. La resistencia a la insulina con hiperinsulinemia compensatoria agrava el cuadro: la insulina estimula directamente la síntesis ovárica de andrógenos y reduce la producción hepática de SHBG, con lo que suben los andrógenos totales y biodisponibles. La obesidad también baja la SHBG. El hiperandrogenismo se relaciona con la detención del desarrollo folicular, que se traduce en oligoanovulación y morfología ovárica poliquística. En la hiperplasia suprarrenal congénita (HSC) por déficit de 21-hidroxilasa, la 17-OH progesterona acumulada se desvía hacia andrógenos. En la forma no clásica, la mutación más frecuente (p.Val281Leu) conserva 20-50% de la actividad enzimática: el déficit de cortisol es leve y no provoca crisis addisonianas. En la piel y sus anexos, la 5α-reductasa tipo 1 convierte la testosterona en dihidrotestosterona (DHT).",
+      "esquema": [
+        "Pulsos rápidos de LH e hiperinsulinemia (menos SHBG) en el SOP; déficit parcial de 21-hidroxilasa en la HSC no clásica",
+        "Exceso de andrógenos ováricos o suprarrenales, más testosterona libre y conversión a DHT en la piel",
+        "Hirsutismo, acné, oligoanovulación y morfología ovárica poliquística"
+      ],
+      "fuente": ["es2015pcos", "es2018cah", "es2018hirs"],
+      "seccion": "Endocrine Society 2015, sección de fisiopatología; guía HSC 2018, introducción y Figura 1; material educativo de la guía de hirsutismo 2018"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Criterios internacionales 2023 (construidos sobre Rotterdam): 2 de 3 entre hiperandrogenismo clínico o bioquímico, disfunción ovulatoria y morfología ovárica poliquística (MOP) por ecografía o AMH, siempre excluyendo otras causas.",
+        "Algoritmo: ciclos irregulares + hiperandrogenismo clínico, excluidas otras causas = SOP, sin ecografía ni AMH. Sin hiperandrogenismo clínico, medir andrógenos. Si solo hay ciclos irregulares o solo hiperandrogenismo, en adultas pedir ecografía (o AMH).",
+        "Ciclos irregulares: de 1 a <3 años post menarquia, <21 o >45 días; desde 3 años post menarquia hasta la perimenopausia, <21 o >35 días o <8 ciclos al año; cualquier ciclo >90 días pasado el primer año; amenorrea primaria a los 15 años o >3 años después de la telarquia.",
+        "Hirsutismo: Ferriman-Gallwey modificado ≥4-6 según etnia, contando solo pelos terminales. El material de la Endocrine Society usa como normal <8. Acné y alopecia de patrón femenino aislados predicen mal la hiperandrogenemia.",
+        "Hiperandrogenismo bioquímico: testosterona total y libre (calculada o índice de andrógenos libres), idealmente por LC-MS/MS. Si son normales, considerar androstenediona y DHEA-S. Con anticonceptivo oral, suspenderlo al menos 3 meses antes de medir.",
+        "MOP en adultas: ≥20 folículos por ovario en al menos un ovario (transvaginal). Con equipo antiguo o vía transabdominal: volumen ovárico ≥10 mL o ≥10 folículos por corte en cualquier ovario. El folículo dominante no entra en el cálculo del volumen.",
+        "AMH: alternativa a la ecografía solo en adultas. No pedir ambas (sobrediagnóstico) ni usar la AMH como test único.",
+        "Adolescentes: se exigen ciclos irregulares e hiperandrogenismo; no se usa ecografía ni AMH. Con rasgos incompletos, se considera 'riesgo aumentado' y se reevalúa a los 8 años post menarquia.",
+        "Fenotipos: A = hiperandrogenismo + disfunción ovulatoria + MOP; B = hiperandrogenismo + disfunción ovulatoria; C = hiperandrogenismo + MOP (ovulatorio); D = disfunción ovulatoria + MOP (sin hiperandrogenismo). A y B tienen mayor riesgo metabólico.",
+        "Hirsutismo idiopático: hirsutismo sin hiperandrogenemia ni otros signos o síntomas de un trastorno endocrino hiperandrogénico."
+      ],
+      "fuente": ["teede2023", "chang2021", "es2018hirs"],
+      "seccion": "Teede 2023, Tabla 4 (1.1-1.5, 1.3.7) y Algoritmo 1; Chang y Dunaif 2021 (fenotipos); material educativo Endocrine Society 2018"
+    },
+    "estudio": {
+      "puntos": [
+        "Medir andrógenos (testosterona total; si es normal y el hirsutismo es moderado a severo o hay otro signo de trastorno hiperandrogénico, testosterona libre) en toda mujer con Ferriman alterado. No medirlos en eumenorreicas con vello localizado y puntaje normal.",
+        "Antes de diagnosticar SOP: TSH, prolactina, 17-OH progesterona y FSH; Cushing o tumores suprarrenales si la clínica lo sugiere. Hipogonadismo hipogonadotropo (bajo peso, ejercicio intenso): clínica, LH y FSH.",
+        "HSC no clásica: tamizar a toda mujer con hiperandrogenemia con 17-OHP matinal (antes de las 8 h) en fase folicular, o cualquier día si hay amenorrea u oligomenorrea. En hirsutas de alto riesgo (familiar afectado, etnia de riesgo), aunque la testosterona sea normal.",
+        "17-OHP basal: <200 ng/dL (<2 ng/mL) excluye; 200-1.000 ng/dL (2-10 ng/mL) obliga a test de cosintropina 0,25 mg EV con 17-OHP a los 60 min; >1.000 ng/dL (>10 ng/mL), basal o estimulada, confirma. Genotipo CYP21A2 solo si el test es equívoco, no puede hacerse o para consejo genético.",
+        "Tumor secretor de andrógenos: sospechar ante inicio reciente, hiperandrogenismo severo o rápidamente progresivo, o andrógenos muy sobre el rango. Algunos tumores elevan los andrógenos solo en forma leve a moderada, por eso pesa más la historia."
+      ],
+      "tabla": {
+        "columnas": ["Diferencial", "Claves clínicas", "Examen"],
+        "filas": [
+          ["HSC no clásica", "Hiperandrogenismo; antecedente familiar; etnia de riesgo (judía asquenazí)", "17-OHP basal o post-ACTH elevada"],
+          ["Hiperprolactinemia", "Galactorrea; ciclos irregulares; hiperandrogenismo ausente o leve", "Prolactina"],
+          ["Hipotiroidismo primario", "Bocio; hiperandrogenismo ausente o leve", "TSH alta, T4 libre baja"],
+          ["Síndrome de Cushing", "HTA, estrías, equimosis fáciles", "Cortisol libre urinario de 24 h"],
+          ["Tumor secretor de andrógenos", "Inicio reciente y rápido; virilización (clitoromegalia, alopecia de patrón)", "Andrógenos muy elevados (no siempre); estudio dirigido a tumor"],
+          ["Insuficiencia ovárica primaria", "Otra autoinmunidad; abortos recurrentes", "FSH alta, estradiol bajo"]
+        ]
+      },
+      "fuente": ["teede2023", "es2018hirs", "es2018cah"],
+      "seccion": "Teede 2023, leyenda del Algoritmo 1 y puntos 1.2.9 y 1.3.7; Endocrine Society hirsutismo, recomendaciones 1.1-1.3 y diapositiva de diagnóstico diferencial; guía HSC 2018, recomendaciones 3.2-3.4 y Figura 2"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Estilo de vida (alimentación saludable y actividad física) en todas, con beneficio aun sin bajar de peso. En hirsutas con obesidad, la Endocrine Society también lo recomienda.",
+        "Sin deseo de embarazo, para hirsutismo o ciclos irregulares: anticonceptivo oral combinado (ACO) de inicio. Todos los ACO son igual de eficaces y ≥30 µg de etinilestradiol no da ventaja. Con riesgo de TEV (obesidad, >39 años), la menor dosis eficaz (habitualmente 20 µg) y una progestina de bajo riesgo. Etinilestradiol 35 µg + ciproterona: segunda línea.",
+        "Si el hirsutismo persiste tras 6 meses de ACO: agregar antiandrógeno, siempre con anticoncepción eficaz por el riesgo de subvirilización de fetos masculinos. Espironolactona 25-100 mg/día; no ciproterona ≥10 mg (meningioma) ni flutamida (hepatotoxicidad). Esperar al menos 6 meses antes de cambiar dosis o fármaco.",
+        "Metformina: adultas con IMC ≥25 kg/m² por resultados antropométricos y metabólicos. Para hirsutismo y ciclos se prefiere el ACO; para indicaciones metabólicas, la metformina. No usar fármacos que bajan la insulina solo para tratar el hirsutismo. Dosis máxima 2,5 g/día en adultas.",
+        "Depilación: fotodepilación si el pelo es castaño o negro; electrólisis si es blanco o rubio. La eflornitina tópica acelera la respuesta al láser.",
+        "Deseo de embarazo (infertilidad anovulatoria sin otros factores): descartar embarazo, optimizar salud preconcepcional y usar letrozol como primera línea (mejor que clomifeno en ovulación, embarazo y nacido vivo). Alternativas: clomifeno + metformina, metformina sola (menos eficaz) o gonadotrofinas. Segunda línea: gonadotrofinas con monitoreo ecográfico o cirugía ovárica laparoscópica. Tercera línea: FIV.",
+        "HSC no clásica: sin glucocorticoide si es asintomática y no está embarazada. En mujeres adultas con hiperandrogenismo molesto o infertilidad se sugiere glucocorticoide, aunque para el hirsutismo el ACO con o sin antiandrógeno probablemente sea lo mejor. Con infertilidad o abortos previos: glucocorticoide que no cruce la placenta (hidrocortisona o prednisolona, nunca dexametasona)."
+      ],
+      "algoritmo": [
+        { "paso": "Confirmar SOP con el Algoritmo 1 y excluir HSC no clásica, hiperprolactinemia, disfunción tiroidea, Cushing y tumor" },
+        { "paso": "Estilo de vida en todas y evaluación metabólica (PTGO, lípidos, PA)" },
+        { "si": "Desea embarazo", "entonces": "Salud preconcepcional y letrozol; luego gonadotrofinas o cirugía ovárica; luego FIV", "sino": "ACO combinado para hirsutismo y ciclos irregulares" },
+        { "si": "Hirsutismo persiste tras 6 meses de ACO", "entonces": "Agregar antiandrógeno (espironolactona 25-100 mg/día) con anticoncepción eficaz", "sino": "Mantener ACO y medidas cosméticas (láser)" },
+        { "paso": "IMC ≥25 kg/m² o alto riesgo metabólico: considerar metformina" }
+      ],
+      "fuente": ["teede2023", "es2018hirs", "es2018cah"],
+      "seccion": "Teede 2023, Tabla 4 (3.1, 4.2-4.6, 5.3-5.5) y Algoritmo 2; Endocrine Society hirsutismo, recomendaciones 2.2-4.3; guía HSC 2018, recomendaciones 5.2, 5.4 y 6.5-6.8"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Glicemia: PTGO de 75 g al diagnóstico en adultas y adolescentes, sin importar el IMC; repetir cada 1-3 años según riesgo. Si no se puede, glicemia de ayuno o HbA1c, que son menos precisas.",
+        "PTGO al planificar embarazo o tratamiento de fertilidad; si no se hizo, en el primer control prenatal, y en todas a las 24-28 semanas.",
+        "Perfil lipídico al diagnóstico en todas, sin importar edad ni IMC; después, según dislipidemia y riesgo cardiovascular.",
+        "Presión arterial cada año y al planificar embarazo o tratamiento de fertilidad.",
+        "Apnea obstructiva del sueño: preguntar por ronquido con sueño no reparador, somnolencia diurna o fatiga, y tamizar con un cuestionario validado.",
+        "Endometrio: riesgo aumentado de hiperplasia y cáncer, sin tamizaje rutinario. Prevención con manejo del peso, regulación de ciclos o progestágeno periódico; si el endometrio está engrosado, considerar biopsia y sangrado por deprivación.",
+        "No pedir insulinemia en la práctica habitual. Medir andrógenos en forma repetida tiene poco rol: se siguen el hirsutismo, el acné y la alopecia.",
+        "Con metformina, vigilar vitamina B12 si hay factores de riesgo (diabetes, cirugía bariátrica, anemia perniciosa, dieta vegana)."
+      ],
+      "fuente": "teede2023",
+      "seccion": "Teede 2023, Tabla 4 (1.2.7, 1.3.7, 1.8.3-1.8.4, 1.9.2-1.9.12, 1.10.2, 1.11.2-1.11.5, 4.3.4)"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-sop-hiperandrogenismo-01",
+      "enunciado": "Mujer de 28 años con ciclos de 40 a 90 días desde la menarquia y Ferriman de 12 puntos. TSH, prolactina, FSH y 17-OH progesterona normales. Según la guía internacional 2023, ¿qué falta para diagnosticar SOP?",
+      "alternativas": [
+        { "texto": "Ecografía transvaginal con ≥20 folículos por ovario", "explicacion": "Con ciclos irregulares e hiperandrogenismo clínico, la ecografía no es necesaria para el diagnóstico." },
+        { "texto": "Nada más: ya cumple criterios", "explicacion": "Ciclos irregulares + hiperandrogenismo clínico, con otras causas excluidas, bastan para diagnosticar SOP." },
+        { "texto": "AMH sérica sobre el corte del laboratorio", "explicacion": "La AMH tampoco es necesaria en este escenario y nunca se usa como test único." },
+        { "texto": "Testosterona total elevada por LC-MS/MS", "explicacion": "Medir andrógenos tiene más valor cuando no hay hirsutismo; aquí el hiperandrogenismo clínico ya está presente." },
+        { "texto": "Índice HOMA de resistencia a la insulina", "explicacion": "La resistencia a la insulina no es criterio y la guía desaconseja medir insulina en la práctica habitual." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Algoritmo 1 y puntos de práctica 1.4.9 y 1.5.2",
+        "respaldo": "En pacientes con ciclos irregulares e hiperandrogenismo, la ecografía ovárica y la AMH no son necesarias para diagnosticar SOP, siempre que se excluyan otras causas.",
+        "cita": "In patients with irregular menstrual cycles and hyperandrogenism, an ovarian ultrasound is not necessary for PCOS diagnosis.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "Ciclos irregulares + hiperandrogenismo clínico, excluidas otras causas = SOP, sin ecografía ni AMH."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-02",
+      "enunciado": "Mujer de 26 años con ciclos de 28 a 30 días, sin hirsutismo, y testosterona total elevada por LC-MS/MS. Para definir si tiene morfología ovárica poliquística, ¿qué recomienda la guía 2023?",
+      "alternativas": [
+        { "texto": "AMH sérica sola, que basta para diagnosticar SOP", "explicacion": "La AMH puede definir MOP, pero no debe usarse como test único para diagnosticar SOP." },
+        { "texto": "Ecografía transvaginal y AMH juntas, para mayor certeza", "explicacion": "La guía indica no hacer ambas, para limitar el sobrediagnóstico." },
+        { "texto": "Solo ecografía, porque la AMH se reserva para adolescentes", "explicacion": "Es al revés: la AMH se usa solo en adultas y no en adolescentes." },
+        { "texto": "AMH sérica o ecografía, pero no ambas", "explicacion": "En adultas, cualquiera de las dos sirve para definir MOP." },
+        { "texto": "Ecografía con umbral de 12 folículos por ovario", "explicacion": "El umbral actual en adultas es ≥20 folículos por ovario en al menos un ovario." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Recomendaciones 1.5.1-1.5.5",
+        "respaldo": "La AMH sérica puede usarse para definir MOP en adultas, no en adolescentes ni como test único. Se puede usar AMH o ecografía, pero no ambas, para limitar el sobrediagnóstico.",
+        "cita": "Either serum AMH or ultrasound may be used to define PCOM; however, both tests should not be performed",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "MOP en adultas: AMH o ecografía, no ambas; AMH nunca como test único ni en adolescentes."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-03",
+      "enunciado": "Adolescente de 16 años con menarquia a los 12. Desde hace 3 años tiene ciclos de 50 a 90 días e hirsutismo con Ferriman de 11 puntos. TSH, prolactina y 17-OH progesterona normales. Respecto de la ecografía ovárica, ¿qué indica la guía 2023?",
+      "alternativas": [
+        { "texto": "No se recomienda para definir MOP en adolescentes", "explicacion": "No hay criterios ecográficos definitivos de MOP en adolescentes. Ella ya cumple criterios: ciclos irregulares e hiperandrogenismo." },
+        { "texto": "Transvaginal con ≥20 folículos por ovario para confirmar", "explicacion": "Ese umbral es para adultas; en adolescentes la ecografía no se recomienda." },
+        { "texto": "Transabdominal con volumen ≥10 mL para confirmar", "explicacion": "El umbral de volumen también es para adultas." },
+        { "texto": "Reemplazarla por AMH sérica", "explicacion": "La AMH tampoco debe usarse todavía en adolescentes." },
+        { "texto": "Hacerla 8 años post menarquia para confirmar", "explicacion": "La reevaluación a los 8 años post menarquia es para adolescentes con rasgos de SOP que no cumplen criterios; ella sí los cumple." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Puntos de práctica 1.1.4 y 1.4.6; recomendación 1.5.4",
+        "respaldo": "No hay criterios definitivos de MOP por ecografía en adolescentes, por lo que no se recomienda, y la AMH tampoco debe usarse en ellas. En adolescentes el diagnóstico exige ciclos irregulares e hiperandrogenismo.",
+        "cita": "There are no definitive criteria to define polycystic ovary morphology (PCOM) on ultrasound in adolescents",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "Adolescentes: SOP = ciclos irregulares + hiperandrogenismo; ni ecografía ni AMH."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-04",
+      "enunciado": "Mujer de 25 años recién diagnosticada de SOP, con IMC de 23 kg/m² y sin antecedentes familiares de diabetes. ¿Qué examen recomienda la guía 2023 para evaluar su estado glicémico?",
+      "alternativas": [
+        { "texto": "Glicemia de ayuno, solo si el IMC es ≥30", "explicacion": "La evaluación glicémica se hace en todas, sin importar el IMC, y la glicemia de ayuno es menos precisa." },
+        { "texto": "HbA1c como examen de elección", "explicacion": "La HbA1c es una alternativa si no se puede hacer la PTGO, con precisión bastante menor." },
+        { "texto": "Insulinemia de ayuno con HOMA-IR", "explicacion": "Las mediciones de insulina disponibles no se recomiendan en la práctica habitual." },
+        { "texto": "Ninguno, porque su IMC es normal", "explicacion": "El riesgo de alteraciones glicémicas en el SOP existe con cualquier IMC." },
+        { "texto": "PTGO con 75 g de glucosa", "explicacion": "Es el examen más preciso para el estado glicémico en el SOP, sea cual sea el IMC." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Recomendaciones 1.9.1-1.9.3, 1.9.9 y 1.9.10",
+        "respaldo": "Las mujeres con SOP tienen más riesgo de glicemia de ayuno alterada, intolerancia a la glucosa y diabetes tipo 2 con cualquier edad e IMC. Se recomienda la PTGO de 75 g como examen más preciso al diagnóstico y repetirla cada 1-3 años según riesgo.",
+        "cita": "should recommend the 75-g oral glucose tolerance test (OGTT) as the most accurate test to assess glycaemic status in PCOS",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "SOP: PTGO 75 g al diagnóstico en todas, con cualquier IMC; repetir cada 1-3 años según riesgo."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-05",
+      "enunciado": "En el SOP, ¿por qué mecanismo la hiperinsulinemia aumenta los andrógenos biodisponibles?",
+      "alternativas": [
+        { "texto": "Aumenta la SHBG hepática y la unión de la testosterona", "explicacion": "La insulina reduce la síntesis hepática de SHBG; por eso queda más testosterona libre." },
+        { "texto": "Suprime la secreción hipofisaria de LH", "explicacion": "En el SOP la LH tiene pulsos más frecuentes y amplios, y la insulina actúa en sinergia con ella sobre la teca." },
+        { "texto": "Estimula los andrógenos ováricos y reduce la SHBG hepática", "explicacion": "Tiene un efecto directo sobre la teca y uno indirecto al bajar la SHBG, que sube la fracción libre." },
+        { "texto": "Activa la 21-hidroxilasa suprarrenal", "explicacion": "Es el déficit de 21-hidroxilasa (HSC) el que desvía esteroides hacia andrógenos, no su activación." },
+        { "texto": "Inhibe la 5α-reductasa en el folículo piloso", "explicacion": "Inhibir la 5α-reductasa reduciría la conversión a DHT; es el mecanismo de la finasterida." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2015pcos",
+        "seccion": "Fisiopatología: insulina y exceso de andrógenos",
+        "respaldo": "La insulina estimula la producción ovárica de andrógenos y reduce la síntesis hepática de SHBG, lo que aumenta los andrógenos totales y biodisponibles. Además actúa en sinergia con la LH sobre las células de la teca.",
+        "cita": "Insulin stimulates ovarian androgen production and reduces hepatic SHBG synthesis, thereby increasing the levels of total and bioavailable androgens",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4591526/"
+      },
+      "puntoClave": "Hiperinsulinemia: más andrógenos ováricos y menos SHBG, es decir, más testosterona libre."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-06",
+      "enunciado": "Mujer de 20 años con hirsutismo, testosterona elevada y ciclos de 45 a 60 días. Se quiere tamizar HSC no clásica. ¿Cómo debe tomarse la 17-OH progesterona?",
+      "alternativas": [
+        { "texto": "En la tarde, con 8 horas de ayuno", "explicacion": "Una 17-OHP tomada a cualquier hora puede salir normal en la HSC no clásica; por eso se toma temprano en la mañana." },
+        { "texto": "Temprano en la mañana, en fase folicular", "explicacion": "Así se recomienda; si hay amenorrea o ciclos muy espaciados, puede tomarse cualquier día." },
+        { "texto": "En fase lútea media, el día 21 del ciclo", "explicacion": "La guía indica tomarla en fase folicular, no en fase lútea." },
+        { "texto": "Después de una semana de dexametasona", "explicacion": "La dexametasona suprime la ACTH y bajaría la 17-OHP, ocultando el diagnóstico." },
+        { "texto": "Mientras usa anticonceptivo oral, para estandarizar", "explicacion": "No es lo que indica la guía; el tamizaje es con muestra matinal en fase folicular." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2018hirs",
+        "seccion": "Recomendación 1.2",
+        "respaldo": "Se sugiere tamizar HSC no clásica por déficit de 21-hidroxilasa en mujeres con hiperandrogenemia, midiendo 17-OHP temprano en la mañana en fase folicular, o cualquier día si hay amenorrea o menstruaciones infrecuentes.",
+        "cita": "measuring early morning 17-hydroxyprogesterone levels in the follicular phase or on a random day for those with amenorrhea",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hirsutism"
+      },
+      "puntoClave": "17-OHP para HSC no clásica: muestra matinal (antes de las 8 h) en fase folicular."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-07",
+      "enunciado": "Mujer de 30 años con HSC no clásica confirmada y dos abortos espontáneos previos, que busca embarazo. ¿Qué recomienda la guía de la Endocrine Society?",
+      "alternativas": [
+        { "texto": "Dexametasona, porque suprime mejor la ACTH", "explicacion": "La dexametasona cruza la placenta y la guía recomienda no usarla en el embarazo ni al buscarlo." },
+        { "texto": "Sin tratamiento: la forma no clásica no altera la fertilidad", "explicacion": "Sin glucocorticoide se describen tasas de aborto de ~25%, frente a 6% con tratamiento." },
+        { "texto": "Fludrocortisona sola para evitar crisis", "explicacion": "La HSC no clásica no causa crisis suprarrenales ni requiere mineralocorticoide." },
+        { "texto": "Hidrocortisona o prednisolona", "explicacion": "Son glucocorticoides que no atraviesan la placenta, indicados con infertilidad o abortos previos." },
+        { "texto": "Anticonceptivo con espironolactona hasta el embarazo", "explicacion": "Trataría el hirsutismo, pero impide el embarazo que busca y no reduce el riesgo de aborto." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2018cah",
+        "seccion": "Recomendaciones 6.5, 6.7 y 6.8",
+        "respaldo": "En mujeres con HSC no clásica infértiles o con abortos previos se recomienda un glucocorticoide que no cruce la placenta. En el embarazo se mantienen hidrocortisona o prednisolona y se recomienda no usar glucocorticoides que cruzan la placenta, como la dexametasona.",
+        "cita": "infertile or have history of prior miscarriage, we recommend treatment with a GC that does not traverse the placenta",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6456929/"
+      },
+      "puntoClave": "HSC no clásica con infertilidad o abortos: hidrocortisona o prednisolona; nunca dexametasona."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-08",
+      "enunciado": "Mujer de 26 años con SOP usa anticonceptivo oral combinado hace 7 meses en forma correcta. Los ciclos se regularizaron, pero el hirsutismo le sigue molestando (Ferriman de 13 puntos). ¿Qué sugiere la Endocrine Society?",
+      "alternativas": [
+        { "texto": "Agregar un antiandrógeno, como espironolactona", "explicacion": "Tras 6 meses de ACO con hirsutismo persistente se sugiere agregar antiandrógeno; el ACO ya aporta la anticoncepción." },
+        { "texto": "Cambiar a un ACO con otra progestina", "explicacion": "Todos los ACO parecen igual de eficaces para el hirsutismo." },
+        { "texto": "Agregar metformina", "explicacion": "Se sugiere no usar fármacos que bajan la insulina solo para tratar el hirsutismo." },
+        { "texto": "Cambiar a flutamida", "explicacion": "Se recomienda no usarla por su potencial hepatotoxicidad." },
+        { "texto": "Agregar un agonista de GnRH", "explicacion": "Se reserva para hiperandrogenemia severa (como la hipertecosis) con mala respuesta a ACO y antiandrógenos." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2018hirs",
+        "seccion": "Recomendaciones 3.3, 3.5, 3.6, 3.9 y 3.10",
+        "respaldo": "Si el hirsutismo persiste pese a 6 meses de ACO, se sugiere agregar un antiandrógeno. No se prefiere un ACO sobre otro, se recomienda no usar flutamida y se sugiere no usar fármacos insulinosensibilizantes solo para el hirsutismo.",
+        "cita": "If patient-important hirsutism remains despite 6 months of monotherapy with an oral contraceptive, we suggest adding an antiandrogen.",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hirsutism"
+      },
+      "puntoClave": "Hirsutismo persistente tras 6 meses de ACO: agregar antiandrógeno."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 24 años, derivada desde el consultorio por vello facial. Menarquia a los 12 años, con ciclos de 40 a 75 días desde entonces. No usa anticonceptivos. IMC 29, Ferriman de 13 puntos, sin galactorrea. Ecografía transabdominal: ovario derecho de 13 mL e izquierdo de 8 mL, sin folículo dominante. Testosterona total 0,8 ng/mL (VN: 0,1-0,5), TSH 2,0 uUI/mL, prolactina 14 ng/mL y 17-OH progesterona matinal en fase folicular 0,9 ng/mL. El diagnóstico más probable es SOP fenotipo:",
+      "alternativas": [
+        { "texto": "A", "explicacion": "Tiene hiperandrogenismo (Ferriman 13 y testosterona alta), disfunción ovulatoria (ciclos >35 días) y MOP: en ecografía transabdominal basta un ovario ≥10 mL." },
+        { "texto": "B", "explicacion": "El fenotipo B no tiene MOP, y aquí el ovario derecho mide 13 mL." },
+        { "texto": "C", "explicacion": "El fenotipo C es ovulatorio; ella tiene ciclos de 40 a 75 días." },
+        { "texto": "D", "explicacion": "El fenotipo D no tiene hiperandrogenismo; ella tiene hirsutismo y testosterona elevada." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Recomendaciones 1.1.1 y 1.4.5; punto de práctica 1.4.8",
+        "respaldo": "Desde 3 años post menarquia, ciclos de más de 35 días son irregulares. En la ecografía transabdominal se informa sobre todo el volumen ovárico, con umbral de ≥10 mL en cualquiera de los ovarios en adultas.",
+        "cita": "Transabdominal ultrasound should primarily report ovarian volume (OV) with a threshold of ≥10 mL",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "Fenotipo A = hiperandrogenismo + disfunción ovulatoria + MOP; en eco transabdominal, MOP = un ovario ≥10 mL."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 22 años, derivada por matrona por hirsutismo desde la menarquia. Ciclos de 30 a 40 días. Su hermana mayor tiene el mismo cuadro. IMC 23, Ferriman de 16 puntos, sin estrías ni hipertensión. Testosterona total 0,7 ng/mL (VN: 0,1-0,5), TSH y prolactina normales. 17-OH progesterona a las 7:30 h, en fase folicular: 5,2 ng/mL (VN: <2). ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "Genotipificación de CYP21A2", "explicacion": "Se sugiere solo si el test de estimulación es equívoco, no puede hacerse o para consejo genético." },
+        { "texto": "Supresión con dexametasona 1 mg", "explicacion": "Busca hipercortisolismo; no hay estigmas de Cushing y no evalúa la 21-hidroxilasa." },
+        { "texto": "Test de estimulación con ACTH", "explicacion": "Una 17-OHP de 5,2 ng/mL (520 ng/dL) es intermedia (200-1.000 ng/dL): corresponde cosintropina con 17-OHP a los 60 min." },
+        { "texto": "TC de glándulas suprarrenales", "explicacion": "Hirsutismo desde la menarquia con testosterona levemente alta no sugiere tumor; primero se confirma la HSC." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2018cah",
+        "seccion": "Recomendaciones 3.2-3.4 y Figura 2",
+        "respaldo": "Pasada la infancia, se tamiza con 17-OHP basal matinal antes de las 8 h, en fase folicular. Con valores intermedios (200-1.000 ng/dL) se hace un test de cosintropina; más de 1.000 ng/dL, basal o estimulada, confirma el déficit de 21-hidroxilasa.",
+        "cita": "we recommend obtaining a complete adrenocortical profile (defined below) after a cosyntropin stimulation test",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6456929/"
+      },
+      "puntoClave": "17-OHP basal de 2 a 10 ng/mL (200-1.000 ng/dL): test de ACTH; >10 ng/mL basal o estimulada confirma."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 29 años con ciclos regulares hasta hace 6 meses; desde entonces está en amenorrea. En ese período aparece vello en mentón, tórax y abdomen que aumenta mes a mes, y nota la voz más grave. Al examen: Ferriman de 21 puntos y clitoromegalia, sin estrías violáceas. Prueba de embarazo negativa. Testosterona total 2,3 ng/mL (VN: 0,1-0,5). ¿La conducta más adecuada es?",
+      "alternativas": [
+        { "texto": "Anticonceptivo oral y control en 6 meses", "explicacion": "Trataría el síntoma y postergaría el diagnóstico de un posible tumor." },
+        { "texto": "Estudio de tumor secretor de andrógenos", "explicacion": "Inicio reciente, progresión rápida y virilización obligan a descartar un tumor ovárico o suprarrenal." },
+        { "texto": "Test de ACTH con 17-OH progesterona", "explicacion": "El inicio reciente con progresión rápida y virilización orienta a tumor; buscar HSC no clásica primero retrasaría ese estudio." },
+        { "texto": "AMH sérica para confirmar SOP", "explicacion": "El SOP exige excluir otras causas y no explica una virilización reciente y progresiva." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Puntos de práctica 1.2.9 y 1.3.7",
+        "respaldo": "Con andrógenos muy sobre el rango hay que considerar causas distintas del SOP, como tumores ováricos o suprarrenales. Algunos tumores elevan los andrógenos solo leve o moderadamente, por lo que el momento de inicio y la progresión rápida son claves. El hiperandrogenismo nuevo, severo o progresivo requiere estudio.",
+        "cita": "The clinical history of time of onset and/or rapid progression of symptoms is critical in assessing for an androgen-secreting tumour.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "Hiperandrogenismo de inicio reciente, severo o rápidamente progresivo: descartar tumor secretor de andrógenos."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 27 años consulta por vello en mentón y línea alba, estable desde los 18 años. Ciclos regulares de 28 a 30 días, con progesterona de fase lútea en rango ovulatorio. IMC 22, Ferriman de 10 puntos, sin acné ni alopecia. Testosterona total y libre calculada normales, 17-OH progesterona matinal 0,6 ng/mL, TSH y prolactina normales. Ecografía transvaginal: 9 y 11 folículos por ovario, volúmenes de 6 y 7 mL. El diagnóstico más probable es:",
+      "alternativas": [
+        { "texto": "SOP fenotipo C", "explicacion": "Requiere hiperandrogenismo y MOP; aquí no hay MOP (menos de 20 folículos y volumen menor de 10 mL)." },
+        { "texto": "SOP fenotipo D", "explicacion": "Requiere disfunción ovulatoria y MOP, y no tiene ninguna de las dos." },
+        { "texto": "HSC no clásica", "explicacion": "Una 17-OHP matinal de 0,6 ng/mL (<200 ng/dL) la descarta." },
+        { "texto": "Hirsutismo idiopático", "explicacion": "Ferriman alterado con andrógenos normales, ciclos ovulatorios y sin otro trastorno hiperandrogénico." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2018hirs",
+        "seccion": "Material educativo oficial de la guía, diapositivas de definiciones y algoritmo de evaluación",
+        "respaldo": "El material de la guía define el hirsutismo idiopático como hirsutismo sin hiperandrogenemia ni otros signos o síntomas de un trastorno endocrino hiperandrogénico. En el algoritmo, con testosterona libre normal se plantea hirsutismo idiopático.",
+        "cita": "Hirsutism without hyperandrogenemia or other signs or symptoms indicative of a hyperandrogenic endocrine disorder",
+        "enlace": "https://www.endocrine.org/-/media/endocrine/files/cpg/endo2018hirsutismmtpfinal-6-1-18.pdf#page=2"
+      },
+      "puntoClave": "Hirsutismo idiopático: Ferriman alterado con andrógenos normales, ciclos ovulatorios y sin otro trastorno hiperandrogénico."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-p05",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 31 años con SOP diagnosticado hace 6 años por ciclos de 60 a 90 días e hirsutismo. Busca embarazo hace 14 meses sin lograrlo. IMC 27, PA 118/72 mmHg. Espermiograma de la pareja normal. TSH 1,8 uUI/mL, prolactina normal y PTGO normal. Prueba de embarazo negativa. ¿La conducta más adecuada es?",
+      "alternativas": [
+        { "texto": "Estilo de vida e inducción con clomifeno", "explicacion": "El letrozol se prefiere sobre el clomifeno: mejores tasas de ovulación, embarazo y nacido vivo." },
+        { "texto": "Estilo de vida e inducción con letrozol", "explicacion": "Es la primera línea farmacológica en infertilidad anovulatoria por SOP sin otros factores." },
+        { "texto": "Estilo de vida y metformina sola", "explicacion": "Puede usarse, pero hay agentes de inducción de ovulación más eficaces." },
+        { "texto": "Estilo de vida y gonadotrofinas", "explicacion": "Son segunda línea, con mayor costo, monitoreo y riesgo de embarazo múltiple." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Recomendaciones 5.3.1, 5.4.1.1 y 5.4.5.1; Algoritmo 2",
+        "respaldo": "El letrozol debe ser la primera línea farmacológica para inducir ovulación en mujeres con SOP, infertilidad anovulatoria y sin otros factores, y se usa en lugar del clomifeno. La metformina sola sirve, pero es menos eficaz; las gonadotrofinas son segunda línea.",
+        "cita": "Letrozole should be the first-line pharmacological treatment for ovulation induction in infertile anovulatory women with PCOS",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "SOP con deseo de embarazo e infertilidad anovulatoria: letrozol de primera línea."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-p06",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 23 años con SOP (ciclos de 45 a 80 días, Ferriman de 14 puntos y testosterona elevada). No desea embarazo por ahora y le molesta el vello. No fuma, IMC 24, PA 110/70 mmHg, sin migraña ni antecedente de trombosis. Ya se hace láser facial. ¿El tratamiento de elección es?",
+      "alternativas": [
+        { "texto": "Espironolactona en monoterapia", "explicacion": "Sin anticoncepción eficaz, el antiandrógeno arriesga subvirilización de un feto masculino; no se sugiere de inicio." },
+        { "texto": "Metformina en dosis creciente", "explicacion": "Se sugiere no usarla solo para el hirsutismo; el ACO es mejor para hirsutismo y ciclos." },
+        { "texto": "Anticonceptivo oral combinado", "explicacion": "Es la terapia inicial sugerida para el hirsutismo en mujeres que no buscan embarazo." },
+        { "texto": "Anticonceptivo oral más espironolactona", "explicacion": "La combinación no se sugiere como primera línea estándar; el antiandrógeno se agrega si persiste a los 6 meses." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2018hirs",
+        "seccion": "Recomendaciones 3.1, 3.2, 3.8 y 3.9",
+        "respaldo": "En la mayoría de las mujeres con hirsutismo que no buscan fertilidad se sugiere ACO como terapia inicial. Se desaconseja el antiandrógeno solo sin anticoncepción adecuada y la combinación ACO + antiandrógeno como primera línea estándar.",
+        "cita": "we suggest oral contraceptives as initial therapy for treating patient-important hirsutism",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hirsutism"
+      },
+      "puntoClave": "SOP con hirsutismo sin deseo de embarazo: ACO de inicio; antiandrógeno solo si persiste a los 6 meses."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-sop-hiperandrogenismo-e01",
+      "tipo": "vf",
+      "afirmacion": "En una mujer con ciclos regulares y vello localizado no deseado, con Ferriman normal, no se sugiere medir andrógenos.",
+      "verdadero": true,
+      "explicacion": "La probabilidad de encontrar un trastorno que cambie el manejo es baja. Con Ferriman alterado, en cambio, se miden andrógenos en todas.",
+      "fuente": {
+        "ref": "es2018hirs",
+        "seccion": "Recomendaciones 1.1 y 1.3",
+        "respaldo": "Se sugiere medir andrógenos en toda mujer con puntaje de hirsutismo anormal, y no hacerlo en eumenorreicas con vello localizado no deseado sin puntaje anormal.",
+        "cita": "We suggest against testing for elevated androgen levels in eumenorrheic women with unwanted local hair growth",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hirsutism"
+      },
+      "puntoClave": "Vello localizado con Ferriman normal y ciclos regulares: no pedir andrógenos."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-e02",
+      "tipo": "vf",
+      "afirmacion": "La Endocrine Society sugiere metformina como tratamiento del hirsutismo en mujeres con resistencia a la insulina.",
+      "verdadero": false,
+      "explicacion": "Sugiere no usar fármacos que bajan la insulina con la sola indicación de tratar el hirsutismo. La terapia inicial es el ACO.",
+      "fuente": {
+        "ref": "es2018hirs",
+        "seccion": "Recomendación 3.9",
+        "respaldo": "Se sugiere no usar fármacos insulinosensibilizantes con la única indicación de tratar el hirsutismo.",
+        "cita": "We suggest against using insulin-lowering drugs for the sole indication of treating hirsutism.",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hirsutism"
+      },
+      "puntoClave": "Metformina no es tratamiento del hirsutismo."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-e03",
+      "tipo": "vf",
+      "afirmacion": "En la HSC no clásica asintomática, en una mujer no embarazada, se recomienda glucocorticoide para prevenir crisis suprarrenales.",
+      "verdadero": false,
+      "explicacion": "Se recomienda NO dar glucocorticoide en la forma asintomática; la HSC no clásica no produce crisis suprarrenales.",
+      "fuente": {
+        "ref": "es2018cah",
+        "seccion": "Recomendación 5.2",
+        "respaldo": "En personas asintomáticas no embarazadas con HSC no clásica se recomienda no tratar con glucocorticoides. No hay evidencia de crisis suprarrenal en esta forma.",
+        "cita": "In asymptomatic nonpregnant individuals with NCCAH we recommend against GC treatment.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6456929/"
+      },
+      "puntoClave": "HSC no clásica asintomática y sin embarazo: sin glucocorticoide."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-e04",
+      "tipo": "vf",
+      "afirmacion": "Toda mujer con SOP, sin importar su edad ni su IMC, debe tener un perfil lipídico al diagnóstico.",
+      "verdadero": true,
+      "explicacion": "Después, la frecuencia depende de si hay dislipidemia y del riesgo cardiovascular global.",
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Recomendación 1.8.3",
+        "respaldo": "Todas las mujeres con SOP, con cualquier edad e IMC, deben tener perfil lipídico al diagnóstico; luego se repite según hiperlipidemia y factores de riesgo.",
+        "cita": "All women with PCOS, regardless of age and BMI, should have a lipid profile",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "SOP: perfil lipídico al diagnóstico en todas."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-e05",
+      "tipo": "cifra",
+      "texto": "En la ecografía transabdominal de una adulta, un volumen ovárico ≥ ___ mL en cualquiera de los ovarios define morfología ovárica poliquística.",
+      "correcta": "10",
+      "distractores": ["8", "12", "15"],
+      "explicacion": "También vale ≥10 folículos por corte. Con equipo moderno por vía transvaginal se prefiere el recuento de ≥20 folículos por ovario.",
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Recomendación 1.4.5 y punto de práctica 1.4.8",
+        "respaldo": "Por vía transabdominal se informa sobre todo el volumen ovárico, con umbral ≥10 mL, o ≥10 folículos por corte en cualquier ovario en adultas.",
+        "cita": "Transabdominal ultrasound should primarily report ovarian volume (OV) with a threshold of ≥10 mL",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "MOP por volumen: ≥10 mL en un ovario."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-e06",
+      "tipo": "cifra",
+      "texto": "Una 17-OH progesterona matinal, en fase folicular, menor de ___ ng/dL descarta el déficit de 21-hidroxilasa.",
+      "correcta": "200",
+      "distractores": ["100", "500", "1.000"],
+      "explicacion": "Entre 200 y 1.000 ng/dL se hace test de cosintropina; sobre 1.000 ng/dL, basal o estimulada, se confirma. 200 ng/dL equivale a 2 ng/mL.",
+      "fuente": {
+        "ref": "es2018cah",
+        "seccion": "Figura 2 (diagnóstico de déficit de 21-hidroxilasa)",
+        "respaldo": "En el algoritmo de la guía, una 17-OHP matinal en fase folicular <200 ng/dL excluye el déficit; con 200-1.000 ng/dL se hace estimulación con cosintropina y >1.000 ng/dL lo confirma.",
+        "cita": "Cosyntropin stimulation is needed for patients with indeterminate baseline 17OHP levels.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6456929/"
+      },
+      "puntoClave": "17-OHP <200 ng/dL descarta; 200-1.000 test de ACTH; >1.000 confirma."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-e07",
+      "tipo": "cifra",
+      "texto": "Antes de cambiar la dosis, cambiar de fármaco o agregar otro para el hirsutismo, se sugiere un ensayo de al menos ___ meses.",
+      "correcta": "6",
+      "distractores": ["2", "3", "12"],
+      "explicacion": "El ciclo de crecimiento del pelo es lento; el mismo plazo se usa para agregar antiandrógeno al ACO.",
+      "fuente": {
+        "ref": "es2018hirs",
+        "seccion": "Recomendación 3.7",
+        "respaldo": "Para todas las terapias farmacológicas del hirsutismo se sugiere un ensayo mínimo de 6 meses antes de modificar dosis, cambiar o agregar fármacos.",
+        "cita": "we suggest a trial of at least 6 months before making changes in dose",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hirsutism"
+      },
+      "puntoClave": "Tratamiento del hirsutismo: evaluar respuesta a los 6 meses."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fenotipo de SOP con su combinación de criterios.",
+      "pares": [
+        ["Fenotipo A", "Hiperandrogenismo, oligoanovulación y MOP"],
+        ["Fenotipo B", "Hiperandrogenismo y oligoanovulación"],
+        ["Fenotipo C", "Hiperandrogenismo y MOP"],
+        ["Fenotipo D", "Oligoanovulación y MOP"]
+      ],
+      "explicacion": "A y B corresponden al SOP 'clásico' (criterios NIH) y tienen mayor riesgo metabólico. C es el SOP ovulatorio y D el no hiperandrogénico.",
+      "fuente": {
+        "ref": "chang2021",
+        "seccion": "PCOS Phenotypes",
+        "respaldo": "Aplicar los criterios de Rotterdam da cuatro fenotipos: A, hiperandrogenismo + disfunción ovulatoria + MOP; B, hiperandrogenismo + disfunción ovulatoria; C, hiperandrogenismo + MOP; D, disfunción ovulatoria + MOP.",
+        "cita": "Application of the Rotterdam Criteria results in four PCOS phenotypes: A) HA+OD+PCOM; B) HA+OD, C) HA+PCOM, and D) OD+PCOM",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7860982/"
+      },
+      "puntoClave": "A = todo; B = sin MOP; C = ovulatorio; D = sin hiperandrogenismo."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada examen de exclusión con el diagnóstico diferencial que busca.",
+      "pares": [
+        ["17-OH progesterona", "HSC no clásica"],
+        ["Prolactina", "Hiperprolactinemia"],
+        ["TSH", "Hipotiroidismo primario"],
+        ["FSH", "Insuficiencia ovárica primaria"]
+      ],
+      "explicacion": "Son los exámenes que la guía pide para excluir otras causas antes de diagnosticar SOP. Cushing o tumores suprarrenales se estudian si la clínica lo sugiere.",
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Leyenda del Algoritmo 1",
+        "respaldo": "La exclusión de otras causas incluye TSH, prolactina, 17-OH progesterona y FSH; si hay indicación clínica, se excluyen otras causas como síndrome de Cushing o tumores suprarrenales.",
+        "cita": "Exclusion of other causes = TSH, prolactin, 17-OH progesterone, FSH or if clinically indicated exclude other causes",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "Antes de diagnosticar SOP: TSH, prolactina, 17-OHP y FSH."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de la infertilidad anovulatoria en el SOP según la guía 2023.",
+      "pasos": [
+        "Confirmar SOP, espermiograma y optimizar salud preconcepcional",
+        "Letrozol como inducción de ovulación de primera línea",
+        "Gonadotrofinas con monitoreo ecográfico si no ovula",
+        "Fertilización in vitro como tercera línea"
+      ],
+      "explicacion": "La cirugía ovárica laparoscópica es alternativa a las gonadotrofinas en segunda línea; clomifeno + metformina, metformina sola o gonadotrofinas pueden reemplazar al letrozol con información completa.",
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Algoritmo 2 y discusión",
+        "respaldo": "El letrozol es la primera línea farmacológica; gonadotrofinas o cirugía ovárica son principalmente segunda línea, y la FIV es tercera línea si fallan las demás terapias de inducción.",
+        "cita": "Letrozole is the preferred first line pharmacological infertility therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "Infertilidad en SOP: estilo de vida, letrozol, gonadotrofinas y luego FIV."
+    }
+  ],
+  "tarjetas": [
+    { "id": "endo-sop-hiperandrogenismo-t01", "frente": "¿Ciclo irregular desde 3 años post menarquia?", "reverso": "<21 o >35 días, o <8 ciclos al año. Cualquier ciclo >90 días pasado el primer año también es irregular.", "ref": "teede2023" },
+    { "id": "endo-sop-hiperandrogenismo-t02", "frente": "¿Umbral de Ferriman-Gallwey modificado para hirsutismo (guía SOP 2023)?", "reverso": "≥4-6 según etnia, contando solo pelos terminales. El material de la Endocrine Society usa normal <8.", "ref": "teede2023" },
+    { "id": "endo-sop-hiperandrogenismo-t03", "frente": "¿Umbral de MOP por recuento folicular en adultas?", "reverso": "≥20 folículos por ovario en al menos un ovario, con ecografía transvaginal y equipo moderno.", "ref": "teede2023" },
+    { "id": "endo-sop-hiperandrogenismo-t04", "frente": "¿Dosis de espironolactona con menor riesgo de efectos adversos?", "reverso": "25-100 mg/día, siempre con anticoncepción eficaz.", "ref": "teede2023" },
+    { "id": "endo-sop-hiperandrogenismo-t05", "frente": "¿Por qué no se usa flutamida para el hirsutismo?", "reverso": "Por su potencial hepatotoxicidad; la Endocrine Society recomienda no usarla.", "ref": "es2018hirs" },
+    { "id": "endo-sop-hiperandrogenismo-t06", "frente": "¿Metformina en SOP: en quién se considera?", "reverso": "Adultas con IMC ≥25 kg/m², por resultados antropométricos y metabólicos. Dosis máxima 2,5 g/día.", "ref": "teede2023" },
+    { "id": "endo-sop-hiperandrogenismo-t07", "frente": "¿Cada cuánto se controla la presión arterial en el SOP?", "reverso": "Una vez al año, y además al planificar embarazo o tratamiento de fertilidad.", "ref": "teede2023" },
+    { "id": "endo-sop-hiperandrogenismo-t08", "frente": "¿Cómo se hace el test de cosintropina para HSC?", "reverso": "0,25 mg EV de cosintropina; 17-OHP y cortisol basal y a los 60 minutos.", "ref": "es2018cah" }
+  ]
+}

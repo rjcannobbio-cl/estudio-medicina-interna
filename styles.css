@@ -535,3 +535,6 @@ details.fallada[open] .txt-fallada { display: block; }
 .detalle-fallada .guia { background: var(--fondo); }
 .tu-resp b { color: var(--mal); }
 .resp-correcta b { color: var(--bien); }
+
+.acceso-prueba { margin-top: 18px; flex-direction: column; gap: 2px; min-height: 72px; }
+.acceso-prueba small { font-weight: 400; font-size: 15px; color: var(--tenue); }

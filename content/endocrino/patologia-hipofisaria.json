@@ -24,6 +24,13 @@
       "guia": "Hormonal Replacement in Hypopituitarism in Adults: An Endocrine Society Clinical Practice Guideline (Fleseriu et al., J Clin Endocrinol Metab 2016;101:3888-3921)",
       "anio": 2016,
       "url": "https://pubmed.ncbi.nlm.nih.gov/27736313/"
+    },
+    {
+      "id": "se2016",
+      "sociedad": "Society for Endocrinology",
+      "guia": "Society for Endocrinology Endocrine Emergency Guidance: Emergency management of pituitary apoplexy in adult patients (Baldeweg et al., Endocr Connect 2016;5(5):G12-G15)",
+      "anio": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314810/"
     }
   ],
   "resumen": {
@@ -569,6 +576,134 @@
         "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
       },
       "puntoClave": "Hipopituitarismo: corticoide antes que levotiroxina; cortisol 8 h menor de 3 µg/dL confirma insuficiencia suprarrenal."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 41 años con esquizofrenia, en tratamiento con risperidona desde hace 2 años. Lo deriva psiquiatría por disfunción eréctil y astenia de 6 meses. Sin cefalea; campo visual por confrontación normal. Prolactina 52 ng/mL (VN: 4-15), testosterona total 210 ng/dL (VN: 300-1.000), LH 2 UI/L, TSH 1,2 mUI/L, T4 libre 0,6 ng/dL (VN: 0,9-1,7) y creatinina normal. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Cambiar a aripiprazol y repetir la prolactina",
+          "explicacion": "Incorrecta. Sería lo indicado si solo estuviera afectado el eje gonadal; con un déficit tirotropo la guía indica RM."
+        },
+        {
+          "texto": "Solicitar RM de hipófisis con gadolinio",
+          "explicacion": "Correcta. T4 libre baja con TSH normal es un hipotiroidismo central: un déficit hipofisario distinto del gonadal obliga a RM en un paciente con antipsicótico."
+        },
+        {
+          "texto": "Solicitar macroprolactina y repetir la prolactina",
+          "explicacion": "Incorrecta. La macroprolactinemia suele no dar síntomas, y aquí hay hipogonadismo sintomático y otro eje alterado."
+        },
+        {
+          "texto": "Iniciar cabergolina y controlar la prolactina",
+          "explicacion": "Incorrecta. No hay diagnóstico de prolactinoma, y en pacientes psiquiátricos el agonista dopaminérgico exige cautela e interconsulta con psiquiatría."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Patients with an underlying psychiatric disorder",
+        "respaldo": "En pacientes con antipsicóticos se debe hacer RM si la prolactina supera 10 veces el límite superior, si hay síntomas de efecto de masa como cefalea o alteración visual, o si hay déficits hipofisarios distintos del eje gonadal. Fuera de esos casos, reducir la dosis o cambiar a un antipsicótico que no eleve la prolactina, como aripiprazol, distingue la causa farmacológica.",
+        "cita": "mass effect symptoms such as headache or visual disturbance, or pituitary hormone deficiencies other than the gonadal axis",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
+      },
+      "puntoClave": "Hiperprolactinemia con antipsicótico: pedir RM si hay otro eje hipofisario alterado (no solo el gonadal), efecto de masa o prolactina sobre 10 veces lo normal."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 27 años, sin fármacos, derivada desde el consultorio por amenorrea de 8 meses y galactorrea. Test de embarazo negativo, TSH 2,1 mUI/L y creatinina 0,7 mg/dL. Prolactina 148 ng/mL, confirmada en una segunda muestra tomada en reposo. Sin cefalea y con campo visual por confrontación normal. ¿Qué examen de imagen solicita?",
+      "alternativas": [
+        {
+          "texto": "RM de silla turca con gadolinio dinámico",
+          "explicacion": "Correcta. La RM es la modalidad recomendada para lesiones hipofisarias, y el realce dinámico con gadolinio es importante para el diagnóstico inicial de prolactinoma."
+        },
+        {
+          "texto": "TC de silla turca con contraste",
+          "explicacion": "Incorrecta. La guía indica la RM como modalidad de elección para diagnosticar lesiones hipofisarias y paraselares."
+        },
+        {
+          "texto": "RM de cerebro sin contraste",
+          "explicacion": "Incorrecta. Sin gadolinio se pierde el realce dinámico que la guía considera importante en el diagnóstico inicial; la RM sin contraste se usa en el embarazo."
+        },
+        {
+          "texto": "PET-CT con 11C-metionina",
+          "explicacion": "Incorrecta. Es un complemento de la RM cuando esta es indeterminada, por ejemplo antes de cirugía, no el estudio inicial."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Imaging: MRI",
+        "respaldo": "La RM es la modalidad recomendada para diagnosticar lesiones hipofisarias y se indica al diagnóstico de una hiperprolactinemia confirmada sin otra causa evidente. El realce dinámico con gadolinio es importante para el diagnóstico inicial; el PET con 11C-metionina es un complemento cuando la RM es indeterminada.",
+        "cita": "Dynamic gadolinium-based MRI contrast enhancement is important for initial diagnosis of prolactinoma",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
+      },
+      "puntoClave": "Hiperprolactinemia confirmada sin causa secundaria: RM de silla turca con gadolinio dinámico."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 49 años, sin antecedentes conocidos, consulta en urgencia por cefalea súbita e intensa de 6 horas de evolución, con vómitos. Está somnolienta (Glasgow 14), PA 82/48 mmHg, FC 118 lpm, con ptosis y midriasis derechas y hemianopsia bitemporal por confrontación. TC de cerebro: sin hemorragia subaracnoidea, masa selar de 2,4 cm con áreas hiperdensas. Sodio 129 mEq/L, glicemia 78 mg/dL. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Medir cortisol y esperar el resultado para dar corticoide",
+          "explicacion": "Incorrecta. La inestabilidad hemodinámica, el compromiso de conciencia y la alteración visual son indicación de corticoide empírico sin esperar resultados."
+        },
+        {
+          "texto": "RM de silla turca y decidir el corticoide según hallazgos",
+          "explicacion": "Incorrecta. La RM es el examen de elección para confirmar la apoplejía, pero no define la necesidad de corticoide, que aquí ya está indicado."
+        },
+        {
+          "texto": "Cirugía transesfenoidal de urgencia como primera medida",
+          "explicacion": "Incorrecta. Primero se estabiliza con reemplazo corticoidal; la cirugía se considera después ante déficit visual grave y persistente o deterioro de conciencia."
+        },
+        {
+          "texto": "Tomar muestras hormonales y dar hidrocortisona 100 mg ev",
+          "explicacion": "Correcta. Se toman muestras (cortisol, TSH, T4 libre, prolactina, IGF-1, LH, FSH, estradiol) y se da hidrocortisona 100-200 mg ev en bolo, seguida de infusión de 2-4 mg/h."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "se2016",
+        "seccion": "Management",
+        "respaldo": "La inestabilidad hemodinámica, el compromiso de conciencia, la disminución de agudeza visual y los defectos graves de campo visual indican corticoide empírico, que puede salvar la vida. En adultos se usa hidrocortisona 100-200 mg ev en bolo seguida de 2-4 mg/h en infusión (o 100 mg im y luego 50-100 mg cada 6 horas), idealmente tras tomar muestras hormonales. La RM es el examen de elección y la cirugía se plantea después de estabilizar.",
+        "cita": "Indications for empirical steroid therapy in patients with pituitary apoplexy are haemodynamic instability, altered consciousness level, reduced visual acuity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314810/"
+      },
+      "puntoClave": "Apoplejía hipofisaria con hipotensión, compromiso de conciencia o déficit visual: hidrocortisona ev inmediata tras tomar muestras, antes de la RM o la cirugía."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 31 años con macroprolactinoma de 14 mm que se redujo a 9 mm con cabergolina; la suspendió al confirmar el embarazo. A las 22 semanas consulta por cefalea progresiva de 2 semanas y la campimetría muestra un defecto temporal bilateral nuevo. La RM sin gadolinio muestra crecimiento del adenoma a 17 mm, en contacto con el quiasma. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Medir prolactina y decidir según su valor",
+          "explicacion": "Incorrecta. En el embarazo la prolactina no se usa para evaluar el crecimiento del adenoma."
+        },
+        {
+          "texto": "Mantener control con campimetría cada 3 meses",
+          "explicacion": "Incorrecta. Ese es el seguimiento de un macroprolactinoma sin crecimiento; aquí hay crecimiento clínicamente relevante."
+        },
+        {
+          "texto": "Reiniciar cabergolina y reevaluar la respuesta",
+          "explicacion": "Correcta. Ante un crecimiento clínicamente relevante se debe considerar reiniciar el agonista dopaminérgico suspendido en la concepción."
+        },
+        {
+          "texto": "Cirugía transesfenoidal como primera medida",
+          "explicacion": "Incorrecta. La cirugía, o adelantar el parto si el embarazo está avanzado, se plantea si el adenoma no responde al reinicio del agonista."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Pregnancy and fertility",
+        "respaldo": "Con sospecha de crecimiento clínicamente relevante en el embarazo se hace RM sin gadolinio, y se debe considerar reiniciar el agonista dopaminérgico suspendido en la concepción. Si no responde, se considera cirugía o el parto si el embarazo está suficientemente avanzado. La prolactina no sirve para evaluar el crecimiento durante el embarazo.",
+        "cita": "Re-initiation of dopamine agonist therapy that was discontinued at conception should be considered in patients with clinically relevant adenoma growth",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
+      },
+      "puntoClave": "Macroprolactinoma que crece en el embarazo: RM sin gadolinio y reiniciar cabergolina; cirugía solo si no responde."
     }
   ],
   "ejercicios": [

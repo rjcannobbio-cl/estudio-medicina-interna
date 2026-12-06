@@ -552,6 +552,102 @@
         "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
       },
       "puntoClave": "Hiponatremia hipervolémica leve o moderada: restricción hídrica, sin vaptanes ni demeclociclina."
+    },
+    {
+      "id": "endo-hiponatremia-p01",
+      "estilo": "prueba",
+      "enunciado": "Todos los pacientes tienen osmolalidad plasmática <275 mOsm/kg. ¿En cuál de ellos el cuadro es compatible con SIADH?",
+      "alternativas": [
+        {
+          "texto": "Mujer de 71 años usuaria de hidroclorotiazida, euvolémica, Na 127 mEq/L, osmolalidad urinaria 410 mOsm/kg y Na urinario 48 mEq/L",
+          "explicacion": "El uso reciente de diuréticos impide diagnosticar SIADH: con tiazidas, el Na urinario >30 mEq/L no distingue la causa."
+        },
+        {
+          "texto": "Hombre de 58 años con vómitos de 3 días y mucosas secas, Na 128 mEq/L, osmolalidad urinaria 520 mOsm/kg y Na urinario 14 mEq/L",
+          "explicacion": "Na urinario ≤30 mEq/L con signos de deshidratación indica volumen arterial efectivo bajo, no SIADH."
+        },
+        {
+          "texto": "Mujer de 55 años con macroadenoma hipofisario, euvolémica, Na 127 mEq/L, Na urinario 50 mEq/L y cortisol matinal de 2 µg/dL",
+          "explicacion": "El patrón urinario es similar, pero el SIADH exige descartar insuficiencia suprarrenal e hipofisaria; aquí el cortisol bajo sugiere insuficiencia suprarrenal secundaria."
+        },
+        {
+          "texto": "Hombre de 67 años con neumonía, euvolémico, Na 126 mEq/L, osmolalidad urinaria 390 mOsm/kg, Na urinario 55 mEq/L, TSH y cortisol normales",
+          "explicacion": "Correcta. Cumple los criterios esenciales: hipotonía, osmolalidad urinaria >100, euvolemia, Na urinario >30 mEq/L, sin diuréticos y con función tiroidea y suprarrenal normales."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Tabla 6 (criterios diagnósticos de SIADH)",
+        "respaldo": "Los criterios esenciales de SIADH son osmolalidad efectiva <275 mOsm/kg, osmolalidad urinaria >100 mOsm/kg, euvolemia clínica, Na urinario >30 mmol/L con ingesta normal de sal y agua, ausencia de insuficiencia suprarrenal, tiroidea, hipofisaria o renal, y sin uso reciente de diuréticos.",
+        "cita": "Urine osmolality >100 mOsm/kg at some level of decreased effective osmolality",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      "puntoClave": "SIADH: hipotónico, orina concentrada (>100), Na urinario >30, euvolemia, sin diuréticos y con tiroides y suprarrenal normales."
+    },
+    {
+      "id": "endo-hiponatremia-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 64 años con cáncer pulmonar de células pequeñas, derivado desde oncología por cefalea, náuseas sin vómitos y confusión de 3 días. Glasgow 14, euvolémico, PA 128/76 mmHg. Na 119 mEq/L, glicemia 98 mg/dL, osmolalidad plasmática 248 mOsm/kg, osmolalidad urinaria 540 mOsm/kg y Na urinario 62 mEq/L. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Restricción hídrica a 800 mL/día y Na en 24 horas",
+          "explicacion": "La restricción es la primera línea del SIADH sin síntomas importantes; con síntomas moderadamente severos se indica además una infusión de NaCl 3%."
+        },
+        {
+          "texto": "Un bolo de NaCl 3% 150 mL en 20 min y Na a la 1, 6 y 12 horas",
+          "explicacion": "Correcta. Náuseas sin vómitos, cefalea y confusión son síntomas moderadamente severos: una sola infusión de 150 mL de NaCl 3% en 20 min, meta de +5 mEq/L en 24 h y controles a la 1, 6 y 12 h."
+        },
+        {
+          "texto": "Tolvaptán oral 15 mg y Na en 6 horas",
+          "explicacion": "En la hiponatremia profunda (<125 mEq/L) la guía recomienda no usar antagonistas del receptor de vasopresina."
+        },
+        {
+          "texto": "Dos bolos de NaCl 3% 150 mL seguidos y Na a los 20 minutos",
+          "explicacion": "Repetir bolos con control a los 20 min corresponde a síntomas severos (vómitos, somnolencia profunda, convulsiones, coma), que este paciente no tiene."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 7.2.1.1-7.2.1.7 (síntomas moderadamente severos)",
+        "respaldo": "Con síntomas moderadamente severos se recomienda estudio inmediato, suspender factores que contribuyan, tratar la causa y una sola infusión EV de 150 mL de NaCl 3% en 20 min, con meta de +5 mmol/L en 24 h, sin superar 10 mmol/L el primer día, y control de natremia a la 1, 6 y 12 h.",
+        "cita": "We suggest immediate treatment with a single i.v. infusion of 150 ml 3% hypertonic saline or equivalent over 20 min",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      "puntoClave": "Síntomas moderadamente severos (náuseas sin vómitos, confusión, cefalea): un solo bolo de 150 mL de NaCl 3%, meta +5 mEq/L en 24 h."
+    },
+    {
+      "id": "endo-hiponatremia-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 73 años con SIADH idiopático, derivada desde consultorio. Lleva 2 semanas con restricción hídrica de 1 L/día bien cumplida. Asintomática, euvolémica. Na 127 mEq/L (previo 126), osmolalidad urinaria 560 mOsm/kg, Na urinario 70 mEq/L, TSH y cortisol normales, sin diuréticos. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Agregar litio oral en dosis bajas",
+          "explicacion": "En la hiponatremia moderada o profunda la guía recomienda no usar litio ni demeclociclina."
+        },
+        {
+          "texto": "Agregar tolvaptán oral en dosis bajas",
+          "explicacion": "En la hiponatremia moderada la guía no recomienda los antagonistas del receptor de vasopresina."
+        },
+        {
+          "texto": "Agregar urea oral 0,25-0,50 g/kg al día",
+          "explicacion": "Correcta. Si falla la restricción hídrica, la segunda línea es urea oral o, como alternativa equivalente, diurético de asa en dosis baja con NaCl oral."
+        },
+        {
+          "texto": "Indicar bolo de NaCl 3% 150 mL en 20 min",
+          "explicacion": "La solución hipertónica se reserva para síntomas severos o moderadamente severos, o para una caída aguda >10 mEq/L; esta paciente es crónica y asintomática."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ese2014",
+        "seccion": "Recomendaciones 7.4.3.1-7.4.3.4 (SIADH)",
+        "respaldo": "En SIADH con hiponatremia moderada o profunda, la primera línea es la restricción hídrica. Como segunda línea equivalente se sugiere urea 0,25-0,50 g/kg/día o diurético de asa en dosis baja con NaCl oral. Se recomienda no usar litio ni demeclociclina, y los vaptanes no se recomiendan en la forma moderada.",
+        "cita": "increasing solute intake with 0.25–0.50 g/kg per day of urea",
+        "enlace": "https://academic.oup.com/ejendo/article/170/3/G1/6668028"
+      },
+      "puntoClave": "SIADH que no responde a restricción hídrica: urea oral o diurético de asa con NaCl oral; no litio ni demeclociclina."
     }
   ],
   "ejercicios": [

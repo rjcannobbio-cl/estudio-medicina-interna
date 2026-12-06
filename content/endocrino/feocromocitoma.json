@@ -25,7 +25,7 @@
     },
     "diagnostico": {
       "puntos": [
-        "Sospechar y estudiar ante: síntomas o signos sugerentes (sobre todo si son paroxísticos), síntomas gatillados por fármacos de interacción conocida, incidentaloma suprarrenal (con o sin HTA), predisposición hereditaria o rasgos sindrómicos, y antecedente de FPG.",
+        "Sospechar y estudiar ante: síntomas o signos sugerentes (sobre todo si son paroxísticos), síntomas gatillados por fármacos de interacción conocida, incidentaloma suprarrenal (con o sin HTA; según la Endocrine Society 2014, todo incidentaloma; la guía ESE/ENSAT 2023 permite omitir las metanefrinas si la masa mide ≤10 UH en TC sin contraste), predisposición hereditaria o rasgos sindrómicos, y antecedente de FPG.",
         "Examen inicial: metanefrinas libres plasmáticas o metanefrinas fraccionadas en orina de 24 h (medir creatinina urinaria para verificar recolección completa). Recomendación fuerte.",
         "Preferir cromatografía líquida con espectrometría de masas en tándem o con detección electroquímica sobre inmunoensayo.",
         "Muestra plasmática con paciente en decúbito supino al menos 30 minutos y con valores de referencia para decúbito; la toma sentada aumenta los falsos positivos (aprox. 2,8 veces). Un positivo sentado se repite en decúbito.",
@@ -545,6 +545,102 @@
         "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "Tras operar un feocromocitoma: metanefrinas a las 2-4 semanas y luego anuales de por vida."
+    },
+    {
+      "id": "endo-feocromocitoma-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 61 años, sin antecedentes mórbidos ni fármacos. Consultó en urgencia por un cólico renal y la TC de abdomen sin contraste mostró, además, un nódulo suprarrenal izquierdo de 3,1 cm con densidad de 28 unidades Hounsfield. El radiólogo sugiere estudio y lo derivan a medicina interna. Está asintomático, PA 124/78 mmHg, FC 72 lpm. Para descartar un feocromocitoma, ¿qué examen solicita?",
+      "alternativas": [
+        {
+          "texto": "Catecolaminas en orina de 24 horas",
+          "explicacion": "Incorrecta. La guía considera superiores las metanefrinas: las catecolaminas y el ácido vanililmandélico urinarios tienen más falsos negativos."
+        },
+        {
+          "texto": "Metanefrinas libres plasmáticas o fraccionadas urinarias",
+          "explicacion": "Correcta. Es el estudio bioquímico inicial recomendado, y el incidentaloma suprarrenal es indicación de estudio aunque no haya hipertensión. Con 28 UH corresponde medirlas también según la guía ESE/ENSAT 2023, que solo permite omitirlas con ≤10 UH."
+        },
+        {
+          "texto": "Cintigrafía con 123I-MIBG",
+          "explicacion": "Incorrecta. Los estudios de localización se inician solo con evidencia bioquímica clara, y la MIBG se reserva sobre todo para enfermedad metastásica."
+        },
+        {
+          "texto": "Ninguno, por estar normotenso y asintomático",
+          "explicacion": "Incorrecta. La Endocrine Society 2014 incluye el incidentaloma suprarrenal, con o sin hipertensión, entre las situaciones en que se debe buscar un feocromocitoma. Con 28 UH, la guía ESE/ENSAT 2023 también lo indica."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 1.1 y Tabla 1",
+        "respaldo": "El estudio bioquímico inicial debe incluir metanefrinas libres plasmáticas o metanefrinas fraccionadas urinarias, que superan en sensibilidad a las catecolaminas y al ácido vanililmandélico. Según esta guía, el incidentaloma suprarrenal, con o sin hipertensión, es una de las situaciones en que corresponde estudiar.",
+        "cita": "We recommend that initial biochemical testing for PPGLs should include measurements of plasma free metanephrines or urinary fractionated metanephrines",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "Incidentaloma suprarrenal, aunque el paciente esté normotenso: metanefrinas plasmáticas o urinarias (en todos según la Endocrine Society 2014; la ESE/ENSAT 2023 las omite si mide ≤10 UH)."
+    },
+    {
+      "id": "endo-feocromocitoma-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 44 años, sin fármacos, derivada desde cirugía. Tiene un nódulo suprarrenal derecho de 3,5 cm (38 unidades Hounsfield sin contraste) y normetanefrina plasmática en decúbito 3,8 veces el límite superior normal. La TC no muestra otras lesiones. Al examen: PA 118/76 mmHg, FC 74 lpm. Tiene programada una adrenalectomía laparoscópica en 3 semanas y el cirujano pregunta si requiere preparación. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Operar sin preparación, por estar normotensa",
+          "explicacion": "Incorrecta. Todo PPGL hormonalmente funcionante requiere bloqueo preoperatorio; en normotensos el comité igual lo recomienda por las alzas de presión impredecibles en la cirugía."
+        },
+        {
+          "texto": "Betabloqueador 7 a 14 días antes de operar",
+          "explicacion": "Incorrecta. El betabloqueador sin alfabloqueo previo no se recomienda: puede gatillar una crisis hipertensiva por estímulo alfa sin oposición."
+        },
+        {
+          "texto": "Metirosina sola el día previo a la cirugía",
+          "explicacion": "Incorrecta. La metirosina se usa combinada con alfabloqueadores por un período corto antes de operar, no como reemplazo del bloqueo."
+        },
+        {
+          "texto": "Alfabloqueador 7 a 14 días antes de operar",
+          "explicacion": "Correcta. Es el bloqueo de primera elección, por 7 a 14 días y con dieta alta en sodio y líquidos, también en pacientes normotensos."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendaciones 4.1 y 4.2",
+        "respaldo": "Todo paciente con un PPGL hormonalmente funcionante debe recibir bloqueo preoperatorio para prevenir complicaciones cardiovasculares, de preferencia con alfabloqueadores, por 7 a 14 días y con dieta alta en sodio y líquidos. En pacientes normotensos el comité igual recomienda alfabloqueadores o bloqueadores de canales de calcio para evitar alzas de presión impredecibles durante la cirugía.",
+        "cita": "We recommend that all patients with a hormonally functional PPGL should undergo preoperative blockade to prevent perioperative cardiovascular complications",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "Feocromocitoma funcionante en paciente normotenso: igual requiere alfabloqueo de 7 a 14 días antes de operar."
+    },
+    {
+      "id": "endo-feocromocitoma-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 29 años con neoplasia endocrina múltiple tipo 2A, tiroidectomizada por un carcinoma medular. Hace 4 años se le extirpó por completo la suprarrenal derecha por un feocromocitoma. En su control anual, la normetanefrina y la metanefrina plasmáticas están 3 veces sobre el límite superior y la TC muestra un nódulo periférico de 1,8 cm en la suprarrenal izquierda. Ya inició alfabloqueo. La conducta quirúrgica más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Adrenalectomía izquierda total por vía laparoscópica",
+          "explicacion": "Incorrecta. Al ser su única suprarrenal, la resección completa deja hipocortisolismo permanente, con dependencia de corticoides de por vida."
+        },
+        {
+          "texto": "Adrenalectomía izquierda total por vía abierta",
+          "explicacion": "Incorrecta. La vía abierta se reserva para feocromocitomas grandes (por ejemplo, más de 6 cm) o invasores, y además dejaría hipocortisolismo permanente."
+        },
+        {
+          "texto": "Adrenalectomía parcial con preservación de corteza",
+          "explicacion": "Correcta. Es la sugerencia de la guía para feocromocitoma hereditario pequeño con adrenalectomía contralateral previa, para conservar la función cortical."
+        },
+        {
+          "texto": "Alfabloqueo indefinido sin cirugía",
+          "explicacion": "Incorrecta. En la guía el alfabloqueo es la preparación de 7 a 14 días antes de la resección, no un tratamiento definitivo."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 5.2",
+        "respaldo": "Se sugiere adrenalectomía parcial en pacientes seleccionados, como los con feocromocitoma hereditario y tumores pequeños a quienes ya se les hizo una adrenalectomía completa contralateral, para preservar corteza y prevenir el hipocortisolismo permanente. Cerca de 90% queda sin necesidad de corticoides, a costa de un mayor riesgo de recurrencia en el remanente.",
+        "cita": "small tumors who have already undergone a contralateral complete adrenalectomy to spare adrenal cortex to prevent permanent hypocortisolism",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "Feocromocitoma hereditario pequeño con la otra suprarrenal ya resecada: adrenalectomía parcial para evitar insuficiencia suprarrenal."
     }
   ],
   "ejercicios": [
@@ -658,11 +754,11 @@
         "15",
         "25"
       ],
-      "explicacion": "Casi 5% de las masas suprarrenales halladas incidentalmente son feocromocitomas; por eso el incidentaloma, con o sin HTA, se estudia con metanefrinas.",
+      "explicacion": "Casi 5% de las masas suprarrenales halladas incidentalmente son feocromocitomas; por eso, según la Endocrine Society 2014, el incidentaloma, con o sin HTA, se estudia con metanefrinas (la guía ESE/ENSAT 2023 permite omitirlas si mide ≤10 UH).",
       "fuente": {
         "ref": "es2014",
         "seccion": "Definition, Prevalence, and Clinical Significance; Tabla 1",
-        "respaldo": "Casi 5% de los pacientes con masas suprarrenales descubiertas incidentalmente en imágenes tienen un feocromocitoma. El incidentaloma suprarrenal, con o sin hipertensión, es una indicación de estudio.",
+        "respaldo": "Casi 5% de los pacientes con masas suprarrenales descubiertas incidentalmente en imágenes tienen un feocromocitoma. En esta guía, el incidentaloma suprarrenal, con o sin hipertensión, es una indicación de estudio.",
         "cita": "Nearly 5% of patients with incidentally discovered adrenal masses on anatomical imaging prove to have a pheochromocytoma",
         "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },

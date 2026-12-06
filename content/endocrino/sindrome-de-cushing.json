@@ -580,6 +580,102 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8743006/"
       },
       "puntoClave": "Hipercortisolismo grave sin vía oral: etomidato IV."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años derivada desde traumatología por fractura vertebral L1 por fragilidad. Densitometría: Z-score -2,9 en columna lumbar. Hipertensa desde hace un año, IMC 29 kg/m², plétora facial y estrías violáceas anchas en flancos. Niega uso de corticoides orales, tópicos, inhalados o inyectables, y no usa anticonceptivos. ¿Qué examen solicita como estudio inicial?",
+      "alternativas": [
+        {
+          "texto": "ACTH plasmática matinal",
+          "explicacion": "Sirve para orientar la causa una vez confirmado el hipercortisolismo. No establece el diagnóstico de síndrome de Cushing."
+        },
+        {
+          "texto": "Cortisol salival nocturno en dos noches",
+          "explicacion": "Correcta. Osteoporosis e HTA inusuales para la edad justifican estudiar Cushing, y el cortisol salival nocturno (dos muestras) es una de las pruebas iniciales de alta precisión."
+        },
+        {
+          "texto": "RM de hipófisis con gadolinio",
+          "explicacion": "Es un estudio de localización. Las imágenes no sirven para diagnosticar Cushing: pueden ser anormales en sanos y normales en enfermos."
+        },
+        {
+          "texto": "Supresión con 8 mg de dexametasona",
+          "explicacion": "Es una prueba para diferenciar la causa, no para el diagnóstico inicial del hipercortisolismo."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Conclusiones del resumen y Recomendaciones 3.2 y 3.4",
+        "respaldo": "Se recomienda estudiar Cushing en pacientes con rasgos inusuales para la edad, como osteoporosis o hipertensión, y partir con una prueba de alta precisión: cortisol urinario, cortisol salival nocturno o supresión con dexametasona en dosis baja. Las pruebas de causa (imágenes, ACTH, supresión con 8 mg) no sirven para establecer el diagnóstico.",
+        "cita": "We recommend initial use of one test with high diagnostic accuracy (urine cortisol, late night salivary cortisol",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
+      },
+      "puntoClave": "Tamizaje de Cushing: cortisol salival nocturno, cortisol libre urinario o supresión con 1 mg; ACTH, 8 mg de dexametasona e imágenes son para la causa."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 49 años derivado desde el consultorio por diabetes de difícil control e HTA con tres fármacos. Al examen: obesidad central, plétora facial, estrías violáceas y debilidad proximal. No usa corticoides ni antiepilépticos y no consume alcohol en exceso. Cortisol libre urinario en dos recolecciones: 168 y 182 µg/24 h (VN: <120), con creatininuria adecuada. ¿Qué examen solicita a continuación?",
+      "alternativas": [
+        {
+          "texto": "ACTH plasmática para definir el origen",
+          "explicacion": "Es prematura: los exámenes de causa se piden cuando dos pruebas distintas son concordantemente positivas."
+        },
+        {
+          "texto": "RM de hipófisis con gadolinio",
+          "explicacion": "Es localización. Las imágenes pueden ser anormales en personas sanas y no sirven para establecer el diagnóstico."
+        },
+        {
+          "texto": "TC de abdomen con protocolo suprarrenal",
+          "explicacion": "También es localización y se adelanta a la confirmación del hipercortisolismo."
+        },
+        {
+          "texto": "Supresión nocturna con 1 mg de dexametasona",
+          "explicacion": "Correcta. Con un primer test alterado, la guía indica hacer otra prueba recomendada de primera línea antes de buscar la causa."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Recomendaciones 3.8 y 3.8.4 (3.9 y 3.9.4 en el resumen)",
+        "respaldo": "Ante un resultado alterado en una prueba de alta sensibilidad se recomienda hacer otra prueba recomendada. Solo con resultados concordantemente positivos en dos pruebas distintas se pasa a los exámenes para establecer la causa.",
+        "cita": "For the subsequent evaluation of abnormal test results from one of the high-sensitivity tests, we recommend performing another recommended test",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
+      },
+      "puntoClave": "Un test de tamizaje de Cushing alterado no basta: se pide otra prueba de primera línea; la causa se estudia con dos pruebas concordantes."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 57 años derivada por el radiólogo: en una TC de tórax y abdomen por neumonía se describe un nódulo suprarrenal derecho de 2 cm, homogéneo, de 8 UH. Es hipertensa en tratamiento con losartán y tiene prediabetes. Sin rasgos cushingoides al examen. No usa anticonceptivos ni antiepilépticos. ¿Qué examen solicita para descartar hipercortisolismo?",
+      "alternativas": [
+        {
+          "texto": "Supresión nocturna con 1 mg de dexametasona",
+          "explicacion": "Correcta. En incidentaloma suprarrenal con sospecha de Cushing leve la guía sugiere la supresión con 1 mg o el cortisol nocturno."
+        },
+        {
+          "texto": "Cortisol libre urinario de 24 horas",
+          "explicacion": "En incidentaloma es menos sensible que la supresión con 1 mg o el cortisol nocturno, por lo que la guía no lo prefiere."
+        },
+        {
+          "texto": "ACTH plasmática matinal",
+          "explicacion": "No es parte de la evaluación inicial. Un ACTH suprimido puede apoyar el diagnóstico en una masa suprarrenal, pero no reemplaza la prueba de supresión."
+        },
+        {
+          "texto": "Supresión con 8 mg de dexametasona",
+          "explicacion": "Es una prueba para diferenciar la causa del Cushing, no para detectar hipercortisolismo."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "es2008",
+        "seccion": "Recomendación 4.5 y su evidencia",
+        "respaldo": "En incidentaloma suprarrenal con sospecha de Cushing leve se sugiere la supresión nocturna con 1 mg de dexametasona o el cortisol nocturno en vez del cortisol libre urinario, que es menos sensible en esta población. El ACTH no forma parte de la evaluación inicial, aunque si está suprimido apoya el diagnóstico.",
+        "cita": "use of the 1-mg DST or late-night cortisol test, rather than UFC, in patients suspected of having mild Cushing's syndrome",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
+      },
+      "puntoClave": "Incidentaloma suprarrenal: buscar Cushing leve con supresión con 1 mg de dexametasona (o cortisol nocturno), no con cortisol libre urinario."
     }
   ],
   "ejercicios": [

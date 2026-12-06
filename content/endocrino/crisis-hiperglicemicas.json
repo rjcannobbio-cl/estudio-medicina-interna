@@ -564,6 +564,70 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/"
       },
       "puntoClave": "CAD leve o moderada no complicada: análogo rápido SC cada 1-2 h fuera de la UCI es válido."
+    },
+    {
+      "id": "endo-crisis-hiperglicemicas-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 23 años con DM1, derivada desde SAPU por vómitos y dolor abdominal de 24 horas. FC 112 lpm, respiración profunda, alerta. Glicemia 410 mg/dL, pH venoso 7,22, HCO3 14 mEq/L, anión gap 21, lactato 1,3 mmol/L (VN <2,0). Cetonuria con tira reactiva: trazas. ¿Qué examen solicita para confirmar la cetoacidosis y monitorizar el tratamiento?",
+      "alternativas": [
+        {
+          "texto": "Cetonuria con tira reactiva repetida en 2 horas",
+          "explicacion": "La tira (nitroprusiato) detecta acetoacetato y no β-hidroxibutirato: al inicio subestima la cetonemia y más tarde la sobreestima. No sirve para confirmar ni para monitorizar."
+        },
+        {
+          "texto": "Gases arteriales para confirmar la acidosis",
+          "explicacion": "La acidosis ya está demostrada con gases venosos, que son los que el consenso indica en la evaluación inicial y en el control. Falta demostrar la cetonemia."
+        },
+        {
+          "texto": "β-hidroxibutirato en sangre venosa o capilar",
+          "explicacion": "Correcta. El consenso recomienda medir directamente β-hidroxibutirato en sangre para el diagnóstico y el seguimiento. Un valor ≥3,0 mmol/L completa los criterios de CAD."
+        },
+        {
+          "texto": "Osmolalidad plasmática efectiva calculada",
+          "explicacion": "Sirve para evaluar el componente hiperosmolar, pero no confirma la cetosis, que es el criterio que falta para diagnosticar la CAD."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 3, Diagnostic Criteria (ketone measurement)",
+        "respaldo": "La cetonuria por nitroprusiato puede subestimar la cetonemia al inicio de la CAD y sobreestimarla durante la recuperación. Para el diagnóstico y el control de la respuesta, el consenso recomienda medir directamente β-hidroxibutirato venoso o capilar; ≥3,0 mmol/L se correlaciona con la acidosis.",
+        "cita": "for diagnosis and monitoring of the response to therapy, we recommend direct measurement of venous or capillary β-hydroxybutyrate",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/"
+      },
+      "puntoClave": "En sospecha de CAD con cetonuria negativa o en trazas, medir β-hidroxibutirato en sangre: ≥3,0 mmol/L confirma la cetosis."
+    },
+    {
+      "id": "endo-crisis-hiperglicemicas-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 81 años con DM2, derivado desde un ELEAM por somnolencia progresiva de 4 días. Sin edema ni asimetría de extremidades. Glicemia 980 mg/dL, osmolalidad efectiva 352 mOsm/kg, pH 7,34, HCO3 20 mEq/L, β-hidroxibutirato 0,9 mmol/L, plaquetas y coagulación normales. Ya inició suero fisiológico e insulina EV. Además, usted:",
+      "alternativas": [
+        {
+          "texto": "Indica heparina de bajo peso molecular en dosis profiláctica",
+          "explicacion": "Correcta. El EHH es un estado protrombótico y, si no se sospecha trombosis, el consenso indica HBPM en dosis profiláctica."
+        },
+        {
+          "texto": "Indica heparina de bajo peso molecular en dosis terapéutica",
+          "explicacion": "La dosis terapéutica se reserva para trombosis sospechada o confirmada; aquí no hay signos de trombosis."
+        },
+        {
+          "texto": "Indica ácido acetilsalicílico 100 mg al día",
+          "explicacion": "El consenso no propone antiagregación para prevenir trombosis en las crisis hiperglicémicas; la medida es HBPM profiláctica."
+        },
+        {
+          "texto": "Omite la tromboprofilaxis y estimula la deambulación precoz",
+          "explicacion": "Un paciente somnoliento con EHH no deambula, y el consenso recomienda HBPM profiláctica salvo sospecha de trombosis."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ada2024",
+        "seccion": "Sección 5, Tabla 3 (complicaciones del tratamiento: trombosis)",
+        "respaldo": "La CAD y especialmente el EHH se consideran estados protrombóticos. Salvo que se sospeche trombosis, el consenso indica heparina de bajo peso molecular en dosis profiláctica para mitigar ese riesgo.",
+        "cita": "Currently, unless thrombosis is suspected, prophylactic dose low-molecular-weight heparin should be used to mitigate the risk of thrombosis.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11272983/"
+      },
+      "puntoClave": "En CAD y sobre todo en EHH, HBPM en dosis profiláctica salvo sospecha de trombosis."
     }
   ],
   "ejercicios": [

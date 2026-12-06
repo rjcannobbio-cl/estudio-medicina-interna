@@ -1,0 +1,546 @@
+{
+  "id": "endo-acromegalia",
+  "especialidad": "Endocrinología",
+  "tema": "Acromegalia",
+  "orden": 19,
+  "fuentes": [
+    {
+      "id": "consenso2024",
+      "sociedad": "Acromegaly Consensus Group (14.ª Conferencia de Consenso)",
+      "guia": "Consensus on criteria for acromegaly diagnosis and remission (Pituitary 2024;27(1):7-22)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/"
+    },
+    {
+      "id": "consenso2026",
+      "sociedad": "Acromegaly Consensus Group (16.ª Conferencia de Consenso)",
+      "guia": "Consensus on acromegaly complications: an update (Pituitary 2026;29(3):76)",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13124806/"
+    },
+    {
+      "id": "consenso2020",
+      "sociedad": "Acromegaly Consensus Group (13.ª Conferencia de Consenso)",
+      "guia": "Multidisciplinary management of acromegaly: A consensus (Rev Endocr Metab Disord 2020;21(4):667)",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7942783/"
+    },
+    {
+      "id": "consenso2018",
+      "sociedad": "Acromegaly Consensus Group (11.ª Conferencia de Consenso)",
+      "guia": "A Consensus Statement on acromegaly therapeutic outcomes (Nat Rev Endocrinol 2018;14(9):552)",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7136157/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La acromegalia se debe a un adenoma hipofisario secretor de GH; muy rara vez, a un tumor neuroendocrino ectópico productor de GHRH. El exceso de GH estimula la producción de IGF-1, sobre todo hepática: la IGF-1 refleja la acción periférica de la GH, y la GH, la actividad secretora del adenoma. La GH mantiene una secreción episódica; la IGF-1 circulante es el mejor marcador de su acción y de la actividad de la enfermedad. La GH produce lipólisis, gluconeogénesis y resistencia a la insulina, y retiene sodio y agua en el nefrón distal (canales ENaC): de ahí el edema de partes blandas, la macroglosia, la apnea obstructiva del sueño y el aporte a la miocardiopatía. El exceso de GH e IGF-1 hace crecer el hueso y las partes blandas de cara y extremidades. Como los síntomas son inespecíficos e insidiosos, el diagnóstico se retrasa 5-10 años o más; el retraso aumenta la comorbilidad, la mortalidad y el tamaño e invasión del adenoma, lo que reduce el éxito quirúrgico.",
+      "esquema": [
+        "Adenoma somatotropo secretor de GH (muy rara vez GHRH ectópica)",
+        "Exceso de GH e IGF-1: resistencia a la insulina, retención de sodio y agua, crecimiento de hueso y partes blandas",
+        "Cambios acrales y faciales, apnea del sueño, diabetes, HTA, miocardiopatía, artropatía y fracturas vertebrales; mayor mortalidad si no se controla"
+      ],
+      "fuente": ["consenso2024", "consenso2026", "consenso2018"],
+      "seccion": "Consenso 2024: Introducción, Imaging y Effect of diagnostic delay; Consenso 2026: Determinants of acromegaly complications; Consenso 2018: Biochemical outcomes"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Sospechar ante crecimiento acral y cambios faciales (ensanchamiento y maloclusión mandibular, macroglosia, manos grandes), sobre todo si se suman manifestaciones sistémicas sin explicación como apnea del sueño o hipertrofia ventricular. HTA, diabetes y cifosis son signos de enfermedad activa y no deben pasarse por alto.",
+        "Tamizaje: IGF-1 sérica. Se mide en todo paciente con una masa hipofisaria recién diagnosticada y puede considerarse en quien tenga rasgos clásicos. No se recomienda tamizar a la población general.",
+        "Con clínica típica, una IGF-1 >1,3 veces el límite superior normal (LSN) para la edad confirma el diagnóstico (consenso 2024).",
+        "La GH aleatoria en ayunas no es necesaria para el diagnóstico; puede orientar el pronóstico.",
+        "Resultados dudosos: repetir la IGF-1 con el mismo ensayo validado y considerar la PTGO. La PTGO se reserva para cuando los niveles basales no aclaran el diagnóstico.",
+        "PTGO: 75 g de glucosa en ayunas y GH a los 30, 60, 90 y 120 min. Pueden considerarse cortes de nadir de GH <0,4 µg/L (= ng/mL) con IMC <25 kg/m² y <0,2 µg/L con IMC ≥25 kg/m². La guía de la Endocrine Society 2014 usaba la falta de supresión bajo 1 µg/L.",
+        "Ninguna cifra de GH post glucosa excluye en forma definitiva la acromegalia, y hasta un tercio de los pacientes tiene un alza paradójica de GH. Suspender estrógenos orales 4 semanas antes de la PTGO; en diabetes descompensada, interpretar la GH con cautela.",
+        "Factores que alteran la IGF-1: IMC alto (la baja), desnutrición, enfermedad hepática y factores metabólicos y genéticos, embarazo y estrógenos."
+      ],
+      "fuente": "consenso2024",
+      "seccion": "Tabla 2 (Key recommendations); Diagnostic assessment; OGTT; Clinical examination; Effect of diagnostic delay"
+    },
+    "estudio": {
+      "puntos": [
+        "Una vez confirmado el diagnóstico bioquímico: RM hipofisaria con gadolinio en todos, en equipo de alta resolución (1,5 o 3 T), informando invasión de estructuras vecinas según Knosp modificado. La hipointensidad en T2 orienta a mejor respuesta a los análogos de somatostatina.",
+        "Si el diagnóstico es dudoso con un microadenoma, la RM la revisa un neurorradiólogo experto antes de pedir más imágenes. El PET con 11C-metionina puede servir si la RM no muestra el adenoma.",
+        "Efecto de masa: la cercanía al quiasma óptico, el tamaño tumoral y los defectos de campo visual y la cefalea se consideran al elegir el tratamiento.",
+        "La pesquisa de hipopituitarismo, apnea y fracturas vertebrales en el seguimiento depende de los síntomas y del comportamiento del adenoma."
+      ],
+      "tabla": {
+        "columnas": ["Comorbilidad (al diagnóstico)", "Examen recomendado"],
+        "filas": [
+          ["Cardiovascular", "ECG en todos; ecocardiograma; MAPA para diagnosticar HTA"],
+          ["Apnea obstructiva del sueño", "Polisomnografía al diagnóstico, aunque no haya síntomas"],
+          ["Metabolismo de la glucosa", "Glicemia de ayunas y HbA1c al diagnóstico y en el seguimiento"],
+          ["Lípidos y composición corporal", "Perfil lipídico; DXA o bioimpedancia si está disponible"],
+          ["Hueso", "Morfometría vertebral (radiografía o DXA lateral), TBS y vitamina D"],
+          ["Colon", "Colonoscopia al diagnóstico; luego según guías generales del país"],
+          ["Tiroides y otros cánceres", "Según protocolos de la población general; ecografía tiroidea si hay nódulo palpable o factores de riesgo"],
+          ["Riñón y calidad de vida", "VFG al diagnóstico; cuestionarios de síntomas y calidad de vida"]
+        ]
+      },
+      "fuente": ["consenso2024", "consenso2026", "consenso2018"],
+      "seccion": "Consenso 2024: Imaging; Consenso 2026: Tabla 2 y recomendaciones de cada comorbilidad; Consenso 2018: Treatment choice"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Meta: normalizar la IGF-1 para la edad, controlar el tumor y prevenir y tratar las comorbilidades. El manejo ideal es multidisciplinario, en un centro de excelencia en tumores hipofisarios.",
+        "Primera línea: cirugía transesfenoidal (endoscópica o microscópica) por un neurocirujano experto. En centros especializados logra remisión en 80-90% de los microadenomas y 50-75% de los macroadenomas; mucho menos si el tumor es invasor o mayor de 4 cm.",
+        "El análogo de somatostatina preoperatorio no se recomienda de rutina. Si no se puede curar con cirugía, puede considerarse la resección parcial (debulking) antes del tratamiento médico cuando se puede extirpar buena parte de la masa o hay efecto de masa.",
+        "Contraindicaciones relativas a la cirugía: edad avanzada, miocardiopatía severa y diabetes mal controlada. Complicaciones: hipopituitarismo 5-10%, fístula de LCR 2-3%, diabetes insípida 10-15% (casi siempre transitoria) y SIADH entre los días 5 y 14.",
+        "Terapia médica: si persiste la enfermedad tras la cirugía, o como terapia primaria si la cirugía está contraindicada, el paciente la rechaza o tiene baja probabilidad de éxito.",
+        "Primera línea médica: análogo de somatostatina de primera generación (octreotide LAR o lanreotida). Normaliza la IGF-1 en 30-55% y reduce el tumor más de 20% en más de la mitad. Efectos adversos: litiasis biliar y síntomas digestivos; efecto neutro sobre la glicemia en general.",
+        "Cabergolina: primera línea o agregada al análogo solo si la IGF-1 está levemente elevada (<2,5 veces el LSN).",
+        "Respuesta parcial al análogo: subir la dosis o la frecuencia de lanreotida. Sin control a dosis máxima: pasireotide LAR si hay resto tumoral relevante no resecable (hiperglicemia hasta 70%); pegvisomant si hay intolerancia a la glucosa o diabetes; si hay ambas cosas, análogo más pegvisomant.",
+        "Pegvisomant (antagonista del receptor de GH): no depende de las características del tumor, se inicia en dosis baja y se titula; es el preferido con diabetes y sin resto tumoral relevante. Vigilar las pruebas hepáticas desde el inicio.",
+        "Radioterapia (técnicas estereotáxicas modernas, en fracción única o fraccionada, en centros especializados): para quienes fracasan, no son candidatos o rechazan la cirugía o el tratamiento médico. Controla la bioquímica en más de 60% y el crecimiento tumoral en más de 90%, pero el efecto completo puede tardar 10-15 años, con terapia médica mientras tanto. Hipopituitarismo en 25-50% a 5 años.",
+        "Diabetes asociada: controlar la acromegalia y seguir los principios generales; metformina es la primera opción."
+      ],
+      "algoritmo": [
+        { "paso": "Confirmar con IGF-1, RM con gadolinio, evaluar efecto de masa y comorbilidades" },
+        { "si": "Es candidato a cirugía", "entonces": "Cirugía transesfenoidal por neurocirujano experto", "sino": "Análogo de somatostatina de primera generación como terapia primaria" },
+        { "si": "IGF-1 normal a las 12 semanas", "entonces": "Remisión: seguimiento con IGF-1 y RM a los 3-6 meses", "sino": "Octreotide LAR o lanreotida (cabergolina si IGF-1 <2,5 veces el LSN)" },
+        { "si": "Sin control con análogo a dosis máxima", "entonces": "Resto tumoral relevante: pasireotide LAR; diabetes o intolerancia a la glucosa: pegvisomant (ambos: análogo + pegvisomant)", "sino": "Mantener y controlar IGF-1 cada 6-12 meses" },
+        { "paso": "Sin control con segunda línea: reconsiderar radiocirugía o reoperación" }
+      ],
+      "fuente": ["consenso2020", "consenso2018", "consenso2026"],
+      "seccion": "Consenso 2020: Tabla 1 y secciones 3.1-3.4; Consenso 2018: Treatment algorithm; Consenso 2026: Endocrine and metabolic disorders"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Usar siempre el mismo ensayo validado de IGF-1. Se habla de remisión cuando no se detecta enfermedad activa; los hallazgos bioquímicos se interpretan junto con la clínica.",
+        "Remisión quirúrgica: IGF-1 a las 12 semanas de la cirugía. La GH aleatoria entre los días 1 y 14, comparada con la preoperatoria, orienta sobre cuánto adenoma se resecó. Si recibió análogo preoperatorio, repetir la evaluación a los 3-6 meses.",
+        "Primer año postoperatorio: IGF-1 cada 3-6 meses; luego cada 6-12 meses para detectar recurrencia. La PTGO puede servir si la IGF-1 está limítrofe y hay signos de actividad.",
+        "Análogo inyectable: IGF-1 3 meses después de iniciar o ajustar la dosis, medida en la última semana antes de la inyección siguiente. Octreotide oral: 2-4 semanas tras iniciar o ajustar.",
+        "Pegvisomant y cabergolina: IGF-1 cada 1-3 meses al iniciar o ajustar, luego cada 6-12 meses. Con pegvisomant la GH no sirve y no se mide.",
+        "Puede bastar una IGF-1 levemente sobre el LSN (1,2-1,3 veces); en pacientes clínicamente controlados, mantenerla en la mitad media-superior del rango evita inducir déficit de GH.",
+        "RM a los 3-6 meses de la cirugía como basal; después, solo ante progresión bioquímica o clínica o antes de cambiar de terapia. No se indica RM periódica a todos.",
+        "Tras radioterapia, con IGF-1 estable en meta, suspender la terapia médica al menos una vez al año para evaluar si ya hay remisión por radiación; control endocrino de por vida.",
+        "Comorbilidades: ecocardiograma según clínica, MAPA en hipertensos, polisomnografía periódica, glicemia cada 6 meses (cada 3 si no está en meta), colonoscopia según guías del país y calidad de vida anual."
+      ],
+      "fuente": ["consenso2024", "consenso2020", "consenso2026"],
+      "seccion": "Consenso 2024: Criteria for remission y Follow up; Consenso 2020: 3.1.1 y 3.3; Consenso 2026: Tabla 2"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-acromegalia-01",
+      "enunciado": "Hombre de 45 años con un macroadenoma hipofisario de 14 mm hallado en una RM pedida por cefalea. No tiene rasgos acromegálicos evidentes. Respecto del eje somatotropo, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "No estudiarlo si no hay rasgos acromegálicos", "explicacion": "El consenso indica medir IGF-1 en toda masa hipofisaria recién diagnosticada, haya o no rasgos clínicos." },
+        { "texto": "Medir IGF-1 sérica", "explicacion": "Es el examen de tamizaje recomendado en todo paciente con una masa hipofisaria nueva." },
+        { "texto": "Medir GH aleatoria en ayunas", "explicacion": "La GH aleatoria no es necesaria para el diagnóstico; puede orientar el pronóstico." },
+        { "texto": "PTGO con GH como primer examen", "explicacion": "La PTGO se reserva para cuando los niveles basales no aclaran el diagnóstico." },
+        { "texto": "Repetir la RM en 6 meses antes de estudiar hormonas", "explicacion": "Postergar el estudio prolonga el retraso diagnóstico, que aumenta la comorbilidad y la invasión tumoral." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "consenso2024",
+        "seccion": "Tabla 2, Diagnostic delay",
+        "respaldo": "Todo paciente con una masa hipofisaria recién diagnosticada debe medirse la IGF-1 (recomendación fuerte). El tamizaje general de la población no se justifica.",
+        "cita": "All patients with a newly diagnosed pituitary mass should undergo IGF-I measurement",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/"
+      },
+      "puntoClave": "Toda masa hipofisaria nueva: medir IGF-1, aunque no haya rasgos acromegálicos."
+    },
+    {
+      "id": "endo-acromegalia-02",
+      "enunciado": "Mujer de 52 años con crecimiento de manos y pies, macroglosia y diastema progresivo. La IGF-1, medida con un ensayo validado, es 2,4 veces el límite superior normal para la edad. ¿Cuál es el paso siguiente?",
+      "alternativas": [
+        { "texto": "PTGO con GH para confirmar el diagnóstico", "explicacion": "Con clínica típica e IGF-1 >1,3 veces el LSN el diagnóstico ya está confirmado; la PTGO queda para casos dudosos." },
+        { "texto": "GH aleatoria en ayunas para confirmar", "explicacion": "La GH aleatoria no se requiere para el diagnóstico." },
+        { "texto": "Repetir la IGF-1 en 3 meses", "explicacion": "Repetir la IGF-1 con el mismo ensayo corresponde solo cuando el resultado es dudoso." },
+        { "texto": "RM de silla turca con gadolinio", "explicacion": "El diagnóstico está confirmado; corresponde la RM hipofisaria con gadolinio, indicada en todos al diagnóstico." },
+        { "texto": "TC de silla turca con contraste", "explicacion": "La imagen recomendada es la RM con gadolinio de alta resolución, no la TC." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "consenso2024",
+        "seccion": "Diagnostic assessment e Imaging",
+        "respaldo": "En un paciente con signos y síntomas típicos, una IGF-1 mayor de 1,3 veces el LSN para la edad confirma el diagnóstico. La RM hipofisaria con gadolinio debe hacerse en todos al diagnóstico.",
+        "cita": "1.3 times the upper limit of normal (ULN) for age confirms the diagnosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/"
+      },
+      "puntoClave": "Clínica típica + IGF-1 >1,3 veces el LSN = acromegalia confirmada; sigue la RM con gadolinio."
+    },
+    {
+      "id": "endo-acromegalia-03",
+      "enunciado": "Según el consenso de 2024 sobre criterios diagnósticos de acromegalia, ¿en qué situación se reserva la PTGO con medición de GH?",
+      "alternativas": [
+        { "texto": "Cuando la IGF-1 y la GH basales no aclaran el diagnóstico", "explicacion": "En la mayoría el diagnóstico es claro sin PTGO, y sus dificultades de interpretación superan sus ventajas." },
+        { "texto": "En todos los pacientes, para confirmar una IGF-1 elevada", "explicacion": "Con clínica típica e IGF-1 >1,3 veces el LSN no se necesita PTGO." },
+        { "texto": "Solo en pacientes con diabetes tipo 2", "explicacion": "Puede hacerse con seguridad en diabetes tipo 2, pero esa no es su indicación; en diabetes descompensada la GH se interpreta con cautela." },
+        { "texto": "Como control anual de todo paciente operado", "explicacion": "En el seguimiento puede servir solo si la IGF-1 está limítrofe y hay signos de actividad." },
+        { "texto": "Antes de la RM, para decidir si hay tumor", "explicacion": "La PTGO evalúa la supresión de GH, no localiza el tumor; la RM se pide en todos al diagnóstico." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "consenso2024",
+        "seccion": "OGTT",
+        "respaldo": "El consenso consideró que en la mayoría de los casos el diagnóstico es claro sin PTGO y recomendó reservarla para los pacientes en quienes los niveles hormonales basales no aclaran el diagnóstico.",
+        "cita": "consensus recommended that this test be reserved for patients in whom baseline hormone levels do not clarify the diagnosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/"
+      },
+      "puntoClave": "PTGO con GH: solo cuando la IGF-1 y la GH basales dejan el diagnóstico en duda."
+    },
+    {
+      "id": "endo-acromegalia-04",
+      "enunciado": "Hombre de 58 años con acromegalia persistente tras la cirugía, en tratamiento con pegvisomant desde hace 3 meses. ¿Cómo se evalúa la respuesta?",
+      "alternativas": [
+        { "texto": "GH basal menor de 1 µg/L", "explicacion": "Con pegvisomant la GH no es informativa y no debe medirse." },
+        { "texto": "Nadir de GH en PTGO menor de 0,4 µg/L", "explicacion": "Tampoco sirve: el fármaco bloquea el receptor de GH y la GH puede seguir alta." },
+        { "texto": "IGF-1 normal para la edad", "explicacion": "Con terapias dirigidas al receptor de GH, la eficacia se evalúa solo por la normalización de la IGF-1." },
+        { "texto": "Reducción del tumor en la RM", "explicacion": "El pegvisomant actúa en la periferia, no sobre el adenoma; la RM se individualiza." },
+        { "texto": "GH e IGF-1 en conjunto", "explicacion": "La GH no debe medirse con pegvisomant; basta la IGF-1." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "consenso2024",
+        "seccion": "Remission with peripherally directed medical therapy",
+        "respaldo": "Con fármacos que actúan sobre el receptor de GH o el de estrógenos, la eficacia se evalúa solo por la normalización de la IGF-1; la GH no es informativa y no debe medirse.",
+        "cita": "With these agents, GH assessment is not informative and should not be performed",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/"
+      },
+      "puntoClave": "Pegvisomant: la respuesta se mide solo con IGF-1; la GH no se pide."
+    },
+    {
+      "id": "endo-acromegalia-05",
+      "enunciado": "Hombre de 48 años operado hace 4 meses de un macroadenoma productor de GH que invadía el seno cavernoso. IGF-1 a las 12 semanas: 2,8 veces el límite superior normal. RM: resto tumoral en el seno cavernoso, no resecable. Glicemia y HbA1c normales. ¿Cuál es la conducta de elección?",
+      "alternativas": [
+        { "texto": "Pegvisomant", "explicacion": "Se usa en general como segunda línea, cuando no hay control con dosis máximas de análogo de somatostatina." },
+        { "texto": "Pasireotide LAR", "explicacion": "Se considera tras el fracaso de los análogos de primera generación, sobre todo con resto tumoral; produce hiperglicemia frecuente." },
+        { "texto": "Cabergolina en monoterapia", "explicacion": "Su papel se limita a elevaciones leves de IGF-1 (<2,5 veces el LSN); aquí es 2,8." },
+        { "texto": "Radioterapia estereotáxica", "explicacion": "Se reserva para quienes fracasan, no son candidatos o rechazan la cirugía o el tratamiento médico." },
+        { "texto": "Octreotide LAR o lanreotida", "explicacion": "Con enfermedad persistente tras la cirugía, el análogo de somatostatina de primera generación es la primera línea médica." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "consenso2018",
+        "seccion": "Treatment algorithm",
+        "respaldo": "Ante enfermedad persistente tras la cirugía se recomienda un análogo de somatostatina de primera generación de acción prolongada como primera línea médica; la elección entre octreotide LAR y lanreotida depende de disponibilidad, comodidad y preferencia.",
+        "cita": "For patients with persistent disease after surgery, a first-generation long-acting SRL is recommended as first-line medical therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7136157/"
+      },
+      "puntoClave": "Persistencia tras cirugía: octreotide LAR o lanreotida como primera línea médica."
+    },
+    {
+      "id": "endo-acromegalia-06",
+      "enunciado": "Mujer de 55 años operada de acromegalia, en lanreotida a dosis máxima por 12 meses. IGF-1 1,8 veces el límite superior normal. RM sin resto tumoral relevante. Diabetes tipo 2 con HbA1c 8,4%. ¿Cuál es la mejor opción?",
+      "alternativas": [
+        { "texto": "Cambiar a pasireotide LAR", "explicacion": "Causa hiperglicemia en hasta 70% de los pacientes y se prefiere cuando hay resto tumoral relevante." },
+        { "texto": "Cambiar a pegvisomant", "explicacion": "Es la terapia médica preferida con diabetes previa que no responde a octreotide o lanreotida, y conviene cuando no hay resto tumoral relevante." },
+        { "texto": "Radioterapia y mantener lanreotida", "explicacion": "La radioterapia se reserva para el fracaso de la cirugía y del tratamiento médico." },
+        { "texto": "Reoperación transesfenoidal", "explicacion": "No hay resto tumoral relevante que resecar." },
+        { "texto": "Mantener lanreotida y controlar en 12 meses", "explicacion": "Sin normalización de la IGF-1 con la primera línea se necesitan terapias adicionales." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "consenso2020",
+        "seccion": "3.4.3 Pegvisomant",
+        "respaldo": "El pegvisomant es el que más mejora la tolerancia a la glucosa y la sensibilidad a la insulina, por lo que es la terapia médica preferida en pacientes con hiperglicemia o diabetes previa que no responden a octreotide LAR o lanreotida. Se prefiere sin resto tumoral relevante.",
+        "cita": "pegvisomant is the preferred medical therapy for patients with preexisting hyperglycemia or diabetes mellitus",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7942783/"
+      },
+      "puntoClave": "Sin control con análogo y con diabetes: pegvisomant; con resto tumoral relevante: pasireotide."
+    },
+    {
+      "id": "endo-acromegalia-07",
+      "enunciado": "Sobre la radioterapia en acromegalia, ¿cuál afirmación es correcta según el consenso multidisciplinario?",
+      "alternativas": [
+        { "texto": "Es la primera línea en los macroadenomas invasores", "explicacion": "Se reserva para quienes fracasan, no son candidatos o rechazan la cirugía o el tratamiento médico." },
+        { "texto": "El hipopituitarismo es raro con las técnicas modernas", "explicacion": "Es la complicación más frecuente, con cualquier técnica: 25-50% a 5 años." },
+        { "texto": "Normaliza la IGF-1 en la mayoría durante el primer año", "explicacion": "El efecto es lento y puede tardar 10-15 años en ser completo." },
+        { "texto": "Su efecto completo puede tardar 10-15 años; mientras, se da terapia médica", "explicacion": "Por esa latencia, la terapia médica se mantiene en los años intermedios." },
+        { "texto": "Tras ella basta controlar con RM, sin seguimiento hormonal", "explicacion": "La función endocrina se vigila de por vida por el riesgo de hipopituitarismo." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "consenso2020",
+        "seccion": "3.3.2 y 3.3.3 Radiotherapy",
+        "respaldo": "La radioterapia controla la bioquímica en más de 60% y el crecimiento tumoral en más de 90%, pero la respuesta completa puede tardar 10-15 años, por lo que en ese intervalo se indica tratamiento médico. El hipopituitarismo es la complicación más frecuente.",
+        "cita": "full response may not be realized until up to 10–15 years after administration",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7942783/"
+      },
+      "puntoClave": "Radioterapia: tercera línea, efecto en hasta 10-15 años y vigilancia hormonal de por vida."
+    },
+    {
+      "id": "endo-acromegalia-08",
+      "enunciado": "Hombre de 40 años con acromegalia y un macroadenoma de 16 mm sin invasión ni compromiso del quiasma, con indicación de cirugía transesfenoidal. ¿Qué recomienda el consenso sobre el análogo de somatostatina preoperatorio?",
+      "alternativas": [
+        { "texto": "Indicarlo 3-6 meses a todos para aumentar la remisión", "explicacion": "Los datos son contradictorios y el beneficio no se sostiene en el seguimiento largo." },
+        { "texto": "Indicarlo para disminuir el riesgo anestésico", "explicacion": "Su papel en el riesgo anestésico no está claro." },
+        { "texto": "No indicarlo de rutina", "explicacion": "La evidencia actual no apoya recomendarlo en forma general." },
+        { "texto": "Reemplazar la cirugía por el análogo como terapia primaria", "explicacion": "La terapia médica primaria se reserva para contraindicación, rechazo o baja probabilidad de éxito quirúrgico." },
+        { "texto": "Indicarlo solo si la IGF-1 supera 2 veces el límite superior", "explicacion": "El consenso no fija un umbral de IGF-1 para usarlo antes de operar." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "consenso2020",
+        "seccion": "3.2.3 Preoperative SRL therapy",
+        "respaldo": "Algunos estudios aleatorizados sugieren mejor remisión con 3-6 meses de análogo previo, pero los datos son contradictorios, el efecto no se mantiene a largo plazo y su papel en el riesgo anestésico no está claro; no se recomienda en forma general.",
+        "cita": "current data do not support a general recommendation for preoperative SRL treatment",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7942783/"
+      },
+      "puntoClave": "Análogo de somatostatina antes de la cirugía: no de rutina."
+    },
+    {
+      "id": "endo-acromegalia-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 50 años, hipertenso, derivado por otorrinolaringólogo tras una polisomnografía con apnea moderada. En 5 años ha cambiado dos veces la talla de zapatos y de anillos; refiere sudoración excesiva y artralgias de rodillas. Al examen: prognatismo, macroglosia, manos anchas y piel engrosada. PA 146/90 mmHg. Glicemia de ayunas 118 mg/dL. ¿Qué exámenes solicita para confirmar la sospecha diagnóstica?",
+      "alternativas": [
+        { "texto": "GH basal en ayunas y TC de silla turca", "explicacion": "La GH aleatoria no se requiere para el diagnóstico y la imagen no confirma la hipersecreción; además, la imagen indicada es la RM con gadolinio." },
+        { "texto": "RM selar con gadolinio y GH basal aleatoria", "explicacion": "La RM se pide una vez confirmado el diagnóstico bioquímico, y la GH aleatoria no es necesaria para diagnosticar." },
+        { "texto": "Test de estímulo de GH con clonidina", "explicacion": "No forma parte del diagnóstico: el exceso de GH se confirma con IGF-1 y, si hace falta, con la falta de supresión de GH en la PTGO." },
+        { "texto": "IGF-1 y, si es dudosa, GH en PTGO", "explicacion": "La IGF-1 >1,3 veces el LSN con clínica típica confirma; si el resultado es dudoso se repite con el mismo ensayo y la PTGO puede ayudar." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "consenso2024",
+        "seccion": "Tabla 2 (Diagnostic assessment)",
+        "respaldo": "Con clínica típica, una IGF-1 mayor de 1,3 veces el LSN confirma el diagnóstico; la GH aleatoria no es necesaria. Si el resultado es dudoso, se repite la IGF-1 con el mismo ensayo validado y la PTGO puede ser útil.",
+        "cita": "IGF-I measurements can be repeated using the same validated assay, and OGTT might additionally be useful",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/"
+      },
+      "puntoClave": "Confirmar acromegalia: IGF-1; la PTGO con GH queda para los resultados dudosos."
+    },
+    {
+      "id": "endo-acromegalia-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 38 años derivada por su dentista por separación progresiva de los dientes y mordida invertida. Refiere cefalea y parestesias nocturnas en las manos. IGF-1 2,9 veces el límite superior normal para la edad. RM selar con gadolinio: microadenoma intraselar de 7 mm, sin invasión del seno cavernoso (Knosp 0). Campo visual normal. Sin contraindicaciones quirúrgicas. ¿El tratamiento de elección es?",
+      "alternativas": [
+        { "texto": "Cirugía transesfenoidal", "explicacion": "Es el tratamiento primario óptimo en la mayoría; en centros expertos logra remisión en 80-90% de los microadenomas." },
+        { "texto": "Octreotide LAR", "explicacion": "La terapia médica primaria se reserva para quienes tienen contraindicación, rechazan la cirugía o tienen baja probabilidad de éxito quirúrgico." },
+        { "texto": "Radiocirugía estereotáxica", "explicacion": "Se reserva para el fracaso, la imposibilidad o el rechazo de la cirugía o del tratamiento médico." },
+        { "texto": "Cabergolina", "explicacion": "Solo se considera con elevaciones leves de IGF-1 (<2,5 veces el LSN); aquí es 2,9 y la paciente es candidata a cirugía." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "consenso2020",
+        "seccion": "3.2.1 y 3.2.2 Neurosurgery",
+        "respaldo": "La resección por vía transesfenoidal es el tratamiento primario óptimo en la mayoría. En centros especializados se logra remisión en 80-90% de los microadenomas y en 50-75% de los macroadenomas.",
+        "cita": "Tumor resection via transsphenoidal surgery is the optimal primary treatment in most patients",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7942783/"
+      },
+      "puntoClave": "Primera línea en acromegalia operable: cirugía transesfenoidal por neurocirujano experto."
+    },
+    {
+      "id": "endo-acromegalia-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 47 años con acromegalia recién confirmada: IGF-1 2,4 veces el límite superior normal y macroadenoma de 13 mm. Sin síntomas digestivos ni antecedentes familiares de cáncer de colon. Niega ronquidos y somnolencia diurna (Epworth 4 puntos). Tiroides no palpable. ECG normal. ¿Qué estudio de comorbilidades corresponde solicitar al diagnóstico?",
+      "alternativas": [
+        { "texto": "Ecografía tiroidea, PET-CT y densitometría ósea", "explicacion": "La ecografía tiroidea se pide si hay nódulo palpable o factores de riesgo, el PET-CT no tiene indicación y la densitometría no predice fracturas vertebrales en acromegalia." },
+        { "texto": "Polisomnografía solo si aparecen ronquidos", "explicacion": "El consenso 2026 recomienda polisomnografía al diagnóstico aunque no haya síntomas." },
+        { "texto": "Colonoscopia, ecocardiograma y polisomnografía", "explicacion": "El consenso 2026 recomienda al diagnóstico colonoscopia, evaluación cardíaca con ecocardiograma y polisomnografía, aun sin síntomas." },
+        { "texto": "Colonoscopia solo si hay sangrado digestivo", "explicacion": "La colonoscopia se recomienda al diagnóstico, no solo ante síntomas." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "consenso2026",
+        "seccion": "Cardiorespiratory complications y Other comorbidities (Consensus recommendations)",
+        "respaldo": "Al diagnóstico se recomienda ECG en todos, ecocardiograma, polisomnografía sistemática aun sin síntomas y colonoscopia según las guías generales del país. La pesquisa de cáncer de tiroides sigue los protocolos de la población general.",
+        "cita": "In newly diagnosed patients, polysomnography should be systematically performed at diagnosis (even in the absence of symptoms)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13124806/"
+      },
+      "puntoClave": "Al diagnóstico: colonoscopia, ECG y ecocardiograma, polisomnografía aun sin síntomas, glicemia y HbA1c."
+    },
+    {
+      "id": "endo-acromegalia-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 44 años operado hace 10 días por vía transesfenoidal de un microadenoma productor de GH, sin tratamiento médico previo. GH al primer día postoperatorio 0,6 ng/mL. Asintomático, sin poliuria. Natremia 139 mEq/L. ¿El examen que corresponde solicitar para definir la remisión es?",
+      "alternativas": [
+        { "texto": "GH basal antes del alta hospitalaria", "explicacion": "La GH precoz orienta sobre cuánto adenoma se resecó, pero no define la remisión." },
+        { "texto": "IGF-1 a las 12 semanas de la cirugía", "explicacion": "La normalización de la IGF-1 a las 12 semanas define la remisión postoperatoria." },
+        { "texto": "PTGO con GH a los 7 días de la cirugía", "explicacion": "La PTGO puede aportar valor predictivo, pero no es el examen que define la remisión." },
+        { "texto": "RM selar a las 2 semanas de la cirugía", "explicacion": "La RM postoperatoria se hace a los 3-6 meses y sirve de basal; no define la remisión bioquímica." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "consenso2024",
+        "seccion": "Postoperative remission",
+        "respaldo": "La IGF-1 debe medirse 12 semanas después de la cirugía para determinar la remisión bioquímica. La GH aleatoria entre los días 1 y 14, comparada con la preoperatoria, informa sobre el grado de resección; si hubo análogo preoperatorio, se repite la evaluación a los 3-6 meses.",
+        "cita": "IGF-I levels should be measured 12 weeks after surgery to determine postoperative biochemical remission",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/"
+      },
+      "puntoClave": "Remisión quirúrgica: IGF-1 a las 12 semanas; RM a los 3-6 meses como basal."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-acromegalia-e01",
+      "tipo": "vf",
+      "afirmacion": "Para diagnosticar acromegalia no es necesario medir GH aleatoria en ayunas; sirve más bien para orientar el pronóstico.",
+      "verdadero": true,
+      "explicacion": "El diagnóstico se basa en la IGF-1 con clínica típica; la GH en ayunas puede informar el pronóstico, pero no se requiere.",
+      "fuente": {
+        "ref": "consenso2024",
+        "seccion": "Tabla 2 (Diagnostic assessment)",
+        "respaldo": "La GH aleatoria medida tras ayuno nocturno puede ser útil para el pronóstico, pero no es necesaria para el diagnóstico.",
+        "cita": "Random GH measured after overnight fasting may be useful for informing prognosis, but is not required for diagnosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/"
+      },
+      "puntoClave": "GH aleatoria: pronóstico sí, diagnóstico no."
+    },
+    {
+      "id": "endo-acromegalia-e02",
+      "tipo": "vf",
+      "afirmacion": "En acromegalia se recomienda ecografía tiroidea a todos los pacientes al diagnóstico para pesquisar cáncer de tiroides.",
+      "verdadero": false,
+      "explicacion": "La pesquisa de cáncer, incluido el de tiroides, sigue los protocolos de la población general del país; la ecografía se pide si hay nódulo palpable o factores de riesgo.",
+      "fuente": {
+        "ref": "consenso2026",
+        "seccion": "Other comorbidities (Consensus recommendations) y Tabla 2",
+        "respaldo": "La pesquisa de cánceres, incluido el tiroideo, debe seguir los protocolos generales de cada país. La ecografía tiroidea se reserva para nódulos palpables o factores de riesgo de cáncer de tiroides.",
+        "cita": "Screening for cancers, including thyroid, should follow country-specific general protocols",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13124806/"
+      },
+      "puntoClave": "Cáncer de tiroides en acromegalia: pesquisa como en la población general."
+    },
+    {
+      "id": "endo-acromegalia-e03",
+      "tipo": "vf",
+      "afirmacion": "El pasireotide LAR puede causar hiperglicemia en hasta 70% de los pacientes, por lo que exige vigilancia glicémica estrecha.",
+      "verdadero": true,
+      "explicacion": "Incluye diabetes secundaria en 25-40%. En cambio, octreotide LAR y lanreotida suelen tener un efecto neutro sobre la glicemia.",
+      "fuente": {
+        "ref": "consenso2020",
+        "seccion": "3.4.1 SRL",
+        "respaldo": "El pasireotide LAR causa hiperglicemia en hasta 70% de los pacientes y diabetes secundaria en 25-40%, por lo que los candidatos deben seleccionarse y vigilarse con cuidado.",
+        "cita": "pasireotide LAR causes hyperglycemia in up to 70% of patients",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7942783/"
+      },
+      "puntoClave": "Pasireotide: hiperglicemia frecuente; los análogos de primera generación son neutros en glicemia."
+    },
+    {
+      "id": "endo-acromegalia-e04",
+      "tipo": "vf",
+      "afirmacion": "Todo paciente con acromegalia tratada requiere una RM selar anual de control, aunque la IGF-1 esté normal.",
+      "verdadero": false,
+      "explicacion": "La RM se hace a los 3-6 meses de la cirugía como basal; después, solo ante progresión bioquímica o clínica o antes de cambiar de terapia.",
+      "fuente": {
+        "ref": "consenso2024",
+        "seccion": "Imaging studies",
+        "respaldo": "No se indica RM periódica en todos los pacientes con acromegalia. Se hace a los 3-6 meses de la cirugía como basal y luego ante signos de progresión o cambio de modalidad terapéutica.",
+        "cita": "regular MRI follow-up is not indicated for all patients with acromegaly",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/"
+      },
+      "puntoClave": "RM de seguimiento: basal a los 3-6 meses y luego solo si hay progresión o cambio de terapia."
+    },
+    {
+      "id": "endo-acromegalia-e05",
+      "tipo": "cifra",
+      "texto": "La cabergolina tiene un papel limitado a elevaciones leves de IGF-1 tras la cirugía: menos de ___ veces el límite superior normal.",
+      "correcta": "2,5",
+      "distractores": ["1,3", "4", "5"],
+      "explicacion": "También puede agregarse a un análogo de somatostatina si la IGF-1 queda levemente elevada. Su beneficio es modesto y puede haber escape.",
+      "fuente": {
+        "ref": "consenso2020",
+        "seccion": "3.4.2 Cabergoline",
+        "respaldo": "El efecto de la cabergolina es modesto y se restringe sobre todo a pacientes con elevaciones leves de GH o IGF-1 después de la cirugía (IGF-1 menor de 2,5 veces el LSN).",
+        "cita": "primarily restricted to patients who have mild GH/IGF-I elevations postoperatively (IGF-I levels <2.5 × ULN)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7942783/"
+      },
+      "puntoClave": "Cabergolina: solo con IGF-1 <2,5 veces el LSN."
+    },
+    {
+      "id": "endo-acromegalia-e06",
+      "tipo": "cifra",
+      "texto": "La radioterapia controla el crecimiento tumoral en más del ___ % de los pacientes con acromegalia.",
+      "correcta": "90",
+      "distractores": ["60", "40", "75"],
+      "explicacion": "El control bioquímico es menor (más de 60%) y puede tardar 10-15 años en ser completo.",
+      "fuente": {
+        "ref": "consenso2020",
+        "seccion": "3.3.2 Radiotherapy results",
+        "respaldo": "La radioterapia controla los parámetros bioquímicos en más de 60% y es muy eficaz, más de 90%, para controlar el crecimiento tumoral.",
+        "cita": "Radiotherapy can control biochemical parameters in more than 60% of patients, and is highly efficacious (>90%) in controlling tumor growth",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7942783/"
+      },
+      "puntoClave": "Radioterapia: más de 90% de control tumoral y más de 60% de control bioquímico."
+    },
+    {
+      "id": "endo-acromegalia-e07",
+      "tipo": "cifra",
+      "texto": "Con un análogo de somatostatina inyectable, la IGF-1 se controla ___ meses después de iniciarlo o de ajustar la dosis.",
+      "correcta": "3",
+      "distractores": ["1", "6", "12"],
+      "explicacion": "Con el octreotide oral el control es a las 2-4 semanas; una vez logrado el control, la IGF-1 se mide cada 6-12 meses.",
+      "fuente": {
+        "ref": "consenso2024",
+        "seccion": "Tabla 2 y Biochemical assessments (Follow up)",
+        "respaldo": "Con análogo inyectable adyuvante, la IGF-1 se evalúa 3 meses después de iniciar o ajustar la dosis, y con el oral a las 2-4 semanas; luego cada 6-12 meses tras lograr el control.",
+        "cita": "IGF-I should be assessed 3 months after initiation/dose adjustment of injectable SRL",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/"
+      },
+      "puntoClave": "Análogo inyectable: IGF-1 a los 3 meses de cada ajuste."
+    },
+    {
+      "id": "endo-acromegalia-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada tratamiento con la regla para evaluar su respuesta.",
+      "pares": [
+        ["Cirugía transesfenoidal", "IGF-1 12 semanas después de operar"],
+        ["Análogo inyectable mensual", "IGF-1 la semana previa a inyectar"],
+        ["Octreotide oral diario", "IGF-1 2-4 semanas tras ajustar"],
+        ["Pegvisomant", "Solo IGF-1: la GH no sirve"]
+      ],
+      "explicacion": "Con el análogo inyectable la IGF-1 fluctúa durante el ciclo, y la muestra previa a la siguiente dosis predice mejor la variabilidad. Con pegvisomant la GH no es informativa; la IGF-1 se mide cada 1-3 meses al iniciar o ajustar.",
+      "fuente": {
+        "ref": "consenso2024",
+        "seccion": "Tabla 2 (Postoperative remission, Remission with adenoma-directed medical therapy y Follow up)",
+        "respaldo": "IGF-1 a las 12 semanas de la cirugía; con análogo inyectable, en la última semana antes de la siguiente dosis; con análogo oral diario, 2-4 semanas tras iniciar o ajustar; con pegvisomant, solo IGF-1 (la GH no es informativa), cada 1-3 meses al iniciar o ajustar.",
+        "cita": "IGF-I level measurement in the last week before the next injection should be used",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/"
+      },
+      "puntoClave": "Análogo inyectable: medir la IGF-1 justo antes de la dosis siguiente."
+    },
+    {
+      "id": "endo-acromegalia-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada comorbilidad de la acromegalia con el examen que se pide al diagnóstico.",
+      "pares": [
+        ["Apnea obstructiva del sueño", "Polisomnografía"],
+        ["Miocardiopatía", "Ecocardiograma"],
+        ["Fracturas vertebrales", "Morfometría vertebral"],
+        ["Pólipos y cáncer de colon", "Colonoscopia"]
+      ],
+      "explicacion": "La densitometría y el FRAX no predicen bien las fracturas vertebrales en acromegalia; por eso se pide morfometría.",
+      "fuente": {
+        "ref": "consenso2026",
+        "seccion": "Consensus recommendations (cardiorrespiratorias, óseas y otras comorbilidades)",
+        "respaldo": "Al diagnóstico se recomiendan polisomnografía, ecocardiograma, morfometría vertebral por radiografía o DXA lateral, y colonoscopia según las guías generales del país.",
+        "cita": "Vertebral morphometry using spine X-ray or latero-lateral scan during DXA should be performed at diagnosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13124806/"
+      },
+      "puntoClave": "Hueso en acromegalia: morfometría vertebral al diagnóstico, no solo densitometría."
+    },
+    {
+      "id": "endo-acromegalia-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena la secuencia de tratamiento de la acromegalia según el consenso.",
+      "pasos": [
+        "Cirugía transesfenoidal por neurocirujano experto",
+        "Si persiste: análogo de somatostatina de primera generación",
+        "Sin control a dosis máxima: pasireotide o pegvisomant",
+        "Sin control con segunda línea: radiocirugía o reoperación"
+      ],
+      "explicacion": "La elección de segunda línea depende de si hay resto tumoral relevante (pasireotide) o alteración de la glucosa (pegvisomant).",
+      "fuente": {
+        "ref": "consenso2018",
+        "seccion": "Treatment algorithm",
+        "respaldo": "Cirugía por neurocirujano experto cuando sea posible; si persiste la enfermedad, análogo de primera generación; sin control a dosis máxima, pasireotide LAR o pegvisomant según resto tumoral y glucosa; sin control con segunda línea, reconsiderar radiocirugía o reintervención.",
+        "cita": "If biochemical control is not achieved after second-line therapy, stereotactic radiosurgery or surgical intervention or reintervention should be reconsidered",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7136157/"
+      },
+      "puntoClave": "Cirugía, análogo, segunda línea médica y luego radiocirugía o reoperación."
+    }
+  ],
+  "tarjetas": [
+    { "id": "endo-acromegalia-t01", "frente": "¿Qué IGF-1 confirma acromegalia con clínica típica?", "reverso": "Más de 1,3 veces el límite superior normal para la edad (consenso 2024).", "ref": "consenso2024" },
+    { "id": "endo-acromegalia-t02", "frente": "¿Cortes de nadir de GH en PTGO según IMC?", "reverso": "Pueden considerarse <0,4 µg/L con IMC <25 y <0,2 µg/L con IMC ≥25; dependen del ensayo.", "ref": "consenso2024" },
+    { "id": "endo-acromegalia-t03", "frente": "¿Qué suspender 4 semanas antes de una PTGO para GH?", "reverso": "Los estrógenos orales (anticonceptivos), que elevan el nadir de GH.", "ref": "consenso2024" },
+    { "id": "endo-acromegalia-t04", "frente": "¿Cuándo se hace la RM después de la cirugía?", "reverso": "A los 3-6 meses, como basal; luego ante progresión o antes de cambiar de terapia.", "ref": "consenso2024" },
+    { "id": "endo-acromegalia-t05", "frente": "¿Efectos adversos de octreotide LAR y lanreotida?", "reverso": "Litiasis biliar y síntomas digestivos; en general, efecto neutro sobre la glicemia.", "ref": "consenso2020" },
+    { "id": "endo-acromegalia-t06", "frente": "¿Complicación más frecuente de la radioterapia hipofisaria?", "reverso": "Hipopituitarismo: 25-50% a 5 años, creciente en el tiempo. Control endocrino de por vida.", "ref": "consenso2020" },
+    { "id": "endo-acromegalia-t07", "frente": "¿Remisión con cirugía transesfenoidal en centros expertos?", "reverso": "80-90% en microadenomas y 50-75% en macroadenomas; mucho menor si es invasor o mayor de 4 cm.", "ref": "consenso2020" },
+    { "id": "endo-acromegalia-t08", "frente": "¿Complicaciones de la cirugía transesfenoidal?", "reverso": "Hipopituitarismo 5-10%, fístula de LCR 2-3%, diabetes insípida transitoria 10-15% y SIADH entre los días 5 y 14.", "ref": "consenso2020" }
+  ]
+}

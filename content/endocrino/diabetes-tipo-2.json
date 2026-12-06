@@ -648,6 +648,70 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690187/"
       },
       "puntoClave": "Diabetes 40–75 años + factor de riesgo: estatina de alta intensidad, LDL <70 mg/dL (con ECV, <55)."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 63 años con DM2 de 9 años de evolución, en tratamiento con metformina 1 g cada 12 horas, HbA1c 7,0%. Es derivado desde el consultorio por parestesias y ardor en ambos pies, de inicio gradual hace 6 meses, con ascenso simétrico hasta los tobillos. Al examen: monofilamento alterado y vibración disminuida en ambos pies, sin déficit motor. Hb 11,4 g/dL, VCM 104 fL (VN: 80-100), TSH 2,1 uUI/mL, VFGe 82 mL/min/1,73 m². ¿Qué examen solicita?",
+      "alternativas": [
+        {
+          "texto": "Electromiografía con velocidad de conducción",
+          "explicacion": "La guía reserva los estudios electrofisiológicos para cuadros atípicos (agudos, asimétricos, no dependientes de longitud o con compromiso motor). Este es distal, simétrico y sensitivo."
+        },
+        {
+          "texto": "Resonancia magnética de columna lumbosacra",
+          "explicacion": "La resonancia de columna, igual que la derivación a neurología, rara vez se necesita salvo presentación atípica o diagnóstico dudoso."
+        },
+        {
+          "texto": "Nivel plasmático de vitamina B12",
+          "explicacion": "Correcta. Metformina por 9 años, neuropatía y anemia macrocítica: la guía pide considerar el déficit de B12 como causa no diabética de neuropatía, sobre todo con metformina crónica."
+        },
+        {
+          "texto": "Ferritina y saturación de transferrina",
+          "explicacion": "La anemia es macrocítica, no microcítica. El dato que hay que integrar es el uso crónico de metformina (9 años), que orienta a déficit de B12."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ada2026s12",
+        "seccion": "Diagnosis – Diabetic Peripheral Neuropathy",
+        "respaldo": "En toda persona con diabetes y neuropatía periférica deben considerarse causas distintas de la diabetes, entre ellas el déficit de vitamina B12, en especial con uso crónico de metformina. Los estudios electrofisiológicos, la resonancia de columna o la derivación a neurología rara vez se necesitan, salvo cuadros atípicos o diagnóstico incierto.",
+        "cita": "vitamin B12 (especially in those treated chronically with metformin) and other nutritional deficiencies",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690177/"
+      },
+      "puntoClave": "DM2 con metformina crónica y neuropatía (o anemia): medir vitamina B12 antes de atribuirla solo a la diabetes."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 56 años con DM2 de 6 años, HTA e IMC 33 kg/m². Es derivada desde el consultorio porque una ecografía abdominal, pedida por dolor en hipocondrio derecho, informó esteatosis hepática difusa sin colelitiasis. No consume alcohol y la serología para virus B y C es negativa. AST 38 U/L, ALT 42 U/L (VN: <40), plaquetas 180.000/mm³; FIB-4 calculado: 1,8. ¿Qué examen solicita para estratificar el riesgo de fibrosis?",
+      "alternativas": [
+        {
+          "texto": "Biopsia hepática percutánea",
+          "explicacion": "Es el estándar diagnóstico de MASH, pero la guía la deja a criterio del especialista por su costo y morbilidad. No es el paso que sigue a un FIB-4 ≥1,3."
+        },
+        {
+          "texto": "Elastografía hepática transitoria",
+          "explicacion": "Correcta. Con FIB-4 ≥1,3 (en menores de 65 años) y ≤2,67, ADA indica estratificar con medición de rigidez hepática por elastografía transitoria, o test ELF si no está disponible."
+        },
+        {
+          "texto": "Puntaje de fibrosis MASLD (NAFLD score)",
+          "explicacion": "La guía no recomienda un segundo panel no patentado después del FIB-4, porque no rinde mejor que este."
+        },
+        {
+          "texto": "Repetir el FIB-4 en 2 años",
+          "explicacion": "Un FIB-4 ≥1,3 indica mayor probabilidad de fibrosis significativa y obliga a estratificar ahora. Diferir el estudio no corresponde."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ada2026s4",
+        "seccion": "Rec. 4.22a, 4.23; Fig. 4.2 (MASLD)",
+        "respaldo": "ADA recomienda tamizar fibrosis con FIB-4 en adultos con DM2 aunque las transaminasas sean normales. Con FIB-4 ≥1,3 se estratifica con elastografía transitoria (o test ELF si no está disponible); con FIB-4 >2,67 se deriva al especialista sin más pruebas. No se recomienda un segundo panel no patentado, y la biopsia queda a criterio del especialista. En mayores de 65 años el corte sube a 1,9-2,0.",
+        "cita": "with a FIB-4 ≥ 1.3 should have additional risk stratification by liver stiffness measurement with transient elastography",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690184/"
+      },
+      "puntoClave": "DM2 con FIB-4 ≥1,3: elastografía transitoria; con FIB-4 >2,67: derivar a hepatología."
     }
   ],
   "ejercicios": [

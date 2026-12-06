@@ -1,0 +1,812 @@
+{
+  "id": "endo-incidentaloma-suprarrenal",
+  "especialidad": "Endocrinología",
+  "tema": "Incidentaloma suprarrenal",
+  "orden": 18,
+  "fuentes": [
+    {
+      "id": "ese2023",
+      "sociedad": "ESE/ENSAT",
+      "guia": "European Society of Endocrinology clinical practice guidelines on the management of adrenal incidentalomas, in collaboration with the European Network for the Study of Adrenal Tumors (Fassnacht et al., Eur J Endocrinol 2023;189(1):G1-G42)",
+      "anio": 2023,
+      "url": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El incidentaloma suprarrenal es una masa suprarrenal hallada en una imagen pedida por un motivo no suprarrenal (dolor abdominal o lumbar, descartar TEP). Por definición estricta no incluye las masas encontradas en el tamizaje de síndromes hereditarios ni en la etapificación de una neoplasia extrasuprarrenal, aunque la guía también aborda este último escenario. Su prevalencia en imágenes es cercana a 3% sobre los 50 años y llega a 10% sobre los 80. La mayoría (80-85%) son adenomas corticales, en su mayor parte no funcionantes; una fracción importante tiene secreción autónoma leve de cortisol (MACS), y menos frecuentes son el hiperaldosteronismo primario, el Cushing manifiesto, el feocromocitoma, el carcinoma corticosuprarrenal y las metástasis. El adenoma típico es rico en lípidos intracelulares, por lo que tiene baja densidad en la TC sin contraste y pierde señal en la RM fuera de fase; además capta y lava el contraste con rapidez. Las lesiones malignas y el feocromocitoma carecen de ese lípido. El estudio se plantea en masas de 1 cm o más, salvo clínica de exceso hormonal, y busca responder dos preguntas: si la masa es maligna y si es funcionante.",
+      "esquema": [
+        "Masa suprarrenal descubierta en una imagen pedida por otra causa (≥1 cm)",
+        "¿Es maligna? TC sin contraste: densidad en UH, homogeneidad y tamaño. ¿Es funcionante? Clínica, test de 1 mg de dexametasona y exámenes dirigidos",
+        "Benigna y no funcionante: sin tratamiento ni seguimiento. Exceso hormonal o sospecha de malignidad: comité multidisciplinario y, en general, cirugía"
+      ],
+      "fuente": "ese2023",
+      "seccion": "Sección 2.1 (definición y epidemiología), Tabla 2 (etiología) y Sección 2.3 (imagen)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Toda masa suprarrenal necesita una imagen dedicada que determine si es homogénea y rica en lípidos. La primera modalidad es la TC sin contraste, si aún no se ha hecho (R.2.2).",
+        "Homogénea y ≤10 UH en TC sin contraste: benigna, sin más imágenes, sea cual sea el tamaño. Se eliminó el corte de 4 cm de la guía 2016 (R.2.3).",
+        "Homogénea, <4 cm y 11-20 UH, sin exceso hormonal significativo: imagen adicional inmediata (PET-CT con FDG, RM con desplazamiento químico o TC con lavado) para evitar el seguimiento; alternativa, TC sin contraste (o RM) a los 12 meses. Más del 90% de estas masas son benignas (R.2.4).",
+        "≥4 cm y, además, heterogénea o >20 UH: riesgo relevante de malignidad (hasta 50% si cumple tamaño y densidad o heterogeneidad). Discutir en comité; en la mayoría, cirugía inmediata, previa etapificación con al menos TC de tórax y/o PET-CT con FDG. Si no se opera, imagen a los 6-12 meses (R.2.5).",
+        "Resto de las masas (≥4 cm con 11-20 UH; <4 cm con >20 UH; <4 cm heterogénea): manejo individualizado en comité, en general con imagen adicional inmediata. Si sigue indeterminada y no se opera, imagen a los 6-12 meses (R.2.6).",
+        "La TC con contraste estándar no sirve para distinguir lesión benigna de maligna. En la TC con lavado, el adenoma capta rápido y lava rápido; la lesión maligna lava más lento. Los cortes clásicos (60% absoluto, 40% relativo) tienen evidencia muy baja; un estudio propone lavado relativo >58%. El retraso debe ser de al menos 10 min, idealmente 15.",
+        "Las lesiones heterogéneas no se caracterizan con RM ni con TC con lavado. La RM con desplazamiento químico es primera elección solo cuando la TC es poco deseable (embarazo, niños).",
+        "Biopsia suprarrenal: no se recomienda en el estudio diagnóstico, salvo antecedente de neoplasia extrasuprarrenal (R.2.7). Si se sospecha carcinoma corticosuprarrenal, la biopsia arriesga diseminar el tumor e impedir una resección R0."
+      ],
+      "fuente": "ese2023",
+      "seccion": "Recomendaciones R.2.2-R.2.7, Tabla 4 y Figura 5"
+    },
+    "estudio": {
+      "puntos": [
+        "A todos: evaluación clínica dirigida a signos y síntomas de exceso hormonal suprarrenal (R.3.1).",
+        "A todos: test de supresión nocturna con 1 mg de dexametasona (Nugent). Puede omitirse en pacientes frágiles con expectativa de vida limitada, salvo sospecha de Cushing manifiesto (R.3.2).",
+        "Cortisol post dexametasona ≤1,8 µg/dL (50 nmol/L) excluye la secreción autónoma. Sin signos de Cushing manifiesto, >1,8 µg/dL define MACS, sin subcategorías: se abandonó la división 2016 entre posible (1,9-5,0) y autónoma (>5,0) (R.3.3-R.3.4).",
+        "En MACS: confirmar la ACTH-independencia (ACTH matinal baja o suprimida), considerar factores que alteran el test y repetirlo para confirmar. Tamizar HTA y DM2 (R.3.6) y sugerir búsqueda de fracturas vertebrales (R.3.7).",
+        "Metanefrinas plasmáticas libres o urinarias fraccionadas: en toda masa sin rasgos típicos de adenoma (>10 UH), aunque no haya síntomas. Con ≤10 UH la probabilidad de feocromocitoma es cercana a cero y se pueden omitir. Si no hay TC sin contraste, medirlas (R.3.9). La Endocrine Society 2014 (tema Feocromocitoma) las pide en todo incidentaloma; la omisión con ≤10 UH es propia de la ESE 2023.",
+        "Razón aldosterona/renina si hay HTA o hipokalemia no explicada (R.3.10).",
+        "Esteroides sexuales y precursores (DHEA-S, androstenediona, 17-OH progesterona, 11-desoxicortisol, testosterona en mujeres, estradiol en hombres y posmenopáusicas) solo si la imagen o la clínica (virilización rápida, ginecomastia reciente) sugieren carcinoma (R.2.8).",
+        "Masas bilaterales: misma imagen y estudio hormonal que las unilaterales. En hiperplasia bilateral sin secreción autónoma de cortisol, medir 17-OH progesterona para descartar hiperplasia suprarrenal congénita. En metástasis, linfoma, enfermedad infiltrativa o hemorragias bilaterales, evaluar insuficiencia suprarrenal (R.6.1.1-R.6.1.6)."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "A quién",
+          "Interpretación"
+        ],
+        "filas": [
+          [
+            "TC sin contraste",
+            "Todos",
+            "Homogénea y ≤10 UH: benigna, sin más imágenes"
+          ],
+          [
+            "Test de 1 mg de dexametasona",
+            "Todos (salvo frágiles con expectativa de vida limitada)",
+            "≤1,8 µg/dL excluye; >1,8 µg/dL sin Cushing manifiesto es MACS"
+          ],
+          [
+            "ACTH matinal",
+            "MACS",
+            "Baja o suprimida confirma origen ACTH-independiente"
+          ],
+          [
+            "Metanefrinas plasmáticas o urinarias",
+            "Imagen no típica de adenoma (>10 UH) o sin TC sin contraste",
+            "Descartar feocromocitoma"
+          ],
+          [
+            "Razón aldosterona/renina",
+            "HTA o hipokalemia no explicada",
+            "Tamizaje de hiperaldosteronismo primario"
+          ],
+          [
+            "Esteroides sexuales y precursores",
+            "Sospecha de carcinoma corticosuprarrenal",
+            "Su elevación orienta a carcinoma"
+          ]
+        ]
+      },
+      "fuente": "ese2023",
+      "seccion": "Recomendaciones R.2.8, R.3.1-R.3.10, R.6.1.1-R.6.1.6 y Figura 6"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Adrenalectomía como estándar en tumores unilaterales con exceso hormonal clínicamente significativo (hiperaldosteronismo primario, Cushing, feocromocitoma) (R.4.1).",
+        "No operar una masa unilateral asintomática, no funcionante y con rasgos benignos en la imagen, sea cual sea el tamaño: no existe un corte de tamaño que obligue a operar (R.4.2).",
+        "MACS con masa unilateral y comorbilidad relevante: discutir la cirugía en comité, considerando edad, sexo, estado general, grado y persistencia del cortisol no suprimido, gravedad de las comorbilidades y preferencia del paciente (R.3.8). Apoyan la cirugía las comorbilidades progresivas, difíciles de tratar, con daño de órgano blanco inapropiado para la edad, inusuales para la edad o múltiples.",
+        "Antes de operar por MACS: demostrar ACTH baja o suprimida y repetir el test de 1 mg de dexametasona. El tratamiento médico no tiene evidencia suficiente para recomendarlo.",
+        "MACS sin comorbilidades: sin tratamiento específico; solo seguimiento de comorbilidades. El riesgo de progresar a Cushing manifiesto es muy bajo (<1%) (R.3.5).",
+        "Masa benigna con exceso hormonal (incluida MACS): cirugía mínimamente invasiva (R.4.3). Sospecha de malignidad ≤6 cm sin invasión local: mínimamente invasiva por cirujano experto de alto volumen (R.4.4); con invasión local: adrenalectomía abierta (R.4.5).",
+        "Cortisol post dexametasona >1,8 µg/dL antes de operar: corticoide perioperatorio en dosis de estrés (R.4.7); evaluar el eje dentro de las primeras 6 semanas y no suspender el corticoide hasta documentar su recuperación (R.4.8).",
+        "Bilateral sin Cushing manifiesto: no se sugiere adrenalectomía bilateral (R.6.1.8).",
+        "Embarazadas y menores de 40 años: evaluación urgente por mayor probabilidad de malignidad y de exceso hormonal; preferir RM en niños, adolescentes y embarazadas; resecar si la masa es indeterminada (R.6.2.1-R.6.2.3). En pacientes frágiles, el estudio y el manejo se ajustan al beneficio esperable (R.6.2.4)."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Masa ≥1 cm: TC sin contraste, evaluación clínica y test de 1 mg de dexametasona a todos"
+        },
+        {
+          "si": "Homogénea y ≤10 UH",
+          "entonces": "Benigna: sin más imágenes ni metanefrinas",
+          "sino": "Medir metanefrinas y clasificar por tamaño, UH y homogeneidad"
+        },
+        {
+          "si": "Homogénea, <4 cm y 11-20 UH",
+          "entonces": "Imagen adicional inmediata (o TC sin contraste a los 12 meses)",
+          "sino": "≥4 cm con heterogeneidad o >20 UH: comité, etapificación y, en general, cirugía; resto: imagen adicional individualizada"
+        },
+        {
+          "si": "Exceso hormonal clínicamente significativo",
+          "entonces": "Adrenalectomía unilateral (mínimamente invasiva si es benigna)",
+          "sino": "MACS con comorbilidad relevante: discutir cirugía en comité; no funcionante y benigna: no operar"
+        },
+        {
+          "paso": "Indeterminada no operada: TC sin contraste o RM a los 6-12 meses; operar si crece >20% y al menos 5 mm"
+        }
+      ],
+      "fuente": "ese2023",
+      "seccion": "Recomendaciones R.3.5, R.3.8, R.4.1-R.4.8, R.6.1.8, R.6.2.1-R.6.2.4 y Figuras 5-7"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Lesión con rasgos claramente benignos en la imagen: no repetir imágenes, independiente del tamaño (R.5.1).",
+        "Masa indeterminada no operada: una TC sin contraste o RM a los 6-12 meses. Resecar si el diámetro máximo crece más de 20% y al menos 5 mm; si crece menos, considerar otra imagen en 6-12 meses. Sin cambio de tamaño, no se necesitan más imágenes (R.5.2).",
+        "Estudio hormonal inicial normal: no repetirlo, salvo nuevos signos de actividad endocrina o empeoramiento de comorbilidades como HTA o DM2; en ese caso, repetir el test de 1 mg de dexametasona (R.5.3). El riesgo de exceso hormonal manifiesto en el seguimiento es muy bajo (Cushing 0-0,6%, hiperaldosteronismo 0-1,6%, feocromocitoma 0-2,1%).",
+        "MACS no operado: solo reevaluación anual de comorbilidades (PA, idealmente ambulatoria; HbA1c; colesterol LDL y HDL; triglicéridos; peso). Puede hacerla la atención primaria; derivar a endocrinología si las comorbilidades aparecen o empeoran (R.5.4).",
+        "Neoplasia extrasuprarrenal conocida: metanefrinas si la masa es indeterminada, aunque parezca metástasis (R.6.3.1). Lesión benigna por TC sin contraste: sin seguimiento suprarrenal específico (R.6.3.2). Captación intensa de FDG sugiere metástasis (R.6.3.3).",
+        "Biopsia solo si se cumplen 3 criterios: lesión hormonalmente inactiva (feocromocitoma descartado), no caracterizada como benigna por imagen y cuya histología cambiaría el manejo (R.6.3.5).",
+        "Metástasis bilaterales grandes: evaluar insuficiencia suprarrenal residual (ocurre en ~12%) con cortisol matinal y ACTH (R.6.3.6)."
+      ],
+      "fuente": "ese2023",
+      "seccion": "Recomendaciones R.5.1-R.5.4 y R.6.3.1-R.6.3.6"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-incidentaloma-suprarrenal-01",
+      "enunciado": "En una TC suprarrenal con lavado de contraste (washout), ¿qué comportamiento es típico de un adenoma?",
+      "alternativas": [
+        {
+          "texto": "Captación lenta y lavado lento del contraste",
+          "explicacion": "No es el patrón del adenoma, que capta y lava con rapidez."
+        },
+        {
+          "texto": "Captación rápida y lavado rápido del contraste",
+          "explicacion": "Es el fenómeno de lavado del adenoma, que se cuantifica midiendo la densidad antes del contraste, a los 60 s y a los 10-15 min."
+        },
+        {
+          "texto": "Captación rápida y lavado lento del contraste",
+          "explicacion": "Es el patrón habitual de las lesiones malignas, que lavan el contraste más lento."
+        },
+        {
+          "texto": "Ausencia de captación del contraste",
+          "explicacion": "El adenoma capta contraste; lo que lo distingue es que lo pierde rápido."
+        },
+        {
+          "texto": "Captación progresiva que persiste a los 15 minutos",
+          "explicacion": "Retener el contraste en la fase tardía es lo contrario del lavado rápido del adenoma."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Sección 2.3 (imagen suprarrenal) y Sección 4.1.1",
+        "respaldo": "Los adenomas captan el contraste rápido y también lo pierden rápido; las lesiones malignas captan rápido pero lavan más lento. Los cortes clásicos de lavado (60% absoluto y 40% relativo) tienen evidencia muy baja en incidentalomas.",
+        "cita": "Typically, adenomas take up intravenous CT contrast rapidly, but also have a rapid loss of contrast",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Adenoma en TC con lavado: capta rápido y lava rápido; la lesión maligna lava lento."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-02",
+      "enunciado": "Hombre de 66 años con masa suprarrenal derecha de 4,8 cm, homogénea, de 8 UH en TC sin contraste. Asintomático, normotenso, cortisol post 1 mg de dexametasona 1,2 µg/dL. ¿Qué recomienda la guía ESE 2023?",
+      "alternativas": [
+        {
+          "texto": "Adrenalectomía por superar los 4 cm",
+          "explicacion": "La guía 2023 eliminó el corte de 4 cm y no fija un tamaño que obligue a operar una masa benigna no funcionante."
+        },
+        {
+          "texto": "PET-CT con FDG para descartar malignidad",
+          "explicacion": "La imagen adicional se reserva para masas indeterminadas (>10 UH o heterogéneas)."
+        },
+        {
+          "texto": "TC sin contraste de control en 6-12 meses",
+          "explicacion": "El control seriado es para masas indeterminadas no operadas, no para una lesión claramente benigna."
+        },
+        {
+          "texto": "Sin más imágenes ni cirugía",
+          "explicacion": "Homogénea y ≤10 UH es benigna sea cual sea el tamaño, y con estudio hormonal normal no requiere tratamiento."
+        },
+        {
+          "texto": "Biopsia percutánea guiada por TC",
+          "explicacion": "La biopsia no se recomienda en el estudio diagnóstico de una masa suprarrenal sin neoplasia extrasuprarrenal."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Resumen (Selected Recommendations), R.2.3 y R.4.2",
+        "respaldo": "Las lesiones homogéneas con ≤10 UH en TC sin contraste son benignas y no requieren más imágenes, independiente del tamaño. Se recomienda no operar una masa unilateral asintomática, no funcionante y con rasgos benignos.",
+        "cita": "are benign and do not require any additional imaging independent of size",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Homogénea y ≤10 UH = benigna, sin más imágenes, aunque mida más de 4 cm."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-03",
+      "enunciado": "Mujer de 57 años con incidentaloma suprarrenal de 2 cm y 6 UH, sin plétora, estrías, equimosis ni miopatía proximal. Cortisol post 1 mg de dexametasona: 3,4 µg/dL. Según la guía ESE 2023, ¿cómo se clasifica?",
+      "alternativas": [
+        {
+          "texto": "Secreción autónoma leve de cortisol (MACS)",
+          "explicacion": "Sin signos de Cushing manifiesto, todo cortisol post dexametasona >1,8 µg/dL es MACS, sin subcategorías."
+        },
+        {
+          "texto": "Posible secreción autónoma de cortisol",
+          "explicacion": "Era la categoría de 1,9-5,0 µg/dL de la guía 2016, que se abandonó porque también se asocia a más morbimortalidad."
+        },
+        {
+          "texto": "Supresión normal del eje",
+          "explicacion": "La supresión normal exige un cortisol post dexametasona ≤1,8 µg/dL."
+        },
+        {
+          "texto": "Síndrome de Cushing manifiesto",
+          "explicacion": "La paciente no tiene signos de Cushing; el diagnóstico de Cushing manifiesto exige el cuadro clínico."
+        },
+        {
+          "texto": "Síndrome de Cushing subclínico",
+          "explicacion": "La guía evita el término subclínico desde 2016, porque estos pacientes muy rara vez evolucionan a Cushing manifiesto."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendación R.3.4 y Sección 2.2",
+        "respaldo": "Sin signos de Cushing manifiesto, un cortisol post dexametasona >50 nmol/L (>1,8 µg/dL) se considera MACS, sin estratificar por grado de no supresión. Se abandonó la categoría de posible secreción autónoma (1,9-5,0 µg/dL).",
+        "cita": "should be considered as MACS without any further stratification based on the degree of cortisol nonsuppressibility",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Cortisol post 1 mg >1,8 µg/dL sin Cushing clínico = MACS, sin subcategorías."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-04",
+      "enunciado": "Hombre de 59 años con incidentaloma suprarrenal de 2,3 cm y MACS confirmado. ¿Qué evaluación de comorbilidades recomienda la guía ESE 2023?",
+      "alternativas": [
+        {
+          "texto": "Cortisol libre urinario cada 6 meses",
+          "explicacion": "La guía no indica reevaluación endocrina rutinaria del eje en MACS; el foco son las comorbilidades."
+        },
+        {
+          "texto": "Densitometría ósea como único examen",
+          "explicacion": "La densitometría es subóptima para el daño óseo por cortisol; se sugiere considerarla con sospecha clínica de osteoporosis."
+        },
+        {
+          "texto": "Tamizaje de HTA, DM2 y fracturas vertebrales",
+          "explicacion": "Se recomienda tamizar HTA y DM2 y se sugiere buscar fracturas vertebrales, tratando lo que se encuentre."
+        },
+        {
+          "texto": "Ecocardiograma y prueba de esfuerzo anuales",
+          "explicacion": "No son parte del tamizaje que propone la guía para MACS."
+        },
+        {
+          "texto": "Ninguna, el riesgo equivale al no funcionante",
+          "explicacion": "MACS se asocia a HTA, hiperglicemia, eventos cardiovasculares y mayor mortalidad."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendaciones R.3.6 y R.3.7",
+        "respaldo": "Se recomienda tamizar HTA y DM2 en pacientes con incidentaloma y MACS y ofrecer tratamiento adecuado; se sugiere además buscar fracturas vertebrales.",
+        "cita": "We recommend screening patients with adrenal incidentaloma and MACS for hypertension and type 2 diabetes mellitus",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "MACS: buscar y tratar HTA, DM2 y fracturas vertebrales."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-05",
+      "enunciado": "Según la guía ESE 2023, ¿en cuál de estos pacientes con incidentaloma suprarrenal se recomienda medir metanefrinas?",
+      "alternativas": [
+        {
+          "texto": "Hombre de 55 años, masa de 2 cm y 5 UH, hipertenso",
+          "explicacion": "Con ≤10 UH el feocromocitoma es muy improbable; por la HTA corresponde la razón aldosterona/renina."
+        },
+        {
+          "texto": "Mujer de 63 años, masa homogénea de 4,5 cm y 7 UH",
+          "explicacion": "Tiene rasgos claros de adenoma; el tamaño no cambia la indicación de metanefrinas."
+        },
+        {
+          "texto": "Mujer de 48 años, masa de 1,5 cm y -4 UH, diabética",
+          "explicacion": "Una densidad ≤10 UH hace casi imposible un feocromocitoma."
+        },
+        {
+          "texto": "Hombre de 70 años, masa de 2 cm y 9 UH, con MACS",
+          "explicacion": "El MACS obliga a evaluar comorbilidades, pero la imagen típica de adenoma permite omitir las metanefrinas."
+        },
+        {
+          "texto": "Hombre de 50 años, masa de 2,8 cm y 26 UH, normotenso",
+          "explicacion": "Con >10 UH la imagen no es típica de adenoma y hay que descartar feocromocitoma aunque no tenga síntomas."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendación R.3.9 y su fundamento",
+        "respaldo": "Se recomienda medir metanefrinas plasmáticas libres o urinarias fraccionadas en toda lesión sin rasgos típicos de adenoma (por ejemplo, >10 UH). Con ≤10 UH la probabilidad de feocromocitoma es cercana a cero, por lo que es razonable omitirlas.",
+        "cita": "it seems to be reasonable to avoid measuring metanephrines in patients with clear CT features of an adrenal adenoma",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "ESE 2023: metanefrinas si la masa no es típica de adenoma (>10 UH) o no hay TC sin contraste; la Endocrine Society 2014 las pide en todo incidentaloma."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-06",
+      "enunciado": "Mujer de 54 años con incidentaloma suprarrenal izquierdo de 1,8 cm y 5 UH. Es hipertensa, no usa diuréticos y tiene potasio de 3,1 mEq/L. Cortisol post 1 mg de dexametasona 1,3 µg/dL. Según la guía ESE 2023, ¿qué examen corresponde agregar?",
+      "alternativas": [
+        {
+          "texto": "Metanefrinas plasmáticas libres",
+          "explicacion": "Con 5 UH la masa es típica de adenoma y el feocromocitoma es muy improbable; la ESE 2023 permite omitirlas (la Endocrine Society 2014 las pediría igual)."
+        },
+        {
+          "texto": "Razón aldosterona/renina",
+          "explicacion": "La HTA o la hipokalemia no explicada en un incidentaloma obligan a estudiar hiperaldosteronismo primario."
+        },
+        {
+          "texto": "Cateterismo de venas suprarrenales",
+          "explicacion": "Sirve para lateralizar un hiperaldosteronismo ya confirmado cuando se considera cirugía, no como primer examen."
+        },
+        {
+          "texto": "Cortisol libre urinario de 24 h",
+          "explicacion": "El test de dexametasona ya excluyó la secreción autónoma de cortisol (≤1,8 µg/dL)."
+        },
+        {
+          "texto": "Test de sobrecarga salina",
+          "explicacion": "Es una prueba confirmatoria que va después de un tamizaje positivo con la razón aldosterona/renina."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendación R.3.10",
+        "respaldo": "En pacientes con incidentaloma e HTA o hipokalemia no explicada se recomienda usar la razón aldosterona/renina para evaluar hiperaldosteronismo primario.",
+        "cita": "In patients with concomitant hypertension or unexplained hypokalemia, we recommend use of the aldosterone/renin ratio to evaluate primary aldosteronism",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Incidentaloma con HTA o hipokalemia: razón aldosterona/renina."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-07",
+      "enunciado": "Hombre de 64 años con incidentaloma suprarrenal de 2,1 cm y 8 UH, con estudio hormonal normal hace 2 años. Sigue asintomático, sin HTA ni diabetes nuevas. ¿Qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Repetir el test de 1 mg de dexametasona cada año",
+          "explicacion": "No se repite el estudio hormonal normal salvo signos nuevos o empeoramiento de comorbilidades; además aumenta los falsos positivos."
+        },
+        {
+          "texto": "Medir metanefrinas cada 2 años",
+          "explicacion": "Con 8 UH no se necesitan, y el riesgo de desarrollar feocromocitoma en el seguimiento es muy bajo."
+        },
+        {
+          "texto": "TC sin contraste anual por 5 años",
+          "explicacion": "Una lesión con rasgos claramente benignos no requiere imágenes de control."
+        },
+        {
+          "texto": "No repetir estudio hormonal ni de imagen",
+          "explicacion": "Masa benigna por imagen y estudio hormonal inicial normal: sin seguimiento mientras no aparezcan signos nuevos."
+        },
+        {
+          "texto": "Razón aldosterona/renina cada año",
+          "explicacion": "Solo se indica si aparece HTA o hipokalemia no explicada."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendaciones R.5.1 y R.5.3",
+        "respaldo": "Se recomienda no repetir el estudio hormonal si el inicial fue normal, salvo nuevos signos de actividad endocrina o empeoramiento de comorbilidades como HTA o DM2, y no repetir imágenes en lesiones con rasgos claramente benignos.",
+        "cita": "hormonal work-up results within the reference range at initial evaluation unless new clinical signs of endocrine activity appear",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Incidentaloma benigno con estudio hormonal normal: no repetir imágenes ni exámenes hormonales."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-08",
+      "enunciado": "Mujer de 59 años con masa suprarrenal indeterminada de 2,5 cm (24 UH, homogénea) y estudio hormonal normal, que optó por no operarse. En la TC sin contraste a los 9 meses mide 3,2 cm. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Repetir la TC en otros 6-12 meses",
+          "explicacion": "Se reserva para un crecimiento menor al umbral; aquí creció 28% y 7 mm."
+        },
+        {
+          "texto": "Biopsia percutánea de la masa",
+          "explicacion": "La biopsia no se recomienda en el estudio de una masa suprarrenal sin neoplasia extrasuprarrenal."
+        },
+        {
+          "texto": "Resección quirúrgica",
+          "explicacion": "Un crecimiento >20% del diámetro máximo, con al menos 5 mm, en 6-12 meses indica cirugía."
+        },
+        {
+          "texto": "Alta, porque el crecimiento lento es propio del adenoma",
+          "explicacion": "Las lesiones malignas suelen crecer rápido, en meses; este crecimiento supera el umbral de sospecha."
+        },
+        {
+          "texto": "PET-CT con FDG y alta si es negativo",
+          "explicacion": "El crecimiento significativo ya define la conducta: resección."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendación R.5.2",
+        "respaldo": "En una masa indeterminada no operada se sugiere una TC sin contraste o RM a los 6-12 meses, y resección si el diámetro máximo crece más de 20% con al menos 5 mm de aumento.",
+        "cita": "We suggest surgical resection if the lesion enlarges by more than 20% in maximum diameter",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Indeterminada no operada que crece >20% y ≥5 mm en 6-12 meses: resecar."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 58 años, sin antecedentes mórbidos, derivada desde el servicio de urgencia. Consultó por disnea y se le realizó una angio-TC de tórax, que descartó tromboembolismo pulmonar y mostró un nódulo suprarrenal izquierdo de 2,6 cm, bien delimitado, visto solo en fase con contraste. Está asintomática, PA 124/78 mmHg, sin estigmas cushingoides, potasio 4,2 mEq/L. ¿El examen de imagen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Cintigrama con MIBG",
+          "explicacion": "No forma parte de la caracterización inicial; el feocromocitoma se descarta con metanefrinas si la imagen no es típica de adenoma."
+        },
+        {
+          "texto": "PET-CT con FDG",
+          "explicacion": "Es una imagen adicional para masas que siguen indeterminadas tras la TC sin contraste, no el primer examen."
+        },
+        {
+          "texto": "TC suprarrenal sin contraste",
+          "explicacion": "Es la primera modalidad para saber si la masa es homogénea y rica en lípidos (≤10 UH); la TC con contraste estándar no lo permite."
+        },
+        {
+          "texto": "Biopsia percutánea guiada por TC",
+          "explicacion": "No se recomienda en el estudio de una masa suprarrenal sin antecedente de neoplasia extrasuprarrenal."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendaciones R.2.2 y R.2.7",
+        "respaldo": "Todo incidentaloma requiere una imagen que determine si es homogéneo y rico en lípidos, y para ello se recomienda la TC sin contraste como primera modalidad si no se ha hecho. La biopsia no se recomienda salvo antecedente de neoplasia extrasuprarrenal.",
+        "cita": "we recommend the use of noncontrast CT as the first imaging modality if not yet performed",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Incidentaloma visto en TC con contraste: el paso siguiente es la TC sin contraste."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años, derivado por el radiólogo. Una TC sin contraste pedida por sospecha de litiasis renal muestra una masa suprarrenal derecha de 2,2 cm, homogénea, de bordes netos, con densidad de 3 unidades Hounsfield. Normotenso, sin crisis de cefalea ni palpitaciones, potasio 4,4 mEq/L y cortisol post 1 mg de dexametasona 1,0 µg/dL. ¿El diagnóstico más probable es?",
+      "alternativas": [
+        {
+          "texto": "Adenoma cortical rico en lípidos",
+          "explicacion": "Masa homogénea de ≤10 UH: es benigna, y la baja densidad refleja el lípido intracelular del adenoma."
+        },
+        {
+          "texto": "Adenoma cortical pobre en lípidos",
+          "explicacion": "Al carecer de lípido intracelular tiene mayor densidad, en general >10 UH."
+        },
+        {
+          "texto": "Feocromocitoma",
+          "explicacion": "La probabilidad de feocromocitoma en una masa de ≤10 UH es cercana a cero."
+        },
+        {
+          "texto": "Carcinoma corticosuprarrenal",
+          "explicacion": "En los estudios, ninguna masa maligna tuvo ≤10 UH en TC sin contraste."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Sección 5.2 (fundamento de R.2.3), Sección 4.1.1 y R.3.9",
+        "respaldo": "Las lesiones benignas, como el adenoma rico en lípidos, el mielolipoma y los quistes homogéneos, tienen densidad ≤10 UH, valor que en pacientes sin neoplasia conocida solo se encontró en enfermedad benigna. Con ≤10 UH la probabilidad de feocromocitoma es cercana a cero.",
+        "cita": "Benign lesions including lipid-rich adenoma, myelolipoma, and fluid-filled homogenous cysts have low CT density",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "≤10 UH en TC sin contraste = adenoma rico en lípidos (benigno); prácticamente descarta feocromocitoma y malignidad."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 61 años con HTA tratada con tres fármacos y DM2 con HbA1c de 8,9% pese a insulina. Hace un año tuvo una fractura vertebral sin trauma. Una TC por dolor lumbar mostró una masa suprarrenal izquierda de 2,4 cm, homogénea, de 7 UH. Sin plétora, estrías ni miopatía. Razón aldosterona/renina normal. Cortisol post 1 mg de dexametasona 4,6 µg/dL, repetido 4,2 µg/dL; ACTH matinal 4 pg/mL (VN: 10-60). ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Control anual de comorbilidades, sin otra intervención",
+          "explicacion": "Es la conducta en MACS sin comorbilidades relevantes; este paciente tiene varias, difíciles de tratar."
+        },
+        {
+          "texto": "Resonancia magnética de hipófisis",
+          "explicacion": "La ACTH suprimida indica origen suprarrenal, no hipofisario."
+        },
+        {
+          "texto": "Iniciar ketoconazol y controlar cortisol",
+          "explicacion": "La evidencia del tratamiento médico en MACS es demasiado baja para recomendarlo."
+        },
+        {
+          "texto": "Discutir adrenalectomía laparoscópica en comité",
+          "explicacion": "MACS confirmado y ACTH-independiente, masa unilateral y comorbilidades múltiples y difíciles de tratar: corresponde discutir la cirugía mínimamente invasiva."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendaciones R.3.8, R.4.1 y R.4.3 y su fundamento",
+        "respaldo": "Se recomienda discutir la cirugía con el paciente con MACS, comorbilidades relevantes y masa unilateral, en un grupo multidisciplinario. Apoyan la cirugía las comorbilidades progresivas, difíciles de tratar o múltiples. Antes debe demostrarse ACTH baja o suprimida y repetirse el test de 1 mg. La vía es mínimamente invasiva.",
+        "cita": "We recommend discussing the option of surgery with the patient who has MACS in addition to relevant comorbidities",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "MACS con ACTH suprimida y comorbilidades difíciles de tratar o múltiples: discutir adrenalectomía en comité."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 44 años, derivada por el urólogo. Una TC por cólico renal mostró una masa suprarrenal izquierda de 6,2 cm, heterogénea, con densidad sin contraste de 34 UH, sin invasión de estructuras vecinas. Refiere hirsutismo de aparición rápida en los últimos 6 meses. PA 132/84 mmHg, metanefrinas plasmáticas normales, cortisol post 1 mg de dexametasona 1,4 µg/dL y DHEA-S elevado. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Biopsia percutánea guiada por TC",
+          "explicacion": "Ante sospecha de carcinoma corticosuprarrenal la biopsia arriesga diseminar el tumor e impedir una resección completa."
+        },
+        {
+          "texto": "Etapificar con TC de tórax y operar",
+          "explicacion": "≥4 cm, heterogénea y >20 UH, con andrógenos elevados: alto riesgo de carcinoma; tras etapificar, la cirugía es la conducta habitual."
+        },
+        {
+          "texto": "RM con desplazamiento químico",
+          "explicacion": "Las lesiones heterogéneas no deben caracterizarse con RM ni con TC con lavado."
+        },
+        {
+          "texto": "TC sin contraste de control en 6 meses",
+          "explicacion": "Solo se plantea si no se opera; aquí el riesgo de malignidad justifica la cirugía."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendaciones R.2.5, R.2.7, R.2.8 y Tabla 4",
+        "respaldo": "Una masa ≥4 cm y heterogénea o con >20 UH tiene riesgo relevante de malignidad: se discute en comité y en la mayoría de los casos la cirugía inmediata es la conducta, previa etapificación con al menos TC de tórax y/o PET-CT con FDG. La biopsia se desaconseja si se sospecha carcinoma.",
+        "cita": "In most cases, immediate surgery will be the management of choice",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Masa ≥4 cm, heterogénea o >20 UH: etapificar y operar; nunca biopsiar si se sospecha carcinoma."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-incidentaloma-suprarrenal-e01",
+      "tipo": "vf",
+      "afirmacion": "La TC con contraste estándar, en fase venosa, en general no sirve para distinguir una masa suprarrenal benigna de una maligna.",
+      "verdadero": true,
+      "explicacion": "Para caracterizar se usa la TC sin contraste; con contraste solo sirve el protocolo de lavado con fase tardía de 10-15 min.",
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Sección 2.3 (imagen suprarrenal)",
+        "respaldo": "La TC con contraste estándar habitualmente no ayuda a discriminar tumores suprarrenales benignos de malignos; para ello se sugiere la TC con análisis de lavado tardío.",
+        "cita": "Standard contrast-enhanced CT is usually not helpful to discriminate benign from malignant adrenal tumors",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "TC con contraste estándar no caracteriza la masa suprarrenal."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-e02",
+      "tipo": "vf",
+      "afirmacion": "En un incidentaloma indeterminado sin antecedente de cáncer, la biopsia percutánea es parte del estudio diagnóstico habitual.",
+      "verdadero": false,
+      "explicacion": "La guía recomienda no biopsiar salvo antecedente de neoplasia extrasuprarrenal, y aun así solo si la lesión es hormonalmente inactiva, no es benigna por imagen y la histología cambiaría el manejo.",
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendaciones R.2.7 y R.6.3.5",
+        "respaldo": "Se recomienda no usar la biopsia suprarrenal en el estudio diagnóstico de masas suprarrenales, salvo antecedente de neoplasia extrasuprarrenal y con tres criterios cumplidos.",
+        "cita": "We recommend against the use of an adrenal biopsy in the diagnostic work-up of patients with adrenal masses",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Sin cáncer extrasuprarrenal conocido, no se biopsia una masa suprarrenal."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-e03",
+      "tipo": "vf",
+      "afirmacion": "El paciente con MACS tiene alto riesgo de progresar a Cushing manifiesto, por lo que requiere un test de dexametasona anual.",
+      "verdadero": false,
+      "explicacion": "Menos del 1% progresa a Cushing manifiesto. En MACS no operado solo se reevalúan cada año las comorbilidades atribuibles al cortisol.",
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendación R.3.5 y su fundamento",
+        "respaldo": "Los estudios de seguimiento muestran de forma uniforme un porcentaje muy bajo (<1%) de pacientes con MACS que progresan a Cushing manifiesto; la guía recomienda no considerarlos de alto riesgo.",
+        "cita": "Studies reporting on follow-up of patients with adrenal incidentalomas have uniformly found a very low percentage",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "MACS casi nunca progresa a Cushing manifiesto (<1%)."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-e04",
+      "tipo": "vf",
+      "afirmacion": "Una masa suprarrenal en una embarazada o en un menor de 40 años debe estudiarse con urgencia.",
+      "verdadero": true,
+      "explicacion": "En ellos son más probables la malignidad y el exceso hormonal significativo; se prefiere RM en embarazadas y niños, y se reseca si la masa es indeterminada.",
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendaciones R.6.2.1-R.6.2.3 y su fundamento",
+        "respaldo": "Se recomienda evaluar con urgencia la masa suprarrenal en embarazadas y menores de 40 años por mayor probabilidad de malignidad y de exceso hormonal; la cirugía, si está indicada, no debe retrasarse.",
+        "cita": "work-up in young patients including pregnant women has to be pursued with urgency",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Embarazadas y menores de 40 años: estudio urgente y resección si es indeterminada."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-e05",
+      "tipo": "cifra",
+      "texto": "Un cortisol post 1 mg de dexametasona de hasta ___ µg/dL excluye la secreción autónoma de cortisol.",
+      "correcta": "1,8",
+      "distractores": [
+        "5,0",
+        "3,0",
+        "1,0"
+      ],
+      "explicacion": "Equivale a 50 nmol/L. Sobre ese valor, sin signos de Cushing manifiesto, se habla de MACS.",
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendación R.3.3",
+        "respaldo": "Se recomienda usar un cortisol post dexametasona ≤50 nmol/L (≤1,8 µg/dL) como criterio para excluir la secreción autónoma de cortisol, aunque el resultado se interpreta como variable continua.",
+        "cita": "as a diagnostic criterion for the exclusion of autonomous cortisol secretion",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Test de 1 mg: ≤1,8 µg/dL excluye secreción autónoma."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-e06",
+      "tipo": "cifra",
+      "texto": "Una masa suprarrenal homogénea con densidad sin contraste de hasta ___ UH es benigna y no requiere más imágenes.",
+      "correcta": "10",
+      "distractores": [
+        "20",
+        "0",
+        "30"
+      ],
+      "explicacion": "Entre 11 y 20 UH la mayoría también es benigna, pero se pide imagen adicional o control; sobre 20 UH aumenta el riesgo de malignidad.",
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Resumen (Selected Recommendations) y R.2.3",
+        "respaldo": "Las lesiones homogéneas con ≤10 UH en TC sin contraste son benignas y no requieren más imágenes, independiente del tamaño.",
+        "cita": "Homogeneous lesions with Hounsfield unit (HU) ≤ 10 on unenhanced CT are benign",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "≤10 UH y homogénea = benigna."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-e07",
+      "tipo": "cifra",
+      "texto": "En un paciente con MACS no operado, las comorbilidades atribuibles al cortisol se reevalúan cada ___ meses.",
+      "correcta": "12",
+      "distractores": [
+        "3",
+        "6",
+        "24"
+      ],
+      "explicacion": "La reevaluación anual (PA, HbA1c, lípidos y peso) puede hacerla la atención primaria; se deriva si las comorbilidades aparecen o empeoran.",
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendación R.5.4",
+        "respaldo": "En MACS no operado se recomienda solo la reevaluación anual de las comorbilidades atribuibles al cortisol, que puede quedar en manos de la atención primaria.",
+        "cita": "we recommend only annual reassessment of comorbidities potentially attributable to cortisol",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "MACS no operado: control anual de comorbilidades, sin repetir estudio hormonal."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada hallazgo de imagen con la conducta que sugiere la guía.",
+      "pares": [
+        [
+          "Homogénea y ≤10 UH",
+          "Sin más imágenes"
+        ],
+        [
+          "Homogénea, <4 cm, 11-20 UH",
+          "Imagen adicional inmediata"
+        ],
+        [
+          "≥4 cm y heterogénea",
+          "Etapificar y, en general, operar"
+        ],
+        [
+          "Cáncer conocido y FDG intenso",
+          "Sugiere metástasis"
+        ]
+      ],
+      "explicacion": "La imagen adicional puede ser PET-CT con FDG, RM con desplazamiento químico o TC con lavado; en la masa de 11-20 UH la alternativa es una TC sin contraste a los 12 meses.",
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendaciones R.2.3-R.2.5 y R.6.3.3",
+        "respaldo": "Homogénea con ≤10 UH no requiere más imágenes; homogénea <4 cm con 11-20 UH, imagen adicional inmediata; ≥4 cm y heterogénea o >20 UH, comité y en general cirugía tras etapificar. En cáncer extrasuprarrenal, la captación intensa de FDG sugiere metástasis.",
+        "cita": "we suggest an immediate additional imaging to avoid any follow-up imaging",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "La conducta depende de densidad, tamaño y homogeneidad en la TC sin contraste."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-e09",
+      "tipo": "emparejar",
+      "instruccion": "Según la guía ESE 2023, une cada examen con el paciente con incidentaloma en que está indicado.",
+      "pares": [
+        [
+          "Test de 1 mg de dexametasona",
+          "Todo incidentaloma"
+        ],
+        [
+          "Metanefrinas",
+          "Imagen no típica de adenoma"
+        ],
+        [
+          "Razón aldosterona/renina",
+          "HTA o hipokalemia no explicada"
+        ],
+        [
+          "17-OH progesterona",
+          "Hiperplasia bilateral sin secreción autónoma"
+        ]
+      ],
+      "explicacion": "El test de dexametasona puede omitirse en pacientes frágiles con expectativa de vida limitada. La 17-OH progesterona busca una hiperplasia suprarrenal congénita por déficit de 21-hidroxilasa.",
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendaciones R.3.2, R.3.9, R.3.10 y R.6.1.4",
+        "respaldo": "Test de 1 mg de dexametasona a todos; metanefrinas si la lesión no es típica de adenoma; razón aldosterona/renina con HTA o hipokalemia no explicada; 17-OH progesterona en hiperplasia bilateral sin secreción autónoma de cortisol.",
+        "cita": "We recommend that patients with adrenal incidentalomas undergo a 1-mg overnight dexamethasone suppression test",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Dexametasona 1 mg a todos; el resto de los exámenes, según imagen y clínica."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de un paciente con MACS que se opera, según la guía.",
+      "pasos": [
+        "Cortisol post 1 mg >1,8 µg/dL con comorbilidad relevante",
+        "Discutir la cirugía en comité multidisciplinario",
+        "Adrenalectomía con corticoide en dosis de estrés",
+        "Evaluar el eje dentro de las primeras 6 semanas",
+        "Suspender el corticoide al documentar la recuperación del eje"
+      ],
+      "explicacion": "Antes de operar se confirma la ACTH baja o suprimida y se repite el test de 1 mg. Tras la cirugía puede haber insuficiencia suprarrenal y un síndrome de retiro de glucocorticoides.",
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Recomendaciones R.3.8, R.4.7 y R.4.8 y su fundamento",
+        "respaldo": "Se recomienda corticoide perioperatorio en dosis de estrés a todo paciente operado con cortisol post dexametasona >50 nmol/L. Una primera evaluación del eje se hace dentro de las primeras 6 semanas y el corticoide no se suspende hasta documentar su recuperación.",
+        "cita": "We recommend perioperative glucocorticoid treatment at surgical stress doses in all patients undergoing surgery",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Operado por MACS: corticoide en dosis de estrés y seguimiento hasta que el eje se recupere."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-incidentaloma-suprarrenal-t01",
+      "frente": "¿Qué masas suprarrenales quedan fuera de la definición estricta de incidentaloma?",
+      "reverso": "Las halladas en tamizaje de síndromes hereditarios y en la etapificación o seguimiento de una neoplasia extrasuprarrenal.",
+      "ref": "ese2023"
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-t02",
+      "frente": "¿Desde qué tamaño se estudia un incidentaloma suprarrenal?",
+      "reverso": "Desde 1 cm, salvo que haya clínica de exceso hormonal suprarrenal.",
+      "ref": "ese2023"
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-t03",
+      "frente": "¿Causa más frecuente de incidentaloma suprarrenal?",
+      "reverso": "Adenoma cortical (80-85%), en su mayoría no funcionante; feocromocitoma 1-5%, carcinoma 0,4-4%, metástasis y otros malignos 3-7%.",
+      "ref": "ese2023"
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-t04",
+      "frente": "¿Qué masas no deben caracterizarse con RM ni TC con lavado?",
+      "reverso": "Las heterogéneas. Esos métodos solo se aplican a masas homogéneas o con rasgos claros de benignidad.",
+      "ref": "ese2023"
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-t05",
+      "frente": "¿Tres requisitos antes de biopsiar una masa suprarrenal?",
+      "reverso": "Hormonalmente inactiva (feocromocitoma descartado), no caracterizada como benigna por imagen, y la histología cambiaría el manejo.",
+      "ref": "ese2023"
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-t06",
+      "frente": "¿Qué confirma la ACTH-independencia en MACS?",
+      "reverso": "ACTH plasmática matinal baja o suprimida (y/o DHEA-S bajo para la edad).",
+      "ref": "ese2023"
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-t07",
+      "frente": "¿Exámenes del control anual en MACS no operado?",
+      "reverso": "Presión arterial (idealmente ambulatoria), HbA1c, colesterol LDL y HDL, triglicéridos y peso.",
+      "ref": "ese2023"
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-t08",
+      "frente": "¿Qué evaluar en metástasis suprarrenales bilaterales grandes?",
+      "reverso": "Insuficiencia suprarrenal primaria (~12%): cortisol matinal y ACTH; test de ACTH si hay duda.",
+      "ref": "ese2023"
+    }
+  ]
+}

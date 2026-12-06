@@ -66,6 +66,8 @@ for (const esp of readdirSync(dirContenido).sort()) {
       if (!p.fuente || !refs.has(p.fuente.ref)) err(`${id}: fuente.ref inválida`);
       if (!p.fuente || !p.fuente.respaldo) err(`${id}: sin respaldo`);
       if (!p.puntoClave) aviso(`${id}: sin puntoClave`);
+      if (p.estilo === 'prueba' && (p.alternativas || []).length !== 4) err(`${id}: estilo prueba necesita exactamente 4 alternativas`);
+      if (p.estilo && p.estilo !== 'prueba') err(`${id}: estilo desconocido "${p.estilo}"`);
       const textos = (p.alternativas || []).map(a => (a.texto || '').toLowerCase());
       if (textos.some(x => /todas las anteriores|ninguna de las anteriores/.test(x))) err(`${id}: usa "todas/ninguna de las anteriores" (se barajan las alternativas)`);
       if (/\b[A-E]\s+y\s+[A-E]\b/.test((p.alternativas || []).map(a => a.texto).join(' | '))) aviso(`${id}: una alternativa parece referirse a otras por letra`);
@@ -120,6 +122,7 @@ for (const esp of readdirSync(dirContenido).sort()) {
       archivo: ruta,
       nPreguntas: (t.preguntas || []).length,
       nEjercicios: (t.ejercicios || []).length,
+      nPrueba: (t.preguntas || []).filter(p => p.estilo === 'prueba').length,
       nTarjetas: (t.tarjetas || []).length,
       ids: (t.preguntas || []).map(p => p.id).concat((t.ejercicios || []).map(e => e.id))
     });
