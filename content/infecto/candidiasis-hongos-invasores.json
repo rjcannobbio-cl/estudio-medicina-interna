@@ -1,0 +1,537 @@
+{
+  "id": "infecto-candidiasis-hongos-invasores",
+  "especialidad": "Infectología",
+  "tema": "Candidiasis invasora y hongos invasores",
+  "orden": 12,
+  "fuentes": [
+    {
+      "id": "idsa2016c",
+      "sociedad": "IDSA",
+      "guia": "Clinical Practice Guideline for the Management of Candidiasis: 2016 Update (Pappas et al., Clin Infect Dis 2016;62:e1-e50)",
+      "anio": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+    },
+    {
+      "id": "ecmm2025",
+      "sociedad": "ECMM/ISHAM/ASM",
+      "guia": "Global guideline for the diagnosis and management of candidiasis (Cornely et al., Lancet Infect Dis 2025;25:e280-e293)",
+      "anio": 2025,
+      "url": "https://doi.org/10.1016/S1473-3099(24)00749-7"
+    },
+    {
+      "id": "idsa2016a",
+      "sociedad": "IDSA",
+      "guia": "Practice Guidelines for the Diagnosis and Management of Aspergillosis: 2016 Update (Patterson et al., Clin Infect Dis 2016;63:e1-e60)",
+      "anio": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4967602/"
+    },
+    {
+      "id": "eortc2020",
+      "sociedad": "EORTC/MSGERC",
+      "guia": "Revision and Update of the Consensus Definitions of Invasive Fungal Disease (Donnelly et al., Clin Infect Dis 2020;71:1367-76)",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7486838/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La candidiasis invasora es sobre todo una infección asociada a la atención de salud. Más del 90% la causan cinco especies: C. albicans, C. glabrata, C. tropicalis, C. parapsilosis y C. krusei, y las no albicans ya suman cerca de la mitad de las candidemias. Candida coloniza piel y tubo digestivo y llega a la sangre por el catéter venoso central (biopelícula; C. parapsilosis se asocia mucho al CVC) o por translocación intestinal en neutropenia, mucositis o cirugía abdominal. Desde la sangre siembra ojo, válvulas, hueso y vísceras: hasta 16% de las candidemias tiene compromiso ocular. La mortalidad de la candidemia va de 10 a 47% y empeora si se atrasan el antifúngico o el control del foco. Emergen especies resistentes, como C. auris y C. parapsilosis resistente a fluconazol. La aspergilosis invasora se adquiere por inhalación de conidias y afecta a neutropénicos prolongados, receptores de trasplante de precursores hematopoyéticos o de órgano sólido y usuarios de corticoides; la invasión vascular produce nódulos con halo de vidrio esmerilado por hemorragia.",
+      "esquema": [
+        "Factores del huésped: CVC, NPT, cirugía abdominal, UCI, antibióticos de amplio espectro, neutropenia, corticoides",
+        "Candida: colonización → CVC o translocación intestinal → candidemia → siembra ocular, valvular, ósea o visceral",
+        "Aspergillus: inhalación de conidias en inmunosuprimido → invasión vascular pulmonar → nódulos con halo y diseminación"
+      ],
+      "fuente": ["idsa2016c", "ecmm2025", "idsa2016a"],
+      "seccion": "IDSA 2016 candidiasis, Executive Summary y sección I; ECMM 2025, Introduction; IDSA 2016 aspergilosis, Background"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Candidemia: 2 a 3 sets de hemocultivos de 20 mL cada uno (40-60 mL en total); su sensibilidad es limitada, sobre todo en la candidiasis profunda.",
+        "Identificar especie (MALDI-TOF) y pedir susceptibilidad a azoles en todo aislado de sangre. Susceptibilidad a equinocandinas si hubo exposición previa o si es C. glabrata o C. parapsilosis.",
+        "β-D-glucano sérico: apoya el diagnóstico pero no es específico de Candida (también Aspergillus y Pneumocystis) y tiene falsos positivos en UCI: bacteriemias, hemodiálisis, albúmina o inmunoglobulina, gasas quirúrgicas y mucositis. Un positivo aislado no basta para iniciar tratamiento; su valor predictivo negativo sirve para suspender el empírico.",
+        "Candida en secreciones respiratorias casi siempre es colonización y rara vez se trata.",
+        "Aspergilosis pulmonar invasora: TAC de tórax ante toda sospecha, aunque la radiografía sea normal; fibrobroncoscopía con LBA para cultivo, citología y galactomanano.",
+        "Galactomanano sérico y en LBA: marcador útil en neoplasias hematológicas y trasplante de precursores. No sirve para tamizaje en sangre si el paciente recibe antifúngico activo contra mohos, ni en trasplante de órgano sólido.",
+        "Definiciones EORTC/MSG 2020: IFD probada (histología o cultivo de sitio estéril, cualquier paciente); probable (factor del huésped + característica clínica + evidencia micológica, solo inmunocomprometidos); posible (huésped + clínica, sin evidencia micológica)."
+      ],
+      "fuente": ["ecmm2025", "idsa2016c", "idsa2016a", "eortc2020"],
+      "seccion": "ECMM 2025, Diagnosis; IDSA 2016 candidiasis, recomendaciones 3 y 58; IDSA 2016 aspergilosis, recomendaciones 9-16; EORTC/MSG 2020"
+    },
+    "estudio": {
+      "puntos": [
+        "Fondo de ojo dilatado: IDSA 2016 lo pide a todo no neutropénico con candidemia en la primera semana, y en el neutropénico al recuperar los neutrófilos. ECMM 2025 lo reserva para síntomas oculares, candidemia persistente, inmunosupresión o pacientes que no pueden expresar molestias.",
+        "Ecocardiograma (ECMM 2025): ante sospecha de endocarditis (soplo nuevo, lesiones cutáneas), candidemia persistente, valvulopatía o dispositivo cardíaco implantable.",
+        "Si los hemocultivos del día 5 siguen positivos, buscar de nuevo un foco intravascular u otro foco no controlado."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Hemocultivos diarios o cada 48 h", "Fecha de negativización, que define la duración del tratamiento"],
+          ["Susceptibilidad antifúngica", "Resistencia a azoles (todos) y a equinocandinas (C. glabrata, C. parapsilosis, exposición previa)"],
+          ["Fondo de ojo dilatado", "Coriorretinitis o endoftalmitis candidiásica"],
+          ["Ecocardiograma", "Endocarditis en candidemia persistente, valvulopatía o dispositivo"],
+          ["β-D-glucano sérico", "Apoyo diagnóstico; seriado negativo ayuda a suspender el empírico"],
+          ["TAC de tórax y galactomanano (suero, LBA)", "Nódulos con halo y antígeno positivo en aspergilosis pulmonar invasora"]
+        ]
+      },
+      "fuente": ["idsa2016c", "ecmm2025", "idsa2016a"],
+      "seccion": "IDSA 2016 candidiasis, recomendaciones 10, 11, 21 y 82; ECMM 2025, Figura 1; IDSA 2016 aspergilosis, recomendaciones 9-15"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Candidemia en no neutropénico: equinocandina inicial (caspofungina 70 mg de carga y luego 50 mg/día; micafungina 100 mg/día; anidulafungina 200 mg de carga y luego 100 mg/día). ECMM 2025 agrega rezafungina semanal.",
+        "Fluconazol 800 mg (12 mg/kg) de carga y luego 400 mg/día es alternativa solo en pacientes no críticos, sin exposición reciente a azoles y con baja probabilidad de resistencia (IDSA). ECMM 2025 lo recomienda solo marginalmente como inicio.",
+        "Desescalar a fluconazol oral (habitualmente a los 5-7 días) si el paciente está estable, el aislado es sensible y los hemocultivos de control son negativos. ECMM 2025 exige además que no esté neutropénico y que el foco esté controlado.",
+        "Retirar el CVC lo antes posible cuando se presume que es la fuente y se puede retirar con seguridad. En el neutropénico predomina la fuente digestiva y la decisión es individual.",
+        "C. glabrata: fluconazol 800 mg/día o voriconazol solo si el aislado es sensible. C. krusei: equinocandina, AmB lipídica o voriconazol. Sospecha de resistencia a azoles y equinocandinas: AmB lipídica 3-5 mg/kg/día.",
+        "Duración de la candidemia sin metástasis: 2 semanas desde la negativización documentada y la resolución de los síntomas (ECMM: 14 días desde el primero de tres hemocultivos negativos consecutivos).",
+        "Endocarditis: AmB lipídica ± flucitosina o equinocandina en dosis altas, cirugía valvular (ECMM: en la primera semana) y al menos 6 semanas tras la cirugía; sin cirugía, supresión crónica con fluconazol.",
+        "Endoftalmitis: fluconazol o voriconazol (las equinocandinas penetran poco al ojo), intravítreo y vitrectomía según oftalmología, por 4 a 6 semanas.",
+        "Candiduria asintomática: retirar la sonda; antifúngico solo en neutropénicos, recién nacidos de muy bajo peso o antes de una manipulación urológica.",
+        "UCI: empírico (equinocandina) en paciente crítico con factores de riesgo y shock séptico sin otra causa; suspender si no hay respuesta en 4-5 días y no se demuestra candidiasis. Profilaxis con fluconazol solo en UCI con incidencia >5%.",
+        "Aspergilosis pulmonar invasora: voriconazol de primera línea; alternativas isavuconazol o AmB liposomal. No usar equinocandina como monoterapia primaria. Duración mínima de 6 a 12 semanas; reducir la inmunosupresión cuando se pueda.",
+        "Profilaxis antimohos con posaconazol en neutropenia prolongada por inducción de LMA o SMD y en TPH con enfermedad injerto contra huésped."
+      ],
+      "algoritmo": [
+        { "paso": "Hemocultivo con levaduras: equinocandina, retiro del CVC si es la fuente, hemocultivos diarios y fondo de ojo" },
+        { "si": "Estable, hemocultivos negativos y aislado sensible a fluconazol (5-7 días)", "entonces": "Desescalar a fluconazol oral", "sino": "Mantener equinocandina; si sigue positivo al día 5, buscar foco intravascular (ecocardiograma) o no controlado" },
+        { "si": "Endocarditis, endoftalmitis, SNC u osteoarticular", "entonces": "Régimen y duración específicos más cirugía o drenaje", "sino": "Completar 14 días desde la negativización" }
+      ],
+      "fuente": ["idsa2016c", "ecmm2025", "idsa2016a"],
+      "seccion": "IDSA 2016 candidiasis, recomendaciones 1-13, 28-34, 59-62, 82-91 y 97-100; ECMM 2025, Treatment; IDSA 2016 aspergilosis, recomendaciones 25-30 y 66-67"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Hemocultivos cada 24 a 48 h hasta documentar la negativización; desde ahí se cuenta la duración.",
+        "Fondo de ojo de control en coriorretinitis para definir la duración (mínimo 4 a 6 semanas).",
+        "Candidiasis hepatoesplénica: tratar hasta que las lesiones se resuelvan en imágenes (habitualmente meses) y no postergar la quimioterapia.",
+        "Aspergilosis: TAC de control tras al menos 2 semanas de tratamiento (antes si empeora); galactomanano seriado si estaba elevado al inicio; profilaxis secundaria si el paciente seguirá inmunosuprimido.",
+        "C. auris: tamizaje de pacientes de alto riesgo y contactos con hisopado de axila e ingle, aislamiento y desinfección con cloro o peróxido de hidrógeno; se levanta el aislamiento tras 3 tamizajes negativos separados por al menos 24 h."
+      ],
+      "fuente": ["idsa2016c", "idsa2016a", "ecmm2025"],
+      "seccion": "IDSA 2016 candidiasis, recomendaciones 11, 25-26 y 88; IDSA 2016 aspergilosis, recomendaciones 15, 31 y 43; ECMM 2025, Infection prevention and control"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "infecto-candidiasis-hongos-invasores-01",
+      "enunciado": "Hombre de 63 años, hospitalizado en sala por neumonía, con hemocultivos positivos para Candida albicans. Está hemodinámicamente estable y nunca ha recibido azoles. Según IDSA 2016, ¿cuál es el tratamiento inicial preferido?",
+      "alternativas": [
+        { "texto": "Fluconazol 400 mg/día sin dosis de carga", "explicacion": "El fluconazol es alternativa en pacientes seleccionados, y con carga de 800 mg; no es el preferido." },
+        { "texto": "Anfotericina B deoxicolato 0,5 mg/kg/día", "explicacion": "Por su toxicidad, las formulaciones de AmB quedan como alternativa." },
+        { "texto": "Voriconazol 200 mg cada 12 horas oral", "explicacion": "Es eficaz pero ofrece poca ventaja sobre fluconazol y no es de inicio; se usa como desescalamiento en C. krusei." },
+        { "texto": "Una equinocandina, como caspofungina 70 mg y luego 50 mg/día", "explicacion": "Correcta. IDSA recomienda equinocandina como terapia inicial (recomendación fuerte, evidencia alta)." },
+        { "texto": "Observar y repetir hemocultivos antes de tratar", "explicacion": "Retrasar el antifúngico en candidemia aumenta la mortalidad." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendación 1 y Evidence Summary de la sección I",
+        "respaldo": "Se recomienda una equinocandina como terapia inicial de la candidemia en no neutropénicos, por su eficacia, seguridad, pocas interacciones y la preocupación por resistencia a fluconazol.",
+        "cita": "have led many experts to favor the echinocandins as initial therapy for most adult patients with candidemia",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "Candidemia: equinocandina de inicio; fluconazol solo en no críticos sin exposición a azoles."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-02",
+      "enunciado": "Según la guía IDSA 2016, ¿a qué pacientes con candidemia hay que hacer fondo de ojo y en qué momento?",
+      "alternativas": [
+        { "texto": "Solo a los que tienen síntomas visuales, al momento de los síntomas", "explicacion": "IDSA lo pide a todos; el compromiso ocular puede ser asintomático y amenazar la visión." },
+        { "texto": "A todos los no neutropénicos, en la primera semana", "explicacion": "Correcta. IDSA pide fondo de ojo dilatado, idealmente por oftalmólogo, en la primera semana; en el neutropénico se posterga hasta la recuperación." },
+        { "texto": "A todos, al terminar el tratamiento antifúngico", "explicacion": "Hacerlo al final impide ajustar fármaco y duración si hay endoftalmitis." },
+        { "texto": "Solo si la candidemia persiste más de 5 días", "explicacion": "La persistencia es una de las indicaciones de ECMM 2025, pero IDSA 2016 no restringe el examen." },
+        { "texto": "A los neutropénicos, en las primeras 48 horas", "explicacion": "En neutropenia los hallazgos son mínimos hasta que se recuperan los neutrófilos, por eso se posterga." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendación 10",
+        "respaldo": "Todo paciente no neutropénico con candidemia debe tener un examen oftalmológico dilatado, idealmente por oftalmólogo, en la primera semana tras el diagnóstico.",
+        "cita": "should have a dilated ophthalmological examination, preferably performed by an ophthalmologist, within the first week after diagnosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "IDSA 2016: fondo de ojo a toda candidemia no neutropénica en la primera semana."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-03",
+      "enunciado": "Mujer de 55 años con candidemia por C. albicans asociada a catéter, ya retirado. El hemocultivo se negativizó al día 3, sin focos metastásicos y con fondo de ojo normal. Según IDSA 2016, ¿cuánto debe durar el tratamiento?",
+      "alternativas": [
+        { "texto": "7 días desde el inicio del antifúngico", "explicacion": "Es insuficiente; la duración se cuenta desde la negativización." },
+        { "texto": "14 días desde el inicio del antifúngico", "explicacion": "La cuenta empieza en la negativización documentada, no en el inicio." },
+        { "texto": "2 semanas desde la negativización", "explicacion": "Correcta. Es la duración recomendada para la candidemia sin complicaciones metastásicas." },
+        { "texto": "4 a 6 semanas, como en la endoftalmitis", "explicacion": "Esa duración corresponde al compromiso ocular." },
+        { "texto": "6 semanas, como en la osteomielitis", "explicacion": "La osteomielitis por Candida requiere meses; no aplica a una candidemia no complicada." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendación 12",
+        "respaldo": "La candidemia sin complicaciones metastásicas se trata por 2 semanas desde la negativización documentada de los hemocultivos y la resolución de los síntomas atribuibles.",
+        "cita": "duration of therapy for candidemia without obvious metastatic complications is for 2 weeks after documented clearance",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "Candidemia no complicada: 14 días desde el primer hemocultivo negativo."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-04",
+      "enunciado": "Hombre de 70 años con candidemia por C. albicans sensible a fluconazol, en tratamiento con micafungina. Al día 5 está estable y sus hemocultivos de control son negativos. Según IDSA 2016, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "Completar todo el tratamiento con micafungina EV", "explicacion": "Es posible, pero IDSA recomienda el desescalamiento cuando se cumplen los criterios." },
+        { "texto": "Agregar fluconazol a la micafungina", "explicacion": "No hay indicación de terapia combinada en la candidemia no complicada." },
+        { "texto": "Cambiar a anfotericina B liposomal", "explicacion": "Sería escalar sin motivo: no hay resistencia ni falla." },
+        { "texto": "Suspender el antifúngico porque los cultivos se negativizaron", "explicacion": "Faltan 2 semanas desde la negativización." },
+        { "texto": "Desescalar a fluconazol oral", "explicacion": "Correcta. Paciente estable, aislado sensible y hemocultivos negativos: se pasa a fluconazol, habitualmente a los 5-7 días." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendación 4",
+        "respaldo": "Se recomienda pasar de equinocandina a fluconazol, habitualmente en 5 a 7 días, en pacientes clínicamente estables, con aislado sensible y hemocultivos de control negativos.",
+        "cita": "Transition from an echinocandin to fluconazole (usually within 5–7 days) is recommended for patients who are clinically stable",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "Desescalar a fluconazol en 5-7 días si está estable, es sensible y los cultivos son negativos."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-05",
+      "enunciado": "En un paciente neutropénico con candidemia por Candida krusei, ¿qué recomienda la guía IDSA 2016?",
+      "alternativas": [
+        { "texto": "Equinocandina, AmB lipídica o voriconazol", "explicacion": "Correcta. Son las opciones para C. krusei; voriconazol sirve además como desescalamiento oral." },
+        { "texto": "Fluconazol 800 mg de carga y luego 400 mg/día", "explicacion": "Los azoles tienen menos actividad contra C. krusei y el fluconazol no se usa en esta especie." },
+        { "texto": "Flucitosina en monoterapia", "explicacion": "La flucitosina no tiene actividad contra C. krusei y genera resistencia en monoterapia." },
+        { "texto": "Itraconazol oral en solución", "explicacion": "El itraconazol tiene poco rol en la candidemia." },
+        { "texto": "Fluconazol más flucitosina", "explicacion": "Ninguno de los dos es activo contra C. krusei." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendación 19",
+        "respaldo": "Para infecciones por C. krusei se recomienda una equinocandina, una formulación lipídica de AmB o voriconazol; la flucitosina carece de actividad contra esta especie.",
+        "cita": "For infections due to C. krusei, an echinocandin, lipid formulation AmB, or voriconazole is recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "C. krusei: nunca fluconazol; equinocandina, AmB lipídica o voriconazol."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-06",
+      "enunciado": "Mujer de 48 años con endocarditis por Candida parapsilosis sobre válvula mitral nativa. Según IDSA 2016, ¿cuál es el manejo recomendado?",
+      "alternativas": [
+        { "texto": "Fluconazol oral por 6 semanas sin cirugía", "explicacion": "La terapia inicial es AmB lipídica o equinocandina en dosis altas, y se recomienda la cirugía." },
+        { "texto": "Equinocandina por 14 días desde la negativización", "explicacion": "Es la duración de la candidemia no complicada, insuficiente para una endocarditis." },
+        { "texto": "Reemplazo valvular y 6 semanas o más de antifúngico después", "explicacion": "Correcta. Más tiempo si hay absceso perivalvular u otras complicaciones." },
+        { "texto": "Reemplazo valvular y 2 semanas de antifúngico después", "explicacion": "Dos semanas son insuficientes tras la cirugía de una endocarditis fúngica." },
+        { "texto": "Voriconazol oral de por vida sin cirugía", "explicacion": "La supresión crónica se reserva para quienes no pueden operarse, y con fluconazol si es sensible." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendación 62",
+        "respaldo": "En la endocarditis por Candida se recomienda reemplazo valvular y continuar el tratamiento por al menos 6 semanas después de la cirugía, más si hay complicaciones.",
+        "cita": "Valve replacement is recommended; treatment should continue for at least 6 weeks after surgery",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "Endocarditis por Candida: cirugía valvular y ≥6 semanas de antifúngico tras la cirugía."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-07",
+      "enunciado": "Respecto del β-D-glucano sérico en pacientes de UCI con sospecha de candidiasis invasora, ¿cuál es la afirmación correcta según IDSA 2016?",
+      "alternativas": [
+        { "texto": "Es específico de Candida y confirma el diagnóstico", "explicacion": "También es positivo en Aspergillus, Pneumocystis y otros hongos." },
+        { "texto": "Su principal problema es la baja especificidad y los falsos positivos", "explicacion": "Correcta. Bacteriemias, hemodiálisis, albúmina, inmunoglobulina, gasas y mucositis dan falsos positivos." },
+        { "texto": "No se modifica con el tratamiento antifúngico", "explicacion": "Los antifúngicos pueden bajar su sensibilidad y su descenso puede correlacionarse con la respuesta." },
+        { "texto": "Reemplaza a los hemocultivos en la candidemia", "explicacion": "Es un complemento de los cultivos, no los reemplaza." },
+        { "texto": "Un solo resultado positivo basta para iniciar antifúngico", "explicacion": "La especificidad mejora con resultados consecutivos; ECMM 2025 desaconseja iniciar por un positivo aislado." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Background, β-D-Glucan detection",
+        "respaldo": "La mayor preocupación del β-D-glucano es su especificidad baja y sus falsos positivos, más frecuentes en pacientes de UCI.",
+        "cita": "The major concern about β-D-glucan detection is the potential for poor specificity and false positivity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "β-D-glucano: inespecífico, con falsos positivos en UCI; su negativo ayuda a suspender."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-08",
+      "enunciado": "Hombre de 59 años con leucemia mieloide aguda en inducción y 10 días de neutropenia, con fiebre persistente pese a antibióticos de amplio espectro. Radiografía de tórax normal. Según IDSA 2016, ¿qué examen corresponde para estudiar una aspergilosis pulmonar invasora?",
+      "alternativas": [
+        { "texto": "Repetir la radiografía de tórax en 48 horas", "explicacion": "La radiografía normal no descarta la aspergilosis; esperar retrasa el diagnóstico." },
+        { "texto": "Cultivo de expectoración para hongos", "explicacion": "Tiene bajo rendimiento y no reemplaza la imagen ni el LBA." },
+        { "texto": "Antígeno urinario de Legionella", "explicacion": "No estudia la sospecha fúngica." },
+        { "texto": "PET-CT corporal", "explicacion": "No es el examen recomendado para la sospecha de aspergilosis pulmonar." },
+        { "texto": "TAC de tórax sin contraste", "explicacion": "Correcta. Se pide TAC ante toda sospecha, aunque la radiografía sea normal; el contraste solo si hay una lesión cerca de un vaso grande." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "idsa2016a",
+        "seccion": "Recomendaciones 13 y 14",
+        "respaldo": "Se recomienda TAC de tórax siempre que haya sospecha clínica de aspergilosis pulmonar invasora, cualquiera sea el resultado de la radiografía; el contraste no es rutinario.",
+        "cita": "performing a chest computed tomographic (CT) scan whenever there is a clinical suspicion for IPA regardless of chest radiograph results",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4967602/"
+      },
+      "puntoClave": "Sospecha de aspergilosis pulmonar: TAC de tórax aunque la radiografía sea normal."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 67 años, en día 9 de postoperatorio de una colectomía, con nutrición parenteral por catéter venoso central subclavio. Presenta fiebre de 38,6 °C sin otro foco evidente. PA 118/70 mmHg, FC 96 lpm. Dos de dos hemocultivos muestran levaduras, identificadas luego como Candida albicans. Ecografía abdominal sin colecciones. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Repetir hemocultivos antes de tratar, por posible contaminación", "explicacion": "Dos de dos hemocultivos con levaduras son candidemia y retrasar el tratamiento aumenta la mortalidad." },
+        { "texto": "Fluconazol 400 mg/día manteniendo el catéter", "explicacion": "El catéter es el foco probable y debe retirarse; además, la equinocandina es la terapia inicial preferida." },
+        { "texto": "Equinocandina, retiro del CVC, hemocultivos seriados y fondo de ojo", "explicacion": "Correcta. Es el manejo completo: antifúngico inicial, control del foco y búsqueda de complicaciones." },
+        { "texto": "Retirar el CVC y observar sin antifúngico", "explicacion": "Retirar el catéter no reemplaza el antifúngico: la candidemia se trata con equinocandina desde el inicio." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendaciones 1, 10, 11 y 13",
+        "respaldo": "Equinocandina como terapia inicial, fondo de ojo en la primera semana, hemocultivos de control y retiro precoz del CVC cuando se presume que es la fuente y puede retirarse con seguridad.",
+        "cita": "removed as early as possible in the course of candidemia when the source is presumed to be the CVC",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "Candidemia con CVC: equinocandina, retirar el catéter, hemocultivos seriados y fondo de ojo."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 58 años, diabético, con candidemia por C. glabrata. Su catéter fue retirado al ingreso y recibe micafungina desde hace 6 días. Persiste febril y los hemocultivos del día 5 siguen positivos. Aparece un soplo sistólico mitral nuevo. Fondo de ojo y ecografía abdominal normales. Según la guía ECMM 2025, ¿el examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "β-D-glucano sérico seriado", "explicacion": "La candidemia ya está demostrada; el biomarcador no busca el foco." },
+        { "texto": "Ecocardiograma", "explicacion": "Correcta. Candidemia persistente con soplo nuevo obliga a buscar endocarditis." },
+        { "texto": "Galactomanano sérico", "explicacion": "Es un marcador de aspergilosis, no de endocarditis por Candida." },
+        { "texto": "Repetir el fondo de ojo", "explicacion": "Ya fue normal y no explica la persistencia con soplo nuevo." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ecmm2025",
+        "seccion": "Figura 1, nota sobre ecocardiografía",
+        "respaldo": "ECMM 2025 recomienda ecocardiograma en pacientes con sospecha de endocarditis (soplo nuevo, lesiones cutáneas), candidemia persistente, valvulopatía o dispositivo cardíaco implantable; si el hemocultivo del día 5 sigue positivo, se busca un foco intravascular.",
+        "cita": "patients with suspected endocarditis (including clinical signs such as skin lesions or new murmur), persistent candidaemia, presence of valve disease",
+        "enlace": "https://dukespace.lib.duke.edu/server/api/core/bitstreams/59a2b6a0-f6b0-45a6-beee-6f4baaa5f714/content#page=5"
+      },
+      "puntoClave": "Candidemia persistente o soplo nuevo: ecocardiograma para buscar endocarditis."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 74 años con sonda Foley permanente por retención urinaria, derivado por urología. Afebril y sin síntomas urinarios. No es neutropénico ni tiene procedimientos urológicos programados. Urocultivo: >100.000 UFC/mL de Candida albicans. Creatinina 1,0 mg/dL. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Fluconazol 200 mg/día por 2 semanas", "explicacion": "Es el tratamiento de la cistitis sintomática; la candiduria asintomática no se trata." },
+        { "texto": "Irrigación vesical con anfotericina B", "explicacion": "Se reserva para cistitis sintomática por especies resistentes a fluconazol." },
+        { "texto": "Retirar o recambiar la sonda, sin antifúngico", "explicacion": "Correcta. Se eliminan los factores predisponentes y no se trata, porque no es de alto riesgo de diseminación." },
+        { "texto": "Equinocandina EV por 14 días", "explicacion": "Las equinocandinas no alcanzan concentraciones útiles en orina y aquí no hay indicación de tratar." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendaciones 97 y 98",
+        "respaldo": "En la candiduria asintomática se eliminan los factores predisponentes como la sonda y no se dan antifúngicos, salvo en neutropénicos, recién nacidos de muy bajo peso o antes de una manipulación urológica.",
+        "cita": "Treatment with antifungal agents is NOT recommended unless the patient belongs to a group at high risk for dissemination",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "Candiduria asintomática: retirar la sonda; tratar solo en neutropenia, prematuros o manipulación urológica."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 45 años con leucemia mieloide aguda en inducción, con 14 días de neutropenia (RAN 80/mm³) y fiebre persistente pese a meropenem y vancomicina. TAC de tórax: dos nódulos de 2 cm con halo de vidrio esmerilado. Galactomanano sérico positivo. Función renal y hepática normales. ¿El tratamiento de elección es?",
+      "alternativas": [
+        { "texto": "Caspofungina en monoterapia", "explicacion": "La equinocandina no se recomienda como terapia primaria de la aspergilosis; se reserva para rescate o contraindicación." },
+        { "texto": "Fluconazol en dosis altas", "explicacion": "El fluconazol no tiene actividad contra Aspergillus." },
+        { "texto": "Anfotericina B deoxicolato", "explicacion": "Se reserva para lugares sin alternativas; la AmB liposomal es la alternativa al voriconazol." },
+        { "texto": "Voriconazol", "explicacion": "Correcta. Es el tratamiento primario de la aspergilosis pulmonar invasora (recomendación fuerte, evidencia alta)." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2016a",
+        "seccion": "Recomendaciones 25, 27 y 29",
+        "respaldo": "Se recomienda voriconazol como tratamiento primario de la aspergilosis pulmonar invasora; las alternativas son AmB liposomal o isavuconazol, y la equinocandina no se usa como terapia primaria.",
+        "cita": "We recommend primary treatment with voriconazole (strong recommendation; high-quality evidence).",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4967602/"
+      },
+      "puntoClave": "Aspergilosis pulmonar invasora: voriconazol; alternativas isavuconazol o AmB liposomal."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "infecto-candidiasis-hongos-invasores-e01",
+      "tipo": "vf",
+      "afirmacion": "El aislamiento de Candida en secreciones respiratorias habitualmente indica colonización y rara vez requiere antifúngicos.",
+      "verdadero": true,
+      "explicacion": "La neumonía por Candida es excepcional; tratar la colonización solo agrega toxicidad y resistencia.",
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendación 58",
+        "respaldo": "El crecimiento de Candida en secreciones respiratorias suele indicar colonización y rara vez requiere tratamiento antifúngico.",
+        "cita": "Growth of Candida from respiratory secretions usually indicates colonization and rarely requires treatment with antifungal therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "Candida en secreción bronquial: colonización, no se trata."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-e02",
+      "tipo": "vf",
+      "afirmacion": "Según IDSA 2016, en el paciente neutropénico con candidemia, el fondo de ojo debe hacerse en la primera semana del diagnóstico aunque persista la neutropenia.",
+      "verdadero": false,
+      "explicacion": "Los hallazgos oculares son mínimos mientras dura la neutropenia; IDSA indica hacerlo en la primera semana tras recuperar los neutrófilos.",
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendación 21",
+        "respaldo": "En neutropénicos, el fondo de ojo dilatado se hace en la primera semana después de la recuperación de la neutropenia.",
+        "cita": "dilated funduscopic examinations should be performed within the first week after recovery from neutropenia",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "Neutropénico con candidemia: fondo de ojo al recuperar los neutrófilos."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-e03",
+      "tipo": "vf",
+      "afirmacion": "En candidemia por C. glabrata, el paso a fluconazol en dosis altas o a voriconazol solo se considera si el aislado es sensible.",
+      "verdadero": true,
+      "explicacion": "C. glabrata tiene sensibilidad reducida a los azoles y puede ser resistente a equinocandinas.",
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendación 5",
+        "respaldo": "En C. glabrata, el cambio a fluconazol 800 mg/día o voriconazol solo se considera con aislados sensibles a esos fármacos.",
+        "cita": "should only be considered among patients with fluconazole-susceptible or voriconazole-susceptible isolates",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "C. glabrata: desescalar a azol solo con susceptibilidad confirmada."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-e04",
+      "tipo": "vf",
+      "afirmacion": "Las equinocandinas son el tratamiento primario recomendado de la aspergilosis pulmonar invasora.",
+      "verdadero": false,
+      "explicacion": "El primario es voriconazol; las equinocandinas se reservan para rescate o cuando azoles y polienos están contraindicados.",
+      "fuente": {
+        "ref": "idsa2016a",
+        "seccion": "Recomendación 29",
+        "respaldo": "No se recomienda la terapia primaria con equinocandina; micafungina o caspofungina se usan si los azoles y polienos están contraindicados.",
+        "cita": "Primary therapy with an echinocandin is not recommended (strong recommendation; moderate-quality evidence).",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4967602/"
+      },
+      "puntoClave": "Aspergilosis: equinocandina nunca como monoterapia primaria."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-e05",
+      "tipo": "cifra",
+      "texto": "Según IDSA 2016, la aspergilosis pulmonar invasora se trata por un mínimo de ___ semanas.",
+      "correcta": "6 a 12",
+      "distractores": ["2 a 4", "4 a 6", "12 a 24"],
+      "explicacion": "La duración depende del grado y tiempo de inmunosupresión, el sitio de la enfermedad y la respuesta.",
+      "fuente": {
+        "ref": "idsa2016a",
+        "seccion": "Recomendación 30",
+        "respaldo": "Se recomienda continuar el tratamiento por un mínimo de 6 a 12 semanas, según la inmunosupresión, el sitio y la mejoría.",
+        "cita": "We recommend that treatment of IPA be continued for a minimum of 6–12 weeks",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4967602/"
+      },
+      "puntoClave": "Aspergilosis pulmonar invasora: mínimo 6 a 12 semanas."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-e06",
+      "tipo": "cifra",
+      "texto": "La anidulafungina se inicia con una dosis de carga de ___ mg y luego 100 mg/día.",
+      "correcta": "200",
+      "distractores": ["70", "100", "150"],
+      "explicacion": "La caspofungina se carga con 70 mg y luego 50 mg/día; la micafungina no requiere carga (100 mg/día).",
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendación 1",
+        "respaldo": "Dosis de equinocandinas: caspofungina 70 mg de carga y luego 50 mg/día; micafungina 100 mg/día; anidulafungina 200 mg de carga y luego 100 mg/día.",
+        "cita": "micafungin: 100 mg daily; anidulafungin: loading dose 200 mg, then 100 mg daily",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "Anidulafungina 200 mg de carga, luego 100 mg/día."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-e07",
+      "tipo": "cifra",
+      "texto": "Según IDSA 2016, la profilaxis con fluconazol puede usarse en pacientes de alto riesgo en UCI con una tasa de candidiasis invasora mayor a ___ %.",
+      "correcta": "5",
+      "distractores": ["1", "10", "20"],
+      "explicacion": "Es una recomendación débil; la alternativa es una equinocandina.",
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendación 34",
+        "respaldo": "El fluconazol 800 mg de carga y luego 400 mg/día podría usarse en pacientes de alto riesgo en UCI de adultos con tasa de candidiasis invasora mayor a 5%.",
+        "cita": "could be used in high-risk patients in adult ICUs with a high rate (>5%) of invasive candidiasis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "Profilaxis antifúngica en UCI solo si la candidiasis invasora supera el 5%."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada forma de candidiasis con la duración de tratamiento según IDSA 2016.",
+      "pares": [
+        ["Candidemia sin complicaciones", "2 semanas desde la negativización"],
+        ["Endocarditis con reemplazo valvular", "6 semanas o más poscirugía"],
+        ["Coriorretinitis candidiásica", "4 a 6 semanas"],
+        ["Osteomielitis por Candida", "6 a 12 meses"]
+      ],
+      "explicacion": "Las formas metastásicas requieren tratamientos más largos que la candidemia simple.",
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendaciones 12, 62, 74 y 88",
+        "respaldo": "Candidemia no complicada 2 semanas desde la negativización; endocarditis al menos 6 semanas tras la cirugía; coriorretinitis al menos 4 a 6 semanas; osteomielitis 6 a 12 meses.",
+        "cita": "The duration of treatment should be at least 4–6 weeks, with the final duration depending on resolution of the lesions",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "Candidemia 2 semanas; ojo 4-6 semanas; endocarditis ≥6 semanas poscirugía; hueso 6-12 meses."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada examen con su uso principal.",
+      "pares": [
+        ["Hemocultivos diarios", "Fechar la negativización de la candidemia"],
+        ["Fondo de ojo dilatado", "Buscar endoftalmitis candidiásica"],
+        ["Galactomanano en suero o LBA", "Marcador de aspergilosis en hematológicos"],
+        ["TAC de tórax", "Sospecha de aspergilosis con radiografía normal"]
+      ],
+      "explicacion": "Los hemocultivos definen la duración; el fondo de ojo, una complicación; galactomanano y TAC, la aspergilosis.",
+      "fuente": {
+        "ref": "idsa2016c",
+        "seccion": "Recomendación 11",
+        "respaldo": "Los hemocultivos de control cada 24 a 48 h establecen el momento en que se negativiza la candidemia.",
+        "cita": "should be performed every day or every other day to establish the time point at which candidemia has been cleared",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4725385/"
+      },
+      "puntoClave": "Hemocultivos seriados para fechar la negativización; TAC y galactomanano para aspergilosis."
+    },
+    {
+      "id": "infecto-candidiasis-hongos-invasores-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de una candidemia no complicada según ECMM 2025.",
+      "pasos": [
+        "Iniciar equinocandina y retirar el CVC",
+        "Hemocultivos diarios hasta tres negativos consecutivos",
+        "Pasar a azol oral tras 5 o más días",
+        "Completar 14 días desde el primer cultivo negativo"
+      ],
+      "explicacion": "El paso a oral exige estabilidad, negativización, no neutropenia, foco controlado, tolerancia oral y susceptibilidad confirmada.",
+      "fuente": {
+        "ref": "ecmm2025",
+        "seccion": "Treatment, Switch to oral treatment",
+        "respaldo": "Se recomienda pasar a azol oral (fluconazol o voriconazol) tras 5 o más días de equinocandina si el paciente está estable, con hemocultivos negativos, sin neutropenia, con el foco controlado, tolera la vía oral y el aislado es sensible.",
+        "cita": "Switching to an oral azole (fluconazole or voriconazole) is moderately recommended after 5 or more days of echinocandin treatment",
+        "enlace": "https://dukespace.lib.duke.edu/server/api/core/bitstreams/59a2b6a0-f6b0-45a6-beee-6f4baaa5f714/content#page=8"
+      },
+      "puntoClave": "Candidemia: equinocandina, negativizar, oral desde el día 5 si cumple criterios y 14 días desde el cultivo negativo."
+    }
+  ],
+  "tarjetas": [
+    { "id": "infecto-candidiasis-hongos-invasores-t01", "frente": "¿Dosis de caspofungina y micafungina en candidemia?", "reverso": "Caspofungina 70 mg de carga y luego 50 mg/día; micafungina 100 mg/día sin carga.", "ref": "idsa2016c" },
+    { "id": "infecto-candidiasis-hongos-invasores-t02", "frente": "¿Cuándo es aceptable fluconazol como inicio en candidemia?", "reverso": "Paciente no crítico, sin exposición reciente a azoles y con baja probabilidad de resistencia (IDSA 2016).", "ref": "idsa2016c" },
+    { "id": "infecto-candidiasis-hongos-invasores-t03", "frente": "¿Candida con sospecha de resistencia a azoles y equinocandinas?", "reverso": "Anfotericina B lipídica 3-5 mg/kg/día.", "ref": "idsa2016c" },
+    { "id": "infecto-candidiasis-hongos-invasores-t04", "frente": "¿Tamizaje y aislamiento de Candida auris?", "reverso": "Hisopado de axila e ingle; aislamiento; cloro o peróxido. Se levanta tras 3 tamizajes negativos separados ≥24 h.", "ref": "ecmm2025" },
+    { "id": "infecto-candidiasis-hongos-invasores-t05", "frente": "¿Profilaxis antimohos en LMA con neutropenia prolongada?", "reverso": "Posaconazol (también en TPH alogénico con enfermedad injerto contra huésped).", "ref": "idsa2016a" },
+    { "id": "infecto-candidiasis-hongos-invasores-t06", "frente": "¿Qué exige una IFD probable según EORTC/MSG 2020?", "reverso": "Factor del huésped, característica clínica y evidencia micológica; solo en inmunocomprometidos.", "ref": "eortc2020" },
+    { "id": "infecto-candidiasis-hongos-invasores-t07", "frente": "¿Dónde penetran mal las equinocandinas?", "reverso": "Ojo, sistema nervioso central y orina.", "ref": "idsa2016c" },
+    { "id": "infecto-candidiasis-hongos-invasores-t08", "frente": "¿Cuándo suspender el antifúngico empírico en UCI?", "reverso": "Sin respuesta a los 4-5 días y sin evidencia posterior de candidiasis o con prueba no basada en cultivo negativa.", "ref": "idsa2016c" }
+  ]
+}

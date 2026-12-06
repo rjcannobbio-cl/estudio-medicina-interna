@@ -1,0 +1,862 @@
+{
+  "id": "infecto-meningitis-encefalitis",
+  "especialidad": "Infectología",
+  "tema": "Meningitis y encefalitis",
+  "orden": 3,
+  "fuentes": [
+    {
+      "id": "who2025",
+      "sociedad": "OMS",
+      "guia": "WHO guidelines on meningitis diagnosis, treatment and care",
+      "anio": 2025,
+      "url": "https://iris.who.int/server/api/core/bitstreams/f2a6cc96-7387-42c5-9a63-f5fa4216f58c/content"
+    },
+    {
+      "id": "whomanual2025",
+      "sociedad": "OMS",
+      "guia": "WHO practical manual on meningitis diagnosis, treatment and care (dosis y algoritmos)",
+      "anio": 2025,
+      "url": "https://iris.who.int/server/api/core/bitstreams/0bc42750-f512-4ef4-b8b0-93214d2d6921/content"
+    },
+    {
+      "id": "nice2024",
+      "sociedad": "NICE",
+      "guia": "Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (NG240)",
+      "anio": 2024,
+      "url": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+    },
+    {
+      "id": "ean2026",
+      "sociedad": "EAN/ESCMID",
+      "guia": "Diagnosis and Management of Infectious Encephalitis in Adults (Eur J Neurol 2026)",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13650609/"
+    },
+    {
+      "id": "idsa2008",
+      "sociedad": "IDSA",
+      "guia": "The management of encephalitis: clinical practice guidelines (Clin Infect Dis 2008;47:303-327)",
+      "anio": 2008,
+      "url": "https://academic.oup.com/cid/article/47/3/303/442180"
+    },
+    {
+      "id": "minsal2017",
+      "sociedad": "MINSAL (Chile)",
+      "guia": "Guía de Práctica Clínica No GES: Enfermedad meningocócica",
+      "anio": 2017,
+      "url": "https://diprece.minsal.cl/temas-de-salud/orden-alfabetico/guias-clinicas-no-ges/guias-clinicas-no-ges-enfermedades-transmisibles/enfermedad-meningococica/recomendaciones/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La meningitis bacteriana aguda de la comunidad en adultos se debe sobre todo a Streptococcus pneumoniae y Neisseria meningitidis; en mayores de 60 años, embarazadas e inmunocomprometidos se agrega Listeria monocytogenes, que es intrínsecamente resistente a las cefalosporinas de tercera generación. El neumococo se asocia a focos contiguos (otitis, sinusitis, mastoiditis), fractura de base de cráneo, asplenia e inmunosupresión; el meningococo coloniza la nasofaringe y la asplenia y los déficits de complemento favorecen la enfermedad invasora. La inflamación del espacio subaracnoideo produce pleocitosis neutrofílica, consumo de glucosa y paso de proteínas por ruptura de la barrera hematoencefálica. Parte del daño (hipoacusia, secuelas neurológicas) depende de la respuesta inflamatoria y del edema cerebral, lo que fundamenta el uso de corticoides. Si se compromete el parénquima aparecen convulsiones, déficit focal o de pares craneanos (meningoencefalitis). En la encefalitis herpética el virus compromete en forma bilateral y asimétrica el sistema límbico y los lóbulos temporales mediales.",
+      "esquema": [
+        "Neumococo y meningococo (más Listeria si >60 años, embarazo o inmunosupresión) llegan al espacio subaracnoideo",
+        "Inflamación: neutrófilos, glucosa baja, proteínas altas y edema cerebral",
+        "Hipertensión endocraneana, sepsis, secuelas (hipoacusia, epilepsia); si hay compromiso del parénquima, meningoencefalitis"
+      ],
+      "fuente": "who2025",
+      "seccion": "1.5 Clinical presentation, 1.6 Etiology y B.3 Adjunctive corticosteroids"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Clínica: inicio rápido de fiebre, rigidez de nuca, cefalea, fotofobia y compromiso de conciencia. La tríada clásica (fiebre, rigidez de nuca y compromiso de conciencia o cefalea) aparece solo en alrededor de la mitad; la ausencia de las cuatro manifestaciones reduce mucho la probabilidad de causa bacteriana (OMS 2025).",
+        "Kernig y Brudzinski deben buscarse, pero son poco sensibles y su ausencia no descarta meningitis.",
+        "Convulsiones, déficit focal y parálisis de pares sugieren compromiso del parénquima (meningoencefalitis). Un exantema petequial o purpúrico que no blanquea orienta a meningococcemia.",
+        "Etiología en adultos sin inmunosupresión: neumococo y luego meningococo. En inmunocomprometidos o mayores de 60 años se agrega Listeria.",
+        "Factores de riesgo de Listeria (OMS 2025): edad >60 años, embarazo, terapia inmunosupresora, trasplante, cáncer, VIH avanzado, diabetes, ERC terminal, cirrosis y consumo problemático de alcohol.",
+        "Encefalitis: fiebre con alteración del estado mental, cambios de conducta, convulsiones o focalidad; el VHS es la principal causa tratable. Una alteración temporal en la RM sugiere encefalitis herpética (EAN/ESCMID 2026)."
+      ],
+      "fuente": [
+        "who2025",
+        "ean2026"
+      ],
+      "seccion": "OMS 2025: 1.5, 1.6 y B.2.2; EAN/ESCMID 2026: 4.3 y Tabla 7"
+    },
+    "estudio": {
+      "puntos": [
+        "Punción lumbar (PL) lo antes posible, de preferencia antes del antibiótico, salvo contraindicación; medir glicemia justo antes de la PL para calcular la relación glucosa LCR/sangre.",
+        "Hemocultivos lo antes posible, idealmente antes del antibiótico, sin retrasar el tratamiento.",
+        "No hacer imágenes de rutina antes de la PL. Hacer TC antes de la PL si hay Glasgow <10, signos focales, déficit de pares craneanos, papiledema, convulsiones de inicio reciente (adultos) o inmunosupresión grave (OMS 2025). NICE 2024 usa Glasgow ≤9, focalidad nueva, alteración pupilar o riesgo de lesión expansiva.",
+        "Contraindicaciones absolutas de PL (manual OMS): inestabilidad hemodinámica o insuficiencia respiratoria no estabilizadas, trastorno grave de coagulación, infección de piel o partes blandas en el sitio de punción y absceso epidural cercano.",
+        "En encefalitis (EAN/ESCMID 2026), también impiden la PL inmediata las plaquetas <40.000/µL (umbral variable según protocolos locales) y la terapia anticoagulante o antiagregante, salvo aspirina en dosis baja.",
+        "LCR: el normal en adultos tiene hasta 5 leucocitos/µL; relación glucosa LCR/sangre normal 0,5-0,8 y anormalmente baja si es ≤0,4; proteínas elevadas si >45 mg/dL. El lactato en LCR ayuda a separar bacteriana de viral solo si no hubo antibiótico previo.",
+        "El cultivo de LCR con antibiograma sigue siendo el estándar; la PCR no lo reemplaza. El rendimiento baja si el antibiótico se dio antes de la PL.",
+        "Meningitis TBC: la PCR automatizada (Xpert MTB/RIF Ultra) es el examen recomendado en lugar de la baciloscopía o el cultivo (manual OMS).",
+        "Encefalitis: PCR específica de VHS en LCR (no reemplazarla por paneles multiplex) y RM con difusión idealmente en 24 h. Si la primera PL fue en los primeros 3 días y no fue diagnóstica, repetirla 2-3 días después."
+      ],
+      "tabla": {
+        "columnas": [
+          "Hallazgo en LCR",
+          "Bacteriana",
+          "Viral"
+        ],
+        "filas": [
+          [
+            "Presión de apertura",
+            "Aumentada",
+            "Normal o algo elevada"
+          ],
+          [
+            "Aspecto",
+            "Turbio",
+            "Claro"
+          ],
+          [
+            "Leucocitos",
+            "Pleocitosis marcada, neutrofílica",
+            "Pleocitosis moderada, linfocitaria"
+          ],
+          [
+            "Relación glucosa LCR/sangre",
+            "Baja (≤0,4)",
+            "Normal (0,5-0,8)"
+          ],
+          [
+            "Proteínas",
+            "Muy elevadas",
+            "Normales o algo elevadas"
+          ],
+          [
+            "Lactato (sin antibiótico previo)",
+            "Elevado",
+            "Normal"
+          ]
+        ]
+      },
+      "fuente": [
+        "who2025",
+        "whomanual2025",
+        "nice2024",
+        "ean2026"
+      ],
+      "seccion": "OMS 2025: A.1-A.4 y Tabla 3.1; manual OMS: Tabla 5 y 6.3; NICE 1.4.6-1.4.13; EAN/ESCMID 2026: preguntas 3-7 y Tabla 5"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Antibiótico EV lo antes posible: la primera hora desde la llegada es el período de oro. Si la PL o la imagen se retrasan, no se retrasa el antibiótico.",
+        "Empírico (OMS 2025): ceftriaxona 2 g EV c/12 h (o cefotaxima 2 g c/4-6 h). Agregar ampicilina o amoxicilina 2 g EV c/4 h si hay ≥1 factor de riesgo de Listeria. Agregar vancomicina donde la prevalencia de neumococo resistente a penicilina o cefalosporinas sea alta.",
+        "Dexametasona 10 mg EV c/6 h en adultos, con la primera dosis de antibiótico o lo antes posible después. Continuar máximo 4 días si el LCR es compatible con meningitis bacteriana o si se aísla neumococo o H. influenzae tipo b; suspender si el LCR no es bacteriano o si se aísla otro germen.",
+        "NICE 2024: si la dexametasona se retrasa menos de 12 h desde el antibiótico, darla igual; si se retrasa más de 12 h, decidir con infectología. En enfermedad meningocócica no dar corticoides de rutina.",
+        "Duración (NICE 2024, si hay recuperación): meningococo 5 días, H. influenzae tipo b 7 días (hasta 10), neumococo 10 días, estreptococo grupo B 14 días, Enterobacterales 21 días y Listeria 21 días (amoxicilina o ampicilina EV). La OMS da rangos: meningococo 5-7, neumococo 10-14 y Listeria 21 días.",
+        "Sin germen identificado (OMS 2025): se puede suspender a los 7 días si hubo recuperación clínica (afebril, signos vitales y conciencia normales por ≥48 h).",
+        "Profilaxis de contactos estrechos de meningococo (OMS): ceftriaxona 250 mg IM o ciprofloxacino 500 mg VO, dosis única; rifampicina 600 mg c/12 h por 2 días si no se pueden usar. Darla lo antes posible: después de 14 días tiene poco o ningún beneficio.",
+        "MINSAL (Chile): en adultos (salvo embarazadas) ciprofloxacino 500 mg VO dosis única en vez de rifampicina; en menores de 18 años azitromicina en dosis única; no hacer cultivo nasofaríngeo a los contactos; aislamiento de gotitas o pieza individual por 24 h desde el inicio del tratamiento efectivo.",
+        "Meningitis TBC (adultos): isoniazida, rifampicina, pirazinamida y etambutol por 2 meses y luego isoniazida y rifampicina por 7-10 meses (total 9-12 meses), con dexametasona 0,4 mg/kg/día en descenso semanal por 6-8 semanas.",
+        "Encefalitis: aciclovir EV apenas se sospecha (idealmente en las primeras 6 h), sin esperar imagen ni PL; dosis 10 mg/kg EV c/8 h con función renal normal. En encefalitis herpética confirmada, mínimo 14 días; extender a 21-28 días si no mejora, empeora o es inmunocomprometido."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Sospecha de meningitis: hemocultivos y evaluar contraindicaciones de PL"
+        },
+        {
+          "si": "Glasgow <10, focalidad, déficit de pares, papiledema, convulsión nueva o inmunosupresión grave",
+          "entonces": "Antibiótico y dexametasona de inmediato; TC antes de la PL",
+          "sino": "PL inmediata y luego antibiótico y dexametasona (dentro de la primera hora)"
+        },
+        {
+          "paso": "Ceftriaxona 2 g c/12 h + dexametasona 10 mg c/6 h; ampicilina si >60 años, embarazo o inmunosupresión; vancomicina si alta resistencia del neumococo"
+        },
+        {
+          "si": "Se aísla neumococo o H. influenzae tipo b",
+          "entonces": "Mantener dexametasona hasta 4 días",
+          "sino": "Suspender dexametasona si el LCR no es bacteriano o hay otro germen"
+        },
+        {
+          "paso": "Ajustar antibiótico al cultivo y duración según germen; profilaxis a contactos de meningococo"
+        }
+      ],
+      "fuente": [
+        "who2025",
+        "whomanual2025",
+        "nice2024",
+        "minsal2017",
+        "ean2026",
+        "idsa2008"
+      ],
+      "seccion": "OMS 2025: B.1-B.3 y Tabla 3.2; manual OMS: Fig. 12, 7.7, 7.8 y 8.2.2; NICE 1.6-1.8; MINSAL recomendaciones 1-8; EAN/ESCMID 2026: preguntas 9-10; IDSA 2008: tratamiento de VHS"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Si no hay recuperación clínica a la semana de tratamiento empírico, prolongar el antibiótico y estudiar, incluida una nueva PL si no hay contraindicación (OMS 2025).",
+        "La PL de control no se hace de rutina; se reserva para mala respuesta, fiebre persistente o sospecha de resistencia (manual OMS).",
+        "Antes del alta, examen neurológico completo para pesquisar secuelas: hipoacusia, déficit focal, compromiso cognitivo, hidrocefalia y epilepsia (manual OMS).",
+        "Encefalitis herpética que mejora: no es necesario repetir el LCR antes de suspender el aciclovir a los 14 días. Si no mejora o empeora: repetir LCR (leucocitos y PCR de VHS) y considerar coinfección o causa autoinmune; la resistencia a aciclovir es muy rara.",
+        "Recaída o empeoramiento después de una encefalitis herpética: buscar anticuerpos anti-receptor NMDA en LCR (EAN/ESCMID 2026).",
+        "Encefalitis con compromiso de conciencia progresivo o estado epiléptico (incluido el no convulsivo): manejo en UCI."
+      ],
+      "fuente": [
+        "who2025",
+        "whomanual2025",
+        "ean2026"
+      ],
+      "seccion": "OMS 2025: B.2.3; manual OMS: 7.6 (Repeat LP) y 9.1; EAN/ESCMID 2026: preguntas 10, 14 y 15"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "infecto-meningitis-encefalitis-01",
+      "enunciado": "Respecto de la presentación clínica de la meningitis bacteriana aguda en adultos, según la OMS 2025, ¿cuál afirmación es correcta?",
+      "alternativas": [
+        {
+          "texto": "La tríada clásica está presente en más del 90% de los casos",
+          "explicacion": "La tríada se describe solo en alrededor de la mitad de los afectados."
+        },
+        {
+          "texto": "La ausencia de rigidez de nuca descarta la meningitis bacteriana",
+          "explicacion": "Ningún signo aislado descarta la meningitis; lo que reduce mucho la probabilidad es la ausencia de las cuatro manifestaciones (fiebre, rigidez de nuca, cefalea y compromiso de conciencia)."
+        },
+        {
+          "texto": "La tríada clásica aparece solo en alrededor de la mitad de los pacientes",
+          "explicacion": "Correcta. Por eso la tríada incompleta no permite descartar la enfermedad."
+        },
+        {
+          "texto": "Los signos de Kernig y Brudzinski tienen alta sensibilidad",
+          "explicacion": "Deben buscarse, pero su sensibilidad es limitada y su ausencia no descarta meningitis."
+        },
+        {
+          "texto": "Las convulsiones son más frecuentes en la meningitis viral que en la bacteriana",
+          "explicacion": "Las convulsiones y los déficits focales reflejan compromiso del parénquima y son más frecuentes en la enfermedad bacteriana."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "who2025",
+        "seccion": "1.5 Clinical presentation",
+        "respaldo": "La tríada de fiebre, rigidez de nuca y compromiso de conciencia o cefalea debe hacer sospechar meningitis bacteriana, pero se reporta solo en cerca de la mitad de los casos. La ausencia de las cuatro manifestaciones reduce mucho la probabilidad de causa bacteriana.",
+        "cita": "The classic triad of fever, neck stiffness and altered mental status or headache should prompt a strong clinical suspicion",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/f2a6cc96-7387-42c5-9a63-f5fa4216f58c/content#page=29"
+      },
+      "puntoClave": "La tríada clásica de meningitis aparece solo en la mitad de los casos; su ausencia no la descarta."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-02",
+      "enunciado": "En un adulto con sospecha de meningitis aguda, según la OMS, ¿cuál de los siguientes hallazgos obliga a hacer una imagen cerebral antes de la punción lumbar?",
+      "alternativas": [
+        {
+          "texto": "Edad mayor de 60 años",
+          "explicacion": "Es factor de riesgo de Listeria (obliga a agregar ampicilina), no criterio de imagen previa a la PL."
+        },
+        {
+          "texto": "Diabetes mellitus",
+          "explicacion": "Es factor de riesgo de Listeria, no de lesión con efecto de masa."
+        },
+        {
+          "texto": "Vómitos persistentes y fotofobia intensa",
+          "explicacion": "Son síntomas habituales de meningitis y no indican imagen previa."
+        },
+        {
+          "texto": "Convulsión de inicio reciente",
+          "explicacion": "Correcta. Junto con Glasgow <10, focalidad, déficit de pares, papiledema e inmunosupresión grave, indica imagen antes de la PL."
+        },
+        {
+          "texto": "Glasgow de 13 puntos",
+          "explicacion": "El umbral de la OMS es Glasgow <10 (NICE usa ≤9)."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "whomanual2025",
+        "seccion": "Tabla 5 (contraindicaciones relativas de la PL)",
+        "respaldo": "Se usa un conjunto de criterios clínicos para elegir a quién hacer imagen antes de la PL: Glasgow <10, signos neurológicos focales, déficit de pares craneanos, papiledema, convulsiones de inicio reciente en adultos e inmunosupresión grave.",
+        "cita": "A set of clinical criteria can be used to select at-risk individuals (children and adults) who require cranial imaging",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/0bc42750-f512-4ef4-b8b0-93214d2d6921/content#page=25"
+      },
+      "puntoClave": "Imagen antes de PL: Glasgow <10, focalidad, pares craneanos, papiledema, convulsión nueva o inmunosupresión grave."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-03",
+      "enunciado": "Hombre de 52 años con fiebre y cefalea de 24 h. LCR turbio: 1.800 leucocitos/µL (90% polimorfonucleares), glucosa 20 mg/dL con glicemia simultánea de 110 mg/dL, proteínas 230 mg/dL. ¿Cuál es la interpretación más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Meningitis viral",
+          "explicacion": "La viral tiene pleocitosis moderada linfocitaria, relación de glucosa normal y proteínas normales o algo elevadas."
+        },
+        {
+          "texto": "Meningitis tuberculosa",
+          "explicacion": "Tiene curso subagudo y LCR de predominio linfocitario; aquí el cuadro es agudo y neutrofílico."
+        },
+        {
+          "texto": "Encefalitis herpética",
+          "explicacion": "Suele dar pleocitosis linfocitaria moderada con glucosa normal."
+        },
+        {
+          "texto": "Punción traumática",
+          "explicacion": "La punción traumática agrega glóbulos rojos, no consume glucosa ni explica 1.800 leucocitos neutrofílicos."
+        },
+        {
+          "texto": "Meningitis bacteriana",
+          "explicacion": "Correcta. Pleocitosis marcada neutrofílica, relación glucosa LCR/sangre de 0,18 (≤0,4) y proteínas muy elevadas."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "who2025",
+        "seccion": "A.2.2 Initial laboratory investigations y Tabla 3.1",
+        "respaldo": "La relación glucosa LCR/sangre normal es 0,5-0,8 y se considera anormalmente baja si es ≤0,4; las proteínas sobre 45 mg/dL están elevadas. El perfil bacteriano clásico es pleocitosis neutrofílica, glucosa baja y proteínas altas.",
+        "cita": "while values equal to or lower than 0.4 are considered abnormally low",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/f2a6cc96-7387-42c5-9a63-f5fa4216f58c/content#page=44"
+      },
+      "puntoClave": "LCR bacteriano: neutrófilos, relación glucosa LCR/sangre ≤0,4 y proteínas altas."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-04",
+      "enunciado": "Hombre de 68 años, sin otras enfermedades, con meningitis bacteriana probable. En su región la prevalencia de neumococo resistente a cefalosporinas es baja. Según la OMS 2025, ¿cuál es el tratamiento antibiótico empírico?",
+      "alternativas": [
+        {
+          "texto": "Ceftriaxona sola",
+          "explicacion": "Falta cubrir Listeria, intrínsecamente resistente a cefalosporinas; la edad sobre 60 años es factor de riesgo."
+        },
+        {
+          "texto": "Ceftriaxona más ampicilina",
+          "explicacion": "Correcta. Ceftriaxona (o cefotaxima) más ampicilina o amoxicilina por tener más de 60 años."
+        },
+        {
+          "texto": "Ceftriaxona más vancomicina",
+          "explicacion": "La vancomicina se agrega donde la resistencia del neumococo es alta, y además no cubre Listeria."
+        },
+        {
+          "texto": "Penicilina sódica más cloranfenicol",
+          "explicacion": "Las combinaciones con cloranfenicol solo se consideran si no hay ceftriaxona ni cefotaxima disponibles."
+        },
+        {
+          "texto": "Ceftriaxona más aciclovir",
+          "explicacion": "El aciclovir se agrega si se sospecha encefalitis, no para cubrir Listeria."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "who2025",
+        "seccion": "B.2.2 Empiric treatment regimens",
+        "respaldo": "Ceftriaxona o cefotaxima EV es el tratamiento empírico. Si hay uno o más factores de riesgo de Listeria (mayor de 60 años, embarazo, inmunocompromiso) se agrega ampicilina o amoxicilina EV. La vancomicina se considera donde hay alta resistencia del neumococo.",
+        "cita": "risk factors for Listeria monocytogenes infection (i.e. age over 60 years, pregnancy, immunocompromised state)",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/f2a6cc96-7387-42c5-9a63-f5fa4216f58c/content#page=18"
+      },
+      "puntoClave": "Mayor de 60 años, embarazo o inmunosupresión: ceftriaxona + ampicilina (OMS 2025)."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-05",
+      "enunciado": "En un adulto con sospecha de meningitis bacteriana en quien se puede hacer PL, ¿cuál es el esquema de dexametasona recomendado por la OMS?",
+      "alternativas": [
+        {
+          "texto": "10 mg EV c/6 h desde la primera dosis de antibiótico, por hasta 4 días",
+          "explicacion": "Correcta. Se mantiene hasta 4 días si el LCR es bacteriano o se aísla neumococo o H. influenzae tipo b."
+        },
+        {
+          "texto": "10 mg EV c/6 h, iniciados 24 horas después de la primera dosis de antibiótico",
+          "explicacion": "El beneficio cae a medida que se retrasa; se da con la primera dosis o lo antes posible después."
+        },
+        {
+          "texto": "10 mg EV c/6 h solo si el cultivo confirma meningococo",
+          "explicacion": "En meningococo no se recomienda de rutina; el beneficio está en neumococo y H. influenzae tipo b."
+        },
+        {
+          "texto": "0,4 mg/kg/día con descenso semanal por 6 a 8 semanas",
+          "explicacion": "Es el esquema de corticoides de la meningitis tuberculosa."
+        },
+        {
+          "texto": "4 mg EV c/8 h por 14 días",
+          "explicacion": "Ni la dosis ni la duración corresponden; el máximo es 4 días."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "whomanual2025",
+        "seccion": "Fig. 11 y 12 (tratamiento inicial)",
+        "respaldo": "Dexametasona EV 10 mg en adultos o 0,15 mg/kg en niños cada 6 h, comenzando con la primera dosis de antibióticos. La guía OMS limita su uso a un máximo de 4 días si el LCR es compatible con meningitis bacteriana.",
+        "cita": "Give IV dexamethasone 10 mg in adults or 0.15 mg/kg in children, every 6 hours",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/0bc42750-f512-4ef4-b8b0-93214d2d6921/content#page=39"
+      },
+      "puntoClave": "Dexametasona 10 mg c/6 h con la primera dosis de antibiótico, máximo 4 días."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-06",
+      "enunciado": "Mujer de 22 años con meningitis por Neisseria meningitidis confirmada, tratada con ceftriaxona, afebril y con examen neurológico normal. Según NICE 2024, ¿cuándo corresponde suspender el antibiótico?",
+      "alternativas": [
+        {
+          "texto": "A los 10 días",
+          "explicacion": "10 días corresponde a neumococo o a LCR bacteriano con cultivos negativos."
+        },
+        {
+          "texto": "A los 14 días",
+          "explicacion": "14 días corresponde a estreptococo del grupo B."
+        },
+        {
+          "texto": "A los 21 días",
+          "explicacion": "21 días corresponde a Listeria y Enterobacterales."
+        },
+        {
+          "texto": "A los 5 días",
+          "explicacion": "Correcta. NICE indica suspender a los 5 días si hay recuperación (la OMS da 5-7 días)."
+        },
+        {
+          "texto": "A los 7 días",
+          "explicacion": "NICE usa 7 días para H. influenzae tipo b; para meningococo indica 5 días."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendación 1.6.15",
+        "respaldo": "Para Neisseria meningitidis se da ceftriaxona y se suspende a los 5 días si la persona se recuperó; si no, se pide consejo a un especialista en infecciones.",
+        "cita": "after 5 days, stop antibiotics if the person has recovered, or get advice from an infection specialist",
+        "enlace": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+      },
+      "puntoClave": "Meningococo: 5 días (NICE); neumococo 10; grupo B 14; Listeria 21."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-07",
+      "enunciado": "El marido (45 años) de una paciente con enfermedad meningocócica consulta. Durmió con ella la semana previa al inicio de los síntomas. Según la guía MINSAL, ¿qué profilaxis corresponde?",
+      "alternativas": [
+        {
+          "texto": "Rifampicina 600 mg c/12 h por 4 días",
+          "explicacion": "La rifampicina se da por 2 días, y MINSAL sugiere ciprofloxacino en vez de rifampicina en adultos."
+        },
+        {
+          "texto": "Cultivo nasofaríngeo y tratar solo si es positivo",
+          "explicacion": "MINSAL recomienda no hacer cultivo nasofaríngeo a los contactos."
+        },
+        {
+          "texto": "Ciprofloxacino 500 mg VO en dosis única",
+          "explicacion": "Correcta. Es lo sugerido en adultos de 18 años o más, salvo embarazadas."
+        },
+        {
+          "texto": "Amoxicilina 1 g c/8 h por 7 días",
+          "explicacion": "No es un esquema de profilaxis antimeningocócica."
+        },
+        {
+          "texto": "Solo observación, porque la profilaxis no reduce casos",
+          "explicacion": "El contacto domiciliario es de alto riesgo; la profilaxis está indicada."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "minsal2017",
+        "seccion": "Recomendaciones 2 y 4",
+        "respaldo": "En adultos de 18 años o más, excepto embarazadas, contactos de un caso de enfermedad meningocócica, se sugiere ciprofloxacino en vez de rifampicina, en dosis única oral de 500 mg. Se recomienda no hacer cultivo nasofaríngeo a los contactos.",
+        "cita": "La dosis de ciprofloxacino vía oral es 500 mg por una vez.",
+        "enlace": "https://diprece.minsal.cl/temas-de-salud/orden-alfabetico/guias-clinicas-no-ges/guias-clinicas-no-ges-enfermedades-transmisibles/enfermedad-meningococica/recomendaciones/"
+      },
+      "puntoClave": "Contacto adulto de meningococo: ciprofloxacino 500 mg VO dosis única; sin cultivo nasofaríngeo."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-08",
+      "enunciado": "Mujer de 60 años con fiebre y confusión de 36 h. LCR: 60 leucocitos/µL linfocitarios, glucosa normal. La PCR de VHS en LCR (tomada a las 36 h) resulta negativa y la RM muestra hiperintensidad temporal medial izquierda. Según la guía europea de encefalitis, ¿cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Suspender el aciclovir porque la PCR de VHS es negativa",
+          "explicacion": "Solo se suspende si la PCR negativa se tomó >72 h después del inicio, el LCR es normal y la RM no muestra lesión temporal."
+        },
+        {
+          "texto": "Cambiar aciclovir por foscarnet",
+          "explicacion": "La resistencia a aciclovir es muy rara y no se plantea sin falla tras 14 días de tratamiento."
+        },
+        {
+          "texto": "Biopsia cerebral estereotáxica",
+          "explicacion": "La biopsia no tiene lugar en la evaluación inicial de la encefalitis aguda."
+        },
+        {
+          "texto": "Agregar corticoides en dosis altas",
+          "explicacion": "La guía no puede recomendar a favor ni en contra de corticoides en encefalitis herpética."
+        },
+        {
+          "texto": "Mantener aciclovir y repetir la PL en 2-3 días",
+          "explicacion": "Correcta. La PCR puede ser negativa en los primeros 3 días; con sospecha mantenida se repite la PL y se continúa el aciclovir."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ean2026",
+        "seccion": "Pregunta 4 (segunda PL) y 9a (cuándo suspender aciclovir)",
+        "respaldo": "Si la primera PL no fue diagnóstica y se hizo en los primeros 3 días desde el inicio, se repite 2-3 días después si persiste la sospecha. Mientras tanto se mantiene el aciclovir; una hiperintensidad temporal en RM apoya continuarlo.",
+        "cita": "a second LP should be performed 2–3 days later if there is an ongoing suspicion of encephalitis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13650609/"
+      },
+      "puntoClave": "PCR de VHS negativa en las primeras 72 h no descarta: mantener aciclovir y repetir PL en 2-3 días."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años, sin antecedentes, derivada desde SAPU por fiebre de 39 °C, cefalea intensa y vómitos de 12 horas. Al ingreso: PA 118/72 mmHg, Glasgow 15, rigidez de nuca, sin focalidad, pupilas isocóricas y fondo de ojo sin papiledema. Sin lesiones de piel. Glicemia 104 mg/dL. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "TC de cerebro y luego punción lumbar y antibióticos",
+          "explicacion": "No hay criterios para imagen previa; hacerla de rutina solo retrasa la PL y el tratamiento."
+        },
+        {
+          "texto": "Hemocultivos, punción lumbar y luego ceftriaxona con dexametasona",
+          "explicacion": "Correcta. Sin contraindicaciones, la PL va antes del antibiótico y todo dentro de la primera hora."
+        },
+        {
+          "texto": "Ceftriaxona y diferir la punción lumbar por 48 horas",
+          "explicacion": "La PL solo se difiere si hay contraindicaciones; aquí se puede hacer de inmediato."
+        },
+        {
+          "texto": "Punción lumbar y esperar el resultado del Gram para iniciar antibióticos",
+          "explicacion": "El antibiótico no debe esperar resultados del LCR."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "who2025",
+        "seccion": "A.4 Cranial imaging y B.2.1 General principles",
+        "respaldo": "No se recomienda hacer imagen cerebral de rutina en la sospecha de meningitis aguda; solo si hay Glasgow <10, focalidad, déficit de pares, papiledema, convulsión nueva o inmunosupresión grave. La PL y los exámenes de sangre se hacen antes del antibiótico, sin retrasarlo.",
+        "cita": "In individuals with suspected acute meningitis, cranial imaging should not be performed routinely.",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/f2a6cc96-7387-42c5-9a63-f5fa4216f58c/content#page=15"
+      },
+      "puntoClave": "Sin criterios de riesgo, no hay TC previa: hemocultivos, PL y antibiótico con dexametasona."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-p02",
+      "enunciado": "Hombre de 58 años, sin antecedentes, traído por SAMU tras una convulsión tónico-clónica generalizada. Familia refiere fiebre y cefalea de 2 días. Al ingreso: T 39,2 °C, PA 130/80 mmHg, Glasgow 12, rigidez de nuca, sin focalidad motora. Glicemia 120 mg/dL. Hemocultivos ya tomados. La conducta más adecuada es:",
+      "estilo": "prueba",
+      "alternativas": [
+        {
+          "texto": "Punción lumbar inmediata y luego antibióticos",
+          "explicacion": "La convulsión de inicio reciente es indicación de imagen antes de la PL."
+        },
+        {
+          "texto": "TC de cerebro y luego antibióticos después de realizar la punción lumbar",
+          "explicacion": "El antibiótico no debe esperar la imagen ni la PL."
+        },
+        {
+          "texto": "Antibióticos y dexametasona, luego TC antes de la punción lumbar",
+          "explicacion": "Correcta. Se trata primero y la PL se hace solo si la imagen y la clínica lo permiten."
+        },
+        {
+          "texto": "RM cerebral antes de cualquier tratamiento",
+          "explicacion": "Retrasar el tratamiento por una imagen aumenta la mortalidad; además la RM no es necesaria para decidir la PL."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendaciones 1.4.7 y 1.4.8",
+        "respaldo": "Si hay signos que sugieren hipertensión endocraneana (focalidad nueva, incluidas convulsiones, alteración pupilar o Glasgow ≤9), se hace imagen y no se hace PL hasta resolverlos. Se toman hemocultivos, se dan antibióticos y se estabiliza al paciente antes de la imagen.",
+        "cita": "Take bloods, give antibiotics and stabilise the person before imaging.",
+        "enlace": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+      },
+      "puntoClave": "Si hay indicación de imagen previa a la PL, el antibiótico y la dexametasona van antes de la TC."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 52 años, derivada desde urgencia por fiebre de 3 días, conducta extraña y dificultad para encontrar palabras; hoy presentó una crisis focal. Glasgow 14, afasia nominal, sin rigidez de nuca. TC de cerebro sin contraste normal. LCR: 85 leucocitos/µL (95% mononucleares), glucosa 68 mg/dL (glicemia 105 mg/dL), proteínas 70 mg/dL. Ya inició aciclovir. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Panel multiplex de LCR en reemplazo de PCR específicas",
+          "explicacion": "La guía recomienda no reemplazar la PCR específica de patógenos por paneles multiplex."
+        },
+        {
+          "texto": "PCR de VHS en LCR y RM cerebral con difusión",
+          "explicacion": "Correcta. La PCR específica de VHS y la RM (ideal en 24 h) son la base del diagnóstico."
+        },
+        {
+          "texto": "Electroencefalograma como examen inicial de rutina",
+          "explicacion": "El EEG no se hace de rutina; se reserva para duda psiquiátrica u orgánica o sospecha de crisis no convulsivas."
+        },
+        {
+          "texto": "Biopsia cerebral estereotáxica del lóbulo temporal",
+          "explicacion": "La biopsia no tiene lugar en la evaluación inicial de la encefalitis aguda."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ean2026",
+        "seccion": "Preguntas 5 y 7",
+        "respaldo": "Se recomienda no reemplazar la PCR específica en LCR por paneles multiplex. La RM con difusión es la modalidad preferida y debe hacerse lo antes posible, idealmente en 24 h; la TC es poco sensible para el diagnóstico de encefalitis.",
+        "cita": "MRI (including contrast‐enhanced diffusion‐weighted imaging) is the preferred modality and should be performed as soon as possible",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13650609/"
+      },
+      "puntoClave": "Sospecha de encefalitis: PCR específica de VHS en LCR y RM precoz; la TC normal no descarta."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 27 años, con encefalitis por VHS confirmada hace 5 semanas, tratada con aciclovir EV por 14 días con buena recuperación. Consulta derivada por neurología por agitación, insomnio, movimientos orofaciales anormales y empeoramiento de la memoria de 6 días. Afebril. RM sin lesiones nuevas. PCR de VHS en LCR negativa. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Estudio de resistencia del VHS a aciclovir",
+          "explicacion": "La resistencia es muy rara y aquí la PCR de VHS es negativa."
+        },
+        {
+          "texto": "PCR de VHS en sangre",
+          "explicacion": "No aporta: el LCR ya es negativo y el cuadro sugiere una causa autoinmune."
+        },
+        {
+          "texto": "Biopsia cerebral",
+          "explicacion": "Es un examen invasivo que no corresponde antes de buscar autoanticuerpos."
+        },
+        {
+          "texto": "Anticuerpos anti-receptor NMDA en LCR",
+          "explicacion": "Correcta. La recaída tras una encefalitis herpética suele ser autoinmune, sobre todo por anti-NMDA."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ean2026",
+        "seccion": "Pregunta 15 (recaída de la encefalitis por VHS)",
+        "respaldo": "En un paciente con encefalitis herpética reciente que presenta síntomas recurrentes o progresivos, se deben buscar anticuerpos anti-receptor NMDA en LCR y considerar otros autoanticuerpos; entre 27% y 57% de las recaídas tienen autoanticuerpos.",
+        "cita": "In a patient with recent HSV encephalitis with recurrent or worsening symptoms, CSF should be tested for anti‐NMDA receptor antibodies",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13650609/"
+      },
+      "puntoClave": "Recaída tras encefalitis herpética: pedir anti-NMDA en LCR."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "infecto-meningitis-encefalitis-e01",
+      "tipo": "vf",
+      "afirmacion": "En meningitis bacteriana tratada con dexametasona, si el germen aislado es neumococo o H. influenzae tipo b, la dexametasona se mantiene.",
+      "verdadero": true,
+      "explicacion": "Se mantiene (hasta 4 días según la OMS) en neumococo y H. influenzae tipo b; con otros gérmenes se suspende.",
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendación 1.8.3",
+        "respaldo": "Cuando se identifica el germen, se continúa la dexametasona si es neumococo o H. influenzae tipo b y se suspende con los demás.",
+        "cita": "continue dexamethasone if it is pneumococcus or Haemophilus influenzae type b",
+        "enlace": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+      },
+      "puntoClave": "Dexametasona: seguir si neumococo o Hib; suspender con otros gérmenes."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-e02",
+      "tipo": "vf",
+      "afirmacion": "La OMS 2025 indica agregar ampicilina al esquema empírico en todo adulto mayor de 50 años con meningitis bacteriana.",
+      "verdadero": false,
+      "explicacion": "El umbral de edad de la OMS es mayor de 60 años (además de embarazo e inmunocompromiso).",
+      "fuente": {
+        "ref": "who2025",
+        "seccion": "B.2.2 Empiric treatment regimens",
+        "respaldo": "Se agrega ampicilina o amoxicilina EV si hay uno o más factores de riesgo de Listeria: edad mayor de 60 años, embarazo o inmunocompromiso.",
+        "cita": "risk factors for Listeria monocytogenes infection (i.e. age over 60 years, pregnancy, immunocompromised state)",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/f2a6cc96-7387-42c5-9a63-f5fa4216f58c/content#page=18"
+      },
+      "puntoClave": "Ampicilina empírica si >60 años, embarazo o inmunocompromiso (OMS 2025)."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-e03",
+      "tipo": "vf",
+      "afirmacion": "La profilaxis de contactos de enfermedad meningocócica administrada más de 14 días después de identificar el caso probablemente tiene poco o ningún beneficio.",
+      "verdadero": true,
+      "explicacion": "La profilaxis debe darse lo antes posible; pasado ese plazo su beneficio es mínimo.",
+      "fuente": {
+        "ref": "who2025",
+        "seccion": "Summary of recommendations: post-exposure antimicrobial prophylaxis (Remarks)",
+        "respaldo": "La profilaxis a contactos estrechos debe darse lo antes posible; administrarla más de 14 días después de identificar el caso probablemente tiene beneficio escaso o nulo.",
+        "cita": "Administration later than 14 days after case identification likely has limited or no benefit.",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/f2a6cc96-7387-42c5-9a63-f5fa4216f58c/content#page=21"
+      },
+      "puntoClave": "Profilaxis de meningococo: lo antes posible; tras 14 días ya casi no sirve."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-e04",
+      "tipo": "vf",
+      "afirmacion": "En encefalitis herpética confirmada con buena evolución, se debe repetir la PL y obtener PCR de VHS negativa antes de suspender el aciclovir a los 14 días.",
+      "verdadero": false,
+      "explicacion": "Si el paciente mejora no es necesario repetir el LCR; se repite si no mejora, empeora o es inmunocomprometido.",
+      "fuente": {
+        "ref": "ean2026",
+        "seccion": "Pregunta 10 (duración del aciclovir)",
+        "respaldo": "En encefalitis herpética probada se dan al menos 14 días de aciclovir EV. En pacientes que mejoran no es necesario repetir el LCR antes de suspender a los 14 días.",
+        "cita": "In patients who are improving, it is not necessary to repeat CSF examination before stopping therapy at 14 days",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13650609/"
+      },
+      "puntoClave": "Encefalitis herpética que mejora: 14 días de aciclovir sin PL de control."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-e05",
+      "tipo": "cifra",
+      "texto": "Según la OMS, la relación glucosa LCR/sangre se considera anormalmente baja desde un valor igual o menor a ___.",
+      "correcta": "0,4",
+      "distractores": [
+        "0,5",
+        "0,6",
+        "0,7"
+      ],
+      "explicacion": "La relación normal va de 0,5 a 0,8; ≤0,4 es anormalmente baja. Por eso se mide la glicemia justo antes de la PL.",
+      "fuente": {
+        "ref": "who2025",
+        "seccion": "A.2.2 Initial laboratory investigations",
+        "respaldo": "La relación glucosa LCR/sangre normal está entre 0,5 y 0,8; valores iguales o menores a 0,4 se consideran anormalmente bajos.",
+        "cita": "while values equal to or lower than 0.4 are considered abnormally low",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/f2a6cc96-7387-42c5-9a63-f5fa4216f58c/content#page=44"
+      },
+      "puntoClave": "Relación glucosa LCR/sangre: normal 0,5-0,8; baja si ≤0,4."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-e06",
+      "tipo": "cifra",
+      "texto": "La dosis de dexametasona adyuvante en un adulto con meningitis bacteriana es ___ mg EV cada 6 horas.",
+      "correcta": "10",
+      "distractores": [
+        "4",
+        "8",
+        "20"
+      ],
+      "explicacion": "10 mg c/6 h en adultos (0,15 mg/kg en niños), desde la primera dosis de antibiótico y por un máximo de 4 días.",
+      "fuente": {
+        "ref": "whomanual2025",
+        "seccion": "Fig. 11 y 12 (tratamiento inicial)",
+        "respaldo": "Dexametasona EV 10 mg en adultos o 0,15 mg/kg en niños cada 6 h, comenzando con la primera dosis de antibiótico.",
+        "cita": "Give IV dexamethasone 10 mg in adults or 0.15 mg/kg in children, every 6 hours",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/0bc42750-f512-4ef4-b8b0-93214d2d6921/content#page=39"
+      },
+      "puntoClave": "Dexametasona 10 mg EV c/6 h en adultos."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-e07",
+      "tipo": "cifra",
+      "texto": "En la meningitis TBC del adulto, tras 2 meses de isoniazida, rifampicina, pirazinamida y etambutol, la fase de continuación con isoniazida y rifampicina dura ___ meses.",
+      "correcta": "7-10",
+      "distractores": [
+        "4",
+        "2",
+        "18-20"
+      ],
+      "explicacion": "La duración total es de 9-12 meses. 4 meses es la continuación de la TBC pulmonar y 18-20 meses es la duración sugerida para la TBC meníngea resistente.",
+      "fuente": {
+        "ref": "whomanual2025",
+        "seccion": "7.8 Treatment for drug-susceptible TB meningitis",
+        "respaldo": "En adultos con meningitis TBC sensible: fase intensiva de 2 meses con cuatro fármacos y continuación con isoniazida y rifampicina por 7-10 meses, total 9-12 meses.",
+        "cita": "followed by a continuation phase (isoniazid and rifampicin) for 7–10 months, for a total treatment duration of 9–12 months",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/0bc42750-f512-4ef4-b8b0-93214d2d6921/content#page=49"
+      },
+      "puntoClave": "Meningitis TBC: 2 meses HRZE + 7-10 meses HR (total 9-12 meses)."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada germen con la duración del antibiótico que indica NICE 2024 si hay recuperación.",
+      "pares": [
+        [
+          "Neisseria meningitidis",
+          "5 días"
+        ],
+        [
+          "Streptococcus pneumoniae",
+          "10 días"
+        ],
+        [
+          "Estreptococo grupo B",
+          "14 días"
+        ],
+        [
+          "Listeria monocytogenes",
+          "21 días"
+        ]
+      ],
+      "explicacion": "Para Listeria se usa amoxicilina o ampicilina EV; Enterobacterales también 21 días y H. influenzae tipo b 7 días (hasta 10).",
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendaciones 1.6.10-1.6.15",
+        "respaldo": "Meningococo: suspender a los 5 días; neumococo a los 10 días; estreptococo grupo B a los 14 días; Listeria: amoxicilina o ampicilina EV por 21 días, siempre que haya recuperación.",
+        "cita": "give intravenous amoxicillin or ampicillin for 21 days",
+        "enlace": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+      },
+      "puntoClave": "Duración: meningococo 5, neumococo 10, grupo B 14, Listeria 21 días."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada hallazgo del Gram de LCR con el germen que sugiere.",
+      "pares": [
+        [
+          "Diplococos grampositivos",
+          "Neumococo"
+        ],
+        [
+          "Diplococos gramnegativos",
+          "Meningococo"
+        ],
+        [
+          "Cocobacilos gramnegativos",
+          "Haemophilus influenzae"
+        ],
+        [
+          "Bacilos grampositivos",
+          "Listeria monocytogenes"
+        ]
+      ],
+      "explicacion": "El Gram orienta el tratamiento antes del cultivo; Listeria obliga a usar ampicilina porque es resistente a cefalosporinas.",
+      "fuente": {
+        "ref": "who2025",
+        "seccion": "Summary of recommendations: CSF investigations (Remarks)",
+        "respaldo": "En el Gram de LCR, diplococos grampositivos sugieren neumococo, diplococos gramnegativos meningococo, cocobacilos gramnegativos H. influenzae y bacilos o cocobacilos grampositivos Listeria.",
+        "cita": "When performing a Gram stain on CSF samples, the following results may be observed",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/f2a6cc96-7387-42c5-9a63-f5fa4216f58c/content#page=13"
+      },
+      "puntoClave": "Gram: diplococo + neumococo, diplococo − meningococo, cocobacilo − Haemophilus, bacilo + Listeria."
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo inicial de una meningitis bacteriana sin contraindicación de PL según NICE 2024.",
+      "pasos": [
+        "Tomar hemocultivos",
+        "Punción lumbar si es segura y no retrasa",
+        "Dexametasona y antibiótico EV en la primera hora",
+        "Ajustar antibiótico y dexametasona según el germen"
+      ],
+      "explicacion": "Los antibióticos se dan dentro de la primera hora después de tomar muestras de sangre y hacer la PL; la dexametasona va con o antes de la primera dosis de antibiótico.",
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendaciones 1.6.1-1.6.3 y 1.8.3-1.8.5",
+        "respaldo": "Tomar muestras de sangre antes del antibiótico; hacer la PL antes si es seguro y no retrasa; dar antibióticos EV dentro de la primera hora desde la llegada; ajustar según el germen identificado.",
+        "cita": "Give intravenous antibiotics as soon as bacterial meningitis is suspected, within 1 hour of arrival in hospital",
+        "enlace": "https://www.nice.org.uk/guidance/ng240/chapter/Recommendations"
+      },
+      "puntoClave": "Hemocultivos, PL, antibiótico + dexametasona en la primera hora y luego ajuste."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "infecto-meningitis-encefalitis-t01",
+      "frente": "¿Cuándo suspender la dexametasona en meningitis bacteriana?",
+      "reverso": "Si el LCR no es bacteriano o se aísla un germen distinto de neumococo o H. influenzae tipo b. Máximo 4 días.",
+      "ref": "who2025"
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-t02",
+      "frente": "¿Factores de riesgo de Listeria según la OMS 2025?",
+      "reverso": ">60 años, embarazo, inmunosupresión, trasplante, cáncer, VIH avanzado, diabetes, ERC terminal, cirrosis y alcohol.",
+      "ref": "who2025"
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-t03",
+      "frente": "¿Contraindicaciones absolutas de punción lumbar (manual OMS)?",
+      "reverso": "Inestabilidad hemodinámica o respiratoria, coagulopatía grave, infección en el sitio de punción, absceso epidural cercano.",
+      "ref": "whomanual2025"
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-t04",
+      "frente": "¿Quién es contacto estrecho de meningococo?",
+      "reverso": "Contacto prolongado a <1 m o con secreciones orales, desde 7 días antes de los síntomas hasta 24 h de antibiótico.",
+      "ref": "who2025"
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-t05",
+      "frente": "¿Duración del aciclovir en encefalitis herpética?",
+      "reverso": "Mínimo 14 días EV; 21-28 días si no mejora, empeora o es inmunocomprometido.",
+      "ref": "ean2026"
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-t06",
+      "frente": "¿Profilaxis antimeningocócica en menores de 18 años según MINSAL?",
+      "reverso": "Azitromicina en dosis única, preferida sobre rifampicina por 2 días.",
+      "ref": "minsal2017"
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-t07",
+      "frente": "¿Aislamiento en enfermedad meningocócica según MINSAL?",
+      "reverso": "Gotitas (≥1 m entre enfermos) o pieza individual por 24 h desde el inicio del tratamiento efectivo.",
+      "ref": "minsal2017"
+    },
+    {
+      "id": "infecto-meningitis-encefalitis-t08",
+      "frente": "¿Corticoide en meningitis tuberculosa del adulto?",
+      "reverso": "Dexametasona 0,4 mg/kg/día con descenso semanal en 6-8 semanas, o prednisolona 2,5 mg/kg/día.",
+      "ref": "whomanual2025"
+    }
+  ]
+}

@@ -1,0 +1,545 @@
+{
+  "id": "infecto-bacteriemia-s-aureus-cvc",
+  "especialidad": "Infectología",
+  "tema": "Bacteriemia por S. aureus e infección asociada a catéter",
+  "orden": 5,
+  "fuentes": [
+    {
+      "id": "idsa-escmid2026",
+      "sociedad": "IDSA/ESCMID",
+      "guia": "IDSA/ESCMID 2026 Consensus Statements on Staphylococcus aureus Bacteremia: Risk Stratification, Diagnostic Evaluation, and Management of Adults and Children (parte 1: 7 declaraciones sobre estratificación de riesgo, estudio y duración; Clin Infect Dis 2026). La elección entre fármacos para SAMS y SARM queda para una parte futura",
+      "anio": 2026,
+      "url": "https://www.idsociety.org/practice-guideline/staphylococcus-aureus-bacteremia/"
+    },
+    {
+      "id": "idsa2009cvc",
+      "sociedad": "IDSA",
+      "guia": "Clinical Practice Guidelines for the Diagnosis and Management of Intravascular Catheter-Related Infection: 2009 Update (Mermel et al., Clin Infect Dis 2009;49:1-45). Sigue siendo la guía IDSA vigente de infección asociada a catéter",
+      "anio": 2009,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039170/"
+    },
+    {
+      "id": "vanco2020",
+      "sociedad": "ASHP/IDSA/PIDS/SIDP",
+      "guia": "Therapeutic Monitoring of Vancomycin for Serious MRSA Infections: A Revised Consensus Guideline (Rybak et al. 2020). Resumen ejecutivo publicado en J Pediatric Infect Dis Soc 2020",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7358040/"
+    },
+    {
+      "id": "fda-daptomicina",
+      "sociedad": "FDA (DailyMed)",
+      "guia": "Daptomicina inyectable: información de prescripción aprobada por la FDA (dosis en bacteriemia por S. aureus, ajuste renal, CPK)",
+      "anio": 2025,
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b1a8885-2198-4a0e-8105-0c76c1cba6c2"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "S. aureus es la principal causa de muerte por infección del torrente sanguíneo en el mundo; la mortalidad a 30 días es de 15-30% y es mayor con SARM. Su gravedad viene de la siembra profunda o metastásica: endocarditis, infección de dispositivos cardíacos, tromboflebitis séptica, osteomielitis y artritis, neumonía y abscesos (epidural, psoas, hígado, bazo, riñón). En hasta un tercio de los pacientes la siembra metastásica es silente al inicio, por eso un cuadro que parece simple puede no serlo. En los catéteres, la mayoría de las infecciones nace del sitio de inserción, de la conexión (hub) o de ambos; en los catéteres tunelizados de larga duración predomina la conexión. Los agentes más frecuentes en catéteres no tunelizados son, en orden, estafilococo coagulasa negativo, S. aureus, Candida y bacilos gramnegativos entéricos. Mantener el catéter infectado o retirarlo tarde aumenta las complicaciones hematógenas.",
+      "esquema": [
+        "Puerta de entrada: sitio de inserción o conexión del catéter, piel u otro foco (comunitario o asociado a la atención)",
+        "Bacteriemia por S. aureus con siembra endovascular o metastásica, a veces silente al inicio",
+        "Endocarditis, tromboflebitis séptica, focos osteoarticulares y abscesos; recaída si el foco no se controla"
+      ],
+      "fuente": ["idsa-escmid2026", "idsa2009cvc"],
+      "seccion": "IDSA/ESCMID 2026, Introducción; IDSA 2009, Introducción y sección S. aureus"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Los hallazgos clínicos son poco confiables: la fiebre es sensible pero inespecífica y la inflamación o pus en el sitio de inserción es específica pero poco sensible. Un hemocultivo con S. aureus, estafilococo coagulasa negativo o Candida sin otro foco debe hacer sospechar infección del catéter.",
+        "Antes del antibiótico: hemocultivos pareados, uno por el catéter y otro por vena periférica, rotulados por sitio. Si no hay vena periférica, al menos 2 muestras por lúmenes distintos.",
+        "Infección del torrente asociada a catéter definitiva: mismo germen en al menos 1 hemocultivo periférico y en la punta del catéter, o hemocultivos pareados que cumplan criterio cuantitativo o de tiempo diferencial.",
+        "Tiempo diferencial de positividad: la muestra del catéter crece al menos 2 h antes que la periférica. Cultivo cuantitativo: recuento del catéter al menos 3 veces mayor que el periférico.",
+        "Colonización de la punta: más de 15 UFC por cultivo semicuantitativo (roll plate) de un segmento de 5 cm. La punta se cultiva solo si se retira el catéter por sospecha de infección, no de rutina.",
+        "Infección del sitio de salida: eritema, induración o dolor dentro de 2 cm del orificio. Infección del túnel: lo mismo a más de 2 cm, a lo largo del trayecto subcutáneo.",
+        "Bacteriemia por S. aureus (IDSA/ESCMID 2026): se abandonan los términos complicada y no complicada. Se estratifica en riesgo bajo o aumentado de focos profundos, metastásicos o recaída.",
+        "Factores de riesgo clave: inicio comunitario, hemocultivo positivo ≥48 h después del primero y dispositivo intracardíaco. Otros: valvulopatía predisponente, drogas inyectables, injerto endovascular, bacteriemia por S. aureus en los 90 días previos, signos de foco profundo, embolías, más de un foco no contiguo y foco desconocido."
+      ],
+      "fuente": ["idsa2009cvc", "idsa-escmid2026"],
+      "seccion": "IDSA 2009, recomendaciones 1-21 y definiciones clínicas; IDSA/ESCMID 2026, Declaración 1"
+    },
+    "estudio": {
+      "puntos": [
+        "Hemocultivos de control en adultos: al menos 2 sets a las 48 h del primer hemocultivo positivo y luego 1 o 2 sets cada 24-48 h hasta negativizar. Más intensivo (cada 24 h, 2 sets, 2 días negativos seguidos) si persisten síntomas, hay foco endovascular o un control positivo ≥48 h.",
+        "Un control positivo ≥48 h obliga a ampliar el estudio y revisar el control del foco.",
+        "Ecocardiograma transtorácico (ETT) en todos los adultos con bacteriemia por S. aureus.",
+        "Ecocardiograma transesofágico (ETE) aunque el ETT sea negativo y de buena calidad si hay dispositivo intracardíaco, valvulopatía predisponente (incluida endocarditis previa), hemocultivo de control positivo ≥48 h, embolías o más de un foco no contiguo. Considerarlo si el inicio es comunitario o hay uso de drogas inyectables. Puede omitirse con ETT de buena calidad negativo y sin rasgos de mayor riesgo.",
+        "El ETE es más sensible si se hace 5-7 días después del inicio de la bacteriemia (IDSA 2009).",
+        "Riesgo aumentado con foco desconocido tras la evaluación inicial: imagen de cuerpo entero (PET-CT con 18F-FDG) o combinación de imágenes de los sitios más probables (TC de tórax y abdomen, eco Doppler venoso)."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Cuándo y qué buscar"],
+        "filas": [
+          ["Hemocultivos pareados (catéter y periférico)", "Antes del antibiótico; tiempo diferencial ≥2 h o recuento ≥3 veces mayor en el catéter"],
+          ["Cultivo de punta de catéter", "Solo si se retira por sospecha; >15 UFC (semicuantitativo) indica colonización"],
+          ["Hemocultivos de control", "A las 48 h del primero y cada 24-48 h hasta negativizar; positivo ≥48 h = riesgo aumentado"],
+          ["Ecocardiograma transtorácico", "A todo adulto con bacteriemia por S. aureus"],
+          ["Ecocardiograma transesofágico", "Dispositivo intracardíaco, valvulopatía predisponente, control positivo ≥48 h, embolías o >1 foco no contiguo"],
+          ["PET-CT o imágenes combinadas", "Riesgo aumentado con foco desconocido tras la evaluación inicial"]
+        ]
+      },
+      "fuente": ["idsa-escmid2026", "idsa2009cvc"],
+      "seccion": "IDSA/ESCMID 2026, Declaraciones 2-5 y Figura 1; IDSA 2009, sección S. aureus"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Empírico: vancomicina donde el SARM es prevalente; si la mayoría de los SARM locales tiene CIM de vancomicina >2 µg/mL, usar una alternativa como daptomicina. Linezolid no se usa como empírico.",
+        "SAMS: penicilina resistente a penicilinasa (la guía nombra nafcilina u oxacilina 2 g c/4 h) o cefazolina 2 g c/8 h, preferidas sobre vancomicina. Si se partió con vancomicina y resulta SAMS, cambiar a cefazolina (en hemodiálisis, 20 mg/kg después de cada sesión).",
+        "SARM: vancomicina. Alternativas: daptomicina 6-8 mg/kg/día o linezolid. Daptomicina no sirve en neumonía.",
+        "Vancomicina en SARM grave: meta de AUC 400-600 mg·h/L asumiendo CIM de 1 mg/L; ya no se recomienda guiarse solo por el valle de 15-20 mg/L. Mantención 15-20 mg/kg c/8-12 h por peso real; en pacientes críticos, carga de 20-35 mg/kg (máximo 3.000 mg).",
+        "Catéter: en bacteriemia por S. aureus el catéter de corta duración se retira de inmediato y el de larga duración también, salvo contraindicación mayor. Si excepcionalmente se conserva: antibiótico sistémico más lock por 4 semanas.",
+        "Duración (IDSA/ESCMID 2026): 14 días si, tras la evaluación, no hay focos profundos ni metastásicos, sea de riesgo bajo o aumentado. Considerar más de 14 días en algunos pacientes con bacteriemia prolongada, sobre todo si el estudio quedó incompleto o fue de calidad limitada. Se cuenta desde el primer hemocultivo negativo.",
+        "4-6 semanas si la bacteriemia persiste más de 72 h tras retirar el catéter, o si hay endocarditis o tromboflebitis supurada; 6-8 semanas en osteomielitis (IDSA 2009).",
+        "Punta de catéter con S. aureus y hemocultivos periféricos negativos: 5-7 días de antibiótico y vigilancia.",
+        "Otros criterios de retiro de catéteres de larga duración: sepsis grave, tromboflebitis supurada, endocarditis, bacteriemia que persiste >72 h con terapia adecuada, P. aeruginosa, hongos o micobacterias.",
+        "Cubrir Candida (equinocandina) en sospecha de infección de catéter con sepsis y nutrición parenteral, antibióticos de amplio espectro prolongados, neoplasia hematológica, trasplante, catéter femoral o colonización por Candida en varios sitios. En catéter femoral de paciente crítico, cubrir también gramnegativos.",
+        "Catéter de hemodiálisis: con S. aureus, Pseudomonas o Candida siempre se retira y se instala uno transitorio en otro sitio. Con otros gérmenes, si los síntomas ceden en 2-3 días y no hay metástasis: recambio por guía o conservar con lock tras cada diálisis por 10-14 días.",
+        "Sitio de salida sin pus, sin bacteriemia ni signos sistémicos: tratamiento tópico según cultivo. Infección del túnel o del bolsillo del reservorio: retiro, drenaje si corresponde y 7-10 días de antibiótico si no hay bacteriemia."
+      ],
+      "algoritmo": [
+        { "paso": "Hemocultivos pareados (catéter y periférico) antes del antibiótico; vancomicina empírica si el SARM es prevalente" },
+        { "si": "Crece S. aureus", "entonces": "Retirar el catéter, hemocultivos de control a las 48 h hasta negativizar y ETT", "sino": "Manejo según germen; catéter de larga duración sin criterios de retiro: antibiótico sistémico más lock" },
+        { "si": "SAMS", "entonces": "Cambiar a cefazolina o penicilina antiestafilocócica", "sino": "SARM: vancomicina con meta de AUC 400-600 o daptomicina" },
+        { "si": "Dispositivo intracardíaco, valvulopatía predisponente, control positivo ≥48 h, embolías o >1 foco no contiguo", "entonces": "ETE y estudio dirigido de focos; si el foco sigue desconocido, PET-CT o imágenes combinadas", "sino": "ETT de buena calidad negativo basta" },
+        { "si": "Sin focos profundos ni metastásicos", "entonces": "14 días desde el primer hemocultivo negativo", "sino": "Endocarditis, tromboflebitis supurada o bacteriemia >72 h tras el retiro: 4-6 semanas" }
+      ],
+      "fuente": ["idsa2009cvc", "idsa-escmid2026", "vanco2020", "fda-daptomicina"],
+      "seccion": "IDSA 2009, recomendaciones 22-32, 44-47, 57-64 y 78-88 y tabla de tratamiento según patógeno; IDSA/ESCMID 2026, Declaraciones 6-7; vancomicina 2020, recomendaciones 1-3, 9 y 12; ficha de daptomicina 1.4 y 2.6"
+    },
+    "seguimiento": {
+      "puntos": [
+        "La duración se cuenta desde el día de negativización del hemocultivo: el primer hemocultivo negativo después del cual no hay más positivos. Si el foco se controla después, puede contarse desde su retiro.",
+        "El catéter nuevo se instala cuando los hemocultivos de control salen negativos.",
+        "Vancomicina: evaluar el AUC temprano, en las primeras 24-48 h, idealmente con software bayesiano o con 2 niveles (pico y valle). Monitorizar también si hay alto riesgo de nefrotoxicidad, función renal inestable o tratamiento de más de 3-5 días.",
+        "Daptomicina: CPK semanal (más seguido si recibe estatinas o tiene falla renal). Con clearance de creatinina <30 mL/min, incluida la hemodiálisis, se mantiene 6 mg/kg pero cada 48 h.",
+        "Catéter de hemodiálisis conservado: hemocultivos de vigilancia 1 semana después de terminar el antibiótico; si salen positivos, retirarlo.",
+        "Un hemocultivo de control positivo ≥48 h, en cualquier momento, reclasifica como riesgo aumentado y obliga a buscar focos y revisar el control del foco."
+      ],
+      "fuente": ["idsa-escmid2026", "idsa2009cvc", "vanco2020", "fda-daptomicina"],
+      "seccion": "IDSA/ESCMID 2026, Declaración 2; IDSA 2009, recomendaciones 22, 67 y 88; vancomicina 2020, recomendaciones 2, 4 y 8; ficha de daptomicina 2.6 y 5.2"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-01",
+      "enunciado": "Hombre de 58 años en UCI con catéter venoso central yugular no tunelizado, con fiebre. Se toman hemocultivos pareados: el del catéter se positiviza a las 9 h y el periférico a las 12 h; ambos con S. aureus. ¿Cuál es la interpretación?",
+      "alternativas": [
+        { "texto": "Contaminación del hemocultivo del catéter", "explicacion": "S. aureus en ambos sets, incluido el periférico, no es contaminación." },
+        { "texto": "Colonización del catéter sin bacteriemia", "explicacion": "Hay crecimiento en el hemocultivo periférico: es bacteriemia, no solo colonización." },
+        { "texto": "Infección del torrente asociada al catéter por tiempo diferencial", "explicacion": "Correcta. La muestra del catéter creció 3 h antes que la periférica; el criterio es al menos 2 h." },
+        { "texto": "Bacteriemia de otro origen, porque la diferencia es menor de 4 h", "explicacion": "El punto de corte es 2 h, no 4 h." },
+        { "texto": "No interpretable sin cultivo cuantitativo de la punta", "explicacion": "Los hemocultivos pareados con tiempo diferencial bastan para el diagnóstico sin retirar el catéter." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "idsa2009cvc",
+        "seccion": "Recomendaciones 17-19 (diagnóstico)",
+        "respaldo": "El tiempo diferencial de positividad define mejor la infección asociada a catéter cuando la muestra tomada por la conexión del catéter crece al menos 2 h antes que la periférica.",
+        "cita": "a blood sample drawn from a catheter hub at least 2 h before microbial growth is detected",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039170/"
+      },
+      "puntoClave": "Tiempo diferencial: hemocultivo del catéter positivo ≥2 h antes que el periférico = infección asociada a catéter."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-02",
+      "enunciado": "Según las declaraciones IDSA/ESCMID 2026, ¿cuál de los siguientes es uno de los tres factores de riesgo clave de focos profundos, metastásicos o recaída en la bacteriemia por S. aureus?",
+      "alternativas": [
+        { "texto": "Hemocultivo positivo ≥48 h después del primero", "explicacion": "Correcta. Junto al inicio comunitario y al dispositivo intracardíaco, es uno de los tres factores clave." },
+        { "texto": "Resistencia a meticilina", "explicacion": "El SARM tiene mayor mortalidad, pero no figura entre los factores clave de focos profundos." },
+        { "texto": "Diabetes mellitus", "explicacion": "La diabetes era criterio de exclusión de tratamiento corto en IDSA 2009, pero no es factor clave en 2026." },
+        { "texto": "Edad mayor de 65 años", "explicacion": "La edad no está entre los factores clave ni entre los otros factores importantes." },
+        { "texto": "Catéter venoso central de corta duración como origen", "explicacion": "Un catéter identificado y retirado es un foco conocido; el foco desconocido es lo que suma riesgo." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "idsa-escmid2026",
+        "seccion": "Declaración 1 (estratificación de riesgo)",
+        "respaldo": "Los factores clave asociados a focos profundos o metastásicos y a recaída son el inicio comunitario, un hemocultivo positivo ≥48 h después del primero y la presencia de un dispositivo intracardíaco.",
+        "cita": "positive blood culture obtained ≥48 hours after the first positive blood culture, and (3) presence of an intracardiac device",
+        "enlace": "https://www.idsociety.org/practice-guideline/staphylococcus-aureus-bacteremia/"
+      },
+      "puntoClave": "Factores clave: inicio comunitario, hemocultivo positivo ≥48 h y dispositivo intracardíaco."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-03",
+      "enunciado": "Mujer de 70 años con bacteriemia por SAMS asociada a catéter venoso central, adquirida en el hospital. El catéter se retiró al día 1. Hemocultivos de control a las 48 h negativos, afebril. Sin prótesis valvular, marcapasos ni valvulopatía conocida, sin embolías ni otros focos. ETT de buena calidad sin vegetaciones. Según IDSA/ESCMID 2026, respecto del ETE:",
+      "alternativas": [
+        { "texto": "Debe hacerse en todo paciente con bacteriemia por S. aureus", "explicacion": "El consenso ya no lo indica a todos; depende del ETT y de los rasgos de mayor riesgo de endocarditis." },
+        { "texto": "Debe hacerse porque la bacteriemia es nosocomial", "explicacion": "El rasgo que hace considerar ETE es el inicio comunitario, no el nosocomial." },
+        { "texto": "Debe hacerse al día 14 para decidir la suspensión", "explicacion": "El ETE no se programa para suspender; se indica según riesgo al momento de la evaluación." },
+        { "texto": "Puede omitirse con ETT de buena calidad negativo y sin rasgos de mayor riesgo", "explicacion": "Correcta. No tiene dispositivo intracardíaco, valvulopatía predisponente, embolías, más de un foco ni hemocultivo positivo ≥48 h." },
+        { "texto": "Reemplazarlo por PET-CT de cuerpo entero", "explicacion": "La imagen de cuerpo entero es para riesgo aumentado con foco desconocido; aquí el foco es el catéter." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa-escmid2026",
+        "seccion": "Declaración 4 (ecocardiograma transesofágico)",
+        "respaldo": "El panel sugiere que el ETE puede ser innecesario en adultos con bacteriemia por S. aureus que tienen un ETT de buena calidad negativo y ningún rasgo de mayor riesgo de endocarditis.",
+        "cita": "The panel suggests that TEE may be unnecessary in adults with SAB who have a negative good quality TTE",
+        "enlace": "https://www.idsociety.org/practice-guideline/staphylococcus-aureus-bacteremia/"
+      },
+      "puntoClave": "ETT negativo de buena calidad y sin rasgos de riesgo: el ETE puede omitirse."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-04",
+      "enunciado": "Paciente con bacteriemia por S. aureus: primer hemocultivo positivo el día 1, catéter retirado el día 2, hemocultivos de control positivos el día 3 y negativos el día 5, sin positivos posteriores. ¿Desde qué día se cuenta la duración del tratamiento?",
+      "alternativas": [
+        { "texto": "Desde el día 1, cuando se tomó el primer hemocultivo", "explicacion": "Se cuenta desde la negativización, no desde el diagnóstico." },
+        { "texto": "Desde el día 5, primer hemocultivo negativo", "explicacion": "Correcta. La negativización es el primer hemocultivo negativo tras el cual no hay más positivos." },
+        { "texto": "Desde el día 2, cuando se retiró el catéter", "explicacion": "La fecha de control del foco se usa solo si ocurre después de la negativización." },
+        { "texto": "Desde el día 3, primer control a las 48 h", "explicacion": "Ese control fue positivo: la bacteriemia seguía activa." },
+        { "texto": "Desde el inicio del antibiótico adecuado según antibiograma", "explicacion": "El consenso usa la fecha de negativización, no la del cambio de antibiótico." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "idsa-escmid2026",
+        "seccion": "Declaración 2 (hemocultivos de control)",
+        "respaldo": "El día de negativización del hemocultivo es el inicio para calcular la duración. Si el control del foco ocurre después, puede contarse desde el retiro del foco.",
+        "cita": "The day of blood culture clearance should be used as the start date for calculating treatment duration of the bacteremia",
+        "enlace": "https://www.idsociety.org/practice-guideline/staphylococcus-aureus-bacteremia/"
+      },
+      "puntoClave": "La duración del tratamiento se cuenta desde el primer hemocultivo negativo."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-05",
+      "enunciado": "Hombre de 66 años en hemodiálisis por catéter, con bacteriemia asociada al catéter. Recibe vancomicina empírica y el antibiograma informa S. aureus sensible a meticilina. ¿Qué recomienda la guía IDSA de infección de catéter?",
+      "alternativas": [
+        { "texto": "Mantener vancomicina por su comodidad de dosificación post diálisis", "explicacion": "La guía indica cambiar a cefazolina ante un SAMS." },
+        { "texto": "Agregar rifampicina a la vancomicina", "explicacion": "No corresponde; el problema es usar un glicopéptido frente a un SAMS." },
+        { "texto": "Cambiar a linezolid oral", "explicacion": "Linezolid no es de elección para SAMS." },
+        { "texto": "Cambiar a daptomicina 6 mg/kg post diálisis", "explicacion": "La daptomicina es alternativa en SARM o enterococo resistente, no la elección en SAMS." },
+        { "texto": "Cambiar a cefazolina 20 mg/kg después de cada diálisis", "explicacion": "Correcta. Dosis por peso real, redondeada a 500 mg, después de cada sesión." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "idsa2009cvc",
+        "seccion": "Recomendaciones 62-63 (catéter de hemodiálisis)",
+        "respaldo": "Quien recibe vancomicina empírica y resulta tener una infección por S. aureus sensible a meticilina debe cambiarse a cefazolina, 20 mg/kg por peso real después de la diálisis.",
+        "cita": "found to have CRBSI due to methicillin-susceptible S. aureus should be switched to cefazolin",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039170/"
+      },
+      "puntoClave": "SAMS con vancomicina empírica: cambiar a cefazolina (en hemodiálisis, 20 mg/kg post sesión)."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-06",
+      "enunciado": "En una bacteriemia por SARM tratada con vancomicina, ¿cuál es la meta de monitorización que recomienda el consenso ASHP/IDSA/PIDS/SIDP 2020?",
+      "alternativas": [
+        { "texto": "Valle de 15-20 mg/L", "explicacion": "El monitoreo solo por valle ya no se recomienda por eficacia y nefrotoxicidad." },
+        { "texto": "Valle de 5-10 mg/L", "explicacion": "No es una meta del consenso." },
+        { "texto": "AUC de 400-600 mg·h/L asumiendo CIM de 1 mg/L", "explicacion": "Correcta. Se busca lograrla temprano, en las primeras 24-48 h." },
+        { "texto": "AUC mayor de 800 mg·h/L", "explicacion": "Sobre 800 aumenta el riesgo de daño renal agudo; el consenso sugiere mantenerse bajo ese umbral." },
+        { "texto": "Pico mayor de 40 mg/L", "explicacion": "La vancomicina no se monitoriza por pico; el parámetro es el AUC/CIM." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "vanco2020",
+        "seccion": "Recomendaciones 1-3",
+        "respaldo": "Se sugiere un AUC entre 400 y 600 mg·h/L en infecciones invasivas por SARM, asumiendo CIM de 1 mg/L, evaluado temprano (24-48 h). El monitoreo solo por valle de 15-20 mg/L ya no se recomienda.",
+        "cita": "A target AUC between 400 and 600 mg × h/L is suggested for methicillin-resistant Staphylococcus aureus (MRSA) invasive infections",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7358040/"
+      },
+      "puntoClave": "Vancomicina en SARM grave: AUC 400-600, no valle aislado."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-07",
+      "enunciado": "Se retira un catéter venoso central por fiebre en un paciente que ya está afebril. La punta crece S. aureus y los hemocultivos periféricos iniciales son negativos. ¿Cuál es la conducta recomendada?",
+      "alternativas": [
+        { "texto": "Antibiótico por 5-7 días y vigilancia con hemocultivos", "explicacion": "Correcta. La colonización por S. aureus implica riesgo de bacteriemia posterior." },
+        { "texto": "No tratar: es solo colonización", "explicacion": "Con S. aureus la guía sí indica un curso corto de antibiótico y vigilancia." },
+        { "texto": "Antibiótico por 14 días desde el retiro", "explicacion": "Ese plazo corresponde a bacteriemia; aquí los hemocultivos son negativos." },
+        { "texto": "Antibiótico por 4-6 semanas y ETE", "explicacion": "No hay bacteriemia demostrada que justifique ese manejo." },
+        { "texto": "Repetir solo el cultivo de la punta del nuevo catéter", "explicacion": "La punta no se cultiva de rutina y el riesgo está en desarrollar bacteriemia." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "idsa2009cvc",
+        "seccion": "Recomendación 86 (S. aureus)",
+        "respaldo": "Si la punta del catéter crece S. aureus pero los hemocultivos periféricos iniciales son negativos, se indican 5-7 días de antibiótico y vigilancia estrecha, con hemocultivos adicionales.",
+        "cita": "whose initial peripheral blood cultures have negative results should receive a 5–7-day course of antibiotics",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039170/"
+      },
+      "puntoClave": "Punta con S. aureus y hemocultivos negativos: 5-7 días de antibiótico y vigilancia."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-08",
+      "enunciado": "Mujer de 61 años en hemodiálisis por catéter tunelizado con bacteriemia por estafilococo coagulasa negativo, sin infección del túnel. A las 48 h de antibiótico está afebril, hemodinámicamente estable y sin focos metastásicos. ¿Qué opción plantea la guía IDSA?",
+      "alternativas": [
+        { "texto": "Retiro obligatorio del catéter y catéter transitorio en otro sitio", "explicacion": "El retiro obligatorio aplica a S. aureus, Pseudomonas y Candida." },
+        { "texto": "Suspender el antibiótico porque ya está afebril", "explicacion": "Se completa el tratamiento; la mejoría permite conservar o recambiar el catéter." },
+        { "texto": "Lock antibiótico sin antibiótico sistémico", "explicacion": "Con bacteriemia, el lock no se usa solo; acompaña al antibiótico sistémico." },
+        { "texto": "Conservar el catéter con lock después de cada diálisis por 10-14 días", "explicacion": "Correcta. Otra opción es el recambio por guía con un nuevo catéter de larga duración." },
+        { "texto": "Agregar equinocandina empírica", "explicacion": "No hay factores que justifiquen cubrir Candida." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2009cvc",
+        "seccion": "Recomendaciones 59-60 (catéter de hemodiálisis)",
+        "respaldo": "Con gérmenes distintos de S. aureus, Pseudomonas o Candida, si los síntomas y la bacteriemia ceden en 2-3 días sin metástasis, el catéter puede recambiarse por guía o conservarse con lock antibiótico tras cada diálisis por 10-14 días.",
+        "cita": "an antibiotic lock can be used as adjunctive therapy after each dialysis session for 10–14 days",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039170/"
+      },
+      "puntoClave": "Catéter de hemodiálisis con germen no agresivo y buena respuesta: recambio por guía o lock 10-14 días."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 63 años con cáncer de colon en quimioterapia por reservorio subcutáneo (port), derivado desde oncología por fiebre de 39 °C y calofríos durante la infusión. PA 118/70 mmHg, sin signos inflamatorios en el bolsillo del reservorio. Hemocultivos periférico y por el reservorio positivos para S. aureus sensible a meticilina. Tiene acceso venoso periférico disponible. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Retirar el reservorio e iniciar cefazolina endovenosa", "explicacion": "Correcta. En S. aureus el catéter de larga duración se retira salvo contraindicación mayor, y el SAMS se trata con betalactámico." },
+        { "texto": "Conservar el reservorio con lock y cefazolina por 14 días", "explicacion": "Conservarlo solo se acepta en circunstancias excepcionales y exige 4 semanas de antibiótico sistémico más lock." },
+        { "texto": "Conservar el reservorio y tratar con vancomicina y lock", "explicacion": "Vancomicina es inferior en SAMS y el reservorio debe retirarse." },
+        { "texto": "Recambio por guía y cefazolina por 7 días", "explicacion": "El recambio por guía se reserva para pacientes sin otros accesos o con diátesis hemorrágica, y 7 días es insuficiente." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "idsa2009cvc",
+        "seccion": "Recomendaciones 83-84 (S. aureus)",
+        "respaldo": "En la infección por S. aureus de un catéter de larga duración, este debe retirarse salvo contraindicaciones mayores (sin otro acceso venoso, diátesis hemorrágica o calidad de vida). Si excepcionalmente se conserva, se trata con antibiótico sistémico y lock por 4 semanas.",
+        "cita": "For S. aureus CRBSI involving long-term catheters, the catheters should be removed unless there are major contraindications",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039170/"
+      },
+      "puntoClave": "S. aureus en catéter de larga duración o reservorio: retirarlo salvo contraindicación mayor."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 54 años, sin prótesis ni valvulopatía, con bacteriemia por SARM asociada a catéter venoso central retirado al día 1. Recibe vancomicina con AUC en meta. Hemocultivos de control a las 48 h positivos (2/2) y a las 96 h negativos. Afebril desde el día 4. ETT de buena calidad sin vegetaciones. ¿Qué examen corresponde solicitar?",
+      "alternativas": [
+        { "texto": "Ninguno: completar 14 días desde el retiro", "explicacion": "El control positivo ≥48 h la deja en riesgo aumentado y obliga a completar el estudio." },
+        { "texto": "Repetir el ETT en 7 días", "explicacion": "Ante un rasgo de mayor riesgo de endocarditis con ETT negativo, lo indicado es el ETE." },
+        { "texto": "Ecocardiograma transesofágico", "explicacion": "Correcta. Un hemocultivo de control positivo ≥48 h es rasgo de mayor riesgo de endocarditis y se sugiere ETE aunque el ETT sea de buena calidad." },
+        { "texto": "PET-CT de cuerpo entero", "explicacion": "La imagen de cuerpo entero es para foco desconocido tras la evaluación inicial, que incluye el ecocardiograma." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "idsa-escmid2026",
+        "seccion": "Declaración 4 (ecocardiograma transesofágico)",
+        "respaldo": "Se sugiere ETE en adultos con bacteriemia por S. aureus y ETT negativo, aun de buena calidad, si hay dispositivo intracardíaco, valvulopatía predisponente o hemocultivo de control positivo ≥48 h después del primero.",
+        "cita": "performing TEE in adults with SAB who have a negative TTE, even if the TTE is of good quality",
+        "enlace": "https://www.idsociety.org/practice-guideline/staphylococcus-aureus-bacteremia/"
+      },
+      "puntoClave": "Hemocultivo de control positivo ≥48 h: ETE aunque el ETT sea negativo y de buena calidad."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 45 años hospitalizado por pancreatitis, con bacteriemia por SAMS asociada a catéter venoso central femoral, retirado el mismo día. Sin dispositivos ni valvulopatía, sin dolor osteoarticular. Hemocultivos de control a las 48 h negativos, afebril a las 48 h. ETT de buena calidad negativo. Recibe cefazolina. El tratamiento de elección en cuanto a duración es:",
+      "alternativas": [
+        { "texto": "7 días desde el retiro del catéter", "explicacion": "Es una duración insuficiente para bacteriemia por S. aureus." },
+        { "texto": "14 días desde el primer hemocultivo negativo", "explicacion": "Correcta. Riesgo bajo y sin focos profundos ni metastásicos tras la evaluación: 14 días." },
+        { "texto": "4 semanas desde el primer hemocultivo positivo", "explicacion": "Las 4-6 semanas son para endocarditis, tromboflebitis supurada o bacteriemia persistente." },
+        { "texto": "6 semanas por tratarse de S. aureus", "explicacion": "El consenso 2026 sugiere 14 días en riesgo bajo sin focos, ni más ni menos." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "idsa-escmid2026",
+        "seccion": "Declaración 6 (duración en riesgo bajo)",
+        "respaldo": "En adultos de riesgo bajo, clasificados sin focos profundos ni metastásicos tras la evaluación, se sugieren 14 días de antibiótico en vez de cursos más largos o más cortos, contados desde la negativización.",
+        "cita": "the panel suggests an antibiotic treatment duration of 14 days rather than longer or shorter courses",
+        "enlace": "https://www.idsociety.org/practice-guideline/staphylococcus-aureus-bacteremia/"
+      },
+      "puntoClave": "Riesgo bajo sin focos profundos: 14 días desde la negativización."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 67 años en hemodiálisis por catéter tunelizado yugular, derivado por la enfermera de diálisis por eritema de 1 cm alrededor del orificio de salida, sin secreción purulenta ni dolor en el trayecto. Afebril, PA 132/80 mmHg. Hemocultivos negativos. Cultivo del sitio de salida con S. aureus sensible a meticilina. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Retirar el catéter y vancomicina por 2 semanas", "explicacion": "Sin bacteriemia, pus ni compromiso del túnel no corresponde retirar el catéter." },
+        { "texto": "Recambio del catéter por guía", "explicacion": "El recambio se usa en bacteriemia sin compromiso del sitio de salida o del túnel, no en esta situación." },
+        { "texto": "Cefazolina endovenosa post diálisis más lock por 14 días", "explicacion": "Antibiótico sistémico y lock son para bacteriemia; aquí basta el manejo local." },
+        { "texto": "Antimicrobiano tópico según el cultivo del sitio de salida", "explicacion": "Correcta. Infección no complicada del sitio de salida: tópico (por ejemplo mupirocina para S. aureus); sistémico solo si falla o hay pus." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2009cvc",
+        "seccion": "Recomendaciones 44-47 (sitio de salida y túnel)",
+        "respaldo": "La infección no complicada del sitio de salida, sin signos sistémicos, hemocultivos positivos ni pus, se trata con antimicrobianos tópicos según el cultivo. Si falla o hay pus, se usa antibiótico sistémico; la infección del túnel obliga a retirar el catéter.",
+        "cita": "Uncomplicated exit site infections (i.e., those without systemic signs of infection, positive blood culture results, or purulence)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039170/"
+      },
+      "puntoClave": "Sitio de salida sin pus ni bacteriemia: tratamiento tópico; túnel infectado: retiro."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-e01",
+      "tipo": "vf",
+      "afirmacion": "Según IDSA/ESCMID 2026, se sugiere ecocardiograma transtorácico en todos los adultos con bacteriemia por S. aureus.",
+      "verdadero": true,
+      "explicacion": "El panel no logró definir un grupo de riesgo muy bajo de endocarditis en quien omitirlo, y el ETT es no invasivo.",
+      "fuente": {
+        "ref": "idsa-escmid2026",
+        "seccion": "Declaración 3 (ecocardiograma transtorácico)",
+        "respaldo": "Se sugiere ETT de rutina en todos los adultos con bacteriemia por S. aureus, porque no hay criterios claros para identificar un grupo con riesgo muy bajo de endocarditis.",
+        "cita": "The panel suggests routinely performing TTE in all adults with SAB",
+        "enlace": "https://www.idsociety.org/practice-guideline/staphylococcus-aureus-bacteremia/"
+      },
+      "puntoClave": "ETT a todo adulto con bacteriemia por S. aureus."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-e02",
+      "tipo": "vf",
+      "afirmacion": "Linezolid es una buena opción empírica ante la sospecha de bacteriemia asociada a catéter en un centro con SARM frecuente.",
+      "verdadero": false,
+      "explicacion": "La guía IDSA indica no usar linezolid como empírico cuando la bacteriemia se sospecha pero no está probada; el empírico es vancomicina.",
+      "fuente": {
+        "ref": "idsa2009cvc",
+        "seccion": "Recomendación 24",
+        "respaldo": "Linezolid no debe usarse como terapia empírica en pacientes con sospecha, pero sin confirmación, de bacteriemia.",
+        "cita": "Linezolid should not be used for empirical therapy (i.e., for patients suspected but not proven to have bacteremia)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039170/"
+      },
+      "puntoClave": "Empírico en sospecha de infección de catéter con SARM prevalente: vancomicina, no linezolid."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-e03",
+      "tipo": "vf",
+      "afirmacion": "Las declaraciones IDSA/ESCMID 2026 proponen dejar de clasificar la bacteriemia por S. aureus como complicada o no complicada.",
+      "verdadero": true,
+      "explicacion": "Proponen hablar de riesgo bajo o aumentado de focos profundos, metastásicos o recaída.",
+      "fuente": {
+        "ref": "idsa-escmid2026",
+        "seccion": "Declaración 1 (observaciones)",
+        "respaldo": "Los términos no complicada y complicada son subjetivos, imprecisos e inadecuados para guiar el manejo; se sugiere usar riesgo bajo o aumentado.",
+        "cita": "The terms “uncomplicated” and “complicated” SAB are subjective, imprecise, and inadequate to guide management.",
+        "enlace": "https://www.idsociety.org/practice-guideline/staphylococcus-aureus-bacteremia/"
+      },
+      "puntoClave": "En 2026 se habla de riesgo bajo o aumentado, no de complicada o no complicada."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-e04",
+      "tipo": "vf",
+      "afirmacion": "En sospecha de infección de catéter, la cobertura empírica de Candida se indica en todo paciente con catéter venoso central y fiebre.",
+      "verdadero": false,
+      "explicacion": "Solo en pacientes sépticos con factores de riesgo: nutrición parenteral, antibióticos de amplio espectro prolongados, neoplasia hematológica, trasplante, catéter femoral o colonización multifocal por Candida.",
+      "fuente": {
+        "ref": "idsa2009cvc",
+        "seccion": "Recomendación 28",
+        "respaldo": "La terapia empírica para candidemia asociada a catéter se usa en pacientes sépticos con algún factor de riesgo: nutrición parenteral, antibióticos de amplio espectro prolongados, neoplasia hematológica, trasplante, catéter femoral o colonización por Candida en varios sitios.",
+        "cita": "Empirical therapy for suspected catheter-related candidemia should be used for septic patients with any of the following risk factors",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039170/"
+      },
+      "puntoClave": "Cubrir Candida solo con sepsis y factores de riesgo (NPT, antibióticos prolongados, hematológico, trasplante, femoral, colonización)."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-e05",
+      "tipo": "cifra",
+      "texto": "Según IDSA 2009, el ecocardiograma transesofágico es más sensible si se realiza ___ días después del inicio de la bacteriemia.",
+      "correcta": "5-7",
+      "distractores": ["1-2", "2-3", "10-14"],
+      "explicacion": "Un ETE muy precoz puede no mostrar vegetaciones pequeñas.",
+      "fuente": {
+        "ref": "idsa2009cvc",
+        "seccion": "Recomendación 81 y evidencia de la sección S. aureus",
+        "respaldo": "El ETE detecta vegetaciones mejor que el ETT y es más sensible cuando se hace 5-7 días después del inicio de la bacteriemia.",
+        "cita": "Additionally, TEE is most sensitive when performed 5–7 days after the onset of bacteremia",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039170/"
+      },
+      "puntoClave": "ETE más sensible a los 5-7 días de iniciada la bacteriemia."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-e06",
+      "tipo": "cifra",
+      "texto": "En pacientes críticos con infección grave por SARM, la dosis de carga de vancomicina no debe superar ___ mg.",
+      "correcta": "3.000",
+      "distractores": ["2.000", "2.500", "4.500"],
+      "explicacion": "La carga es de 20-35 mg/kg por peso real, con tope de 3.000 mg.",
+      "fuente": {
+        "ref": "vanco2020",
+        "seccion": "Recomendación 12",
+        "respaldo": "En pacientes críticos puede considerarse una carga de 20-35 mg/kg, basada en peso real y sin superar 3.000 mg.",
+        "cita": "Loading doses should be based on actual body weight and should not exceed 3000 mg.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7358040/"
+      },
+      "puntoClave": "Carga de vancomicina: 20-35 mg/kg por peso real, máximo 3.000 mg."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-e07",
+      "tipo": "cifra",
+      "texto": "En hemodiálisis, la cefazolina se dosifica a ___ mg/kg de peso real después de cada sesión.",
+      "correcta": "20",
+      "distractores": ["10", "15", "30"],
+      "explicacion": "Se redondea a múltiplos de 500 mg y se administra post diálisis.",
+      "fuente": {
+        "ref": "idsa2009cvc",
+        "seccion": "Recomendación 63",
+        "respaldo": "La cefazolina en hemodiálisis se usa a 20 mg/kg de peso real, redondeada al múltiplo de 500 mg más cercano, después de la diálisis.",
+        "cita": "use a dosage of 20 mg/kg (actual body weight), rounded to the nearest 500-mg increment, after dialysis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039170/"
+      },
+      "puntoClave": "Cefazolina en hemodiálisis: 20 mg/kg post sesión."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con el manejo del catéter que indica la guía IDSA.",
+      "pares": [
+        ["CVC corto plazo con S. aureus", "Retiro inmediato"],
+        ["Infección del túnel", "Retiro y 7-10 días"],
+        ["Sitio de salida sin pus", "Antimicrobiano tópico"],
+        ["Hemodiálisis, coagulasa negativo, mejoría", "Recambio por guía o lock"]
+      ],
+      "explicacion": "El retiro es obligatorio con S. aureus, Pseudomonas y Candida; con gérmenes menos agresivos y buena respuesta, el catéter de hemodiálisis puede recambiarse o conservarse con lock.",
+      "fuente": {
+        "ref": "idsa2009cvc",
+        "seccion": "Recomendaciones 44, 46, 59-60 y 82",
+        "respaldo": "La infección del túnel o del bolsillo del reservorio exige retirar el catéter, drenar si corresponde y 7-10 días de antibiótico si no hay bacteriemia. El sitio de salida no complicado se trata tópico y el catéter corto con S. aureus se retira de inmediato.",
+        "cita": "Patients with tunnel infection or port abscess require removal of the catheter, incision and drainage if indicated",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4039170/"
+      },
+      "puntoClave": "Túnel infectado o S. aureus en catéter corto: retiro; sitio de salida simple: tópico."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada hallazgo en bacteriemia por S. aureus con la conducta que sugiere IDSA/ESCMID 2026.",
+      "pares": [
+        ["Todo adulto con bacteriemia", "Ecocardiograma transtorácico"],
+        ["ETT negativo y prótesis valvular", "Ecocardiograma transesofágico"],
+        ["Riesgo aumentado, foco desconocido", "PET-CT o imágenes combinadas"],
+        ["Riesgo bajo sin focos profundos", "14 días de antibiótico"]
+      ],
+      "explicacion": "La imagen de cuerpo entero se plantea después de la evaluación inicial, que incluye hemocultivos de control y ecocardiograma.",
+      "fuente": {
+        "ref": "idsa-escmid2026",
+        "seccion": "Declaraciones 3-6",
+        "respaldo": "ETT en todos; ETE si hay rasgos de mayor riesgo de endocarditis; imagen de cuerpo entero o imágenes combinadas en riesgo aumentado con foco desconocido; 14 días en riesgo bajo sin focos profundos.",
+        "cita": "In adult patients with SAB at increased risk for deep-seated or metastatic foci of infection and with an unknown focus",
+        "enlace": "https://www.idsociety.org/practice-guideline/staphylococcus-aureus-bacteremia/"
+      },
+      "puntoClave": "ETT a todos, ETE según riesgo, PET-CT si el foco sigue desconocido, 14 días en riesgo bajo."
+    },
+    {
+      "id": "infecto-bacteriemia-s-aureus-cvc-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos del enfoque de la bacteriemia por S. aureus en adultos según IDSA/ESCMID 2026.",
+      "pasos": [
+        "Historia, examen, hemocultivos de control a las 48 h y ETT",
+        "Estratificar en riesgo bajo o aumentado",
+        "Estudio dirigido (ETE, imágenes) si el riesgo es aumentado",
+        "Clasificar con o sin focos profundos o metastásicos",
+        "Definir la duración desde la negativización"
+      ],
+      "explicacion": "El esquema es escalonado: la evaluación inicial (incluye hemocultivos de control y ETT) permite estratificar, luego se estudia según el riesgo y la clasificación final define el tratamiento.",
+      "fuente": {
+        "ref": "idsa-escmid2026",
+        "seccion": "Figura 1 (marco de estratificación y evaluación diagnóstica)",
+        "respaldo": "El marco usa un enfoque escalonado: evaluación inicial para estratificar en riesgo bajo o aumentado, estudio dirigido según el riesgo, clasificación final con o sin focos profundos y, con ello, la decisión de tratamiento.",
+        "cita": "It uses a stepwise approach to guide appropriate diagnostic evaluation, minimizing the risk of missed occult infectious foci",
+        "enlace": "https://www.idsociety.org/practice-guideline/staphylococcus-aureus-bacteremia/"
+      },
+      "puntoClave": "Estratificar, estudiar según riesgo, clasificar y recién ahí definir la duración."
+    }
+  ],
+  "tarjetas": [
+    { "id": "infecto-bacteriemia-s-aureus-cvc-t01", "frente": "¿Cuándo tomar hemocultivos de control en bacteriemia por S. aureus?", "reverso": "Al menos 2 sets a las 48 h del primer positivo y luego cada 24-48 h hasta negativizar.", "ref": "idsa-escmid2026" },
+    { "id": "infecto-bacteriemia-s-aureus-cvc-t02", "frente": "¿Rasgos que indican ETE pese a ETT negativo?", "reverso": "Dispositivo intracardíaco, valvulopatía predisponente o endocarditis previa, hemocultivo positivo ≥48 h, embolías o >1 foco no contiguo. Considerar si es comunitaria o hay drogas inyectables.", "ref": "idsa-escmid2026" },
+    { "id": "infecto-bacteriemia-s-aureus-cvc-t03", "frente": "¿Criterio cuantitativo de infección asociada a catéter?", "reverso": "Recuento en la muestra del catéter al menos 3 veces mayor que en la periférica.", "ref": "idsa2009cvc" },
+    { "id": "infecto-bacteriemia-s-aureus-cvc-t04", "frente": "¿Gérmenes que obligan a retirar un catéter de hemodiálisis?", "reverso": "S. aureus, Pseudomonas y Candida; se instala un catéter transitorio en otro sitio.", "ref": "idsa2009cvc" },
+    { "id": "infecto-bacteriemia-s-aureus-cvc-t05", "frente": "¿Cuándo dar 4-6 semanas en infección de catéter por S. aureus?", "reverso": "Bacteriemia >72 h tras retirar el catéter, endocarditis o tromboflebitis supurada. Osteomielitis: 6-8 semanas.", "ref": "idsa2009cvc" },
+    { "id": "infecto-bacteriemia-s-aureus-cvc-t06", "frente": "¿Empírico si la mayoría del SARM local tiene CIM de vancomicina >2?", "reverso": "Una alternativa a vancomicina, como daptomicina.", "ref": "idsa2009cvc" },
+    { "id": "infecto-bacteriemia-s-aureus-cvc-t07", "frente": "¿Daptomicina con clearance de creatinina <30 mL/min?", "reverso": "Misma dosis (6 mg/kg en bacteriemia) cada 48 h, después de la diálisis si corresponde.", "ref": "fda-daptomicina" },
+    { "id": "infecto-bacteriemia-s-aureus-cvc-t08", "frente": "¿Cuándo instalar un catéter nuevo tras retirar uno infectado por S. aureus?", "reverso": "Cuando los hemocultivos de control salen negativos.", "ref": "idsa2009cvc" }
+  ]
+}

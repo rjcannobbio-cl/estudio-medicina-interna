@@ -1,0 +1,806 @@
+{
+  "id": "infecto-clostridioides-difficile",
+  "especialidad": "Infectología",
+  "tema": "Infección por Clostridioides difficile",
+  "orden": 7,
+  "fuentes": [
+    {
+      "id": "idsa2021",
+      "sociedad": "IDSA/SHEA",
+      "guia": "2021 Focused Update Guidelines on Management of Clostridioides difficile Infection in Adults (Clin Infect Dis 2021;73(5):e1029-e1044)",
+      "anio": 2021,
+      "url": "https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/"
+    },
+    {
+      "id": "idsa2017",
+      "sociedad": "IDSA/SHEA",
+      "guia": "Clinical Practice Guidelines for Clostridium difficile Infection in Adults and Children: 2017 Update (Clin Infect Dis 2018;66(7):e1-e48)",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+    },
+    {
+      "id": "ema2026",
+      "sociedad": "EMA",
+      "guia": "Bezlotoxumab: retiro de la autorización de comercialización en la Unión Europea (informe EPAR)",
+      "anio": 2026,
+      "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zinplava"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Los antibióticos suprimen la microbiota intestinal normal y dejan un nicho en el que C. difficile prolifera. Esa alteración es duradera: el riesgo sube durante la terapia y se mantiene hasta 3 meses después de suspenderla, con el máximo (7 a 10 veces) durante el tratamiento y el primer mes. En el hospital, la transmisión es fecal-oral, por las manos del personal contaminadas con esporas y por el ambiente; los portadores asintomáticos también transmiten, y la eliminación de esporas sigue alta tras resolverse la diarrea. La enfermedad la producen las toxinas A y B; la inmunidad humoral, sobre todo contra la toxina B, protege de las recurrencias. El ribotipo epidémico 027 (NAP1) se asoció a más incidencia, gravedad y mortalidad. Factores de riesgo: edad avanzada, hospitalización prolongada, antibióticos de alto riesgo, quimioterapia, cirugía o manipulación digestiva y alimentación enteral; la asociación con los IBP es controvertida.",
+      "esquema": [
+        "Antibiótico (cefalosporinas de 3.ª-4.ª generación, quinolonas, carbapenémicos, clindamicina) altera la microbiota",
+        "Esporas adquiridas por manos o ambiente; el bacilo prolifera y produce toxinas A y B",
+        "Diarrea y colitis (pseudomembranosa); forma fulminante con shock, íleo o megacolon"
+      ],
+      "fuente": "idsa2017",
+      "seccion": "Epidemiology: Routes of Transmission y Risk Factors for Disease"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Definición de infección por C. difficile (ICD): síntomas (habitualmente diarrea) más test de deposiciones positivo para toxinas o para C. difficile toxigénico, o colitis pseudomembranosa en colonoscopía o histología.",
+        "Población a estudiar: ≥3 deposiciones no formadas en 24 h, de inicio reciente y sin otra explicación. No estudiar si recibió laxantes en las 48 h previas; el laboratorio puede rechazar muestras que no toman la forma del frasco.",
+        "No estudiar a pacientes asintomáticos ni repetir el test dentro de 7 días en el mismo episodio. No hay test de cura: más del 60% sigue positivo tras un tratamiento exitoso.",
+        "Recurrencia (definición de vigilancia): nuevo episodio con test positivo 2 a 8 semanas después de un episodio previo. Ante síntomas recurrentes se re-estudia, idealmente con detección de toxina; no se trata empíricamente sin confirmar.",
+        "Gravedad (criterios de expertos, IDSA/SHEA 2017): no grave con leucocitos ≤15.000/mm³ y creatinina <1,5 mg/dL; grave con leucocitos ≥15.000/mm³ o creatinina >1,5 mg/dL; fulminante con hipotensión o shock, íleo o megacolon.",
+        "Leucocitos en ascenso (≥25.000/mm³) o lactato en ascenso (≥5 mmol/L) se asocian a alta mortalidad y ayudan a decidir cirugía precoz."
+      ],
+      "fuente": "idsa2017",
+      "seccion": "Recomendaciones VI y IX; Epidemiology (Case definitions); Tabla 1; sección XXX"
+    },
+    "estudio": {
+      "puntos": [
+        "Sin criterios institucionales preacordados para enviar muestras: algoritmo de varios pasos que incluya toxina (GDH + toxina; GDH + toxina con NAAT como árbitro; o NAAT + toxina), no NAAT sola.",
+        "Con criterios preacordados (solo pacientes bien seleccionados): NAAT sola o algoritmo de varios pasos, no toxina sola.",
+        "Un algoritmo de 2 o 3 pasos aumenta el valor predictivo positivo frente a un test único. No hay datos suficientes para usar lactoferrina u otros biomarcadores fecales."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué detecta e interpretación"
+        ],
+        "filas": [
+          [
+            "GDH (antígeno común)",
+            "Enzima presente en cepas toxigénicas y no toxigénicas: sensibilidad alta, especificidad baja; siempre se combina con toxina"
+          ],
+          [
+            "Toxina A/B por inmunoensayo",
+            "Toxina libre: sensibilidad baja, especificidad moderada; su positividad apoya enfermedad clínicamente significativa"
+          ],
+          [
+            "NAAT (PCR de genes de toxina)",
+            "Genes de toxina: sensibilidad alta, especificidad baja a moderada (detecta también portadores)"
+          ],
+          [
+            "Ensayo de neutralización de citotoxicidad",
+            "Toxina libre: sensible y específico, pero laborioso y poco estandarizado"
+          ],
+          [
+            "Cultivo toxigénico",
+            "Bacilo o esporas: sensibilidad alta, especificidad baja; requiere probar la toxina en la cepa"
+          ]
+        ]
+      },
+      "fuente": "idsa2017",
+      "seccion": "Recomendaciones VII, VIII y X; Tabla 3"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Medidas generales: suspender lo antes posible el antibiótico desencadenante. Iniciar tratamiento empírico solo si se espera un retraso importante del resultado o si la ICD es fulminante.",
+        "Primer episodio (IDSA/SHEA 2021): fidaxomicina 200 mg c/12 h VO por 10 días es la opción sugerida; vancomicina 125 mg c/6 h VO por 10 días sigue siendo alternativa aceptable.",
+        "Metronidazol 500 mg c/8 h VO por 10 días solo en primer episodio no grave cuando no hay acceso a vancomicina ni fidaxomicina. Evitar cursos repetidos o prolongados por neurotoxicidad acumulativa.",
+        "Fulminante: vancomicina 500 mg c/6 h VO o por sonda nasogástrica más metronidazol 500 mg c/8 h EV (sobre todo si hay íleo); si hay íleo, agregar vancomicina rectal 500 mg en ~100 mL de SF c/6 h como enema de retención.",
+        "Cirugía en el paciente gravemente enfermo: colectomía subtotal con preservación del recto; la ileostomía en asa con lavado colónico y vancomicina anterógrada es una alternativa.",
+        "Recurrencias (IDSA/SHEA 2021): se sugiere fidaxomicina estándar o en pulso extendido (200 mg c/12 h días 1-5, luego 200 mg día por medio días 7-25). En la primera recurrencia son aceptables vancomicina estándar o en dosis decreciente y pulsos.",
+        "Recurrencias múltiples: vancomicina en dosis decreciente y pulsos, vancomicina seguida de rifaximina 400 mg c/8 h por 20 días, fidaxomicina o trasplante de microbiota fecal (TMF). El TMF se ofrece tras fracaso de tratamientos antibióticos de al menos 2 recurrencias (3 episodios), con tamizaje del donante.",
+        "Bezlotoxumab: la guía 2021 lo sugería junto al antibiótico en recurrencia dentro de 6 meses; el fabricante discontinuó su comercialización por razones comerciales (retiro de la autorización en la UE en 2026).",
+        "Control de infecciones: pieza individual con baño propio, guantes y delantal, precauciones de contacto hasta al menos 48 h después de resuelta la diarrea; en brotes o hiperendemia, higiene de manos con agua y jabón en vez de alcohol gel (las esporas no se eliminan con alcohol)."
+      ],
+      "algoritmo": [
+        {
+          "paso": "≥3 deposiciones no formadas en 24 h, sin laxantes ni otra causa: estudiar con algoritmo GDH + toxina (NAAT como árbitro)"
+        },
+        {
+          "si": "Hipotensión o shock, íleo o megacolon",
+          "entonces": "Vancomicina 500 mg c/6 h VO/SNG + metronidazol EV (± vancomicina rectal) y evaluación quirúrgica",
+          "sino": "Suspender el antibiótico desencadenante y tratar el episodio"
+        },
+        {
+          "si": "Primer episodio",
+          "entonces": "Fidaxomicina 10 días (vancomicina 125 mg c/6 h es alternativa; metronidazol solo si no hay acceso y no es grave)",
+          "sino": "Recurrencia: fidaxomicina estándar o pulso extendido, o vancomicina decreciente y en pulsos"
+        },
+        {
+          "paso": "Recurrencias múltiples con fracaso antibiótico: trasplante de microbiota fecal"
+        }
+      ],
+      "fuente": [
+        "idsa2021",
+        "idsa2017",
+        "ema2026"
+      ],
+      "seccion": "IDSA/SHEA 2021 recomendaciones I-III; IDSA/SHEA 2017 recomendaciones XIII-XVII y XXVIII-XXXI, Tabla 1"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Respuesta: los ensayos usaron 10 días; si la respuesta es lenta (sobre todo con metronidazol) se puede extender a 14 días.",
+        "No pedir test de control al terminar el tratamiento: la persistencia del bacilo es frecuente y no indica fracaso.",
+        "Cerca del 25% de los tratados con vancomicina presenta al menos una recurrencia; la recurrencia es menor tras fidaxomicina.",
+        "Factores de riesgo de recurrencia: otros antibióticos durante o después del tratamiento, respuesta humoral deficiente contra las toxinas, edad avanzada, enfermedad de base más grave y uso continuado de IBP.",
+        "Suspender los IBP innecesarios, aunque no hay evidencia suficiente para retirarlos como medida de prevención de la ICD.",
+        "No hay datos suficientes para prolongar el tratamiento ni para reiniciar profilaxis empírica cuando el paciente necesita otros antibióticos.",
+        "Probióticos: datos insuficientes para recomendarlos en prevención primaria."
+      ],
+      "fuente": "idsa2017",
+      "seccion": "Tabla 1 (nota a); recomendaciones IX, XXV-XXVII y XXXI"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "infecto-clostridioides-difficile-01",
+      "enunciado": "Según IDSA/SHEA 2017, ¿en cuál de estos pacientes hospitalizados corresponde estudiar C. difficile?",
+      "alternativas": [
+        {
+          "texto": "Mujer de 70 años con 4 deposiciones líquidas en 24 h que recibió lactulosa hace 12 horas",
+          "explicacion": "No se estudia a quien recibió laxantes en las 48 h previas: la diarrea puede atribuirse al laxante."
+        },
+        {
+          "texto": "Hombre de 64 años con 2 deposiciones semiformadas en 24 h tras 5 días de ceftriaxona",
+          "explicacion": "No cumple el umbral de 3 deposiciones no formadas en 24 h."
+        },
+        {
+          "texto": "Hombre de 81 años con 5 deposiciones no formadas en 24 h, de inicio reciente, sin laxantes ni otra causa",
+          "explicacion": "Correcta. Es la población preferente: ≥3 deposiciones no formadas en 24 h, de inicio reciente y sin explicación."
+        },
+        {
+          "texto": "Mujer de 59 años asintomática que terminó vancomicina oral hace una semana, para confirmar curación",
+          "explicacion": "No se hace test de cura: muchos pacientes siguen positivos tras un tratamiento exitoso."
+        },
+        {
+          "texto": "Hombre de 77 años asintomático que comparte sala con un paciente con ICD",
+          "explicacion": "No se estudia a asintomáticos; no hay datos para recomendar tamizaje de portadores."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendación VI",
+        "respaldo": "La población preferente para estudiar ICD son los pacientes con ≥3 deposiciones no formadas en 24 horas, de inicio reciente y sin explicación.",
+        "cita": "Patients with unexplained and new-onset ≥3 unformed stools in 24 hours are the preferred target population",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Estudiar solo con ≥3 deposiciones no formadas en 24 h, sin laxantes ni otra causa."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-02",
+      "enunciado": "En un hospital donde no existen criterios preacordados para enviar deposiciones al laboratorio, ¿qué estrategia diagnóstica recomienda IDSA/SHEA 2017?",
+      "alternativas": [
+        {
+          "texto": "NAAT (PCR de genes de toxina) como único examen",
+          "explicacion": "En este escenario la NAAT sola detecta portadores y sobrediagnostica; se prefiere un algoritmo que incluya toxina."
+        },
+        {
+          "texto": "Toxina A/B por inmunoensayo como único examen",
+          "explicacion": "La toxina sola tiene baja sensibilidad."
+        },
+        {
+          "texto": "GDH como único examen",
+          "explicacion": "La GDH no distingue cepas toxigénicas de no toxigénicas; siempre debe combinarse con toxina."
+        },
+        {
+          "texto": "Algoritmo de varios pasos que incluya toxina (por ejemplo, GDH + toxina)",
+          "explicacion": "Correcta. Sin criterios preacordados, se usa un algoritmo de varios pasos con toxina en vez de NAAT sola."
+        },
+        {
+          "texto": "Colonoscopía para buscar pseudomembranas en todos los casos",
+          "explicacion": "La colonoscopía no es el estudio de rutina; el diagnóstico se basa en el test de deposiciones."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendación VII",
+        "respaldo": "Si no hay criterios institucionales preacordados para enviar muestras, se recomienda un test de toxina dentro de un algoritmo de varios pasos (GDH + toxina, GDH + toxina con NAAT como árbitro, o NAAT + toxina) en vez de NAAT sola.",
+        "cita": "Use a stool toxin test as part of a multistep algorithm (ie, glutamate dehydrogenase [GDH] plus toxin",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Sin filtro clínico previo: algoritmo con toxina, nunca NAAT sola."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-03",
+      "enunciado": "Hombre de 74 años con ICD confirmada. Leucocitos 18.400/mm³, creatinina 1,2 mg/dL (basal 1,0), PA 128/74 mmHg, abdomen blando sin distensión. Según IDSA/SHEA 2017, ¿cómo se clasifica el episodio?",
+      "alternativas": [
+        {
+          "texto": "No grave, porque la creatinina es menor de 1,5 mg/dL",
+          "explicacion": "Basta uno de los dos criterios: leucocitos ≥15.000/mm³ ya lo clasifican como grave."
+        },
+        {
+          "texto": "Grave, por leucocitos ≥15.000/mm³",
+          "explicacion": "Correcta. Leucocitos ≥15.000/mm³ o creatinina >1,5 mg/dL definen ICD grave."
+        },
+        {
+          "texto": "Fulminante, por leucocitosis mayor de 15.000/mm³",
+          "explicacion": "Fulminante exige hipotensión o shock, íleo o megacolon."
+        },
+        {
+          "texto": "Grave y complicada, por alza de creatinina sobre el basal",
+          "explicacion": "La guía 2017 cambió a un valor absoluto de creatinina (>1,5 mg/dL), no a la comparación con el basal."
+        },
+        {
+          "texto": "No se puede clasificar sin medir lactato",
+          "explicacion": "El lactato no es criterio de gravedad; se asocia a mortalidad en la decisión quirúrgica."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Tabla 1 y sección XXIX",
+        "respaldo": "La guía mantiene el recuento de leucocitos y la creatinina como datos de apoyo para definir ICD grave (leucocitos ≥15.000 o creatinina >1,5 mg/dL), usando un valor absoluto de creatinina en vez de compararla con el basal.",
+        "cita": "Leukocytosis with a white blood cell count of ≥15000 cells/mL or a serum creatinine level >1.5 mg/dL",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "ICD grave: leucocitos ≥15.000/mm³ o creatinina >1,5 mg/dL."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-04",
+      "enunciado": "Mujer de 66 años, primer episodio de ICD no grave tras amoxicilina-ácido clavulánico. Hay acceso a todos los fármacos. Según IDSA/SHEA 2021, ¿cuál es el tratamiento sugerido?",
+      "alternativas": [
+        {
+          "texto": "Metronidazol 500 mg c/8 h VO por 10 días",
+          "explicacion": "Metronidazol queda solo para cuando no hay acceso a vancomicina ni fidaxomicina."
+        },
+        {
+          "texto": "Vancomicina 125 mg c/6 h EV por 10 días",
+          "explicacion": "La vancomicina EV no llega al lumen colónico; para ICD se usa por vía oral."
+        },
+        {
+          "texto": "Vancomicina 500 mg c/6 h VO más metronidazol EV",
+          "explicacion": "Es el esquema de la ICD fulminante."
+        },
+        {
+          "texto": "Rifaximina 400 mg c/8 h por 20 días",
+          "explicacion": "La rifaximina se usa después de vancomicina en recurrencias múltiples, no como tratamiento inicial."
+        },
+        {
+          "texto": "Fidaxomicina 200 mg c/12 h VO por 10 días",
+          "explicacion": "Correcta. La actualización 2021 sugiere fidaxomicina sobre vancomicina en el primer episodio; vancomicina sigue siendo aceptable."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "idsa2021",
+        "seccion": "Recomendación I",
+        "respaldo": "En el primer episodio de ICD se sugiere fidaxomicina en vez de un curso estándar de vancomicina; la vancomicina sigue siendo una alternativa aceptable.",
+        "cita": "For patients with an initial CDI episode, we suggest using fidaxomicin rather than a standard course of vancomycin",
+        "enlace": "https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/"
+      },
+      "puntoClave": "Primer episodio: fidaxomicina 200 mg c/12 h por 10 días; vancomicina 125 mg c/6 h es alternativa."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-05",
+      "enunciado": "Según IDSA/SHEA 2017, ¿en qué situación es aceptable usar metronidazol oral para tratar la ICD?",
+      "alternativas": [
+        {
+          "texto": "Primer episodio no grave cuando no hay acceso a vancomicina ni fidaxomicina",
+          "explicacion": "Correcta. Es el único escenario en que se sugiere metronidazol, 500 mg c/8 h por 10 días."
+        },
+        {
+          "texto": "Primer episodio grave con creatinina de 2,1 mg/dL",
+          "explicacion": "En la forma grave se usa vancomicina o fidaxomicina."
+        },
+        {
+          "texto": "Primera recurrencia si el episodio inicial se trató con metronidazol",
+          "explicacion": "En ese caso se usa vancomicina estándar 10 días, no un segundo curso de metronidazol."
+        },
+        {
+          "texto": "Segunda recurrencia, como curso prolongado de supresión",
+          "explicacion": "Se evitan los cursos repetidos o prolongados por neurotoxicidad acumulativa."
+        },
+        {
+          "texto": "ICD fulminante, como monoterapia oral",
+          "explicacion": "En la forma fulminante el metronidazol va EV y siempre junto a vancomicina."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendación XXIX",
+        "respaldo": "Donde el acceso a vancomicina o fidaxomicina es limitado, se sugiere metronidazol solo para el primer episodio no grave, evitando cursos repetidos o prolongados.",
+        "cita": "we suggest using metronidazole for an initial episode of nonsevere CDI only",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Metronidazol oral: solo primer episodio no grave y sin acceso a vancomicina ni fidaxomicina."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-06",
+      "enunciado": "Hombre de 79 años con primera recurrencia de ICD 4 semanas después de un curso estándar de vancomicina. Según IDSA/SHEA 2021, ¿cuál es la opción sugerida?",
+      "alternativas": [
+        {
+          "texto": "Metronidazol 500 mg c/8 h VO por 14 días",
+          "explicacion": "Metronidazol no se recomienda en recurrencias por menor respuesta."
+        },
+        {
+          "texto": "Trasplante de microbiota fecal de inmediato",
+          "explicacion": "El TMF se reserva para recurrencias múltiples tras fracaso de tratamientos antibióticos."
+        },
+        {
+          "texto": "Fidaxomicina, en esquema estándar o en pulso extendido",
+          "explicacion": "Correcta. En recurrencias se sugiere fidaxomicina (estándar o pulso extendido) sobre vancomicina estándar."
+        },
+        {
+          "texto": "Vancomicina 125 mg c/6 h asociada a rifampicina",
+          "explicacion": "Agregar rifampicina no ha mostrado disminuir nuevas recurrencias."
+        },
+        {
+          "texto": "Observación sin tratamiento antibiótico específico",
+          "explicacion": "Una recurrencia confirmada debe tratarse."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "idsa2021",
+        "seccion": "Recomendación II",
+        "respaldo": "En episodios recurrentes se sugiere fidaxomicina, en esquema estándar o en pulso extendido, en vez de un curso estándar de vancomicina; en la primera recurrencia, vancomicina en dosis decreciente y pulsos o estándar son alternativas aceptables.",
+        "cita": "In patients with recurrent CDI episodes, we suggest fidaxomicin (standard or extended-pulsed regimen) rather than a standard course of vancomycin",
+        "enlace": "https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/"
+      },
+      "puntoClave": "Recurrencia: fidaxomicina estándar o en pulso extendido; vancomicina decreciente y en pulsos es alternativa."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-07",
+      "enunciado": "Según IDSA/SHEA 2017, ¿cuándo corresponde ofrecer trasplante de microbiota fecal en ICD?",
+      "alternativas": [
+        {
+          "texto": "En todo primer episodio grave",
+          "explicacion": "El primer episodio se trata con antibióticos."
+        },
+        {
+          "texto": "En la primera recurrencia, como alternativa a fidaxomicina",
+          "explicacion": "En la primera recurrencia se usan antibióticos."
+        },
+        {
+          "texto": "En ICD fulminante con íleo, antes de iniciar vancomicina",
+          "explicacion": "Hay datos limitados de TMF en ICD grave refractaria; no reemplaza el tratamiento inicial."
+        },
+        {
+          "texto": "Tras fracaso de tratamientos antibióticos adecuados de al menos 2 recurrencias",
+          "explicacion": "Correcta. El panel recomienda intentar antibióticos en al menos 2 recurrencias (3 episodios) antes de ofrecer TMF."
+        },
+        {
+          "texto": "Como prevención en pacientes que reciben antibióticos de alto riesgo",
+          "explicacion": "No es una medida de prevención primaria."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendación XXXI y Tabla 1 (nota c)",
+        "respaldo": "El TMF se recomienda en recurrencias múltiples con fracaso de tratamientos antibióticos adecuados; el panel opina que deben intentarse antibióticos en al menos 2 recurrencias (3 episodios) antes de ofrecerlo.",
+        "cita": "appropriate antibiotic treatments for at least 2 recurrences (ie, 3 CDI episodes) should be tried",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "TMF: tras fracaso antibiótico de al menos 2 recurrencias (3 episodios)."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-08",
+      "enunciado": "En un servicio con un brote de ICD, ¿qué método de higiene de manos recomienda IDSA/SHEA 2017 antes y después de atender a estos pacientes?",
+      "alternativas": [
+        {
+          "texto": "Solución de alcohol gel, por ser más rápida",
+          "explicacion": "En brotes se prefiere agua y jabón porque el alcohol no elimina bien las esporas."
+        },
+        {
+          "texto": "Agua y jabón de preferencia sobre el alcohol gel",
+          "explicacion": "Correcta. En brotes o hiperendemia se prefiere agua y jabón por su mayor eficacia para remover esporas."
+        },
+        {
+          "texto": "Solo guantes, sin higiene de manos posterior",
+          "explicacion": "La higiene de manos se hace también después de retirar los guantes."
+        },
+        {
+          "texto": "Clorhexidina alcohólica en todos los casos",
+          "explicacion": "No es lo recomendado; se prefiere agua y jabón."
+        },
+        {
+          "texto": "Alcohol gel seguido de guantes estériles",
+          "explicacion": "No es lo recomendado; en brotes se prefiere agua y jabón."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendación XVII",
+        "respaldo": "En brotes o hiperendemia se prefiere la higiene de manos con agua y jabón en vez de productos con alcohol, por su mayor eficacia para eliminar esporas.",
+        "cita": "perform hand hygiene with soap and water preferentially instead of alcohol-based hand hygiene products",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Brote de ICD: higiene de manos con agua y jabón (las esporas resisten el alcohol)."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 71 años, diabética. Hace 5 semanas tuvo ICD tratada con vancomicina oral 10 días, con resolución de la diarrea. Ahora consulta por 4 deposiciones líquidas diarias de 2 días de evolución, sin fiebre. PA 124/70 mmHg, abdomen blando. Leucocitos 9.800/mm³, creatinina 0,9 mg/dL. No ha usado laxantes. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Test en deposiciones que incluya detección de toxina",
+          "explicacion": "Correcta. La recurrencia sintomática se confirma con un nuevo test, idealmente con toxina, porque la colonización persistente es frecuente."
+        },
+        {
+          "texto": "Ningún examen: tratar empíricamente como recurrencia",
+          "explicacion": "El tratamiento empírico sin confirmar la recurrencia se desaconseja."
+        },
+        {
+          "texto": "Colonoscopía con biopsia de mucosa colónica",
+          "explicacion": "No es el primer estudio; la recurrencia se confirma en deposiciones."
+        },
+        {
+          "texto": "Tomografía de abdomen y pelvis con contraste",
+          "explicacion": "Sin signos de gravedad ni de complicación no aporta al diagnóstico."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Sección IX (Summary of the Evidence)",
+        "respaldo": "La recurrencia de síntomas tras un tratamiento exitoso debe evaluarse con un nuevo test, idealmente con detección de toxina; el tratamiento empírico sin confirmación se desaconseja.",
+        "cita": "Empiric treatment, that is without confirmatory testing of suspected recurrence, is discouraged",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Sospecha de recurrencia: confirmar con test que incluya toxina antes de tratar."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 68 años hospitalizado por neumonía, en tratamiento con ceftriaxona desde hace 6 días. Inicia 5 deposiciones líquidas en 24 h, sin laxantes. Temperatura 37,6 °C, leucocitos 12.300/mm³, creatinina 1,0 mg/dL. El laboratorio informa GDH positiva y toxina A/B negativa. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Repetir la toxina A/B en una nueva muestra en 48 horas",
+          "explicacion": "No se repite el test dentro de 7 días en el mismo episodio; el rendimiento es muy bajo."
+        },
+        {
+          "texto": "Cultivo de deposiciones para bacterias enteropatógenas",
+          "explicacion": "No resuelve la discordancia GDH/toxina."
+        },
+        {
+          "texto": "NAAT (PCR de genes de toxina) como prueba árbitro",
+          "explicacion": "Correcta. Ante GDH positiva y toxina negativa, el algoritmo usa la NAAT como árbitro."
+        },
+        {
+          "texto": "Calprotectina fecal para confirmar colitis",
+          "explicacion": "No hay datos suficientes para usar biomarcadores fecales en el diagnóstico de ICD."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendación VII y Figura 2",
+        "respaldo": "Entre los algoritmos recomendados está GDH + toxina, con NAAT como árbitro cuando los resultados son discordantes.",
+        "cita": "GDH plus toxin, arbitrated by nucleic acid amplification test [NAAT]; or NAAT plus toxin",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "GDH positiva con toxina negativa: NAAT como árbitro."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 83 años con ICD diagnosticada hace 2 días. Presenta distensión abdominal, ausencia de ruidos hidroaéreos y PA 78/45 mmHg que requiere noradrenalina. Leucocitos 27.000/mm³, creatinina 2,4 mg/dL, lactato 3,1 mmol/L. Radiografía: íleo sin perforación. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Fidaxomicina 200 mg c/12 h por sonda nasogástrica",
+          "explicacion": "La fidaxomicina no es el esquema de la ICD fulminante."
+        },
+        {
+          "texto": "Vancomicina 125 mg c/6 h VO más metronidazol oral",
+          "explicacion": "La dosis de vancomicina es insuficiente y con íleo el metronidazol debe ir EV."
+        },
+        {
+          "texto": "Metronidazol 500 mg c/8 h EV como monoterapia",
+          "explicacion": "El metronidazol EV se usa junto a vancomicina, no solo."
+        },
+        {
+          "texto": "Vancomicina 500 mg c/6 h por sonda y rectal, más metronidazol EV",
+          "explicacion": "Correcta. ICD fulminante con íleo: vancomicina oral o por sonda y rectal, más metronidazol 500 mg c/8 h EV, con evaluación quirúrgica."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendación XXX",
+        "respaldo": "En la ICD fulminante se usa vancomicina oral 500 mg c/6 h; si hay íleo se agrega vancomicina rectal, y el metronidazol EV se administra junto a la vancomicina, en especial si hay íleo.",
+        "cita": "Intravenously administered metronidazole should be administered together with oral or rectal vancomycin, particularly if ileus is present",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Fulminante con íleo: vancomicina 500 mg c/6 h por boca o sonda + rectal + metronidazol EV."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 62 años que completó 10 días de vancomicina oral por un primer episodio de ICD. Desde el día 4 tiene deposiciones formadas, sin dolor abdominal. Su médico tratante solicitó una PCR de C. difficile en deposiciones al terminar el tratamiento, que resulta positiva. Leucocitos 7.200/mm³. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Iniciar fidaxomicina por fracaso de tratamiento",
+          "explicacion": "No hay fracaso: la paciente está asintomática."
+        },
+        {
+          "texto": "No tratar y no repetir estudios en ausencia de síntomas",
+          "explicacion": "Correcta. No hay valor en el test de cura; muchos pacientes siguen positivos tras un tratamiento exitoso."
+        },
+        {
+          "texto": "Prolongar vancomicina hasta negativizar la PCR",
+          "explicacion": "No se trata la colonización y no se busca negativizar la PCR."
+        },
+        {
+          "texto": "Derivar para trasplante de microbiota fecal",
+          "explicacion": "El TMF es para recurrencias múltiples, no para una PCR positiva en asintomáticos."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Sección IX (Summary of the Evidence)",
+        "respaldo": "No hay valor clínico en repetir el test para establecer curación; más del 60% de los pacientes puede seguir positivo tras un tratamiento exitoso.",
+        "cita": "there is no clinical value in repeat CDI testing to establish cure",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "No existe test de cura en ICD: una PCR positiva en asintomático no se trata."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "infecto-clostridioides-difficile-e01",
+      "tipo": "vf",
+      "afirmacion": "El riesgo de ICD aumenta durante el tratamiento antibiótico y se mantiene hasta 3 meses después de suspenderlo.",
+      "verdadero": true,
+      "explicacion": "La alteración de la microbiota es duradera; el riesgo máximo ocurre durante el tratamiento y el primer mes.",
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Risk Factors for Disease",
+        "respaldo": "La alteración de la microbiota por antibióticos es duradera y el riesgo de ICD sube durante la terapia y en los 3 meses siguientes a suspenderla.",
+        "cita": "risk of CDI increases both during therapy and in the 3-month period following cessation of therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Riesgo de ICD: durante el antibiótico y hasta 3 meses después."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-e02",
+      "tipo": "vf",
+      "afirmacion": "Las precauciones de contacto pueden suspenderse en cuanto se inicia el tratamiento antibiótico de la ICD.",
+      "verdadero": false,
+      "explicacion": "Falso. Se mantienen al menos 48 h después de resuelta la diarrea, y hasta el alta si las tasas siguen altas.",
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendación XVI",
+        "respaldo": "Las precauciones de contacto se mantienen al menos 48 horas después de resuelta la diarrea.",
+        "cita": "Continue contact precautions for at least 48 hours after diarrhea has resolved",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Aislamiento de contacto hasta ≥48 h sin diarrea."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-e03",
+      "tipo": "vf",
+      "afirmacion": "Si un paciente con ICD grave requiere cirugía, se recomienda colectomía subtotal con preservación del recto.",
+      "verdadero": true,
+      "explicacion": "Es la cirugía recomendada; la ileostomía en asa con lavado colónico y vancomicina anterógrada es una alternativa.",
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendación XXX.2",
+        "respaldo": "Si el manejo quirúrgico es necesario en pacientes gravemente enfermos, se recomienda colectomía subtotal con preservación del recto.",
+        "cita": "If surgical management is necessary for severely ill patients, perform subtotal colectomy with preservation of the rectum",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Cirugía en ICD fulminante: colectomía subtotal preservando el recto."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-e04",
+      "tipo": "vf",
+      "afirmacion": "IDSA/SHEA 2017 recomienda suspender los IBP como medida probada para prevenir la ICD.",
+      "verdadero": false,
+      "explicacion": "Falso. Los IBP innecesarios siempre se suspenden, pero no hay evidencia suficiente para retirarlos como medida de prevención.",
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendación XXVI",
+        "respaldo": "Existe asociación epidemiológica entre IBP e ICD y los IBP innecesarios deben suspenderse siempre, pero no hay evidencia suficiente para suspenderlos como medida preventiva.",
+        "cita": "there is an epidemiologic association between proton pump inhibitor (PPI) use and CDI, and unnecessary PPIs should always be discontinued",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "IBP: suspender los innecesarios; no hay recomendación de retirarlos como prevención."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-e05",
+      "tipo": "cifra",
+      "texto": "En el primer episodio de ICD, la vancomicina oral se indica en dosis de 125 mg cada ___ horas por 10 días.",
+      "correcta": "6",
+      "distractores": [
+        "8",
+        "12",
+        "24"
+      ],
+      "explicacion": "Son 125 mg 4 veces al día por 10 días; la fidaxomicina es 200 mg dos veces al día.",
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendación XXIX",
+        "respaldo": "La dosis es vancomicina 125 mg oral 4 veces al día o fidaxomicina 200 mg dos veces al día, por 10 días.",
+        "cita": "The dosage is vancomycin 125 mg orally 4 times per day or fidaxomicin 200 mg twice daily for 10 days",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Vancomicina 125 mg c/6 h VO por 10 días."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-e06",
+      "tipo": "cifra",
+      "texto": "En la ICD fulminante, la vancomicina oral se indica en dosis de ___ mg cada 6 horas.",
+      "correcta": "500",
+      "distractores": [
+        "125",
+        "250",
+        "1000"
+      ],
+      "explicacion": "Se cuadruplica la dosis del episodio habitual; si hay íleo se agregan 500 mg rectales c/6 h y metronidazol EV.",
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendación XXX.1",
+        "respaldo": "En la ICD fulminante la vancomicina se da en dosis de 500 mg oral 4 veces al día, más 500 mg rectal c/6 h si hay íleo.",
+        "cita": "The vancomycin dosage is 500 mg orally 4 times per day",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Fulminante: vancomicina 500 mg c/6 h."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-e07",
+      "tipo": "cifra",
+      "texto": "Un recuento de leucocitos de ___/mm³ o más define ICD grave según IDSA/SHEA 2017.",
+      "correcta": "15.000",
+      "distractores": [
+        "10.000",
+        "12.000",
+        "20.000"
+      ],
+      "explicacion": "El otro criterio es creatinina >1,5 mg/dL; basta uno.",
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Tabla 1",
+        "respaldo": "La ICD grave se apoya en leucocitos ≥15.000 o creatinina >1,5 mg/dL.",
+        "cita": "Leukocytosis with a white blood cell count of ≥15000 cells/mL or a serum creatinine level >1.5 mg/dL",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Grave: leucocitos ≥15.000/mm³ o creatinina >1,5 mg/dL."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada examen con su característica según IDSA/SHEA 2017.",
+      "pares": [
+        [
+          "GDH",
+          "Antígeno común, poco específico"
+        ],
+        [
+          "Toxina A/B por inmunoensayo",
+          "Baja sensibilidad"
+        ],
+        [
+          "NAAT",
+          "Detecta genes de toxina"
+        ],
+        [
+          "Neutralización de citotoxicidad",
+          "Sensible, específico y laborioso"
+        ]
+      ],
+      "explicacion": "La GDH está en cepas toxigénicas y no toxigénicas; la toxina por inmunoensayo es poco sensible; la NAAT detecta genes (también en portadores).",
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Sección VII y Tabla 3",
+        "respaldo": "La GDH es un antígeno presente en cepas toxigénicas y no toxigénicas, por lo que carece de especificidad y debe combinarse con un test de toxina.",
+        "cita": "Since this antigen is present in both toxigenic and nontoxigenic strains, GDH immunoassays lack specificity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "GDH tamiza, la toxina confirma enfermedad y la NAAT arbitra."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada escenario con el tratamiento que indica IDSA/SHEA 2017.",
+      "pares": [
+        [
+          "Fulminante con íleo",
+          "Agregar vancomicina rectal"
+        ],
+        [
+          "No grave sin vancomicina ni fidaxomicina",
+          "Metronidazol oral 10 días"
+        ],
+        [
+          "Primera recurrencia tras metronidazol",
+          "Vancomicina estándar 10 días"
+        ],
+        [
+          "Recurrencias múltiples con fracaso antibiótico",
+          "Trasplante de microbiota fecal"
+        ]
+      ],
+      "explicacion": "Cada escenario tiene una indicación propia; tras un primer episodio tratado con metronidazol, la recurrencia se trata con vancomicina estándar.",
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendaciones XXIX-XXXI",
+        "respaldo": "Si el primer episodio se trató con metronidazol, la primera recurrencia se trata con un curso estándar de vancomicina de 10 días en vez de un segundo curso de metronidazol.",
+        "cita": "Treat a first recurrence of CDI with a standard 10-day course of vancomycin rather than a second course of metronidazole",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Nunca repetir metronidazol en recurrencias."
+    },
+    {
+      "id": "infecto-clostridioides-difficile-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena las etapas del esquema de vancomicina oral en dosis decreciente y pulsos.",
+      "pasos": [
+        "125 mg cada 6 horas por 10 a 14 días",
+        "125 mg cada 12 horas por una semana",
+        "125 mg cada 24 horas por una semana",
+        "125 mg cada 2-3 días por 2-8 semanas"
+      ],
+      "explicacion": "El descenso progresivo y los pulsos buscan controlar las formas vegetativas mientras se recupera la microbiota.",
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Sección XXXI (Summary of the Evidence)",
+        "respaldo": "Tras 125 mg 4 veces al día por 10-14 días, la vancomicina se da 125 mg dos veces al día por una semana, una vez al día por una semana y luego cada 2 o 3 días por 2 a 8 semanas.",
+        "cita": "125 mg 2 times per day for a week, 125 mg once per day for a week",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6018983/"
+      },
+      "puntoClave": "Vancomicina decreciente: c/6 h → c/12 h → c/24 h → c/2-3 días."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "infecto-clostridioides-difficile-t01",
+      "frente": "¿Antibióticos de mayor riesgo de ICD?",
+      "reverso": "Cefalosporinas de 3.ª-4.ª generación, quinolonas, carbapenémicos y clindamicina.",
+      "ref": "idsa2017"
+    },
+    {
+      "id": "infecto-clostridioides-difficile-t02",
+      "frente": "¿Criterios de ICD fulminante?",
+      "reverso": "Hipotensión o shock, íleo o megacolon.",
+      "ref": "idsa2017"
+    },
+    {
+      "id": "infecto-clostridioides-difficile-t03",
+      "frente": "¿Esquema de fidaxomicina en pulso extendido?",
+      "reverso": "200 mg c/12 h los días 1 a 5, luego 200 mg día por medio los días 7 a 25.",
+      "ref": "idsa2021"
+    },
+    {
+      "id": "infecto-clostridioides-difficile-t04",
+      "frente": "¿Vancomicina rectal en ICD fulminante con íleo?",
+      "reverso": "500 mg en ~100 mL de SF como enema de retención cada 6 h.",
+      "ref": "idsa2017"
+    },
+    {
+      "id": "infecto-clostridioides-difficile-t05",
+      "frente": "¿Datos de laboratorio que orientan a cirugía precoz en ICD?",
+      "reverso": "Leucocitos en ascenso ≥25.000/mm³ o lactato en ascenso ≥5 mmol/L.",
+      "ref": "idsa2017"
+    },
+    {
+      "id": "infecto-clostridioides-difficile-t06",
+      "frente": "¿Esquema de vancomicina seguida de rifaximina?",
+      "reverso": "Vancomicina 125 mg c/6 h por 10 días y luego rifaximina 400 mg c/8 h por 20 días.",
+      "ref": "idsa2017"
+    },
+    {
+      "id": "infecto-clostridioides-difficile-t07",
+      "frente": "¿Qué proporción recurre tras vancomicina?",
+      "reverso": "Alrededor del 25% tiene al menos un nuevo episodio; la recurrencia es menor con fidaxomicina.",
+      "ref": "idsa2017"
+    },
+    {
+      "id": "infecto-clostridioides-difficile-t08",
+      "frente": "¿Sigue disponible el bezlotoxumab?",
+      "reverso": "No: el fabricante discontinuó su comercialización; la UE retiró la autorización en 2026.",
+      "ref": "ema2026"
+    }
+  ]
+}

@@ -1,0 +1,860 @@
+{
+  "id": "infecto-hantavirus-leptospirosis",
+  "especialidad": "Infectología",
+  "tema": "Hantavirus y leptospirosis",
+  "orden": 11,
+  "fuentes": [
+    {
+      "id": "minsal2013",
+      "sociedad": "MINSAL (Chile)",
+      "guia": "Guía clínica de prevención, diagnóstico y tratamiento del síndrome cardiopulmonar por hantavirus",
+      "anio": 2013,
+      "url": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf"
+    },
+    {
+      "id": "epihanta",
+      "sociedad": "MINSAL, Departamento de Epidemiología (Chile)",
+      "guia": "Síndrome cardiopulmonar por hantavirus: definiciones de caso, diagnóstico y vigilancia (Circular B51/24 de 2012)",
+      "anio": 2018,
+      "url": "https://epi.minsal.cl/hantavirus-definiciones-de-caso/"
+    },
+    {
+      "id": "informe2024",
+      "sociedad": "MINSAL, Departamento de Epidemiología (Chile)",
+      "guia": "Informe epidemiológico anual hantavirus 2024",
+      "anio": 2025,
+      "url": "https://epi.minsal.cl/wp-content/uploads/2025/10/Informe_Epidemiologico_Hantavirus_2024.pdf"
+    },
+    {
+      "id": "epi2026",
+      "sociedad": "MINSAL, Departamento de Epidemiología (Chile)",
+      "guia": "Hantavirus: situación epidemiológica, actualización 2026 (SE 46)",
+      "anio": 2026,
+      "url": "https://epi.minsal.cl/hantavirus-situacion-epidemiologica/"
+    },
+    {
+      "id": "epilepto",
+      "sociedad": "MINSAL, Departamento de Epidemiología (Chile)",
+      "guia": "Leptospirosis: agente, definiciones de caso, diagnóstico y vigilancia (Circular B51/10 de 2009)",
+      "anio": 2022,
+      "url": "https://epi.minsal.cl/leptospirosis/"
+    },
+    {
+      "id": "ops2008",
+      "sociedad": "OPS/OMS",
+      "guia": "Leptospirosis humana: guía para el diagnóstico, vigilancia y control (versión en español de la guía OMS/ILS 2003)",
+      "anio": 2008,
+      "url": "https://paho.org/sites/default/files/WHO-Guia-Lepto-2003-Spa.pdf"
+    },
+    {
+      "id": "cdc2026",
+      "sociedad": "CDC (EE. UU.)",
+      "guia": "Clinical Overview of Leptospirosis (tratamiento antibiótico)",
+      "anio": 2026,
+      "url": "https://www.cdc.gov/leptospirosis/hcp/clinical-overview/index.html"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "En Chile el síndrome cardiopulmonar por hantavirus (SCPH) lo causa el virus Andes, un virus ARN de la familia Bunyaviridae cuyo reservorio es el ratón de cola larga (Oligoryzomys longicaudatus), presente desde Atacama hasta Magallanes. El contagio ocurre sobre todo por inhalación de aerosoles de heces, orina y saliva del roedor; la transmisión persona a persona es excepcional y afecta principalmente a la pareja del caso índice, con mayor viremia antes del inicio de los síntomas. En la fase cardiopulmonar, citoquinas y otros mediadores actúan sobre el endotelio alvéolo-capilar y probablemente sobre el miocardio: aumenta bruscamente la permeabilidad vascular, aparece edema pulmonar no cardiogénico con hipovolemia y una depresión miocárdica marcada, y el paciente puede caer en shock cardiogénico refractario. La leptospirosis es una zoonosis bacteriana (espiroquetas del género Leptospira): los animales portadores, sobre todo roedores, eliminan la bacteria por la orina y el hombre se infecta por contacto con piel lesionada o mucosas con agua, lodo o tierra contaminados. El daño del endotelio de pequeños vasos explica la nefritis intersticial, la ictericia sin necrosis hepatocelular, la trombocitopenia y la hemorragia pulmonar.",
+      "esquema": [
+        "Hantavirus: inhalación de excretas del ratón de cola larga → incubación habitual de 1 a 3 semanas (7 a 45 días)",
+        "Pródromo febril de 1 a 6 días → fase cardiopulmonar: fuga capilar pulmonar, hipovolemia y depresión miocárdica → shock",
+        "Leptospirosis: orina animal en agua o tierra → entrada por piel o mucosas → daño endotelial → riñón, hígado, pulmón y plaquetas (síndrome de Weil)"
+      ],
+      "fuente": [
+        "minsal2013",
+        "epilepto",
+        "ops2008"
+      ],
+      "seccion": "Guía MINSAL 2013, secciones 1.1 y 3.2; OPS/OMS, Patogénesis"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Caso sospechoso de hantavirus (MINSAL): fiebre, mialgias, cefalea y síntomas gastrointestinales con trombocitopenia o radiografía de tórax con infiltrado intersticial, más actividades de riesgo o exposición a roedores silvestres en las 6 semanas previas. También es caso sospechoso el SDRA inexplicado en una persona previamente sana o la muerte con edema pulmonar no cardiogénico sin causa.",
+        "Fase prodrómica (1 a 6 días): fiebre, mialgias, cefalea, náuseas, vómitos, dolor abdominal. El hemograma es el examen más útil: plaquetas <150.000/mm³, leucocitosis con desviación a izquierda, inmunoblastos (linfocitos atípicos) >10% y hemoconcentración.",
+        "Fase cardiopulmonar: tos, disnea e hipotensión de inicio brusco por fuga capilar pulmonar; la letalidad es cercana al 30-40% y la mayoría de las muertes ocurre en las primeras 24 a 48 h de esta fase. Convalecencia de hasta 3 meses.",
+        "Sospechar hanta es una emergencia: notificación obligatoria e inmediata a la SEREMI (DS 7/2019) y traslado precoz a un centro con UPC aunque el paciente esté estable.",
+        "Diagnóstico diferencial: influenza, neumonía atípica, sepsis, leptospirosis, rickettsiosis, pielonefritis y abdomen agudo. La tríada hemoconcentración, leucocitosis y plaquetopenia es muy rara en la neumonía comunitaria.",
+        "Epidemiología chilena: endemia estacional con ~70% de los casos entre noviembre y marzo; casos desde Valparaíso hasta Aysén. Letalidad de 24% en 2024 y de 40% en 2026 (58 casos a la SE 46).",
+        "Caso sospechoso de leptospirosis (MINSAL): fiebre brusca, cefalea y mialgias (sobre todo pantorrillas y región lumbar) más irritación conjuntival, irritación meníngea, insuficiencia renal, ictericia, hemorragias, arritmia o disnea, con exposición a orina animal, agua o lodo contaminados.",
+        "Leptospirosis: ~90% es un cuadro febril leve y autolimitado; ~10% es enfermedad de Weil (falla renal, pulmonar o hepática con ictericia, diátesis hemorrágica, trombocitopenia o colapso circulatorio), con letalidad de 5 a 40%. Incubación de 1 a 2 semanas (rango 2 a 30 días)."
+      ],
+      "fuente": [
+        "minsal2013",
+        "epihanta",
+        "informe2024",
+        "epi2026",
+        "epilepto"
+      ],
+      "seccion": "Guía MINSAL 2013, sección 3.2; definiciones de caso MINSAL (circulares B51/24 y B51/10)"
+    },
+    "estudio": {
+      "puntos": [
+        "Todas las muestras de casos sospechosos de hanta se envían al ISP o a laboratorios reconocidos por el ISP para confirmación, cualquiera sea el resultado local.",
+        "La IgM aparece recién a fines del pródromo o al inicio de la fase cardiopulmonar: un test rápido o ELISA negativo precoz no descarta y el paciente sigue en observación. La RT-PCR en sangre es sensible incluso en el pródromo.",
+        "No se recomienda hacer serología ni test rápido a expuestos asintomáticos.",
+        "Leptospirosis: ELISA IgM en el ISP como diagnóstico presuntivo (los anticuerpos no se detectan en la primera semana); la MAT confirma y exige muestras pareadas. Un 10% no seroconvierte a los 30 días, por lo que se envían muestras seriadas."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Hemograma con frotis",
+            "Plaquetas <150.000, inmunoblastos >10%, leucocitosis con desviación a izquierda, hemoconcentración"
+          ],
+          [
+            "Radiografía de tórax",
+            "Normal o infiltrado intersticial uni o bilateral; luego edema no cardiogénico con silueta cardíaca normal"
+          ],
+          [
+            "Test rápido IgM hanta (laboratorio local)",
+            "Diagnóstico presuntivo; negativo precoz no descarta"
+          ],
+          [
+            "IgM o RT-PCR en ISP o laboratorio reconocido",
+            "Confirma el caso de hantavirus"
+          ],
+          [
+            "Gases arteriales y lactato",
+            "pH <7,25 y lactato >2 mmol/L son signos de alarma"
+          ],
+          [
+            "Leptospirosis: ELISA IgM y MAT en ISP",
+            "MAT con muestras pareadas confirma; enviar muestras seriadas si la primera es negativa"
+          ]
+        ]
+      },
+      "fuente": [
+        "minsal2013",
+        "epihanta",
+        "epilepto"
+      ],
+      "seccion": "Guía MINSAL 2013, Métodos diagnósticos y signos de alarma; MINSAL, Leptospirosis: diagnóstico"
+    },
+    "tratamiento": {
+      "puntos": [
+        "SCPH: no hay antiviral eficaz. El tratamiento es soporte circulatorio y respiratorio en UPC, y puede requerir ECMO para evitar la muerte.",
+        "Signos de alarma (traslado inmediato a UPC de alta complejidad): taquicardia, polipnea, hipotensión, leucocitos >20.000/mm³, hematocrito >45%, plaquetas <50.000/mm³, inmunoblastos >45%, pH <7,25 y lactato >2 mmol/L.",
+        "No esperar a estabilizar antes del traslado. Con FiO₂ ≥50% o inestabilidad, intubar, sedar y relajar antes del traslado. El umbral para intubar es bajo: un paciente hipotenso con livideces o acidosis láctica se intuba aunque sature 100%.",
+        "Fluidos: uso muy restrictivo (la fuga capilar hace que el volumen empeore la oxigenación); preferir Ringer lactato; no perseguir metas de PVC ni de diuresis; aceptar la oliguria; no usar diuréticos. En la intubación, bolo de 250 mL y no más de 500 mL en total.",
+        "Drogas vasoactivas: adrenalina en la intubación y estabilización (noradrenalina es alternativa); dobutamina con noradrenalina en el SCPH moderado ya estabilizado. Se desaconsejan dopamina y fenilefrina.",
+        "Ventilación protectora: VT 6 mL/kg de peso predicho, plateau ≤30 cmH₂O, driving pressure <16 cmH₂O y bloqueo neuromuscular las primeras 48 h.",
+        "ECMO veno-arterial es la modalidad de elección (el veno-venoso no da soporte circulatorio). Considerar con IC <2,5 L/min/m², lactato >4 mmol/L o hipoperfusión pese a adrenalina, VM y BNM; con conexión precoz en un centro con experiencia la mortalidad del shock grave puede bajar a la mitad.",
+        "No se recomienda ribavirina ni corticoides en dosis altas. La guía sí sugiere hidrocortisona en dosis de estrés (50 mg c/6 h o 100 mg c/8 h) si los vasopresores superan 0,2-0,3 µg/kg/min.",
+        "Si no se puede distinguir de una neumonía: cefalosporina de tercera generación más macrólido o fluoroquinolona, y suspender al confirmar SCPH.",
+        "Leptospirosis: iniciar antibiótico apenas se sospecha, idealmente antes del quinto día, sin esperar el laboratorio. Casos graves: penicilina EV en dosis altas (CDC: penicilina G 1,5 millones U c/6 h o ceftriaxona 1 g c/24 h). Casos leves: doxiciclina 100 mg VO c/12 h por 7 días (alternativas amoxicilina, ampicilina o azitromicina). Puede ocurrir reacción de Jarisch-Herxheimer; la falla renal se maneja con diálisis."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Fiebre, mialgias y trombocitopenia con exposición rural o a roedores en 6 semanas: sospecha de hantavirus"
+        },
+        {
+          "paso": "Notificación inmediata, muestra a ISP y traslado precoz a centro con UPC sin esperar estabilizar ni confirmar"
+        },
+        {
+          "si": "Signos de alarma, shock o FiO₂ ≥50%",
+          "entonces": "Intubar, adrenalina o noradrenalina, BNM y fluidos mínimos",
+          "sino": "Monitoreo estricto en UPC con O₂ para SaO₂ >90% y sin sobrecarga de volumen"
+        },
+        {
+          "si": "IC <2,5 L/min/m², lactato >4 mmol/L o hipoperfusión pese a adrenalina, VM y BNM",
+          "entonces": "ECMO veno-arterial",
+          "sino": "Mantener soporte y vigilar el lactato cada 2 h"
+        }
+      ],
+      "fuente": [
+        "minsal2013",
+        "ops2008",
+        "cdc2026"
+      ],
+      "seccion": "Guía MINSAL 2013, sección 3.3 (Tratamiento); OPS/OMS, Tratamiento con antibióticos; CDC, Treatment"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Seguimiento después del alta por al menos 6 meses en todo SCPH: secuelas oculares, auditivas (hipoacusia sensorioneural), renales (proteinuria, menor clearance), respiratorias y de salud mental.",
+        "Síndrome post-SCPH: menor capacidad física, fatigabilidad, trastorno del sueño y alteración de la difusión que pueden durar meses.",
+        "Contactos y expuestos de un caso: seguimiento clínico considerando el período de incubación máximo (6 semanas); el mayor riesgo es para la pareja sexual. No hacer serología a expuestos asintomáticos.",
+        "Personal de salud: precauciones estándar más precauciones de gotitas, idealmente aislamiento los primeros 7 días o mientras haya síntomas.",
+        "Prevención: ventilar recintos cerrados al menos 30 minutos, no barrer en seco, desmalezar 30 m alrededor de la vivienda y usar mascarilla, antiparras y guantes al limpiar.",
+        "Leptospirosis: puede haber fatiga prolongada y uveítis tardía; es enfermedad profesional (Ley 16.744) y de notificación inmediata."
+      ],
+      "fuente": [
+        "minsal2013",
+        "ops2008",
+        "epilepto"
+      ],
+      "seccion": "Guía MINSAL 2013, secciones 3.1 y 3.4; OPS/OMS, Secuelas a largo plazo"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "infecto-hantavirus-leptospirosis-01",
+      "enunciado": "Hombre de 30 años consulta por fiebre y mialgias. Hace un tiempo limpió una bodega cerrada en un predio rural de Los Lagos. Según la guía MINSAL 2013, ¿cuál es el período de incubación habitual del hantavirus?",
+      "alternativas": [
+        {
+          "texto": "2 a 5 días, con rango de 1 a 7 días",
+          "explicacion": "Es demasiado corto; el virus Andes tiene una incubación larga."
+        },
+        {
+          "texto": "1 a 2 semanas, con rango de 2 a 30 días",
+          "explicacion": "Es el período de incubación de la leptospirosis, no del hantavirus."
+        },
+        {
+          "texto": "1 a 3 semanas, con rango de 7 a 45 días",
+          "explicacion": "Correcta. Es lo que describe la guía; por eso se pregunta por exposición en las 6 semanas previas."
+        },
+        {
+          "texto": "24 a 72 horas tras la exposición",
+          "explicacion": "Corresponde a infecciones de incubación muy corta, no al hantavirus."
+        },
+        {
+          "texto": "4 a 8 semanas, con rango de hasta 6 meses",
+          "explicacion": "Excede lo descrito; se han visto casos a los 40-45 días, no meses después."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Sección 1.1, Descripción y epidemiología",
+        "respaldo": "La incubación es difícil de precisar, pero suele ser de 1 a 3 semanas, con un rango de 7 a 45 días; en estudios chilenos la mediana fue 18 días.",
+        "cita": "El período de incubación es difícil de precisar, aunque frecuentemente fluctúa entre 1 y 3 semanas",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=10"
+      },
+      "puntoClave": "Hantavirus: incubación habitual de 1 a 3 semanas (7 a 45 días); preguntar exposición en las 6 semanas previas."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-02",
+      "enunciado": "Mujer de 36 años con SCPH confirmado, en UCI. Tiene PAM de 58 mmHg pese a noradrenalina en dosis crecientes, livideces en rodillas y lactato en ascenso. La oximetría marca 97% con mascarilla de alto flujo. Según la guía MINSAL, ¿qué corresponde respecto de la vía aérea?",
+      "alternativas": [
+        {
+          "texto": "Mantener oxigenoterapia, porque la saturación es normal",
+          "explicacion": "En el SCPH el criterio de intubación puede ser solo circulatorio, aunque la oximetría sea normal."
+        },
+        {
+          "texto": "Probar ventilación no invasiva durante 24 horas",
+          "explicacion": "La VMNI solo se considera en UCI con evaluación en un máximo de 2 horas, y con hipotensión y livideces no corresponde."
+        },
+        {
+          "texto": "Esperar que la PaFi baje de 200 para intubar",
+          "explicacion": "Esperar la caída de la oxigenación retrasa el soporte en una enfermedad de evolución fulminante."
+        },
+        {
+          "texto": "Intubar y conectar a ventilación mecánica ahora",
+          "explicacion": "Correcta. Hipotensión refractaria, livideces y lactato en alza indican intubar aunque sature bien."
+        },
+        {
+          "texto": "Administrar 2 L de cristaloides antes de decidir",
+          "explicacion": "Los fluidos agresivos empeoran el edema pulmonar; la guía limita el volumen a 500 mL en la intubación."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Sección 3.3, Indicación de intubación y ventilación mecánica",
+        "respaldo": "Por la progresión rápida y la falla circulatoria concomitante, el umbral de intubación es más bajo: el criterio puede ser solo circulatorio, y un paciente hipotenso con livideces o acidosis láctica se intuba aunque la oximetría marque 100%.",
+        "cita": "El criterio puede ser exclusivamente circulatorio, con independencia de la oxigenación.",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=31"
+      },
+      "puntoClave": "SCPH: hipotensión con livideces o acidosis láctica es indicación de intubar aunque la saturación sea normal."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-03",
+      "enunciado": "Hombre de 27 años con SCPH en shock, ya intubado. Según la guía MINSAL, ¿cuál es la estrategia de fluidos recomendada?",
+      "alternativas": [
+        {
+          "texto": "Cristaloides 30 mL/kg en la primera hora, como en el shock séptico",
+          "explicacion": "En el SCPH la fuga capilar pulmonar hace que el volumen sea ineficaz y empeore la oxigenación."
+        },
+        {
+          "texto": "Uso muy restrictivo, con Ringer lactato y sin metas de precarga",
+          "explicacion": "Correcta. La guía pide un uso restrictivo y cauteloso, prefiere Ringer lactato y no persigue PVC ni diuresis."
+        },
+        {
+          "texto": "Albúmina para mantener el volumen intravascular",
+          "explicacion": "La albúmina del aspirado traqueal iguala a la plasmática: los coloides pueden terminar en el alvéolo."
+        },
+        {
+          "texto": "Volumen hasta PVC de 8 mmHg y diuresis de 0,5 mL/kg/h",
+          "explicacion": "Los parámetros de precarga siempre indicarán hipovolemia; perseguirlos precipita más edema pulmonar."
+        },
+        {
+          "texto": "Furosemida en infusión para reducir el edema pulmonar",
+          "explicacion": "La guía no recomienda diuréticos en el SCPH."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Sección 3.3, Manejo de fluidos",
+        "respaldo": "La fuga capilar pulmonar hace que los fluidos no restablezcan la volemia efectiva y deterioren la oxigenación. La guía recomienda un uso muy restrictivo, sugiere Ringer lactato, no persigue metas de precarga y no recomienda diuréticos.",
+        "cita": "Por lo anterior se recomienda un uso muy restrictivo y cauteloso de los fluidos intravenosos como herramienta de reanimación.",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=35"
+      },
+      "puntoClave": "SCPH: fluidos muy restrictivos, Ringer lactato, sin metas de PVC ni diuresis y sin diuréticos."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-04",
+      "enunciado": "Según la guía MINSAL 2013, ¿qué fármaco vasoactivo se desaconseja en el síndrome cardiopulmonar por hantavirus?",
+      "alternativas": [
+        {
+          "texto": "Adrenalina en infusión",
+          "explicacion": "Es la droga recomendada en la intubación y en el SCPH grave por su efecto inótropo y vasopresor."
+        },
+        {
+          "texto": "Noradrenalina en infusión",
+          "explicacion": "Es una alternativa razonable a la adrenalina."
+        },
+        {
+          "texto": "Dobutamina asociada a noradrenalina",
+          "explicacion": "Es una opción en el SCPH moderado ya estabilizado con adrenalina."
+        },
+        {
+          "texto": "Adrenalina más noradrenalina ante taquicardia extrema",
+          "explicacion": "La guía permite asociar noradrenalina para bajar la dosis de adrenalina si hay taquicardia o arritmias."
+        },
+        {
+          "texto": "Dopamina",
+          "explicacion": "Correcta. La guía desaconseja la dopamina y los vasopresores puros como la fenilefrina."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Sección 3.3, Recomendaciones para el uso de DVA",
+        "respaldo": "Se recomienda adrenalina en la intubación y estabilización, con noradrenalina como alternativa; dobutamina más noradrenalina en el SCPH moderado. Se desaconsejan la dopamina y los vasopresores puros.",
+        "cita": "Se desaconseja el uso de dopamina y de vasopresores puros como la fenilefrina.",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=37"
+      },
+      "puntoClave": "SCPH: adrenalina o noradrenalina; evitar dopamina y fenilefrina."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-05",
+      "enunciado": "Según la guía MINSAL, ¿qué modalidad de soporte extracorpóreo es de elección en el SCPH con shock refractario?",
+      "alternativas": [
+        {
+          "texto": "ECMO veno-venoso",
+          "explicacion": "Oxigena y remueve CO₂, pero no da asistencia circulatoria; no está indicado en el SCPH."
+        },
+        {
+          "texto": "ECMO veno-arterial",
+          "explicacion": "Correcta. Da soporte circulatorio y respiratorio, que es lo que exige el shock cardiogénico del SCPH."
+        },
+        {
+          "texto": "Balón de contrapulsación intraaórtico",
+          "explicacion": "La guía no lo propone; el soporte de elección es el ECMO veno-arterial."
+        },
+        {
+          "texto": "Hemofiltración venovenosa continua",
+          "explicacion": "Se usa si hay falla renal aguda, no como soporte del shock."
+        },
+        {
+          "texto": "Remoción extracorpórea de CO₂",
+          "explicacion": "No corrige la falla circulatoria, que es lo que determina la muerte en el SCPH."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Sección 3.3, Indicación de circulación extracorpórea",
+        "respaldo": "El ECMO veno-arterial entrega asistencia circulatoria y respiratoria, por lo que es la forma de elección en el SCPH; el veno-venoso solo oxigena.",
+        "cita": "asistencia circulatoria y respiratoria y por tanto es la forma de ECMO de elección en pacientes con SCPH",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=38"
+      },
+      "puntoClave": "SCPH refractario: ECMO veno-arterial, nunca veno-venoso."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-06",
+      "enunciado": "Respecto de las terapias farmacológicas específicas en el síndrome cardiopulmonar por hantavirus, la guía MINSAL 2013:",
+      "alternativas": [
+        {
+          "texto": "No recomienda ribavirina ni corticoides en dosis altas",
+          "explicacion": "Correcta. Ambas recomendaciones negativas tienen grado A; el tratamiento es de soporte en UPC."
+        },
+        {
+          "texto": "Recomienda ribavirina EV precoz en la fase prodrómica",
+          "explicacion": "Un ensayo controlado de ribavirina en SCPH se suspendió por falta de efectividad."
+        },
+        {
+          "texto": "Recomienda metilprednisolona en dosis altas en la fase cardiopulmonar",
+          "explicacion": "La guía no recomienda corticoides EV en dosis altas porque no mejoran el desenlace."
+        },
+        {
+          "texto": "Recomienda oseltamivir empírico hasta descartar influenza",
+          "explicacion": "La guía no lo plantea; ante la duda con neumonía propone cefalosporina de tercera generación más macrólido o quinolona."
+        },
+        {
+          "texto": "Recomienda diuréticos de asa para el edema pulmonar",
+          "explicacion": "La guía no recomienda diuréticos en el SCPH."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Recomendaciones clave de tratamiento",
+        "respaldo": "No se recomienda ribavirina, porque no hay evidencia de beneficio, ni corticoides EV en dosis altas, porque no mejoran el desenlace del SCPH.",
+        "cita": "NO se recomienda el uso de Rivabirina en pacientes con SCPH ya que no existe evidencia",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=8"
+      },
+      "puntoClave": "SCPH: sin antiviral eficaz; no ribavirina ni corticoides en dosis altas."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-07",
+      "enunciado": "Hombre de 45 años, trabajador de un criadero de cerdos, con fiebre de inicio brusco, mialgias en pantorrillas e inyección conjuntival de 3 días. Según la guía OPS/OMS de leptospirosis, ¿cuándo debe iniciarse el antibiótico?",
+      "alternativas": [
+        {
+          "texto": "Al recibir una ELISA IgM positiva",
+          "explicacion": "La serología suele ser negativa la primera semana; esperarla retrasa el tratamiento."
+        },
+        {
+          "texto": "Solo si la MAT confirma seroconversión",
+          "explicacion": "La MAT requiere muestras pareadas y tarda semanas."
+        },
+        {
+          "texto": "Solo si aparece ictericia o falla renal",
+          "explicacion": "El antibiótico se indica también en los casos leves, idealmente antes del quinto día."
+        },
+        {
+          "texto": "De inmediato ante la sospecha, sin esperar el laboratorio",
+          "explicacion": "Correcta. La guía indica partir apenas se sospecha y nunca esperar los resultados."
+        },
+        {
+          "texto": "Después del quinto día, cuando el antibiótico es más eficaz",
+          "explicacion": "Es al revés: el beneficio es mayor antes del quinto día de enfermedad."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ops2008",
+        "seccion": "II. Presentación clínica y tratamiento, Tratamiento con antibióticos",
+        "respaldo": "El antibiótico debe iniciarse apenas se sospecha leptospirosis, idealmente antes del quinto día. No se deben esperar los resultados del laboratorio porque la serología se positiviza cerca de una semana después y los cultivos tardan semanas.",
+        "cita": "Los médicos nunca deben esperar los resultados del laboratorio para empezar el tratamiento con antibióticos",
+        "enlace": "https://paho.org/sites/default/files/WHO-Guia-Lepto-2003-Spa.pdf#page=17"
+      },
+      "puntoClave": "Leptospirosis: antibiótico ante la sospecha, sin esperar serología."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-08",
+      "enunciado": "Según el Departamento de Epidemiología del MINSAL, ¿qué caracteriza a la forma grave de leptospirosis (enfermedad de Weil)?",
+      "alternativas": [
+        {
+          "texto": "Meningitis aséptica sin compromiso de otros órganos, en la mayoría de los casos",
+          "explicacion": "La meningitis aséptica es frecuente en la fase inmune, pero no define la enfermedad de Weil."
+        },
+        {
+          "texto": "Falla renal, pulmonar o hepática con ictericia, hemorragias o colapso circulatorio",
+          "explicacion": "Correcta. Ocurre en ~10% de los casos, con letalidad de 5 a 40% que aumenta con la edad."
+        },
+        {
+          "texto": "Edema pulmonar con hemoconcentración e inmunoblastos >10%",
+          "explicacion": "Es el perfil del síndrome cardiopulmonar por hantavirus."
+        },
+        {
+          "texto": "Cuadro gripal autolimitado de 5 a 7 días",
+          "explicacion": "Es la forma leve, que corresponde al 90% de los casos."
+        },
+        {
+          "texto": "Hepatitis con necrosis hepatocelular masiva y transaminasas sobre 5.000",
+          "explicacion": "La ictericia de la leptospirosis se debe a daño capilar, sin necrosis hepatocelular."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "epilepto",
+        "seccion": "Leptospirosis, Agente etiológico (formas clínicas)",
+        "respaldo": "La enfermedad severa o de Weil cursa con falla renal, pulmonar o hepática, con ictericia, diátesis hemorrágica, trombocitopenia o colapso circulatorio; ocurre en el 10% de los casos con letalidad de 5 a 40%.",
+        "cita": "Con falla renal, pulmonar o hepática, acompañada de ictericia, diátesis hemorrágica, trombocitopenia o colapso circulatorio.",
+        "enlace": "https://epi.minsal.cl/leptospirosis-agente-etiologico/"
+      },
+      "puntoClave": "Weil = leptospirosis grave: ictericia, falla renal, hemorragia (incluida pulmonar) y trombocitopenia."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 34 años, trabajador forestal de la Región de Los Ríos, sin antecedentes. Hace 3 semanas desmalezó un galpón abandonado. Consulta en una posta rural por 3 días de fiebre, mialgias, cefalea y vómitos. PA 105/65 mmHg, FC 108 lpm, saturación 95% ambiental. Hemograma: plaquetas 88.000/mm³, hematocrito 47%, leucocitos 13.500/mm³ con desviación a izquierda e inmunoblastos 14%. Radiografía de tórax con infiltrado intersticial bilateral leve. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Tomar test rápido de IgM y decidir el traslado según el resultado",
+          "explicacion": "La IgM puede ser negativa en el pródromo; la guía no condiciona el traslado al test."
+        },
+        {
+          "texto": "Hospitalizar en sala básica con hidratación EV generosa",
+          "explicacion": "La sobrecarga de volumen aumenta la mortalidad, y el paciente debe ir a un centro con UPC."
+        },
+        {
+          "texto": "Notificar y trasladar de inmediato a un centro con UPC",
+          "explicacion": "Correcta. Cumple la definición de caso sospechoso y tiene hematocrito >45%: es una emergencia."
+        },
+        {
+          "texto": "Iniciar ribavirina EV y observar por 24 horas",
+          "explicacion": "La ribavirina no se recomienda y observar retrasa un traslado que no debe postergarse."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Recomendaciones clave de diagnóstico y tratamiento",
+        "respaldo": "Todo paciente con sospecha de hantavirus debe trasladarse lo antes posible a un centro con UPC; la sospecha es una emergencia y no se debe esperar a estabilizar. Los resultados locales no condicionan el envío de muestras al ISP.",
+        "cita": "debe ser trasladado lo más precozmente posible a un centro que cuente con Unidad de Paciente Crítico (UPC).",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=8"
+      },
+      "puntoClave": "Sospecha de hanta: notificar y trasladar de inmediato a UPC, sin esperar la serología."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 41 años, agricultora de Ñuble, sin antecedentes. Tras lluvias intensas limpió un canal de regadío inundado. Consulta por 5 días de fiebre, cefalea, mialgias intensas en pantorrillas y ojos rojos sin secreción. Al examen: ictericia leve, PA 110/70 mmHg, sin apremio respiratorio. Bilirrubina total 4,2 mg/dL, creatinina 2,1 mg/dL, plaquetas 95.000/mm³, hematocrito 38%. Radiografía de tórax normal. ¿El examen que corresponde solicitar para confirmar el diagnóstico es?",
+      "alternativas": [
+        {
+          "texto": "Test rápido de IgM para hantavirus",
+          "explicacion": "Sin hemoconcentración, con radiografía normal e ictericia con falla renal, el cuadro orienta a leptospirosis."
+        },
+        {
+          "texto": "ELISA IgM y MAT en el ISP, con muestras seriadas",
+          "explicacion": "Correcta. La MAT es el estándar de oro y requiere muestras pareadas; la ELISA es el tamizaje."
+        },
+        {
+          "texto": "Hemocultivos y urocultivo convencionales",
+          "explicacion": "Las leptospiras no crecen en cultivos de rutina; el diagnóstico en Chile es serológico en el ISP."
+        },
+        {
+          "texto": "RT-PCR para virus Andes en sangre",
+          "explicacion": "Confirma hantavirus, que es poco probable con este perfil."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "epilepto",
+        "seccion": "Leptospirosis, Diagnóstico",
+        "respaldo": "El ISP hace ELISA IgM a toda muestra sospechosa y MAT a las positivas. La MAT es el estándar de oro y mide seroconversión, por lo que necesita muestras de fase aguda y convaleciente.",
+        "cita": "Es considerada el “gold standard” para el diagnóstico de laboratorio de Leptospira.",
+        "enlace": "https://epi.minsal.cl/leptospirosis-diagnostico/"
+      },
+      "puntoClave": "Leptospirosis: ELISA IgM y MAT pareada en el ISP; la MAT confirma."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 28 años con SCPH confirmado, trasladado a un centro con ECMO. Está intubado, con bloqueo neuromuscular y adrenalina a 0,35 µg/kg/min. PAM 58 mmHg, índice cardíaco 1,8 L/min/m², lactato 6,2 mmol/L y livideces generalizadas. Radiografía con edema alveolar bilateral. Sin enfermedades crónicas. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Conectar a ECMO veno-venoso",
+          "explicacion": "El veno-venoso no da soporte circulatorio, que es lo que falla en este paciente."
+        },
+        {
+          "texto": "Bolo de 2 L de cristaloides hasta PVC de 8 mmHg",
+          "explicacion": "Los fluidos agravan el edema pulmonar sin mejorar la perfusión en el SCPH."
+        },
+        {
+          "texto": "Metilprednisolona en dosis altas",
+          "explicacion": "La guía no recomienda corticoides en dosis altas en el SCPH."
+        },
+        {
+          "texto": "Conectar a ECMO veno-arterial",
+          "explicacion": "Correcta. Hipoperfusión, IC <2,5 y lactato >4 pese a adrenalina, VM y BNM son indicación de ECMO veno-arterial."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Sección 3.2, Compromiso cardio-respiratorio; Sección 3.3, Indicación de ECMO",
+        "respaldo": "Los pacientes que pese a adrenalina, VM y BNM mantienen IC <2,5 L/min/m², lactato >4 mmol/L e hipoperfusión tienen mortalidad muy alta y deben considerarse para ECMO; la conexión precoz a ECMO veno-arterial en un centro con experiencia puede reducir la muerte a la mitad.",
+        "cita": "En los casos de shock grave la conexión precoz a ECMO en un centro con experiencia puede disminuir en 50%",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=26"
+      },
+      "puntoClave": "SCPH con IC <2,5, lactato >4 e hipoperfusión pese a adrenalina, VM y BNM: ECMO veno-arterial."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años, trabajador agrícola de la Región de Valparaíso, que riega con agua de acequia. Consulta por 6 días de fiebre, mialgias y orina oscura. PA 100/60 mmHg, ictérico, con hemoptisis escasa. Creatinina 3,0 mg/dL, bilirrubina 7,5 mg/dL, plaquetas 60.000/mm³. Radiografía con infiltrados alveolares parcheados. Se notifica como caso sospechoso de leptospirosis. ¿El tratamiento de elección es?",
+      "alternativas": [
+        {
+          "texto": "Hospitalizar y penicilina EV en dosis altas",
+          "explicacion": "Correcta. Es una leptospirosis grave: la guía indica penicilina EV en dosis altas y soporte, con diálisis si la requiere."
+        },
+        {
+          "texto": "Doxiciclina 100 mg cada 12 horas oral y control ambulatorio",
+          "explicacion": "La doxiciclina oral es para casos leves; este paciente tiene falla renal, ictericia y hemoptisis."
+        },
+        {
+          "texto": "Esperar la MAT antes de iniciar antibióticos",
+          "explicacion": "Nunca se espera el laboratorio; la MAT tarda semanas."
+        },
+        {
+          "texto": "Ribavirina EV y soporte en UCI",
+          "explicacion": "La ribavirina no tiene rol en leptospirosis, que es bacteriana."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ops2008",
+        "seccion": "II. Presentación clínica y tratamiento, Antibióticos",
+        "respaldo": "Los casos severos se tratan con penicilina EV en dosis altas y los menos severos con antibióticos orales como amoxicilina, ampicilina, doxiciclina o eritromicina. El CDC indica penicilina G 1,5 millones U EV c/6 h o ceftriaxona 1 g EV diaria en la forma grave.",
+        "cita": "Los casos severos de leptospirosis deben ser tratados con altas dosis de penicilina endovenosa.",
+        "enlace": "https://paho.org/sites/default/files/WHO-Guia-Lepto-2003-Spa.pdf#page=17"
+      },
+      "puntoClave": "Leptospirosis grave: penicilina EV en dosis altas (alternativa ceftriaxona); leve: doxiciclina oral."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "infecto-hantavirus-leptospirosis-e01",
+      "tipo": "vf",
+      "afirmacion": "En Chile, alrededor del 70% de los casos de hantavirus se concentra entre noviembre y marzo.",
+      "verdadero": true,
+      "explicacion": "La enfermedad es endémica y estacional, de primavera y verano.",
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Sección 1.1, Epidemiología: situación en Chile",
+        "respaldo": "La presentación es estacional en primavera-verano y alrededor del 70% de los casos ocurre entre noviembre y marzo.",
+        "cita": "con una presentación de tipo estacional en primavera-verano, concentrándose alrededor de 70% de los casos entre noviembre y marzo",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=10"
+      },
+      "puntoClave": "Hanta en Chile: ~70% de los casos entre noviembre y marzo."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-e02",
+      "tipo": "vf",
+      "afirmacion": "El personal de salud que atiende a un caso sospechoso de hantavirus debe usar aislamiento aéreo con respirador N95.",
+      "verdadero": false,
+      "explicacion": "La guía indica precauciones estándar más precauciones de gotitas, por 7 días desde el ingreso o mientras haya síntomas.",
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Sección 3.1, Personal de salud asistencial",
+        "respaldo": "Las medidas para el personal de salud son las precauciones estándar más precauciones de gotitas; no se ha demostrado transmisión nosocomial del virus Andes en Chile.",
+        "cita": "en el personal de salud corresponden a las Precauciones Estándar más precauciones de gotitas",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=20"
+      },
+      "puntoClave": "Hanta en el hospital: precauciones estándar más gotitas, no aéreas."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-e03",
+      "tipo": "vf",
+      "afirmacion": "Ante sospecha de hantavirus en un hospital de baja complejidad, no se debe esperar a estabilizar al paciente antes de trasladarlo.",
+      "verdadero": true,
+      "explicacion": "Esperar retrasa el traslado y aumenta el riesgo de sobrehidratar al paciente.",
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Recomendaciones clave de tratamiento",
+        "respaldo": "Se recomienda no esperar la estabilización antes del traslado por el retraso que provoca y por el riesgo de sobrehidratación.",
+        "cita": "Se recomienda NO esperar a estabilizar al paciente previo al traslado debido al retraso que esto provocaría.",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=8"
+      },
+      "puntoClave": "Hanta: trasladar sin esperar a estabilizar."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-e04",
+      "tipo": "vf",
+      "afirmacion": "En leptospirosis, una ELISA IgM negativa en la primera semana de enfermedad descarta el diagnóstico.",
+      "verdadero": false,
+      "explicacion": "En la primera semana los anticuerpos aún no se detectan; se toma una serología basal y luego muestras pareadas.",
+      "fuente": {
+        "ref": "epilepto",
+        "seccion": "Leptospirosis, Diagnóstico (ELISA IgM)",
+        "respaldo": "Los anticuerpos IgM no son detectables en la primera semana con las pruebas de rutina, por lo que se recomienda serología basal y pareamiento posterior.",
+        "cita": "dado que, en la primera semana de infección, los anticuerpos circulantes no son detectables por las pruebas serológicas de rutina",
+        "enlace": "https://epi.minsal.cl/leptospirosis-diagnostico/"
+      },
+      "puntoClave": "Leptospirosis: serología negativa precoz no descarta; pedir muestras pareadas."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-e05",
+      "tipo": "cifra",
+      "texto": "La guía MINSAL recomienda seguir a los pacientes con SCPH después del alta por al menos ___ meses.",
+      "correcta": "6",
+      "distractores": [
+        "3",
+        "12",
+        "24"
+      ],
+      "explicacion": "El seguimiento busca secuelas oculares, auditivas, renales, respiratorias y de salud mental.",
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Recomendaciones clave de seguimiento",
+        "respaldo": "Se recomienda seguimiento posterior al alta de al menos 6 meses por posibles secuelas.",
+        "cita": "Se recomienda el seguimiento posterior al alta de a lo menos 6",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=8"
+      },
+      "puntoClave": "Post-SCPH: control por al menos 6 meses."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-e06",
+      "tipo": "cifra",
+      "texto": "Al intubar a un paciente con SCPH, la guía MINSAL indica un bolo de 250 mL de cristaloide y no más de ___ mL de fluidos en total.",
+      "correcta": "500",
+      "distractores": [
+        "250",
+        "1.000",
+        "2.000"
+      ],
+      "explicacion": "La fuga capilar pulmonar hace que el volumen empeore la oxigenación sin mejorar la perfusión.",
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Sección 3.3, Consideraciones prácticas en la intubación",
+        "respaldo": "Durante la inducción se administra un bolo de 250 mL de cristaloide y no más de 500 mL en total.",
+        "cita": "como bolo rápido durante la inducción. No administrar más de 500 ml de fluidos en total.",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=32"
+      },
+      "puntoClave": "Intubación en SCPH: máximo 500 mL de fluidos."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-e07",
+      "tipo": "cifra",
+      "texto": "En leptospirosis, el período de incubación es de 1 a 2 semanas, con un rango de 2 a ___ días.",
+      "correcta": "30",
+      "distractores": [
+        "14",
+        "45",
+        "60"
+      ],
+      "explicacion": "Es más corta que la del hantavirus, que llega a 45 días.",
+      "fuente": {
+        "ref": "epilepto",
+        "seccion": "Leptospirosis, Agente etiológico",
+        "respaldo": "El período de incubación es de 1 a 2 semanas, con un rango de 2 a 30 días.",
+        "cita": "El período de incubación es de 1 a 2 semanas (rango 2 a 30 días).",
+        "enlace": "https://epi.minsal.cl/leptospirosis-agente-etiologico/"
+      },
+      "puntoClave": "Leptospirosis: incubación de 1 a 2 semanas (2 a 30 días)."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada elemento con lo que le corresponde según el MINSAL y la OPS.",
+      "pares": [
+        [
+          "Reservorio del virus Andes",
+          "Ratón de cola larga"
+        ],
+        [
+          "Confirmación de hantavirus",
+          "IgM o PCR en ISP"
+        ],
+        [
+          "Confirmación de leptospirosis",
+          "Microaglutinación (MAT)"
+        ],
+        [
+          "Leptospirosis grave",
+          "Penicilina EV en dosis altas"
+        ]
+      ],
+      "explicacion": "El hantavirus se confirma con IgM o PCR y la leptospirosis con MAT, ambas en el ISP o laboratorios reconocidos.",
+      "fuente": {
+        "ref": "epihanta",
+        "seccion": "Hantavirus, Definiciones de caso (caso confirmado)",
+        "respaldo": "El caso confirmado de hantavirus demuestra infección aguda por IgM positiva o PCR en el ISP o laboratorios reconocidos por el ISP.",
+        "cita": "Caso sospechoso que ha sido confirmado por laboratorio, que demuestra infección aguda por Hantavirus (IgM positiva o PCR)",
+        "enlace": "https://epi.minsal.cl/hantavirus-definiciones-de-caso/"
+      },
+      "puntoClave": "Hanta: IgM o PCR; leptospirosis: MAT."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada parámetro con su umbral de alarma en sospecha de hantavirus.",
+      "pares": [
+        [
+          "Leucocitos",
+          "Más de 20.000/mm³"
+        ],
+        [
+          "Hematocrito",
+          "Más de 45%"
+        ],
+        [
+          "Plaquetas",
+          "Menos de 50.000/mm³"
+        ],
+        [
+          "pH sanguíneo",
+          "Menor de 7,25"
+        ]
+      ],
+      "explicacion": "Junto con taquicardia, polipnea, hipotensión, inmunoblastos >45% y lactato >2 mmol/L, obligan al traslado inmediato a UPC de alta complejidad.",
+      "fuente": {
+        "ref": "minsal2013",
+        "seccion": "Recomendaciones clave de tratamiento (signos de alarma)",
+        "respaldo": "Son signos de alarma la leucocitosis >20.000, el hematocrito >45%, las plaquetas <50.000, los inmunoblastos >45%, el pH <7,25 y el lactato >2 mmol/L.",
+        "cita": "Leucocitosis >20.000/ml, Hematocrito >45 %, Plaquetas < 50.000, Inmunoblastos >45 %, PH sanguíneo < 7,25",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2015/02/Gu%C3%ADa-HANTA-completa.pdf#page=8"
+      },
+      "puntoClave": "Alarma en hanta: leucocitos >20.000, Hto >45%, plaquetas <50.000, pH <7,25, lactato >2."
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena la evolución natural de la infección por hantavirus.",
+      "pasos": [
+        "Inhalación de excretas de roedor silvestre",
+        "Incubación, habitualmente de 1 a 3 semanas",
+        "Fase prodrómica febril de 1 a 6 días",
+        "Fase cardiopulmonar: tos, disnea e hipotensión bruscas",
+        "Convalecencia de hasta 3 meses"
+      ],
+      "explicacion": "Las muertes se concentran en las primeras 24 a 48 h de la fase cardiopulmonar.",
+      "fuente": {
+        "ref": "epihanta",
+        "seccion": "Hantavirus, Diagnóstico (signos y síntomas)",
+        "respaldo": "Tras un pródromo de 1 a 6 días sigue la fase cardiopulmonar, con tos, disnea e inestabilidad hemodinámica bruscas; los sobrevivientes pasan a una convalecencia que puede durar 3 meses.",
+        "cita": "A la fase prodrómica le sigue la cardiopulmonar con aparición brusca de tos, dificultad respiratoria (disnea) e inestabilidad hemodinámica",
+        "enlace": "https://epi.minsal.cl/hantavirus-diagnostico/"
+      },
+      "puntoClave": "Hanta: incubación, pródromo, fase cardiopulmonar y convalecencia."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "infecto-hantavirus-leptospirosis-t01",
+      "frente": "¿Agente y reservorio del hantavirus en Chile?",
+      "reverso": "Virus Andes; ratón de cola larga (Oligoryzomys longicaudatus), presente de Atacama a Magallanes.",
+      "ref": "minsal2013"
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-t02",
+      "frente": "¿Cómo se transmite el hantavirus?",
+      "reverso": "Inhalación de aerosoles de heces, orina y saliva del roedor. Persona a persona es excepcional, sobre todo a la pareja.",
+      "ref": "minsal2013"
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-t03",
+      "frente": "¿Hemograma sugerente en el pródromo de hantavirus?",
+      "reverso": "Plaquetas <150.000, inmunoblastos >10%, leucocitosis con desviación a izquierda y hemoconcentración.",
+      "ref": "minsal2013"
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-t04",
+      "frente": "¿Letalidad reciente del hantavirus en Chile?",
+      "reverso": "24% en 2024 y 40% en 2026 (58 casos a la semana 46).",
+      "ref": "epi2026"
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-t05",
+      "frente": "¿Antibiótico si no se distingue hanta de neumonía?",
+      "reverso": "Cefalosporina de tercera generación más macrólido o fluoroquinolona; suspender al confirmar SCPH.",
+      "ref": "minsal2013"
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-t06",
+      "frente": "¿Cuándo usar hidrocortisona en el SCPH?",
+      "reverso": "Vasopresores >0,2-0,3 µg/kg/min: 50 mg c/6 h o 100 mg c/8 h. Y 24 h tras etomidato.",
+      "ref": "minsal2013"
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-t07",
+      "frente": "¿Cómo se notifican hantavirus y leptospirosis en Chile?",
+      "reverso": "Obligatoria e inmediata ante la sospecha a la SEREMI (DS 7/2019), y registro en Epivigila en 24 h.",
+      "ref": "epilepto"
+    },
+    {
+      "id": "infecto-hantavirus-leptospirosis-t08",
+      "frente": "¿Leptospirosis leve: tratamiento de elección?",
+      "reverso": "Doxiciclina 100 mg VO c/12 h por 7 días; alternativas amoxicilina, ampicilina o azitromicina.",
+      "ref": "cdc2026"
+    }
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "id": "infecto-antibioticos-resistencia",
+  "especialidad": "Infectología",
+  "tema": "Antibióticos y bacterias multirresistentes",
+  "orden": 6,
+  "fuentes": [
+    {
+      "id": "idsa2026amr",
+      "sociedad": "IDSA",
+      "guia": "Infectious Diseases Society of America 2026 Guidance on the Treatment of Antimicrobial-Resistant Gram-Negative Infections (Tamma et al., Clin Infect Dis 2026; versión 4.0, evidencia al 1 de marzo de 2026). Reemplaza a la versión 2024: todas las preguntas fueron revisadas",
+      "anio": 2026,
+      "url": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+    },
+    {
+      "id": "ops2026",
+      "sociedad": "OPS/OMS",
+      "guia": "Alerta epidemiológica: Emergencia de Enterobacterales productores de múltiples carbapenemasas en Latinoamérica y el Caribe (30 de noviembre de 2026). Epidemiología regional, incluida Chile, laboratorio, control de infecciones y tratamiento",
+      "anio": 2026,
+      "url": "https://www.paho.org/sites/default/files/2026/12/2026-nov-30-phe-alerta-enterobacterales-resistentes-es-final.pdf"
+    },
+    {
+      "id": "vanco2020",
+      "sociedad": "ASHP/IDSA/PIDS/SIDP",
+      "guia": "Therapeutic Monitoring of Vancomycin for Serious MRSA Infections: A Revised Consensus Guideline (Rybak et al. 2020). Resumen ejecutivo publicado en J Pediatric Infect Dis Soc 2020",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7358040/"
+    },
+    {
+      "id": "fda-meropenem",
+      "sociedad": "FDA (DailyMed)",
+      "guia": "Meropenem para inyección: información de prescripción aprobada por la FDA (sección 2.2, ajuste por función renal)",
+      "anio": 2026,
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a2a545e-b336-416a-be73-9e0a7ccf6177"
+    },
+    {
+      "id": "fda-levofloxacino",
+      "sociedad": "FDA (DailyMed)",
+      "guia": "Levofloxacino inyectable: información de prescripción aprobada por la FDA (advertencias de clase de las fluoroquinolonas y ajuste renal)",
+      "anio": 2026,
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=70c87464-1806-480a-8ebd-3f02987ff436"
+    },
+    {
+      "id": "fda-linezolid",
+      "sociedad": "FDA (DailyMed)",
+      "guia": "Linezolid: información de prescripción aprobada por la FDA (mielosupresión, neuropatía, síndrome serotoninérgico, insuficiencia renal)",
+      "anio": 2026,
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e70e63b-bfd5-478d-a8ee-8ba22c9efabd"
+    },
+    {
+      "id": "fda-daptomicina",
+      "sociedad": "FDA (DailyMed)",
+      "guia": "Daptomicina inyectable: información de prescripción aprobada por la FDA (neumonía, CPK, ajuste renal)",
+      "anio": 2025,
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b1a8885-2198-4a0e-8105-0c76c1cba6c2"
+    },
+    {
+      "id": "fda-ceftriaxona",
+      "sociedad": "FDA (DailyMed)",
+      "guia": "Ceftriaxona para inyección: información de prescripción aprobada por la FDA (dosis en insuficiencia renal y hepática)",
+      "anio": 2026,
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36c07ebf-b091-483e-b2c4-f0fc0c2b4186"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "En los bacilos gramnegativos la resistencia a betalactámicos depende sobre todo de betalactamasas. Las BLEE (en EE. UU. predomina CTX-M-15) inactivan la mayoría de las penicilinas, las cefalosporinas y el aztreonam, pero no los carbapenémicos; no afectan a quinolonas, cotrimoxazol ni aminoglucósidos, aunque los portadores suelen tener otras resistencias. La AmpC cromosómica inducible (E. cloacae, K. aerogenes, C. freundii, H. alvei) se dispara al exponerse a ciertos betalactámicos: un aislado sensible a ceftriaxona puede volverse resistente durante el tratamiento. Las carbapenemasas se dividen en serina-carbapenemasas (KPC, OXA-48-like) y metalobetalactamasas dependientes de zinc (NDM, VIM, IMP); los inhibidores avibactam, tazobactam y relebactam no tienen actividad frente a metalobetalactamasas. Hay resistencia a carbapenémicos sin carbapenemasa por BLEE o AmpC más pérdida de porinas. P. aeruginosa acumula pérdida de porinas (OprD), AmpC propia y bombas de eflujo; A. baumannii suma carbapenemasas OXA y cefalosporinasas; S. maltophilia es intrínsecamente resistente por las enzimas L1 (metalobetalactamasa) y L2 y por enzimas que inactivan aminoglucósidos.",
+      "esquema": [
+        "Presión antibiótica y transmisión entre pacientes (plásmidos, colonización intestinal prolongada)",
+        "Betalactamasas (BLEE, AmpC, carbapenemasas de serina o metalo), pérdida de porinas y eflujo",
+        "Infecciones por BLEE, AmpC, enterobacterias resistentes a carbapenémicos, P. aeruginosa DTR, Acinetobacter y S. maltophilia con pocas opciones"
+      ],
+      "fuente": ["idsa2026amr", "ops2026"],
+      "seccion": "IDSA 2026, introducciones de las secciones 1-6; OPS/OMS 2026, Antecedentes y Riesgo de diseminación"
+    },
+    "diagnostico": {
+      "puntos": [
+        "BLEE: la mayoría de los laboratorios no la mide; en E. coli, K. pneumoniae o K. oxytoca, una CIM de ceftriaxona ≥4 µg/mL se usa como subrogante.",
+        "AmpC inducible de riesgo moderado: E. cloacae complex, K. aerogenes, C. freundii y, por datos in vitro, H. alvei. Pueden informarse sensibles a ceftriaxona al inicio.",
+        "Enterobacteria resistente a carbapenémicos (ERC): resistente a al menos un carbapenémico o productora de carbapenemasa. Morganella, Proteus y Providencia tienen menor sensibilidad natural a imipenem, por lo que necesitan resistencia a otro carbapenémico para clasificarse como ERC.",
+        "P. aeruginosa multirresistente: no sensible a al menos un antibiótico de al menos tres clases. Con resistencia difícil de tratar (DTR): no sensible a aztreonam, cefepime, ceftazidima, ciprofloxacino, imipenem, levofloxacino, meropenem y piperacilina-tazobactam a la vez.",
+        "En ERC hay que identificar la familia de carbapenemasa (KPC, NDM, VIM, IMP, OXA-48-like) por inmunocromatografía multiplex o PCR: cambia la elección del antibiótico.",
+        "Informar la CIM y no solo la interpretación, y ampliar el antibiograma a aztreonam-avibactam (o sinergia ceftazidima-avibactam con aztreonam), cefiderocol, fosfomicina endovenosa y tigeciclina. La colistina se mide por microdilución en caldo.",
+        "Distinguir infección de colonización: los ERC se tratan solo si hay infección clínica.",
+        "SARM: asumir CIM de vancomicina de 1 mg/L; con CIM >1 mg/L es poco probable lograr el AUC objetivo con dosis habituales."
+      ],
+      "fuente": ["idsa2026amr", "ops2026", "vanco2020"],
+      "seccion": "IDSA 2026, secciones 1-4 y preguntas 2.1 y 4.4; OPS/OMS 2026, Detección en los laboratorios y Tratamiento antimicrobiano; vancomicina 2020, recomendación 5"
+    },
+    "estudio": {
+      "puntos": [
+        "La sospecha empírica de resistencia se basa en cultivos y antibiogramas de los 12 meses previos, antibióticos en los 3 meses previos y la epidemiología local.",
+        "En Latinoamérica, KPC fue la carbapenemasa más difundida, pero NDM aumentó hasta igualarla en algunos países y la coproducción más frecuente es KPC + NDM. Chile informó su primera detección de productores de OXA-48-like.",
+        "Con P. aeruginosa tratada con betalactámicos nuevos aparece resistencia en cerca del 20%: repetir el antibiograma si hay recaída o mala respuesta.",
+        "Ceftazidima-avibactam en infecciones por KPC: resistencia emergente en cerca de 10% de los casos, contra menos de 3% con imipenem-relebactam o meropenem-vaborbactam."
+      ],
+      "tabla": {
+        "columnas": ["Mecanismo o germen", "Cómo se reconoce", "Tratamiento preferido (IDSA 2026)"],
+        "filas": [
+          ["BLEE (E. coli, Klebsiella)", "CIM de ceftriaxona ≥4 µg/mL", "Fuera de la vía urinaria: carbapenémico"],
+          ["AmpC inducible (E. cloacae, K. aerogenes, C. freundii)", "Especie; puede ser sensible a ceftriaxona al inicio", "Cefepime si CIM ≤8 µg/mL"],
+          ["Carbapenemasa KPC", "Inmunocromatografía o PCR", "Ceftazidima-avibactam, meropenem-vaborbactam o imipenem-relebactam"],
+          ["Carbapenemasa NDM (metalo)", "Inmunocromatografía o PCR", "Aztreonam-avibactam o cefiderocol"],
+          ["OXA-48-like", "Inmunocromatografía o PCR", "Ceftazidima-avibactam"],
+          ["P. aeruginosa DTR", "No sensible a los 8 antipseudomónicos clásicos", "Ceftolozano-tazobactam (de elección en neumonía), ceftazidima-avibactam o imipenem-relebactam"],
+          ["A. baumannii resistente a carbapenémicos", "Carbapenemasas OXA", "Sulbactam-durlobactam más imipenem o meropenem"],
+          ["S. maltophilia", "Resistencia intrínseca (L1, L2)", "Cefiderocol en monoterapia"]
+        ]
+      },
+      "fuente": ["idsa2026amr", "ops2026"],
+      "seccion": "IDSA 2026, introducción y preguntas 1.3, 2.3, 3.4-3.6, 4.3, 4.5, 5.1 y 6.1; OPS/OMS 2026, Resumen de la situación"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Cistitis por BLEE: de preferencia nitrofurantoína, cotrimoxazol o aminoglucósido en dosis única (la guía suma gepotidacina, pivmecilinam y sulopenem). Fosfomicina oral es alternativa solo para E. coli. Quinolonas y carbapenémicos se reservan.",
+        "ITU complicada por BLEE: cotrimoxazol, ciprofloxacino o levofloxacino si son sensibles; si no, carbapenémico o cefepime-enmetazobactam. Piperacilina-tazobactam es alternativa solo sin gravedad crítica ni bacteriemia.",
+        "BLEE fuera de la vía urinaria: carbapenémico (ertapenem, meropenem o imipenem); meropenem o imipenem si el paciente está crítico o tiene hipoalbuminemia. Piperacilina-tazobactam no se sugiere aunque el antibiograma diga sensible (en un ensayo de 391 bacteriemias, la sobrevida a 30 días fue 88% con piperacilina-tazobactam y 96% con meropenem). Evitar cefepime.",
+        "Paso a oral en BLEE: ciprofloxacino, levofloxacino o cotrimoxazol si son sensibles y el paciente está estable y absorbe bien. No nitrofurantoína, fosfomicina ni amoxicilina-clavulánico en bacteriemia.",
+        "AmpC inducible: cefepime si la CIM es ≤8 µg/mL. No usar ceftriaxona (ni cefotaxima o ceftazidima) ni piperacilina-tazobactam en infección invasiva; si se partió con ceftriaxona en un cuadro no grave que mejora con el foco controlado, puede completarse.",
+        "ERC sin carbapenemasa, sensible a meropenem e imipenem pero no a ertapenem: meropenem o imipenem en infusión extendida.",
+        "KPC: ceftazidima-avibactam, meropenem-vaborbactam o imipenem-relebactam. NDM: aztreonam-avibactam o cefiderocol; si no hay aztreonam-avibactam, ceftazidima-avibactam más aztreonam. OXA-48-like: ceftazidima-avibactam. Tigeciclina y eravaciclina no sirven en bacteriemia ni ITU.",
+        "En ERC no se sugiere terapia combinada de rutina una vez confirmado un betalactámico activo. OPS/OMS: las polimixinas son último recurso por toxicidad y peores resultados.",
+        "P. aeruginosa sensible a betalactámicos clásicos y a carbapenémicos: preferir el no carbapenémico. Resistente a carbapenémicos pero sensible a clásicos: betalactámico clásico en dosis altas e infusión prolongada. DTR: ceftolozano-tazobactam (de elección en neumonía), ceftazidima-avibactam o imipenem-relebactam; cefiderocol alternativo. Si produce metalobetalactamasa: cefiderocol. Sin combinación si hay sensibilidad confirmada.",
+        "A. baumannii resistente a carbapenémicos: sulbactam-durlobactam más imipenem o meropenem. Si no está disponible, como puente: ampicilina-sulbactam en dosis alta (9 g/día de sulbactam) más otro agente (cefiderocol, minociclina o polimixina B).",
+        "S. maltophilia: cefiderocol en monoterapia de preferencia. Alternativas: cotrimoxazol, levofloxacino o minociclina, siempre en combinación, y aztreonam-avibactam, de preferencia combinado. Ceftazidima no sirve.",
+        "SARM: vancomicina con AUC 400-600 mg·h/L, carga de 20-35 mg/kg en críticos. Daptomicina no está indicada en neumonía. Linezolid: mielosupresión (hemograma semanal), neuropatía periférica y óptica sobre todo después de 28 días, y síndrome serotoninérgico con ISRS, IRSN, tricíclicos, triptanes u opioides.",
+        "Fluoroquinolonas: tendinitis y rotura tendínea, neuropatía periférica, efectos en SNC, exacerbación de miastenia, aneurisma y disección aórtica, disglicemia y QT largo.",
+        "Ajuste renal: meropenem con clearance ≤50 mL/min (26-50: dosis habitual c/12 h; 10-25: mitad c/12 h; <10: mitad c/24 h). Levofloxacino con clearance <50 mL/min. Daptomicina con clearance <30 mL/min: misma dosis c/48 h. Aminoglucósidos de eliminación casi solo renal. Sin ajuste: ceftriaxona (hasta 2 g/día) y linezolid."
+      ],
+      "algoritmo": [
+        { "paso": "Identificar germen, antibiograma con CIM y mecanismo; confirmar que es infección y no colonización" },
+        { "si": "BLEE fuera de la vía urinaria", "entonces": "Carbapenémico (meropenem o imipenem si está crítico o con hipoalbuminemia)", "sino": "Cistitis: nitrofurantoína o cotrimoxazol; ITU complicada: cotrimoxazol o quinolona si son sensibles" },
+        { "si": "Especie con AmpC inducible", "entonces": "Cefepime si CIM ≤8; evitar ceftriaxona y piperacilina-tazobactam", "sino": "Seguir según antibiograma" },
+        { "si": "Carbapenemasa KPC u OXA-48-like", "entonces": "Ceftazidima-avibactam (KPC: también meropenem-vaborbactam o imipenem-relebactam)", "sino": "Metalobetalactamasa (NDM): aztreonam-avibactam o cefiderocol" },
+        { "paso": "P. aeruginosa DTR: ceftolozano-tazobactam, ceftazidima-avibactam o imipenem-relebactam; A. baumannii: sulbactam-durlobactam más carbapenémico" },
+        { "paso": "Ajustar dosis a la función renal y pasar a oral si hay estabilidad, fármaco sensible y buena absorción" }
+      ],
+      "fuente": ["idsa2026amr", "ops2026", "vanco2020", "fda-meropenem", "fda-levofloxacino", "fda-linezolid", "fda-daptomicina", "fda-ceftriaxona"],
+      "seccion": "IDSA 2026, preguntas 1.1-6.6; OPS/OMS 2026, Tratamiento antimicrobiano; vancomicina 2020, recomendaciones 1 y 12; fichas FDA de meropenem 2.2, levofloxacino 2.3 y 5, linezolid 5 y 12.3, daptomicina 1.4 y 2.6, ceftriaxona"
+    },
+    "seguimiento": {
+      "puntos": [
+        "La duración en infecciones por gérmenes resistentes no tiene por qué diferir de la de gérmenes sensibles; sí importan el estado inmune, el control del foco y la respuesta.",
+        "Si el antibiograma muestra que el empírico era inactivo: en cistitis con mejoría clínica no hace falta cambiar; en las demás infecciones, cambiar a un fármaco activo y reevaluar la duración.",
+        "Pasar a oral cuando el germen es sensible a un oral adecuado, hay estabilidad hemodinámica, el fármaco llega al sitio y la absorción digestiva es suficiente.",
+        "Vigilar la emergencia de resistencia: repetir el antibiograma ante recaída con P. aeruginosa DTR o KPC tratadas con betalactámicos nuevos.",
+        "Toxicidad: hemograma semanal con linezolid; CPK semanal con daptomicina; glicemia con quinolonas en diabéticos; AUC de vancomicina en 24-48 h.",
+        "Control de infecciones (OPS/OMS): precauciones de contacto desde la sospecha hasta tener los cultivos, habitación individual o cohorte, cultivos rectales de vigilancia a contactos y reingresos. La colonización puede durar más de un año: aislar en cada nueva atención y notificar a PCI."
+      ],
+      "fuente": ["idsa2026amr", "ops2026", "fda-linezolid", "fda-daptomicina", "fda-levofloxacino", "vanco2020"],
+      "seccion": "IDSA 2026, Introducción (duración y paso a oral) y preguntas 3.4 y 4.5; OPS/OMS 2026, Prevención y control de infecciones; fichas FDA"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "infecto-antibioticos-resistencia-01",
+      "enunciado": "Mujer de 68 años con colangitis y bacteriemia por E. coli productora de BLEE. El antibiograma informa piperacilina-tazobactam sensible. Está estable tras el drenaje biliar. Según IDSA 2026, ¿cuál es el tratamiento preferido?",
+      "alternativas": [
+        { "texto": "Piperacilina-tazobactam, porque el antibiograma la informa sensible", "explicacion": "No se sugiere fuera de la vía urinaria aunque salga sensible." },
+        { "texto": "Cefepime en dosis altas", "explicacion": "Las BLEE hidrolizan cefepime y la guía sugiere evitarlo en infección invasiva." },
+        { "texto": "Ceftriaxona", "explicacion": "Las BLEE inactivan las cefalosporinas de tercera generación." },
+        { "texto": "Un carbapenémico (ertapenem, meropenem o imipenem)", "explicacion": "Correcta. Ertapenem sirve en el paciente estable sin hipoalbuminemia." },
+        { "texto": "Ceftazidima-avibactam", "explicacion": "Es activa, pero la guía la reserva para gérmenes resistentes a carbapenémicos." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Preguntas 1.3 y 1.4",
+        "respaldo": "Los carbapenémicos son los preferidos para infecciones por BLEE fuera de la vía urinaria. Piperacilina-tazobactam no se sugiere en esas infecciones aun con sensibilidad in vitro.",
+        "cita": "piperacillin-tazobactam is not suggested for the treatment of ESBL-E infections at sites outside of the urinary tract",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "BLEE invasiva fuera de la orina: carbapenémico, aunque piperacilina-tazobactam salga sensible."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-02",
+      "enunciado": "Hombre de 74 años en UCI con shock séptico de foco abdominal y bacteriemia por K. pneumoniae BLEE. Albúmina 2,1 g/dL. ¿Qué carbapenémico sugiere IDSA 2026?",
+      "alternativas": [
+        { "texto": "Ertapenem 1 g/día", "explicacion": "Ertapenem es muy unido a proteínas; con hipoalbuminemia aumenta su depuración y se acorta su vida media." },
+        { "texto": "Meropenem o imipenem", "explicacion": "Correcta. Son los preferidos en pacientes críticos o con hipoalbuminemia." },
+        { "texto": "Ertapenem 1 g cada 12 h", "explicacion": "Hay pocos datos de que dosis más altas o frecuentes de ertapenem mejoren los resultados." },
+        { "texto": "Cualquiera: son equivalentes en este escenario", "explicacion": "La guía prefiere meropenem o imipenem en el paciente crítico o con albúmina baja." },
+        { "texto": "Meropenem-vaborbactam", "explicacion": "Se reserva para gérmenes resistentes a carbapenémicos." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Pregunta 1.3",
+        "respaldo": "En pacientes críticos o con hipoalbuminemia se prefieren imipenem o meropenem sobre ertapenem, porque la mayor fracción libre de ertapenem acelera su depuración.",
+        "cita": "Imipenem or meropenem are preferred for patients who are critically ill or those with hypoalbuminemia.",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "BLEE en paciente crítico o con hipoalbuminemia: meropenem o imipenem, no ertapenem."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-03",
+      "enunciado": "Mujer de 59 años con bacteriemia por Enterobacter cloacae de foco urinario obstructivo, ya drenado. El antibiograma informa sensible a ceftriaxona y cefepime (CIM 0,5 µg/mL). Según IDSA 2026, ¿qué betalactámico se sugiere?",
+      "alternativas": [
+        { "texto": "Ceftriaxona", "explicacion": "Puede inducir AmpC y seleccionar resistencia durante el tratamiento; no se sugiere en infección invasiva." },
+        { "texto": "Piperacilina-tazobactam", "explicacion": "No se sugiere en infecciones invasivas por especies con AmpC inducible." },
+        { "texto": "Cefazolina", "explicacion": "No está entre las opciones que sugiere la guía para especies con AmpC inducible." },
+        { "texto": "Ampicilina-sulbactam", "explicacion": "Tampoco está entre las opciones sugeridas para especies con AmpC inducible." },
+        { "texto": "Cefepime", "explicacion": "Correcta. Es estable frente a AmpC e induce poco; se usa si la CIM es ≤8 µg/mL." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Preguntas 2.1, 2.3 y 2.4",
+        "respaldo": "Cefepime se sugiere para infecciones por E. cloacae, K. aerogenes, C. freundii o H. alvei si su CIM es ≤8 µg/mL. Ceftriaxona no se sugiere en infección invasiva por estas especies.",
+        "cita": "Cefepime is suggested for the treatment of infections caused by organisms at moderate risk of significant AmpC production",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "AmpC inducible (E. cloacae, K. aerogenes, C. freundii): cefepime, no ceftriaxona."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-04",
+      "enunciado": "Hombre de 63 años con neumonía asociada a ventilación por K. pneumoniae resistente a carbapenémicos, productora de KPC confirmada por inmunocromatografía. ¿Cuál es una opción preferida según IDSA 2026?",
+      "alternativas": [
+        { "texto": "Meropenem en infusión extendida", "explicacion": "La infusión extendida es para ERC sin carbapenemasa que siguen sensibles a meropenem." },
+        { "texto": "Ceftolozano-tazobactam", "explicacion": "No figura entre las opciones para KPC; su papel está en P. aeruginosa DTR." },
+        { "texto": "Ceftazidima-avibactam", "explicacion": "Correcta. Avibactam inhibe la KPC; también son preferidos meropenem-vaborbactam e imipenem-relebactam." },
+        { "texto": "Aztreonam en monoterapia", "explicacion": "Aztreonam solo no figura entre las opciones; para KPC se usa combinado con avibactam y como alternativa." },
+        { "texto": "Colistina en monoterapia", "explicacion": "Las polimixinas son último recurso por toxicidad y peores resultados." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Pregunta 3.4",
+        "respaldo": "Ceftazidima-avibactam, imipenem-relebactam y meropenem-vaborbactam son los preferidos para infecciones por enterobacterias productoras de KPC.",
+        "cita": "Ceftazidime-avibactam, imipenem-relebactam, and meropenem-vaborbactam are preferred treatment options for KPC-E infections.",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "KPC: ceftazidima-avibactam, meropenem-vaborbactam o imipenem-relebactam."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-05",
+      "enunciado": "Bacteriemia por K. pneumoniae productora de NDM. ¿Por qué ceftazidima-avibactam en monoterapia NO es adecuada?",
+      "alternativas": [
+        { "texto": "Porque NDM es una metalobetalactamasa y avibactam no la inhibe", "explicacion": "Correcta. Por eso se usa aztreonam-avibactam o cefiderocol, o ceftazidima-avibactam más aztreonam." },
+        { "texto": "Porque ceftazidima-avibactam no alcanza niveles en sangre", "explicacion": "El problema es la enzima, no la farmacocinética." },
+        { "texto": "Porque NDM es una serina-carbapenemasa resistente a todos los inhibidores", "explicacion": "Las serina-carbapenemasas son KPC y OXA-48-like, que sí son inhibidas por avibactam." },
+        { "texto": "Porque está contraindicada en insuficiencia renal", "explicacion": "No es la razón; se ajusta a la función renal." },
+        { "texto": "Porque induce AmpC en K. pneumoniae", "explicacion": "La AmpC inducible es propia de otras especies y no explica la falla." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Sección 3 (introducción) y pregunta 3.5",
+        "respaldo": "KPC y OXA-48-like son serina-carbapenemasas, mientras que NDM, VIM e IMP son metalobetalactamasas dependientes de zinc. Para NDM se prefieren aztreonam-avibactam o cefiderocol.",
+        "cita": "Aztreonam-avibactam and cefiderocol are preferred treatment options for NDM-E infections.",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "NDM es metalobetalactamasa: aztreonam-avibactam o cefiderocol."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-06",
+      "enunciado": "¿Cuál de los siguientes perfiles define a P. aeruginosa con resistencia difícil de tratar (DTR)?",
+      "alternativas": [
+        { "texto": "Resistente a meropenem e imipenem", "explicacion": "Es resistencia a carbapenémicos, pero puede seguir sensible a betalactámicos clásicos." },
+        { "texto": "No sensible a al menos un fármaco de tres o más clases", "explicacion": "Esa es la definición de multirresistente (MDR), no de DTR." },
+        { "texto": "Productora de carbapenemasa VIM", "explicacion": "La DTR se define por fenotipo de sensibilidad, no por una enzima." },
+        { "texto": "No sensible a los 8 antipseudomónicos clásicos", "explicacion": "Correcta. Debe ser no sensible a los 8: aztreonam, cefepime, ceftazidima, ciprofloxacino, imipenem, levofloxacino, meropenem y piperacilina-tazobactam." },
+        { "texto": "Resistente a ceftolozano-tazobactam", "explicacion": "Los betalactámicos nuevos no forman parte de la definición." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Sección 4 (introducción)",
+        "respaldo": "La DTR se define como no sensibilidad a todos estos fármacos: aztreonam, cefepime, ceftazidima, ciprofloxacino, imipenem, levofloxacino, meropenem y piperacilina-tazobactam.",
+        "cita": "Difficult-to-treat resistance (DTR) is defined as isolates exhibiting non-susceptibility to all the following agents",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "P. aeruginosa DTR: no sensible a los 8 antipseudomónicos clásicos."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-07",
+      "enunciado": "Paciente con leucemia aguda en neutropenia y bacteriemia por Stenotrophomonas maltophilia. Según IDSA 2026, ¿cuál es el tratamiento preferido?",
+      "alternativas": [
+        { "texto": "Cotrimoxazol en monoterapia", "explicacion": "En 2026 pasó a ser alternativa y solo como parte de una combinación." },
+        { "texto": "Ceftazidima", "explicacion": "Las betalactamasas intrínsecas de S. maltophilia la inactivan." },
+        { "texto": "Meropenem", "explicacion": "La metalobetalactamasa L1 hidroliza los carbapenémicos." },
+        { "texto": "Amikacina", "explicacion": "S. maltophilia es resistente a aminoglucósidos por enzimas cromosómicas." },
+        { "texto": "Cefiderocol en monoterapia", "explicacion": "Correcta. Es el preferido, aunque basado sobre todo en datos in vitro y animales." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Preguntas 6.1, 6.5 y 6.6",
+        "respaldo": "Cefiderocol en monoterapia es el preferido para infecciones invasivas por S. maltophilia. Cotrimoxazol, levofloxacino y minociclina son alternativas como parte de una combinación y ceftazidima no se sugiere.",
+        "cita": "Cefiderocol, as monotherapy, is the preferred treatment for invasive S. maltophilia infections",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "S. maltophilia invasiva (IDSA 2026): cefiderocol; cotrimoxazol solo en combinación."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-08",
+      "enunciado": "Hombre de 80 años, 60 kg, creatinina 2,0 mg/dL, clearance de creatinina estimado de 30 mL/min. Necesita meropenem por una infección intraabdominal. Según la ficha aprobada, ¿cómo se ajusta?",
+      "alternativas": [
+        { "texto": "Sin ajuste: dosis habitual cada 8 h", "explicacion": "El ajuste parte con clearance de 50 mL/min o menos." },
+        { "texto": "Mitad de la dosis cada 24 h", "explicacion": "Corresponde a clearance menor de 10 mL/min." },
+        { "texto": "Dosis habitual cada 12 h", "explicacion": "Correcta. Con clearance de 26-50 mL/min se mantiene la dosis y se espacia a cada 12 h." },
+        { "texto": "Mitad de la dosis cada 12 h", "explicacion": "Corresponde a clearance de 10-25 mL/min." },
+        { "texto": "Dosis de carga y luego mitad cada 8 h", "explicacion": "No es el esquema de la ficha." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "fda-meropenem",
+        "seccion": "Sección 2.2 y Tabla 1 (ajuste renal)",
+        "respaldo": "La dosis de meropenem se reduce con clearance ≤50 mL/min: 26-50 dosis habitual c/12 h; 10-25 mitad de la dosis c/12 h; <10 mitad de la dosis c/24 h.",
+        "cita": "Dosage should be reduced in patients with creatinine clearance of 50 mL/min or less.",
+        "enlace": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8a2a545e-b336-416a-be73-9e0a7ccf6177"
+      },
+      "puntoClave": "Meropenem: ajustar con clearance ≤50 mL/min; con 26-50, dosis habitual c/12 h."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 72 años, diabética, hospitalizada por pielonefritis aguda por E. coli productora de BLEE, sin bacteriemia. Tras 48 h de ertapenem está afebril, PA 124/72 mmHg, tolera la vía oral. Antibiograma: resistente a ceftriaxona y amoxicilina-clavulánico; sensible a cotrimoxazol, ciprofloxacino, nitrofurantoína y ertapenem. Clearance de creatinina 65 mL/min. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Cambiar a cotrimoxazol oral", "explicacion": "Correcta. En ITU complicada por BLEE, cotrimoxazol o quinolona sensibles son preferidos y permiten el paso a oral." },
+        { "texto": "Completar el tratamiento con ertapenem endovenoso", "explicacion": "Los carbapenémicos se usan cuando no se pueden usar cotrimoxazol ni quinolonas." },
+        { "texto": "Cambiar a nitrofurantoína oral", "explicacion": "La nitrofurantoína está entre los preferidos solo para cistitis; no figura entre las opciones para ITU complicada." },
+        { "texto": "Escalar a meropenem endovenoso", "explicacion": "No hay gravedad ni falla que lo justifique." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Pregunta 1.2",
+        "respaldo": "Cotrimoxazol, ciprofloxacino o levofloxacino son preferidos en ITU complicada por BLEE cuando son sensibles. Carbapenémicos o cefepime-enmetazobactam se usan si no se pueden usar esos fármacos.",
+        "cita": "TMP-SMX, ciprofloxacin, or levofloxacin are preferred agents for the treatment of cUTI caused by ESBL-E",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "ITU complicada por BLEE: cotrimoxazol o quinolona oral si son sensibles."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 58 años, trasplantado renal, con bacteriemia por K. pneumoniae resistente a meropenem e imipenem. PA 100/60 mmHg con fluidos. El laboratorio informa el antibiograma convencional y pregunta qué agregar. ¿Qué examen corresponde solicitar para elegir el tratamiento?",
+      "alternativas": [
+        { "texto": "Hisopado rectal de vigilancia", "explicacion": "Sirve para control de infecciones, no para elegir el antibiótico de esta bacteriemia." },
+        { "texto": "Test fenotípico de BLEE", "explicacion": "La resistencia a carbapenémicos no se explica ni se trata según la BLEE." },
+        { "texto": "Identificación del tipo de carbapenemasa", "explicacion": "Correcta. KPC, NDM, VIM, IMP u OXA-48-like cambian el antibiótico de elección." },
+        { "texto": "CIM de colistina por difusión en disco", "explicacion": "La colistina se mide por microdilución en caldo, y las polimixinas son último recurso." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ops2026",
+        "seccion": "Detección en los laboratorios",
+        "respaldo": "La OPS/OMS recomienda caracterizar el tipo de carbapenemasa por inmunocromatografía multiplex o métodos moleculares, porque la actividad de las nuevas combinaciones varía según la enzima.",
+        "cita": "Caracterizar el tipo de carbapenemasas mediante inmunocromatografía multiplex (KPC, NDM, VIM, IMP, OXA-48-like) o métodos moleculares",
+        "enlace": "https://www.paho.org/sites/default/files/2026/12/2026-nov-30-phe-alerta-enterobacterales-resistentes-es-final.pdf#page=4"
+      },
+      "puntoClave": "Resistencia a carbapenémicos: pedir el tipo de carbapenemasa antes de elegir el betalactámico."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 66 años en ventilación mecánica por 10 días, con neumonía asociada a ventilación: fiebre, secreción purulenta, nuevo infiltrado y PaFi 160. Cultivo cuantitativo de aspirado endotraqueal con A. baumannii resistente a carbapenémicos, ampicilina-sulbactam y quinolonas. Según IDSA 2026, el tratamiento de elección es:",
+      "alternativas": [
+        { "texto": "Colistina endovenosa en monoterapia", "explicacion": "Las polimixinas solo son alternativa en combinación." },
+        { "texto": "Ampicilina-sulbactam en dosis alta en monoterapia", "explicacion": "Solo es puente, combinado con otro agente, mientras se consigue sulbactam-durlobactam." },
+        { "texto": "Tigeciclina más colistina nebulizada", "explicacion": "No es el esquema preferido y los nebulizados no se sugieren de rutina." },
+        { "texto": "Sulbactam-durlobactam más imipenem o meropenem", "explicacion": "Correcta. Es el tratamiento preferido de la infección invasiva por este germen." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Preguntas 5.1 y 5.2",
+        "respaldo": "Sulbactam-durlobactam combinado con imipenem o meropenem es el preferido para infecciones invasivas por A. baumannii resistente a carbapenémicos; ampicilina-sulbactam en dosis alta con otro agente solo sirve de puente.",
+        "cita": "Sulbactam-durlobactam, in combination with imipenem or meropenem, is the preferred treatment for invasive CRAB infections.",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "A. baumannii resistente a carbapenémicos: sulbactam-durlobactam más imipenem o meropenem."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 70 años, 80 kg, con bacteriemia por SARM en tratamiento con vancomicina 1 g cada 12 h. Al día 3, creatinina estable de 0,9 mg/dL y nivel valle de 11 mg/L. La enfermera consulta si debe subir la dosis hasta un valle de 15-20 mg/L. Usted:",
+      "alternativas": [
+        { "texto": "Subir la dosis hasta lograr un valle de 15-20 mg/L", "explicacion": "El monitoreo solo por valle de 15-20 mg/L ya no se recomienda por eficacia y nefrotoxicidad." },
+        { "texto": "Ajustar según AUC 400-600 estimado con 2 niveles o bayesiano", "explicacion": "Correcta. Es la forma más precisa y segura de dosificar vancomicina." },
+        { "texto": "Cambiar a daptomicina por valle bajo", "explicacion": "Un valle aislado no define falla; primero hay que estimar el AUC." },
+        { "texto": "Mantener la dosis sin más controles", "explicacion": "En SARM grave se recomienda monitorizar para mantener el AUC objetivo." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "vanco2020",
+        "seccion": "Recomendaciones 3 y 8",
+        "respaldo": "El monitoreo solo por valle con meta de 15-20 mg/L ya no se recomienda. La dosificación guiada por AUC, con software bayesiano o con 2 niveles y ecuaciones farmacocinéticas, es la forma más precisa y segura.",
+        "cita": "Trough-only monitoring, with a target between 15 and 20 mg/L, is no longer recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7358040/"
+      },
+      "puntoClave": "Vancomicina: ajustar por AUC (2 niveles o bayesiano), no por valle aislado."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "infecto-antibioticos-resistencia-e01",
+      "tipo": "vf",
+      "afirmacion": "Las BLEE inactivan la mayoría de las penicilinas, las cefalosporinas y el aztreonam, pero en general no los carbapenémicos.",
+      "verdadero": true,
+      "explicacion": "Tampoco inactivan quinolonas, cotrimoxazol ni aminoglucósidos, aunque los portadores suelen tener resistencias asociadas.",
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Sección 1 (introducción)",
+        "respaldo": "Las BLEE inactivan la mayoría de las penicilinas, cefalosporinas y el aztreonam; las enterobacterias con BLEE suelen seguir sensibles a carbapenémicos.",
+        "cita": "ESBLs are enzymes that inactivate most penicillins, cephalosporins, and aztreonam.",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "BLEE: penicilinas, cefalosporinas y aztreonam caen; carbapenémicos se mantienen."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-e02",
+      "tipo": "vf",
+      "afirmacion": "Si una K. pneumoniae con BLEE es sensible a cefepime en el antibiograma, cefepime es una buena opción para la bacteriemia.",
+      "verdadero": false,
+      "explicacion": "Las BLEE hidrolizan cefepime, la CIM puede ser poco reproducible y la guía sugiere evitarlo en infección invasiva por BLEE.",
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Pregunta 1.5",
+        "respaldo": "Se sugiere evitar cefepime en infecciones invasivas por BLEE, incluso si sale sensible; solo en cistitis con mejoría no es necesario cambiarlo.",
+        "cita": "The panel suggests avoiding cefepime for the treatment of invasive ESBL-E infections.",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "Cefepime no sirve para BLEE invasiva aunque salga sensible."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-e03",
+      "tipo": "vf",
+      "afirmacion": "Ceftazidima-avibactam es el tratamiento preferido de las infecciones por enterobacterias productoras de OXA-48-like.",
+      "verdadero": true,
+      "explicacion": "Aztreonam-avibactam, cefiderocol, eravaciclina y tigeciclina son alternativas; las dos últimas no en bacteriemia ni ITU.",
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Pregunta 3.6",
+        "respaldo": "Ceftazidima-avibactam es la opción preferida para infecciones por enterobacterias productoras de OXA-48-like.",
+        "cita": "Ceftazidime-avibactam is the preferred treatment option for OXA-48-E infections.",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "OXA-48-like: ceftazidima-avibactam."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-e04",
+      "tipo": "vf",
+      "afirmacion": "Linezolid requiere reducir la dosis en pacientes con insuficiencia renal.",
+      "verdadero": false,
+      "explicacion": "Sus niveles no cambian con la función renal y no se ajusta; se da después de la hemodiálisis. Sus metabolitos se acumulan y la trombocitopenia es más frecuente en falla renal grave.",
+      "fuente": {
+        "ref": "fda-linezolid",
+        "seccion": "Sección 12.3 (insuficiencia renal)",
+        "respaldo": "Como se logran concentraciones plasmáticas similares sea cual sea la función renal, no se recomienda ajustar la dosis en insuficiencia renal.",
+        "cita": "similar plasma concentrations of linezolid are achieved regardless of renal function, no dose adjustment is recommended",
+        "enlace": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e70e63b-bfd5-478d-a8ee-8ba22c9efabd"
+      },
+      "puntoClave": "Linezolid no se ajusta por función renal; sí vigilar el hemograma."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-e05",
+      "tipo": "cifra",
+      "texto": "Como puente en A. baumannii resistente a carbapenémicos, la ampicilina-sulbactam en dosis alta aporta ___ g/día de sulbactam, siempre con otro agente.",
+      "correcta": "9",
+      "distractores": ["3", "6", "12"],
+      "explicacion": "Solo hasta poder iniciar sulbactam-durlobactam con un carbapenémico.",
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Pregunta 5.2",
+        "respaldo": "Si no hay sulbactam-durlobactam, ampicilina-sulbactam en dosis alta (9 g/día de sulbactam) con al menos otro agente puede usarse como puente.",
+        "cita": "high-dose ampicillin-sulbactam (total daily dose of 9 grams of the sulbactam component) in combination with at least one additional agent",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "Puente en A. baumannii: 9 g/día de sulbactam más otro agente."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-e06",
+      "tipo": "cifra",
+      "texto": "En P. aeruginosa DTR tratada con betalactámicos nuevos, la resistencia emergente durante el tratamiento ocurre en cerca del ___% de los aislados.",
+      "correcta": "20",
+      "distractores": ["5", "10", "40"],
+      "explicacion": "Por eso conviene repetir el antibiograma si hay recaída o mala respuesta.",
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Pregunta 4.5",
+        "respaldo": "Los datos disponibles sugieren que aparece resistencia durante el tratamiento en cerca del 20% de los aislados tratados con betalactámicos nuevos.",
+        "cita": "treatment-emergent resistance occurs in approximately 20% of isolates treated with newer β-lactams",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "P. aeruginosa DTR: ~20% desarrolla resistencia a los betalactámicos nuevos."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-e07",
+      "tipo": "cifra",
+      "texto": "La daptomicina no requiere ajuste mientras el clearance de creatinina sea de ___ mL/min o más.",
+      "correcta": "30",
+      "distractores": ["50", "60", "15"],
+      "explicacion": "Bajo 30 mL/min, incluida la hemodiálisis, se mantiene la dosis por kg pero cada 48 h.",
+      "fuente": {
+        "ref": "fda-daptomicina",
+        "seccion": "Sección 2.6 (insuficiencia renal)",
+        "respaldo": "No se ajusta con clearance ≥30 mL/min; con menos de 30, incluida diálisis, la dosis se da cada 48 h.",
+        "cita": "No dosage adjustment is required in adult patients with creatinine clearance (CLCR) greater than or equal to 30 mL/min.",
+        "enlace": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b1a8885-2198-4a0e-8105-0c76c1cba6c2"
+      },
+      "puntoClave": "Daptomicina: con clearance <30 mL/min, misma dosis cada 48 h."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada germen con su mecanismo de resistencia característico.",
+      "pares": [
+        ["E. cloacae complex", "AmpC cromosómica inducible"],
+        ["E. coli resistente a ceftriaxona", "BLEE"],
+        ["A. baumannii resistente a carbapenémicos", "Carbapenemasas tipo OXA"],
+        ["S. maltophilia", "Metalobetalactamasa L1 intrínseca"]
+      ],
+      "explicacion": "En E. coli, K. pneumoniae y K. oxytoca la resistencia a ceftriaxona (CIM ≥4 µg/mL) se usa como subrogante de BLEE.",
+      "fuente": {
+        "ref": "idsa2026amr",
+        "seccion": "Introducciones de las secciones 1, 2, 5 y 6",
+        "respaldo": "E. cloacae, K. aerogenes y C. freundii tienen AmpC inducible de riesgo moderado; la resistencia a ceftriaxona en E. coli o Klebsiella es subrogante de BLEE; A. baumannii produce carbapenemasas OXA; S. maltophilia produce L1 y L2.",
+        "cita": "Enterobacter cloacae complex, Klebsiella aerogenes, and Citrobacter freundii are the most frequently encountered Enterobacterales at moderate risk",
+        "enlace": "https://www.idsociety.org/practice-guideline/amr-guidance/"
+      },
+      "puntoClave": "Enterobacter: AmpC; E. coli resistente a ceftriaxona: BLEE; Acinetobacter: OXA; Stenotrophomonas: L1."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada antibiótico con el control o precaución que destaca su ficha aprobada.",
+      "pares": [
+        ["Linezolid", "Hemograma semanal"],
+        ["Daptomicina", "CPK semanal"],
+        ["Levofloxacino", "Riesgo de disección aórtica"],
+        ["Ceftriaxona", "Sin ajuste renal"]
+      ],
+      "explicacion": "Linezolid además puede causar neuropatía y síndrome serotoninérgico; daptomicina no sirve en neumonía.",
+      "fuente": {
+        "ref": "fda-linezolid",
+        "seccion": "Sección 5.1 (mielosupresión)",
+        "respaldo": "Con linezolid se recomienda hemograma semanal, sobre todo si el tratamiento dura más de 2 semanas, hay mielosupresión previa o insuficiencia renal grave.",
+        "cita": "Complete blood counts should be monitored weekly in patients who receive linezolid",
+        "enlace": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6e70e63b-bfd5-478d-a8ee-8ba22c9efabd"
+      },
+      "puntoClave": "Linezolid: hemograma; daptomicina: CPK; quinolonas: aorta; ceftriaxona: sin ajuste renal."
+    },
+    {
+      "id": "infecto-antibioticos-resistencia-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos de la dosificación de vancomicina en un paciente crítico con SARM según el consenso 2020.",
+      "pasos": [
+        "Dosis de carga de 20-35 mg/kg (máximo 3.000 mg)",
+        "Mantención de 15-20 mg/kg cada 8-12 h",
+        "Medir niveles en las primeras 24-48 h",
+        "Estimar el AUC con bayesiano o 2 niveles",
+        "Ajustar la dosis para AUC 400-600"
+      ],
+      "explicacion": "El AUC objetivo debe lograrse temprano por la importancia de un tratamiento precoz y adecuado.",
+      "fuente": {
+        "ref": "vanco2020",
+        "seccion": "Recomendaciones 2, 8, 9 y 12",
+        "respaldo": "En pacientes críticos se considera una carga de 20-35 mg/kg y mantención de 15-20 mg/kg c/8-12 h. El AUC objetivo debe evaluarse temprano, en las primeras 24-48 h, con software bayesiano o con 2 niveles.",
+        "cita": "These AUC targets should be evaluated early in the course of treatment (24–48 hours)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7358040/"
+      },
+      "puntoClave": "Vancomicina: carga, mantención, niveles en 24-48 h y ajuste a AUC 400-600."
+    }
+  ],
+  "tarjetas": [
+    { "id": "infecto-antibioticos-resistencia-t01", "frente": "¿Subrogante de BLEE en E. coli y Klebsiella?", "reverso": "CIM de ceftriaxona ≥4 µg/mL.", "ref": "idsa2026amr" },
+    { "id": "infecto-antibioticos-resistencia-t02", "frente": "¿Por qué avibactam no sirve frente a NDM?", "reverso": "NDM es metalobetalactamasa dependiente de zinc; avibactam, tazobactam y relebactam no tienen actividad frente a ellas.", "ref": "idsa2026amr" },
+    { "id": "infecto-antibioticos-resistencia-t03", "frente": "¿ERC sensible a meropenem pero resistente a ertapenem, sin carbapenemasa?", "reverso": "Meropenem o imipenem en infusión extendida.", "ref": "idsa2026amr" },
+    { "id": "infecto-antibioticos-resistencia-t04", "frente": "¿Cuándo tratar una enterobacteria resistente a carbapenémicos?", "reverso": "Solo si hay infección clínica, nunca por colonización (OPS/OMS 2026).", "ref": "ops2026" },
+    { "id": "infecto-antibioticos-resistencia-t05", "frente": "¿Carbapenemasas en Latinoamérica según OPS/OMS 2026?", "reverso": "KPC fue la más difundida; NDM aumentó hasta igualarla en algunos países; la coproducción más frecuente es KPC + NDM.", "ref": "ops2026" },
+    { "id": "infecto-antibioticos-resistencia-t06", "frente": "¿P. aeruginosa sensible a cefepime y a meropenem?", "reverso": "Preferir el betalactámico no carbapenémico (aztreonam, cefepime, ceftazidima o piperacilina-tazobactam).", "ref": "idsa2026amr" },
+    { "id": "infecto-antibioticos-resistencia-t07", "frente": "¿Levofloxacino con clearance de 20-49 mL/min?", "reverso": "Ej.: 750 mg cada 48 h, o 500 mg de carga y luego 250 mg cada 24 h.", "ref": "fda-levofloxacino" },
+    { "id": "infecto-antibioticos-resistencia-t08", "frente": "¿Por qué evitar ertapenem con albúmina baja?", "reverso": "Está muy unido a proteínas: con hipoalbuminemia sube su fracción libre, se depura más rápido y acorta su vida media.", "ref": "idsa2026amr" }
+  ]
+}

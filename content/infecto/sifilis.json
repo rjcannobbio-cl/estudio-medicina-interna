@@ -1,0 +1,831 @@
+{
+  "id": "infecto-sifilis",
+  "especialidad": "Infectología",
+  "tema": "Sífilis",
+  "orden": 10,
+  "fuentes": [
+    {
+      "id": "cdc2021",
+      "sociedad": "CDC",
+      "guia": "Sexually Transmitted Infections Treatment Guidelines, 2021 (MMWR Recomm Rep 2021;70(4):1-187), sección Sífilis",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/"
+    },
+    {
+      "id": "minsal2016",
+      "sociedad": "MINSAL Chile",
+      "guia": "Norma General Técnica N° 187 de Profilaxis, Diagnóstico y Tratamiento de las Infecciones de Transmisión Sexual (ITS)",
+      "anio": 2016,
+      "url": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2014/11/NORMA-GRAL.-TECNICA-N%C2%B0-187-DE-PROFILAXIS-DIAGNOSTICO-Y-TRATAMIENTO-DE-LAS-ITS.pdf"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La sífilis es una enfermedad sistémica por Treponema pallidum, de reservorio exclusivamente humano. Tras una incubación de unas 4 semanas (1 a 90 días) aparece el chancro en el sitio de inoculación: habitualmente único, indoloro, de base indurada, con adenopatía regional, y desaparece solo en 3 a 8 semanas. La diseminación hematógena produce la sífilis secundaria (exantema no pruriginoso con compromiso palmoplantar, condilomas planos, parches mucosos, alopecia, linfadenopatía generalizada). Luego viene la latencia, que se divide en precoz y tardía con un límite de 1 año. La transmisión sexual requiere lesiones mucocutáneas, poco frecuentes después del primer año; la transmisión vertical ocurre en todas las etapas. Sin tratamiento puede llegar a la etapa terciaria (gomas, aortitis), y el treponema puede invadir el sistema nervioso, el ojo o el oído en cualquier etapa.",
+      "esquema": [
+        "Inoculación de T. pallidum: chancro y adenopatía regional (primaria)",
+        "Diseminación hematógena: exantema, condilomas planos, linfadenopatía (secundaria)",
+        "Latencia con serología reactiva: precoz <1 año, tardía >1 año",
+        "Terciaria (gomas, cardiovascular); neurosífilis, sífilis ocular y ótica en cualquier etapa"
+      ],
+      "fuente": [
+        "cdc2021",
+        "minsal2016"
+      ],
+      "seccion": "CDC: Syphilis (introducción) y Management of Sex Partners; MINSAL: Sífilis en adultos, I-II"
+    },
+    "diagnostico": {
+      "puntos": [
+        "El diagnóstico presuntivo exige dos pruebas: una no treponémica (VDRL o RPR) y una treponémica (TP-PA, EIA/CIA, MHA-TP o FTA-Abs). Una sola es insuficiente.",
+        "La prueba no treponémica se informa cuantificada y sirve para seguir la respuesta. Un cambio significativo es de 4 veces (2 diluciones, por ejemplo de 1:16 a 1:4), con la misma técnica y, idealmente, el mismo laboratorio. VDRL y RPR no son comparables entre sí.",
+        "La prueba treponémica queda reactiva de por vida en la mayoría (15-25% de los tratados en etapa primaria se negativizan a los 2-3 años) y no se usa para evaluar la respuesta.",
+        "Latente precoz: adquirida en el último año (seroconversión, alza sostenida de 4 veces, síntomas inequívocos de primaria o secundaria o pareja con sífilis precoz documentada). Si no se cumple, es latente tardía o de duración desconocida.",
+        "MINSAL: el chancro puede tener serología no reactiva los primeros 10 días, por lo que ante la sospecha se trata. Si una secundaria clínica tiene prueba no treponémica no reactiva, pedir diluir la muestra para descartar efecto prozona.",
+        "Neurosífilis: compromiso de pares craneanos, meningitis, AVE, alteración mental aguda o crónica, pérdida de la sensibilidad vibratoria; tardías: tabes dorsal y parálisis general.",
+        "Sífilis ocular (a menudo panuveítis) y otosífilis (tinnitus, vértigo, hipoacusia neurosensorial) ocurren en cualquier etapa, sobre todo precoz, y pueden dejar secuelas permanentes."
+      ],
+      "fuente": [
+        "cdc2021",
+        "minsal2016"
+      ],
+      "seccion": "CDC: Diagnostic Considerations y Latent Syphilis; MINSAL: II.1-II.6"
+    },
+    "estudio": {
+      "puntos": [
+        "Punción lumbar (CDC): signos neurológicos; síntomas oculares con disfunción de pares craneanos; sífilis terciaria antes de tratar; sospecha de falla sin exposición sexual reciente.",
+        "No requieren punción lumbar antes de tratar (CDC): sífilis ocular aislada con hallazgos oftalmológicos confirmados y otosífilis aislada con examen neurológico normal.",
+        "LCR: el VDRL en LCR es muy específico pero poco sensible; reactivo, con clínica neurológica, es diagnóstico. El FTA-ABS en LCR es sensible: si es negativo, la neurosífilis es muy improbable. En VIH, usar >20 leucocitos/mm³ mejora la especificidad.",
+        "MINSAL: LCR compatible con >5 leucocitos mononucleares/mm³ (≥20 en inmunocomprometidos), proteínas >45 mg/dL o VDRL reactivo a cualquier dilución.",
+        "VIH (CDC): examen neurológico, ocular y ótico a todos; punción lumbar solo si el examen neurológico es anormal.",
+        "VIH (MINSAL 2016, difiere): punción lumbar si CD4 <350, VDRL ≥1:16, RPR ≥1:32 o signos neurológicos, oftalmológicos u otológicos.",
+        "Test de VIH a toda persona con sífilis; si es negativo, ofrecer profilaxis preexposición (CDC)."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Uso"
+        ],
+        "filas": [
+          [
+            "VDRL o RPR cuantitativo",
+            "Tamizaje y seguimiento; siempre la misma técnica"
+          ],
+          [
+            "Prueba treponémica (TP-PA, EIA, MHA-TP, FTA-Abs)",
+            "Confirmar; queda reactiva de por vida"
+          ],
+          [
+            "Campo oscuro o PCR de la lesión",
+            "Diagnóstico directo de sífilis precoz"
+          ],
+          [
+            "LCR: células, proteínas, VDRL",
+            "Clínica neurológica; VDRL reactivo confirma neurosífilis"
+          ],
+          [
+            "FTA-ABS en LCR",
+            "Si es negativo, neurosífilis muy improbable"
+          ],
+          [
+            "Examen oftalmológico y otológico",
+            "Síntomas oculares o auditivos; a todo paciente con VIH"
+          ],
+          [
+            "Test de VIH",
+            "En todo diagnóstico de sífilis"
+          ]
+        ]
+      },
+      "fuente": [
+        "cdc2021",
+        "minsal2016"
+      ],
+      "seccion": "CDC: Cerebrospinal Fluid Evaluation, Syphilis Among Persons with HIV; MINSAL: II.6 Diagnóstico neurosífilis"
+    },
+    "tratamiento": {
+      "puntos": [
+        "La penicilina G parenteral es el fármaco de elección en todas las etapas. No se combinan benzatina, procaína y penicilina oral.",
+        "Primaria, secundaria y latente precoz (CDC): penicilina benzatina 2,4 millones UI IM en dosis única; dosis adicionales no mejoran la eficacia, con o sin VIH.",
+        "MINSAL 2016 (difiere): primaria, secundaria y latente precoz con penicilina benzatina 2,4 millones UI IM semanal por 2 semanas consecutivas.",
+        "Latente tardía, de duración desconocida y terciaria con LCR normal: penicilina benzatina 2,4 millones UI IM semanal por 3 semanas (7,2 millones UI en total), igual en CDC y MINSAL.",
+        "Neurosífilis, sífilis ocular u otosífilis (CDC): penicilina G cristalina 18-24 millones UI/día, 3-4 millones UI EV cada 4 h o en infusión continua, por 10-14 días. MINSAL: 3-4 millones UI EV cada 4 h por 14 días, hospitalizado.",
+        "Alergia a penicilina, no embarazada (CDC): sífilis precoz con doxiciclina 100 mg cada 12 h por 14 días (alternativa ceftriaxona 1 g/día por 10 días); latente tardía con doxiciclina 100 mg cada 12 h por 28 días. MINSAL: doxiciclina 15 y 30 días.",
+        "Neurosífilis con alergia: ceftriaxona 1-2 g/día IM o EV por 10-14 días (CDC); MINSAL: ceftriaxona 2 g/día por 14 días o doxiciclina 200 mg cada 12 h por 28 días.",
+        "Azitromicina: no usar, por resistencia de T. pallidum y fallas documentadas (CDC y MINSAL).",
+        "VIH (CDC): los mismos esquemas que sin VIH. MINSAL 2016 (difiere): en VIH, todas las etapas no neurológicas con benzatina 2,4 millones UI semanal por 3 semanas.",
+        "Embarazo (CDC): solo la penicilina tiene eficacia documentada; la embarazada alérgica se desensibiliza. En sífilis precoz puede darse una segunda dosis de benzatina 1 semana después. MINSAL: eritromicina o ceftriaxona si hay alergia, pero cualquier tratamiento sin penicilina se considera inadecuado para el recién nacido.",
+        "Reacción de Jarisch-Herxheimer: fiebre, cefalea y mialgias en las primeras 24 h, más frecuente en sífilis precoz; no es alergia a penicilina. Se maneja con antipiréticos; en el embarazo puede gatillar parto prematuro, pero no debe retrasar el tratamiento.",
+        "Contactos de sífilis precoz en los 90 días previos: tratar presuntivamente aunque la serología sea negativa (CDC). MINSAL: los contactos de la gestante se estudian y tratan siempre."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Confirmar con prueba no treponémica cuantitativa más treponémica y definir la etapa"
+        },
+        {
+          "si": "Signos neurológicos, oculares u óticos",
+          "entonces": "Evaluar neurosífilis, sífilis ocular u otosífilis; penicilina G cristalina EV 10-14 días",
+          "sino": "Tratar según etapa con penicilina benzatina"
+        },
+        {
+          "si": "Sífilis precoz (primaria, secundaria o latente <1 año)",
+          "entonces": "Benzatina 2,4 millones UI IM dosis única (CDC; MINSAL: semanal por 2 semanas)",
+          "sino": "Latente tardía o desconocida: benzatina 2,4 millones UI IM semanal por 3 semanas"
+        },
+        {
+          "paso": "Test de VIH a todos; en VIH, examen neurológico, ocular y ótico"
+        },
+        {
+          "paso": "Seguimiento con la misma prueba no treponémica cuantitativa y manejo de contactos"
+        }
+      ],
+      "fuente": [
+        "cdc2021",
+        "minsal2016"
+      ],
+      "seccion": "CDC: Treatment, Primary and Secondary, Latent, Neurosyphilis, HIV, Pregnancy; MINSAL: III de cada sección"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Primaria y secundaria (CDC): control clínico y serológico a los 6 y 12 meses. Respuesta adecuada: caída de 4 veces del título dentro de 12 meses; 10-20% no la logra con el tratamiento correcto.",
+        "Latente (CDC): títulos a los 6, 12 y 24 meses. VIH (CDC): primaria y secundaria a los 3, 6, 9, 12 y 24 meses; latente a los 6, 12, 18 y 24 meses.",
+        "Falla o reinfección: síntomas que persisten o reaparecen, o alza de 4 veces sostenida por más de 2 semanas. Con hallazgos neurológicos o sin exposición sexual: punción lumbar. Sexualmente activo sin hallazgos neurológicos: retratar como sífilis precoz y repetir el test de VIH.",
+        "Respuesta serológica inadecuada: examen neurológico, control clínico y serológico anual y nuevo test de VIH; retratar con benzatina semanal por 3 semanas si el seguimiento no está asegurado.",
+        "Neurosífilis (CDC): la normalización del RPR sérico predice la del LCR; no se repite la punción en inmunocompetentes ni en VIH con TAR que responden. MINSAL (difiere): punción cada 6 meses hasta negativizar el VDRL en LCR; si no ocurre a los 24 meses, retratar.",
+        "MINSAL 2016 (difiere): control con prueba no treponémica a los meses 1, 3, 6 y 12; en sífilis precoz, respuesta adecuada si baja 2 o más diluciones al mes del tratamiento.",
+        "Embarazo (CDC): tratada a las 24 semanas o antes, no repetir títulos antes de 8 semanas y repetir en el parto. MINSAL: VDRL o RPR mensual hasta el parto; tamizaje al ingreso, a las 24 semanas, entre las 32 y 34 semanas y en el parto."
+      ],
+      "fuente": [
+        "cdc2021",
+        "minsal2016"
+      ],
+      "seccion": "CDC: Follow-Up de cada etapa; MINSAL: IV-V de sífilis en adultos, VIH y gestantes"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "infecto-sifilis-01",
+      "enunciado": "Hombre de 30 años con una úlcera genital indolora de base indurada de 10 días. VDRL 1:32, TP-PA reactivo, VIH negativo, sin alergias. Según el CDC 2021, ¿cuál es el tratamiento?",
+      "alternativas": [
+        {
+          "texto": "Penicilina benzatina 2,4 millones UI IM semanal por 3 semanas",
+          "explicacion": "Ese esquema es para la sífilis latente tardía, de duración desconocida o terciaria."
+        },
+        {
+          "texto": "Penicilina G cristalina EV por 14 días",
+          "explicacion": "Se reserva para neurosífilis, sífilis ocular u otosífilis."
+        },
+        {
+          "texto": "Penicilina benzatina 2,4 millones UI IM dosis única",
+          "explicacion": "Correcta. Es el esquema del CDC para sífilis primaria y secundaria en adultos."
+        },
+        {
+          "texto": "Doxiciclina 100 mg cada 12 h por 14 días",
+          "explicacion": "Es una alternativa solo para alérgicos a penicilina."
+        },
+        {
+          "texto": "Azitromicina 2 g oral dosis única",
+          "explicacion": "No se usa por resistencia de T. pallidum a macrólidos y fallas documentadas."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Primary and Secondary Syphilis, Recommended Regimen",
+        "respaldo": "Para sífilis primaria y secundaria en adultos, el CDC recomienda penicilina benzatina 2,4 millones de unidades IM en dosis única; dosis adicionales no mejoran la eficacia.",
+        "cita": "Benzathine penicillin G 2.4 million units IM in a single dose",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec151"
+      },
+      "puntoClave": "Sífilis primaria o secundaria (CDC): benzatina 2,4 millones UI IM dosis única."
+    },
+    {
+      "id": "infecto-sifilis-02",
+      "enunciado": "Mujer de 52 años, no embarazada, sin alergias, con VDRL 1:4 y MHA-TP reactivo en un examen preoperatorio. Asintomática, sin lesiones mucocutáneas, examen neurológico normal y sin serologías previas. Según el CDC 2021, ¿cuál es el tratamiento?",
+      "alternativas": [
+        {
+          "texto": "Penicilina benzatina 2,4 millones UI IM dosis única",
+          "explicacion": "Sin evidencia de infección en el último año, no se puede tratar como latente precoz."
+        },
+        {
+          "texto": "Penicilina benzatina 2,4 millones UI IM semanal por 3 semanas",
+          "explicacion": "Correcta. Latente de duración desconocida se trata como latente tardía: 7,2 millones UI en 3 dosis semanales."
+        },
+        {
+          "texto": "Penicilina G cristalina EV por 10-14 días",
+          "explicacion": "No hay clínica neurológica, ocular ni ótica."
+        },
+        {
+          "texto": "Punción lumbar antes de decidir el tratamiento",
+          "explicacion": "Sin signos neurológicos, la punción lumbar no está indicada en la sífilis latente."
+        },
+        {
+          "texto": "No tratar, porque el título bajo indica cicatriz serológica",
+          "explicacion": "Sin tratamiento previo documentado, una serología reactiva se trata."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Latent Syphilis, Recommended Regimens",
+        "respaldo": "La sífilis latente tardía o de duración desconocida se trata con penicilina benzatina 7,2 millones de unidades en total, en 3 dosis de 2,4 millones IM con 1 semana de intervalo.",
+        "cita": "Benzathine penicillin G 7.2 million units total, administered as 3 doses of 2.4 million units IM each at 1-week intervals",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec160"
+      },
+      "puntoClave": "Latente tardía o de duración desconocida: benzatina 2,4 millones UI semanal por 3 semanas."
+    },
+    {
+      "id": "infecto-sifilis-03",
+      "enunciado": "Hombre de 41 años con visión borrosa del ojo derecho de 1 semana. El oftalmólogo confirma panuveítis; RPR 1:128 y TP-PA reactivo. Pares craneanos y resto del examen neurológico normales. Según el CDC 2021, ¿cuál es el tratamiento?",
+      "alternativas": [
+        {
+          "texto": "Penicilina G cristalina 18-24 millones UI/día EV por 10-14 días",
+          "explicacion": "Correcta. La sífilis ocular se trata igual que la neurosífilis, aunque el LCR sea normal."
+        },
+        {
+          "texto": "Penicilina benzatina 2,4 millones UI IM dosis única",
+          "explicacion": "Es insuficiente para la sífilis ocular, que se maneja como neurosífilis."
+        },
+        {
+          "texto": "Penicilina benzatina 2,4 millones UI IM semanal por 3 semanas",
+          "explicacion": "La benzatina no alcanza niveles adecuados en sitios como el humor acuoso."
+        },
+        {
+          "texto": "Corticoides sistémicos y luego benzatina",
+          "explicacion": "Los corticoides no han demostrado beneficio y no reemplazan la penicilina EV."
+        },
+        {
+          "texto": "Doxiciclina 100 mg cada 12 h por 28 días",
+          "explicacion": "Sin alergia a la penicilina corresponde penicilina EV; la doxiciclina es solo alternativa en alérgicos."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Neurosyphilis, Ocular Syphilis, and Otosyphilis, Recommended Regimen",
+        "respaldo": "Neurosífilis, sífilis ocular y otosífilis se tratan con penicilina G cristalina acuosa 18-24 millones de unidades al día, 3-4 millones EV cada 4 h o en infusión continua, por 10-14 días.",
+        "cita": "Aqueous crystalline penicillin G 18–24 million units per day, administered as 3–4 million units IV every 4 hours",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec176"
+      },
+      "puntoClave": "Sífilis ocular u ótica = neurosífilis: penicilina G cristalina EV 10-14 días."
+    },
+    {
+      "id": "infecto-sifilis-04",
+      "enunciado": "Mujer de 25 años, no embarazada, con sífilis secundaria y antecedente de urticaria con amoxicilina. Seguimiento clínico y serológico asegurado. Según el CDC 2021, ¿qué alternativa a la penicilina corresponde?",
+      "alternativas": [
+        {
+          "texto": "Azitromicina 2 g oral dosis única",
+          "explicacion": "No debe usarse por resistencia a macrólidos y fallas documentadas."
+        },
+        {
+          "texto": "Eritromicina 500 mg cada 6 h por 14 días",
+          "explicacion": "No es una alternativa recomendada por el CDC para la sífilis."
+        },
+        {
+          "texto": "Doxiciclina 100 mg cada 12 h por 28 días",
+          "explicacion": "28 días corresponde a la latente tardía o de duración desconocida."
+        },
+        {
+          "texto": "Doxiciclina 100 mg cada 12 h por 14 días",
+          "explicacion": "Correcta. Es la alternativa para sífilis primaria y secundaria en no embarazadas alérgicas, con seguimiento estrecho."
+        },
+        {
+          "texto": "Ceftriaxona 1 g IM dosis única",
+          "explicacion": "La ceftriaxona se ha usado 1 g diario por 10 días, no en dosis única."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Primary and Secondary Syphilis, Penicillin Allergy",
+        "respaldo": "En no embarazadas alérgicas con sífilis primaria o secundaria, doxiciclina 100 mg dos veces al día por 14 días o tetraciclina por 14 días pueden ser eficaces; la ceftriaxona se ha usado 1 g diario por 10 días.",
+        "cita": "Doxycycline (100 mg orally 2 times/day for 14 days)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec151"
+      },
+      "puntoClave": "Alergia a penicilina sin embarazo: doxiciclina 14 días en sífilis precoz, 28 días en la tardía."
+    },
+    {
+      "id": "infecto-sifilis-05",
+      "enunciado": "Embarazada de 14 semanas con sífilis latente precoz y antecedente de exantema con penicilina. Según el CDC 2021, ¿cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Eritromicina 500 mg cada 6 h por 14 días",
+          "explicacion": "La eritromicina no cura de forma confiable a la madre ni trata al feto (la norma MINSAL 2016 la acepta en alérgicas, pero considera al recién nacido en riesgo)."
+        },
+        {
+          "texto": "Ceftriaxona 1 g/día por 10 días",
+          "explicacion": "Los datos son insuficientes para recomendar cefalosporinas en el embarazo."
+        },
+        {
+          "texto": "Desensibilizar y tratar con penicilina",
+          "explicacion": "Correcta. No hay alternativas probadas a la penicilina en el embarazo."
+        },
+        {
+          "texto": "Doxiciclina 100 mg cada 12 h por 14 días",
+          "explicacion": "Las tetraciclinas se evitan en el segundo y tercer trimestre."
+        },
+        {
+          "texto": "Diferir el tratamiento hasta después del parto",
+          "explicacion": "La sífilis en el embarazo se trata sin demora para prevenir la sífilis congénita."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Syphilis During Pregnancy, Penicillin Allergy",
+        "respaldo": "No hay alternativas probadas a la penicilina para la sífilis en el embarazo; la embarazada con historia de alergia se desensibiliza y se trata con penicilina G.",
+        "cita": "Pregnant women who have a history of penicillin allergy should be desensitized and treated with penicillin G",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec205"
+      },
+      "puntoClave": "Embarazada alérgica a penicilina: desensibilizar; ninguna alternativa previene la sífilis congénita."
+    },
+    {
+      "id": "infecto-sifilis-06",
+      "enunciado": "Según el CDC 2021, tras tratar una sífilis primaria, ¿qué se espera para considerar adecuada la respuesta serológica?",
+      "alternativas": [
+        {
+          "texto": "Negativización de la prueba treponémica a los 12 meses",
+          "explicacion": "La prueba treponémica suele quedar reactiva de por vida y no sirve para el seguimiento."
+        },
+        {
+          "texto": "Caída de 2 veces del VDRL a los 3 meses",
+          "explicacion": "Una diferencia significativa es de 4 veces (2 diluciones), y el plazo de referencia es 12 meses."
+        },
+        {
+          "texto": "VDRL no reactivo al mes del tratamiento",
+          "explicacion": "La negativización puede tardar o no ocurrir; no es el criterio de respuesta."
+        },
+        {
+          "texto": "Caída de 4 veces del título de FTA-Abs",
+          "explicacion": "Los títulos treponémicos no predicen la respuesta al tratamiento."
+        },
+        {
+          "texto": "Caída de 4 veces del VDRL o RPR dentro de 12 meses",
+          "explicacion": "Correcta. No lograr esa caída en 12 meses puede indicar falla, aunque 10-20% de los bien tratados no la logra."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Primary and Secondary Syphilis, Follow-Up",
+        "respaldo": "Si los títulos no treponémicos no bajan 4 veces dentro de 12 meses después de tratar una sífilis primaria o secundaria, puede tratarse de una falla del tratamiento.",
+        "cita": "Failure of nontreponemal test titers to decrease fourfold within 12 months after therapy for primary or secondary syphilis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec151"
+      },
+      "puntoClave": "Respuesta adecuada (CDC): caída de 4 veces (2 diluciones) del VDRL/RPR dentro de 12 meses."
+    },
+    {
+      "id": "infecto-sifilis-07",
+      "enunciado": "Hombre de 27 años recibe penicilina benzatina por sífilis secundaria. A las 6 h presenta fiebre de 38,5 °C, cefalea, mialgias y acentuación del exantema, sin disnea, sin edema facial ni hipotensión. ¿Cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Antipiréticos y explicar que no es alergia",
+          "explicacion": "Correcta. Es la reacción de Jarisch-Herxheimer: aparece en las primeras 24 h, no es alergia y se maneja con antipiréticos."
+        },
+        {
+          "texto": "Registrar alergia a penicilina y cambiar a doxiciclina",
+          "explicacion": "La reacción de Jarisch-Herxheimer no es una alergia a la penicilina."
+        },
+        {
+          "texto": "Adrenalina IM y observación",
+          "explicacion": "No hay signos de anafilaxia."
+        },
+        {
+          "texto": "Hemocultivos y ceftriaxona por sospecha de sepsis",
+          "explicacion": "El cuadro febril precoz tras la primera dosis es típico de la reacción al tratamiento."
+        },
+        {
+          "texto": "Punción lumbar por sospecha de neurosífilis",
+          "explicacion": "La cefalea con fiebre a las horas del tratamiento no sugiere neurosífilis."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Syphilis, Special Considerations: Jarisch-Herxheimer Reaction",
+        "respaldo": "La reacción de Jarisch-Herxheimer es una reacción febril aguda, con cefalea y mialgias, en las primeras 24 h de cualquier tratamiento de sífilis; es una reacción al tratamiento, no una alergia a la penicilina, y se maneja con antipiréticos.",
+        "cita": "it is a reaction to treatment and not an allergic reaction to penicillin",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec141"
+      },
+      "puntoClave": "Jarisch-Herxheimer: fiebre en las primeras 24 h, más en sífilis precoz; no es alergia, antipiréticos."
+    },
+    {
+      "id": "infecto-sifilis-08",
+      "enunciado": "Mujer de 23 años, pareja sexual de un hombre diagnosticado hoy con sífilis primaria. Último contacto sexual hace 30 días. Sin lesiones al examen; VDRL no reactivo. Según el CDC 2021, ¿qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Repetir VDRL en 3 meses y tratar solo si se vuelve reactivo",
+          "explicacion": "Por el período de ventana, la serología puede ser negativa en una infección en incubación."
+        },
+        {
+          "texto": "Pedir prueba treponémica y tratar solo si es reactiva",
+          "explicacion": "Con exposición en los 90 días previos se trata aunque la serología sea negativa."
+        },
+        {
+          "texto": "No tratar, porque está asintomática y la serología es negativa",
+          "explicacion": "La exposición reciente a una sífilis precoz justifica tratamiento presuntivo."
+        },
+        {
+          "texto": "Tratar presuntivamente como sífilis precoz",
+          "explicacion": "Correcta. Los contactos de sífilis precoz en los 90 días previos se tratan aunque la serología sea negativa."
+        },
+        {
+          "texto": "Tratar como latente tardía con 3 dosis semanales",
+          "explicacion": "El esquema presuntivo para el contacto es el de sífilis precoz."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Syphilis, Management of Sex Partners",
+        "respaldo": "Quienes tuvieron contacto sexual con una persona con sífilis primaria, secundaria o latente precoz en los 90 días previos al diagnóstico deben tratarse presuntivamente como sífilis precoz, aunque la serología sea negativa.",
+        "cita": "should be treated presumptively for early syphilis, even if serologic test results are negative",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec141"
+      },
+      "puntoClave": "Contacto de sífilis precoz en los últimos 90 días: tratar aunque la serología sea negativa."
+    },
+    {
+      "id": "infecto-sifilis-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 34 años con VIH en TAR, CD4 280 células/mm³ y carga viral indetectable, derivado desde la unidad de ITS por exantema palmoplantar de 2 semanas. RPR 1:64, TP-PA reactivo. Examen neurológico, oftalmológico y otológico normales. Sin alergias. Según el CDC 2021, ¿la conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Punción lumbar antes de tratar",
+          "explicacion": "El CDC reserva la punción lumbar para quienes tienen un examen neurológico anormal, aunque el CD4 sea ≤350 o el RPR ≥1:32 (la norma MINSAL 2016 sí la indica en este caso)."
+        },
+        {
+          "texto": "Penicilina benzatina 2,4 millones UI IM dosis única",
+          "explicacion": "Correcta. En VIH, la sífilis secundaria se trata igual que sin VIH y la punción lumbar se reserva para el examen neurológico anormal."
+        },
+        {
+          "texto": "Penicilina benzatina 2,4 millones UI IM semanal por 3 semanas",
+          "explicacion": "Las dosis adicionales no mejoran la eficacia en VIH según el CDC; la norma MINSAL 2016 sí usa 3 dosis en VIH."
+        },
+        {
+          "texto": "Penicilina G cristalina EV por 14 días",
+          "explicacion": "No hay clínica neurológica, ocular ni ótica que justifique un esquema de neurosífilis."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Primary and Secondary Syphilis Among Persons with HIV Infection",
+        "respaldo": "Las alteraciones del LCR en VIH con sífilis se asocian a CD4 ≤350 o RPR ≥1:32, pero estudiar el LCR y tratar como neurosífilis sin clínica no ha mejorado los resultados; la punción se reserva para el examen neurológico anormal.",
+        "cita": "CSF examination should be reserved for those with an abnormal neurologic examination",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec188"
+      },
+      "puntoClave": "CDC: en VIH, sífilis precoz con benzatina dosis única; punción lumbar solo si el examen neurológico es anormal."
+    },
+    {
+      "id": "infecto-sifilis-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 39 años con VIH, CD4 240 células/mm³, derivada desde atención primaria por VDRL 1:32 con MHA-TP reactivo. Asintomática, sin lesiones mucocutáneas y con examen neurológico y fondo de ojo normales. Según la norma MINSAL 2016, ¿el examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Resonancia magnética de cerebro",
+          "explicacion": "No confirma ni descarta neurosífilis; el estudio es el del LCR."
+        },
+        {
+          "texto": "Punción lumbar con citoquímico y VDRL en LCR",
+          "explicacion": "Correcta. La norma indica punción lumbar en VIH con sífilis confirmada y CD4 <350 o VDRL ≥1:16."
+        },
+        {
+          "texto": "FTA-Abs en sangre",
+          "explicacion": "La sífilis ya está confirmada con el MHA-TP; otra prueba treponémica no cambia la conducta."
+        },
+        {
+          "texto": "Repetir VDRL al mes sin otro estudio",
+          "explicacion": "Por CD4 y título, la norma exige descartar neurosífilis antes de definir el tratamiento."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "minsal2016",
+        "seccion": "Sífilis, II.6 Diagnóstico neurosífilis: indicación de punción lumbar",
+        "respaldo": "La norma indica punción lumbar en toda persona con VIH y sífilis confirmada con CD4 menor de 350, VDRL de 1:16 o más, RPR de 1:32 o más, o signos neurológicos, oftalmológicos u otológicos.",
+        "cita": "En todo paciente VIH positivo con sífilis confirmada que presenta: CD4 menor de 350",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2014/11/NORMA-GRAL.-TECNICA-N%C2%B0-187-DE-PROFILAXIS-DIAGNOSTICO-Y-TRATAMIENTO-DE-LAS-ITS.pdf#page=44"
+      },
+      "puntoClave": "MINSAL 2016: punción lumbar en VIH con sífilis si CD4 <350, VDRL ≥1:16, RPR ≥1:32 o clínica neurológica."
+    },
+    {
+      "id": "infecto-sifilis-p03",
+      "estilo": "prueba",
+      "enunciado": "Embarazada de 26 semanas, derivada por la matrona por exantema maculopapular palmoplantar de 1 semana. RPR 1:64, TP-PA reactivo, sin alergias. Se indica penicilina benzatina 2,4 millones UI IM. Según el CDC 2021, ¿el examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Punción lumbar antes de la segunda dosis",
+          "explicacion": "Sin signos neurológicos, la punción lumbar no está indicada."
+        },
+        {
+          "texto": "Amniocentesis con PCR antes de tratar",
+          "explicacion": "No se recomienda y el tratamiento no debe retrasarse."
+        },
+        {
+          "texto": "Ecografía fetal en busca de sífilis congénita",
+          "explicacion": "Correcta. Si se diagnostica en la segunda mitad del embarazo, el manejo incluye una ecografía fetal, sin retrasar el tratamiento."
+        },
+        {
+          "texto": "FTA-Abs para confirmar antes de tratar",
+          "explicacion": "La sífilis ya está confirmada con dos pruebas; repetirla solo retrasa el tratamiento."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Syphilis During Pregnancy, Other Management Considerations",
+        "respaldo": "Si la sífilis se diagnostica en la segunda mitad del embarazo, el manejo incluye una evaluación ecográfica fetal (hepatomegalia, ascitis, hidrops, placenta engrosada), sin retrasar el tratamiento.",
+        "cita": "When syphilis is diagnosed during the second half of pregnancy, management should include a sonographic fetal evaluation for congenital syphilis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec205"
+      },
+      "puntoClave": "Sífilis en la segunda mitad del embarazo: ecografía fetal, sin retrasar la penicilina."
+    },
+    {
+      "id": "infecto-sifilis-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 29 años, VIH negativo, tratado hace 9 meses con penicilina benzatina por sífilis primaria con RPR 1:32, que bajó a 1:8 a los 6 meses. Ahora RPR 1:64, confirmado 3 semanas después. Refiere una pareja sexual nueva. Examen neurológico normal. Según el CDC 2021, ¿la conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Observar, porque es una respuesta serofast",
+          "explicacion": "Un alza de 4 veces sostenida por más de 2 semanas indica reinfección o falla, no un estado serofast."
+        },
+        {
+          "texto": "Punción lumbar antes de retratar",
+          "explicacion": "Sin hallazgos neurológicos y con exposición sexual reciente, lo más probable es una reinfección y no se requiere punción."
+        },
+        {
+          "texto": "Penicilina G cristalina EV por 14 días",
+          "explicacion": "No hay clínica neurológica que justifique un esquema de neurosífilis."
+        },
+        {
+          "texto": "Retratar como sífilis precoz y repetir el test de VIH",
+          "explicacion": "Correcta. Sexualmente activo y sin hallazgos neurológicos, la reinfección es probable y se retrata como sífilis precoz."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Primary and Secondary Syphilis, Follow-Up",
+        "respaldo": "Con alza de 4 veces del título sostenida por más de 2 semanas, sin hallazgos neurológicos y con actividad sexual, la reinfección es probable: se retrata como sífilis precoz y se reevalúa el VIH.",
+        "cita": "reinfection is likely and repeat treatment for early syphilis is recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec151"
+      },
+      "puntoClave": "Alza sostenida de 4 veces sin hallazgos neurológicos y con exposición sexual: reinfección, retratar como precoz."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "infecto-sifilis-e01",
+      "tipo": "vf",
+      "afirmacion": "Los títulos de las pruebas treponémicas no sirven para evaluar la respuesta al tratamiento de la sífilis.",
+      "verdadero": true,
+      "explicacion": "La prueba treponémica suele quedar reactiva de por vida; el seguimiento se hace con VDRL o RPR cuantitativo.",
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Syphilis, Treponemal Tests and Reverse Sequence Algorithm",
+        "respaldo": "Los títulos de anticuerpos treponémicos no predicen la respuesta al tratamiento y no deben usarse con ese fin.",
+        "cita": "Treponemal antibody titers do not predict treatment response and therefore should not be used for this purpose",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec141"
+      },
+      "puntoClave": "Seguimiento con VDRL o RPR cuantitativo, nunca con la prueba treponémica."
+    },
+    {
+      "id": "infecto-sifilis-e02",
+      "tipo": "vf",
+      "afirmacion": "La azitromicina 2 g oral en dosis única es una alternativa aceptable a la penicilina en la sífilis primaria.",
+      "verdadero": false,
+      "explicacion": "Falso. Por mutaciones de resistencia a macrólidos y fallas documentadas, no debe usarse; la alternativa es doxiciclina 14 días.",
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Primary and Secondary Syphilis, Penicillin Allergy",
+        "respaldo": "Por resistencia de T. pallidum a macrólidos y fallas documentadas, la azitromicina no debe usarse para tratar la sífilis.",
+        "cita": "azithromycin should not be used as treatment for syphilis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec151"
+      },
+      "puntoClave": "Azitromicina no sirve para la sífilis (resistencia a macrólidos)."
+    },
+    {
+      "id": "infecto-sifilis-e03",
+      "tipo": "vf",
+      "afirmacion": "En la otosífilis aislada con examen neurológico normal, el CDC no recomienda punción lumbar antes de tratar.",
+      "verdadero": true,
+      "explicacion": "El LCR suele ser normal y no cambia el manejo; se trata con el esquema de neurosífilis junto al otorrinolaringólogo.",
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Neurosyphilis, Ocular Syphilis, and Otosyphilis, Treatment",
+        "respaldo": "Con síntomas auditivos aislados, examen neurológico normal y serología reactiva, el LCR probablemente es normal y no se recomienda estudiarlo antes del tratamiento.",
+        "cita": "CSF examination is likely to be normal and is not recommended before treatment",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec176"
+      },
+      "puntoClave": "Otosífilis aislada: sin punción lumbar; tratar como neurosífilis."
+    },
+    {
+      "id": "infecto-sifilis-e04",
+      "tipo": "vf",
+      "afirmacion": "Según la norma MINSAL 2016, la reacción de Jarisch-Herxheimer se repite con cada dosis de penicilina benzatina.",
+      "verdadero": false,
+      "explicacion": "Falso. Aparece 4-12 h después de la primera dosis, se resuelve en 24 h y no se repite con las dosis siguientes.",
+      "fuente": {
+        "ref": "minsal2016",
+        "seccion": "Sífilis en adultos, V. Reacción de Jarisch-Herxheimer",
+        "respaldo": "La norma describe una reacción febril aguda 4 a 12 h después de la primera dosis, que se resuelve en 24 h y no se repite con los tratamientos posteriores.",
+        "cita": "resolviéndose dentro de 24 horas y no se repite con los tratamientos posteriores",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2014/11/NORMA-GRAL.-TECNICA-N%C2%B0-187-DE-PROFILAXIS-DIAGNOSTICO-Y-TRATAMIENTO-DE-LAS-ITS.pdf#page=46"
+      },
+      "puntoClave": "Jarisch-Herxheimer: solo con la primera dosis, resuelve en 24 h."
+    },
+    {
+      "id": "infecto-sifilis-e05",
+      "tipo": "cifra",
+      "texto": "Un cambio clínicamente significativo entre dos VDRL o RPR es de ___ veces (dos diluciones).",
+      "correcta": "4",
+      "distractores": [
+        "2",
+        "8",
+        "16"
+      ],
+      "explicacion": "Por ejemplo, de 1:16 a 1:4. Debe compararse la misma técnica, idealmente en el mismo laboratorio.",
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Syphilis, Nontreponemal Tests and Traditional Algorithm",
+        "respaldo": "Un cambio de 4 veces del título, equivalente a dos diluciones, es lo que se considera clínicamente significativo entre dos resultados no treponémicos de la misma prueba.",
+        "cita": "A fourfold change in titer, equivalent to a change of two dilutions",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec141"
+      },
+      "puntoClave": "Cambio significativo de VDRL/RPR: 4 veces (2 diluciones), con la misma técnica."
+    },
+    {
+      "id": "infecto-sifilis-e06",
+      "tipo": "cifra",
+      "texto": "En la sífilis latente tardía de una persona no embarazada alérgica a penicilina, el CDC indica doxiciclina 100 mg cada 12 h por ___ días.",
+      "correcta": "28",
+      "distractores": [
+        "10",
+        "14",
+        "21"
+      ],
+      "explicacion": "14 días es para la sífilis precoz; la norma MINSAL 2016 indica 30 días en la sífilis tardía.",
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Latent Syphilis, Penicillin Allergy",
+        "respaldo": "Las únicas alternativas aceptables para la latente tardía o de duración desconocida son doxiciclina 100 mg dos veces al día o tetraciclina 500 mg cuatro veces al día, ambas por 28 días.",
+        "cita": "doxycycline (100 mg orally 2 times/day) or tetracycline (500 mg orally 4 times/day), each for 28 days",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec160"
+      },
+      "puntoClave": "Alergia en latente tardía: doxiciclina 28 días (CDC)."
+    },
+    {
+      "id": "infecto-sifilis-e07",
+      "tipo": "cifra",
+      "texto": "En la embarazada tratada por sífilis latente tardía, un intervalo de más de ___ días entre dosis de benzatina obliga a repetir el curso completo.",
+      "correcta": "9",
+      "distractores": [
+        "7",
+        "14",
+        "21"
+      ],
+      "explicacion": "El intervalo óptimo es de 7 días; fuera del embarazo se acepta hasta 10-14 días.",
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Latent Syphilis, Other Management Considerations",
+        "respaldo": "Las embarazadas con un retraso de más de 9 días entre dosis deben repetir el curso completo de tratamiento.",
+        "cita": "Pregnant women who have delays in any therapy dose >9 days between doses should repeat the full course of therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec160"
+      },
+      "puntoClave": "Embarazo: más de 9 días entre dosis de benzatina = repetir el curso completo."
+    },
+    {
+      "id": "infecto-sifilis-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con su tratamiento según el CDC 2021.",
+      "pares": [
+        [
+          "Sífilis secundaria",
+          "Benzatina 2,4 MUI dosis única"
+        ],
+        [
+          "Latente tardía",
+          "Benzatina 2,4 MUI semanal ×3"
+        ],
+        [
+          "Sífilis ocular",
+          "Penicilina cristalina EV 10-14 días"
+        ],
+        [
+          "Primaria, alérgico, no embarazado",
+          "Doxiciclina 14 días"
+        ]
+      ],
+      "explicacion": "La sífilis ocular se trata como neurosífilis aunque el LCR sea normal.",
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Neurosyphilis, Ocular Syphilis, and Otosyphilis",
+        "respaldo": "La sífilis ocular se trata igual que la neurosífilis, aunque el examen de LCR sea normal.",
+        "cita": "Ocular syphilis should be treated similarly to neurosyphilis, even if a CSF examination is normal",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec176"
+      },
+      "puntoClave": "Precoz: dosis única; tardía: 3 semanales; ocular, ótica o neurosífilis: penicilina EV."
+    },
+    {
+      "id": "infecto-sifilis-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con su calendario de control serológico.",
+      "pares": [
+        [
+          "Primaria o secundaria sin VIH (CDC)",
+          "6 y 12 meses"
+        ],
+        [
+          "Latente sin VIH (CDC)",
+          "6, 12 y 24 meses"
+        ],
+        [
+          "Primaria o secundaria con VIH (CDC)",
+          "Meses 3, 6, 9, 12, 24"
+        ],
+        [
+          "Cualquier etapa sin VIH (MINSAL)",
+          "1, 3, 6 y 12 meses"
+        ]
+      ],
+      "explicacion": "En VIH con sífilis latente el CDC controla a los 6, 12, 18 y 24 meses.",
+      "fuente": {
+        "ref": "cdc2021",
+        "seccion": "Latent Syphilis, Follow-Up",
+        "respaldo": "En la sífilis latente se repiten las pruebas no treponémicas cuantitativas a los 6, 12 y 24 meses y se comparan con el título al tratar.",
+        "cita": "Quantitative nontreponemal serologic tests should be repeated at 6, 12, and 24 months",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8344968/#sec160"
+      },
+      "puntoClave": "CDC: precoz 6 y 12 meses; latente 6, 12 y 24; MINSAL: 1, 3, 6 y 12 meses."
+    },
+    {
+      "id": "infecto-sifilis-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de la sífilis en la gestante según la norma MINSAL 2016.",
+      "pasos": [
+        "Tamizaje con VDRL o RPR al ingreso prenatal",
+        "Primera dosis de penicilina benzatina en su centro de salud",
+        "Derivar dentro de la semana a la unidad de ITS",
+        "Confirmar, etapificar y completar el tratamiento",
+        "Controlar VDRL o RPR mensual hasta el parto"
+      ],
+      "explicacion": "La primera dosis no espera la confirmación: toda serología reactiva en la gestante, a cualquier dilución, se trata de inmediato.",
+      "fuente": {
+        "ref": "minsal2016",
+        "seccion": "Sífilis en gestantes, III. Tratamiento",
+        "respaldo": "Toda gestante con serología reactiva a cualquier dilución recibe una primera dosis de penicilina benzatina en su centro de salud y se deriva dentro de la semana para confirmación, etapificación, completar el tratamiento y seguimiento hasta el parto.",
+        "cita": "debe recibir un tratamiento inicial (primera dosis) en el centro de salud donde se realiza el control del embarazo",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2014/11/NORMA-GRAL.-TECNICA-N%C2%B0-187-DE-PROFILAXIS-DIAGNOSTICO-Y-TRATAMIENTO-DE-LAS-ITS.pdf#page=50"
+      },
+      "puntoClave": "Gestante con VDRL reactivo: primera dosis de benzatina de inmediato y derivar dentro de la semana."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "infecto-sifilis-t01",
+      "frente": "¿Qué pruebas exige el diagnóstico serológico de sífilis?",
+      "reverso": "Una no treponémica (VDRL o RPR) y una treponémica (TP-PA, EIA/CIA, MHA-TP o FTA-Abs).",
+      "ref": "cdc2021"
+    },
+    {
+      "id": "infecto-sifilis-t02",
+      "frente": "¿Sífilis precoz según la norma MINSAL 2016?",
+      "reverso": "Penicilina benzatina 2,4 millones UI IM semanal por 2 semanas (el CDC usa dosis única).",
+      "ref": "minsal2016"
+    },
+    {
+      "id": "infecto-sifilis-t03",
+      "frente": "¿Neurosífilis según la norma MINSAL 2016?",
+      "reverso": "Penicilina sódica 3-4 millones UI EV cada 4 h por 14 días, hospitalizado.",
+      "ref": "minsal2016"
+    },
+    {
+      "id": "infecto-sifilis-t04",
+      "frente": "¿Sífilis en VIH según la norma MINSAL 2016?",
+      "reverso": "Etapas no neurológicas: benzatina 2,4 millones UI semanal por 3 semanas; el CDC usa los mismos esquemas que sin VIH.",
+      "ref": "minsal2016"
+    },
+    {
+      "id": "infecto-sifilis-t05",
+      "frente": "¿Tamizaje de sífilis en el embarazo según MINSAL?",
+      "reverso": "Al ingreso, a las 24 semanas, entre las 32 y 34 semanas y en el parto o puerperio inmediato.",
+      "ref": "minsal2016"
+    },
+    {
+      "id": "infecto-sifilis-t06",
+      "frente": "¿LCR sugerente de neurosífilis según MINSAL?",
+      "reverso": ">5 leucocitos mononucleares/mm³ (≥20 en inmunocomprometidos), proteínas >45 mg/dL o VDRL reactivo a cualquier dilución.",
+      "ref": "minsal2016"
+    },
+    {
+      "id": "infecto-sifilis-t07",
+      "frente": "¿Cómo se sigue una neurosífilis tratada según el CDC?",
+      "reverso": "Con el RPR sérico: su normalización predice la del LCR; no se repite la punción si hay respuesta.",
+      "ref": "cdc2021"
+    },
+    {
+      "id": "infecto-sifilis-t08",
+      "frente": "¿Cuándo una gestante queda adecuadamente tratada según MINSAL?",
+      "reverso": "Penicilina benzatina con última dosis al menos 1 mes antes del parto y caída de 2 o más diluciones al mes.",
+      "ref": "minsal2016"
+    }
+  ]
+}

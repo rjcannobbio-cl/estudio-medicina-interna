@@ -1,0 +1,863 @@
+{
+  "id": "infecto-neumonia-comunidad-nosocomial",
+  "especialidad": "Infectología",
+  "tema": "Neumonía adquirida en la comunidad e intrahospitalaria",
+  "orden": 8,
+  "fuentes": [
+    {
+      "id": "ats2019",
+      "sociedad": "ATS/IDSA",
+      "guia": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia (Am J Respir Crit Care Med 2019;200(7):e45-e67)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+    },
+    {
+      "id": "ats2025",
+      "sociedad": "ATS",
+      "guia": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline (Am J Respir Crit Care Med, 2025). Actualiza 4 preguntas de la guía 2019: ecografía pulmonar, antibióticos con test viral positivo, duración y corticoides; el resto de la guía 2019 sigue vigente",
+      "anio": 2025,
+      "url": "https://doi.org/10.1164/rccm.202507-1692ST"
+    },
+    {
+      "id": "idsa2007",
+      "sociedad": "IDSA/ATS",
+      "guia": "Consensus Guidelines on the Management of Community-Acquired Pneumonia in Adults (Clin Infect Dis 2007;44 Suppl 2:S27-S72): PSI, CURB-65 y criterios de NAC grave",
+      "anio": 2007,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7107997/"
+    },
+    {
+      "id": "nice2025",
+      "sociedad": "NICE",
+      "guia": "Pneumonia: diagnosis and management (NG250), puntaje CURB65",
+      "anio": 2025,
+      "url": "https://www.nice.org.uk/guidance/ng250/chapter/Recommendations"
+    },
+    {
+      "id": "hap2016",
+      "sociedad": "IDSA/ATS",
+      "guia": "Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia (Clin Infect Dis 2016;63(5):e61-e111)",
+      "anio": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4981759/"
+    },
+    {
+      "id": "chile2023",
+      "sociedad": "SER/SOCHINF (consenso chileno)",
+      "guia": "Consenso Chileno de Neumonía Adquirida en la Comunidad en Adultos (Rev Chil Enferm Respir 2023;39:11-107)",
+      "anio": 2023,
+      "url": "https://revchilenfermrespir.cl/index.php/RChER/article/view/1114"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La neumonía adquirida en la comunidad (NAC) se adquiere fuera del hospital. La neumonía intrahospitalaria (NIH) no estaba en incubación al ingreso y aparece 48 h o más después de este; la asociada a ventilación mecánica (NAV) aparece más de 48 h después de la intubación. En la NAC, los agentes bacterianos tratables clásicos son S. pneumoniae (el principal), H. influenzae, M. pneumoniae, S. aureus, Legionella, C. pneumoniae y M. catarrhalis; los virus son causa importante (15-35% de los hospitalizados en Chile), a menudo coexisten con bacterias y en cerca del 60% no se identifica agente. SAMR y P. aeruginosa son poco frecuentes en la NAC y su riesgo se define por factores validados localmente, no por la antigua categoría de neumonía asociada a la atención de salud. En la NIH y la NAV se cubren S. aureus, P. aeruginosa y otros bacilos gramnegativos, y el riesgo de multirresistencia depende sobre todo del uso de antibióticos EV en los 90 días previos.",
+      "esquema": [
+        "Lugar de adquisición: comunidad (NAC), ≥48 h de hospitalización (NIH) o >48 h de intubación (NAV)",
+        "Agente probable: neumococo y virus en NAC; S. aureus, P. aeruginosa y otros bacilos gramnegativos en NIH/NAV",
+        "Gravedad: PSI o CURB-65 para decidir hospitalización; criterios IDSA/ATS 2007 para decidir UCI"
+      ],
+      "fuente": [
+        "ats2019",
+        "hap2016",
+        "chile2023"
+      ],
+      "seccion": "ATS/IDSA 2019 Introducción y pregunta 11; IDSA/ATS 2016 Definiciones; Consenso chileno 2023 pregunta 3"
+    },
+    "diagnostico": {
+      "puntos": [
+        "NAC: cuadro clínico compatible con confirmación radiológica; la guía ATS/IDSA 2019 se basa en estudios con criterio radiológico por la imprecisión de los signos clínicos aislados. ATS 2025: la ecografía pulmonar es una alternativa aceptable a la radiografía en centros con experiencia.",
+        "Lugar de manejo: juicio clínico más una regla pronóstica validada, preferentemente el PSI (recomendación fuerte) por sobre el CURB-65 (condicional). El consenso chileno 2023 también usa PSI o CURB-65 junto al juicio clínico.",
+        "PSI (20 variables): clases I-II ambulatorio, clase III observación u hospitalización breve, clases IV-V hospitalizado.",
+        "CURB-65 (1 punto cada uno): confusión, urea >7 mmol/L (equivale a BUN de ~20 mg/dL), FR ≥30/min, PAS <90 o PAD ≤60 mmHg, edad ≥65 años. Mortalidad: 0-1 punto <3%, 2 puntos 3-15%, ≥3 puntos >15%. Conducta: 0-1 ambulatorio, 2 hospitalizar, ≥3 manejo hospitalario y evaluar UCI.",
+        "Considerar también contraindicaciones al manejo ambulatorio: no poder tomar medicamentos orales, deterioro cognitivo, comorbilidad grave, mala funcionalidad o falta de apoyo.",
+        "NAC grave (IDSA/ATS 2007): 1 criterio mayor (shock séptico con vasopresores o insuficiencia respiratoria con ventilación mecánica) o ≥3 menores: FR ≥30/min, PaO2/FiO2 ≤250, infiltrado multilobar, confusión, BUN ≥20 mg/dL, leucocitos <4.000/mm³ (por la infección), plaquetas <100.000/mm³, T° central <36 °C, hipotensión que requiere reanimación agresiva con fluidos.",
+        "Con criterio mayor: ingreso directo a UCI. Sin él: usar los criterios menores junto al juicio clínico para decidir UCI o unidad intermedia.",
+        "NIH/NAV: infiltrado pulmonar nuevo con evidencia clínica de origen infeccioso (fiebre nueva, expectoración purulenta, leucocitosis, caída de la oxigenación). La decisión de iniciar antibióticos se basa solo en criterios clínicos, no en procalcitonina, PCR ni CPIS."
+      ],
+      "fuente": [
+        "ats2019",
+        "ats2025",
+        "idsa2007",
+        "nice2025",
+        "hap2016",
+        "chile2023"
+      ],
+      "seccion": "ATS/IDSA 2019 preguntas 6-7 y Tabla 1; ATS 2025 pregunta 1; consenso chileno 2023 pregunta 4; IDSA/ATS 2007 recomendación 4; NICE NG250 1.2.7-1.2.9; IDSA/ATS 2016 Definiciones y secciones IV-VII"
+    },
+    "estudio": {
+      "puntos": [
+        "Procalcitonina: no se usa para decidir si iniciar antibióticos en NAC confirmada; se inicia tratamiento empírico con cualquier valor.",
+        "Influenza: con circulación comunitaria, estudiar con test molecular rápido (preferido sobre el test antigénico).",
+        "NIH: tratar según cultivos de muestras respiratorias obtenidas de forma no invasiva (expectoración, esputo inducido, aspiración nasotraqueal o endotraqueal). NAV: aspirado endotraqueal con cultivo semicuantitativo, en vez de muestras invasivas con cultivo cuantitativo.",
+        "Hisopado nasal con PCR para SAMR: si es negativo, en general se puede omitir o suspender la cobertura anti-SAMR, sobre todo en NAC no grave."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen en NAC (ATS/IDSA 2019)",
+          "Cuándo pedirlo"
+        ],
+        "filas": [
+          [
+            "Gram y cultivo de expectoración",
+            "No en ambulatorios. En hospitalizados con NAC grave (sobre todo intubados), con cobertura empírica para SAMR o P. aeruginosa, con infección previa por estos, o con hospitalización y antibióticos EV en 90 días"
+          ],
+          [
+            "Hemocultivos",
+            "No en ambulatorios ni de rutina en hospitalizados. Sí antes del antibiótico en NAC grave y en los mismos escenarios de riesgo de SAMR o P. aeruginosa"
+          ],
+          [
+            "Antígeno urinario de neumococo",
+            "No de rutina; sí en NAC grave"
+          ],
+          [
+            "Antígeno urinario de Legionella",
+            "En NAC grave o con antecedente epidemiológico (brote, viaje reciente); en NAC grave sumar cultivo o NAAT de secreción respiratoria"
+          ],
+          [
+            "Test molecular de influenza",
+            "Cuando circula influenza en la comunidad"
+          ],
+          [
+            "Radiografía de control",
+            "No de rutina si los síntomas se resolvieron en 5-7 días"
+          ]
+        ]
+      },
+      "fuente": [
+        "ats2019",
+        "hap2016"
+      ],
+      "seccion": "ATS/IDSA 2019 preguntas 1-5, 11 y 16; IDSA/ATS 2016 secciones I y III"
+    },
+    "tratamiento": {
+      "puntos": [
+        "NAC ambulatoria sin comorbilidades (ATS/IDSA 2019): amoxicilina 1 g c/8 h, o doxiciclina 100 mg c/12 h, o macrólido (azitromicina 500 mg el día 1 y luego 250 mg/día, o claritromicina 500 mg c/12 h) solo si la resistencia del neumococo a macrólidos es <25%.",
+        "NAC ambulatoria con comorbilidades (cardiopatía, enfermedad pulmonar, hepática o renal crónica, diabetes, alcoholismo, cáncer, asplenia): amoxicilina-ácido clavulánico o cefalosporina (cefpodoxima, cefuroxima) más macrólido o doxiciclina, o quinolona respiratoria en monoterapia (levofloxacino 750 mg/día, moxifloxacino 400 mg/día).",
+        "NAC hospitalizada no grave sin riesgo de SAMR ni P. aeruginosa (ATS/IDSA 2019): betalactámico (ampicilina-sulbactam 1,5-3 g c/6 h, cefotaxima 1-2 g c/8 h, ceftriaxona 1-2 g/día o ceftarolina 600 mg c/12 h) más macrólido, o quinolona respiratoria en monoterapia. Se sugiere no usar betalactámico solo de rutina. Si hay contraindicación a macrólidos y quinolonas: betalactámico más doxiciclina.",
+        "Diferencia del consenso chileno 2023: en NAC hospitalizada no grave acepta betalactámico solo o asociado a macrólido, o quinolona respiratoria; la cobertura empírica de SAMR o P. aeruginosa solo si el contexto epidemiológico lo justifica.",
+        "NAC grave sin riesgo de SAMR ni P. aeruginosa: betalactámico más macrólido (evidencia más fuerte) o betalactámico más quinolona respiratoria. La quinolona en monoterapia no se recomienda en NAC grave. El consenso chileno 2023 también indica terapia combinada.",
+        "Riesgo de SAMR o P. aeruginosa en NAC: el factor más consistente es el aislamiento respiratorio previo de ese germen (cubrir y cultivar); con hospitalización y antibióticos EV en 90 días, cultivar y cubrir de inmediato solo si la NAC es grave. Anti-SAMR: vancomicina 15 mg/kg c/12 h o linezolid 600 mg c/12 h. Antipseudomónico: piperacilina-tazobactam 4,5 g c/6 h, cefepime 2 g c/8 h, ceftazidima 2 g c/8 h, meropenem 1 g c/8 h, imipenem 500 mg c/6 h o aztreonam 2 g c/8 h. Desescalar a las 48 h si los cultivos son negativos y hay mejoría.",
+        "Aspiración: no agregar cobertura anaeróbica de rutina salvo sospecha de absceso pulmonar o empiema.",
+        "Influenza positiva: oseltamivir en todo hospitalizado (también en ambulatorios), sin importar los días de evolución. Antibacteriano: ATS/IDSA 2019 lo indica siempre; ATS 2025 sugiere no darlo al ambulatorio sin comorbilidades con test viral positivo, y sí al ambulatorio con comorbilidades y al hospitalizado.",
+        "Corticoides en NAC no grave: no usarlos (ATS/IDSA 2019 y ATS 2025, recomendación fuerte). En NAC grave las guías difieren: ATS/IDSA 2019 y el consenso chileno 2023 sugieren no usarlos de rutina; ATS 2025 sugiere corticoides sistémicos en el hospitalizado con NAC grave (condicional), salvo si la causa es influenza. En shock séptico refractario se siguen las guías de sepsis.",
+        "NIH sin alto riesgo de mortalidad ni factores de SAMR: un antipseudomónico con actividad anti-S. aureus sensible (piperacilina-tazobactam, cefepime, levofloxacino, imipenem o meropenem).",
+        "NIH con factores de SAMR (antibiótico EV en 90 días, unidad con >20% de SAMR o prevalencia desconocida) o alto riesgo de mortalidad (ventilación por la neumonía o shock séptico): agregar vancomicina o linezolid. Con antibiótico EV en 90 días o alto riesgo de mortalidad: 2 antipseudomónicos de distinta clase (evitar 2 betalactámicos). Nunca un aminoglucósido como único antipseudomónico.",
+        "NAV: cubrir siempre S. aureus, P. aeruginosa y otros bacilos gramnegativos; anti-SAMR si hay factor de riesgo de multirresistencia o la unidad tiene >10-20% de SAMR; 2 antipseudomónicos si hay factor de riesgo o >10% de resistencia local. La traqueobronquitis asociada a ventilación no se trata con antibióticos."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Confirmar NAC (clínica + imagen) y estimar gravedad con PSI o CURB-65 más juicio clínico"
+        },
+        {
+          "si": "PSI I-II o CURB-65 0-1 y sin contraindicaciones sociales o médicas",
+          "entonces": "Ambulatorio: amoxicilina (sin comorbilidad) o esquema combinado o quinolona (con comorbilidad)",
+          "sino": "Hospitalizar y evaluar criterios IDSA/ATS 2007"
+        },
+        {
+          "si": "Shock con vasopresores o ventilación mecánica, o ≥3 criterios menores",
+          "entonces": "NAC grave: UCI, cultivos, hemocultivos, antígenos urinarios; betalactámico + macrólido (o + quinolona)",
+          "sino": "Sala: betalactámico + macrólido o quinolona (consenso chileno: también betalactámico solo)"
+        },
+        {
+          "si": "Aislamiento respiratorio previo de SAMR o P. aeruginosa",
+          "entonces": "Agregar cobertura y cultivar; desescalar a las 48 h si los cultivos son negativos",
+          "sino": "Sin cobertura extendida (con hospitalización y antibiótico EV en 90 días: cultivar y cubrir solo si es grave)"
+        },
+        {
+          "paso": "Hasta estabilidad clínica: mínimo 5 días (ATS/IDSA 2019, consenso chileno) o mínimo 3 en NAC no grave (ATS 2025); 7 días si es SAMR o P. aeruginosa"
+        }
+      ],
+      "fuente": [
+        "ats2019",
+        "ats2025",
+        "chile2023",
+        "hap2016"
+      ],
+      "seccion": "ATS/IDSA 2019 preguntas 8-15 y Tabla 4; ATS 2025 preguntas 2-4; Consenso chileno 2023 preguntas 5B, 7, 8 y 9; IDSA/ATS 2016 secciones VIII, X y XII"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Duración en NAC (ATS/IDSA 2019 y consenso chileno 2023): guiada por estabilidad clínica (normalización de FC, FR, PA, saturación y temperatura, capacidad de comer y estado mental normal), mínimo 5 días en total. NAC por SAMR o P. aeruginosa sospechado o confirmado: 7 días (ATS/IDSA 2019).",
+        "ATS 2025, al alcanzar estabilidad clínica: menos de 5 días (mínimo 3) en ambulatorios y en hospitalizados con NAC no grave; 5 días o más en NAC grave.",
+        "La falta de estabilidad a los 5 días se asocia a mayor mortalidad y obliga a buscar germen resistente, complicaciones (empiema, absceso) u otro foco.",
+        "Cursos más largos en neumonía complicada con meningitis, endocarditis u otra infección profunda, o por agentes poco comunes (por ejemplo, M. tuberculosis u hongos endémicos).",
+        "Al pasar a vía oral se usa el mismo fármaco o la misma clase.",
+        "No pedir radiografía de control de rutina si los síntomas se resolvieron en 5-7 días; el tamizaje de cáncer pulmonar se indica según criterios propios.",
+        "NIH y NAV: 7 días de tratamiento; desescalar en vez de mantener un esquema fijo. Se sugiere usar procalcitonina junto a criterios clínicos para suspender el antibiótico; no usar el CPIS para suspender.",
+        "Neumonía por P. aeruginosa con antibiograma conocido: monoterapia si no hay shock ni alto riesgo de muerte; terapia combinada solo si persiste el shock o el alto riesgo."
+      ],
+      "fuente": [
+        "ats2019",
+        "ats2025",
+        "chile2023",
+        "hap2016"
+      ],
+      "seccion": "ATS/IDSA 2019 preguntas 15-16; ATS 2025 pregunta 3; consenso chileno 2023 pregunta 5C; IDSA/ATS 2016 secciones XVII y XXI-XXV"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-01",
+      "enunciado": "Hombre de 77 años hospitalizado por fractura de cadera, sin ventilación mecánica. Al quinto día de hospitalización presenta fiebre, expectoración purulenta, caída de la saturación e infiltrado nuevo en la radiografía. Según IDSA/ATS 2016, ¿cómo se clasifica?",
+      "alternativas": [
+        {
+          "texto": "Neumonía adquirida en la comunidad",
+          "explicacion": "Comenzó 48 h o más después del ingreso y no estaba en incubación."
+        },
+        {
+          "texto": "Neumonía asociada a la atención de salud",
+          "explicacion": "La guía 2016 eliminó esta categoría."
+        },
+        {
+          "texto": "Neumonía asociada a ventilación mecánica",
+          "explicacion": "No está intubado; la NAV aparece más de 48 h después de la intubación."
+        },
+        {
+          "texto": "Neumonía intrahospitalaria",
+          "explicacion": "Correcta. No estaba en incubación al ingreso y apareció 48 h o más después de este."
+        },
+        {
+          "texto": "Traqueobronquitis intrahospitalaria",
+          "explicacion": "Hay infiltrado nuevo, lo que define neumonía."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "hap2016",
+        "seccion": "Introducción: Definiciones",
+        "respaldo": "La NIH es la neumonía que no estaba en incubación al ingreso y que aparece 48 horas o más después de este; la NAV aparece más de 48 horas después de la intubación.",
+        "cita": "a pneumonia not incubating at the time of hospital admission and occurring 48 hours or more after admission",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4981759/"
+      },
+      "puntoClave": "NIH: ≥48 h desde el ingreso; NAV: >48 h desde la intubación."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-02",
+      "enunciado": "Según ATS/IDSA 2019, ¿qué herramienta se recomienda preferentemente, junto al juicio clínico, para decidir si un adulto con NAC se hospitaliza?",
+      "alternativas": [
+        {
+          "texto": "CURB-65",
+          "explicacion": "Es aceptable (recomendación condicional), pero se prefiere el PSI por más evidencia de seguridad y eficacia."
+        },
+        {
+          "texto": "Criterios menores IDSA/ATS 2007",
+          "explicacion": "Se usan para decidir UCI en el paciente ya hospitalizado, no para hospitalizar."
+        },
+        {
+          "texto": "Índice de gravedad de la neumonía (PSI)",
+          "explicacion": "Correcta. Recomendación fuerte: el PSI identifica más pacientes de bajo riesgo y discrimina mejor la mortalidad."
+        },
+        {
+          "texto": "SMART-COP",
+          "explicacion": "Predice necesidad de vasopresores o ventilación, no el lugar de manejo inicial."
+        },
+        {
+          "texto": "Procalcitonina sérica",
+          "explicacion": "No es una regla pronóstica para decidir hospitalización."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Pregunta 6",
+        "respaldo": "Además del juicio clínico, se recomienda usar una regla pronóstica validada, preferentemente el PSI (fuerte) por sobre el CURB-65 (condicional), para decidir la hospitalización.",
+        "cita": "preferentially the Pneumonia Severity Index (PSI) (strong recommendation, moderate quality of evidence) over the CURB-65",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "Hospitalizar o no: juicio clínico + PSI (preferido) o CURB-65."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-03",
+      "enunciado": "Según ATS/IDSA 2019, ¿cuál de estos hallazgos indica por sí solo ingreso directo a UCI en un adulto con NAC?",
+      "alternativas": [
+        {
+          "texto": "Frecuencia respiratoria de 32/min",
+          "explicacion": "Es un criterio menor; se necesitan 3 o más."
+        },
+        {
+          "texto": "PaO2/FiO2 de 230",
+          "explicacion": "Es un criterio menor (≤250)."
+        },
+        {
+          "texto": "BUN de 26 mg/dL",
+          "explicacion": "Es un criterio menor (≥20 mg/dL)."
+        },
+        {
+          "texto": "Infiltrado multilobar",
+          "explicacion": "Es un criterio menor."
+        },
+        {
+          "texto": "Hipotensión que requiere vasopresores",
+          "explicacion": "Correcta. Es criterio mayor: shock con vasopresores o insuficiencia respiratoria con ventilación mecánica indican ingreso directo a UCI."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Pregunta 7 y Tabla 1",
+        "respaldo": "Se recomienda el ingreso directo a UCI ante hipotensión que requiere vasopresores o insuficiencia respiratoria que requiere ventilación mecánica.",
+        "cita": "We recommend direct admission to an ICU for patients with hypotension requiring vasopressors or respiratory failure requiring mechanical ventilation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "Criterios mayores (vasopresores o ventilación mecánica): UCI directa."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-04",
+      "enunciado": "Hombre de 42 años, sano, con NAC de manejo ambulatorio. La resistencia local del neumococo a macrólidos es de 30%. Según ATS/IDSA 2019, ¿qué tratamiento corresponde?",
+      "alternativas": [
+        {
+          "texto": "Azitromicina 500 mg el día 1 y luego 250 mg/día",
+          "explicacion": "Con resistencia a macrólidos ≥25% no se usan en monoterapia."
+        },
+        {
+          "texto": "Amoxicilina 1 g c/8 h",
+          "explicacion": "Correcta. Es la recomendación fuerte para el adulto ambulatorio sin comorbilidades."
+        },
+        {
+          "texto": "Levofloxacino 750 mg/día",
+          "explicacion": "La quinolona respiratoria se reserva para pacientes con comorbilidades."
+        },
+        {
+          "texto": "Amoxicilina-ácido clavulánico más azitromicina",
+          "explicacion": "El esquema combinado es para pacientes con comorbilidades."
+        },
+        {
+          "texto": "Ceftriaxona 1 g IM diaria",
+          "explicacion": "No es un esquema ambulatorio recomendado por la guía."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Pregunta 8",
+        "respaldo": "En ambulatorios sanos se recomienda amoxicilina 1 g tres veces al día (fuerte), doxiciclina (condicional) o un macrólido solo donde la resistencia del neumococo a macrólidos sea <25%.",
+        "cita": "amoxicillin 1 g three times daily (strong recommendation, moderate quality of evidence)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "NAC ambulatoria sin comorbilidades: amoxicilina 1 g c/8 h."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-05",
+      "enunciado": "Mujer de 68 años con NAC hospitalizada en sala, sin criterios de gravedad ni factores de riesgo de SAMR o P. aeruginosa. Según ATS/IDSA 2019, ¿qué esquema empírico se recomienda?",
+      "alternativas": [
+        {
+          "texto": "Ceftriaxona más azitromicina",
+          "explicacion": "Correcta. Betalactámico más macrólido, o quinolona respiratoria sola, son los esquemas recomendados."
+        },
+        {
+          "texto": "Ceftriaxona en monoterapia",
+          "explicacion": "ATS/IDSA 2019 sugiere no usar betalactámico solo de rutina (el consenso chileno 2023 sí lo acepta)."
+        },
+        {
+          "texto": "Piperacilina-tazobactam más vancomicina",
+          "explicacion": "Sin factores de riesgo de SAMR ni P. aeruginosa no hay indicación de cobertura extendida."
+        },
+        {
+          "texto": "Ceftriaxona más clindamicina",
+          "explicacion": "No se agrega cobertura anaeróbica de rutina."
+        },
+        {
+          "texto": "Amoxicilina oral 1 g c/8 h",
+          "explicacion": "Es el esquema ambulatorio para pacientes sin comorbilidades."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Recomendación 9.1",
+        "respaldo": "En NAC hospitalizada no grave se recomienda betalactámico más macrólido o quinolona respiratoria en monoterapia; se sugiere no usar betalactámico solo de rutina.",
+        "cita": "we suggest that β-lactam monotherapy should not be routinely used for inpatients with CAP",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "ATS/IDSA 2019 en sala: betalactámico + macrólido o quinolona respiratoria."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-06",
+      "enunciado": "Según el consenso chileno de NAC 2023, ¿cuál es el tratamiento empírico en un adulto hospitalizado con NAC sin criterios de gravedad?",
+      "alternativas": [
+        {
+          "texto": "Obligatoriamente betalactámico más macrólido",
+          "explicacion": "El consenso acepta también betalactámico solo o quinolona respiratoria."
+        },
+        {
+          "texto": "Betalactámico con cobertura antipseudomónica",
+          "explicacion": "La cobertura de P. aeruginosa solo se indica si el contexto epidemiológico lo justifica."
+        },
+        {
+          "texto": "Betalactámico solo o con macrólido, o quinolona respiratoria",
+          "explicacion": "Correcta. A diferencia de ATS/IDSA 2019, el consenso chileno incluye la monoterapia con betalactámico."
+        },
+        {
+          "texto": "Macrólido en monoterapia endovenosa",
+          "explicacion": "No es un esquema recomendado para el hospitalizado."
+        },
+        {
+          "texto": "Quinolona respiratoria más vancomicina",
+          "explicacion": "La cobertura de SAMR no se indica de rutina."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "chile2023",
+        "seccion": "Pregunta 5B",
+        "respaldo": "En adultos hospitalizados sin criterios de NAC grave se recomienda betalactámico (ampicilina-sulbactam, ceftriaxona, cefotaxima o ceftarolina) solo o con macrólido, o una quinolona respiratoria en monoterapia.",
+        "cita": "iniciar tratamiento en forma empírica con betalactámico (ampicilina-sulbactam, ceftriaxona, cefotaxima o ceftarolina) solo o asociado a macrólido",
+        "enlace": "https://revchilenfermrespir.cl/index.php/RChER/article/download/1120/1927#page=3"
+      },
+      "puntoClave": "Consenso chileno 2023: en sala acepta betalactámico solo."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-07",
+      "enunciado": "Hombre de 59 años con NAC por neumococo, hospitalizado con ceftriaxona y azitromicina. Al tercer día está afebril, con signos vitales normales, come y está lúcido. Según ATS/IDSA 2019, ¿cuál es la duración total del antibiótico?",
+      "alternativas": [
+        {
+          "texto": "3 días, porque ya alcanzó estabilidad clínica",
+          "explicacion": "ATS/IDSA 2019 exige un mínimo de 5 días aunque la estabilidad llegue antes (la guía ATS 2025 bajó el mínimo a 3 días en la NAC no grave)."
+        },
+        {
+          "texto": "7 días, por tratarse de un paciente hospitalizado",
+          "explicacion": "Los 7 días se reservan para SAMR o P. aeruginosa."
+        },
+        {
+          "texto": "10 días, por ser neumococo",
+          "explicacion": "No se prolonga por el agente si el paciente está estable."
+        },
+        {
+          "texto": "14 días, hasta resolución radiológica",
+          "explicacion": "La radiografía no guía la duración ni se repite de rutina."
+        },
+        {
+          "texto": "5 días, mínimo con estabilidad clínica",
+          "explicacion": "Correcta. Se trata hasta la estabilidad y no menos de 5 días en total."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Pregunta 15",
+        "respaldo": "La duración se guía por estabilidad clínica y el antibiótico se mantiene hasta lograrla y por no menos de 5 días en total.",
+        "cita": "antibiotic therapy should be continued until the patient achieves stability and for no less than a total of 5 days",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "NAC (ATS/IDSA 2019): hasta estabilidad clínica y mínimo 5 días."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-08",
+      "enunciado": "Mujer de 64 años hospitalizada en sala por colecistitis, que recibió cefazolina EV hace 3 semanas. Al sexto día desarrolla neumonía intrahospitalaria, sin ventilación mecánica ni shock. La unidad tiene 30% de SAMR. Según IDSA/ATS 2016, ¿qué esquema empírico corresponde?",
+      "alternativas": [
+        {
+          "texto": "Piperacilina-tazobactam en monoterapia",
+          "explicacion": "Tiene antibiótico EV en 90 días: requiere cobertura de SAMR y 2 antipseudomónicos."
+        },
+        {
+          "texto": "Piperacilina-tazobactam más amikacina más vancomicina",
+          "explicacion": "Correcta. Antibiótico EV en 90 días: 2 antipseudomónicos de distinta clase más vancomicina o linezolid."
+        },
+        {
+          "texto": "Meropenem más piperacilina-tazobactam más vancomicina",
+          "explicacion": "Se evitan 2 betalactámicos como doble cobertura antipseudomónica."
+        },
+        {
+          "texto": "Ceftriaxona más azitromicina",
+          "explicacion": "Es un esquema de NAC; no cubre P. aeruginosa ni SAMR."
+        },
+        {
+          "texto": "Amikacina más vancomicina",
+          "explicacion": "Un aminoglucósido no se usa como único antipseudomónico."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "hap2016",
+        "seccion": "Sección XII y Tabla 4",
+        "respaldo": "Con factores que aumentan la probabilidad de P. aeruginosa (antibiótico EV en 90 días) o alto riesgo de mortalidad, se sugieren 2 antibióticos antipseudomónicos de distinta clase; el antibiótico EV en 90 días también indica cobertura de SAMR.",
+        "cita": "we suggest prescribing antibiotics from 2 different classes with activity against P. aeruginosa",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4981759/"
+      },
+      "puntoClave": "NIH con antibiótico EV en 90 días: 2 antipseudomónicos de distinta clase + vancomicina o linezolid."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 66 años, EPOC, consulta en urgencia por fiebre y disnea de 3 días. FR 34/min, PA 96/58 mmHg sin vasopresores, confusión. PaO2/FiO2 230, BUN 31 mg/dL, leucocitos 3.200/mm³. Radiografía: infiltrado multilobar. No ha recibido antibióticos ni ha estado hospitalizado en el último año. ¿El examen que corresponde solicitar antes de iniciar antibióticos es?",
+      "alternativas": [
+        {
+          "texto": "Solo procalcitonina para decidir si iniciar antibióticos",
+          "explicacion": "La procalcitonina no se usa para decidir el inicio del antibiótico en NAC."
+        },
+        {
+          "texto": "Ningún estudio microbiológico, solo tratamiento empírico",
+          "explicacion": "En NAC grave se recomienda estudio microbiológico."
+        },
+        {
+          "texto": "Hemocultivos, cultivo de expectoración y antígenos urinarios",
+          "explicacion": "Correcta. Es NAC grave (≥3 criterios menores): hemocultivos y Gram/cultivo previos al antibiótico, y antígenos urinarios de neumococo y Legionella."
+        },
+        {
+          "texto": "Solo hisopado nasal con PCR para SAMR",
+          "explicacion": "No tiene factores de riesgo de SAMR y el hisopado no reemplaza los cultivos de la NAC grave."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Preguntas 1-3",
+        "respaldo": "En NAC grave se recomiendan hemocultivos y Gram con cultivo de secreción respiratoria antes del tratamiento, y se sugieren los antígenos urinarios de neumococo y Legionella.",
+        "cita": "We recommend obtaining pretreatment blood cultures in adults with CAP managed in the hospital setting who:",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "NAC grave: hemocultivos, cultivo respiratorio y antígenos urinarios antes del antibiótico."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años, sin comorbilidades, consulta en el SAPU por tos, fiebre y dolor pleurítico de 2 días. Lúcido, FR 22/min, PA 128/76 mmHg, saturación 95% ambiental. BUN 14 mg/dL. Radiografía: condensación basal derecha. Vive con su esposa y tolera la vía oral. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Hospitalizar en sala con ceftriaxona y azitromicina",
+          "explicacion": "Tiene CURB-65 de 0 y no hay contraindicaciones al manejo ambulatorio."
+        },
+        {
+          "texto": "Ingreso a UCI por neumonía con dolor pleurítico",
+          "explicacion": "No tiene criterios de NAC grave."
+        },
+        {
+          "texto": "Manejo ambulatorio con levofloxacino 750 mg al día",
+          "explicacion": "Sin comorbilidades no corresponde quinolona."
+        },
+        {
+          "texto": "Manejo ambulatorio con amoxicilina 1 g cada 8 horas",
+          "explicacion": "Correcta. CURB-65 de 0: manejo ambulatorio; sin comorbilidades, amoxicilina."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2007",
+        "seccion": "Hospital admission decision (recomendación 4)",
+        "respaldo": "Los autores del CURB-65 sugirieron tratar en forma ambulatoria a los pacientes con puntaje 0-1, hospitalizar en sala con 2 y considerar UCI con 3 o más.",
+        "cita": "The authors suggested that patients with a CURB-65 score of 0–1 be treated as outpatients",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7107997/"
+      },
+      "puntoClave": "CURB-65 0-1 sin contraindicaciones: ambulatorio."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 74 años, hipertensa, sin hospitalizaciones ni antibióticos recientes. Consulta por fiebre y tos. FR 33/min, PA 102/60 mmHg sin vasopresores, desorientada. PaO2/FiO2 210, BUN 28 mg/dL, plaquetas 180.000/mm³. Radiografía: infiltrado en lóbulo inferior derecho. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Sala de medicina con ceftriaxona en monoterapia",
+          "explicacion": "Tiene 4 criterios menores (FR, PaO2/FiO2, confusión, BUN): es NAC grave."
+        },
+        {
+          "texto": "UCI o intermedio con betalactámico más macrólido",
+          "explicacion": "Correcta. NAC grave sin riesgo de SAMR ni P. aeruginosa: mayor nivel de cuidado y betalactámico más macrólido."
+        },
+        {
+          "texto": "Sala de medicina con levofloxacino en monoterapia",
+          "explicacion": "Es NAC grave y la quinolona sola no se recomienda en NAC grave."
+        },
+        {
+          "texto": "UCI con piperacilina-tazobactam más vancomicina",
+          "explicacion": "Sin factores de riesgo de SAMR ni P. aeruginosa no corresponde cobertura extendida."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Recomendación 9.2",
+        "respaldo": "En NAC grave sin factores de riesgo de SAMR ni P. aeruginosa se recomienda betalactámico más macrólido (o betalactámico más quinolona respiratoria).",
+        "cita": "a β-lactam plus a macrolide (strong recommendation, moderate quality of evidence)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "NAC grave (≥3 menores): mayor nivel de cuidado y betalactámico + macrólido."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 83 años, residente de un ELEAM, con NAC. Sin hospitalizaciones ni antibióticos EV en los últimos 90 días y sin aislamientos previos de SAMR ni P. aeruginosa. PA 118/70 mmHg, FR 24/min, lúcido, BUN 24 mg/dL, sin otros criterios de gravedad. Se hospitaliza en sala. ¿El tratamiento de elección es?",
+      "alternativas": [
+        {
+          "texto": "Ceftriaxona más azitromicina",
+          "explicacion": "Correcta. Vivir en un establecimiento de larga estadía ya no justifica cobertura extendida: se trata como NAC estándar."
+        },
+        {
+          "texto": "Piperacilina-tazobactam más vancomicina",
+          "explicacion": "Corresponde al abandonado concepto de neumonía asociada a la atención de salud."
+        },
+        {
+          "texto": "Meropenem más vancomicina",
+          "explicacion": "Sin factores de riesgo validados no se cubre SAMR ni P. aeruginosa."
+        },
+        {
+          "texto": "Cefepime más amikacina",
+          "explicacion": "No tiene factores de riesgo de P. aeruginosa."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Pregunta 11",
+        "respaldo": "Se recomienda abandonar la categoría de neumonía asociada a la atención de salud para decidir cobertura extendida y cubrir SAMR o P. aeruginosa solo con factores de riesgo validados localmente.",
+        "cita": "We recommend abandoning use of the prior categorization of healthcare-associated pneumonia (HCAP)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "Residir en un ELEAM no indica cobertura de SAMR ni P. aeruginosa."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-e01",
+      "tipo": "vf",
+      "afirmacion": "En la NAC con sospecha de aspiración no se agrega cobertura anaeróbica de rutina, salvo sospecha de absceso pulmonar o empiema.",
+      "verdadero": true,
+      "explicacion": "Estudios recientes muestran que los anaerobios son poco frecuentes en estos pacientes.",
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Pregunta 10",
+        "respaldo": "Se sugiere no agregar de rutina cobertura anaeróbica en sospecha de neumonía aspirativa, salvo sospecha de absceso pulmonar o empiema.",
+        "cita": "We suggest not routinely adding anaerobic coverage for suspected aspiration pneumonia unless lung abscess or empyema is suspected",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "Aspiración: cobertura anaeróbica solo si hay absceso o empiema."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-e02",
+      "tipo": "vf",
+      "afirmacion": "Una procalcitonina baja permite no iniciar antibióticos en un adulto con NAC confirmada radiológicamente.",
+      "verdadero": false,
+      "explicacion": "Falso. El antibiótico empírico se inicia en toda NAC clínica y radiológica, cualquiera sea la procalcitonina.",
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Pregunta 5",
+        "respaldo": "Se recomienda iniciar antibiótico empírico en adultos con NAC clínica y radiológica independientemente del valor inicial de procalcitonina.",
+        "cita": "empiric antibiotic therapy should be initiated in adults with clinically suspected and radiographically confirmed CAP",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "La procalcitonina no decide el inicio del antibiótico en NAC."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-e03",
+      "tipo": "vf",
+      "afirmacion": "En la neumonía intrahospitalaria se recomienda un curso de antibióticos de 7 días.",
+      "verdadero": true,
+      "explicacion": "Lo mismo vale para la NAV; puede acortarse o alargarse según la evolución clínica, radiológica y de laboratorio.",
+      "fuente": {
+        "ref": "hap2016",
+        "seccion": "Sección XXII",
+        "respaldo": "En la NIH se recomienda un curso de 7 días de tratamiento antimicrobiano.",
+        "cita": "For patients with HAP, we recommend a 7-day course of antimicrobial therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4981759/"
+      },
+      "puntoClave": "NIH y NAV: 7 días."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-e04",
+      "tipo": "vf",
+      "afirmacion": "En un adulto con NAC cuyos síntomas se resolvieron en 5 a 7 días, se recomienda radiografía de tórax de control de rutina.",
+      "verdadero": false,
+      "explicacion": "Falso. Se sugiere no repetir la imagen de rutina; el tamizaje de cáncer pulmonar sigue sus propios criterios.",
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Pregunta 16",
+        "respaldo": "En adultos con NAC cuyos síntomas se resolvieron en 5-7 días se sugiere no obtener imagen de control de rutina.",
+        "cita": "we suggest not routinely obtaining follow-up chest imaging",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "Sin radiografía de control de rutina si hubo resolución clínica."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-e05",
+      "tipo": "cifra",
+      "texto": "Un macrólido en monoterapia para NAC ambulatoria solo se usa si la resistencia local del neumococo a macrólidos es menor al ___%.",
+      "correcta": "25",
+      "distractores": [
+        "10",
+        "15",
+        "30"
+      ],
+      "explicacion": "Con resistencia mayor se usa amoxicilina o doxiciclina.",
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Pregunta 8",
+        "respaldo": "El macrólido en monoterapia se recomienda solo en áreas con resistencia del neumococo a macrólidos menor al 25%.",
+        "cita": "only in areas with pneumococcal resistance to macrolides <25%",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "Macrólido solo si la resistencia neumocócica es <25%."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-e06",
+      "tipo": "cifra",
+      "texto": "La NAC grave se define por 1 criterio mayor o por ___ o más criterios menores (IDSA/ATS 2007).",
+      "correcta": "3",
+      "distractores": [
+        "2",
+        "4",
+        "5"
+      ],
+      "explicacion": "Los criterios mayores son shock con vasopresores e insuficiencia respiratoria con ventilación mecánica.",
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Introducción y Tabla 1",
+        "respaldo": "La NAC grave se define por un criterio mayor o tres o más criterios menores de IDSA/ATS 2007.",
+        "cita": "define severe CAP as present in patients with either one major criterion or three or more minor criteria",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "NAC grave: 1 mayor o ≥3 menores."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-e07",
+      "tipo": "cifra",
+      "texto": "Según ATS/IDSA 2019, en la NAC por SAMR o P. aeruginosa sospechado o confirmado, la duración del antibiótico es de ___ días.",
+      "correcta": "7",
+      "distractores": [
+        "5",
+        "10",
+        "14"
+      ],
+      "explicacion": "Coincide con la guía de NIH/NAV; el resto de las NAC estables se trata un mínimo de 5 días.",
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Pregunta 15",
+        "respaldo": "La duración en NAC por SAMR o P. aeruginosa sospechado o confirmado debe ser de 7 días, en concordancia con la guía de NIH/NAV.",
+        "cita": "the duration of therapy for CAP due to suspected or proven MRSA or P. aeruginosa should be 7 days",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "NAC por SAMR o P. aeruginosa: 7 días."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada letra del CURB-65 con su criterio.",
+      "pares": [
+        [
+          "C",
+          "Confusión o desorientación nueva"
+        ],
+        [
+          "U",
+          "Urea >7 mmol/L"
+        ],
+        [
+          "R",
+          "FR ≥30/min"
+        ],
+        [
+          "B",
+          "PAS <90 o PAD ≤60 mmHg"
+        ]
+      ],
+      "explicacion": "Cada criterio suma 1 punto, más 1 por edad ≥65 años; 0-1 bajo riesgo, 2 intermedio y ≥3 alto riesgo de muerte.",
+      "fuente": {
+        "ref": "nice2025",
+        "seccion": "Recuadro 2 (CURB65)",
+        "respaldo": "El CURB65 da 1 punto por confusión, urea >7 mmol/L, FR ≥30/min, presión baja (diastólica ≤60 o sistólica <90 mmHg) y edad ≥65 años.",
+        "cita": "low blood pressure (diastolic 60 mmHg or less, or systolic less than 90 mmHg)",
+        "enlace": "https://www.nice.org.uk/guidance/ng250/chapter/Recommendations"
+      },
+      "puntoClave": "CURB-65: confusión, urea >7 mmol/L, FR ≥30, PAS <90 o PAD ≤60, edad ≥65."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada entidad con su definición o conducta.",
+      "pares": [
+        [
+          "NAC",
+          "Adquirida fuera del hospital"
+        ],
+        [
+          "NIH",
+          "≥48 h desde el ingreso"
+        ],
+        [
+          "NAV",
+          ">48 h desde la intubación"
+        ],
+        [
+          "Traqueobronquitis asociada a ventilación",
+          "Sin antibióticos"
+        ]
+      ],
+      "explicacion": "NIH y NAV son grupos excluyentes; en la traqueobronquitis asociada a ventilación se sugiere no dar antibióticos.",
+      "fuente": {
+        "ref": "hap2016",
+        "seccion": "Definiciones y sección VIII",
+        "respaldo": "La NAV es la neumonía que aparece más de 48 horas después de la intubación endotraqueal; la NIH aparece 48 horas o más después del ingreso.",
+        "cita": "VAP is defined as a pneumonia occurring >48 hours after endotracheal intubation.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4981759/"
+      },
+      "puntoClave": "NIH ≥48 h del ingreso; NAV >48 h de la intubación."
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de una NAC grave con aislamiento respiratorio previo de SAMR.",
+      "pasos": [
+        "Tomar hemocultivos y cultivo de secreción respiratoria",
+        "Iniciar esquema estándar más vancomicina o linezolid",
+        "Revisar cultivos y evolución a las 48 horas",
+        "Desescalar a esquema estándar si cultivos negativos"
+      ],
+      "explicacion": "Los cultivos se toman antes del antibiótico y permiten desescalar a las 48 h si no aparece SAMR y el paciente mejora.",
+      "fuente": {
+        "ref": "ats2019",
+        "seccion": "Pregunta 11",
+        "respaldo": "Los cultivos rutinarios en pacientes tratados empíricamente para SAMR o P. aeruginosa permiten desescalar a terapia estándar si no aparece un germen resistente y el paciente mejora a las 48 horas.",
+        "cita": "allow deescalation to standard CAP therapy if cultures do not reveal a drug-resistant pathogen",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/"
+      },
+      "puntoClave": "Cobertura extendida: cultivar antes y desescalar a las 48 h si son negativos."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-t01",
+      "frente": "¿Criterios mayores de NAC grave?",
+      "reverso": "Shock séptico con vasopresores o insuficiencia respiratoria con ventilación mecánica.",
+      "ref": "ats2019"
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-t02",
+      "frente": "¿Criterios menores de NAC grave (IDSA/ATS 2007)?",
+      "reverso": "FR ≥30, PaO2/FiO2 ≤250, multilobar, confusión, BUN ≥20, leucocitos <4.000, plaquetas <100.000, T° <36 °C, hipotensión con fluidos agresivos.",
+      "ref": "ats2019"
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-t03",
+      "frente": "¿Conducta según clase PSI?",
+      "reverso": "I-II ambulatorio; III observación u hospitalización breve; IV-V hospitalizado.",
+      "ref": "idsa2007"
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-t04",
+      "frente": "¿Factores de riesgo más consistentes de SAMR o P. aeruginosa en NAC?",
+      "reverso": "Aislamiento respiratorio previo de ese germen; hospitalización con antibióticos EV en los últimos 90 días.",
+      "ref": "ats2019"
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-t05",
+      "frente": "¿Qué hacer si la PCR nasal para SAMR es negativa?",
+      "reverso": "En general, omitir o suspender la cobertura anti-SAMR, sobre todo en NAC no grave.",
+      "ref": "ats2019"
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-t06",
+      "frente": "¿Criterios de estabilidad clínica en NAC?",
+      "reverso": "FC, FR, PA, saturación y temperatura normalizadas, capacidad de comer y estado mental normal.",
+      "ref": "ats2019"
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-t07",
+      "frente": "¿Influenza positiva en NAC hospitalizada?",
+      "reverso": "Oseltamivir sin importar los días de evolución, más antibiótico estándar.",
+      "ref": "ats2019"
+    },
+    {
+      "id": "infecto-neumonia-comunidad-nosocomial-t08",
+      "frente": "¿Muestra preferida para diagnosticar NAV?",
+      "reverso": "Aspirado endotraqueal (no invasivo) con cultivo semicuantitativo.",
+      "ref": "hap2016"
+    }
+  ]
+}

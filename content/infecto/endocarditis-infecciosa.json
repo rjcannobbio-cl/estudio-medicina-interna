@@ -1,0 +1,528 @@
+{
+  "id": "infecto-endocarditis-infecciosa",
+  "especialidad": "Infectología",
+  "tema": "Endocarditis infecciosa",
+  "orden": 4,
+  "fuentes": [
+    {
+      "id": "esc2023",
+      "sociedad": "ESC",
+      "guia": "2023 ESC Guidelines for the management of endocarditis (Eur Heart J 2023;44:3948-4042)",
+      "anio": 2023,
+      "url": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+    },
+    {
+      "id": "iscvid2023",
+      "sociedad": "ISCVID",
+      "guia": "The 2023 Duke-International Society for Cardiovascular Infectious Diseases Criteria for Infective Endocarditis (Clin Infect Dis 2023;77:518-526)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681650/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La endocarditis infecciosa (EI) requiere una superficie predisponente que pueda colonizarse (válvula enferma, prótesis, material intracardíaco), la entrada de microorganismos a la sangre y una respuesta inmune que no los elimina. Las puertas de entrada son infecciones de piel, boca, tubo digestivo o vía urinaria, la inoculación directa en usuarios de drogas inyectables y la atención de salud (catéteres, procedimientos invasivos). En la vegetación y en el biofilm sobre material protésico hay bacterias en reposo, tolerantes a los antibióticos, lo que obliga a usar esquemas bactericidas y prolongados. La destrucción valvular causa insuficiencia cardíaca; la extensión perivalvular produce abscesos, fístulas y bloqueo AV; la fragmentación de la vegetación produce embolias, sobre todo al cerebro y bazo en la EI izquierda y al pulmón en la derecha. Los fenómenos inmunológicos (glomerulonefritis, nódulos de Osler, manchas de Roth, factor reumatoideo) completan el cuadro.",
+      "esquema": [
+        "Sustrato predisponente + bacteriemia (piel, boca, digestivo, urinario, drogas EV, atención de salud)",
+        "Vegetación y biofilm con bacterias tolerantes; destrucción valvular y extensión perivalvular",
+        "Insuficiencia cardíaca, infección no controlada (absceso, bloqueo AV) y embolias (cerebro, bazo, pulmón)"
+      ],
+      "fuente": "esc2023",
+      "seccion": "3.1 Rationale, 7.1 General principles y 8.4 Prevention of systemic embolism"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Sospechar EI en todo paciente con sepsis o fiebre de origen desconocido con factores de riesgo; la sospecha alta nace de fiebre con hemocultivos positivos sin otro foco. En EURO-ENDO: fiebre 77,7%, soplo 64,5%, insuficiencia cardíaca 27,2% y embolias 25,3%.",
+        "Factores de riesgo cardíacos: EI previa, valvulopatía, prótesis valvular, dispositivo intracardíaco, cardiopatía congénita. No cardíacos: catéter venoso central, drogas inyectables, inmunosupresión, procedimientos dentales o quirúrgicos recientes, hospitalización reciente y hemodiálisis.",
+        "Agentes (ICE-PCS): S. aureus 31%, estreptococos orales 17% y estafilococo coagulasa negativo 11%; E. faecalis está en aumento, sobre todo en ancianos.",
+        "Criterios mayores ESC 2023: hemocultivos con microorganismo típico en 2 muestras (estreptococos orales, S. gallolyticus, HACEK, S. aureus, E. faecalis), hemocultivos persistentemente positivos, Coxiella en un hemocultivo o IgG fase I >1:800; e imagen positiva por ecocardiograma, TC cardíaca, PET-CT con 18F-FDG o SPECT/TC con leucocitos marcados.",
+        "Criterios menores ESC 2023: condición predisponente, fiebre >38 °C, embolias (incluidas las asintomáticas vistas solo en imágenes), fenómenos inmunológicos y evidencia microbiológica que no alcanza criterio mayor.",
+        "Clasificación (ESC 2023 y Duke-ISCVID 2023): definitiva con 2 mayores, 1 mayor + 3 menores o 5 menores. Posible: en ESC 1 mayor + 1-2 menores o 3-4 menores; en Duke-ISCVID 1 mayor + 1 menor o 3 menores.",
+        "Novedades Duke-ISCVID 2023: todos los estreptococos salvo S. pneumoniae y S. pyogenes, S. lugdunensis y E. faecalis pasan a ser típicos; PCR en sangre de Coxiella, Bartonella o Tropheryma y Bartonella IgG ≥1:800 son criterios mayores; se agregan la TC cardíaca, el PET-CT y la evidencia quirúrgica directa como criterios mayores."
+      ],
+      "fuente": ["esc2023", "iscvid2023"],
+      "seccion": "ESC 2023: 5.1, 5.3, Tablas 8 y 10; Duke-ISCVID: Tablas 1 y 2"
+    },
+    "estudio": {
+      "puntos": [
+        "Hemocultivos: al menos 3 sets a intervalos de 30 min antes del antibiótico, cada uno de 10 mL, aerobio y anaerobio, desde vena periférica y con técnica estéril (ESC 2023). Duke-ISCVID: en adultos con sospecha de bacteriemia, al menos 2 sets; ya no exige tiempos ni punciones separadas para el criterio.",
+        "No hay que esperar los peaks de fiebre: en la EI la bacteriemia es casi constante.",
+        "Cultivo negativo: la causa más común es el antibiótico previo. Si siguen negativos a las 48 h, consultar a microbiología y pedir serologías de Coxiella burnetii, Bartonella, Brucella, Legionella, Mycoplasma y Aspergillus, y PCR de Tropheryma whipplei, Bartonella y hongos en sangre y tejido.",
+        "Ecocardiograma apenas se sospecha la EI. ETT como primera imagen; ETE si el ETT es negativo o no diagnóstico con sospecha clínica, si hay prótesis o dispositivo intracardíaco, y también con ETT positivo (salvo EI derecha nativa aislada con ETT de buena calidad).",
+        "Repetir ETT/ETE en 5-7 días si el examen inicial fue negativo o dudoso y la sospecha sigue alta.",
+        "TC cardíaca para complicaciones perivalvulares si el ETE no es concluyente; PET-CT con 18F-FDG en sospecha de EI protésica (Duke-ISCVID: criterio mayor si se hace ≥3 meses después del implante; antes de 3 meses es criterio menor). Imagen cerebral y de cuerpo entero si hay síntomas de complicaciones extracardíacas."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Hemocultivos (3 sets, antes del antibiótico)", "Microorganismo típico en ≥2 sets o bacteriemia persistente"],
+          ["ETT y luego ETE", "Vegetación, absceso, seudoaneurisma, perforación, fístula, dehiscencia protésica"],
+          ["TC cardíaca", "Extensión perivalvular (absceso, seudoaneurisma) si el ETE no es concluyente"],
+          ["PET-CT con 18F-FDG", "Captación protésica anormal; embolias y focos a distancia"],
+          ["Serologías y PCR (cultivo negativo)", "Coxiella (IgG fase I >1:800), Bartonella, Brucella, Tropheryma"],
+          ["Imagen cerebral (RM o TC)", "Embolias, hemorragia, aneurismas infecciosos"]
+        ]
+      },
+      "fuente": ["esc2023", "iscvid2023"],
+      "seccion": "ESC 2023: 5.3.1-5.3.3, 5.4 y Recommendation Table 5; Duke-ISCVID: Microbiologic Criteria e Imaging Criteria"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Principios: esquemas bactericidas y prolongados; la EI protésica dura ≥6 semanas y la nativa 2-6 semanas. La duración se cuenta desde el primer día de antibiótico eficaz (primer hemocultivo negativo), no desde la cirugía.",
+        "Empírico, EI nativa o protésica tardía (≥12 meses) de la comunidad: ampicilina con ceftriaxona, o ampicilina con (flu)cloxacilina y gentamicina. EI protésica precoz (<12 meses) o asociada a atención de salud: vancomicina o daptomicina con gentamicina y rifampicina.",
+        "Estreptococos orales y S. gallolyticus sensibles a penicilina: penicilina G, amoxicilina o ceftriaxona 2 g/día por 4 semanas (nativa) o 6 semanas (protésica). El esquema de 2 semanas con gentamicina solo sirve en EI nativa no complicada con función renal normal.",
+        "S. aureus sensible a meticilina, válvula nativa: (flu)cloxacilina 12 g/día o cefazolina 6 g/día por 4-6 semanas, sin aminoglucósidos. Resistente a meticilina: vancomicina por 4-6 semanas; daptomicina 10 mg/kg/día siempre combinada (betalactámico o fosfomicina) es alternativa.",
+        "S. aureus en válvula protésica: cloxacilina o cefazolina (o vancomicina si SAMR) con rifampicina por ≥6 semanas y gentamicina por 2 semanas. La rifampicina se agrega solo en infección de cuerpo extraño, tras 3-5 días de antibiótico eficaz y con bacteriemia negativizada.",
+        "E. faecalis: ampicilina o amoxicilina con ceftriaxona 4 g/día por 6 semanas (de elección si hay resistencia de alto nivel a aminoglucósidos y menos nefrotóxica), o con gentamicina por 2 semanas. La doble betalactámica no sirve para E. faecium.",
+        "Paso a tratamiento ambulatorio EV u oral (POET): EI izquierda por estreptococo, E. faecalis, S. aureus o estafilococo coagulasa negativo, con ≥10 días de antibiótico EV adecuado (o ≥7 días tras la cirugía), estable y sin absceso ni lesión quirúrgica en un ETE previo al cambio.",
+        "Cirugía de emergencia (<24 h): insuficiencia o obstrucción aguda grave o fístula con edema pulmonar refractario o shock cardiogénico.",
+        "Cirugía urgente (3-5 días): insuficiencia cardíaca por insuficiencia u obstrucción aguda grave; infección local no controlada (absceso, seudoaneurisma, fístula, vegetación que crece, dehiscencia protésica, bloqueo AV nuevo); hongos o multirresistentes; vegetación ≥10 mm persistente tras ≥1 embolia o con otra indicación de cirugía. Debe considerarse con hemocultivos positivos >1 semana o sepsis persistente pese a tratamiento, y en EI protésica por S. aureus o gramnegativos no HACEK.",
+        "Complicaciones neurológicas: no usar trombólisis en el accidente cerebrovascular embólico por EI. Tras una crisis isquémica transitoria, operar sin demora si hay indicación; tras una hemorragia intracraneana, diferir la cirugía más de 1 mes si es posible.",
+        "Profilaxis antibiótica solo en alto riesgo (EI previa, prótesis valvular quirúrgica o transcatéter, material de reparación valvular, cardiopatía congénita cianótica no corregida o con shunts, conductos o prótesis, primeros 6 meses tras corrección, asistencia ventricular) y en procedimientos dentales de riesgo (extracciones, cirugía oral, manipulación gingival o periapical). Amoxicilina 2 g VO 30-60 min antes; alergia: cefalexina 2 g, azitromicina o claritromicina 500 mg, o doxiciclina 100 mg. No usar clindamicina. En riesgo intermedio no se indica de rutina."
+      ],
+      "algoritmo": [
+        { "paso": "Sospecha de EI: 3 sets de hemocultivos a intervalos de 30 min antes del antibiótico" },
+        { "paso": "ETT como primera imagen y luego ETE; repetir en 5-7 días si es negativo y la sospecha persiste" },
+        { "si": "Paciente grave o séptico", "entonces": "Antibiótico empírico tras los hemocultivos (ampicilina + ceftriaxona si es nativa de la comunidad)", "sino": "Esperar identificación y ajustar al antibiograma en 24-48 h" },
+        { "si": "Edema pulmonar refractario o shock cardiogénico", "entonces": "Cirugía de emergencia (<24 h)", "sino": "Evaluar cirugía urgente (3-5 días): IC, absceso o bloqueo AV, hongos o multirresistentes, vegetación ≥10 mm con embolia" },
+        { "paso": "Tratamiento dirigido; desde el día 10, si está estable y el ETE no muestra lesión quirúrgica, considerar paso a ambulatorio u oral" }
+      ],
+      "fuente": "esc2023",
+      "seccion": "7.1-7.13, Recommendation Tables 1, 2, 7-12 y 17, Tabla 6"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Repetir ETT/ETE apenas se sospeche una complicación nueva (soplo nuevo, embolia, fiebre o bacteriemia persistentes, insuficiencia cardíaca, absceso, bloqueo AV).",
+        "ETE antes de cambiar de antibiótico EV a oral. En EI no complicada, considerar ETT/ETE de control según hallazgos iniciales, germen y respuesta.",
+        "ETT y/o ETE al terminar el antibiótico en pacientes que no fueron operados, para evaluar la morfología y función valvular.",
+        "Fiebre o hemocultivos positivos más de 7 días con antibiótico adecuado: descartar abscesos extracardíacos (esplénico, vertebral, cerebral, renal), catéteres infectados y reacción a fármacos antes de atribuirlo a infección no controlada.",
+        "Recurrencia: recaída si es el mismo germen (misma cepa en <6 meses), por tratamiento insuficiente o foco persistente; se trata 4-6 semanas más y se considera cirugía. Reinfección si es otro germen, en general después de 6 meses, y tiene peor pronóstico.",
+        "Factores de recaída: tratamiento inadecuado, S. aureus o enterococo, extensión perivalvular, EI protésica, focos metastásicos persistentes, cultivo valvular positivo, fiebre al séptimo día postoperatorio, ERC (sobre todo en diálisis) y mala higiene oral."
+      ],
+      "fuente": "esc2023",
+      "seccion": "Recommendation Table 5, 8.3.1, 11.1 y Tabla 13"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "infecto-endocarditis-infecciosa-01",
+      "enunciado": "En un paciente estable con sospecha de endocarditis infecciosa, ¿cómo se deben tomar los hemocultivos según el ESC 2023?",
+      "alternativas": [
+        { "texto": "Dos sets durante el peak febril, antes del antibiótico", "explicacion": "La bacteriemia es casi constante, así que no hay que esperar el peak febril, y la ESC pide al menos 3 sets." },
+        { "texto": "Un set desde el catéter venoso central y otro desde una vena periférica", "explicacion": "Se toman de vena periférica, no del catéter, por riesgo de contaminación." },
+        { "texto": "Al menos tres sets a intervalos de 30 minutos, antes del antibiótico", "explicacion": "Correcta. Cada set con 10 mL, aerobio y anaerobio, de vena periférica y con técnica estéril." },
+        { "texto": "Tres sets después de la primera dosis de antibiótico", "explicacion": "El antibiótico previo es la causa más común de endocarditis con cultivo negativo; se toman antes." },
+        { "texto": "Un set diario por tres días antes de iniciar el antibiótico", "explicacion": "No se justifica diferir el tratamiento; los 3 sets se toman a intervalos de 30 minutos." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "5.3.1 Blood culture-positive infective endocarditis",
+        "respaldo": "Se deben obtener al menos tres sets de hemocultivos a intervalos de 30 minutos antes del antibiótico, cada uno con 10 mL, incubados en aerobiosis y anaerobiosis, desde una vena periférica. No hay razón para esperar los peaks de fiebre.",
+        "cita": "At least three sets of blood cultures should be obtained at 30-minute intervals prior to antibiotic therapy",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "EI: al menos 3 sets de hemocultivos cada 30 min, periféricos y antes del antibiótico."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-02",
+      "enunciado": "Hombre de 70 años, válvula nativa, con S. aureus en 3 de 3 hemocultivos. El ETT no muestra vegetaciones y la sospecha clínica de endocarditis sigue alta. Según el ESC 2023, ¿cuál es el siguiente paso?",
+      "alternativas": [
+        { "texto": "Descartar endocarditis por ETT normal", "explicacion": "El ETT tiene baja sensibilidad; un ETT negativo no descarta la EI." },
+        { "texto": "PET-CT con 18F-FDG como siguiente examen", "explicacion": "En válvula nativa el PET-CT es poco sensible para descartar; el paso siguiente es el ETE." },
+        { "texto": "Repetir el ETT al terminar el antibiótico", "explicacion": "Se debe hacer ETE ahora; la repetición es a los 5-7 días si persiste la duda." },
+        { "texto": "Ecocardiograma transesofágico", "explicacion": "Correcta. Se recomienda ETE en toda sospecha clínica con ETT negativo o no diagnóstico." },
+        { "texto": "RM cardíaca", "explicacion": "No forma parte del algoritmo inicial de la ESC para confirmar EI." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "5.4.1 Echocardiography y Recommendation Table 5",
+        "respaldo": "El ETE está fuertemente recomendado si el ETT no es concluyente o es negativo con alta sospecha de EI, y también con ETT positivo para documentar complicaciones locales.",
+        "cita": "TOE is strongly recommended in patients with an inconclusive TTE, in patients with a negative TTE",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "ETT negativo con alta sospecha de EI: hacer ETE."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-03",
+      "enunciado": "Paciente con dos hemocultivos positivos para Streptococcus mutans (criterio mayor), fiebre de 38,6 °C y prolapso mitral con insuficiencia moderada. ETT y ETE sin vegetaciones. Según los criterios ESC 2023, ¿cómo se clasifica?",
+      "alternativas": [
+        { "texto": "Endocarditis definitiva", "explicacion": "La definitiva exige 2 mayores, 1 mayor + 3 menores o 5 menores." },
+        { "texto": "Endocarditis rechazada", "explicacion": "Cumple 1 criterio mayor y 2 menores, lo que no permite rechazarla." },
+        { "texto": "Endocarditis posible", "explicacion": "Correcta. En la ESC 2023, 1 mayor + 1 o 2 menores es EI posible." },
+        { "texto": "Definitiva solo si el PET-CT resulta positivo", "explicacion": "Un PET-CT positivo aportaría otro criterio mayor, pero hoy la clasificación es posible." },
+        { "texto": "No clasificable sin anatomía patológica", "explicacion": "La clasificación clínica no requiere histología." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "5.5.1.5 Infective endocarditis classification y Tabla 10",
+        "respaldo": "La EI posible incluye la combinación de 1 criterio mayor con 1 o 2 menores (o 3-4 menores). La definitiva requiere 2 mayores, 1 mayor y al menos 3 menores, o 5 menores. La valvulopatía con más que leve compromiso y la fiebre >38 °C son criterios menores.",
+        "cita": "Possible IE cases include the combination of 1 major and 1 or 2 minor criteria.",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "ESC 2023: posible = 1 mayor + 1-2 menores o 3-4 menores; definitiva = 2M, 1M + 3m o 5m."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-04",
+      "enunciado": "En los criterios Duke-ISCVID 2023, ¿cuál de estos microorganismos pasó a considerarse típico de endocarditis, de modo que basta aislarlo en 2 sets de hemocultivos para un criterio mayor en válvula nativa?",
+      "alternativas": [
+        { "texto": "Streptococcus pneumoniae", "explicacion": "Es uno de los dos estreptococos que quedaron fuera de los típicos." },
+        { "texto": "Staphylococcus lugdunensis", "explicacion": "Correcta. Se agregó por el alto riesgo de EI en pacientes con bacteriemia." },
+        { "texto": "Streptococcus pyogenes", "explicacion": "Junto con el neumococo, es la excepción entre los estreptococos típicos." },
+        { "texto": "Escherichia coli", "explicacion": "Los bacilos gramnegativos no HACEK no son típicos." },
+        { "texto": "Estafilococo coagulasa negativo", "explicacion": "Solo es típico si hay material protésico intracardíaco." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "iscvid2023",
+        "seccion": "Microbiologic Criteria (Blood Cultures) y Tabla 2",
+        "respaldo": "Se agregaron como típicos todos los estreptococos salvo S. pneumoniae y S. pyogenes, S. lugdunensis y E. faecalis. El estafilococo coagulasa negativo, Corynebacterium, Pseudomonas, Cutibacterium y Candida son típicos solo con material protésico intracardíaco.",
+        "cita": "Staphylococcus lugdunensis was added because of the high risk of IE in patients with bacteremia",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681650/"
+      },
+      "puntoClave": "Duke-ISCVID: típicos nuevos S. lugdunensis, E. faecalis y todos los estreptococos salvo neumococo y S. pyogenes."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-05",
+      "enunciado": "Según el ESC 2023, ¿cuál es la causa más frecuente de endocarditis con hemocultivos negativos?",
+      "alternativas": [
+        { "texto": "Coxiella burnetii", "explicacion": "Es una causa clásica, pero menos frecuente que el antibiótico previo." },
+        { "texto": "Grupo HACEK", "explicacion": "Hoy suele crecer en los sistemas automatizados y no es la causa principal." },
+        { "texto": "Bartonella spp.", "explicacion": "Es causa de cultivo negativo, pero no la más frecuente." },
+        { "texto": "Hongos filamentosos como Aspergillus en inmunocomprometidos", "explicacion": "Aspergillus produce cultivos negativos, pero es raro." },
+        { "texto": "Antibiótico administrado antes de los hemocultivos", "explicacion": "Correcta. Por eso los hemocultivos se toman antes del antibiótico." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "5.3.2 Blood culture-negative infective endocarditis",
+        "respaldo": "La EI con cultivo negativo surge sobre todo por antibióticos previos; también puede deberse a hongos o bacterias fastidiosas, sobre todo intracelulares obligadas.",
+        "cita": "Blood culture-negative IE most commonly arises as a consequence of previous antibiotic administration",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "Cultivo negativo: lo más frecuente es el antibiótico previo."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-06",
+      "enunciado": "Hombre de 55 años con endocarditis mitral nativa por S. aureus sensible a meticilina, sin alergias y sin indicación quirúrgica. Según el ESC 2023, ¿cuál es el tratamiento?",
+      "alternativas": [
+        { "texto": "Cloxacilina más gentamicina por 2 semanas", "explicacion": "Los aminoglucósidos no se recomiendan en EI estafilocócica nativa: no dan beneficio y aumentan la nefrotoxicidad." },
+        { "texto": "Cloxacilina o cefazolina por 4 a 6 semanas", "explicacion": "Correcta. Es el esquema para estafilococo sensible a meticilina en válvula nativa." },
+        { "texto": "Vancomicina por 6 semanas", "explicacion": "La vancomicina es inferior a los betalactámicos en S. aureus sensible." },
+        { "texto": "Cloxacilina más rifampicina desde el primer día", "explicacion": "La rifampicina se reserva para infección de cuerpo extraño y tras 3-5 días con bacteriemia negativa." },
+        { "texto": "Ceftriaxona por 2 semanas", "explicacion": "Los esquemas cortos solo se plantean en EI derecha no complicada por S. aureus sensible." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "7.1 (iv), 7.6 y Recommendation Table 8",
+        "respaldo": "En EI nativa por estafilococo sensible a meticilina se recomienda (flu)cloxacilina o cefazolina por 4-6 semanas. Los aminoglucósidos no se recomiendan en EI estafilocócica nativa porque no han mostrado beneficio y aumentan la toxicidad renal.",
+        "cita": "Aminoglycosides are not recommended in staphylococcal NVE because their clinical benefits have not been demonstrated",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "SAMS en válvula nativa: cloxacilina o cefazolina 4-6 semanas, sin gentamicina."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-07",
+      "enunciado": "Mujer de 78 años con endocarditis aórtica nativa por Enterococcus faecalis con resistencia de alto nivel a gentamicina. Según el ESC 2023, ¿cuál es el tratamiento de elección?",
+      "alternativas": [
+        { "texto": "Ampicilina más gentamicina por 6 semanas", "explicacion": "Con resistencia de alto nivel se pierde la sinergia y el aminoglucósido no debe usarse; además, la gentamicina hoy se limita a 2 semanas." },
+        { "texto": "Vancomicina en monoterapia por 4 semanas", "explicacion": "La vancomicina se reserva para enterococo resistente a betalactámicos (E. faecium), combinada con gentamicina." },
+        { "texto": "Daptomicina en monoterapia", "explicacion": "La daptomicina se usa en enterococo resistente a vancomicina y siempre combinada." },
+        { "texto": "Ceftriaxona en monoterapia por 6 semanas", "explicacion": "La ceftriaxona actúa en sinergia con la ampicilina; el esquema recomendado es la combinación." },
+        { "texto": "Ampicilina más ceftriaxona por 6 semanas", "explicacion": "Correcta. Doble betalactámico, eficaz aunque haya resistencia de alto nivel y sin nefrotoxicidad." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "7.8 Enterococcus spp. y Recommendation Table 9",
+        "respaldo": "Ampicilina más ceftriaxona es tan eficaz como ampicilina más gentamicina y tiene mejor perfil de seguridad; es la combinación de elección en EI nativa o protésica por E. faecalis con resistencia de alto nivel a aminoglucósidos, por 6 semanas.",
+        "cita": "ampicillin plus ceftriaxone is as effective as ampicillin plus gentamicin for non-HLAR E. faecalis IE",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "E. faecalis: ampicilina + ceftriaxona 6 semanas (obligatoria si hay resistencia de alto nivel a aminoglucósidos)."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-08",
+      "enunciado": "Según el ESC 2023, ¿en cuál de estos pacientes se recomienda profilaxis antibiótica antes de una extracción dental?",
+      "alternativas": [
+        { "texto": "Válvula aórtica bicúspide sin cirugía previa ni endocarditis", "explicacion": "Las anomalías valvulares congénitas son de riesgo intermedio: no se indica de rutina." },
+        { "texto": "Portador de marcapasos definitivo", "explicacion": "Los dispositivos electrónicos implantables son de riesgo intermedio." },
+        { "texto": "Miocardiopatía hipertrófica", "explicacion": "Es de riesgo intermedio; la profilaxis no es de rutina." },
+        { "texto": "Valvulopatía reumática sin prótesis", "explicacion": "La cardiopatía reumática es de riesgo intermedio." },
+        { "texto": "Prótesis aórtica implantada por vía transcatéter", "explicacion": "Correcta. Las prótesis valvulares quirúrgicas o transcatéter son de alto riesgo." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "3.2, 3.3.1 y Recommendation Table 1",
+        "respaldo": "La profilaxis se recomienda en pacientes de alto riesgo (EI previa, prótesis valvulares quirúrgicas o transcatéter, material de reparación valvular, ciertas cardiopatías congénitas, asistencia ventricular) sometidos a procedimientos dentales de riesgo. En riesgo intermedio (cardiopatía reumática, valvulopatía degenerativa, válvula bicúspide, dispositivos electrónicos, miocardiopatía hipertrófica) no es de rutina.",
+        "cita": "Antibiotic prophylaxis is recommended in patients at high risk of IE undergoing at-risk dental procedures",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "Profilaxis dental solo en alto riesgo: EI previa, prótesis (incluida transcatéter), ciertas congénitas, asistencia ventricular."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 64 años con endocarditis mitral nativa por S. aureus sensible a meticilina, en su día 5 de cloxacilina. Bruscamente presenta disnea intensa, crépitos difusos y PA 80/50 mmHg pese a noradrenalina y furosemida. ETE: rotura de cuerdas con insuficiencia mitral grave aguda, vegetación de 9 mm, sin absceso. Creatinina 1,3 mg/dL. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Cirugía de emergencia dentro de 24 horas", "explicacion": "Correcta. Insuficiencia valvular aguda grave con edema pulmonar refractario y shock cardiogénico." },
+        { "texto": "Cirugía urgente en los próximos 3 a 5 días", "explicacion": "El plazo de 3-5 días es para insuficiencia cardíaca sin shock ni edema refractario." },
+        { "texto": "Completar 2 semanas de antibiótico y luego operar", "explicacion": "La cirugía de emergencia no depende de la duración previa del antibiótico." },
+        { "texto": "Agregar gentamicina y reevaluar en 7 días", "explicacion": "La gentamicina no se usa en EI estafilocócica nativa y retrasar la cirugía empeora el pronóstico." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "8.2.2 y Recommendation Table 12",
+        "respaldo": "Se debe operar de emergencia a pacientes con insuficiencia cardíaca NYHA IV de inicio reciente, edema pulmonar o shock cardiogénico, sin importar el estado de la infección ni la duración del antibiótico. Emergencia es dentro de 24 h.",
+        "cita": "Emergency surgery should be performed in patients with new-onset NYHA class IV HF symptoms, pulmonary oedema, and/or cardiogenic shock",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "Edema pulmonar refractario o shock cardiogénico por EI: cirugía de emergencia (<24 h)."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 45 años con endocarditis aórtica nativa por Streptococcus sanguinis, en su día 6 de ceftriaxona, afebril y con hemocultivos de control negativos. Consulta por dolor en hipocondrio izquierdo; TC: infarto esplénico. ETE: vegetación móvil de 14 mm, insuficiencia aórtica moderada, sin absceso. Sin signos de insuficiencia cardíaca. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Completar 4 semanas de ceftriaxona y ETE de control", "explicacion": "Con vegetación ≥10 mm persistente tras una embolia, el manejo solo médico no basta." },
+        { "texto": "Iniciar anticoagulación y mantener el antibiótico", "explicacion": "La anticoagulación no previene las embolias de la EI." },
+        { "texto": "Cirugía urgente en los próximos 3 a 5 días", "explicacion": "Correcta. Vegetación ≥10 mm persistente después de un episodio embólico pese a antibiótico adecuado." },
+        { "texto": "Cirugía electiva tras completar el antibiótico", "explicacion": "El riesgo embólico es mayor en las primeras semanas; diferir pierde el beneficio." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "8.4.3 y Recommendation Table 12",
+        "respaldo": "Por el riesgo inminente de embolia con vegetaciones móviles y grandes, la cirugía debe considerarse de forma urgente (3-5 días). Se recomienda cirugía urgente en EI aórtica o mitral con vegetaciones ≥10 mm persistentes tras uno o más episodios embólicos pese a antibiótico adecuado.",
+        "cita": "surgery should be considered urgently (within 3–5 days) in such patients",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "Vegetación ≥10 mm con embolia pese a antibiótico: cirugía urgente (3-5 días)."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 50 años, trabajador de lechería, con válvula aórtica bicúspide. Derivado desde consultorio por fiebre intermitente y baja de 6 kg en 3 meses, sin antibióticos previos. Soplo diastólico aórtico nuevo. ETE: vegetación aórtica de 7 mm. Tres sets de hemocultivos negativos a las 48 horas. Esplenomegalia leve. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "Repetir hemocultivos en 1 semana sin tratamiento", "explicacion": "Ya hay 3 sets negativos sin antibiótico previo; hay que buscar gérmenes que no crecen en cultivo habitual." },
+        { "texto": "Serologías para Coxiella burnetii y Bartonella", "explicacion": "Correcta. Ante cultivos negativos a las 48 h se piden serologías dirigidas, con prioridad por la exposición a ganado." },
+        { "texto": "PET-CT con 18F-FDG", "explicacion": "La vegetación ya está demostrada por ETE; falta identificar el germen." },
+        { "texto": "Biopsia de médula ósea", "explicacion": "No es el estudio recomendado para endocarditis con cultivo negativo." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "5.3.2, 5.3.3 y Tabla 9",
+        "respaldo": "Si los hemocultivos siguen negativos a las 48 h, consultar a microbiología y proponer serologías de Coxiella burnetii, Bartonella, Aspergillus, Mycoplasma, Brucella y Legionella, seguidas de PCR específicas. Para Coxiella, IgG fase I >1:800 es criterio mayor.",
+        "cita": "systematic serological testing for Coxiella burnetii, Bartonella spp., Aspergillus spp., Mycoplasma pneumoniae, Brucella spp., and Legionella pneumophila should be proposed",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "EI con cultivo negativo sin antibiótico previo: serologías de Coxiella, Bartonella y otros fastidiosos."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 72 años con prótesis aórtica biológica implantada hace 2 años. Derivada desde medicina por fiebre de 2 semanas y Enterococcus faecalis en 3 de 3 hemocultivos. ETT y ETE: prótesis sin vegetaciones ni absceso, con artefactos que limitan la evaluación. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "Repetir el ETT al terminar el antibiótico", "explicacion": "No resuelve la duda diagnóstica actual; en prótesis el eco es limitado." },
+        { "texto": "Cintigrafía ósea", "explicacion": "No evalúa la prótesis valvular." },
+        { "texto": "PET-CT con 18F-FDG", "explicacion": "Correcta. Con prótesis implantada hace más de 3 meses, la captación anormal es criterio mayor." },
+        { "texto": "Ecografía abdominal", "explicacion": "Puede buscar focos, pero no confirma la infección protésica." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "iscvid2023",
+        "seccion": "Positron Emission Computed Tomography With 18F-fluorodeoxyglucose y Tabla 2",
+        "respaldo": "El PET-CT con 18F-FDG supera las limitaciones del eco en material protésico; su indicación es la alta sospecha de EI protésica con eco no diagnóstico. Una captación intensa, focal o heterogénea al menos 3 meses después del implante es criterio mayor.",
+        "cita": "Intense, focal/multifocal, or heterogeneous FDG uptake patterns detected at least 3 months after prosthetic valve surgical implantation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681650/"
+      },
+      "puntoClave": "Sospecha de EI protésica con eco no diagnóstico: PET-CT con 18F-FDG (criterio mayor si ≥3 meses del implante)."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "infecto-endocarditis-infecciosa-e01",
+      "tipo": "vf",
+      "afirmacion": "La duración del antibiótico en la endocarditis se cuenta desde el primer día de tratamiento eficaz (primer hemocultivo negativo), no desde el día de la cirugía.",
+      "verdadero": true,
+      "explicacion": "Solo se reinicia un curso completo si los cultivos de la válvula resultan positivos.",
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "7.1 General principles",
+        "respaldo": "En EI nativa y protésica, la duración se basa en el primer día de antibiótico eficaz (hemocultivo negativo si eran positivos), no en el día de la cirugía; un curso nuevo completo solo si el cultivo valvular es positivo.",
+        "cita": "the duration of treatment is based on the first day of effective antibiotic therapy",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "La duración se cuenta desde el primer hemocultivo negativo."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-e02",
+      "tipo": "vf",
+      "afirmacion": "En la endocarditis por S. aureus de válvula nativa, la rifampicina debe agregarse desde el primer día.",
+      "verdadero": false,
+      "explicacion": "La rifampicina se usa solo en infecciones de cuerpo extraño (como la EI protésica), tras 3-5 días de antibiótico eficaz y con la bacteriemia negativizada.",
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "7.1 (v) General principles",
+        "respaldo": "La rifampicina debe usarse solo en infecciones de cuerpo extraño como la EI protésica, tras 3-5 días de antibiótico eficaz y una vez negativizada la bacteriemia, por su posible antagonismo frente a bacterias en replicación.",
+        "cita": "Rifampin should be used only in foreign body infections such as PVE after 3–5 days of effective antibiotic therapy",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "Rifampicina: solo en EI protésica, tras 3-5 días y con bacteriemia negativa."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-e03",
+      "tipo": "vf",
+      "afirmacion": "El ESC 2023 no recomienda clindamicina para la profilaxis de endocarditis en alérgicos a penicilina.",
+      "verdadero": true,
+      "explicacion": "Por su mayor riesgo de eventos adversos (sobre todo C. difficile). Alternativas: cefalexina, azitromicina o claritromicina, o doxiciclina.",
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "3.3.1 Dental procedures y Tabla 6",
+        "respaldo": "El riesgo de eventos adversos es muy bajo con amoxicilina y alto con clindamicina, principalmente por infección por Clostridioides difficile; por eso la guía no recomienda clindamicina para profilaxis.",
+        "cita": "this Task Force does not recommend the use of clindamycin for antibiotic prophylaxis",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "Profilaxis de EI: amoxicilina 2 g; clindamicina ya no se recomienda."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-e04",
+      "tipo": "vf",
+      "afirmacion": "Si el ecocardiograma inicial es negativo y la sospecha de endocarditis sigue alta, el ESC 2023 indica repetirlo recién al completar 2 semanas de antibiótico.",
+      "verdadero": false,
+      "explicacion": "Se repite a los 5-7 días si el examen inicial fue normal o no concluyente y la sospecha sigue alta.",
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "5.4.1 Echocardiography y Recommendation Table 5",
+        "respaldo": "El ecocardiograma debe repetirse 5-7 días después de uno inicial normal o no concluyente si la sospecha de EI sigue alta, y en EI diagnosticada con alto riesgo de complicaciones.",
+        "cita": "Echocardiography should be repeated 5–7 days after an initial normal or inconclusive echocardiography",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "Eco inicial negativo con sospecha alta: repetir en 5-7 días."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-e05",
+      "tipo": "cifra",
+      "texto": "Según el ESC 2023, la cirugía urgente en endocarditis es la que se realiza dentro de ___ días.",
+      "correcta": "3-5",
+      "distractores": ["1-2", "7-10", "14-21"],
+      "explicacion": "Emergencia es dentro de 24 h; urgente, 3-5 días; no urgente, dentro de la misma hospitalización.",
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "8. Indications for surgery",
+        "respaldo": "La guía define cirugía urgente como la que requiere intervención dentro de 3-5 días, evitando demoras innecesarias una vez establecida la indicación.",
+        "cita": "The Task Force has defined urgent surgery as that requiring intervention within 3–5 days",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "Cirugía urgente en EI: 3-5 días."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-e06",
+      "tipo": "cifra",
+      "texto": "El umbral de IgG antifase I de Coxiella burnetii que constituye criterio mayor de endocarditis es un título mayor de 1:___.",
+      "correcta": "800",
+      "distractores": ["100", "400", "1.600"],
+      "explicacion": "Es criterio mayor en ESC 2023 y Duke-ISCVID; Duke-ISCVID agrega Bartonella IgG ≥1:800 y la PCR en sangre de Coxiella, Bartonella o Tropheryma.",
+      "fuente": {
+        "ref": "iscvid2023",
+        "seccion": "Other Microbiologic Tests",
+        "respaldo": "Un título de IgG antifase I de C. burnetii >1:800 es criterio mayor desde los criterios de Duke modificados; Duke-ISCVID acepta además Bartonella IgG ≥1:800.",
+        "cita": "C. burnetii anti-phase I immunoglobulin G (IgG) antibody titer >1:800 was identified as a Major Criterion",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10681650/"
+      },
+      "puntoClave": "Coxiella IgG fase I >1:800 = criterio mayor."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-e07",
+      "tipo": "cifra",
+      "texto": "En la prevención de embolias, el umbral desde el cual el ESC 2023 considera grande una vegetación es ___ mm.",
+      "correcta": "10",
+      "distractores": ["5", "20", "30"],
+      "explicacion": "Vegetación ≥10 mm persistente tras una embolia, o con otra indicación quirúrgica, indica cirugía urgente. Sobre 30 mm el riesgo neurológico es particularmente alto.",
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "10.4 y Recommendation Table 12",
+        "respaldo": "La cirugía para prevenir nuevas embolias se plantea por vegetaciones grandes (>10 mm); la tabla de recomendaciones usa ≥10 mm tras uno o más episodios embólicos o con otra indicación de cirugía.",
+        "cita": "surgery is considered for the prevention of recurrent embolism after stroke, due to the presence of large vegetations (>10 mm)",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "Vegetación ≥10 mm con embolia: cirugía urgente."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada germen (válvula nativa) con el tratamiento de elección según el ESC 2023.",
+      "pares": [
+        ["S. aureus sensible a meticilina", "Cloxacilina o cefazolina"],
+        ["S. aureus resistente a meticilina", "Vancomicina"],
+        ["Enterococcus faecalis", "Ampicilina más ceftriaxona"],
+        ["Estreptococo oral sensible a penicilina", "Penicilina G, amoxicilina o ceftriaxona"]
+      ],
+      "explicacion": "SAMS y SAMR nativos: 4-6 semanas; E. faecalis: 6 semanas; estreptococo oral: 4 semanas en válvula nativa.",
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "Recommendation Tables 7, 8 y 9",
+        "respaldo": "SAMS nativo: (flu)cloxacilina o cefazolina 4-6 semanas; SAMR nativo: vancomicina 4-6 semanas; E. faecalis: ampicilina o amoxicilina con ceftriaxona 6 semanas; estreptococo oral sensible: penicilina G, amoxicilina o ceftriaxona 4 semanas.",
+        "cita": "ampicillin plus ceftriaxone is as effective as ampicillin plus gentamicin for non-HLAR E. faecalis IE",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "SAMS: cloxacilina/cefazolina; SAMR: vancomicina; E. faecalis: ampicilina + ceftriaxona; estreptococo: penicilina."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada tipo de cirugía o situación con su plazo según el ESC 2023.",
+      "pares": [
+        ["Cirugía de emergencia", "Dentro de 24 horas"],
+        ["Cirugía urgente", "Dentro de 3-5 días"],
+        ["Cirugía no urgente", "Durante la misma hospitalización"],
+        ["Tras hemorragia intracraneana", "Diferir más de 1 mes"]
+      ],
+      "explicacion": "Tras una hemorragia intracraneana se considera diferir la cirugía más de 1 mes si es posible, salvo inestabilidad por insuficiencia cardíaca, infección no controlada o alto riesgo embólico.",
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "8. Indications for surgery y Recommendation Table 17",
+        "respaldo": "Emergencia: dentro de 24 h, sin importar la duración previa del antibiótico; urgente: 3-5 días; no urgente: en la misma hospitalización. Tras hemorragia intracraneana, diferir la cirugía más de 1 mes si es posible.",
+        "cita": "Some cases require emergency surgery (within 24 h), irrespective of the pre-operative duration of antibiotic treatment",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "Emergencia <24 h; urgente 3-5 días; tras hemorragia cerebral, idealmente >1 mes."
+    },
+    {
+      "id": "infecto-endocarditis-infecciosa-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el estudio de una sospecha de endocarditis de válvula nativa según el ESC 2023.",
+      "pasos": [
+        "Tres sets de hemocultivos antes del antibiótico",
+        "Ecocardiograma transtorácico como primera imagen",
+        "Ecocardiograma transesofágico",
+        "Repetir ecocardiograma en 5-7 días si persiste la duda"
+      ],
+      "explicacion": "El ETE se hace aunque el ETT sea positivo (salvo EI derecha nativa aislada con buen ETT). Si la EI sigue siendo posible, se agregan TC cardíaca e imágenes de cuerpo entero.",
+      "fuente": {
+        "ref": "esc2023",
+        "seccion": "5.3.1, 5.4.1, Recommendation Table 5 y Figura 5",
+        "respaldo": "Se toman tres sets de hemocultivos antes del antibiótico; el ecocardiograma es la primera técnica de imagen (ETT y luego ETE); si el examen inicial es negativo o dudoso con alta sospecha, se repite en 5-7 días.",
+        "cita": "Echocardiography is the first-line imaging technique to diagnose IE and to assess the structural and functional damage",
+        "enlace": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
+      },
+      "puntoClave": "Hemocultivos, ETT, ETE y repetir en 5-7 días si persiste la sospecha."
+    }
+  ],
+  "tarjetas": [
+    { "id": "infecto-endocarditis-infecciosa-t01", "frente": "¿Agentes más frecuentes de endocarditis infecciosa?", "reverso": "S. aureus (31%), estreptococos orales (17%) y estafilococo coagulasa negativo (11%); E. faecalis en aumento.", "ref": "esc2023" },
+    { "id": "infecto-endocarditis-infecciosa-t02", "frente": "¿Endocarditis definitiva según criterios clínicos de Duke?", "reverso": "2 mayores, 1 mayor + 3 menores, o 5 menores (ESC 2023 y Duke-ISCVID).", "ref": "iscvid2023" },
+    { "id": "infecto-endocarditis-infecciosa-t03", "frente": "¿Endocarditis posible: ESC 2023 vs Duke-ISCVID 2023?", "reverso": "ESC: 1 mayor + 1-2 menores o 3-4 menores. Duke-ISCVID: 1 mayor + 1 menor o 3 menores.", "ref": "esc2023" },
+    { "id": "infecto-endocarditis-infecciosa-t04", "frente": "¿Pacientes de alto riesgo que reciben profilaxis dental?", "reverso": "EI previa, prótesis valvular o material de reparación, cardiopatía congénita cianótica o con shunts/conductos, asistencia ventricular.", "ref": "esc2023" },
+    { "id": "infecto-endocarditis-infecciosa-t05", "frente": "¿Profilaxis dental de endocarditis en adultos?", "reverso": "Amoxicilina 2 g VO 30-60 min antes. Alergia: cefalexina 2 g, azitromicina o claritromicina 500 mg, o doxiciclina 100 mg.", "ref": "esc2023" },
+    { "id": "infecto-endocarditis-infecciosa-t06", "frente": "¿Requisitos para pasar a antibiótico oral en endocarditis?", "reverso": "≥10 días EV (≥7 tras cirugía), estable, sin absceso ni lesión quirúrgica en ETE previo al cambio.", "ref": "esc2023" },
+    { "id": "infecto-endocarditis-infecciosa-t07", "frente": "¿Duración en estreptococo oral sensible a penicilina?", "reverso": "4 semanas en válvula nativa y 6 en protésica; 2 semanas con gentamicina solo en nativa no complicada.", "ref": "esc2023" },
+    { "id": "infecto-endocarditis-infecciosa-t08", "frente": "¿Dosis y uso de daptomicina en endocarditis?", "reverso": "10 mg/kg/día, siempre combinada con un betalactámico o fosfomicina para evitar resistencia.", "ref": "esc2023" }
+  ]
+}

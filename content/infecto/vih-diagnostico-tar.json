@@ -1,0 +1,559 @@
+{
+  "id": "infecto-vih-diagnostico-tar",
+  "especialidad": "Infectología",
+  "tema": "VIH: diagnóstico y terapia antirretroviral",
+  "orden": 1,
+  "fuentes": [
+    {
+      "id": "minsal2025",
+      "sociedad": "MINSAL (Chile), GES",
+      "guia": "Guía de Práctica Clínica Síndrome de la Inmunodeficiencia Adquirida VIH/SIDA (problema de salud GES N° 18), aprobada por Res. Exenta N° 279 del 13 mar 2025",
+      "anio": 2025,
+      "url": "https://diprece.minsal.cl/le-informamos/auge/acceso-guias-clinicas/guias-clinicas-desarrolladas-utilizando-manual-metodologico/sindrome-de-la-inmunodeficiencia-adquirida-vih-sida/recomendaciones/"
+    },
+    {
+      "id": "minsaldx",
+      "sociedad": "MINSAL, Departamento de Epidemiología / ISP (Chile)",
+      "guia": "VIH/SIDA: diagnóstico (confirmación por el ISP) y definiciones de caso",
+      "anio": 2022,
+      "url": "https://epi.minsal.cl/vih-diagnostico/"
+    },
+    {
+      "id": "sis2025",
+      "sociedad": "Superintendencia de Salud (Chile), GES",
+      "guia": "Problema de salud GES N° 18: Síndrome de la Inmunodeficiencia Adquirida VIH/SIDA (garantías de oportunidad)",
+      "anio": 2025,
+      "url": "https://www.superdesalud.gob.cl/orientacion-en-salud/sindrome-de-inmunodeficiencia-adquirida-vih-sida/"
+    },
+    {
+      "id": "eacs2023",
+      "sociedad": "EACS",
+      "guia": "European AIDS Clinical Society Guidelines, versión 12.0 (octubre 2023)",
+      "anio": 2023,
+      "url": "https://www.eacsociety.org/media/guidelines-12.0.pdf"
+    },
+    {
+      "id": "who2021",
+      "sociedad": "OMS",
+      "guia": "Consolidated guidelines on HIV prevention, testing, treatment, service delivery and monitoring: recommendations for a public health approach",
+      "anio": 2021,
+      "url": "https://www.who.int/publications/i/item/9789240031593"
+    },
+    {
+      "id": "whopep2024",
+      "sociedad": "OMS",
+      "guia": "Guidelines for HIV post-exposure prophylaxis",
+      "anio": 2024,
+      "url": "https://www.who.int/publications/i/item/9789240095137"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El VIH (tipo 1 o 2) infecta principalmente linfocitos T CD4 y macrófagos, con una replicación viral intensa desde el inicio. Al comienzo la respuesta inmune mantiene un equilibrio entre la carga viral y el recuento CD4, y la persona puede estar asintomática (etapa A). Sin tratamiento ese equilibrio se rompe: la carga viral sube y el CD4 cae, lo que abre paso a infecciones clásicas y oportunistas y a tumores (etapas B y C, SIDA) y, finalmente, a la muerte. En la infección primaria el ARN viral se detecta en plasma alrededor del día 11 tras la exposición, unos 7 días antes que el antígeno p24 y 12 días antes que los anticuerpos. La TAR suprime la replicación, permite la recuperación inmune y, con carga viral indetectable sostenida, elimina la transmisión sexual (indetectable = intransmisible).",
+      "esquema": [
+        "Infección de linfocitos T CD4 y macrófagos con replicación viral intensa",
+        "Equilibrio inicial carga viral/CD4 (etapa A); sin TAR, la carga viral sube y el CD4 cae",
+        "Infecciones oportunistas y tumores (etapas B y C, SIDA); la TAR suprime la replicación y la transmisión sexual"
+      ],
+      "fuente": ["minsal2025", "eacs2023"],
+      "seccion": "Res. Exenta 279/2025 (considerando 3); EACS Parte II, Primary HIV Infection, y Parte IV, Sexual and Reproductive Health"
+    },
+    "diagnostico": {
+      "puntos": [
+        "El tamizaje de 4ª generación detecta anticuerpos y antígeno p24. El ARN viral aparece hacia el día 11 de la exposición, el p24 unos 7 días después y los anticuerpos unos 12 días después del ARN.",
+        "Chile: todo servicio de sangre o laboratorio público o privado que obtenga un tamizaje reactivo debe enviar la muestra al ISP para confirmación con técnicas suplementarias (serológicas: ELFA, EQLIA, LIA, ICT; moleculares: ADN proviral y ARN).",
+        "Normativa: con resultado positivo en dos exámenes con el mismo test de tamizaje, la muestra se envía al ISP. Si el ISP confirma, el establecimiento toma una segunda muestra para la prueba de identidad con el mismo test de tamizaje.",
+        "Caso confirmado: resultado confirmado por el ISP. Después de la prueba de identidad se etapifica con evaluación clínica, CD4 y carga viral.",
+        "Etapificación chilena (CDC): categoría inmunológica 1 (CD4 >499/µL), 2 (200-499) y 3 (<200); categoría clínica A (asintomática, aguda, linfadenopatía generalizada), B (sintomática no definitoria) y C (definitoria de SIDA). A3, B3, C1, C2 y C3 son casos de SIDA.",
+        "Presentación tardía: CD4 <350 cél/µL al diagnóstico (EACS); en ese caso no se debe retrasar la TAR. Enfermedad avanzada (OMS): CD4 <200 cél/mm³ o etapa clínica OMS 3-4.",
+        "Infección primaria: exposición de riesgo en las 6 semanas previas con p24 o ARN detectable y anticuerpos negativos o indeterminados. Se trata en todos los casos.",
+        "Garantía GES (problema 18): diagnóstico dentro de 45 días desde la sospecha o la solicitud de la persona."
+      ],
+      "fuente": ["minsaldx", "eacs2023", "sis2025"],
+      "seccion": "epi.minsal.cl: Diagnóstico y Definiciones de caso; EACS Parte I (Assessment), Parte II (Primary HIV Infection); Superintendencia de Salud, problema 18"
+    },
+    "estudio": {
+      "puntos": [
+        "Línea base completa antes de iniciar TAR, sin que el estudio retrase el inicio.",
+        "Genotipificación basal: la GPC MINSAL sugiere NO realizar genotipificación estándar (transcriptasa reversa y proteasa) antes de iniciar TAR; EACS sí la recomienda, idealmente al diagnóstico y sin retrasar la TAR."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Para qué"],
+        "filas": [
+          ["Recuento CD4 (absoluto y %)", "Etapificar e indicar profilaxis. Anual si la carga viral está suprimida y el CD4 es >350 (MINSAL)"],
+          ["Carga viral plasmática", "Línea base y respuesta; meta <50 copias/mL"],
+          ["HLA-B*57:01", "Antes de usar abacavir"],
+          ["HBsAg, anti-HBs, anti-VHC, VHA", "Coinfecciones; con HBsAg positivo, la TAR debe incluir TDF o TAF"],
+          ["Serología de sífilis y otras ITS", "Coinfección; tamizaje periódico según riesgo"],
+          ["PPD o IGRA, radiografía de tórax", "Tuberculosis latente o activa"],
+          ["Serología de toxoplasma y CMV; antígeno criptocócico si CD4 <100", "Riesgo de infecciones oportunistas"],
+          ["Creatinina con VFG, orina completa, lípidos, glicemia, hemograma", "Línea base para toxicidad y comorbilidad"]
+        ]
+      },
+      "fuente": ["eacs2023", "minsal2025"],
+      "seccion": "EACS Parte I, Assessment of Initial & Subsequent Visits; GPC MINSAL, recomendaciones de genotipificación y CD4"
+    },
+    "tratamiento": {
+      "puntos": [
+        "TAR para todas las personas con VIH, cualquiera sea el CD4. Inicio rápido tras la confirmación y la evaluación clínica, incluso el mismo día si la persona está lista (OMS). Garantía GES: inicio dentro de 7 días desde la indicación médica.",
+        "Se difiere solo en meningitis criptocócica y en algunos casos de TBC meníngea; en las demás infecciones oportunistas, TAR dentro de 2 semanas (EACS y OMS; la norma MINSAL de TBC 2022 difiere: con CD4 ≥50, TAR después de 8 semanas).",
+        "Esquema inicial (MINSAL): 3 drogas, 2 INTR más un inhibidor de integrasa de segunda generación (dolutegravir o bictegravir), por sobre la terapia dual. En adultos sin comorbilidad el INTR puede ser TAF o TDF. OMS: dolutegravir con un esqueleto de INTR es el esquema preferido.",
+        "Mujeres en edad fértil: MINSAL sugiere dolutegravir como tercera droga.",
+        "Abacavir: contraindicado si HLA-B*57:01 es positivo y no sirve para inicio el mismo día; usar con precaución si el riesgo cardiovascular es >10%.",
+        "Tenofovir disoproxil (TDF): toxicidad renal (tubulopatía proximal) y ósea. Cambiar a TAF o a un fármaco sin tenofovir si la VFG es ≤60 mL/min, la proteinuria (UP/C) es >50 mg/mmol, hay nefrotóxicos o toxicidad previa. Preferir TAF en osteoporosis o fractura por fragilidad.",
+        "Efavirenz: eventos neuropsiquiátricos; no usar con antecedente de intento suicida o enfermedad mental.",
+        "Con rifampicina: dolutegravir 50 mg cada 12 h, manteniendo el ajuste 2 semanas después de suspenderla. La rifampicina no se recomienda con bictegravir, inhibidores de proteasa, rilpivirina, doravirina ni cabotegravir. MINSAL: con rifamicinas, preferir inhibidor de integrasa (dolutegravir o raltegravir) sobre efavirenz.",
+        "Cambio en suprimidos: cabotegravir + rilpivirina intramuscular cada 2 meses solo con carga viral <50 copias/mL por 6 meses, sin resistencia previa e inmunidad a VHB.",
+        "Falla virológica (MINSAL): carga viral >200 copias/mL en dos determinaciones tras haber estado indetectable. Rescate sugerido: dolutegravir más un inhibidor de proteasa potenciado (darunavir/cobicistat o darunavir + ritonavir) por sobre un esquema de 3 drogas. Con M184V, el rescate puede incluir o no lamivudina o emtricitabina.",
+        "PrEP: TDF/FTC diario; en hombres también a demanda (2 comprimidos 2-24 h antes y 1 a las 24 y 48 h). Requiere test de 4ª generación negativo la semana previa y serología de VHB; test de VIH al mes y luego cada 3 meses. Si se infecta, pasar a triterapia sin interrumpir.",
+        "PEP (OMS 2024): lo antes posible, idealmente antes de 24 h y no después de 72 h. Esquema preferido TDF + 3TC (o FTC) + dolutegravir, entregando 28 días. No se recomienda tras exposición sexual si la fuente tiene carga viral indetectable documentada (EACS)."
+      ],
+      "algoritmo": [
+        { "paso": "Tamizaje de 4ª generación reactivo: repetir con el mismo test" },
+        { "si": "Dos resultados reactivos", "entonces": "Enviar la muestra al ISP para confirmación", "sino": "No reactivo: si se sospecha infección aguda, pedir ARN viral" },
+        { "si": "El ISP confirma", "entonces": "Segunda muestra para prueba de identidad; etapificar con CD4 y carga viral" },
+        { "paso": "Iniciar TAR rápido (GES: ≤7 días desde la indicación) con 2 INTR + inhibidor de integrasa de 2ª generación" },
+        { "si": "Meningitis criptocócica o TBC meníngea", "entonces": "Diferir la TAR al menos 4 semanas", "sino": "Otras infecciones oportunistas: TAR dentro de 2 semanas" },
+        { "si": "Carga viral >200 copias/mL en dos controles tras estar indetectable", "entonces": "Falla virológica: adherencia, interacciones y genotipificación con el paciente en tratamiento", "sino": "Mantener el esquema" }
+      ],
+      "fuente": ["minsal2025", "eacs2023", "who2021", "whopep2024"],
+      "seccion": "GPC MINSAL (recomendaciones de tratamiento); EACS Parte II (Initial Combination Regimen, Switch, Virological Failure, TB/HIV, PEP, PrEP); OMS 2021, 4.4 y 4.6; OMS PEP 2024"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Meta: carga viral <50 copias/mL. Supresión incompleta: >50 copias/mL a los 6 meses del inicio (puede tardar más si la basal era >100.000). Rebote: >50 copias/mL confirmada tras haber estado indetectable.",
+        "Carga viral entre 50 y 200 copias/mL: revisar y reforzar adherencia y repetir en 1 a 2 meses. Sobre 200: genotipificación.",
+        "Definición de falla: MINSAL >200 copias/mL en dos determinaciones; la OMS, con enfoque de salud pública, usa >1.000 copias/mL en dos mediciones separadas por 3 meses.",
+        "OMS: carga viral a los 6 y 12 meses del inicio y luego anual. EACS: cada 3 a 6 meses.",
+        "CD4: anual si la supresión virológica es sostenida y el CD4 es >350 cél/mm³ (MINSAL).",
+        "Con carga viral indetectable por más de 6 meses no hay riesgo de transmisión sexual (indetectable = intransmisible); conversarlo al diagnóstico y al iniciar o cambiar TAR.",
+        "Tras un cambio de esquema, control a las 4 semanas para confirmar supresión y tolerancia; revisar interacciones con cada fármaco nuevo."
+      ],
+      "fuente": ["eacs2023", "minsal2025", "who2021"],
+      "seccion": "EACS Parte II (Virological Failure, Switch) y Parte IV (Sexual and Reproductive Health); GPC MINSAL; OMS 2021, 4.8"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "infecto-vih-diagnostico-tar-01",
+      "enunciado": "¿Qué ventaja tiene el tamizaje de VIH de 4ª generación sobre una prueba que solo detecta anticuerpos?",
+      "alternativas": [
+        { "texto": "Detecta ARN viral, positivo desde el día 11 tras la exposición", "explicacion": "El ARN lo detectan las pruebas moleculares, no el tamizaje de 4ª generación." },
+        { "texto": "Detecta además el antígeno p24, que aparece días antes que los anticuerpos", "explicacion": "Correcta. El p24 aparece unos 7 días después del ARN y antes de los anticuerpos (que aparecen unos 12 días después del ARN), lo que acorta el período de ventana." },
+        { "texto": "Confirma el diagnóstico sin necesidad de pruebas suplementarias", "explicacion": "Sigue siendo un tamizaje: en Chile un resultado reactivo se confirma en el ISP." },
+        { "texto": "Elimina el período de ventana, por lo que un negativo descarta la infección", "explicacion": "Lo acorta, pero no lo elimina: en los primeros días solo el ARN es positivo." },
+        { "texto": "Diferencia VIH-1 de VIH-2 sin pruebas adicionales", "explicacion": "La diferenciación requiere técnicas suplementarias." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte II, Primary HIV Infection (PHI), nota i",
+        "respaldo": "El ARN del VIH-1 se detecta en plasma alrededor del día 11 tras la exposición, unos 7 días antes que el antígeno p24 y 12 días antes que los anticuerpos.",
+        "cita": "approximately 7 days before p24 Ag and 12 days before anti-HIV antibodies",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=16"
+      },
+      "puntoClave": "Orden de aparición: ARN (día ~11), luego p24 (~7 días después) y al final anticuerpos; el test de 4ª generación suma el p24."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-02",
+      "enunciado": "Un laboratorio clínico chileno obtiene un tamizaje de VIH reactivo en dos exámenes con el mismo test. Según la normativa vigente, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "Informar el resultado como positivo y derivar para iniciar TAR", "explicacion": "El laboratorio local no confirma el diagnóstico; solo el ISP lo hace." },
+        { "texto": "Repetir el tamizaje en 3 meses antes de informar", "explicacion": "No se espera: la muestra reactiva se envía a confirmación de inmediato." },
+        { "texto": "Confirmar con un test rápido visual en el mismo laboratorio", "explicacion": "Un test rápido también es tamizaje; no confirma." },
+        { "texto": "Enviar la muestra al ISP para confirmación", "explicacion": "Correcta. Dos tamizajes reactivos con el mismo test obligan a enviar la muestra al ISP." },
+        { "texto": "Pedir carga viral en el laboratorio local como prueba confirmatoria", "explicacion": "La confirmación (serológica y molecular) corresponde al ISP." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "minsaldx",
+        "seccion": "VIH/SIDA, Diagnóstico",
+        "respaldo": "La normativa establece que, si dos exámenes con el mismo test de tamizaje son positivos, la muestra se envía al ISP para confirmación por técnicas suplementarias.",
+        "cita": "resultado positivo en dos exámenes utilizando el mismo test de tamizaje, la muestra debe enviarse a confirmación al ISP",
+        "enlace": "https://epi.minsal.cl/vih-diagnostico/"
+      },
+      "puntoClave": "En Chile solo el ISP confirma el VIH: dos tamizajes reactivos con el mismo test se envían al ISP."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-03",
+      "enunciado": "Hombre de 30 años con VIH confirmado, asintomático, con CD4 de 680 cél/mm³ y carga viral de 12.000 copias/mL. ¿Cuándo debe iniciar TAR?",
+      "alternativas": [
+        { "texto": "Ahora, sin esperar un umbral de CD4", "explicacion": "Correcta. La TAR se recomienda en todos los adultos con VIH independiente del recuento CD4." },
+        { "texto": "Cuando el CD4 baje de 500 cél/mm³", "explicacion": "Era un criterio antiguo; hoy no se espera un umbral de CD4." },
+        { "texto": "Cuando el CD4 baje de 350 cél/mm³", "explicacion": "CD4 <350 define presentación tardía, no el momento de iniciar." },
+        { "texto": "Solo si la carga viral supera 100.000 copias/mL", "explicacion": "La carga viral no condiciona la indicación de TAR." },
+        { "texto": "Solo si aparece una condición de categoría B o C", "explicacion": "Esperar a enfermedad sintomática aumenta morbimortalidad y transmisión." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte II, Recommendations for Initiation of ART",
+        "respaldo": "La TAR se recomienda en todas las personas adultas con VIH, sin importar el recuento CD4; con CD4 bajo o embarazo hay mayor urgencia.",
+        "cita": "ART is recommended in all adult persons with HIV, irrespective of CD4 counts",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=13"
+      },
+      "puntoClave": "TAR para todos, sin umbral de CD4, iniciada en forma rápida."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-04",
+      "enunciado": "Mujer de 26 años con VIH recién confirmado, sin embarazo actual, que no descarta embarazarse en los próximos años. Según la GPC MINSAL, ¿qué tercera droga se sugiere?",
+      "alternativas": [
+        { "texto": "Efavirenz", "explicacion": "No es la tercera droga sugerida; además tiene efectos neuropsiquiátricos." },
+        { "texto": "Darunavir potenciado con ritonavir", "explicacion": "Es una opción de uso en el embarazo, pero MINSAL sugiere dolutegravir por sobre otras terapias." },
+        { "texto": "Dolutegravir", "explicacion": "Correcta. MINSAL sugiere dolutegravir como tercera droga en mujeres en edad fértil." },
+        { "texto": "Rilpivirina", "explicacion": "Requiere CD4 >200 y carga viral <100.000, y no es la tercera droga sugerida." },
+        { "texto": "Elvitegravir potenciado con cobicistat", "explicacion": "Inhibidor de integrasa potenciado; no es el sugerido y tiene más interacciones." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "minsal2025",
+        "seccion": "Recomendaciones de tratamiento (mujeres en edad fértil)",
+        "respaldo": "En mujeres en edad fértil con VIH, MINSAL sugiere dolutegravir como tercera droga frente a otras terapias antirretrovirales de uso en el embarazo.",
+        "cita": "el Ministerio de Salud sugiere utilizar dolutegravir (inhibidor de integrasa) como tercera droga",
+        "enlace": "https://diprece.minsal.cl/le-informamos/auge/acceso-guias-clinicas/guias-clinicas-desarrolladas-utilizando-manual-metodologico/sindrome-de-la-inmunodeficiencia-adquirida-vih-sida/recomendaciones/"
+      },
+      "puntoClave": "Mujer en edad fértil: dolutegravir como tercera droga (MINSAL)."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-05",
+      "enunciado": "Antes de indicar abacavir/lamivudina/dolutegravir, ¿qué examen es indispensable?",
+      "alternativas": [
+        { "texto": "HLA-B*58:01", "explicacion": "Se asocia a hipersensibilidad por alopurinol, no por abacavir." },
+        { "texto": "Test de tropismo viral (CCR5)", "explicacion": "Solo se pide si se considera maraviroc." },
+        { "texto": "Actividad de G6PD", "explicacion": "Importa antes de dapsona o primaquina, no de abacavir." },
+        { "texto": "Anticuerpos anti-VHC", "explicacion": "Es parte del estudio basal, pero no condiciona el uso de abacavir." },
+        { "texto": "HLA-B*57:01", "explicacion": "Correcta. Abacavir está contraindicado si HLA-B*57:01 es positivo, por riesgo de hipersensibilidad sistémica." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte II, Initial Combination Regimen, nota I",
+        "respaldo": "Abacavir está contraindicado con HLA-B*57:01 positivo y no se usa para inicio el mismo día; aun con resultado negativo hay que advertir el riesgo de hipersensibilidad.",
+        "cita": "ABC contraindicated if HLA-B*57:01 positive, not to be used for same day start",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=15"
+      },
+      "puntoClave": "Abacavir: HLA-B*57:01 negativo obligatorio; no sirve para inicio el mismo día."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-06",
+      "enunciado": "Hombre de 62 años, diabético e hipertenso, en TAR con tenofovir disoproxil/emtricitabina/efavirenz y carga viral indetectable. La VFG bajó de 78 a 55 mL/min/1,73 m² (confirmada). Según EACS, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "Mantener el esquema y controlar la VFG en 12 meses", "explicacion": "Con VFG ≤60 mL/min la guía indica retirar el TDF." },
+        { "texto": "Cambiar tenofovir disoproxil por alafenamida u otro fármaco", "explicacion": "Correcta. Con VFG ≤60 mL/min se suspende o reemplaza el TDF." },
+        { "texto": "Suspender toda la TAR hasta que se estabilice la función renal", "explicacion": "Interrumpir la TAR no está indicado; basta cambiar el fármaco nefrotóxico." },
+        { "texto": "Cambiar efavirenz por darunavir/cobicistat", "explicacion": "No retira el TDF y el potenciador aumenta su toxicidad renal." },
+        { "texto": "Agregar un IECA y mantener el tenofovir disoproxil", "explicacion": "El manejo de la nefrotoxicidad es retirar el TDF." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte IV, Kidney Disease: Definition, Diagnosis and Management",
+        "respaldo": "EACS indica suspender o reemplazar el TDF por un fármaco sin tenofovir o por TAF si la VFG es ≤60 mL/min, la UP/C es >50 mg/mmol, hay nefrotóxicos o toxicidad previa por TDF.",
+        "cita": "Discontinue or Replace TDF** by non-tenofovir drug or by TAF*** if:",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=82"
+      },
+      "puntoClave": "TDF con VFG ≤60 mL/min: cambiar a TAF o a un esquema sin tenofovir."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-07",
+      "enunciado": "Mujer de 24 años consulta 30 horas después de una relación vaginal sin condón con una pareja con VIH que abandonó la TAR hace meses. Según la OMS, ¿cuál es la conducta más adecuada?",
+      "alternativas": [
+        { "texto": "No indicar PEP porque pasaron más de 24 horas", "explicacion": "El plazo máximo es 72 horas; a las 30 horas todavía corresponde." },
+        { "texto": "Tenofovir/emtricitabina por 7 días", "explicacion": "La PEP se indica por 28 días y se prefieren tres fármacos." },
+        { "texto": "Test de VIH y decidir según el resultado en 6 semanas", "explicacion": "Esperar anula la utilidad de la PEP, que depende del inicio precoz." },
+        { "texto": "Tenofovir + lamivudina + dolutegravir por 28 días", "explicacion": "Correcta. Es el esquema preferido y la duración recomendada." },
+        { "texto": "Tenofovir + emtricitabina + dolutegravir por 14 días", "explicacion": "La duración recomendada es de 28 días." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "whopep2024",
+        "seccion": "Summary of recommendations",
+        "respaldo": "La PEP se ofrece idealmente dentro de 24 h y no después de 72 h; el esqueleto preferido es TDF + 3TC (o FTC) con dolutegravir como tercera droga, y se entregan 28 días de tratamiento.",
+        "cita": "A 28-day prescription of antiretroviral drugs should be provided for HIV post-exposure prophylaxis following initial risk assessment",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/fc3c8ce2-35d8-4b39-93b1-cb4d060767f0/content#page=8"
+      },
+      "puntoClave": "PEP: antes de 72 h (ideal <24 h), TDF + 3TC/FTC + dolutegravir por 28 días."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-08",
+      "enunciado": "Hombre de 28 años, sin VIH, con uso inconsistente de condón con parejas ocasionales y sífilis reciente, solicita PrEP. ¿Qué debe documentarse antes de iniciarla?",
+      "alternativas": [
+        { "texto": "Genotipificación del VIH basal", "explicacion": "No tiene VIH; la genotipificación no aplica." },
+        { "texto": "Densitometría ósea", "explicacion": "No es requisito; se vigila función renal y ósea durante el uso de TDF según riesgo." },
+        { "texto": "Test de 4ª generación negativo y serología de VHB", "explicacion": "Correcta. Se necesita un test de 4ª generación negativo la semana previa y conocer el estado de VHB." },
+        { "texto": "Solo una prueba rápida de anticuerpos el mismo día", "explicacion": "La guía pide test de 4ª generación (y ARN si se sospecha infección aguda)." },
+        { "texto": "Carga viral de VIH mensual durante el primer año", "explicacion": "El control es con test de 4ª generación al mes y luego cada 3 meses." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte II, Pre-exposure Prophylaxis (PrEP)",
+        "respaldo": "Antes de PrEP se documenta un test de VIH de 4ª generación negativo una semana antes (con ARN si se sospecha infección aguda) y el estado serológico de VHB.",
+        "cita": "Documented negative fourth generation HIV test a week prior to starting PrEP",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=24"
+      },
+      "puntoClave": "PrEP: test de 4ª generación negativo y estado de VHB antes de partir; test de VIH al mes y cada 3 meses."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 27 años, sin antecedentes, derivado desde el CESFAM por examen de VIH. El laboratorio del hospital obtuvo un tamizaje de 4ª generación reactivo, lo repitió con el mismo test con igual resultado y envió la muestra al ISP. Hoy llega el informe del ISP: positivo. Está asintomático y su examen físico es normal. Según la normativa chilena, la conducta que corresponde ahora es:",
+      "alternativas": [
+        { "texto": "Pedir Western blot en el laboratorio del hospital", "explicacion": "La confirmación ya la hizo el ISP; el laboratorio local no confirma." },
+        { "texto": "Reenviar una muestra al ISP en 3 meses", "explicacion": "No hay que repetir la confirmación; falta la prueba de identidad." },
+        { "texto": "Tomar una segunda muestra para prueba de identidad", "explicacion": "Correcta. Si el ISP ratifica el positivo, se toma una segunda muestra con el mismo test de tamizaje para confirmar la identidad." },
+        { "texto": "Etapificar con CD4 y carga viral, sin tomar nueva muestra", "explicacion": "La etapificación viene después de la prueba de identidad." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "minsaldx",
+        "seccion": "VIH/SIDA, Diagnóstico",
+        "respaldo": "Si el ISP ratifica el resultado positivo, el establecimiento toma una segunda muestra de sangre para la confirmación de identidad con el mismo test de tamizaje; después se etapifica el caso.",
+        "cita": "el establecimiento requirente procederá a tomar una segunda muestra de sangre al paciente para realizar la confirmación de identidad",
+        "enlace": "https://epi.minsal.cl/vih-diagnostico/"
+      },
+      "puntoClave": "Tras la confirmación del ISP: segunda muestra para prueba de identidad y luego etapificación."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años, sin deseo de embarazo, con VIH confirmado por el ISP y prueba de identidad hace 5 días. Asintomática. CD4 520 cél/mm³, carga viral 38.000 copias/mL, HBsAg negativo, VFG 105 mL/min. Desea comenzar tratamiento. Según la GPC MINSAL, la conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Iniciar 2 INTR + inhibidor de integrasa de 2ª generación", "explicacion": "Correcta. MINSAL sugiere triterapia con 2 INTR más un inhibidor de integrasa de 2ª generación, sin esperar umbral de CD4." },
+        { "texto": "Diferir la TAR hasta que el CD4 baje de 350 cél/mm³", "explicacion": "La TAR se indica a todos, cualquiera sea el CD4." },
+        { "texto": "Pedir genotipificación basal y esperar su resultado para iniciar", "explicacion": "MINSAL sugiere no hacer genotipificación estándar basal antes de iniciar." },
+        { "texto": "Iniciar terapia dual con lamivudina y dolutegravir", "explicacion": "MINSAL sugiere la triterapia por sobre la terapia dual (EACS sí la acepta con HBsAg negativo y carga viral <500.000)." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "minsal2025",
+        "seccion": "Recomendaciones de tratamiento (inicio de TAR)",
+        "respaldo": "MINSAL sugiere iniciar TAR con 3 drogas, 2 INTR más un inhibidor de integrasa de segunda generación, por sobre una terapia de 2 drogas.",
+        "cita": "el Ministerio de Salud sugiere iniciar tratamiento antirretroviral (TAR) con 3 drogas",
+        "enlace": "https://diprece.minsal.cl/le-informamos/auge/acceso-guias-clinicas/guias-clinicas-desarrolladas-utilizando-manual-metodologico/sindrome-de-la-inmunodeficiencia-adquirida-vih-sida/recomendaciones/"
+      },
+      "puntoClave": "MINSAL: iniciar con 2 INTR + INSTI de 2ª generación, sin genotipo basal y sin esperar umbral de CD4."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 41 años con VIH recién confirmado: CD4 180 cél/mm³, carga viral 210.000 copias/mL, HBsAg negativo, VFG 95 mL/min. Hace 10 días inició tratamiento de TBC pulmonar con baciloscopía positiva (isoniazida, rifampicina, pirazinamida y etambutol), que tolera bien. Sin signos meníngeos. El esquema antirretroviral de elección es:",
+      "alternativas": [
+        { "texto": "Tenofovir alafenamida/emtricitabina/bictegravir una vez al día", "explicacion": "La rifampicina no se recomienda con bictegravir porque reduce mucho sus niveles." },
+        { "texto": "Tenofovir disoproxil/emtricitabina + dolutegravir 50 mg al día", "explicacion": "Con rifampicina la dosis diaria única de dolutegravir es insuficiente." },
+        { "texto": "Tenofovir disoproxil/emtricitabina + darunavir/ritonavir una vez al día", "explicacion": "La rifampicina no se recomienda con inhibidores de proteasa." },
+        { "texto": "Tenofovir disoproxil/emtricitabina + dolutegravir 50 mg cada 12 horas", "explicacion": "Correcta. Con rifampicina el dolutegravir se da cada 12 h; MINSAL prefiere inhibidor de integrasa con rifamicinas." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte II, ART in TB/HIV Co-infection, nota IV",
+        "respaldo": "Con rifampicina, dolutegravir se da 50 mg cada 12 h porque la rifampicina baja su exposición; el ajuste se mantiene 2 semanas tras suspenderla. MINSAL sugiere inhibidores de integrasa (dolutegravir o raltegravir) con rifamicinas.",
+        "cita": "DTG should be dosed 50 mg bid when given with rifampicin since rifampicin lowers DTG exposure",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=21"
+      },
+      "puntoClave": "TBC con rifampicina: dolutegravir 50 mg cada 12 h; bictegravir e inhibidores de proteasa no se usan con rifampicina."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 45 años, en TAR con tenofovir disoproxil/emtricitabina/efavirenz hace 4 años, con carga viral indetectable hasta hace un año. Reconoce olvidos frecuentes en los últimos meses. Cargas virales: 1.850 copias/mL y, un mes después y con adherencia reforzada, 2.400 copias/mL. CD4 410 cél/mm³. El examen que corresponde solicitar es:",
+      "alternativas": [
+        { "texto": "Recuento de CD4 en 3 meses antes de decidir", "explicacion": "El CD4 no define la falla virológica ni orienta el nuevo esquema." },
+        { "texto": "Genotipificación con el esquema actual", "explicacion": "Correcta. Hay falla virológica (>200 copias en dos determinaciones tras estar indetectable) y el genotipo se hace idealmente mientras recibe el esquema que falla." },
+        { "texto": "Test de tropismo viral para iniciar maraviroc", "explicacion": "Solo se pide si se considera maraviroc, que no es el siguiente paso." },
+        { "texto": "Carga viral en 6 meses sin cambiar el esquema", "explicacion": "Esperar con viremia sostenida favorece acumular resistencias." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte II, Virological Failure",
+        "respaldo": "Ante falla virológica se hace test de resistencia preferentemente con la terapia que falla (habitualmente disponible con carga viral >200-500 copias/mL) y se revisan los genotipos históricos.",
+        "cita": "Perform resistance testing preferably on failing therapy (usually routinely available for HIV-VL levels > 200-500 copies/mL",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=18"
+      },
+      "puntoClave": "Falla virológica: genotipificación con el paciente aún recibiendo el esquema que falla."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "infecto-vih-diagnostico-tar-e01",
+      "tipo": "vf",
+      "afirmacion": "Según la GPC MINSAL, no se sugiere realizar genotipificación estándar basal antes de iniciar TAR.",
+      "verdadero": true,
+      "explicacion": "MINSAL sugiere no hacerla (recomendación condicional). EACS, en cambio, recomienda el genotipo al diagnóstico, sin retrasar la TAR.",
+      "fuente": {
+        "ref": "minsal2025",
+        "seccion": "Recomendaciones de tratamiento (genotipificación basal)",
+        "respaldo": "MINSAL sugiere no realizar genotipificación estándar basal (transcriptasa reversa y proteasa) antes del inicio de TAR.",
+        "cita": "el Ministerio de Salud sugiere no realizar estudio de genotipificación estándar basal (transcriptasa reversa y proteasa)",
+        "enlace": "https://diprece.minsal.cl/le-informamos/auge/acceso-guias-clinicas/guias-clinicas-desarrolladas-utilizando-manual-metodologico/sindrome-de-la-inmunodeficiencia-adquirida-vih-sida/recomendaciones/"
+      },
+      "puntoClave": "Chile: sin genotipo basal de rutina; el genotipo se reserva para la falla virológica."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-e02",
+      "tipo": "vf",
+      "afirmacion": "En Chile, el laboratorio que obtuvo el tamizaje reactivo confirma el VIH con Western blot local.",
+      "verdadero": false,
+      "explicacion": "La confirmación la realiza el ISP con técnicas suplementarias serológicas y moleculares.",
+      "fuente": {
+        "ref": "minsaldx",
+        "seccion": "VIH/SIDA, Diagnóstico",
+        "respaldo": "Todo servicio de sangre y laboratorio clínico, público o privado, con un tamizaje reactivo debe enviar la muestra al ISP para su confirmación.",
+        "cita": "debe enviar la muestra para ser confirmado por técnicas suplementarias en el Instituto de Salud Pública (ISP)",
+        "enlace": "https://epi.minsal.cl/vih-diagnostico/"
+      },
+      "puntoClave": "Confirmación del VIH en Chile: siempre el ISP."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-e03",
+      "tipo": "vf",
+      "afirmacion": "Una persona con VIH con carga viral indetectable sostenida no transmite el VIH por vía sexual.",
+      "verdadero": true,
+      "explicacion": "Con supresión virológica por más de 6 meses no hay riesgo de transmisión sexual (indetectable = intransmisible).",
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte IV, Sexual and Reproductive Health",
+        "respaldo": "Cuando la pareja con VIH está suprimida con TAR por más de 6 meses no hay riesgo de transmisión a la pareja sin VIH; la evidencia muestra que con carga viral indetectable no se transmite el VIH por vía sexual.",
+        "cita": "The evidence is clear that persons with undetectable VL do not transmit HIV sexually",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=102"
+      },
+      "puntoClave": "Indetectable = intransmisible por vía sexual."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-e04",
+      "tipo": "vf",
+      "afirmacion": "Bictegravir puede usarse junto con rifampicina si se administra cada 12 horas.",
+      "verdadero": false,
+      "explicacion": "La rifampicina no se recomienda con bictegravir. El que se ajusta a cada 12 h es dolutegravir.",
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, TB Drug Doses",
+        "respaldo": "La rifampicina no se recomienda con inhibidores de proteasa, doravirina, etravirina, nevirapina, rilpivirina, fostemsavir, bictegravir, cabotegravir ni elvitegravir/cobicistat.",
+        "cita": "Rifampicin is not recommended in persons receiving PIs, DOR, ETR, NVP, RPV, FTR, BIC, CAB",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=151"
+      },
+      "puntoClave": "Rifampicina + bictegravir: no. Rifampicina + dolutegravir: sí, 50 mg cada 12 h."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-e05",
+      "tipo": "cifra",
+      "texto": "Según MINSAL, el umbral que define falla virológica es una carga viral mayor a ___ copias/mL en dos determinaciones, tras haber estado indetectable.",
+      "correcta": "200",
+      "distractores": ["50", "500", "1.000"],
+      "explicacion": "MINSAL usa >200 copias/mL en dos determinaciones. La OMS, con enfoque de salud pública, usa >1.000.",
+      "fuente": {
+        "ref": "minsal2025",
+        "seccion": "Recomendaciones de tratamiento (falla virológica)",
+        "respaldo": "MINSAL define falla virológica como carga viral mayor a 200 copias en dos determinaciones posteriores a haber constatado carga indetectable.",
+        "cita": "en falla virológica (carga viral mayor a 200 copias en dos determinaciones, posteriores a constatación de carga indetectable)",
+        "enlace": "https://diprece.minsal.cl/le-informamos/auge/acceso-guias-clinicas/guias-clinicas-desarrolladas-utilizando-manual-metodologico/sindrome-de-la-inmunodeficiencia-adquirida-vih-sida/recomendaciones/"
+      },
+      "puntoClave": "Falla virológica MINSAL: >200 copias/mL en dos controles tras estar indetectable."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-e06",
+      "tipo": "cifra",
+      "texto": "Tras suspender la rifampicina, el dolutegravir cada 12 h se mantiene por ___ semanas.",
+      "correcta": "2",
+      "distractores": ["1", "4", "6"],
+      "explicacion": "El efecto inductor de la rifampicina persiste después de suspenderla.",
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte II, ART in TB/HIV Co-infection, nota IV",
+        "respaldo": "El ajuste de dolutegravir a 50 mg cada 12 h se mantiene 2 semanas después de suspender la rifampicina, porque el efecto inductor persiste.",
+        "cita": "This dose adjustment should be maintained for 2 weeks after stopping rifampicin",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=21"
+      },
+      "puntoClave": "Dolutegravir cada 12 h hasta 2 semanas después de terminar la rifampicina."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-e07",
+      "tipo": "cifra",
+      "texto": "El umbral de CD4 sobre el cual MINSAL sugiere medirlo una vez al año, con supresión virológica sostenida, es ___ cél/mm³.",
+      "correcta": "350",
+      "distractores": ["200", "250", "500"],
+      "explicacion": "En ese escenario el CD4 anual reemplaza la medición cada 4 a 6 meses.",
+      "fuente": {
+        "ref": "minsal2025",
+        "seccion": "Recomendaciones de tratamiento (monitoreo de CD4)",
+        "respaldo": "En personas con supresión virológica sostenida y CD4 mayor a 350 cél/mm³, MINSAL sugiere medir CD4 anualmente en vez de cada 4 o 6 meses.",
+        "cita": "el Ministerio de Salud sugiere realizar medición de CD4 anual en comparación a realizarlo cada 4 o 6 meses",
+        "enlace": "https://diprece.minsal.cl/le-informamos/auge/acceso-guias-clinicas/guias-clinicas-desarrolladas-utilizando-manual-metodologico/sindrome-de-la-inmunodeficiencia-adquirida-vih-sida/recomendaciones/"
+      },
+      "puntoClave": "CD4 anual si la carga viral está suprimida y el CD4 es >350."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada antirretroviral con su precaución principal.",
+      "pares": [
+        ["Abacavir", "HLA-B*57:01 positivo"],
+        ["Tenofovir disoproxil", "VFG ≤60 mL/min"],
+        ["Dolutegravir con rifampicina", "50 mg cada 12 horas"],
+        ["Efavirenz", "Antecedente de intento suicida"]
+      ],
+      "explicacion": "Abacavir causa hipersensibilidad en portadores de HLA-B*57:01; TDF es nefrotóxico; la rifampicina obliga a duplicar la frecuencia de dolutegravir; efavirenz tiene efectos neuropsiquiátricos.",
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte II, Initial Combination Regimen, notas I, III y VII",
+        "respaldo": "EACS contraindica abacavir con HLA-B*57:01 positivo, retira TDF con VFG ≤60 mL/min, da dolutegravir cada 12 h con rifampicina y no usa efavirenz con antecedente de intento suicida o enfermedad mental.",
+        "cita": "EFV: not to be given if history of suicide attempts or mental illness",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=15"
+      },
+      "puntoClave": "Precauciones clave: abacavir (HLA-B*57:01), TDF (riñón y hueso), dolutegravir con rifampicina (c/12 h), efavirenz (psiquiátrico)."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con su plazo.",
+      "pares": [
+        ["Inicio de PEP", "Máximo 72 horas"],
+        ["Duración de PEP", "28 días"],
+        ["GES: inicio de TAR", "7 días desde la indicación"],
+        ["GES: confirmación diagnóstica", "45 días desde la sospecha"]
+      ],
+      "explicacion": "La PEP se inicia idealmente antes de 24 h y no después de 72 h, por 28 días (OMS 2024). El GES garantiza diagnóstico en 45 días y TAR en 7 días desde la indicación.",
+      "fuente": {
+        "ref": "sis2025",
+        "seccion": "Problema de salud 18, tiempos máximos de espera",
+        "respaldo": "El GES fija 45 días para el diagnóstico desde la sospecha o solicitud de la persona y 7 días para iniciar TAR desde la indicación médica.",
+        "cita": "desde la indicación médica según criterios establecidos en la Norma de Carácter Técnico Médico y Administrativo",
+        "enlace": "https://www.superdesalud.gob.cl/orientacion-en-salud/sindrome-de-inmunodeficiencia-adquirida-vih-sida/"
+      },
+      "puntoClave": "GES VIH: diagnóstico en 45 días, TAR en 7 días. PEP: antes de 72 h, por 28 días."
+    },
+    {
+      "id": "infecto-vih-diagnostico-tar-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos del diagnóstico de VIH en Chile.",
+      "pasos": [
+        "Tamizaje reactivo en el laboratorio local",
+        "Segundo examen reactivo con el mismo test",
+        "Envío de la muestra al ISP para confirmación",
+        "Segunda muestra para prueba de identidad",
+        "Etapificación con CD4 y carga viral"
+      ],
+      "explicacion": "Dos tamizajes reactivos con el mismo test se envían al ISP; si confirma, se toma una segunda muestra para identidad y luego se etapifica.",
+      "fuente": {
+        "ref": "minsaldx",
+        "seccion": "VIH/SIDA, Diagnóstico",
+        "respaldo": "Tras dos tamizajes positivos con el mismo test, la muestra se envía al ISP; si este ratifica, se toma una segunda muestra para la prueba de identidad y después se etapifica con clínica, CD4 y carga viral.",
+        "cita": "considera la evaluación clínica y la medición de los linfocitos T CD4, la carga viral",
+        "enlace": "https://epi.minsal.cl/vih-diagnostico/"
+      },
+      "puntoClave": "Tamizaje ×2 → ISP → prueba de identidad → etapificación."
+    }
+  ],
+  "tarjetas": [
+    { "id": "infecto-vih-diagnostico-tar-t01", "frente": "¿Qué es la presentación tardía de VIH?", "reverso": "CD4 <350 cél/µL al diagnóstico (EACS). Enfermedad avanzada (OMS): CD4 <200 o etapa clínica 3-4.", "ref": "eacs2023" },
+    { "id": "infecto-vih-diagnostico-tar-t02", "frente": "¿Qué etapas se consideran SIDA en Chile?", "reverso": "A3, B3, C1, C2 y C3: CD4 <200 o una enfermedad definitoria de SIDA.", "ref": "minsaldx" },
+    { "id": "infecto-vih-diagnostico-tar-t03", "frente": "¿Rescate sugerido por MINSAL en falla virológica?", "reverso": "Dolutegravir más inhibidor de proteasa potenciado (darunavir/cobicistat o darunavir + ritonavir), en vez de un esquema de 3 drogas.", "ref": "minsal2025" },
+    { "id": "infecto-vih-diagnostico-tar-t04", "frente": "Con M184V, ¿hay que retirar lamivudina o emtricitabina?", "reverso": "No necesariamente: MINSAL acepta rescates con o sin ellas, y EACS dice que mantenerlas puede ser beneficioso.", "ref": "minsal2025" },
+    { "id": "infecto-vih-diagnostico-tar-t05", "frente": "¿Quién puede cambiarse a cabotegravir + rilpivirina inyectable?", "reverso": "Suprimido (<50 copias/mL) por 6 meses, sin resistencia previa e inmune a VHB. Inyección cada 2 meses.", "ref": "eacs2023" },
+    { "id": "infecto-vih-diagnostico-tar-t06", "frente": "¿Qué tercera droga prefiere MINSAL con rifamicinas?", "reverso": "Inhibidor de integrasa (dolutegravir o raltegravir) por sobre efavirenz.", "ref": "minsal2025" },
+    { "id": "infecto-vih-diagnostico-tar-t07", "frente": "¿PEP tras sexo con fuente indetectable documentada?", "reverso": "No se recomienda (EACS).", "ref": "eacs2023" },
+    { "id": "infecto-vih-diagnostico-tar-t08", "frente": "¿Cómo se toma la PrEP a demanda y para quién?", "reverso": "Solo hombres: 2 comprimidos de TDF/FTC 2-24 h antes del sexo y 1 a las 24 y 48 h.", "ref": "eacs2023" }
+  ]
+}

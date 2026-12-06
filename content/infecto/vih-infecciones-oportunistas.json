@@ -1,0 +1,549 @@
+{
+  "id": "infecto-vih-infecciones-oportunistas",
+  "especialidad": "Infectología",
+  "tema": "VIH: infecciones oportunistas y profilaxis",
+  "orden": 2,
+  "fuentes": [
+    {
+      "id": "eacs2023",
+      "sociedad": "EACS",
+      "guia": "European AIDS Clinical Society Guidelines, versión 12.0 (octubre 2023), Parte VI: Opportunistic Infections",
+      "anio": 2023,
+      "url": "https://www.eacsociety.org/media/guidelines-12.0.pdf"
+    },
+    {
+      "id": "who2022crypto",
+      "sociedad": "OMS",
+      "guia": "Guidelines for diagnosing, preventing and managing cryptococcal disease among adults, adolescents and children living with HIV",
+      "anio": 2022,
+      "url": "https://www.who.int/publications/i/item/9789240052178"
+    },
+    {
+      "id": "who2021",
+      "sociedad": "OMS",
+      "guia": "Consolidated guidelines on HIV prevention, testing, treatment, service delivery and monitoring: recommendations for a public health approach",
+      "anio": 2021,
+      "url": "https://www.who.int/publications/i/item/9789240031593"
+    },
+    {
+      "id": "minsal2025",
+      "sociedad": "MINSAL (Chile), GES",
+      "guia": "Guía de Práctica Clínica Síndrome de la Inmunodeficiencia Adquirida VIH/SIDA (problema de salud GES N° 18), aprobada por Res. Exenta N° 279 del 13 mar 2025",
+      "anio": 2025,
+      "url": "https://diprece.minsal.cl/le-informamos/auge/acceso-guias-clinicas/guias-clinicas-desarrolladas-utilizando-manual-metodologico/sindrome-de-la-inmunodeficiencia-adquirida-vih-sida/recomendaciones/"
+    },
+    {
+      "id": "minsaldx",
+      "sociedad": "MINSAL, Departamento de Epidemiología (Chile)",
+      "guia": "VIH/SIDA: definiciones de caso y etapificación clínico-inmunológica",
+      "anio": 2022,
+      "url": "https://epi.minsal.cl/vih-definiciones-de-caso/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Sin TAR, la caída progresiva del CD4 expone a infecciones oportunistas que aparecen según el grado de inmunosupresión. Con CD4 <200 cél/µL (o <14%) aumenta el riesgo de neumonía por Pneumocystis jirovecii y de toxoplasmosis cerebral en quienes tienen IgG anti-toxoplasma positiva. Con CD4 <100 aparecen la criptococosis y la criptosporidiosis crónica, y con CD4 <50, las micobacterias no tuberculosas diseminadas (MAC). Varias de ellas son condiciones definitorias de SIDA (categoría C): tuberculosis, neumonía por Pneumocystis, criptococosis, toxoplasmosis cerebral, retinitis por CMV y micobacteriosis atípica. Al iniciar TAR, la recuperación inmune puede causar un síndrome inflamatorio de reconstitución inmune (SIRI), con empeoramiento paradójico de una infección tratada o desenmascaramiento de una no diagnosticada. Por eso el momento de iniciar TAR depende de la infección, y se difiere en las meníngeas.",
+      "esquema": [
+        "Caída del CD4 sin TAR: <200 Pneumocystis y toxoplasma; <100 criptococo; <50 MAC",
+        "Infecciones definitorias de SIDA (categoría C) y alta mortalidad sin tratamiento ni profilaxis",
+        "TAR: recuperación inmune con riesgo de SIRI; se difiere en meningitis criptocócica y, en parte, en TBC meníngea"
+      ],
+      "fuente": ["eacs2023", "minsaldx"],
+      "seccion": "EACS Parte VI (Primary Prophylaxis, IRIS, Cryptococcosis, Cryptosporidiosis, NTM); epi.minsal.cl, categoría clínica C"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Neumonía por Pneumocystis, diagnóstico definitivo: tos y disnea de esfuerzo con identificación del microorganismo en esputo inducido (sensibilidad hasta 80%), lavado broncoalveolar (>95%) o biopsia.",
+        "Neumonía por Pneumocystis, diagnóstico presuntivo: CD4 <200, disnea o desaturación de esfuerzo y tos, radiología compatible, sin evidencia de neumonía bacteriana y respuesta al tratamiento. Incluir COVID-19 en el diferencial.",
+        "Toxoplasmosis cerebral, diagnóstico presuntivo (el estándar en la práctica): clínica, IgG anti-toxoplasma sérica, lesiones focales típicas en neuroimagen y respuesta al tratamiento empírico. La PCR en LCR es específica (95-100%) pero poco sensible (50%).",
+        "Criptococosis: microscopía, antígeno en suero o LCR, o cultivo de LCR, sangre u orina. La meningitis es la forma más frecuente; también puede dar neumonitis difícil de distinguir de Pneumocystis.",
+        "CMV: retinitis por lesiones típicas en el fondo de ojo y respuesta al tratamiento; esofagitis o colitis por úlceras endoscópicas con histología típica; encefalitis por PCR en LCR. El ADN de CMV en sangre apoya, pero no diagnostica enfermedad de órgano.",
+        "MAC diseminado: clínica y cultivo de sangre, ganglio, médula ósea u otra muestra estéril.",
+        "SIRI: empeoramiento paradójico o aparición de una infección durante la reconstitución inmune inducida por TAR, con signos inflamatorios, tras excluir la evolución esperable de la infección o toxicidad de fármacos.",
+        "TBC latente en VIH: tratar si PPD >5 mm, IGRA positivo o contacto cercano con un caso bacilífero."
+      ],
+      "fuente": "eacs2023",
+      "seccion": "Parte VI: IRIS, PcP, Toxoplasma gondii Encephalitis, Cryptococcosis, CMV, NTM, Latent tuberculosis"
+    },
+    "estudio": {
+      "puntos": [
+        "Al diagnóstico de VIH: serología de toxoplasma y CMV, PPD o IGRA y, si el CD4 es <100, antígeno criptocócico sérico.",
+        "Antígeno criptocócico positivo: examinar el LCR para descartar meningitis antes de decidir el tratamiento."
+      ],
+      "tabla": {
+        "columnas": ["Situación", "Examen que corresponde"],
+        "filas": [
+          ["VIH nuevo con CD4 <100 cél/µL", "Antígeno criptocócico sérico (OMS: considerar si CD4 <200)"],
+          ["Antígeno criptocócico sérico positivo", "Punción lumbar para descartar meningitis"],
+          ["Meningitis criptocócica", "Presión de apertura en cada punción lumbar"],
+          ["Sospecha de Pneumocystis", "Esputo inducido o lavado broncoalveolar; gases arteriales"],
+          ["Lesiones cerebrales focales con realce", "IgG anti-toxoplasma y respuesta al tratamiento empírico"],
+          ["Sospecha de retinitis por CMV", "Fondo de ojo"],
+          ["Fiebre, baja de peso, citopenias y CD4 <50", "Hemocultivos para micobacterias (MAC)"]
+        ]
+      },
+      "fuente": ["eacs2023", "who2022crypto"],
+      "seccion": "EACS Parte I (Assessment) y Parte VI; OMS 2022, sección 2.2"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Profilaxis primaria de Pneumocystis y toxoplasma (EACS): CD4 <200, CD4 <14%, candidiasis oral recurrente o inmunosupresión concomitante relevante. Cotrimoxazol 80/400 o 160/800 mg al día, o 160/800 mg tres veces por semana. Alternativas: dapsona (descartar déficit de G6PD), atovaquona o pentamidina inhalada; con IgG positiva para toxoplasma, dapsona o atovaquona se combinan con pirimetamina y ácido folínico.",
+        "Suspensión de la profilaxis primaria y secundaria de Pneumocystis (EACS): CD4 >100 y carga viral indetectable por 3 meses. MINSAL sugiere suspenderla incluso con CD4 <200 si la carga viral está indetectable por más de 6 meses.",
+        "Neumonía por Pneumocystis: cotrimoxazol 5 mg/kg de trimetoprim cada 8 h (15 mg/kg/día) por al menos 21 días, luego profilaxis secundaria. Prednisona si PaO2 <70 mmHg o gradiente alvéolo-arterial >35 mmHg: 40 mg cada 12 h por 5 días, 40 mg al día por 5 días y 20 mg al día por 10 días; el beneficio se observa si parte dentro de 72 h. Alternativas: primaquina + clindamicina o pentamidina EV.",
+        "Toxoplasmosis cerebral: pirimetamina (200 mg el día 1, luego 50-75 mg al día según peso) + sulfadiazina + ácido folínico, o cotrimoxazol 5/25 mg/kg cada 12 h, por 6 semanas. Luego profilaxis secundaria hasta CD4 >200 y carga viral indetectable por 6 meses. Dexametasona si hay efecto de masa.",
+        "Meningitis criptocócica, inducción de 14 días: anfotericina B liposomal 3 mg/kg/día + flucitosina 25 mg/kg cada 6 h. OMS 2022 (preferida): dosis única de anfotericina B liposomal 10 mg/kg + 14 días de flucitosina (100 mg/kg/día) y fluconazol 1.200 mg/día. Si no hay flucitosina, reemplazarla por fluconazol 800 mg/día.",
+        "Meningitis criptocócica, después de la inducción: consolidación con fluconazol por 8 semanas (EACS 400 mg; OMS 800 mg) y mantención con fluconazol 200 mg al menos 12 meses. Punciones lumbares repetidas hasta presión de apertura <20 cmH2O; los corticoides están contraindicados.",
+        "Antígeno criptocócico positivo sin meningitis: tratamiento anticipado con fluconazol 800 mg por 2 semanas y luego 400 mg por 8 semanas.",
+        "Retinitis por CMV: con lesiones que amenazan la visión, ganciclovir EV 5 mg/kg cada 12 h (o foscarnet) más inyecciones intravítreas; con lesiones periféricas pequeñas, valganciclovir 900 mg cada 12 h. Tres semanas y luego mantención con valganciclovir 900 mg al día.",
+        "MAC diseminado: claritromicina 500 mg cada 12 h + etambutol 15-20 mg/kg/día (± rifabutina en enfermedad grave o sin TAR) por 12 meses. No se da profilaxis primaria de MAC si se inicia TAR; solo se considera con CD4 <50 y viremia persistente.",
+        "TBC: esquema estándar de 2 meses con rifampicina, isoniazida, pirazinamida y etambutol, y 4 meses con rifampicina e isoniazida. Los esquemas intermitentes están contraindicados en VIH. TBC latente: isoniazida 6-9 meses, rifampicina 4 meses o rifampicina + isoniazida 3 meses, entre otros.",
+        "Momento de TAR (EACS y OMS): en general, dentro de 2 semanas del inicio del tratamiento de la infección, también en TBC no meníngea cualquiera sea el CD4 (la norma MINSAL de TBC 2022 difiere: con CD4 ≥50, TAR después de 8 semanas). Meningitis criptocócica: diferir al menos 4 semanas (OMS: 4-6 semanas). TBC meníngea: con CD4 <50, dentro de 2 semanas si hay monitoreo estrecho; en los demás casos, diferir 4 semanas (OMS: al menos 4 y antes de 8 semanas).",
+        "SIRI: continuar la TAR y el tratamiento de la infección; en casos graves, corticoides (TBC-SIRI: prednisona 1,5 mg/kg/día por 2 semanas y 0,75 mg/kg/día por 2 semanas). Prevención en TBC con CD4 <100 que inicia TAR dentro de 30 días del antituberculoso, sin TBC meníngea ni resistencia a rifampicina: prednisona 40 mg/día por 2 semanas y 20 mg/día por 2 semanas."
+      ],
+      "algoritmo": [
+        { "paso": "VIH nuevo: CD4, carga viral, serologías y búsqueda activa de infecciones oportunistas" },
+        { "si": "CD4 <200, <14% o candidiasis oral recurrente", "entonces": "Profilaxis con cotrimoxazol (Pneumocystis y toxoplasma)" },
+        { "si": "CD4 <100", "entonces": "Antígeno criptocócico sérico; si es positivo, punción lumbar", "sino": "OMS: considerar el tamizaje si CD4 <200" },
+        { "si": "Infección oportunista activa", "entonces": "Tratarla e iniciar TAR dentro de 2 semanas", "sino": "Iniciar TAR de inmediato" },
+        { "si": "Meningitis criptocócica o TBC meníngea", "entonces": "Diferir la TAR (≥4 semanas en criptocócica)" },
+        { "paso": "Vigilar SIRI y suspender profilaxis cuando el CD4 y la carga viral cumplan el criterio" }
+      ],
+      "fuente": ["eacs2023", "who2022crypto", "who2021", "minsal2025"],
+      "seccion": "EACS Parte VI (When to start ART in OIs, IRIS, Primary Prophylaxis, PcP, Toxoplasma, Cryptococcosis, CMV, NTM, TB); OMS 2022, secciones 2-3; OMS 2021, 4.5.2; GPC MINSAL"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Suspensión de profilaxis secundaria o mantención (EACS): Pneumocystis, CD4 >100 y carga viral indetectable por 3 meses; toxoplasma, CD4 >200 y carga viral indetectable por 6 meses; criptococo, al menos 12 meses de mantención y CD4 >100 con carga viral indetectable por 3 meses (OMS: CD4 >200 y carga viral suprimida); MAC, CD4 >100 con carga viral indetectable por 6 meses y al menos 12 meses de tratamiento.",
+        "Retinitis por CMV: suspender la mantención con lesiones inactivas tratadas al menos 3 meses y CD4 >100 con carga viral indetectable por 3 meses.",
+        "OMS: el cotrimoxazol puede suspenderse en adultos clínicamente estables en TAR, con recuperación inmune y supresión viral, salvo en zonas de alta prevalencia de malaria o infecciones bacterianas graves.",
+        "Cotrimoxazol en dosis altas: controlar neutropenia, función renal y potasio. Sulfadiazina: cristaluria y daño renal; hidratar y controlar el sedimento. Flucitosina: ajustar a la función renal. Anfotericina: hipokalemia, nefrotoxicidad y anemia.",
+        "Las primeras semanas de TAR con CD4 basal bajo son el período de mayor riesgo de SIRI; en general se resuelve en semanas sin suspender la TAR.",
+        "Coinfección con sífilis asintomática: MINSAL sugiere punción lumbar si el VDRL sérico es ≥1:16 o el RPR ≥1:32."
+      ],
+      "fuente": ["eacs2023", "who2022crypto", "who2021", "minsal2025"],
+      "seccion": "EACS Parte VI; OMS 2022, 3.5; OMS 2021, 6.3; GPC MINSAL"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "infecto-vih-infecciones-oportunistas-01",
+      "enunciado": "Según EACS, ¿en cuál de estos pacientes con VIH corresponde iniciar profilaxis primaria de Pneumocystis?",
+      "alternativas": [
+        { "texto": "CD4 260 cél/µL (16%), sin candidiasis oral", "explicacion": "No cumple ningún criterio: CD4 ≥200 y porcentaje ≥14%." },
+        { "texto": "CD4 230 cél/µL (12%), sin otros hallazgos", "explicacion": "Correcta. Un porcentaje de CD4 <14% indica profilaxis aunque el recuento absoluto sea mayor de 200." },
+        { "texto": "CD4 320 cél/µL (20%), con prednisona 10 mg/día hace 1 semana", "explicacion": "La inmunosupresión relevante es, por ejemplo, prednisona >20 mg/día por más de 2 semanas." },
+        { "texto": "CD4 410 cél/µL (24%), con un episodio de herpes zóster", "explicacion": "El herpes zóster no es criterio de profilaxis de Pneumocystis." },
+        { "texto": "CD4 280 cél/µL (18%), con carga viral indetectable", "explicacion": "No cumple ningún criterio de inicio." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Primary Prophylaxis of OIs According to Stage of Immunodeficiency",
+        "respaldo": "La profilaxis de Pneumocystis y toxoplasma se indica con CD4 <200, CD4 <14%, candidiasis oral recurrente o inmunosupresión concomitante relevante (por ejemplo, prednisona >20 mg/día por más de 2 semanas).",
+        "cita": "CD4 count < 200 cells/µL, CD4 percentage < 14%, recurrent oral thrush, or relevant concomitant immunosuppression",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=137"
+      },
+      "puntoClave": "Profilaxis de Pneumocystis: CD4 <200, CD4 <14%, candidiasis oral recurrente o inmunosupresión relevante."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-02",
+      "enunciado": "Hombre de 45 años en TAR hace 8 meses, con carga viral indetectable hace 4 meses y CD4 que subió de 40 a 150 cél/µL. Recibe cotrimoxazol profiláctico. Según EACS, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "Suspender el cotrimoxazol", "explicacion": "Correcta. EACS suspende la profilaxis con CD4 >100 y carga viral indetectable por 3 meses." },
+        { "texto": "Mantenerlo hasta CD4 >200 por 3 meses", "explicacion": "Ese criterio no es el de EACS, que acepta CD4 >100 con carga viral indetectable." },
+        { "texto": "Mantenerlo de por vida", "explicacion": "La profilaxis se suspende con la recuperación inmune y la supresión viral." },
+        { "texto": "Cambiarlo por dapsona", "explicacion": "No hay intolerancia ni motivo para cambiar; corresponde suspender." },
+        { "texto": "Mantenerlo hasta CD4 >350", "explicacion": "No es un umbral de suspensión de profilaxis." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Pneumocystis jirovecii Pneumonia, Primary prophylaxis",
+        "respaldo": "EACS suspende la profilaxis de Pneumocystis cuando el CD4 es >100 cél/µL y la carga viral está indetectable por 3 meses. MINSAL sugiere suspenderla incluso con CD4 <200 si la carga viral está indetectable por más de 6 meses.",
+        "cita": "Stop: if CD4 count > 100 cells/µL and HIV-VL undetectable over 3 months",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=138"
+      },
+      "puntoClave": "Suspender profilaxis de Pneumocystis: CD4 >100 con carga viral indetectable por 3 meses (EACS)."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-03",
+      "enunciado": "¿Cuál es la dosis y duración del cotrimoxazol en la neumonía por Pneumocystis según EACS?",
+      "alternativas": [
+        { "texto": "160/800 mg cada 12 h por 14 días", "explicacion": "Es una dosis cercana a la de profilaxis y una duración insuficiente." },
+        { "texto": "Trimetoprim 10 mg/kg/día por 21 días", "explicacion": "La dosis es insuficiente." },
+        { "texto": "Trimetoprim 15 mg/kg/día por 14 días", "explicacion": "La dosis es correcta, pero la duración mínima es de 21 días." },
+        { "texto": "Trimetoprim 15 mg/kg/día por 21 días", "explicacion": "Correcta. Trimetoprim 5 mg/kg cada 8 h por al menos 21 días, luego profilaxis secundaria." },
+        { "texto": "160/800 mg tres veces por semana por 6 semanas", "explicacion": "Es un esquema de profilaxis, no de tratamiento." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Pneumocystis jirovecii Pneumonia, Notes on treatment",
+        "respaldo": "Cotrimoxazol 5 mg/kg de trimetoprim y 25 mg/kg de sulfametoxazol cada 8 h, al menos 21 días, y luego profilaxis secundaria hasta CD4 >100 con carga viral indetectable por 3 meses.",
+        "cita": "Treat at least 21 days, then secondary prophylaxis until CD4 count > 100 cells/µL and HIV-VL undetectable over 3 months",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=138"
+      },
+      "puntoClave": "Pneumocystis: trimetoprim 15 mg/kg/día por 21 días, después profilaxis secundaria."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-04",
+      "enunciado": "Tras 6 semanas de tratamiento de una toxoplasmosis cerebral, ¿hasta cuándo se mantiene la profilaxis secundaria según EACS?",
+      "alternativas": [
+        { "texto": "Hasta CD4 >100 cél/µL y carga viral indetectable por 3 meses", "explicacion": "Ese es el criterio para Pneumocystis, no para toxoplasma." },
+        { "texto": "De por vida, por el riesgo de recaída", "explicacion": "Se suspende con recuperación inmune sostenida." },
+        { "texto": "Hasta CD4 >200 y carga viral indetectable por 6 meses", "explicacion": "Correcta. Es el criterio de EACS para toxoplasma." },
+        { "texto": "Solo 6 semanas más", "explicacion": "La profilaxis secundaria depende del CD4 y la carga viral, no de un plazo fijo." },
+        { "texto": "Hasta que la IgG anti-toxoplasma sea negativa", "explicacion": "La IgG persiste; no sirve para decidir la suspensión." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Toxoplasma gondii Encephalitis, Notes on treatment",
+        "respaldo": "Se trata 6 semanas y luego profilaxis secundaria hasta CD4 >200 cél/µL con carga viral indetectable por 6 meses.",
+        "cita": "Treat 6 weeks, then secondary prophylaxis until CD4 count > 200 cells/µL and HIV-VL undetectable over 6 months",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=139"
+      },
+      "puntoClave": "Toxoplasmosis cerebral: 6 semanas de tratamiento; profilaxis secundaria hasta CD4 >200 con carga viral indetectable 6 meses."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-05",
+      "enunciado": "Según la OMS 2022, ¿cuál es la inducción preferida en la meningitis criptocócica asociada a VIH?",
+      "alternativas": [
+        { "texto": "Fluconazol 400 mg al día por 14 días", "explicacion": "Es la dosis de consolidación de EACS, insuficiente como inducción." },
+        { "texto": "Anfotericina B deoxicolato sola por 7 días", "explicacion": "La monoterapia con anfotericina no es la inducción preferida." },
+        { "texto": "Anfotericina B liposomal 3 mg/kg/día más dexametasona por 14 días", "explicacion": "Los corticoides están contraindicados en la meningitis criptocócica." },
+        { "texto": "Caspofungina más flucitosina por 14 días", "explicacion": "Las equinocandinas no tienen actividad contra Cryptococcus." },
+        { "texto": "Anfotericina liposomal 10 mg/kg única + flucitosina y fluconazol", "explicacion": "Correcta. Es la inducción preferida por la OMS desde 2022." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "who2022crypto",
+        "seccion": "3.2 Induction therapy (2022 recommendations)",
+        "respaldo": "La OMS recomienda como inducción preferida una dosis única alta (10 mg/kg) de anfotericina B liposomal con 14 días de flucitosina (100 mg/kg/día en 4 dosis) y fluconazol 1.200 mg/día.",
+        "cita": "A single high dose (10 mg/kg) of liposomal amphotericin B with 14 days of flucytosine",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/f5954a67-f604-4442-bb2f-5bb06894c791/content#page=24"
+      },
+      "puntoClave": "Criptococo (OMS 2022): anfotericina B liposomal 10 mg/kg dosis única + 14 días de flucitosina y fluconazol 1.200 mg."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-06",
+      "enunciado": "Paciente con meningitis criptocócica en inducción, con cefalea intensa y presión de apertura de 34 cmH2O. Además del antifúngico, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "Dexametasona EV para bajar la presión intracraneana", "explicacion": "Los corticoides no reducen la presión, pueden ser dañinos y están contraindicados." },
+        { "texto": "Punciones lumbares repetidas hasta presión de apertura <20 cmH2O", "explicacion": "Correcta. El manejo de la hipertensión intracraneana con punciones repetidas mejora la sobrevida." },
+        { "texto": "Manitol EV cada 6 horas", "explicacion": "No es el manejo recomendado de la hipertensión intracraneana criptocócica." },
+        { "texto": "Iniciar TAR de inmediato para acelerar la recuperación inmune", "explicacion": "La TAR se difiere al menos 4 semanas; el inicio precoz aumenta la mortalidad." },
+        { "texto": "Esperar el efecto del antifúngico y repetir la punción en 2 semanas", "explicacion": "La presión elevada se trata activamente con punciones repetidas." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Cryptococcosis, Comments",
+        "respaldo": "Se hacen punciones lumbares repetidas hasta que la presión de apertura sea <20 cmH2O; las punciones o la derivación del LCR son esenciales y se asocian a mejor sobrevida. Los corticoides están contraindicados.",
+        "cita": "Perform repeated lumbar puncture (LP), until opening pressure is < 20 cm H20",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=141"
+      },
+      "puntoClave": "Hipertensión intracraneana criptocócica: punciones lumbares repetidas hasta <20 cmH2O; sin corticoides."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-07",
+      "enunciado": "Paciente tratado por retinitis por CMV, en mantención con valganciclovir. ¿Cuándo se puede suspender la mantención según EACS?",
+      "alternativas": [
+        { "texto": "Al completar 3 semanas de inducción", "explicacion": "Después de la inducción sigue la mantención; no se suspende ahí." },
+        { "texto": "Cuando la PCR de CMV en sangre sea negativa en dos controles", "explicacion": "La PCR en sangre no define la suspensión." },
+        { "texto": "Con CD4 >50 cél/µL en un control", "explicacion": "El umbral es CD4 >100 sostenido con carga viral indetectable." },
+        { "texto": "Lesiones inactivas ≥3 meses y CD4 >100 con CV indetectable", "explicacion": "Correcta. Se exigen las dos condiciones: lesiones inactivas y recuperación inmune con supresión viral." },
+        { "texto": "Nunca, por el riesgo de pérdida visual", "explicacion": "Se suspende cuando se cumplen los criterios de recuperación inmune." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, CMV, Secondary Prophylaxis / Maintenance therapy",
+        "respaldo": "Se suspende la mantención con lesiones inactivas tratadas al menos 3 meses y CD4 >100 cél/µL con carga viral indetectable por 3 meses.",
+        "cita": "Inactive lesions treated for at least 3 months AND CD4 count > 100 cells/µL with HIV-VL undetectable over 3 months",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=144"
+      },
+      "puntoClave": "Retinitis por CMV: suspender mantención con lesiones inactivas ≥3 meses y CD4 >100 con carga viral indetectable 3 meses."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-08",
+      "enunciado": "Hombre con VIH, CD4 18 cél/µL, fiebre, baja de peso y hemocultivo positivo para Mycobacterium avium complex. ¿Cuál es el tratamiento según EACS?",
+      "alternativas": [
+        { "texto": "Claritromicina 500 mg cada 12 h + etambutol, 12 meses", "explicacion": "Correcta. Es el tratamiento preferido; luego profilaxis secundaria hasta cumplir criterios." },
+        { "texto": "Claritromicina 500 mg al día en monoterapia", "explicacion": "La dosis es cada 12 h y la monoterapia selecciona resistencia." },
+        { "texto": "Azitromicina 1.200 mg semanal", "explicacion": "Es un esquema de profilaxis, no de tratamiento." },
+        { "texto": "Rifampicina, isoniazida, pirazinamida y etambutol por 6 meses", "explicacion": "Es el esquema de tuberculosis, no de MAC." },
+        { "texto": "Claritromicina 500 mg cada 12 h + etambutol por 6 meses", "explicacion": "La duración mínima es de 12 meses." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Infections with Non-Tuberculous Mycobacteria",
+        "respaldo": "MAC se trata con claritromicina 500 mg cada 12 h + etambutol 15-20 mg/kg/día (± rifabutina) por 12 meses; la mantención se suspende con CD4 >100, carga viral indetectable por 6 meses y al menos 12 meses de tratamiento.",
+        "cita": "if CD4 count > 100 cells/µL and HIV-VL undetectable over 6 months and MAC treatment for at least 12 months",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=146"
+      },
+      "puntoClave": "MAC: claritromicina 500 mg cada 12 h + etambutol, mínimo 12 meses."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 36 años, derivado desde atención primaria con VIH recién confirmado por el ISP. Baja de 6 kg en 3 meses, sin cefalea ni fiebre; examen neurológico normal. CD4 62 cél/mm³, carga viral 340.000 copias/mL. Radiografía de tórax normal. Antes de iniciar TAR, el examen que corresponde solicitar es:",
+      "alternativas": [
+        { "texto": "Antígeno criptocócico en suero", "explicacion": "Correcta. Con CD4 <100 se tamiza el antígeno criptocócico antes de la TAR, aunque no haya síntomas." },
+        { "texto": "Punción lumbar con tinta china y cultivo", "explicacion": "La punción se indica si el antígeno sérico resulta positivo." },
+        { "texto": "Resonancia magnética cerebral", "explicacion": "No hay déficit focal ni síntomas neurológicos que la justifiquen." },
+        { "texto": "Carga viral de CMV en sangre", "explicacion": "El ADN de CMV en sangre no diagnostica enfermedad de órgano y no es tamizaje indicado." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Cryptococcosis, Diagnosis",
+        "respaldo": "El antígeno criptocócico sérico se debe pedir en todas las personas con diagnóstico nuevo de VIH y CD4 <100. La OMS lo recomienda con CD4 <100 y lo considera con CD4 <200.",
+        "cita": "Serum cryptococcal antigen should be performed in all newly HIV-diagnosed persons with CD4 counts < 100 cells/µL",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=141"
+      },
+      "puntoClave": "VIH nuevo con CD4 <100: antígeno criptocócico sérico antes de iniciar TAR."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 33 años, sin controles médicos, con 3 semanas de tos seca, fiebre y disnea progresiva. Candidiasis oral. SatO2 89% ambiental, PaO2 62 mmHg. Radiografía: infiltrado intersticial bilateral. VIH reactivo, CD4 38 cél/mm³. Esputo inducido: Pneumocystis jirovecii. El tratamiento de elección es:",
+      "alternativas": [
+        { "texto": "Cotrimoxazol en dosis altas sin corticoides", "explicacion": "Con PaO2 <70 mmHg se agrega prednisona." },
+        { "texto": "Pentamidina inhalada mensual", "explicacion": "Es una alternativa de profilaxis, no de tratamiento." },
+        { "texto": "Cotrimoxazol en dosis altas más prednisona", "explicacion": "Correcta. Con PaO2 <70 mmHg o gradiente A-a >35 mmHg se agrega prednisona, idealmente dentro de 72 h." },
+        { "texto": "Atovaquona oral en suspensión", "explicacion": "Es alternativa solo en la forma leve a moderada y con intolerancia a cotrimoxazol." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Pneumocystis jirovecii Pneumonia, Preferred therapy",
+        "respaldo": "El tratamiento preferido es cotrimoxazol en dosis altas, más prednisona si la PaO2 es <70 mmHg o el gradiente alvéolo-arterial >35 mmHg.",
+        "cita": "if PaO2 < 10 kPa or < 70 mmHg, or alveolar/arterial O2 gradient > 35 mmHg",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=138"
+      },
+      "puntoClave": "Pneumocystis con PaO2 <70 mmHg o gradiente A-a >35: cotrimoxazol más prednisona."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 39 años con VIH sin TAR, CD4 45 cél/mm³, con 10 días de cefalea, fiebre y hemiparesia derecha. Resonancia: tres lesiones con realce en anillo en ganglios basales y unión córtico-subcortical, con edema leve, sin efecto de masa significativo. IgG anti-toxoplasma positiva. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Biopsia cerebral estereotáxica antes de tratar", "explicacion": "Se reserva para la falta de respuesta al tratamiento empírico o un diagnóstico alternativo probable." },
+        { "texto": "Tratamiento empírico de toxoplasmosis", "explicacion": "Correcta. El diagnóstico presuntivo (clínica, IgG positiva, lesiones típicas) se confirma con la respuesta al tratamiento empírico." },
+        { "texto": "Punción lumbar con PCR de virus JC", "explicacion": "La leucoencefalopatía multifocal progresiva no produce lesiones con realce en anillo." },
+        { "texto": "Iniciar TAR y repetir la resonancia en 4 semanas", "explicacion": "Primero se trata la toxoplasmosis; la TAR se inicia dentro de 2 semanas." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Toxoplasma gondii Encephalitis, Diagnosis",
+        "respaldo": "El diagnóstico presuntivo, estándar en la mayoría de los centros, se basa en síntomas, IgG anti-toxoplasma sérica, lesiones focales típicas y respuesta al tratamiento empírico.",
+        "cita": "Presumptive diagnosis: clinical symptoms, serum Ig G toxoplasma Ab, typical focal lesions neuroradiology AND response to empirical treatment",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=139"
+      },
+      "puntoClave": "Lesiones en anillo con IgG positiva y CD4 bajo: tratamiento empírico de toxoplasmosis y evaluar respuesta."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 42 años con TBC ganglionar y VIH, CD4 basal 35 cél/mm³. Inició antituberculosos con buena respuesta y a las 2 semanas TAR con tenofovir/emtricitabina + dolutegravir 50 mg cada 12 h. Tres semanas después presenta fiebre y aumento doloroso de las adenopatías cervicales. Buena adherencia, cultivo con M. tuberculosis sensible, carga viral de 450.000 a 900 copias/mL, CD4 120. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Suspender la TAR hasta que ceda la inflamación", "explicacion": "En el SIRI no se suspende la TAR." },
+        { "texto": "Cambiar a esquema de TBC multirresistente", "explicacion": "El cultivo es sensible y la respuesta inicial fue buena; no hay sospecha de resistencia." },
+        { "texto": "Cambiar dolutegravir por efavirenz", "explicacion": "El cuadro no es por falla ni toxicidad del antirretroviral." },
+        { "texto": "Mantener la TAR y los antituberculosos", "explicacion": "Correcta. Es un SIRI paradójico: se continúa el tratamiento de la TBC y la TAR; corticoides solo si es grave." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Immune Reconstitution Inflammatory Syndrome (IRIS), Treatment",
+        "respaldo": "En general el SIRI se resuelve en pocas semanas manteniendo el tratamiento de la infección y sin suspender la TAR; en casos graves pueden usarse corticoides (TBC-SIRI: prednisona 1,5 mg/kg/día por 2 semanas y luego 0,75 mg/kg/día por 2 semanas).",
+        "cita": "In general, OI-IRIS resolve within a few weeks with continuation of specific treatment for the OI, without discontinuing ART",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=136"
+      },
+      "puntoClave": "SIRI: no suspender la TAR; mantener el tratamiento de la infección y corticoides solo si es grave."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "infecto-vih-infecciones-oportunistas-e01",
+      "tipo": "vf",
+      "afirmacion": "Con CD4 <100 y antígeno criptocócico sérico positivo, se debe examinar el LCR para descartar meningitis antes del tratamiento anticipado.",
+      "verdadero": true,
+      "explicacion": "Si se descarta meningitis, se da fluconazol anticipado (800 mg por 2 semanas y luego 400 mg por 8 semanas).",
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, IRIS, Prevention (Cryptococcal meningitis)",
+        "respaldo": "Con antígeno criptocócico detectable se examina el LCR para descartar meningitis; descartada, se inicia tratamiento anticipado.",
+        "cita": "If cryptococcal antigen is detected, examine CSF to rule out cryptococcal meningitis.",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=136"
+      },
+      "puntoClave": "Antígeno criptocócico positivo: punción lumbar primero; sin meningitis, fluconazol anticipado."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-e02",
+      "tipo": "vf",
+      "afirmacion": "No se recomienda profilaxis primaria de MAC si el paciente inicia TAR.",
+      "verdadero": true,
+      "explicacion": "Solo se considera con CD4 <50 y viremia persistente pese a la TAR, tras descartar MAC diseminado.",
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Primary Prophylaxis (NTM)",
+        "respaldo": "La profilaxis de micobacterias no tuberculosas no se recomienda si se inicia TAR; puede considerarse con CD4 <50 y viremia persistente.",
+        "cita": "Prophylaxis is not recommended if ART is started",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=146"
+      },
+      "puntoClave": "MAC: sin profilaxis primaria si se inicia TAR."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-e03",
+      "tipo": "vf",
+      "afirmacion": "En la meningitis criptocócica se recomiendan corticoides para reducir la presión intracraneana.",
+      "verdadero": false,
+      "explicacion": "Los corticoides no reducen la presión, pueden ser perjudiciales y están contraindicados; la presión se maneja con punciones lumbares repetidas.",
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Cryptococcosis, Comments",
+        "respaldo": "Los corticoides no reducen la presión intracraneana, pueden ser perjudiciales y están contraindicados en la meningitis criptocócica.",
+        "cita": "Corticosteroids have no effect in reducing increased intracranial pressure, could be detrimental and are contraindicated",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=141"
+      },
+      "puntoClave": "Meningitis criptocócica: sin corticoides; punciones lumbares evacuadoras."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-e04",
+      "tipo": "vf",
+      "afirmacion": "Según EACS, en TBC pulmonar con CD4 de 300 cél/µL, la TAR se difiere hasta 8 semanas después del inicio del tratamiento antituberculoso.",
+      "verdadero": false,
+      "explicacion": "EACS (igual que la OMS) inicia la TAR dentro de 2 semanas del antituberculoso, cualquiera sea el CD4; solo se difiere en la TBC meníngea. La norma MINSAL de TBC 2022 difiere: con CD4 ≥50 inicia la TAR después de 8 semanas.",
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte II, ART in TB/HIV Co-infection",
+        "respaldo": "La TAR se inicia lo antes posible, dentro de 2 semanas del inicio del tratamiento de la TBC, independiente del CD4 (igual que la OMS 2021).",
+        "cita": "ART should be started as soon as possible (within two weeks of initiating TB treatment) regardless of CD4 count",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=21"
+      },
+      "puntoClave": "TBC no meníngea: TAR dentro de 2 semanas, cualquiera sea el CD4."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-e05",
+      "tipo": "cifra",
+      "texto": "En la neumonía por Pneumocystis, el umbral de PaO2 bajo el cual se agrega prednisona es ___ mmHg.",
+      "correcta": "70",
+      "distractores": ["55", "60", "80"],
+      "explicacion": "También con gradiente alvéolo-arterial >35 mmHg; el beneficio se observa si parte dentro de 72 h.",
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Pneumocystis jirovecii Pneumonia, Preferred therapy",
+        "respaldo": "Prednisona si PaO2 <10 kPa (<70 mmHg) o gradiente alvéolo-arterial >35 mmHg.",
+        "cita": "if PaO2 < 10 kPa or < 70 mmHg, or alveolar/arterial O2 gradient > 35 mmHg",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=138"
+      },
+      "puntoClave": "Prednisona en Pneumocystis: PaO2 <70 mmHg o gradiente A-a >35 mmHg."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-e06",
+      "tipo": "cifra",
+      "texto": "El umbral de CD4 bajo el cual la OMS recomienda con fuerza el tamizaje de antígeno criptocócico antes de la TAR es ___ cél/mm³.",
+      "correcta": "100",
+      "distractores": ["50", "200", "350"],
+      "explicacion": "Con CD4 <200 la OMS lo considera como recomendación condicional.",
+      "fuente": {
+        "ref": "who2022crypto",
+        "seccion": "Recommendations: preventing and screening for cryptococcal disease",
+        "respaldo": "Se recomienda el tamizaje de antígeno criptocócico con tratamiento antifúngico anticipado antes de iniciar o reiniciar TAR en adultos y adolescentes con CD4 <100 (fuerte); puede considerarse con CD4 <200 (condicional).",
+        "cita": "for adults and adolescents living with HIV who have a CD4 cell count <100 cells/mm3",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/f5954a67-f604-4442-bb2f-5bb06894c791/content#page=12"
+      },
+      "puntoClave": "Tamizaje de antígeno criptocócico: CD4 <100 (fuerte); <200 (condicional)."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-e07",
+      "tipo": "cifra",
+      "texto": "Para prevenir el SIRI tuberculoso puede darse prednisona 40 mg/día por ___ semanas y luego 20 mg/día por 2 semanas.",
+      "correcta": "2",
+      "distractores": ["1", "4", "6"],
+      "explicacion": "Redujo el SIRI tuberculoso en 30% en pacientes con CD4 <100, sin TBC meníngea ni resistencia a rifampicina, que iniciaron el antituberculoso dentro de los 30 días previos a la TAR.",
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, IRIS, Prevention (Tuberculosis)",
+        "respaldo": "Puede considerarse prednisona profiláctica 40 mg/día por 2 semanas y luego 20 mg/día por 2 semanas en TBC con CD4 <100 que inicia TAR.",
+        "cita": "Prophylactic prednisone (40 mg qd po for 2 weeks, followed by 20 mg qd po for 2 weeks)",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=136"
+      },
+      "puntoClave": "Prevención de SIRI tuberculoso con CD4 <100: prednisona 40 mg 2 semanas y 20 mg 2 semanas."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada infección oportunista con una medida propia de su manejo.",
+      "pares": [
+        ["Neumonía por Pneumocystis", "Prednisona si PaO2 <70 mmHg"],
+        ["Meningitis criptocócica", "Punciones lumbares evacuadoras"],
+        ["Toxoplasmosis cerebral", "Pirimetamina + sulfadiazina + ácido folínico"],
+        ["MAC diseminado", "Claritromicina + etambutol"]
+      ],
+      "explicacion": "Cada medida es específica: corticoides en Pneumocystis hipoxémica, punciones en la hipertensión intracraneana criptocócica, pirimetamina-sulfadiazina en toxoplasma y macrólido con etambutol en MAC.",
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, tratamiento de las infecciones oportunistas",
+        "respaldo": "EACS indica prednisona precoz en Pneumocystis con hipoxemia, punciones lumbares repetidas en criptococosis, pirimetamina + sulfadiazina + ácido folínico en toxoplasmosis y claritromicina + etambutol en MAC.",
+        "cita": "Benefit of corticosteroids if started within 72 hours after start of treatment",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=138"
+      },
+      "puntoClave": "Pneumocystis: prednisona; criptococo: punciones; toxoplasma: pirimetamina-sulfadiazina; MAC: claritromicina-etambutol."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada medida con su umbral de CD4 (EACS).",
+      "pares": [
+        ["Profilaxis primaria de Pneumocystis", "CD4 <200 cél/µL"],
+        ["Tamizaje de antígeno criptocócico", "CD4 <100 cél/µL"],
+        ["Profilaxis de MAC con viremia", "CD4 <50 cél/µL"],
+        ["Suspender profilaxis de Pneumocystis", "CD4 >100 y CV indetectable"]
+      ],
+      "explicacion": "Pneumocystis se previene bajo 200; el antígeno criptocócico se tamiza bajo 100; la profilaxis de MAC solo se considera bajo 50 con viremia persistente; la profilaxis de Pneumocystis se suspende con CD4 >100 y carga viral indetectable por 3 meses.",
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Primary Prophylaxis of OIs According to Stage of Immunodeficiency",
+        "respaldo": "La profilaxis de MAC puede considerarse con CD4 <50 en quienes siguen virémicos con TAR, tras descartar enfermedad diseminada.",
+        "cita": "Prophylaxis may be considered for persons with CD4 counts < 50 cells/µL who remain viremic on ART",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=137"
+      },
+      "puntoClave": "Umbrales: 200 Pneumocystis, 100 antígeno criptocócico, 50 MAC; suspender con CD4 >100 y carga viral indetectable."
+    },
+    {
+      "id": "infecto-vih-infecciones-oportunistas-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena las fases del tratamiento de la meningitis criptocócica.",
+      "pasos": [
+        "Inducción: anfotericina B + flucitosina por 2 semanas",
+        "Consolidación: fluconazol por 8 semanas",
+        "Mantención: fluconazol 200 mg/día al menos 12 meses",
+        "Suspender mantención si CD4 >100 y CV indetectable 3 meses"
+      ],
+      "explicacion": "Inducción de 14 días, consolidación de 8 semanas y mantención de al menos 12 meses, que se suspende con recuperación inmune (EACS; la OMS exige CD4 >200).",
+      "fuente": {
+        "ref": "eacs2023",
+        "seccion": "Parte VI, Cryptococcosis, Notes on treatment",
+        "respaldo": "Se trata 14 días de inducción, 8 semanas de consolidación y luego profilaxis secundaria al menos 12 meses, que se suspende con CD4 >100 y carga viral indetectable por 3 meses.",
+        "cita": "Treat cryptococcal meningitis and disseminated cryptococcosis for 14 days (induction therapy), then 8 weeks (consolidation therapy)",
+        "enlace": "https://www.eacsociety.org/media/guidelines-12.0.pdf#page=141"
+      },
+      "puntoClave": "Criptococo: inducción 2 semanas → consolidación 8 semanas → mantención ≥12 meses."
+    }
+  ],
+  "tarjetas": [
+    { "id": "infecto-vih-infecciones-oportunistas-t01", "frente": "¿Profilaxis de toxoplasma con IgG positiva si no tolera cotrimoxazol?", "reverso": "Dapsona + pirimetamina + ácido folínico, o atovaquona ± pirimetamina + ácido folínico (EACS).", "ref": "eacs2023" },
+    { "id": "infecto-vih-infecciones-oportunistas-t02", "frente": "¿Cuándo iniciar TAR en TBC meníngea (EACS)?", "reverso": "Con CD4 <50, dentro de 2 semanas si hay monitoreo estrecho; en los demás, diferir 4 semanas. Corticoides adyuvantes.", "ref": "eacs2023" },
+    { "id": "infecto-vih-infecciones-oportunistas-t03", "frente": "¿Cuándo iniciar TAR en meningitis criptocócica?", "reverso": "Diferir al menos 4 semanas (OMS: 4-6 semanas); el inicio precoz aumenta la mortalidad.", "ref": "who2022crypto" },
+    { "id": "infecto-vih-infecciones-oportunistas-t04", "frente": "¿Cuándo tratar TBC latente en una persona con VIH?", "reverso": "PPD >5 mm, IGRA positivo o contacto cercano de un caso bacilífero.", "ref": "eacs2023" },
+    { "id": "infecto-vih-infecciones-oportunistas-t05", "frente": "¿Corticoide en SIRI tuberculoso grave?", "reverso": "Prednisona 1,5 mg/kg/día por 2 semanas y luego 0,75 mg/kg/día por 2 semanas, sin suspender la TAR.", "ref": "eacs2023" },
+    { "id": "infecto-vih-infecciones-oportunistas-t06", "frente": "¿Hasta cuándo dura la mantención criptocócica según la OMS?", "reverso": "Fluconazol 200 mg/día hasta CD4 >200 y carga viral suprimida con TAR.", "ref": "who2022crypto" },
+    { "id": "infecto-vih-infecciones-oportunistas-t07", "frente": "¿Cotrimoxazol con CD4 <200 y carga viral indetectable >6 meses?", "reverso": "MINSAL sugiere suspender la profilaxis.", "ref": "minsal2025" },
+    { "id": "infecto-vih-infecciones-oportunistas-t08", "frente": "¿Retinitis por CMV con lesiones que amenazan la visión?", "reverso": "Ganciclovir EV 5 mg/kg cada 12 h (o foscarnet) más inyecciones intravítreas; 3 semanas y luego mantención.", "ref": "eacs2023" }
+  ]
+}

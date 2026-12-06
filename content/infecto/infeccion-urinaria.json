@@ -1,0 +1,839 @@
+{
+  "id": "infecto-infeccion-urinaria",
+  "especialidad": "Infectología",
+  "tema": "Infección urinaria",
+  "orden": 9,
+  "fuentes": [
+    {
+      "id": "idsa2025",
+      "sociedad": "IDSA",
+      "guia": "Clinical Practice Guidelines by IDSA: 2025 Guideline on Management and Treatment of Complicated Urinary Tract Infections (Clin Infect Dis 2025; respaldada por ESCMID)",
+      "anio": 2025,
+      "url": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/"
+    },
+    {
+      "id": "eau2026",
+      "sociedad": "EAU",
+      "guia": "EAU Guidelines on Urological Infections (edición 2026)",
+      "anio": 2026,
+      "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+    },
+    {
+      "id": "idsa2019",
+      "sociedad": "IDSA",
+      "guia": "Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria: 2019 Update (Clin Infect Dis 2019;68(10):e83-e110)",
+      "anio": 2019,
+      "url": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La mayoría de las cistitis se deben a Escherichia coli. La IDSA 2025 reordenó la clasificación según si la infección quedó en la vejiga o progresó más allá de ella, con datos que se ven al lado de la cama (fiebre, signos sistémicos, sonda) en vez de anomalías urológicas que exigen estudio. La EAU 2026 hace lo mismo con otros nombres: ITU localizada (cistitis) e ITU sistémica (pielonefritis, prostatitis, urosepsis). La bacteriuria asintomática es una colonización comensal que no daña el riñón y que incluso puede proteger de una ITU sintomática, por eso no se busca ni se trata salvo excepciones. La sonda urinaria altera las defensas del huésped, ofrece una superficie para la adhesión bacteriana y deja orina residual bajo el balón; la bacteriuria aparece a razón de 3-8% por día de sondeo, y la duración del sondeo es el principal factor de riesgo de ITU asociada a catéter.",
+      "esquema": [
+        "Uropatógeno (E. coli en la mayoría) que asciende y coloniza la vejiga",
+        "Sin síntomas: bacteriuria asintomática (colonización); con síntomas confinados a la vejiga: cistitis",
+        "Extensión más allá de la vejiga (riñón, próstata, sangre) o sonda con síntomas sistémicos: ITU complicada o sistémica"
+      ],
+      "fuente": [
+        "idsa2025",
+        "eau2026"
+      ],
+      "seccion": "IDSA 2025: Classifications; EAU 2026: 3.1, 3.3.1, 3.4.2 y 3.8.2"
+    },
+    "diagnostico": {
+      "puntos": [
+        "ITU no complicada (IDSA 2025): síntomas vesicales (disuria, urgencia, polaquiuria, dolor suprapúbico) sin fiebre, sin otros signos sistémicos (calofríos, rigidez, inestabilidad hemodinámica), sin dolor en el flanco ni sensibilidad del ángulo costovertebral. Puede darse en mujeres u hombres, con diabetes, inmunocompromiso o anomalías urológicas, y la ITU recurrente puede ser no complicada.",
+        "ITU complicada (IDSA 2025): síntomas que sugieren extensión más allá de la vejiga. Incluye pielonefritis, ITU febril o bacteriémica e ITU con síntomas sistémicos asociada a cateterismo. Los pacientes con sonda, stent o nefrostomía en general no tienen ITU no complicada. La guía no aborda prostatitis, epididimitis ni orquitis.",
+        "EAU 2026: abandona los términos complicada y no complicada; distingue ITU localizada (cistitis) y sistémica, en ambos sexos, y agrega factores de riesgo (sonda, obstrucción, litiasis, embarazo, inmunocompromiso, antibióticos previos, instrumentación reciente).",
+        "Cistitis en la mujer: diagnóstico clínico con disuria, polaquiuria y urgencia en ausencia de flujo vaginal.",
+        "Pielonefritis: fiebre >38 °C, calofríos, dolor en el flanco, náuseas, vómitos o sensibilidad del ángulo costovertebral, con o sin síntomas de cistitis.",
+        "Bacteriuria asintomática: ≥10⁵ UFC/mL en orina de segundo chorro sin síntomas atribuibles a ITU, independiente de la piuria. En la mujer se confirma con 2 muestras consecutivas (idealmente dentro de 2 semanas); en el hombre basta una.",
+        "ITU asociada a catéter: sonda actual o retirada en las últimas 48 h, síntomas compatibles y ≥10³ UFC/mL de una o más especies. La piuria y la orina turbia o de mal olor no distinguen ITU de bacteriuria asintomática.",
+        "Adulto mayor con deterioro funcional o cognitivo, bacteriuria y delirium o caída, sin síntomas genitourinarios ni signos sistémicos: buscar otra causa y observar, sin antibióticos (IDSA 2019)."
+      ],
+      "fuente": [
+        "idsa2025",
+        "eau2026",
+        "idsa2019"
+      ],
+      "seccion": "IDSA 2025: Box 1 y Box 2; EAU 2026: 3.1, 3.4.3, 3.6.1, 3.8.3; IDSA 2019: Definitions y recomendación V"
+    },
+    "estudio": {
+      "puntos": [
+        "Cistitis típica en la mujer: el examen de orina agrega poco; la tira reactiva ayuda si el diagnóstico es dudoso.",
+        "Urocultivo en la cistitis solo si hay sospecha de ITU sistémica, síntomas que no ceden o recurren dentro de 4 semanas, síntomas atípicos, riesgo de patógenos resistentes o embarazo.",
+        "Pielonefritis: orina completa (leucocitos, eritrocitos, nitritos) y urocultivo con antibiograma en todos los casos.",
+        "Imagen: ecografía primero para descartar obstrucción o litiasis. TC con contraste si sigue febril a las 72 h o si se deteriora. En la embarazada, ecografía o RM.",
+        "Hemocultivos si hay sepsis, enfermedad grave o S. aureus en la orina (marcador de bacteriemia por S. aureus).",
+        "Hombre con dolor pélvico o perineal: tacto rectal. En la prostatitis bacteriana aguda no se hace masaje prostático (puede inducir bacteriemia).",
+        "Paciente sondado: no pedir urocultivo de rutina si está asintomático; ante sospecha de ITU, cultivo de la sonda recién instalada antes del antibiótico."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Cuándo y qué buscar"
+        ],
+        "filas": [
+          [
+            "Tira reactiva u orina completa",
+            "Cistitis dudosa; siempre en pielonefritis (leucocitos, eritrocitos, nitritos)"
+          ],
+          [
+            "Urocultivo con antibiograma",
+            "Pielonefritis, ITU sistémica, síntomas atípicos, falla o recurrencia ≤4 semanas, embarazo"
+          ],
+          [
+            "Hemocultivos",
+            "Sepsis, enfermedad grave o S. aureus en orina"
+          ],
+          [
+            "Ecografía renal y vesical",
+            "Primera imagen: obstrucción, hidronefrosis, litiasis"
+          ],
+          [
+            "TC (o RM) con contraste",
+            "Fiebre a las 48-72 h de tratamiento, deterioro clínico o hidronefrosis"
+          ],
+          [
+            "Tacto rectal",
+            "Hombre con dolor pélvico o perineal; sin masaje prostático"
+          ]
+        ]
+      },
+      "fuente": [
+        "eau2026"
+      ],
+      "seccion": "EAU 2026: 3.4.3, 3.6.1-3.6.2, 3.7.2, 3.8.3 y 3.11"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Cistitis en la mujer, primera línea (EAU 2026): fosfomicina trometamol 3 g dosis única, nitrofurantoína (monohidrato/macrocristales) 100 mg cada 12 h por 5 días o pivmecilinam 400 mg cada 8 h por 3-5 días.",
+        "Cotrimoxazol 160/800 mg cada 12 h por 3 días solo como primera elección donde la resistencia de E. coli sea <20%. No usar aminopenicilinas ni fluoroquinolonas en la cistitis.",
+        "Nitrofurantoína contraindicada con VFG <30 mL/min/1,73 m². Cistitis del hombre joven: pivmecilinam o nitrofurantoína (solo si se descartó compromiso prostático); cotrimoxazol por 7 días.",
+        "ITU complicada (IDSA 2025), cuatro pasos: 1) gravedad (sepsis o no); 2) riesgo de resistencia: evitar el antibiótico al que fue resistente un urocultivo previo y las fluoroquinolonas si se usaron en los últimos 12 meses; 3) alergias, contraindicaciones e interacciones; 4) si hay sepsis, antibiograma local, reciente y pertinente.",
+        "Con sepsis: cefalosporina de 3ª o 4ª generación, carbapenémico, piperacilina-tazobactam o fluoroquinolona. Elegir un antibiótico con susceptibilidad ≥90% en shock séptico y ≥80% en sepsis sin shock.",
+        "Sin sepsis: cefalosporina de 3ª o 4ª generación, piperacilina-tazobactam o fluoroquinolona, antes que carbapenémicos, agentes nuevos o aminoglucósidos. Vía oral: fluoroquinolona o cotrimoxazol (alternativas: amoxicilina-clavulánico, cefalosporinas orales).",
+        "Nitrofurantoína y fosfomicina oral no sirven en la ITU complicada ni en la pielonefritis: no alcanzan niveles en parénquima renal ni en sangre.",
+        "Ajustar al antibiograma apenas esté disponible. Pasar a vía oral si hay mejoría clínica, tolera la vía oral y existe una opción oral efectiva, también con bacteriemia por gramnegativos.",
+        "Duración (IDSA 2025): 5-7 días de fluoroquinolona o 7 días de otro antibiótico; 7 días con bacteriemia por gramnegativos. Se cuenta desde el primer día de antibiótico efectivo. Hombre febril con sospecha de prostatitis aguda: puede requerir 10-14 días.",
+        "Pielonefritis ambulatoria (EAU 2026): fluoroquinolona en curso corto (ciprofloxacino 500-750 mg cada 12 h por 7 días, si la resistencia es <10%). Si se usa cotrimoxazol o un betalactámico oral sin antibiograma, dar antes una dosis EV de ceftriaxona.",
+        "ITU asociada a catéter (EAU 2026): recambiar o retirar la sonda antes del antibiótico; 7 días si responde pronto y 14 días si la respuesta es lenta.",
+        "Bacteriuria asintomática (IDSA 2019): no tamizar ni tratar, salvo en el embarazo (4-7 días) y antes de procedimientos urológicos endoscópicos con trauma de mucosa (1-2 dosis, iniciadas 30-60 min antes).",
+        "Prostatitis bacteriana aguda (EAU 2026): antibiótico parenteral en dosis altas y luego oral, hasta completar 2-4 semanas."
+      ],
+      "algoritmo": [
+        {
+          "paso": "¿Síntomas confinados a la vejiga, sin fiebre, signos sistémicos ni dolor en el flanco?"
+        },
+        {
+          "si": "Sí (cistitis)",
+          "entonces": "Fosfomicina 3 g dosis única, nitrofurantoína 5 días o pivmecilinam 3-5 días",
+          "sino": "ITU complicada: urocultivo y evaluar si hay sepsis"
+        },
+        {
+          "si": "Sepsis",
+          "entonces": "Cefalosporina 3ª-4ª, carbapenémico, piperacilina-tazobactam o fluoroquinolona; susceptibilidad local ≥80% (≥90% en shock)",
+          "sino": "Cefalosporina 3ª-4ª, piperacilina-tazobactam o fluoroquinolona; oral: fluoroquinolona o cotrimoxazol"
+        },
+        {
+          "paso": "Evitar el antibiótico con resistencia previa en orina y la fluoroquinolona si se usó en los últimos 12 meses"
+        },
+        {
+          "paso": "Ajustar al antibiograma y pasar a vía oral al mejorar"
+        },
+        {
+          "paso": "Duración: 5-7 días de fluoroquinolona o 7 días de otro antibiótico (7 días con bacteriemia por gramnegativos)"
+        }
+      ],
+      "fuente": [
+        "idsa2025",
+        "eau2026",
+        "idsa2019"
+      ],
+      "seccion": "IDSA 2025: Selection, IV to oral, Duration; EAU 2026: 3.4.4, 3.6.3, 3.8.4, 3.11; IDSA 2019: recomendaciones III y XIII"
+    },
+    "seguimiento": {
+      "puntos": [
+        "No se pide orina ni urocultivo de control a pacientes asintomáticos después de tratar una cistitis o una pielonefritis (EAU 2026).",
+        "Cistitis que no cede al terminar el tratamiento o recurre dentro de 2 semanas: urocultivo con antibiograma, asumir que el germen es resistente al primer fármaco y retratar 7 días con otro antibiótico.",
+        "Pielonefritis ambulatoria: control presencial o telefónico a las 48-72 h. Si empeora, sigue sintomática a las 48-72 h o recurre en semanas: imagen (habitualmente TC) y nuevo urocultivo.",
+        "Sin mejoría pronta en una ITU complicada: buscar un foco que requiera control (obstrucción, absceso).",
+        "Con hematuria en una ITU sistémica, repetir el examen de orina algunas semanas después para confirmar que desapareció.",
+        "Embarazada tratada por bacteriuria asintomática: la IDSA 2019 considera insuficiente la evidencia para recomendar a favor o en contra de repetir el urocultivo durante el embarazo.",
+        "Sonda permanente: no recambiarla de rutina; si llevaba más de 2 semanas al inicio de la ITU y sigue indicada, recambiarla. La duración del sondeo debe ser mínima."
+      ],
+      "fuente": [
+        "eau2026",
+        "idsa2025",
+        "idsa2019"
+      ],
+      "seccion": "EAU 2026: 3.4.5, 3.6.4, 3.7.3.a.6, 3.8.4.g; IDSA 2025: Duration; IDSA 2019: recomendación III"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "infecto-infeccion-urinaria-01",
+      "enunciado": "Mujer de 46 años, diabética tipo 2, con disuria, urgencia y dolor suprapúbico de 2 días. Afebril, sin calofríos, sin dolor en el flanco y sin sensibilidad del ángulo costovertebral. Según la clasificación IDSA 2025, ¿cómo se clasifica?",
+      "alternativas": [
+        {
+          "texto": "ITU complicada, porque la diabetes es un factor de complicación",
+          "explicacion": "La clasificación de 2025 dejó de usar las comorbilidades: la diabetes no convierte una cistitis en ITU complicada."
+        },
+        {
+          "texto": "Pielonefritis subclínica",
+          "explicacion": "No hay fiebre, dolor en el flanco ni sensibilidad costovertebral que sugieran compromiso renal."
+        },
+        {
+          "texto": "Bacteriuria asintomática",
+          "explicacion": "Tiene síntomas vesicales, así que no es bacteriuria asintomática."
+        },
+        {
+          "texto": "ITU no complicada (cistitis)",
+          "explicacion": "Correcta. La infección está confinada a la vejiga y no hay signos de extensión; puede ser no complicada aunque tenga diabetes."
+        },
+        {
+          "texto": "ITU complicada, porque toda ITU en mayores de 45 años lo es",
+          "explicacion": "La edad no es criterio; lo que define la ITU complicada es la extensión más allá de la vejiga."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2025",
+        "seccion": "Classifications (Box 1 y Box 2)",
+        "respaldo": "La IDSA basó la nueva clasificación en la presencia o ausencia de síntomas locales o sistémicos, sobre todo fiebre, que indiquen que la infección pasó más allá de la vejiga. La ITU no complicada puede darse en personas con diabetes, inmunocompromiso o anomalías urológicas.",
+        "cita": "focused our revised classifications of uncomplicated and complicated UTI on the presence or absence of localized or systemic symptoms",
+        "enlace": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/"
+      },
+      "puntoClave": "IDSA 2025: ITU complicada = extensión más allá de la vejiga; diabetes o sexo masculino por sí solos no la complican."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-02",
+      "enunciado": "Mujer de 27 años, no embarazada, sin alergias, con cistitis aguda. Según la guía EAU 2026, ¿cuál es un esquema de primera línea?",
+      "alternativas": [
+        {
+          "texto": "Ciprofloxacino 500 mg cada 12 h por 3 días",
+          "explicacion": "La guía recomienda no usar fluoroquinolonas para tratar la cistitis."
+        },
+        {
+          "texto": "Nitrofurantoína 100 mg cada 12 h por 5 días",
+          "explicacion": "Correcta. Nitrofurantoína, fosfomicina trometamol, pivmecilinam y nitroxolina son la primera línea en la cistitis de la mujer."
+        },
+        {
+          "texto": "Amoxicilina 500 mg cada 8 h por 5 días",
+          "explicacion": "Las aminopenicilinas ya no sirven como tratamiento empírico por la alta resistencia de E. coli."
+        },
+        {
+          "texto": "Cefadroxilo 500 mg cada 12 h por 3 días",
+          "explicacion": "Las cefalosporinas orales son alternativas, no primera línea, por su daño ecológico colateral."
+        },
+        {
+          "texto": "Cotrimoxazol 160/800 mg cada 12 h por 7 días",
+          "explicacion": "Cotrimoxazol se usa 3 días en la mujer y solo como primera elección si la resistencia local de E. coli es <20%."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eau2026",
+        "seccion": "3.4.4.e Recomendaciones de tratamiento antimicrobiano de la cistitis",
+        "respaldo": "La EAU recomienda fosfomicina trometamol, pivmecilinam, nitrofurantoína o nitroxolina como primera línea de la cistitis en la mujer, y desaconseja aminopenicilinas y fluoroquinolonas.",
+        "cita": "Prescribe fosfomycin trometamol, pivmecillinam, nitrofurantoin or nitroxoline as first-line treatment for cystitis in women.",
+        "enlace": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+      },
+      "puntoClave": "Cistitis: fosfomicina 3 g única, nitrofurantoína 5 días o pivmecilinam; nunca aminopenicilinas ni fluoroquinolonas."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-03",
+      "enunciado": "Todos tienen un urocultivo con ≥10⁵ UFC/mL de E. coli y ningún síntoma urinario. Según la IDSA 2019, ¿en cuál corresponde tratar la bacteriuria?",
+      "alternativas": [
+        {
+          "texto": "Mujer de 70 años con diabetes tipo 2 bien controlada",
+          "explicacion": "En pacientes con diabetes se recomienda no tamizar ni tratar la bacteriuria asintomática."
+        },
+        {
+          "texto": "Hombre de 82 años residente de un hogar de larga estadía",
+          "explicacion": "En residentes de establecimientos de larga estadía se recomienda no tamizar ni tratar."
+        },
+        {
+          "texto": "Mujer de 29 años con 12 semanas de embarazo",
+          "explicacion": "Correcta. En la embarazada se recomienda tamizar y tratar la bacteriuria asintomática."
+        },
+        {
+          "texto": "Hombre de 55 años con trasplante renal hace 2 años",
+          "explicacion": "Pasado el primer mes postrasplante, se recomienda no tamizar ni tratar."
+        },
+        {
+          "texto": "Mujer de 63 años con sonda urinaria permanente",
+          "explicacion": "Con sonda de larga duración se recomienda no tamizar ni tratar la bacteriuria."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "idsa2019",
+        "seccion": "Recomendación III (embarazo)",
+        "respaldo": "La IDSA recomienda tamizar y tratar la bacteriuria asintomática en la embarazada; en diabetes, adultos mayores institucionalizados, trasplante renal de más de un mes y sonda permanente recomienda no tamizar ni tratar.",
+        "cita": "In pregnant women, we recommend screening for and treating ASB (strong recommendation, moderate-quality evidence).",
+        "enlace": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/"
+      },
+      "puntoClave": "Bacteriuria asintomática se trata en el embarazo y antes de cirugía urológica endoscópica; en el resto, no."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-04",
+      "enunciado": "Mujer de 86 años, residente de un hogar de larga estadía, con demencia moderada. Presenta confusión aguda desde ayer. Afebril, PA 128/70 mmHg, FC 84 lpm, sin disuria ni dolor abdominal. El urocultivo muestra ≥10⁵ UFC/mL de E. coli. Según la IDSA 2019, ¿qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Buscar otras causas del delirium y observar, sin antibióticos",
+          "explicacion": "Correcta. Sin síntomas genitourinarios ni signos sistémicos, el delirium con bacteriuria no justifica tratar."
+        },
+        {
+          "texto": "Nitrofurantoína por 5 días",
+          "explicacion": "Tratar la bacteriuria en este escenario no tiene beneficio demostrado y expone a efectos adversos y resistencia."
+        },
+        {
+          "texto": "Ceftriaxona EV por 7 días",
+          "explicacion": "No hay fiebre ni inestabilidad hemodinámica que sugieran infección sistémica."
+        },
+        {
+          "texto": "Fosfomicina 3 g dosis única y repetir urocultivo",
+          "explicacion": "La guía recomienda no tratar la bacteriuria en este contexto, ni con esquemas cortos."
+        },
+        {
+          "texto": "Instalar sonda urinaria para obtener una muestra estéril",
+          "explicacion": "No aporta y agrega riesgo de ITU asociada a catéter."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "idsa2019",
+        "seccion": "Recomendación V (adulto mayor con deterioro funcional o cognitivo)",
+        "respaldo": "En adultos mayores con deterioro funcional o cognitivo, bacteriuria y delirium, sin síntomas genitourinarios ni signos sistémicos, se recomienda buscar otras causas y observar en vez de tratar con antimicrobianos.",
+        "cita": "we recommend assessment for other causes and careful observation rather than antimicrobial treatment",
+        "enlace": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/"
+      },
+      "puntoClave": "Delirium o caída con bacteriuria, sin síntomas urinarios ni fiebre: buscar otra causa, no dar antibiótico."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-05",
+      "enunciado": "Mujer de 61 años con pielonefritis y bacteriemia por E. coli sensible. Inició ceftriaxona, a las 48 h está afebril, hemodinámicamente estable y tolera la vía oral; se pasa a ciprofloxacino según antibiograma. Según la IDSA 2025, ¿cuál es la duración total sugerida?",
+      "alternativas": [
+        {
+          "texto": "5 días",
+          "explicacion": "Con bacteriemia por gramnegativos la guía sugiere 7 días."
+        },
+        {
+          "texto": "10 días",
+          "explicacion": "No se sugiere prolongar más allá de 7 días si hay buena respuesta."
+        },
+        {
+          "texto": "14 días",
+          "explicacion": "La guía sugiere el curso corto (7 días) en vez del largo (14 días), aun con bacteriemia."
+        },
+        {
+          "texto": "7 días",
+          "explicacion": "Correcta. En ITU complicada con bacteriemia por gramnegativos que mejora, se sugieren 7 días contados desde el primer día de antibiótico efectivo."
+        },
+        {
+          "texto": "21 días",
+          "explicacion": "Es una duración excesiva para una bacteriemia por gramnegativos de foco urinario con buena respuesta."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2025",
+        "seccion": "Recommendations on the Duration of Antibiotics, recomendación II",
+        "respaldo": "En ITU complicada con bacteriemia por gramnegativos que mejora con tratamiento efectivo, la IDSA sugiere un curso corto de 7 días en vez de uno de 14 días.",
+        "cita": "we suggest treating with a shorter course (7 days) of antimicrobial therapy rather than a longer course (14 days)",
+        "enlace": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/"
+      },
+      "puntoClave": "ITU complicada con bacteriemia por gramnegativos y buena respuesta: 7 días desde el primer día de antibiótico efectivo."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-06",
+      "enunciado": "Hombre de 58 años con pielonefritis, sin criterios de sepsis. Usó ciprofloxacino hace 4 meses por una prostatitis, y un urocultivo de hace 2 meses mostró E. coli resistente a cotrimoxazol. Según la IDSA 2025, ¿cuál es el antibiótico empírico más adecuado?",
+      "alternativas": [
+        {
+          "texto": "Ciprofloxacino EV",
+          "explicacion": "Se sugiere evitar fluoroquinolonas si hubo exposición a esa clase en los últimos 12 meses."
+        },
+        {
+          "texto": "Cotrimoxazol oral",
+          "explicacion": "Se sugiere evitar el antibiótico al que un urocultivo previo mostró resistencia."
+        },
+        {
+          "texto": "Ceftriaxona EV",
+          "explicacion": "Correcta. Sin sepsis, una cefalosporina de 3ª generación está entre las opciones preferidas y no choca con sus factores de riesgo."
+        },
+        {
+          "texto": "Meropenem EV",
+          "explicacion": "Sin sepsis, la guía prefiere no partir con carbapenémicos."
+        },
+        {
+          "texto": "Nitrofurantoína oral",
+          "explicacion": "No alcanza niveles adecuados en el parénquima renal; no sirve en la ITU complicada."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "idsa2025",
+        "seccion": "Step 2: Patient-specific risk factors for resistant uropathogens",
+        "respaldo": "En la ITU complicada la IDSA sugiere evitar el antibiótico al que el paciente tuvo un uropatógeno resistente y evitar fluoroquinolonas si las usó en los 12 meses previos.",
+        "cita": "we suggest avoiding fluoroquinolones if the patient has been exposed to that class of antibiotic in the past 12 months",
+        "enlace": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/"
+      },
+      "puntoClave": "Paso 2 IDSA: evitar el antibiótico con resistencia previa en orina y la fluoroquinolona usada en los últimos 12 meses."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-07",
+      "enunciado": "Hombre de 77 años hospitalizado con sonda Foley desde hace 3 semanas por retención urinaria. Presenta fiebre de 38,6 °C y calofríos, sin otro foco. La sonda sigue indicada. Según la EAU 2026, ¿qué corresponde antes de iniciar el antibiótico?",
+      "alternativas": [
+        {
+          "texto": "Urocultivo desde la bolsa recolectora",
+          "explicacion": "La orina de la bolsa no es una muestra válida."
+        },
+        {
+          "texto": "Urocultivo desde la sonda actual y luego recambiarla",
+          "explicacion": "La muestra de la sonda antigua refleja el biofilm; se toma de la sonda recién instalada."
+        },
+        {
+          "texto": "Iniciar el antibiótico y cultivar si no responde en 72 h",
+          "explicacion": "El cultivo se toma antes de iniciar el antibiótico por la amplia variedad de gérmenes y resistencias."
+        },
+        {
+          "texto": "Retirar la sonda y no cultivar",
+          "explicacion": "La sonda sigue indicada y siempre se toma urocultivo antes de tratar una ITU asociada a catéter."
+        },
+        {
+          "texto": "Recambiar la sonda y tomar el urocultivo de la sonda nueva",
+          "explicacion": "Correcta. Se recambia (o retira) la sonda y el urocultivo se obtiene de la sonda recién instalada, antes del antibiótico."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "eau2026",
+        "seccion": "3.8.4.g Tratamiento antimicrobiano de la ITU asociada a catéter",
+        "respaldo": "Antes de tratar una ITU asociada a catéter se toma urocultivo desde la sonda recién instalada; si la sonda llevaba más de 2 semanas y sigue indicada, se recambia.",
+        "cita": "The urine culture should be obtained from the freshly placed catheter prior to the initiation of antimicrobial therapy",
+        "enlace": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+      },
+      "puntoClave": "ITU por catéter: recambiar o retirar la sonda y cultivar desde la sonda nueva antes del antibiótico."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-08",
+      "enunciado": "Mujer de 33 años con pielonefritis leve, sin criterios de hospitalización y con alergia a quinolonas. Se decide tratar ambulatoriamente con cotrimoxazol oral, sin antibiograma disponible aún. Según la EAU 2026, ¿qué se debe agregar?",
+      "alternativas": [
+        {
+          "texto": "Nitrofurantoína oral asociada",
+          "explicacion": "La nitrofurantoína no se usa en la pielonefritis."
+        },
+        {
+          "texto": "Una dosis inicial EV de ceftriaxona",
+          "explicacion": "Correcta. Si se usa cotrimoxazol o un betalactámico oral sin antibiograma, se da antes una dosis EV de un antibiótico de acción prolongada como ceftriaxona."
+        },
+        {
+          "texto": "Fosfomicina 3 g oral dosis única",
+          "explicacion": "La fosfomicina oral no se usa en la pielonefritis."
+        },
+        {
+          "texto": "Hospitalizar para iniciar meropenem",
+          "explicacion": "Los carbapenémicos se reservan para casos con cultivos que muestran multirresistencia."
+        },
+        {
+          "texto": "Ningún otro fármaco; basta el cotrimoxazol",
+          "explicacion": "Sin antibiograma, el cotrimoxazol empírico requiere una dosis parenteral inicial."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eau2026",
+        "seccion": "3.6.3.a Tratamiento ambulatorio de la pielonefritis",
+        "respaldo": "Si se usa cotrimoxazol o un betalactámico oral en la pielonefritis sin conocer la susceptibilidad, la EAU indica una dosis inicial EV de un antibiótico parenteral de acción prolongada, como ceftriaxona.",
+        "cita": "an initial intravenous dose of a long-acting parenteral antimicrobial (e.g. ceftriaxone) should be administered",
+        "enlace": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+      },
+      "puntoClave": "Pielonefritis con cotrimoxazol o betalactámico oral empírico: primero una dosis EV de ceftriaxona."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 74 años, derivado desde el SAPU por fiebre de 39,4 °C y dolor lumbar derecho de 2 días. PA 78/45 mmHg que requiere noradrenalina tras 30 mL/kg de cristaloides, lactato 4,2 mmol/L. Sin antibióticos ni urocultivos previos. Antibiograma del hospital (último año) para E. coli: ceftriaxona 85%, ciprofloxacino 72%, amikacina 95%, meropenem 99%. ¿El tratamiento empírico de elección es?",
+      "alternativas": [
+        {
+          "texto": "Ceftriaxona 2 g EV cada 24 h",
+          "explicacion": "Es una opción preferida, pero en shock séptico se busca ≥90% de susceptibilidad y aquí es 85%."
+        },
+        {
+          "texto": "Meropenem 1 g EV cada 8 h",
+          "explicacion": "Correcta. En shock séptico se elige entre los preferidos uno con ≥90% de susceptibilidad en el antibiograma local."
+        },
+        {
+          "texto": "Ciprofloxacino 400 mg EV cada 12 h",
+          "explicacion": "La susceptibilidad local (72%) no alcanza el umbral para shock ni para sepsis sin shock."
+        },
+        {
+          "texto": "Amikacina EV en monoterapia",
+          "explicacion": "Los aminoglucósidos antiguos quedan como alternativa, no como opción preferida, aunque la susceptibilidad sea alta."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "idsa2025",
+        "seccion": "Step 4: Antibiogram (tailoring empiric antibiotic therapy in septic patients)",
+        "respaldo": "Con sepsis por ITU complicada se elige entre cefalosporinas de 3ª-4ª, carbapenémicos, piperacilina-tazobactam o fluoroquinolonas, y con un antibiograma local se prefiere uno con ≥90% de susceptibilidad en shock séptico o ≥80% en sepsis sin shock.",
+        "cita": "selecting an antibiotic for which 90% or more of the most relevant organism(s) are susceptible in patients in septic shock",
+        "enlace": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/"
+      },
+      "puntoClave": "ITU complicada en shock séptico: antibiótico preferido con ≥90% de susceptibilidad local (≥80% si sepsis sin shock)."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 36 años hospitalizada por pielonefritis izquierda. Ecografía renal al ingreso sin hidronefrosis. Recibe ceftriaxona 2 g/día EV según urocultivo con E. coli sensible. A las 72 h persiste con fiebre de 39 °C y dolor lumbar, PA 112/70 mmHg, creatinina 0,8 mg/dL. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Urocultivo de control y esperar 48 h más",
+          "explicacion": "La fiebre a las 72 h de tratamiento obliga a buscar una complicación con imagen, no solo a repetir el cultivo."
+        },
+        {
+          "texto": "Cintigrafía renal con DMSA",
+          "explicacion": "No es el estudio para buscar absceso u obstrucción en la fase aguda."
+        },
+        {
+          "texto": "TC de abdomen y pelvis con contraste",
+          "explicacion": "Correcta. Si sigue febril tras 72 h de tratamiento se indica imagen adicional, como TC con contraste, para buscar complicaciones."
+        },
+        {
+          "texto": "Cistoscopia",
+          "explicacion": "No evalúa el parénquima renal ni la vía urinaria alta."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "eau2026",
+        "seccion": "3.6.1.d Diagnóstico por imagen de la pielonefritis",
+        "respaldo": "En la pielonefritis se consideran estudios adicionales, como TC con contraste, si la paciente sigue febril después de 72 h de tratamiento, o de inmediato si se deteriora.",
+        "cita": "should be considered if the patient remains febrile after 72 hours of treatment",
+        "enlace": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+      },
+      "puntoClave": "Pielonefritis febril a las 72 h de tratamiento adecuado: TC con contraste para buscar absceso u obstrucción."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 34 años, sano, consulta por disuria y polaquiuria de 2 días. Temperatura 36,8 °C, sin dolor lumbar ni perineal, puñopercusión negativa. Tacto rectal: próstata no dolorosa, de tamaño normal. Sin uretritis ni lesiones genitales. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Ciprofloxacino oral por 14 días",
+          "explicacion": "Sin fiebre ni compromiso prostático es una cistitis; tratarla como prostatitis o ITU sistémica es excesivo."
+        },
+        {
+          "texto": "Ceftriaxona EV y hospitalización",
+          "explicacion": "No tiene signos sistémicos ni criterios de gravedad."
+        },
+        {
+          "texto": "Nitrofurantoína oral",
+          "explicacion": "Correcta. En la cistitis del hombre joven sin compromiso prostático se recomiendan pivmecilinam o nitrofurantoína."
+        },
+        {
+          "texto": "Amoxicilina oral por 7 días",
+          "explicacion": "Las aminopenicilinas no sirven como tratamiento empírico por la alta resistencia de E. coli."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "eau2026",
+        "seccion": "3.4.4.d Cistitis en hombres",
+        "respaldo": "Para la cistitis aguda del hombre joven, la EAU recomienda pivmecilinam o nitrofurantoína; esta última solo si se descartó compromiso prostático.",
+        "cita": "For empirical oral treatment of acute uncomplicated cystitis in younger men, pivmecillinam and nitrofurantoin are recommended.",
+        "enlace": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+      },
+      "puntoClave": "Cistitis en hombre joven sin compromiso prostático: pivmecilinam o nitrofurantoína; ser hombre no la hace complicada."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 68 años, citado por el urólogo a resección transuretral de próstata en 5 días. Asintomático. Urocultivo preoperatorio: ≥10⁵ UFC/mL de E. coli sensible a cefazolina, cotrimoxazol y ciprofloxacino. Examen de orina con 15 leucocitos por campo. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "No tratar, porque es una bacteriuria asintomática",
+          "explicacion": "Antes de un procedimiento urológico endoscópico con trauma de mucosa sí se trata la bacteriuria."
+        },
+        {
+          "texto": "Cotrimoxazol por 7 días antes de la cirugía",
+          "explicacion": "Se sugiere un curso corto de 1 o 2 dosis en vez de esquemas prolongados."
+        },
+        {
+          "texto": "Repetir urocultivo y tratar solo si persiste la piuria",
+          "explicacion": "La piuria no define el tratamiento de la bacteriuria; aquí la indicación la da el procedimiento."
+        },
+        {
+          "texto": "Antibiótico dirigido en 1 o 2 dosis, iniciado 30-60 min antes",
+          "explicacion": "Correcta. Se trata con antibiótico según el urocultivo, en curso corto, empezando 30-60 min antes de la cirugía."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2019",
+        "seccion": "Recomendación XIII (procedimientos endourológicos)",
+        "respaldo": "Antes de procedimientos urológicos endoscópicos con trauma de mucosa se recomienda tamizar y tratar la bacteriuria con antibiótico dirigido, en curso corto de 1 o 2 dosis iniciado 30-60 min antes.",
+        "cita": "we suggest a short course (1 or 2 doses) rather than more prolonged antimicrobial therapy",
+        "enlace": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/"
+      },
+      "puntoClave": "Bacteriuria antes de cirugía urológica endoscópica: tratar según cultivo con 1-2 dosis iniciadas 30-60 min antes."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "infecto-infeccion-urinaria-e01",
+      "tipo": "vf",
+      "afirmacion": "Según la EAU 2026, la pielonefritis y la prostatitis se clasifican como ITU sistémicas.",
+      "verdadero": true,
+      "explicacion": "La EAU distingue ITU localizada (cistitis) y sistémica (pielonefritis, prostatitis, urosepsis), en ambos sexos.",
+      "fuente": {
+        "ref": "eau2026",
+        "seccion": "3.1 Clasificación",
+        "respaldo": "Con la nueva definición, las ITU son localizadas (cistitis) o sistémicas, como la pielonefritis y la prostatitis.",
+        "cita": "UTIs can manifest as either localised (i.e. cystitis) or systemic (e.g. pyelonephritis, prostatitis, etc.) infection",
+        "enlace": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+      },
+      "puntoClave": "EAU 2026: ITU localizada (cistitis) o sistémica (pielonefritis, prostatitis, urosepsis)."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-e02",
+      "tipo": "vf",
+      "afirmacion": "En el paciente sondado, la orina turbia o de mal olor permite distinguir una ITU asociada a catéter de una bacteriuria asintomática.",
+      "verdadero": false,
+      "explicacion": "Falso. El aspecto u olor de la orina, igual que la piuria, no diferencia ITU de bacteriuria; se requieren síntomas compatibles.",
+      "fuente": {
+        "ref": "eau2026",
+        "seccion": "3.8.3.a Diagnóstico clínico de la ITU asociada a catéter",
+        "respaldo": "En el paciente sondado, la presencia o ausencia de orina turbia o maloliente por sí sola no debe usarse para distinguir bacteriuria asintomática de ITU.",
+        "cita": "the presence or absence of odorous or cloudy urine alone should not be used to differentiate CA-ABU from CA-UTI",
+        "enlace": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+      },
+      "puntoClave": "Sondado: orina turbia, maloliente o con piuria no basta para diagnosticar ITU."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-e03",
+      "tipo": "vf",
+      "afirmacion": "La IDSA 2019 recomienda no tamizar ni tratar la bacteriuria asintomática en pacientes con diabetes.",
+      "verdadero": true,
+      "explicacion": "Tratarla no reduce la ITU sintomática ni las complicaciones en diabéticos.",
+      "fuente": {
+        "ref": "idsa2019",
+        "seccion": "Recomendación VI (diabetes)",
+        "respaldo": "En pacientes con diabetes se recomienda no tamizar ni tratar la bacteriuria asintomática.",
+        "cita": "In patients with diabetes, we recommend against screening for or treating ASB",
+        "enlace": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/"
+      },
+      "puntoClave": "Diabetes no es indicación de buscar ni tratar bacteriuria asintomática."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-e04",
+      "tipo": "vf",
+      "afirmacion": "En la ITU complicada sin sepsis, la IDSA 2025 sugiere partir con un carbapenémico.",
+      "verdadero": false,
+      "explicacion": "Falso. Sin sepsis se prefieren cefalosporinas de 3ª-4ª, piperacilina-tazobactam o fluoroquinolonas; los carbapenémicos quedan para la sepsis.",
+      "fuente": {
+        "ref": "idsa2025",
+        "seccion": "Selection of Antibiotic Therapy, recomendación b",
+        "respaldo": "Sin sepsis, la IDSA sugiere elegir entre cefalosporinas de 3ª o 4ª generación, piperacilina-tazobactam o fluoroquinolonas, antes que carbapenémicos, agentes nuevos o aminoglucósidos antiguos.",
+        "cita": "third- or fourth-generation cephalosporins, piperacillin-tazobactam, or fluoroquinolones, rather than carbapenems and newer agents",
+        "enlace": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/"
+      },
+      "puntoClave": "ITU complicada sin sepsis: cefalosporina 3ª-4ª, piperacilina-tazobactam o fluoroquinolona; no carbapenémico de inicio."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-e05",
+      "tipo": "cifra",
+      "texto": "En la cistitis, el cotrimoxazol solo es fármaco de primera elección donde la resistencia local de E. coli es menor de ___ %.",
+      "correcta": "20",
+      "distractores": [
+        "10",
+        "30",
+        "50"
+      ],
+      "explicacion": "Por encima de ese umbral se prefieren fosfomicina, nitrofurantoína o pivmecilinam. El esquema es 160/800 mg cada 12 h por 3 días.",
+      "fuente": {
+        "ref": "eau2026",
+        "seccion": "3.4.4.b Tratamiento antibiótico de la cistitis",
+        "respaldo": "Cotrimoxazol o trimetoprim solo se consideran primera elección en zonas con resistencia conocida de E. coli menor de 20%.",
+        "cita": "drugs of first choice in areas with known resistance rates for E. coli of < 20%",
+        "enlace": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+      },
+      "puntoClave": "Cotrimoxazol empírico en cistitis solo si la resistencia local de E. coli es <20%."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-e06",
+      "tipo": "cifra",
+      "texto": "La nitrofurantoína está contraindicada con una VFG estimada menor de ___ mL/min/1,73 m².",
+      "correcta": "30",
+      "distractores": [
+        "15",
+        "45",
+        "60"
+      ],
+      "explicacion": "Se acumula, aumentan los efectos adversos y baja su concentración urinaria, con riesgo de falla del tratamiento.",
+      "fuente": {
+        "ref": "eau2026",
+        "seccion": "3.4.4.c.2 Insuficiencia renal",
+        "respaldo": "La nitrofurantoína está contraindicada con VFG estimada menor de 30 mL/min/1,73 m² por acumulación y menor recuperación urinaria.",
+        "cita": "Nitrofurantoin is contraindicated in patients with an estimated GFR of less than 30mL/min/1.73m2",
+        "enlace": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+      },
+      "puntoClave": "Nitrofurantoína: no usar con VFG <30 mL/min/1,73 m²."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-e07",
+      "tipo": "cifra",
+      "texto": "En la embarazada con bacteriuria asintomática, la IDSA 2019 sugiere tratar durante ___ días.",
+      "correcta": "4 a 7",
+      "distractores": [
+        "1",
+        "10 a 14",
+        "21"
+      ],
+      "explicacion": "La guía prefiere 4-7 días a un curso más corto; el esquema exacto depende del antibiótico.",
+      "fuente": {
+        "ref": "idsa2019",
+        "seccion": "Recomendación III (embarazo)",
+        "respaldo": "En la embarazada con bacteriuria asintomática se sugieren 4 a 7 días de antimicrobiano en vez de un curso más corto.",
+        "cita": "In pregnant women with ASB, we suggest 4–7 days of antimicrobial treatment rather than a shorter duration",
+        "enlace": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/"
+      },
+      "puntoClave": "Bacteriuria asintomática en el embarazo: tratar 4-7 días (IDSA 2019)."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada esquema para cistitis con su duración según la EAU 2026.",
+      "pares": [
+        [
+          "Fosfomicina trometamol 3 g",
+          "Dosis única"
+        ],
+        [
+          "Nitrofurantoína 100 mg c/12 h",
+          "5 días"
+        ],
+        [
+          "Cotrimoxazol en la mujer",
+          "3 días"
+        ],
+        [
+          "Cotrimoxazol en el hombre",
+          "7 días"
+        ]
+      ],
+      "explicacion": "Pivmecilinam se da 3-5 días. Cotrimoxazol en la mujer solo si la resistencia local de E. coli es <20%.",
+      "fuente": {
+        "ref": "eau2026",
+        "seccion": "3.4.4.b y Tabla 3 (esquemas para la cistitis)",
+        "respaldo": "Primera línea: fosfomicina trometamol 3 g en dosis única, pivmecilinam 3-5 días y nitrofurantoína 100 mg cada 12 h por 5 días; cotrimoxazol 3 días en la mujer y 7 días en el hombre.",
+        "cita": "oral treatment with fosfomycin trometamol 3g single-dose, pivmecillinam 400mg three times daily for three to five days",
+        "enlace": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+      },
+      "puntoClave": "Cistitis: fosfomicina única, nitrofurantoína 5 días, cotrimoxazol 3 días (mujer) o 7 días (hombre)."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada población con lo que recomienda la IDSA 2019 frente a la bacteriuria asintomática.",
+      "pares": [
+        [
+          "Embarazada",
+          "Tamizar y tratar 4-7 días"
+        ],
+        [
+          "Antes de RTU prostática",
+          "Tratar con 1-2 dosis"
+        ],
+        [
+          "Trasplante renal tras el primer mes",
+          "No tamizar ni tratar"
+        ],
+        [
+          "Neutropenia de alto riesgo",
+          "Sin recomendación"
+        ]
+      ],
+      "explicacion": "En la neutropenia de alto riesgo la guía declara un vacío de evidencia; en el trasplante renal de más de un mes la evidencia contra tratar es de alta calidad.",
+      "fuente": {
+        "ref": "idsa2019",
+        "seccion": "Recomendaciones III, VII, IX y XIII",
+        "respaldo": "Se tamiza y trata en la embarazada y antes de cirugía urológica endoscópica; no se tamiza ni trata en el trasplante renal de más de un mes; en la neutropenia de alto riesgo no hay recomendación.",
+        "cita": "we recommend against screening for or treating ASB (strong recommendation, high-quality evidence)",
+        "enlace": "https://www.idsociety.org/practice-guideline/asymptomatic-bacteriuria/"
+      },
+      "puntoClave": "Bacteriuria asintomática: tratar solo en embarazo y antes de cirugía urológica endoscópica."
+    },
+    {
+      "id": "infecto-infeccion-urinaria-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los cuatro pasos de la IDSA 2025 para elegir el antibiótico empírico en la ITU complicada.",
+      "pasos": [
+        "Evaluar la gravedad: sepsis o no",
+        "Revisar factores de riesgo de resistencia",
+        "Considerar alergias, contraindicaciones e interacciones",
+        "Si hay sepsis, consultar el antibiograma local"
+      ],
+      "explicacion": "El antibiograma solo se usa si es local, del último año y de una población parecida al paciente.",
+      "fuente": {
+        "ref": "idsa2025",
+        "seccion": "Recommendations on the Selection of Antibiotic Therapy (Figure 1.1)",
+        "respaldo": "El enfoque de cuatro pasos evalúa la gravedad, los factores de riesgo de resistencia, las consideraciones propias del paciente y, si hay sepsis, el antibiograma.",
+        "cita": "(1) severity of illness, (2) risk factors for resistance, (3) patient-specific considerations, and (4) if septic, consider the antibiogram",
+        "enlace": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections/"
+      },
+      "puntoClave": "IDSA 2025: gravedad, riesgo de resistencia, factores del paciente y, si hay sepsis, antibiograma."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "infecto-infeccion-urinaria-t01",
+      "frente": "¿Qué hace complicada una ITU según la IDSA 2025?",
+      "reverso": "Extensión más allá de la vejiga: fiebre, signos sistémicos, dolor en el flanco o sensibilidad costovertebral.",
+      "ref": "idsa2025"
+    },
+    {
+      "id": "infecto-infeccion-urinaria-t02",
+      "frente": "¿Primera línea en la cistitis de la mujer (EAU 2026)?",
+      "reverso": "Fosfomicina 3 g dosis única, nitrofurantoína 100 mg c/12 h 5 días o pivmecilinam 3-5 días.",
+      "ref": "eau2026"
+    },
+    {
+      "id": "infecto-infeccion-urinaria-t03",
+      "frente": "¿Qué antibióticos orales no sirven en la pielonefritis?",
+      "reverso": "Nitrofurantoína, fosfomicina oral y pivmecilinam.",
+      "ref": "eau2026"
+    },
+    {
+      "id": "infecto-infeccion-urinaria-t04",
+      "frente": "¿Cómo se define la bacteriuria asintomática en la mujer?",
+      "reverso": "≥10⁵ UFC/mL en dos muestras consecutivas, sin síntomas; en el hombre basta una muestra.",
+      "ref": "idsa2019"
+    },
+    {
+      "id": "infecto-infeccion-urinaria-t05",
+      "frente": "¿Umbral de cultivo en la ITU asociada a catéter?",
+      "reverso": "≥10³ UFC/mL de una o más especies, con síntomas compatibles (sonda actual o retirada hace <48 h).",
+      "ref": "eau2026"
+    },
+    {
+      "id": "infecto-infeccion-urinaria-t06",
+      "frente": "¿Duración de la ITU complicada que mejora (IDSA 2025)?",
+      "reverso": "5-7 días de fluoroquinolona o 7 días de otro antibiótico efectivo.",
+      "ref": "idsa2025"
+    },
+    {
+      "id": "infecto-infeccion-urinaria-t07",
+      "frente": "¿Umbral de susceptibilidad del antibiograma en sepsis urinaria?",
+      "reverso": "≥90% en shock séptico y ≥80% en sepsis sin shock.",
+      "ref": "idsa2025"
+    },
+    {
+      "id": "infecto-infeccion-urinaria-t08",
+      "frente": "¿Duración total en la prostatitis bacteriana aguda (EAU 2026)?",
+      "reverso": "2 a 4 semanas: parenteral en dosis altas y luego oral al normalizarse los parámetros.",
+      "ref": "eau2026"
+    }
+  ]
+}

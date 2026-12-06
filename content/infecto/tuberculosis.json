@@ -1,0 +1,839 @@
+{
+  "id": "infecto-tuberculosis",
+  "especialidad": "Infectología",
+  "tema": "Tuberculosis",
+  "orden": 13,
+  "fuentes": [
+    {
+      "id": "minsal2022",
+      "sociedad": "MINSAL (Chile), PROCET",
+      "guia": "Norma Técnica para el Control y la Eliminación de la Tuberculosis, actualización 2022 (Res. Exenta N°60, 14 ene 2022; versión 30 jun 2022)",
+      "anio": 2022,
+      "url": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf"
+    },
+    {
+      "id": "who2022",
+      "sociedad": "OMS",
+      "guia": "WHO consolidated guidelines on tuberculosis. Module 4: treatment – drug-susceptible tuberculosis treatment",
+      "anio": 2022,
+      "url": "https://www.who.int/publications/i/item/9789240048126"
+    },
+    {
+      "id": "ats2016",
+      "sociedad": "ATS/CDC/IDSA",
+      "guia": "Official ATS/CDC/IDSA Clinical Practice Guidelines: Treatment of Drug-Susceptible Tuberculosis (Clin Infect Dis 2016;63(7):e147-e195)",
+      "anio": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6590850/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La tuberculosis es una enfermedad transmisible causada por Mycobacterium tuberculosis que se transmite por vía aérea. Los casos que contagian son los de tuberculosis pulmonar o laríngea confirmada por bacteriología; los más infectantes tienen baciloscopía positiva, prueba molecular con carga baja a muy alta o cavernas en la radiografía. Los contactos que conviven con el caso índice tienen el mayor riesgo de infectarse y de desarrollar la enfermedad. La infección tuberculosa latente (ITL) es una respuesta inmune persistente a antígenos de M. tuberculosis sin enfermedad activa; el PPD y el IGRA la detectan, pero no distinguen infección de enfermedad. La progresión a enfermedad es más probable en los grupos vulnerables (VIH, inmunosupresión celular, silicosis, diabetes, adultos mayores, contacto reciente) y en los menores de 5 años. El tratamiento efectivo reduce el contagio: en la forma sensible, el aislamiento se mantiene hasta completar al menos 2 semanas de tratamiento.",
+      "esquema": [
+        "Inhalación de bacilos de un caso pulmonar o laríngeo confirmado por bacteriología",
+        "ITL: respuesta inmune persistente sin enfermedad (PPD o IGRA positivos)",
+        "Progresión a TBC activa favorecida por VIH, inmunosupresión celular, silicosis, edad <5 años o contacto reciente",
+        "Tratamiento efectivo: menor contagio tras 2 semanas en la TBC sensible"
+      ],
+      "fuente": "minsal2022",
+      "seccion": "Presentación; Arts. 77, 82, 126, 195, 211, 431 y 432"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Caso presuntivo de tuberculosis (CPT): persona de 15 años o más con tos y expectoración por al menos 2 semanas más al menos una condición: pertenecer a un grupo vulnerable, fiebre, baja de peso, sudoración nocturna o hemoptisis.",
+        "Sospecha clínica sin criterios de CPT (menos días de tos, tos seca, radiografía sospechosa, neumonía que no responde a antibióticos): el médico pide igualmente estudio bacteriológico.",
+        "La confirmación exige demostrar el complejo M. tuberculosis por prueba molecular, baciloscopía o cultivo. En el CPT el examen de inicio es la prueba molecular (GeneXpert), en dos muestras seriadas de expectoración.",
+        "Prueba molecular más cultivo líquido desde el inicio en contactos, muestras extrapulmonares, menores de 15 años y personas con VIH. Todo resultado molecular positivo, incluso trazas, va a cultivo líquido.",
+        "Trazas en un CPT sin tratamiento antituberculoso en los últimos 5 años: caso positivo e iniciar tratamiento. Con tratamiento en los últimos 5 años o sin criterios de CPT: evaluación por el referente clínico (posibles falsos positivos).",
+        "CPT con bacteriología negativa y síntomas persistentes: repetir prueba molecular con cultivo líquido; si sigue negativa, derivar al referente clínico (TC de tórax o procedimientos invasivos si se requieren).",
+        "Todo caso confirmado debe tener susceptibilidad a rifampicina (molecular) e isoniacida. A todo paciente con tuberculosis se le pide test de VIH en la primera consulta.",
+        "ITL: PPD reactivo con ≥10 mm (≥5 mm en VIH e inmunodeprimidos) o IGRA positivo, considerados equivalentes. Un PPD reactivo o un IGRA positivo no se repiten."
+      ],
+      "fuente": "minsal2022",
+      "seccion": "Arts. 80-82, 128, 148, 161-164, 174, 178-181 y 300"
+    },
+    "estudio": {
+      "puntos": [
+        "Plazos de informe: prueba molecular y baciloscopía en máximo 48 h hábiles; cultivo líquido en máximo 45 días. Todo resultado positivo se informa de inmediato.",
+        "TBC renal: tres muestras de orina de la primera micción en días consecutivos, para prueba molecular y cultivo líquido.",
+        "Persona con VIH al ingresar al programa: anamnesis y examen dirigidos, PPD o IGRA, radiografía de tórax y esputo si hay síntomas. Si el PPD o IGRA es negativo con CD4 <200 cél/mm³, se repite al superar 200.",
+        "ATS/CDC/IDSA 2016: pruebas hepáticas basales y repetirlas solo si eran anormales, si aparecen síntomas o si hay alcohol, otros hepatotóxicos, hepatitis viral, daño hepático o VIH. Con etambutol, agudeza visual y discriminación de colores basales, y luego preguntar por síntomas visuales y repetir la discriminación de colores cada mes."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Cuándo y qué buscar"
+        ],
+        "filas": [
+          [
+            "Prueba molecular (GeneXpert)",
+            "Examen de inicio en el CPT; detecta M. tuberculosis y resistencia a rifampicina. No sirve para controlar el tratamiento"
+          ],
+          [
+            "Cultivo líquido",
+            "Al inicio en VIH, contactos, menores de 15 años y extrapulmonar; a todo molecular positivo; control mensual"
+          ],
+          [
+            "Baciloscopía",
+            "Control mensual del tratamiento junto al cultivo; positiva desde el 4° mes = sospecha de fracaso"
+          ],
+          [
+            "Susceptibilidad a isoniacida y rifampicina",
+            "Todo caso confirmado; requisito para el cambio de fase"
+          ],
+          [
+            "Radiografía de tórax",
+            "Al iniciar el tratamiento (sin retrasarlo), 6 meses después del alta y en el estudio de contactos"
+          ],
+          [
+            "PPD o IGRA",
+            "ITL en contactos de 5 y más años, VIH e inmunosuprimidos; PPD ≥10 mm (≥5 mm en VIH)"
+          ],
+          [
+            "Test de VIH",
+            "A todo paciente con tuberculosis, en la primera consulta médica"
+          ]
+        ]
+      },
+      "fuente": [
+        "minsal2022",
+        "ats2016"
+      ],
+      "seccion": "MINSAL Arts. 163, 175, 189, 282, 301, 387-389; ATS/CDC/IDSA 2016 Tabla 5 y Hepatotoxicity"
+    },
+    "tratamiento": {
+      "puntos": [
+        "MINSAL, esquema primario 2HRZE/4HR: 50 dosis diarias de HRZE y 80 de HR (6 meses), de lunes a viernes y estrictamente supervisado. Se usa en casos nuevos y previamente tratados (recaídas y tras pérdida de seguimiento, no en fracasos), pulmonares o extrapulmonares, con o sin confirmación bacteriológica.",
+        "Dosis para 45-70 kg: isoniacida 300 mg, rifampicina 600 mg, pirazinamida 1.500 mg y etambutol 800 mg. Por peso: H 5, R 10, Z 25 y E 15 mg/kg/día (máximos 400, 600, 1.500 y 1.200 mg). De preferencia en dosis fijas combinadas (4 comprimidos al día); con más de 70 kg se agrega isoniacida 100 mg.",
+        "No usar dosis fijas combinadas en daño hepático crónico, ERC etapa 4-5 o alergia a un fármaco del esquema.",
+        "OMS 2022: 2HRZE/4HR diario en toda la duración; no se recomienda la dosificación trisemanal; dosis fijas combinadas sobre fármacos separados. Diferencia: la OMS dice diario; la norma chilena, de lunes a viernes.",
+        "OMS 2022 (no incluido en la norma MINSAL): esquema de 4 meses 2HPMZ/2HPM (isoniacida, rifapentina, moxifloxacino y pirazinamida) para 12 años o más con TBC pulmonar sensible. No se usa con peso <40 kg, TBC meníngea, diseminada, osteoarticular o abdominal, VIH con CD4 <100, menores de 12 años, ni en embarazo, lactancia o posparto.",
+        "9 meses (2HRZE/7HR): meningitis tuberculosa, silicotuberculosis, TBC diseminada o clínicamente grave y lesiones pulmonares extensas. En VIH se puede prolongar si el referente lo estima. Embarazo e inmunosupresión: esquema primario.",
+        "Variaciones MINSAL por toxicidad: sin isoniacida 2REZ/7RE; sin pirazinamida 2HRE/7HR; sin etambutol 2HRZ/4HR (solo con sensibilidad molecular a H y R); sin rifampicina, consultar al Nivel Central. Insuficiencia hepática descompensada o hepatotoxicidad: 2LfxRE/10RE, previa autorización del Nivel Central.",
+        "Insuficiencia renal: ajustar sobre todo el etambutol y vigilar el ácido úrico con pirazinamida; isoniacida y rifampicina no se ajustan. En diálisis, dar los fármacos después de la sesión.",
+        "Piridoxina 50 mg/día mientras se use isoniacida si hay embarazo, puerperio, lactancia, VIH, diabetes, desnutrición, alcoholismo, daño hepático crónico o ERC.",
+        "RAM moderada o grave (MINSAL): suspender todos los fármacos y derivar de forma prioritaria; con dosis fijas combinadas, los fármacos se prueban por separado. Tras una hepatitis no se vuelve a usar pirazinamida.",
+        "Hepatotoxicidad según ATS/CDC/IDSA 2016: sospechar con ALT ≥3 veces el límite superior con síntomas o ≥5 veces sin síntomas, y suspender los hepatotóxicos. Alzas menores asintomáticas: no cambiar el esquema y controlar más seguido. Reintroducir con ALT <2 veces el límite: rifampicina, luego isoniacida y luego pirazinamida, una por semana. Diferencia: MINSAL indica 2LfxRE/10RE tras hepatotoxicidad.",
+        "Rifamicinas: reducen el efecto de los anticonceptivos hormonales (agregar preservativo). En VIH, privilegiar la rifampicina y ajustar la TAR (ver tema de TAR).",
+        "TAR en TBC con VIH sin TAR: OMS 2022, dentro de 2 semanas del antituberculoso cualquiera sea el CD4 (salvo meningitis: considerar diferir 4-8 semanas). MINSAL: CD4 <50 dentro de 2 semanas; CD4 ≥50 y meningitis, después de 8 semanas. ATS 2016: CD4 <50 en 2 semanas, ≥50 dentro de 8-12 semanas.",
+        "Corticoides (OMS 2022): en meningitis tuberculosa, dexametasona o prednisolona en descenso por 6-8 semanas; en pericarditis tuberculosa pueden usarse.",
+        "TB resistente a rifampicina o MDR (MINSAL): bedaquilina, linezolid, clofazimina y levofloxacino por 9 meses, supervisado, autorizado por el Nivel Central y solo con resistencia confirmada.",
+        "ITL (MINSAL): rifapentina + isoniacida una vez por semana, directamente supervisadas, por 12 semanas (RpH; con >50 kg, rifapentina 900 mg; isoniacida 15 mg/kg, máximo 900 mg). Si RpH está contraindicado: isoniacida 5 mg/kg/día por 6 meses (9 meses en VIH o inmunosupresión) o rifampicina 10 mg/kg/día por 4 meses.",
+        "Contraindicaciones de RpH: menores de 2 años, embarazo o lactancia, daño hepático crónico o alcoholismo activo, imposibilidad de asistir semanalmente y contactos de casos resistentes a isoniacida o rifampicina. Mayores de 40 años: perfil hepático y hemograma antes de iniciar.",
+        "A quién tratar la ITL: contactos intradomiciliarios de casos pulmonares o laríngeos confirmados; contactos extradomiciliarios menores de 15 años o expuestos a sílice; VIH; inmunosupresión celular; silicosis; ingreso a recintos penales; viraje en los últimos 2 años. Antes de un anti-TNF, idealmente al menos 1 mes de tratamiento de ITL."
+      ],
+      "algoritmo": [
+        {
+          "paso": "CPT o sospecha clínica: prueba molecular en dos muestras de esputo (más cultivo líquido si es VIH, contacto o extrapulmonar)"
+        },
+        {
+          "si": "M. tuberculosis detectado",
+          "entonces": "Iniciar tratamiento en máximo 24 h hábiles; test de VIH, radiografía y estudio de contactos",
+          "sino": "Síntomas persistentes: repetir molecular con cultivo líquido; si sigue negativo, referente clínico"
+        },
+        {
+          "si": "Resistencia a rifampicina",
+          "entonces": "Referente clínico; esquema RR/MDR autorizado por el Nivel Central",
+          "sino": "Esquema primario 2HRZE/4HR (9 meses si meningitis, silicotuberculosis o forma grave)"
+        },
+        {
+          "paso": "Cambio de fase solo con sensibilidad confirmada a isoniacida y rifampicina"
+        },
+        {
+          "paso": "Baciloscopía y cultivo mensuales: cultivo positivo al 3er mes = sospecha de fracaso; desde el 4° mes = fracaso"
+        },
+        {
+          "paso": "Alta: curado confirmado (cultivo final negativo) o tratamiento terminado; control y radiografía 6 meses después"
+        }
+      ],
+      "fuente": [
+        "minsal2022",
+        "who2022",
+        "ats2016"
+      ],
+      "seccion": "MINSAL Arts. 91-96, 251-291, 295, 296, 342, 404-410; OMS 2022 Recomendaciones 1-11; ATS/CDC/IDSA 2016 Hepatotoxicity"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Control médico mensual en APS, con consulta adicional al cambio de fase y controles al alta y 6 meses después del alta. VIH, extrapulmonar, silicotuberculosis y esquemas modificados también se controlan con el referente.",
+        "Baciloscopía y cultivo líquido cada mes y al término; la prueba molecular no se usa para el control del tratamiento.",
+        "Cultivo positivo al 3er mes: sospecha de fracaso, sin cambiar el tratamiento hasta tener una nueva susceptibilidad. Baciloscopía positiva desde el 4° mes: sospecha de fracaso, con cultivo y prueba molecular.",
+        "Fracaso: cultivo positivo desde el 4° mes o al término del tratamiento. Pérdida de seguimiento: 4 semanas seguidas sin tratamiento.",
+        "Inasistencia: llamar el mismo día, visita del técnico al día siguiente y de la enfermera dentro de la primera semana.",
+        "TBC extrapulmonar: sin control bacteriológico, salvo la renal (cultivo de orina al 4° mes).",
+        "Contactos: el primer estudio se completa en máximo 1 mes desde el inicio del tratamiento del caso índice. Contactos de 5 y más años: radiografía, PPD o IGRA y esputo si hay tos productiva. Menores de 5 años con radiografía normal: quimioprofilaxis sin otros estudios.",
+        "Contactos no tratados por ITL: segundo estudio a las 12 semanas. ITL no tratada: radiografía cada 6 meses por 2 años.",
+        "Hospitalizado con TBC pulmonar o laríngea confirmada: pieza individual con puerta cerrada hasta completar al menos 2 semanas de tratamiento efectivo (sensible) o hasta negativizar la baciloscopía (resistente). Personal y visitas con respirador N95 o FFP2; el paciente, mascarilla quirúrgica al trasladarse."
+      ],
+      "fuente": "minsal2022",
+      "seccion": "Arts. 193, 209-219, 282-287, 309, 315-320, 431-434 y 469"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "infecto-tuberculosis-01",
+      "enunciado": "Según la norma técnica MINSAL 2022, ¿en cuál de las siguientes situaciones se solicita desde el inicio una prueba molecular y además un cultivo líquido?",
+      "alternativas": [
+        {
+          "texto": "Hombre de 40 años con tos y expectoración de 3 semanas y fiebre",
+          "explicacion": "Es un CPT de la población general: el examen de inicio es solo la prueba molecular."
+        },
+        {
+          "texto": "Muestra de control del segundo mes de tratamiento",
+          "explicacion": "El control del tratamiento se hace con baciloscopía y cultivo; la prueba molecular no se usa para control."
+        },
+        {
+          "texto": "Paciente con radiografía sospechosa y tos seca de 5 días",
+          "explicacion": "La sospecha clínica sin criterios de CPT se estudia con prueba molecular."
+        },
+        {
+          "texto": "Persona con VIH y tos con expectoración",
+          "explicacion": "Correcta. En VIH, contactos, menores de 15 años y muestras extrapulmonares se pide prueba molecular y cultivo líquido desde el inicio."
+        },
+        {
+          "texto": "Mujer de 72 años con tos productiva de 3 semanas",
+          "explicacion": "Ser adulta mayor la hace CPT por grupo vulnerable, pero el examen de inicio sigue siendo la prueba molecular sola."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 5, Arts. 162-165",
+        "respaldo": "En el CPT el examen de inicio es la prueba molecular. A las muestras de contactos, extrapulmonares, menores de 15 años y personas con VIH se les hace prueba molecular y cultivo líquido desde el inicio.",
+        "cita": "Se realizará como diagnóstico de inicio una prueba molecular y un cultivo líquido a las muestras provenientes de",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=43"
+      },
+      "puntoClave": "Molecular + cultivo líquido desde el inicio: VIH, contactos, menores de 15 años y extrapulmonar."
+    },
+    {
+      "id": "infecto-tuberculosis-02",
+      "enunciado": "Mujer de 50 años, tratada por TBC pulmonar hace 7 años y egresada como curada. Consulta por una nueva TBC pulmonar: prueba molecular con M. tuberculosis detectado, sin resistencia a rifampicina. Según la norma MINSAL, ¿qué esquema corresponde?",
+      "alternativas": [
+        {
+          "texto": "Esquema de retratamiento con estreptomicina por 8 meses",
+          "explicacion": "La norma vigente no contempla un esquema de retratamiento con estreptomicina para las recaídas."
+        },
+        {
+          "texto": "Esquema primario 2HRZE/4HR",
+          "explicacion": "Correcta. Las recaídas y los tratamientos tras pérdida de seguimiento reciben el mismo esquema primario que los casos nuevos."
+        },
+        {
+          "texto": "2HRZE/7HR por tratarse de un caso previamente tratado",
+          "explicacion": "Los 9 meses se reservan para meningitis, silicotuberculosis y formas graves o extensas, no para recaídas."
+        },
+        {
+          "texto": "Esquema para TB resistente a rifampicina",
+          "explicacion": "Solo se usa con resistencia a rifampicina confirmada, que aquí no existe."
+        },
+        {
+          "texto": "2HRZE/4HR con levofloxacino en la fase inicial",
+          "explicacion": "Las fluoroquinolonas se agregan en situaciones especiales (toxicidad a isoniacida o daño hepático), no en la recaída."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 7, Art. 254",
+        "respaldo": "Los casos nuevos y los previamente tratados (recaídas y tratamientos después de pérdida de seguimiento, excluyendo los fracasos), pulmonares o extrapulmonares, reciben el esquema primario 2HRZE/4HR de 6 meses.",
+        "cita": "Tanto los casos nuevos como los previamente tratados - recaídas y tratamientos después de pérdida de seguimiento, excluyendo los fracasos",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=54"
+      },
+      "puntoClave": "Recaída o tratamiento tras pérdida de seguimiento: mismo esquema primario 2HRZE/4HR."
+    },
+    {
+      "id": "infecto-tuberculosis-03",
+      "enunciado": "Hombre de 38 años en la tercera semana de 2HRZE/4HR. Asintomático, sin ictericia. ALT basal normal; ahora 4 veces el límite superior normal, con bilirrubina normal. Según ATS/CDC/IDSA 2016, ¿cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Mantener el esquema y controlar más seguido",
+          "explicacion": "Correcta. Sin síntomas, el umbral para suspender es ALT ≥5 veces el límite superior; las alzas menores no cambian el esquema pero obligan a controlar más seguido."
+        },
+        {
+          "texto": "Suspender todos los fármacos hepatotóxicos de inmediato",
+          "explicacion": "Se suspenden con ALT ≥5 veces sin síntomas o ≥3 veces con síntomas; este paciente no cumple ninguno."
+        },
+        {
+          "texto": "Suspender la pirazinamida y prolongar el tratamiento a 9 meses",
+          "explicacion": "Ese ajuste se hace cuando una hepatitis grave se atribuye a la pirazinamida, no ante un alza asintomática leve."
+        },
+        {
+          "texto": "Cambiar a 2LfxRE/10RE",
+          "explicacion": "Es el esquema MINSAL para insuficiencia hepática o hepatotoxicidad establecida, no para una elevación asintomática."
+        },
+        {
+          "texto": "Reducir la dosis de isoniacida a la mitad",
+          "explicacion": "La guía no contempla reducir dosis: con un alza menor asintomática se mantiene el esquema y, sobre el umbral, se suspenden los hepatotóxicos."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ats2016",
+        "seccion": "Management of Common Adverse Effects: Hepatotoxicity",
+        "respaldo": "Cerca del 20% tiene alzas asintomáticas de ALT con el esquema de 4 fármacos. Sin síntomas, el tratamiento no se modifica por alzas moderadas, pero se aumenta la frecuencia del monitoreo; se suspende con ALT ≥5 veces el límite superior, o ≥3 veces con síntomas.",
+        "cita": "therapy should not be altered because of modest asymptomatic elevations of ALT",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6590850/"
+      },
+      "puntoClave": "ALT <5 veces el límite y sin síntomas: seguir el tratamiento y controlar más seguido."
+    },
+    {
+      "id": "infecto-tuberculosis-04",
+      "enunciado": "Hombre de 61 años con cirrosis, ascitis y encefalopatía hepática. Se diagnostica TBC pulmonar sensible a isoniacida y rifampicina. Según la norma MINSAL, ¿qué esquema corresponde?",
+      "alternativas": [
+        {
+          "texto": "2HRZE/4HR con dosis ajustadas al peso",
+          "explicacion": "La insuficiencia hepática descompensada obliga a evitar isoniacida y pirazinamida."
+        },
+        {
+          "texto": "2HRZE/7HR",
+          "explicacion": "Prolongar el esquema primario no elimina los fármacos más hepatotóxicos."
+        },
+        {
+          "texto": "2REZ/7RE",
+          "explicacion": "Es la variación por toxicidad a isoniacida, pero mantiene la pirazinamida."
+        },
+        {
+          "texto": "2HRE/7HR",
+          "explicacion": "Es la variación por toxicidad a pirazinamida, pero mantiene la isoniacida."
+        },
+        {
+          "texto": "2LfxRE/10RE",
+          "explicacion": "Correcta. Esquema de 12 meses con levofloxacino o moxifloxacino, sin isoniacida ni pirazinamida, previa consulta al Comité de Terapéutica del Nivel Central."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 7, Art. 278 y Tabla 13",
+        "respaldo": "Los pacientes con insuficiencia hepática descompensada (hipertensión portal, encefalopatía, coagulopatía o ascitis) reciben un esquema de 12 meses con levofloxacino o moxifloxacino, sin isoniacida ni pirazinamida (2LfxRE/10RE), previa consulta al Nivel Central.",
+        "cita": "recibirán un esquema especial de 12 meses de duración, con levofloxacino o moxifloxacino, y sin isoniacida ni pirazinamida",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=59"
+      },
+      "puntoClave": "Insuficiencia hepática descompensada: 2LfxRE/10RE, sin isoniacida ni pirazinamida."
+    },
+    {
+      "id": "infecto-tuberculosis-05",
+      "enunciado": "Hombre de 35 años, 74 kg, conviviente de un caso de TBC pulmonar con baciloscopía positiva. Asintomático, radiografía de tórax normal, PPD de 14 mm. Sin daño hepático, sin alcohol y sin fármacos. Según la norma MINSAL, ¿qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Isoniacida 5 mg/kg/día por 9 meses",
+          "explicacion": "La isoniacida diaria es alternativa solo cuando RpH está contraindicado, y por 6 meses en personas sin inmunosupresión."
+        },
+        {
+          "texto": "No tratar: el PPD puede deberse a la vacuna BCG",
+          "explicacion": "Con radiografía normal y PPD reactivo, el contacto intradomiciliario tiene ITL y debe tratarse."
+        },
+        {
+          "texto": "RpH semanal supervisado por 12 semanas",
+          "explicacion": "Correcta. Rifapentina + isoniacida (RpH) es el esquema normado para la ITL, administrado una vez por semana en forma directamente supervisada."
+        },
+        {
+          "texto": "Esquema primario 2HRZE/4HR",
+          "explicacion": "Se descartó la enfermedad activa (asintomático, radiografía normal); corresponde tratar la ITL."
+        },
+        {
+          "texto": "Repetir el PPD a las 12 semanas antes de decidir",
+          "explicacion": "Un PPD reactivo no se repite; las 12 semanas son para el segundo estudio de los contactos no tratados."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 3, Arts. 83 y 91",
+        "respaldo": "Los contactos intradomiciliarios de casos pulmonares o laríngeos confirmados, sin enfermedad activa y con ITL, se tratan con rifapentina e isoniacida en una toma semanal, directamente supervisada, por 12 semanas (RpH).",
+        "cita": "en forma directamente supervisada por personal de salud capacitado, con una duración del tratamiento de 12 semanas",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=31"
+      },
+      "puntoClave": "ITL en Chile: RpH (rifapentina + isoniacida) semanal supervisado por 12 semanas."
+    },
+    {
+      "id": "infecto-tuberculosis-06",
+      "enunciado": "Según la norma MINSAL, ¿en cuál de las siguientes situaciones se prolonga la fase de continuación hasta completar 9 meses de tratamiento (2HRZE/7HR)?",
+      "alternativas": [
+        {
+          "texto": "Embarazo",
+          "explicacion": "La embarazada recibe el esquema primario normado de 6 meses."
+        },
+        {
+          "texto": "Tuberculosis pleural",
+          "explicacion": "Es extrapulmonar y recibe el esquema primario de 6 meses."
+        },
+        {
+          "texto": "Diabetes mellitus",
+          "explicacion": "La diabetes indica piridoxina, pero no prolonga el esquema."
+        },
+        {
+          "texto": "Silicotuberculosis",
+          "explicacion": "Correcta. Se prolonga a 9 meses en silicotuberculosis y meningitis tuberculosa, y también en formas diseminadas, graves o con lesiones extensas."
+        },
+        {
+          "texto": "Tuberculosis ganglionar",
+          "explicacion": "Recibe el esquema primario de 6 meses."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 7, Arts. 276-277",
+        "respaldo": "En meningitis tuberculosa y silicotuberculosis se usa el esquema primario prolongando la fase de continuación a 7 meses (9 meses en total); también en TBC diseminada, clínicamente grave o con lesiones extensas. Embarazadas e inmunosuprimidos usan el esquema primario.",
+        "cita": "prolongando a siete meses la fase de continuación, con una duración total de 9 meses (2HRZE/7HR)",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=58"
+      },
+      "puntoClave": "9 meses: meningitis, silicotuberculosis y formas diseminadas, graves o extensas."
+    },
+    {
+      "id": "infecto-tuberculosis-07",
+      "enunciado": "Según la guía OMS 2022, ¿en cuál de estos pacientes con TBC pulmonar sensible podría usarse el esquema de 4 meses con isoniacida, rifapentina, moxifloxacino y pirazinamida (2HPMZ/2HPM)?",
+      "alternativas": [
+        {
+          "texto": "Hombre de 30 años, 64 kg, VIH negativo",
+          "explicacion": "Correcta. Cumple edad (12 años o más), peso (≥40 kg) y no pertenece a ningún grupo excluido."
+        },
+        {
+          "texto": "Mujer de 26 años con 14 semanas de embarazo",
+          "explicacion": "El embarazo, la lactancia y el posparto quedaron excluidos por falta de datos de seguridad."
+        },
+        {
+          "texto": "Hombre de 41 años con VIH y CD4 de 60 cél/mm³",
+          "explicacion": "Con CD4 <100 se excluye por mayor riesgo de recaída y de enfermedad diseminada."
+        },
+        {
+          "texto": "Mujer de 55 años que pesa 37 kg",
+          "explicacion": "Las personas de menos de 40 kg quedaron fuera de la recomendación."
+        },
+        {
+          "texto": "Niño de 10 años con TBC pulmonar cavitada",
+          "explicacion": "La recomendación es para 12 años o más; en niños hay otro esquema de 4 meses para formas no graves."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "who2022",
+        "seccion": "Recomendación 6 y subgrupos excluidos",
+        "respaldo": "Las personas de 12 años o más con TBC pulmonar sensible pueden recibir 2HPMZ/2HPM (recomendación condicional). Quedan fuera los menores de 40 kg, ciertas formas extrapulmonares, VIH con CD4 <100, menores de 12 años y embarazadas, lactantes o puérperas. La norma MINSAL no incluye este esquema.",
+        "cita": "People aged 12 years or older with drug-susceptible pulmonary TB may receive a 4-month",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/cf34aa08-c5d4-4b64-85cd-2ec1e6b14d91/content#page=12"
+      },
+      "puntoClave": "2HPMZ/2HPM (OMS): ≥12 años y ≥40 kg; no en embarazo, CD4 <100 ni formas extrapulmonares graves."
+    },
+    {
+      "id": "infecto-tuberculosis-08",
+      "enunciado": "Hombre de 33 años con TBC pulmonar recién diagnosticada y VIH sin TAR, CD4 de 240 cél/mm³, sin compromiso meníngeo. Según la guía OMS 2022, ¿cuándo debe iniciar la TAR?",
+      "alternativas": [
+        {
+          "texto": "Al terminar la fase intensiva del tratamiento antituberculoso",
+          "explicacion": "La OMS recomienda no esperar al fin de la fase intensiva."
+        },
+        {
+          "texto": "Después de completar los 6 meses de tratamiento antituberculoso",
+          "explicacion": "Diferir la TAR hasta el término aumenta la morbimortalidad."
+        },
+        {
+          "texto": "Dentro de 2 semanas del antituberculoso",
+          "explicacion": "Correcta. La OMS lo recomienda cualquiera sea el CD4; la excepción es la meningitis tuberculosa."
+        },
+        {
+          "texto": "Después de 8 semanas por tener CD4 ≥50",
+          "explicacion": "Es lo que plantea la norma MINSAL para CD4 ≥50; la OMS indica 2 semanas cualquiera sea el CD4."
+        },
+        {
+          "texto": "Solo cuando el CD4 baje de 200 cél/mm³",
+          "explicacion": "La TAR está indicada en toda persona con VIH y TBC, independiente del CD4."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "who2022",
+        "seccion": "Recomendación 9 (TBC y TAR en personas con VIH)",
+        "respaldo": "La TAR debe iniciarse lo antes posible, dentro de 2 semanas del inicio del tratamiento de la TBC, cualquiera sea el CD4, salvo con signos de meningitis, en que puede diferirse 4-8 semanas. La norma MINSAL 2022 difiere: con CD4 ≥50 indica iniciar la TAR después de 8 semanas.",
+        "cita": "ART should be started as soon as possible within two weeks of initiating TB treatment, regardless of CD4 cell count",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/cf34aa08-c5d4-4b64-85cd-2ec1e6b14d91/content#page=13"
+      },
+      "puntoClave": "OMS: TAR dentro de 2 semanas del antituberculoso, cualquiera sea el CD4 (salvo meningitis)."
+    },
+    {
+      "id": "infecto-tuberculosis-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años, diabético, derivado desde el CESFAM por tos con expectoración de 3 semanas, sudoración nocturna y baja de 4 kg en un mes. Afebril, saturación 95%. Radiografía de tórax con infiltrado en el lóbulo superior derecho. VIH negativo hace 6 meses. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Baciloscopía en tres muestras seriadas",
+          "explicacion": "En la norma 2022 el examen de inicio del CPT es la prueba molecular; la baciloscopía se usa en el control del tratamiento."
+        },
+        {
+          "texto": "Prueba molecular en dos muestras de esputo",
+          "explicacion": "Correcta. Es un CPT (tos productiva ≥2 semanas, diabetes, baja de peso y sudoración nocturna): el examen de inicio es la prueba molecular en dos muestras seriadas."
+        },
+        {
+          "texto": "IGRA en sangre",
+          "explicacion": "El IGRA detecta infección, pero no distingue infección de enfermedad ni confirma la TBC activa."
+        },
+        {
+          "texto": "Tomografía computada de tórax",
+          "explicacion": "Se reserva para el referente cuando la bacteriología es negativa y persiste la sospecha."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 4, Art. 128; Capítulo 5, Arts. 162 y 167",
+        "respaldo": "El CPT es una persona de 15 años o más con tos y expectoración por al menos 2 semanas más un grupo vulnerable, fiebre, baja de peso, sudoración nocturna o hemoptisis. En el CPT el examen de inicio es la prueba molecular, con dos muestras seriadas de expectoración.",
+        "cita": "En los CPT el examen bacteriológico para el diagnóstico de inicio es la prueba molecular",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=43"
+      },
+      "puntoClave": "CPT: prueba molecular en dos muestras de esputo como examen de inicio."
+    },
+    {
+      "id": "infecto-tuberculosis-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 27 años, en lactancia materna exclusiva de su hijo de 4 meses. Su pareja, con quien convive, tiene TBC pulmonar con baciloscopía positiva sensible. Asintomática, radiografía de tórax normal, IGRA positivo. Sin daño hepático ni alcohol. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Rifapentina + isoniacida semanal por 12 semanas",
+          "explicacion": "La lactancia contraindica el esquema RpH."
+        },
+        {
+          "texto": "Rifampicina 10 mg/kg/día por 4 meses",
+          "explicacion": "Es la alternativa para quienes no toleran la isoniacida o tienen daño hepático por isoniacida."
+        },
+        {
+          "texto": "Control radiológico a las 12 semanas, sin tratamiento",
+          "explicacion": "Tiene ITL (IGRA positivo con radiografía normal) y debe tratarse; el segundo estudio es para quienes no se tratan."
+        },
+        {
+          "texto": "Isoniacida 5 mg/kg/día por 6 meses con piridoxina",
+          "explicacion": "Correcta. Es la alternativa a RpH en embarazo, puerperio y lactancia; la lactancia indica piridoxina para la madre y el lactante."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 3, Arts. 93, 103 y Tabla 6",
+        "respaldo": "RpH está contraindicado en embarazadas o en lactancia. En ellas, la ITL se trata con isoniacida 5 mg/kg/día autoadministrada por 6 meses (máximo 300 mg/día), con piridoxina para madre y lactante.",
+        "cita": "Isoniacida 5mg/Kg/día, autoadministrada de lunes a domingo por 6 meses (dosis máxima 300mg/día).",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=33"
+      },
+      "puntoClave": "ITL en embarazo o lactancia: isoniacida 6 meses con piridoxina, no RpH."
+    },
+    {
+      "id": "infecto-tuberculosis-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 45 años en la cuarta semana de esquema primario con dosis fijas combinadas por TBC pulmonar. Consulta en APS por náuseas, vómitos y orina oscura de 3 días. Ictericia de escleras. ALT 290 U/L (VN <40), bilirrubina total 3,2 mg/dL. Serología de virus hepatotropos negativa. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Suspender todos los fármacos y derivar al referente",
+          "explicacion": "Correcta. Ante una RAM moderada o grave se suspenden todos los medicamentos y se deriva de forma prioritaria; la pirazinamida no se vuelve a usar."
+        },
+        {
+          "texto": "Suspender solo la pirazinamida y seguir con HRE",
+          "explicacion": "Isoniacida y rifampicina también son hepatotóxicas; se suspenden todos y el referente decide la reintroducción."
+        },
+        {
+          "texto": "Mantener el esquema y repetir pruebas hepáticas en 1 semana",
+          "explicacion": "Con síntomas y ALT >3 veces el límite hay que suspender; además, la espera de exámenes no debe retrasar el manejo."
+        },
+        {
+          "texto": "Reiniciar con los mismos comprimidos combinados al normalizar",
+          "explicacion": "Con dosis fijas combinadas el especialista prueba los fármacos por separado."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 7, Arts. 291-293",
+        "respaldo": "En RAM moderadas y graves se suspenden todos los medicamentos y se deriva de forma prioritaria al referente o a urgencia. El referente identifica el fármaco causal, los prueba por separado si se usaban dosis fijas combinadas y, tras una hepatitis, no vuelve a usar pirazinamida.",
+        "cita": "la conducta será suspender todos los medicamentos y derivar de forma prioritaria",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=60"
+      },
+      "puntoClave": "Hepatitis por antituberculosos: suspender todos, derivar y no volver a usar pirazinamida."
+    },
+    {
+      "id": "infecto-tuberculosis-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 39 años con TBC pulmonar, sensible a isoniacida y rifampicina en la prueba inicial, en esquema primario estrictamente supervisado sin inasistencias. Mejoró la tos y subió 3 kg. Baciloscopía del tercer mes negativa, pero el cultivo del tercer mes es positivo. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Agregar levofloxacino al esquema actual",
+          "explicacion": "No está normado: la conducta es esperar la nueva susceptibilidad sin modificar el tratamiento."
+        },
+        {
+          "texto": "Cambiar al esquema para TB resistente a rifampicina",
+          "explicacion": "El esquema RR/MDR solo se usa con resistencia confirmada, no por mala evolución bacteriológica."
+        },
+        {
+          "texto": "Mantener el esquema y pedir nueva susceptibilidad",
+          "explicacion": "Correcta. El cultivo positivo al tercer mes es sospecha de fracaso: se envía a susceptibilidad sin suspender ni cambiar el tratamiento."
+        },
+        {
+          "texto": "Declarar fracaso y reiniciar el esquema primario",
+          "explicacion": "El fracaso es un cultivo positivo desde el cuarto mes o al término; al tercer mes solo hay sospecha."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 7, Arts. 285-287 y 346",
+        "respaldo": "Todo cultivo positivo desde el tercer mes va a susceptibilidad en el LRN. El cultivo positivo al tercer mes es sospecha de fracaso, pero el tratamiento no se suspende ni se cambia hasta tener la nueva susceptibilidad. Fracaso es el cultivo positivo desde el cuarto mes o al término.",
+        "cita": "no debe suspenderse ni cambiarse el tratamiento hasta obtener los resultados del nuevo estudio de susceptibilidad",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=60"
+      },
+      "puntoClave": "Cultivo positivo al 3er mes: sospecha de fracaso; no cambiar hasta tener nueva susceptibilidad."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "infecto-tuberculosis-e01",
+      "tipo": "vf",
+      "afirmacion": "Un PPD reactivo o un IGRA positivo no deben repetirse, porque el resultado persiste aunque se haya tratado la ITL.",
+      "verdadero": true,
+      "explicacion": "Repetirlos puede llevar a tratamientos innecesarios; además, el tamaño del PPD sobre 10 mm no se relaciona con enfermedad.",
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 3, Art. 82",
+        "respaldo": "Los PPD reactivos o IGRA positivos no se repiten, porque el resultado persiste aun después del tratamiento de la ITL, y estas pruebas no diferencian infección de enfermedad.",
+        "cita": "Los PPD reactivos o los IGRAs positivos no deben repetirse, pues el resultado persistirá en",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=30"
+      },
+      "puntoClave": "PPD o IGRA positivos no se repiten y no distinguen infección de enfermedad."
+    },
+    {
+      "id": "infecto-tuberculosis-e02",
+      "tipo": "vf",
+      "afirmacion": "Si la baciloscopía sigue positiva al término de la fase intensiva de un esquema con rifampicina, la OMS recomienda prolongar la fase intensiva.",
+      "verdadero": false,
+      "explicacion": "La OMS recomienda NO prolongar la fase intensiva por una baciloscopía positiva al fin de esa fase. En Chile, el cambio de fase exige tener la susceptibilidad a isoniacida y rifampicina confirmada.",
+      "fuente": {
+        "ref": "who2022",
+        "seccion": "Recomendación 5",
+        "respaldo": "En casos nuevos tratados con un esquema que contiene rifampicina en toda su duración, una baciloscopía positiva al completar la fase intensiva no justifica prolongarla (recomendación fuerte).",
+        "cita": "positive sputum smear is found at completion of the intensive phase, the extension of the intensive phase is not recommended",
+        "enlace": "https://iris.who.int/server/api/core/bitstreams/cf34aa08-c5d4-4b64-85cd-2ec1e6b14d91/content#page=12"
+      },
+      "puntoClave": "Baciloscopía positiva al 2° mes: no prolongar la fase intensiva (OMS)."
+    },
+    {
+      "id": "infecto-tuberculosis-e03",
+      "tipo": "vf",
+      "afirmacion": "En las personas con VIH, el PPD se considera reactivo con una induración de 5 mm o más.",
+      "verdadero": true,
+      "explicacion": "En la población general el corte es 10 mm. En VIH se trata la ITL con PPD ≥5 mm o IGRA positivo, cualquiera sea el CD4.",
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 9, Arts. 388 y 395",
+        "respaldo": "En personas con VIH el PPD se considera reactivo con induración ≥5 mm, y deben recibir tratamiento de ITL independiente del CD4 si el PPD es ≥5 mm o el IGRA es positivo.",
+        "cita": "En las personas con VIH se considerará reactivo el PPD con una induración mayor o igual",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=72"
+      },
+      "puntoClave": "PPD reactivo: ≥10 mm en general y ≥5 mm en VIH e inmunodeprimidos."
+    },
+    {
+      "id": "infecto-tuberculosis-e04",
+      "tipo": "vf",
+      "afirmacion": "La prueba molecular (GeneXpert) se usa para el control bacteriológico mensual del tratamiento de la TBC pulmonar.",
+      "verdadero": false,
+      "explicacion": "El control mensual y el de término se hacen con baciloscopía y cultivo líquido; la prueba molecular es para el diagnóstico.",
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 7, Art. 282",
+        "respaldo": "Se hace baciloscopía y cultivo líquido mensualmente desde el inicio y al término del tratamiento; las pruebas moleculares no deben usarse para el control del tratamiento.",
+        "cita": "Las pruebas diagnósticas de biología molecular no deben ser utilizadas para control de tratamiento.",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=59"
+      },
+      "puntoClave": "Control del tratamiento: baciloscopía y cultivo mensuales, nunca prueba molecular."
+    },
+    {
+      "id": "infecto-tuberculosis-e05",
+      "tipo": "cifra",
+      "texto": "En la norma MINSAL, la fase inicial del esquema primario tiene ___ dosis diarias de HRZE.",
+      "correcta": "50",
+      "distractores": [
+        "60",
+        "40",
+        "56"
+      ],
+      "explicacion": "La fase de continuación tiene 80 dosis de HR. Se administran de lunes a viernes, por eso 50 dosis equivalen a 2 meses.",
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 7, Art. 254 y Tabla 8",
+        "respaldo": "El esquema primario 2HRZE/4HR tiene 50 dosis diarias de HRZE (2 meses) y 80 dosis diarias de HR (4 meses).",
+        "cita": "con 50 dosis HRZE diario (dos meses) y 80 dosis de HR diario (cuatro meses)",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=54"
+      },
+      "puntoClave": "Esquema primario: 50 dosis HRZE + 80 dosis HR, de lunes a viernes."
+    },
+    {
+      "id": "infecto-tuberculosis-e06",
+      "tipo": "cifra",
+      "texto": "Según ATS/CDC/IDSA 2016, sin síntomas se sospecha hepatotoxicidad por antituberculosos con una ALT ≥ ___ veces el límite superior normal.",
+      "correcta": "5",
+      "distractores": [
+        "3",
+        "2",
+        "10"
+      ],
+      "explicacion": "Con síntomas de hepatitis basta una ALT ≥3 veces el límite. Los fármacos se reintroducen cuando la ALT baja de 2 veces el límite.",
+      "fuente": {
+        "ref": "ats2016",
+        "seccion": "Management of Common Adverse Effects: Hepatotoxicity",
+        "respaldo": "Isoniacida, rifampicina y pirazinamida pueden causar daño hepático, que se sospecha con ALT ≥3 veces el límite superior con síntomas o ≥5 veces sin síntomas.",
+        "cita": "or ≥5 times the upper limit of normal in the absence of symptoms",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6590850/"
+      },
+      "puntoClave": "Hepatotoxicidad: ALT ≥3 veces con síntomas o ≥5 veces sin síntomas."
+    },
+    {
+      "id": "infecto-tuberculosis-e07",
+      "tipo": "cifra",
+      "texto": "En una persona con VIH, si el PPD o el IGRA es negativo con CD4 menor de ___ cél/mm³, se repite cuando el CD4 supere ese valor.",
+      "correcta": "200",
+      "distractores": [
+        "100",
+        "350",
+        "50"
+      ],
+      "explicacion": "En la inmunosupresión grave una prueba negativa no descarta la infección tuberculosa.",
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 9, Art. 389",
+        "respaldo": "Una prueba de ITL negativa en un paciente gravemente inmunosuprimido no descarta la infección; con CD4 <200 se repite al alcanzar un CD4 >200.",
+        "cita": "se debe repetir la prueba cuando el paciente alcance un recuento de linfocitos CD4 mayor de 200 células/mm3",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=72"
+      },
+      "puntoClave": "VIH con CD4 <200 y PPD/IGRA negativo: repetir la prueba con CD4 >200."
+    },
+    {
+      "id": "infecto-tuberculosis-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con el esquema que indica la norma MINSAL.",
+      "pares": [
+        [
+          "Toxicidad a isoniacida",
+          "2REZ/7RE"
+        ],
+        [
+          "Toxicidad a pirazinamida",
+          "2HRE/7HR"
+        ],
+        [
+          "Toxicidad a etambutol",
+          "2HRZ/4HR"
+        ],
+        [
+          "Meningitis tuberculosa",
+          "2HRZE/7HR"
+        ]
+      ],
+      "explicacion": "Sin etambutol se mantienen 6 meses solo si hay sensibilidad molecular a isoniacida y rifampicina. Sin rifampicina, el esquema se consulta al Comité de Terapéutica del Nivel Central.",
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 7, Arts. 274-276 y Tabla 13",
+        "respaldo": "Toxicidad a isoniacida: RE por 9 meses con Z los 2 primeros (2REZ/7RE). Sin pirazinamida: 2HRE/7HR. Sin etambutol: 2HRZ/4HR con sensibilidad a H y R. Meningitis tuberculosa: 2HRZE/7HR.",
+        "cita": "En caso de toxicidad a la isoniacida se aconseja administrar RE durante 9 meses",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=58"
+      },
+      "puntoClave": "Sin H: 2REZ/7RE; sin Z: 2HRE/7HR; sin E: 2HRZ/4HR; meningitis: 2HRZE/7HR."
+    },
+    {
+      "id": "infecto-tuberculosis-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada persona con ITL con el esquema que indica la norma MINSAL.",
+      "pares": [
+        [
+          "Adulto sin contraindicaciones",
+          "Rifapentina + isoniacida semanal, 12 semanas"
+        ],
+        [
+          "Embarazada",
+          "Isoniacida 5 mg/kg/día, 6 meses"
+        ],
+        [
+          "Adulto intolerante a isoniacida",
+          "Rifampicina 10 mg/kg/día, 4 meses"
+        ],
+        [
+          "Contacto menor de 2 años",
+          "Isoniacida 10 mg/kg/día, 6 meses"
+        ]
+      ],
+      "explicacion": "RpH está contraindicado en menores de 2 años, embarazo y lactancia. La rifampicina por 4 meses se reserva para intolerancia a isoniacida o hepatotoxicidad por isoniacida.",
+      "fuente": {
+        "ref": "minsal2022",
+        "seccion": "Capítulo 3, Arts. 91-94 y Tabla 6",
+        "respaldo": "El esquema normado es RpH por 12 semanas. Si está contraindicado: isoniacida 10 mg/kg/día por 6 meses en menores de 2 años, isoniacida 5 mg/kg/día por 6 meses en embarazo o lactancia, y rifampicina 10 mg/kg/día por 4 meses en mayores de 15 años con intolerancia a isoniacida.",
+        "cita": "Rifampicina 10mg/Kg/día, autoadministrada de lunes a domingo por 4 meses (dosis máxima diaria de 600mg).",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2022/07/2022.06.30_NORMA-TECNICA-TUBERCULOSIS-v4.pdf#page=33"
+      },
+      "puntoClave": "ITL: RpH de elección; isoniacida 6 meses o rifampicina 4 meses si está contraindicado."
+    },
+    {
+      "id": "infecto-tuberculosis-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de una hepatotoxicidad por antituberculosos según ATS/CDC/IDSA 2016.",
+      "pasos": [
+        "Suspender todos los fármacos hepatotóxicos",
+        "Esperar ALT menor de 2 veces el límite",
+        "Reiniciar rifampicina",
+        "Agregar isoniacida tras 1 semana sin alza",
+        "Agregar pirazinamida 1 semana después"
+      ],
+      "explicacion": "Si reaparecen síntomas o sube la ALT, se suspende el último fármaco agregado. Diferencia: la norma MINSAL no vuelve a usar pirazinamida tras una hepatitis.",
+      "fuente": {
+        "ref": "ats2016",
+        "seccion": "Management of Common Adverse Effects: Hepatotoxicity",
+        "respaldo": "Con hepatotoxicidad se suspenden todos los hepatotóxicos. Cuando la ALT baja de 2 veces el límite se reintroducen uno a uno: primero rifampicina, a la semana isoniacida y una semana después pirazinamida, si la ALT no sube.",
+        "cita": "Because RIF is much less likely to cause hepatotoxicity than INH or PZA, it is restarted first",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6590850/"
+      },
+      "puntoClave": "Reintroducción tras hepatotoxicidad: rifampicina, luego isoniacida, luego pirazinamida."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "infecto-tuberculosis-t01",
+      "frente": "¿Qué es un caso presuntivo de tuberculosis (MINSAL)?",
+      "reverso": "15 años o más, tos con expectoración ≥2 semanas y grupo vulnerable, fiebre, baja de peso, sudoración nocturna o hemoptisis.",
+      "ref": "minsal2022"
+    },
+    {
+      "id": "infecto-tuberculosis-t02",
+      "frente": "¿Dosis del esquema primario para 45-70 kg?",
+      "reverso": "Isoniacida 300 mg, rifampicina 600 mg, pirazinamida 1.500 mg y etambutol 800 mg al día.",
+      "ref": "minsal2022"
+    },
+    {
+      "id": "infecto-tuberculosis-t03",
+      "frente": "¿Inicio de TAR en TBC no meníngea según MINSAL?",
+      "reverso": "CD4 <50: dentro de 2 semanas; CD4 ≥50: después de 8 semanas. La OMS indica 2 semanas cualquiera sea el CD4.",
+      "ref": "minsal2022"
+    },
+    {
+      "id": "infecto-tuberculosis-t04",
+      "frente": "¿Cuándo hay fracaso del tratamiento antituberculoso?",
+      "reverso": "Cultivo positivo desde el cuarto mes o al término. Al tercer mes es solo sospecha.",
+      "ref": "minsal2022"
+    },
+    {
+      "id": "infecto-tuberculosis-t05",
+      "frente": "¿Aislamiento del hospitalizado con TBC pulmonar sensible?",
+      "reverso": "Pieza individual con puerta cerrada hasta 2 semanas de tratamiento efectivo; personal y visitas con respirador N95 o FFP2.",
+      "ref": "minsal2022"
+    },
+    {
+      "id": "infecto-tuberculosis-t06",
+      "frente": "¿Cómo se monitorea el etambutol?",
+      "reverso": "Agudeza visual y colores al inicio; cada mes, síntomas visuales y discriminación de colores. Suspender ante alteración visual.",
+      "ref": "ats2016"
+    },
+    {
+      "id": "infecto-tuberculosis-t07",
+      "frente": "¿Quiénes reciben piridoxina junto a la isoniacida?",
+      "reverso": "Embarazo, puerperio, lactancia, VIH, diabetes, desnutrición, alcoholismo, daño hepático crónico o ERC: 50 mg/día.",
+      "ref": "minsal2022"
+    },
+    {
+      "id": "infecto-tuberculosis-t08",
+      "frente": "¿Contacto intradomiciliario menor de 5 años con radiografía normal?",
+      "reverso": "Quimioprofilaxis sin PPD ni IGRA, por su alto riesgo de infección y progresión; la indica el referente pediátrico.",
+      "ref": "minsal2022"
+    }
+  ]
+}
