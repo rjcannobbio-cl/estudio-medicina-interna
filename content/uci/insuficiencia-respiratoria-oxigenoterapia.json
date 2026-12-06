@@ -1,0 +1,856 @@
+{
+  "id": "uci-insuficiencia-respiratoria-oxigenoterapia",
+  "especialidad": "Medicina intensiva",
+  "tema": "Insuficiencia respiratoria aguda, oxigenoterapia y VMNI",
+  "orden": 7,
+  "fuentes": [
+    {
+      "id": "bts2017",
+      "sociedad": "BTS",
+      "guia": "BTS guideline for oxygen use in adults in healthcare and emergency settings (Thorax 2017;72 Suppl 1:ii1-ii90)",
+      "anio": 2017,
+      "url": "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+    },
+    {
+      "id": "btsics2016",
+      "sociedad": "BTS/ICS",
+      "guia": "Guideline for the ventilatory management of acute hypercapnic respiratory failure in adults (BMJ Open Respir Res 2016;3:e000133)",
+      "anio": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800170/"
+    },
+    {
+      "id": "esicm2023",
+      "sociedad": "ESICM",
+      "guia": "ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies (Intensive Care Med 2023;49:727-759), dominios 3 y 4 (CNAF y CPAP/VMNI)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+    },
+    {
+      "id": "ers2022",
+      "sociedad": "ERS",
+      "guia": "ERS clinical practice guidelines: high-flow nasal cannula in acute respiratory failure (Eur Respir J 2022;59:2101574). Se leyó el resumen con las 8 recomendaciones; el texto completo bloquea la lectura automática",
+      "anio": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34649974/"
+    },
+    {
+      "id": "ersats2017",
+      "sociedad": "ERS/ATS",
+      "guia": "Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure (Eur Respir J 2017;50:1602426). Solo se pudo leer el resumen; el texto completo bloquea la lectura automática",
+      "anio": 2017,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28860265/"
+    },
+    {
+      "id": "rox2019",
+      "sociedad": "Estudio de validación (no es guía)",
+      "guia": "Roca O, et al. An index combining respiratory rate and oxygenation to predict outcome of nasal high-flow therapy (Am J Respir Crit Care Med 2019;199:1368-1376). Origen del punto de corte del índice ROX",
+      "anio": 2019,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30576221/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La hipoxemia con PaO2 baja (hipoxia hipoxémica) se produce por baja presión inspirada de O2 (altura), shunt de derecha a izquierda, alteración ventilación/perfusión (V/Q), hipoventilación alveolar o trastorno de la difusión. Las unidades con V/Q baja retienen CO2 en el alvéolo y bajan la PAO2; el shunt es la forma extrema, sin intercambio, y en un shunt puro el O2 suplementario casi no sube la PaO2. En la fibrosis, subir la PAO2 sí mejora la difusión porque aumenta el gradiente. La hipercapnia se debe sobre todo a hipoventilación alveolar: en la EPOC exacerbada, la respiración rápida y superficial aumenta la fracción de espacio muerto. La insuficiencia respiratoria hipercápnica aguda refleja una bomba respiratoria incapaz de mantener la ventilación alveolar, con hipoxemia acompañante habitualmente leve. En pacientes con riesgo de hipercapnia, el O2 en exceso eleva la PaCO2 principalmente por empeorar la relación V/Q, más que por pérdida del estímulo hipóxico.",
+      "esquema": [
+        "Tipo 1 (hipoxémica): V/Q, shunt, difusión o baja FiO2; PaO2 <60 mmHg con PaCO2 normal o baja",
+        "Tipo 2 (hipercápnica): falla de la bomba e hipoventilación alveolar; PaCO2 >46 mmHg",
+        "Oxigenoterapia con meta de SatO2 (94-98% o 88-92%); CNAF en hipoxémica; VMNI en acidosis respiratoria hipercápnica; intubación si fracasa"
+      ],
+      "fuente": [
+        "bts2017",
+        "btsics2016"
+      ],
+      "seccion": "BTS 2017 secciones 3.2, 3.3, 5.2 y 6.3; BTS/ICS 2016 introducción"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Hipoxemia: la mayoría de los autores la define como PaO2 <60 mmHg (8 kPa) o SaO2 <90%.",
+        "Insuficiencia respiratoria tipo 1: PaO2 <60 mmHg (equivale a SaO2 ~90%) con PaCO2 normal o baja.",
+        "Insuficiencia respiratoria tipo 2: PaCO2 sobre el rango normal de 34-46 mmHg, aunque la saturación sea normal.",
+        "Acidosis: pH <7,35. La hipercapnia de instalación lenta se compensa por retención renal de bicarbonato; la aguda produce acidosis respiratoria.",
+        "Insuficiencia respiratoria hipercápnica aguda (BTS/ICS): pH <7,35 con PaCO2 >6,5 kPa (~49 mmHg); es el umbral para considerar VMNI si persiste tras el tratamiento médico inicial. Una acidosis más grave (pH <7,25) se ha usado como umbral para considerar ventilación invasiva.",
+        "Riesgo de insuficiencia hipercápnica: EPOC, obesidad mórbida, fibrosis quística, deformidades de la pared torácica, enfermedades neuromusculares y bronquiectasias con obstrucción fija.",
+        "Una SpO2 normal no descarta hipercapnia ni acidosis, sobre todo si el paciente recibe O2: los gases son necesarios."
+      ],
+      "fuente": [
+        "bts2017",
+        "btsics2016"
+      ],
+      "seccion": "BTS 2017 secciones 3.2-3.3 y recomendación A3; BTS/ICS 2016 introducción"
+    },
+    "estudio": {
+      "puntos": [
+        "Oximetría de pulso en todo paciente disneico o agudamente enfermo, registrando el dispositivo y el flujo de O2.",
+        "En paciente crítico, con shock o PAS <90 mmHg, la primera muestra de gases debe ser arterial; en el resto sirve también la gasometría capilar de lóbulo de la oreja (subestima la PO2 en 0,5-1 kPa).",
+        "Una caída súbita de SpO2 ≥3% dentro del rango meta obliga a reevaluar al paciente.",
+        "En VMNI: gases antes y después de iniciarla; radiografía de tórax sin retrasar la VMNI si la acidosis es grave."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "SpO2",
+            "Meta 94-98% (88-92% si hay riesgo de hipercapnia)"
+          ],
+          [
+            "Gases arteriales",
+            "PaO2 <60 mmHg: tipo 1; PaCO2 >46 mmHg: tipo 2; pH <7,35: acidosis"
+          ],
+          [
+            "Gases tras iniciar O2 o VMNI",
+            "Hipercapnia inducida por O2; respuesta de pH y PaCO2 a la VMNI"
+          ],
+          [
+            "Frecuencia respiratoria",
+            "Taquipnea antes que cianosis; FR persistente >25 en VMNI es señal de alarma"
+          ],
+          [
+            "Índice ROX en CNAF (estudio Roca 2019, no es guía)",
+            "(SpO2/FiO2)/FR; valores bajos a las 2, 6 y 12 h predicen fracaso"
+          ],
+          [
+            "Radiografía de tórax",
+            "Causa de la falla; no debe retrasar la VMNI"
+          ]
+        ]
+      },
+      "fuente": [
+        "bts2017",
+        "btsics2016",
+        "rox2019"
+      ],
+      "seccion": "BTS 2017 recomendaciones B2, C1, C3 y A4; BTS/ICS 2016 recomendaciones 25-28 y figura 1; Roca 2019"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Metas de SatO2: 94-98% en el paciente agudo sin riesgo de hipercapnia; 88-92% en EPOC u otros con riesgo, hasta tener gases. En EPOC con hipercapnia previa documentada, guiarse por los gases de exacerbaciones anteriores.",
+        "Enfermedad crítica (shock, sepsis, trauma mayor, anafilaxia): mascarilla con reservorio a 15 L/min y meta 94-98%; también en los con riesgo de hipercapnia mientras llegan los gases.",
+        "Dispositivos: cánula nasal 1-6 L/min (2-6 para concentración media); mascarilla simple 5-10 L/min (bajo 5 L/min hay reinhalación de CO2); mascarilla con reservorio a 15 L/min entrega 60-90%; Venturi con FiO2 fija de 24, 28, 31, 35, 40 o 60%. Subir el flujo del Venturi no sube la FiO2: con FR >30 se usa un flujo mayor al mínimo indicado.",
+        "CNAF: flujos de hasta 60 L/min de O2 calentado y humidificado, FiO2 más estable, menor espacio muerto anatómico y PEEP de 3-5 cmH2O. ESICM 2023 recomienda (fuerte) CNAF sobre oxigenoterapia convencional en IRA hipoxémica no cardiogénica ni por EPOC para reducir la intubación; no reduce la mortalidad.",
+        "ERS 2022 sugiere: CNAF sobre O2 convencional y sobre VMNI en IRA hipoxémica; CNAF durante las pausas de VMNI; en el postoperatorio, CNAF u O2 convencional si el riesgo pulmonar es bajo y CNAF o VMNI si es alto; tras la extubación, CNAF sobre O2 convencional si el riesgo de fracaso es bajo y VMNI sobre CNAF si es alto; y probar VMNI antes de CNAF en EPOC con IRA hipercápnica.",
+        "VMNI en EPOC exacerbada (BTS/ICS): iniciar si pH <7,35 y PaCO2 >6,5 kPa (~49 mmHg) persisten o aparecen pese a tratamiento médico óptimo (la figura 1 agrega FR >23). Mismo criterio en obesidad-hipoventilación. La acidosis grave por sí sola no impide un intento si hay acceso inmediato a intubación. La edad avanzada sola no la excluye.",
+        "Neuromusculares o deformidad de pared torácica (BTS/ICS): VMNI casi siempre ante hipercapnia, sin esperar la acidosis; considerarla aun normocápnicos si la capacidad vital es <1 L y la FR >20.",
+        "VMNI: ventilador por presión con mascarilla facial completa como primera interfaz; EPAP 3 cmH2O e IPAP 15 cmH2O (20 si pH <7,25) en EPOC, obesidad-hipoventilación o cifoescoliosis, subiendo la IPAP a 20-30 en 10-30 min; en neuromusculares, IPAP 10. Presión de soporte = IPAP − EPAP. Meta SatO2 88-92%.",
+        "Contraindicaciones de VMNI (BTS/ICS, figura 1): absolutas, deformidad facial grave, quemaduras faciales y obstrucción fija de vía aérea superior; relativas, pH <7,15 (o <7,25 con otro factor adverso), Glasgow <8, confusión o agitación y deterioro cognitivo.",
+        "No usar VMNI en asma aguda con hipercapnia (BTS/ICS). CPAP con O2 para SatO2 94-98% en edema pulmonar cardiogénico que no responde al tratamiento estándar (BTS 2017).",
+        "VMNI en IRA hipoxémica de novo: ESICM 2023 no recomienda a favor ni en contra, ni frente a O2 convencional ni frente a CNAF (fuera de COVID-19); advierte riesgo de retrasar la intubación y de lesión pulmonar autoinfligida (P-SILI). La ERS 2022, en cambio, sugiere CNAF sobre VMNI.",
+        "ERS/ATS 2017 (solo resumen leído) hace recomendaciones sobre VMNI en exacerbación de EPOC, edema pulmonar cardiogénico, IRA hipoxémica de novo, inmunocomprometidos, trauma torácico, paliación, postoperatorio, destete y post-extubación."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Medir SpO2 y definir meta: 94-98% o 88-92% si hay riesgo de hipercapnia; gases arteriales"
+        },
+        {
+          "si": "Hipoxémica sin hipercapnia que no logra la meta con cánula o mascarilla",
+          "entonces": "Mascarilla con reservorio o, de preferencia, CNAF",
+          "sino": "Mantener la menor FiO2 que logre la meta"
+        },
+        {
+          "si": "pH <7,35 y PaCO2 >6,5 kPa (~49 mmHg) pese a tratamiento médico óptimo (EPOC, obesidad-hipoventilación; en neuromusculares no esperar la acidosis)",
+          "entonces": "VMNI binivelada con mascarilla facial, meta SatO2 88-92%",
+          "sino": "Seguir con O2 controlado y tratamiento médico"
+        },
+        {
+          "si": "Acidosis persistente o que empeora pese a VMNI optimizada, paro o pre-paro, imposibilidad de usar interfaz",
+          "entonces": "Intubación y ventilación invasiva",
+          "sino": "Maximizar horas de VMNI las primeras 24 h y luego disminuir"
+        }
+      ],
+      "fuente": [
+        "bts2017",
+        "btsics2016",
+        "esicm2023",
+        "ers2022",
+        "ersats2017"
+      ],
+      "seccion": "BTS 2017 recomendaciones A2-A3, D1-D3, E2, G2, N2 y sección 10.5.4; BTS/ICS 2016 recomendaciones 1-5, 25-35, 39, 50-51, 57 y figura 1; ESICM 2023 recomendaciones 3.1, 3.2 y 4.1; ERS 2022 resumen; ERS/ATS 2017 resumen"
+    },
+    "seguimiento": {
+      "puntos": [
+        "En VMNI: SpO2 continua y medición intermitente de pH y PaCO2; ECG si FC >120 lpm, arritmia o posible miocardiopatía.",
+        "Señales de alarma en VMNI: pH <7,25 con VMNI óptima, FR persistente >25 y confusión o angustia nueva. Antes de declarar fracaso, revisar fuga, sincronía, interfaz y parámetros; si persiste, intubar sin demora.",
+        "El empeoramiento del pH y de la FR obliga a cambiar la estrategia: revisar interfaz y parámetros y considerar la intubación.",
+        "Suspender la VMNI cuando se normalizan pH y PaCO2 y mejora el estado general; disminuir el uso diurno en 2-3 días antes de retirarla de noche.",
+        "En CNAF, según el estudio de validación de Roca 2019 en neumonía (no es una guía): un índice ROX ≥4,88 a las 2, 6 o 12 h se asocia a menor riesgo de intubación; ROX <2,85, <3,47 y <3,85 a las 2, 6 y 12 h predicen fracaso. ESICM 2023 considera no resuelto cuánto debe durar un intento de CNAF y si usar el ROX para decidir la intubación.",
+        "Tras un episodio de insuficiencia hipercápnica: tarjeta de alerta de oxígeno y mascarilla Venturi de 24 o 28%, educación y evaluación para VMNI domiciliaria si corresponde.",
+        "Al estabilizarse, bajar el O2 hasta 2 L/min por cánula (1 L/min o Venturi 24% si hay riesgo de hipercapnia) antes de suspenderlo."
+      ],
+      "fuente": [
+        "btsics2016",
+        "bts2017",
+        "rox2019",
+        "esicm2023"
+      ],
+      "seccion": "BTS/ICS 2016 recomendaciones 3, 30-31 y figura 1, cuadro 4; BTS 2017 recomendaciones G2 y U3; Roca 2019; ESICM 2023 dominio 3"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-01",
+      "enunciado": "Hombre de 45 años sin enfermedad pulmonar previa, hospitalizado por neumonía, con SpO2 de 89% respirando aire ambiente. Según la BTS, ¿cuál es el rango meta de saturación al indicar oxígeno?",
+      "alternativas": [
+        {
+          "texto": "88-92%",
+          "explicacion": "Es la meta para pacientes con riesgo de insuficiencia respiratoria hipercápnica, que este paciente no tiene."
+        },
+        {
+          "texto": "90-94%",
+          "explicacion": "No es un rango propuesto por la guía para el paciente agudo."
+        },
+        {
+          "texto": "94-98%",
+          "explicacion": "Correcta. Es el rango recomendado para el paciente agudo sin riesgo de hipercapnia."
+        },
+        {
+          "texto": "Sobre 98%",
+          "explicacion": "La hiperoxemia no se busca y se ha asociado a mayor mortalidad en algunos grupos."
+        },
+        {
+          "texto": "Sobre 90%, sin límite superior",
+          "explicacion": "La guía fija un límite superior para evitar la hiperoxemia."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "bts2017",
+        "seccion": "Recomendación A2",
+        "respaldo": "La guía recomienda un rango meta de saturación de 94-98% para los pacientes agudos que no tienen riesgo de insuficiencia respiratoria hipercápnica.",
+        "cita": "The recommended target saturation range for acutely ill patients not at risk of hypercapnic respiratory failure is 94–98%",
+        "enlace": "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+      },
+      "puntoClave": "Paciente agudo sin riesgo de hipercapnia: SatO2 meta 94-98%."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-02",
+      "enunciado": "Mujer de 72 años con EPOC conocida, que consulta por disnea y expectoración purulenta. SpO2 84% con aire. Aún no hay gases arteriales. Según la BTS, ¿qué meta de saturación corresponde mientras tanto?",
+      "alternativas": [
+        {
+          "texto": "94-98%, igual que cualquier paciente agudo",
+          "explicacion": "En EPOC esa meta arriesga hipercapnia inducida por O2."
+        },
+        {
+          "texto": "88-92%, hasta tener los gases",
+          "explicacion": "Correcta. En EPOC y otros con riesgo de hipercapnia se sugiere 88-92% mientras llegan los gases."
+        },
+        {
+          "texto": "85-88%, para no suprimir el estímulo respiratorio",
+          "explicacion": "Es más baja que la recomendada y la causa principal de la hipercapnia por O2 no es la pérdida del estímulo hipóxico."
+        },
+        {
+          "texto": "Sobre 95% con mascarilla con reservorio",
+          "explicacion": "El reservorio a alto flujo se reserva para enfermedad crítica; en EPOC sin enfermedad crítica se usa O2 controlado."
+        },
+        {
+          "texto": "No dar O2 hasta conocer la PaCO2",
+          "explicacion": "Nunca se retiene el O2 en un paciente hipoxémico para obtener exámenes."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "bts2017",
+        "seccion": "Recomendación A3",
+        "respaldo": "En la mayoría de los pacientes con EPOC u otros factores de riesgo de insuficiencia hipercápnica, se sugiere un rango meta de 88-92% mientras no estén los gases (grado A para EPOC).",
+        "cita": "a target saturation range of 88–92% is suggested pending the availability of blood gas results",
+        "enlace": "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+      },
+      "puntoClave": "EPOC u otro riesgo de hipercapnia: SatO2 88-92% hasta tener gases."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-03",
+      "enunciado": "Hombre de 60 años con miastenia gravis en crisis. Gases arteriales con aire ambiente: pH 7,31, PaCO2 58 mmHg, PaO2 72 mmHg, HCO3 28 mEq/L; SpO2 94%. ¿Cómo se clasifica su insuficiencia respiratoria?",
+      "alternativas": [
+        {
+          "texto": "No tiene insuficiencia respiratoria porque la saturación es normal",
+          "explicacion": "La saturación normal no excluye la falla ventilatoria: la PaCO2 está elevada."
+        },
+        {
+          "texto": "Tipo 1, porque la PaO2 es menor de 80 mmHg",
+          "explicacion": "La tipo 1 exige PaO2 <60 mmHg con PaCO2 normal o baja."
+        },
+        {
+          "texto": "Tipo 2, aunque la saturación esté en rango normal",
+          "explicacion": "Correcta. PaCO2 sobre 46 mmHg define hipercapnia e insuficiencia tipo 2 aun con SpO2 normal."
+        },
+        {
+          "texto": "Mixta, porque coexisten hipoxemia y acidosis metabólica",
+          "explicacion": "La PaO2 no es <60 mmHg y la acidosis es respiratoria, no metabólica."
+        },
+        {
+          "texto": "Tipo 2 crónica compensada",
+          "explicacion": "El pH <7,35 indica acidosis respiratoria aguda o agudizada, no compensada."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "bts2017",
+        "seccion": "Sección 3.3 (hipercapnia e insuficiencia tipo 2)",
+        "respaldo": "Hay hipercapnia cuando la PaCO2 supera el rango normal de 34-46 mmHg, y estos pacientes tienen insuficiencia respiratoria tipo 2 aunque la saturación sea normal.",
+        "cita": "Hypercapnia is present when the PaCO2 is above the normal range of 4.6–6.1 kPa (34–46 mm Hg)",
+        "enlace": "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+      },
+      "puntoClave": "PaCO2 >46 mmHg = tipo 2, aunque la SpO2 sea normal."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-04",
+      "enunciado": "Según la BTS, ¿qué concentración de oxígeno entrega aproximadamente una mascarilla con reservorio (no reinhalación) a 15 L/min?",
+      "alternativas": [
+        {
+          "texto": "24-28%",
+          "explicacion": "Corresponde a mascarillas Venturi de baja concentración."
+        },
+        {
+          "texto": "35-40%",
+          "explicacion": "Es una concentración media, propia de Venturi o mascarilla simple."
+        },
+        {
+          "texto": "100% fija, independiente del patrón respiratorio",
+          "explicacion": "La concentración es variable y depende del ajuste de la mascarilla y del patrón respiratorio."
+        },
+        {
+          "texto": "60-90%",
+          "explicacion": "Correcta. A 15 L/min entrega entre 60% y 90%, según el ajuste y el patrón respiratorio."
+        },
+        {
+          "texto": "40-50%",
+          "explicacion": "Subestima la concentración que logra a 15 L/min."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "bts2017",
+        "seccion": "Sección 10 (mascarilla con reservorio)",
+        "respaldo": "La mascarilla con reservorio a 15 L/min entrega O2 entre 60% y 90%; la concentración varía con el ajuste de la mascarilla y el patrón respiratorio.",
+        "cita": "delivers oxygen at concentrations between 60% and 90% when used at a flow rate of 15 L/min",
+        "enlace": "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+      },
+      "puntoClave": "Reservorio a 15 L/min: 60-90%, variable; de elección en el paciente crítico al inicio."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-05",
+      "enunciado": "Según la guía ESICM 2023, ¿cuál de estos efectos fisiológicos de la cánula nasal de alto flujo (CNAF) es correcto?",
+      "alternativas": [
+        {
+          "texto": "Genera PEEP de 10-15 cmH2O, equivalente a la de una VMNI binivelada",
+          "explicacion": "La PEEP que genera es baja, de 3-5 cmH2O según el flujo y el patrón respiratorio."
+        },
+        {
+          "texto": "Disminuye el espacio muerto anatómico y genera PEEP de 3-5 cmH2O",
+          "explicacion": "Correcta. Además entrega flujos de hasta 60 L/min con FiO2 más estable que el O2 convencional."
+        },
+        {
+          "texto": "Entrega flujos máximos de 15 L/min sin humidificación",
+          "explicacion": "Eso describe al O2 convencional; la CNAF llega a 60 L/min, calentado y humidificado."
+        },
+        {
+          "texto": "Su FiO2 es más variable que la de la mascarilla simple",
+          "explicacion": "A flujos altos la FiO2 es más constante que con O2 convencional."
+        },
+        {
+          "texto": "Reduce la mortalidad frente al oxígeno convencional",
+          "explicacion": "Reduce la intubación, pero no se demostró menor mortalidad."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "esicm2023",
+        "seccion": "Dominio 3, antecedentes",
+        "respaldo": "La CNAF entrega O2 calentado y humidificado a flujos de hasta 60 L/min, con FiO2 más constante que el O2 convencional, menor espacio muerto anatómico y PEEP de 3-5 cmH2O según flujo y patrón respiratorio.",
+        "cita": "decrease anatomical dead space, and provide PEEP up to 3–5 cmH2O, depending on flow rate and breathing pattern",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+      },
+      "puntoClave": "CNAF: hasta 60 L/min, FiO2 estable, lava espacio muerto, PEEP 3-5 cmH2O."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-06",
+      "enunciado": "En un paciente con insuficiencia respiratoria hipercápnica aguda, ¿cuál de estas situaciones indica intubación en vez de VMNI según la guía BTS/ICS?",
+      "alternativas": [
+        {
+          "texto": "pH de 7,24 en un paciente alerta",
+          "explicacion": "La acidosis grave sola no impide un intento de VMNI en un lugar con acceso inmediato a intubación."
+        },
+        {
+          "texto": "Edad de 86 años",
+          "explicacion": "La edad avanzada por sí sola no excluye un intento de VMNI."
+        },
+        {
+          "texto": "Quemaduras faciales que impiden ajustar una interfaz",
+          "explicacion": "Correcta. Cuando es imposible poner o usar una interfaz no invasiva, se indica intubación."
+        },
+        {
+          "texto": "Obesidad con IMC de 42 kg/m2",
+          "explicacion": "La obesidad-hipoventilación se maneja con VMNI con los mismos criterios que la EPOC."
+        },
+        {
+          "texto": "Frecuencia respiratoria de 26/min al iniciar el soporte ventilatorio",
+          "explicacion": "La taquipnea es parte de la indicación de VMNI, no una contraindicación."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "btsics2016",
+        "seccion": "Recomendación 34 y figura 1",
+        "respaldo": "La intubación está indicada cuando es imposible poner o usar una interfaz no invasiva, por ejemplo deformidad facial grave, obstrucción fija de vía aérea superior o quemaduras faciales.",
+        "cita": "Intubation is indicated in management of AHRF when it is impossible to fit/use a non-invasive interface",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800170/"
+      },
+      "puntoClave": "Contraindicación absoluta de VMNI: no se puede usar interfaz (quemadura o deformidad facial, obstrucción fija de vía aérea alta)."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-07",
+      "enunciado": "Hombre de 66 años con EPOC exacerbada, alerta y cooperador, con pH 7,22 y PaCO2 82 mmHg pese a broncodilatadores, corticoides y O2 controlado. Está en una unidad con intensivista disponible. Según la BTS/ICS, ¿qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Intubar de inmediato porque el pH es menor de 7,25 y la PaCO2 supera 80",
+          "explicacion": "La acidosis grave por sí sola no impide un intento de VMNI con acceso inmediato a intubación."
+        },
+        {
+          "texto": "Intento de VMNI en un lugar con acceso inmediato a intubación",
+          "explicacion": "Correcta. Es la conducta que plantea la guía en acidosis grave sin otras contraindicaciones."
+        },
+        {
+          "texto": "Subir el O2 hasta SatO2 de 96% y repetir gases",
+          "explicacion": "La meta en insuficiencia hipercápnica es 88-92%; más O2 empeora la hipercapnia."
+        },
+        {
+          "texto": "CNAF como primera opción",
+          "explicacion": "En EPOC con IRA hipercápnica la ERS sugiere probar VMNI antes que CNAF."
+        },
+        {
+          "texto": "Bicarbonato EV hasta pH mayor de 7,30",
+          "explicacion": "La acidosis es respiratoria; se trata con ventilación, no con bicarbonato."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "btsics2016",
+        "seccion": "Recomendación 26",
+        "respaldo": "La acidosis grave por sí sola no impide un intento de VMNI, siempre que sea en un área con personal capaz de intubar de forma segura y rápida (grado B).",
+        "cita": "Severe acidosis alone does not preclude a trial of NIV in an appropriate area",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800170/"
+      },
+      "puntoClave": "pH bajo solo no contraindica VMNI: intentarla donde se pueda intubar de inmediato."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-08",
+      "enunciado": "Mujer de 70 años con EPOC exacerbada en VMNI hace 2 h. Se ajustó la mascarilla, se corrigió la fuga y se subió la IPAP a 25 cmH2O. Gases de control: pH 7,20 (inicial 7,27), PaCO2 88 mmHg; está más somnolienta. ¿Qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Mantener la VMNI y repetir gases en 4 h",
+          "explicacion": "La acidosis empeora pese a VMNI optimizada; esperar retrasa la ventilación invasiva."
+        },
+        {
+          "texto": "Subir la FiO2 hasta SatO2 mayor de 96%",
+          "explicacion": "La meta en VMNI es 88-92%; más O2 no corrige la hipoventilación."
+        },
+        {
+          "texto": "Cambiar a CNAF a 60 L/min",
+          "explicacion": "La CNAF no sustituye la ventilación en una acidosis hipercápnica que empeora."
+        },
+        {
+          "texto": "Intubar y conectar a ventilación mecánica invasiva",
+          "explicacion": "Correcta. Acidosis persistente o que empeora pese a VMNI optimizada indica ventilación invasiva."
+        },
+        {
+          "texto": "Agregar sedación en infusión para mejorar la tolerancia",
+          "explicacion": "La sedación en infusión solo en UCI y con monitoreo; aquí no resuelve una falla que empeora."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "btsics2016",
+        "seccion": "Recomendación 32",
+        "respaldo": "Debe considerarse la ventilación invasiva si la acidosis persiste o empeora pese a los intentos de optimizar la VMNI (grado A); la VMNI no debe retrasar la intubación cuando esta es más apropiada.",
+        "cita": "IMV should be considered if there is persistent or deteriorating acidosis despite attempts to optimise delivery of NIV",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800170/"
+      },
+      "puntoClave": "Acidosis que persiste o empeora con VMNI bien optimizada: intubar."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 68 años con EPOC severa, derivada desde el SAPU por disnea de 3 días y expectoración purulenta. Tras broncodilatadores, corticoide sistémico y O2 por Venturi 28%: alerta, FR 28/min, SpO2 90%. Gases arteriales: pH 7,29, PaCO2 66 mmHg, PaO2 61 mmHg. Radiografía de tórax sin condensación. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Iniciar VMNI binivelada",
+          "explicacion": "Correcta. pH <7,35 y PaCO2 >6,5 kPa (~49 mmHg) que persisten pese a tratamiento médico óptimo indican VMNI."
+        },
+        {
+          "texto": "Intubación orotraqueal inmediata",
+          "explicacion": "Está alerta, sin paro ni contraindicación de VMNI; la intubación queda para el fracaso de la VMNI."
+        },
+        {
+          "texto": "Cambiar a mascarilla con reservorio",
+          "explicacion": "Más O2 no corrige la acidosis respiratoria y puede empeorar la hipercapnia; la meta es 88-92%."
+        },
+        {
+          "texto": "Iniciar CNAF a 50 L/min",
+          "explicacion": "En EPOC con IRA hipercápnica se sugiere probar VMNI antes que CNAF."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "btsics2016",
+        "seccion": "Recomendación 25",
+        "respaldo": "La VMNI debe iniciarse cuando un pH <7,35 y una PaCO2 >6,5 kPa persisten o aparecen pese a tratamiento médico óptimo (grado A).",
+        "cita": "NIV should be started when pH <7.35 and pCO2 >6.5 kPa persist or develop despite optimal medical therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800170/"
+      },
+      "puntoClave": "EPOC con pH <7,35 y PaCO2 >~49 mmHg tras tratamiento óptimo: VMNI."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 54 años, sin antecedentes respiratorios, con neumonía multilobar. Recibe O2 por mascarilla con reservorio a 15 L/min: SpO2 89%, FR 32/min, alerta, sin uso de musculatura accesoria marcado. PA 118/72 mmHg. Gases: pH 7,46, PaCO2 31 mmHg, PaO2 57 mmHg. Según la guía ERS 2022, la conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Cambiar a Venturi al 40%",
+          "explicacion": "Entrega menos O2 que el reservorio que ya fracasa en lograr la meta."
+        },
+        {
+          "texto": "Iniciar cánula nasal de alto flujo",
+          "explicacion": "Correcta. En IRA hipoxémica la ERS sugiere CNAF sobre O2 convencional y sobre VMNI; la BTS la plantea como alternativa al reservorio."
+        },
+        {
+          "texto": "Iniciar VMNI binivelada",
+          "explicacion": "La ERS 2022 sugiere CNAF sobre VMNI en IRA hipoxémica (la ESICM 2023 no se pronuncia entre ambas)."
+        },
+        {
+          "texto": "Intubación orotraqueal inmediata en UCI",
+          "explicacion": "Está alerta y sin fatiga ni inestabilidad; corresponde primero soporte no invasivo con vigilancia estrecha."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ers2022",
+        "seccion": "Resumen (recomendaciones 1 y 2)",
+        "respaldo": "La ERS sugiere CNAF sobre O2 convencional y sobre VMNI en la IRA hipoxémica. La BTS 2017 la considera alternativa a la mascarilla con reservorio sin hipercapnia, y la ESICM 2023 la recomienda sobre el O2 convencional, sin pronunciarse entre CNAF y VMNI.",
+        "cita": "suggesting the use of 1) HFNC over COT in hypoxaemic ARF; 2) HFNC over NIV in hypoxaemic ARF",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/34649974/"
+      },
+      "puntoClave": "IRA hipoxémica sin hipercapnia que no logra la meta: CNAF."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 61 años con neumonía grave, en CNAF hace 12 h (flujo 60 L/min, FiO2 0,8). SpO2 88%, FR 40/min, uso de musculatura accesoria y respiración paradojal. PA 110/65 mmHg, lúcida. Índice ROX a las 2 h: 3,1; ahora: 2,75. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Mantener CNAF y recalcular el índice ROX en 6 h",
+          "explicacion": "En el estudio de validación del ROX (Roca 2019), <3,85 a las 12 h predijo fracaso; con fatiga, insistir retrasa la intubación."
+        },
+        {
+          "texto": "Subir la FiO2 a 1,0 y mantener CNAF",
+          "explicacion": "No cambia el pronóstico de fracaso y prolonga un soporte que ya fracasa."
+        },
+        {
+          "texto": "Intubación y ventilación mecánica invasiva",
+          "explicacion": "Correcta. ROX bajo y en descenso con signos de fatiga indican fracaso de la CNAF; no se debe retrasar la intubación."
+        },
+        {
+          "texto": "Cambiar a VMNI con presión de soporte alta",
+          "explicacion": "En IRA hipoxémica la VMNI arriesga retrasar la intubación y causar lesión pulmonar autoinfligida."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "rox2019",
+        "seccion": "Resumen (resultados)",
+        "respaldo": "Estudio de validación (no es guía): en neumonía tratada con CNAF, un ROX menor de 2,85, 3,47 y 3,85 a las 2, 6 y 12 h, respectivamente, predijo fracaso de la CNAF. ESICM 2023 considera no resuelto si usar el ROX para decidir la intubación y advierte que la VMNI en IRA hipoxémica puede retrasar la intubación.",
+        "cita": "A ROX less than 2.85, less than 3.47, and less than 3.85 at 2, 6, and 12 hours",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/30576221/"
+      },
+      "puntoClave": "ROX = (SpO2/FiO2)/FR; <3,85 a las 12 h con fatiga: intubar sin demora."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 74 años con EPOC severa (VEF1 28%), trasladado en ambulancia con mascarilla con reservorio a 15 L/min por disnea. En urgencias está somnoliento, abre los ojos al llamado, SpO2 99%, FR 12/min, PA 150/90 mmHg. Glicemia capilar 112 mg/dL. ¿Qué examen solicita en primer lugar?",
+      "alternativas": [
+        {
+          "texto": "Tomografía computada de cerebro",
+          "explicacion": "La somnolencia en un EPOC con O2 a alto flujo sugiere primero hipercapnia; la TC no la descarta."
+        },
+        {
+          "texto": "Gases arteriales",
+          "explicacion": "Correcta. Somnolencia en un paciente con riesgo de hipercapnia que recibe O2 exige gases para medir pH y PaCO2."
+        },
+        {
+          "texto": "Radiografía de tórax",
+          "explicacion": "Útil para la causa, pero no define si hay acidosis hipercápnica que requiera ventilación."
+        },
+        {
+          "texto": "Péptido natriurético tipo B",
+          "explicacion": "No aclara el compromiso de conciencia ni la retención de CO2."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "bts2017",
+        "seccion": "Recomendación C3",
+        "respaldo": "Se deben medir gases en todo paciente con factores de riesgo de insuficiencia hipercápnica que presenta disnea, caída de la saturación, somnolencia u otros signos de retención de CO2.",
+        "cita": "Any patient with risk factors for hypercapnic respiratory failure who develops acute breathlessness, deteriorating oxygen saturation, drowsiness",
+        "enlace": "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+      },
+      "puntoClave": "EPOC somnoliento con O2: gases arteriales; la SpO2 normal no descarta hipercapnia."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-e01",
+      "tipo": "vf",
+      "afirmacion": "En la crisis asmática con insuficiencia respiratoria hipercápnica, la BTS/ICS recomienda un intento de VMNI antes de intubar.",
+      "verdadero": false,
+      "explicacion": "Falso. La guía indica no usar VMNI en asma aguda con hipercapnia.",
+      "fuente": {
+        "ref": "btsics2016",
+        "seccion": "Recomendación 39",
+        "respaldo": "La VMNI no debe usarse en exacerbaciones agudas de asma con insuficiencia respiratoria hipercápnica (grado C).",
+        "cita": "NIV should not be used in patients with acute asthma exacerbations and AHRF",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800170/"
+      },
+      "puntoClave": "Asma aguda con hipercapnia: no VMNI."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-e02",
+      "tipo": "vf",
+      "afirmacion": "En un shunt puro, como una malformación arteriovenosa pulmonar, el oxígeno suplementario sube muy poco la PaO2.",
+      "verdadero": true,
+      "explicacion": "Verdadero. La sangre del shunt no pasa por alvéolos ventilados; solo aumenta el O2 disuelto de las unidades ventiladas.",
+      "fuente": {
+        "ref": "bts2017",
+        "seccion": "Sección 5.2 (oxigenoterapia y shunt)",
+        "respaldo": "La oxigenoterapia sube la PAO2 y solo es efectiva si hay unidades con alguna ventilación; en el shunt puro es inefectiva.",
+        "cita": "Oxygen therapy is ineffective if there is a pure shunt",
+        "enlace": "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+      },
+      "puntoClave": "El shunt no corrige con O2: necesita reclutar alvéolos (presión positiva)."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-e03",
+      "tipo": "vf",
+      "afirmacion": "En IRA hipoxémica no cardiogénica ni por EPOC, la ESICM recomienda CNAF sobre oxigenoterapia convencional porque reduce la intubación, aunque no demostró menor mortalidad.",
+      "verdadero": true,
+      "explicacion": "Verdadero. Recomendación fuerte para reducir intubación; para mortalidad no hay recomendación (evidencia de no efecto).",
+      "fuente": {
+        "ref": "esicm2023",
+        "seccion": "Recomendación 3.1",
+        "respaldo": "Se recomienda CNAF frente a O2 convencional en IRA hipoxémica no cardiogénica ni por EPOC para reducir el riesgo de intubación; no hay recomendación respecto a la mortalidad.",
+        "cita": "receive HFNO as compared to conventional oxygen therapy to reduce the risk of intubation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+      },
+      "puntoClave": "CNAF vs O2 convencional: menos intubación, igual mortalidad."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-e04",
+      "tipo": "vf",
+      "afirmacion": "En una mascarilla Venturi, subir el flujo de oxígeno aumenta la FiO2 entregada.",
+      "verdadero": false,
+      "explicacion": "Falso. Aumenta el flujo total de gas, no la concentración; para cambiar la FiO2 se cambia la válvula.",
+      "fuente": {
+        "ref": "bts2017",
+        "seccion": "Recomendaciones G (Venturi con FR >30)",
+        "respaldo": "Con FR >30 se usa un flujo mayor al mínimo del Venturi para compensar el flujo inspiratorio; subir el flujo no aumenta la concentración de O2 entregada.",
+        "cita": "Increasing the oxygen flow rate into a Venturi mask does not increase the concentration of oxygen which is delivered.",
+        "enlace": "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+      },
+      "puntoClave": "Venturi: FiO2 fija por la válvula; el flujo solo compensa la taquipnea."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-e05",
+      "tipo": "cifra",
+      "texto": "La insuficiencia respiratoria tipo 1 se define por una PaO2 menor de ___ mmHg con PaCO2 normal o baja.",
+      "correcta": "60",
+      "distractores": [
+        "55",
+        "70",
+        "80"
+      ],
+      "explicacion": "PaO2 <60 mmHg (8 kPa), equivalente a SaO2 de ~90%.",
+      "fuente": {
+        "ref": "bts2017",
+        "seccion": "Sección 3.2",
+        "respaldo": "La insuficiencia respiratoria tipo 1 se define como PaO2 <8 kPa o 60 mmHg (SaO2 ~90%) con PaCO2 normal o baja.",
+        "cita": "Type 1 respiratory failure, which is defined as PaO2<8 kPa or 60 mm Hg",
+        "enlace": "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+      },
+      "puntoClave": "Tipo 1: PaO2 <60 mmHg."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-e06",
+      "tipo": "cifra",
+      "texto": "En el estudio de validación del índice ROX (Roca 2019, pacientes con neumonía en CNAF), un ROX mayor o igual a ___ a las 2, 6 o 12 h se asoció a menor riesgo de intubación.",
+      "correcta": "4,88",
+      "distractores": [
+        "3,85",
+        "2,85",
+        "5,5"
+      ],
+      "explicacion": "ROX ≥4,88 se asoció a éxito; los cortes de fracaso son <2,85, <3,47 y <3,85 a las 2, 6 y 12 h.",
+      "fuente": {
+        "ref": "rox2019",
+        "seccion": "Resumen (resultados)",
+        "respaldo": "Un ROX ≥4,88 medido a las 2, 6 o 12 h del inicio de la CNAF se asoció de forma consistente a menor riesgo de intubación.",
+        "cita": "ROX greater than or equal to 4.88 measured at 2",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/30576221/"
+      },
+      "puntoClave": "ROX ≥4,88: probable éxito de la CNAF."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-e07",
+      "tipo": "cifra",
+      "texto": "Durante la VMNI por insuficiencia respiratoria hipercápnica aguda, el O2 se ajusta para una SaO2 de ___ %.",
+      "correcta": "88-92",
+      "distractores": [
+        "94-98",
+        "92-96",
+        "85-88"
+      ],
+      "explicacion": "Meta 88-92% en todas las causas de insuficiencia hipercápnica tratadas con VMNI.",
+      "fuente": {
+        "ref": "btsics2016",
+        "seccion": "Recomendación 4",
+        "respaldo": "El enriquecimiento con O2 se ajusta para lograr SaO2 de 88-92% en todas las causas de insuficiencia hipercápnica tratadas con VMNI (grado A).",
+        "cita": "Oxygen enrichment should be adjusted to achieve SaO2 88–92% in all causes of AHRF treated by NIV",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800170/"
+      },
+      "puntoClave": "VMNI hipercápnica: SaO2 88-92%."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada dispositivo con su rango de uso según la BTS.",
+      "pares": [
+        [
+          "Cánula nasal",
+          "2-6 L/min"
+        ],
+        [
+          "Mascarilla simple",
+          "5-10 L/min"
+        ],
+        [
+          "Mascarilla con reservorio",
+          "15 L/min, FiO2 60-90%"
+        ],
+        [
+          "Venturi",
+          "FiO2 fija 24-60%"
+        ]
+      ],
+      "explicacion": "La mascarilla simple bajo 5 L/min causa reinhalación de CO2; el Venturi da FiO2 fija según la válvula.",
+      "fuente": {
+        "ref": "bts2017",
+        "seccion": "Sección 10.5.4 (dispositivos en emergencias)",
+        "respaldo": "La cánula nasal se ajusta entre 2 y 6 L/min, la mascarilla simple entre 5 y 10 L/min, el reservorio se usa a 15 L/min y el Venturi entrega FiO2 constante de 24 a 60%.",
+        "cita": "simple face masks should be adjusted between 5 and 10 L/min to achieve the desired target saturation.",
+        "enlace": "https://thorax.bmj.com/content/72/Suppl_1/ii1"
+      },
+      "puntoClave": "Mascarilla simple: nunca bajo 5 L/min."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada escenario con la sugerencia de la guía ERS 2022 de CNAF.",
+      "pares": [
+        [
+          "IRA hipoxémica",
+          "CNAF sobre VMNI"
+        ],
+        [
+          "Postoperatorio con bajo riesgo pulmonar",
+          "CNAF u O2 convencional, indistintamente"
+        ],
+        [
+          "Postoperatorio con alto riesgo pulmonar",
+          "CNAF o VMNI, indistintamente"
+        ],
+        [
+          "Extubación con alto riesgo de fracaso",
+          "VMNI sobre CNAF"
+        ]
+      ],
+      "explicacion": "Las ocho recomendaciones de la ERS 2022 son condicionales. Además sugiere CNAF en las pausas de la VMNI y probar VMNI antes de CNAF en EPOC hipercápnica.",
+      "fuente": {
+        "ref": "ers2022",
+        "seccion": "Resumen (recomendaciones 1-8)",
+        "respaldo": "La ERS sugiere CNAF sobre O2 convencional y sobre VMNI en IRA hipoxémica, CNAF u O2 convencional en postoperatorio de bajo riesgo, CNAF o VMNI en postoperatorio de alto riesgo y VMNI sobre CNAF en extubación de alto riesgo.",
+        "cita": "suggesting the use of 1) HFNC over COT in hypoxaemic ARF; 2) HFNC over NIV in hypoxaemic ARF",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/34649974/"
+      },
+      "puntoClave": "Hipoxémica: CNAF; hipercápnica o extubación de alto riesgo: VMNI."
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de la EPOC exacerbada con hipercapnia según la BTS/ICS.",
+      "pasos": [
+        "Tratamiento médico óptimo con O2 controlado a 88-92%",
+        "Gases arteriales tras el tratamiento inicial",
+        "VMNI si persisten pH <7,35 y PaCO2 >6,5 kPa",
+        "Revisar interfaz, fuga y parámetros si no mejora",
+        "Intubar si la acidosis persiste o empeora"
+      ],
+      "explicacion": "La VMNI se agrega a un tratamiento médico óptimo, y antes de declararla fallida se corrigen los problemas técnicos.",
+      "fuente": {
+        "ref": "btsics2016",
+        "seccion": "Recomendaciones 24, 25, 30 y 32",
+        "respaldo": "El manejo inicial es tratamiento médico óptimo con SatO2 88-92%; la VMNI se inicia si la acidosis hipercápnica persiste; si empeora se revisa la VMNI y, si sigue, se pasa a ventilación invasiva.",
+        "cita": "For most patients with AECOPD, the initial management should be optimal medical therapy and targeting an oxygen saturation of 88–92%",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4800170/"
+      },
+      "puntoClave": "EPOC hipercápnico: tratamiento óptimo, gases, VMNI, optimizar, intubar."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-t01",
+      "frente": "¿Fórmula del índice ROX?",
+      "reverso": "(SpO2/FiO2) dividido por la frecuencia respiratoria.",
+      "ref": "rox2019"
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-t02",
+      "frente": "¿Valores de ROX que predicen fracaso de la CNAF?",
+      "reverso": "<2,85 a las 2 h, <3,47 a las 6 h y <3,85 a las 12 h (estudio Roca 2019, no guía).",
+      "ref": "rox2019"
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-t03",
+      "frente": "¿Contraindicaciones absolutas de VMNI (BTS/ICS)?",
+      "reverso": "Deformidad facial grave, quemaduras faciales y obstrucción fija de la vía aérea superior.",
+      "ref": "btsics2016"
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-t04",
+      "frente": "¿Parámetros iniciales de VMNI en EPOC (BTS/ICS)?",
+      "reverso": "EPAP 3 cmH2O; IPAP 15 (20 si pH <7,25), subir a 20-30 en 10-30 min.",
+      "ref": "btsics2016"
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-t05",
+      "frente": "¿Mecanismo principal de la hipercapnia inducida por O2?",
+      "reverso": "Empeoramiento de la relación V/Q; luego menor estímulo ventilatorio y efecto Haldane.",
+      "ref": "bts2017"
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-t06",
+      "frente": "¿Dispositivo inicial en shock, sepsis o trauma mayor?",
+      "reverso": "Mascarilla con reservorio a 15 L/min, meta SatO2 94-98%.",
+      "ref": "bts2017"
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-t07",
+      "frente": "¿Señales de alarma durante la VMNI?",
+      "reverso": "pH <7,25 con VMNI óptima, FR >25 persistente, confusión o angustia nueva.",
+      "ref": "btsics2016"
+    },
+    {
+      "id": "uci-insuficiencia-respiratoria-oxigenoterapia-t08",
+      "frente": "¿Cuándo usar CPAP según la BTS?",
+      "reverso": "Edema pulmonar cardiogénico que no responde al tratamiento estándar, con O2 para SatO2 94-98%.",
+      "ref": "bts2017"
+    }
+  ]
+}

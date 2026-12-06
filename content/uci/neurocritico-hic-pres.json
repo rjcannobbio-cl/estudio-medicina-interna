@@ -1,0 +1,839 @@
+{
+  "id": "uci-neurocritico-hic-pres",
+  "especialidad": "Medicina intensiva",
+  "tema": "Neurocrítico: hipertensión intracraneal y PRES",
+  "orden": 12,
+  "fuentes": [
+    {
+      "id": "btf2016",
+      "sociedad": "Brain Trauma Foundation",
+      "guia": "Guidelines for the Management of Severe Traumatic Brain Injury, 4th Edition (2016; resumen ejecutivo publicado en Neurosurgery 2017;80:6-15). Avalada por AANS y CNS",
+      "anio": 2016,
+      "url": "https://braintrauma.org/s/Management_of_Severe_TBI_4th_Edition.pdf"
+    },
+    {
+      "id": "sibicc2019",
+      "sociedad": "SIBICC (Seattle International Severe Traumatic Brain Injury Consensus Conference)",
+      "guia": "A management algorithm for patients with intracranial pressure monitoring: the Seattle International Severe Traumatic Brain Injury Consensus Conference (Intensive Care Med 2019;45:1783-1794)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863785/"
+    },
+    {
+      "id": "ncs2020",
+      "sociedad": "Neurocritical Care Society",
+      "guia": "Guidelines for the Acute Treatment of Cerebral Edema in Neurocritical Care Patients (Neurocrit Care 2020;32:647-666)",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7272487/"
+    },
+    {
+      "id": "pres2017",
+      "sociedad": "Revisión (J Neurol); el PRES no tiene guía de práctica clínica formal",
+      "guia": "Fischer M, Schmutzhard E. Posterior reversible encephalopathy syndrome (J Neurol 2017;264:1608-1616)",
+      "anio": 2017,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5533845/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La presión de perfusión cerebral (PPC) es la diferencia entre la presión arterial media y la presión intracraneal (PIC); solo puede calcularse si se mide la PIC. La autorregulación mantiene constante el flujo cerebral pese a cambios de presión: vasodilata cuando la presión baja y vasoconstriñe cuando sube; en personas sanas opera con PPC entre ~50 y 150 mmHg. Si la PIC sube y la PAM no cambia, la PPC cae; por debajo del límite inferior de autorregulación el cerebro queda expuesto a isquemia. En el PRES (síndrome de encefalopatía posterior reversible) hay dos teorías: un alza brusca de la PA sobre el límite superior de autorregulación causa hiperperfusión, rotura de la barrera hematoencefálica y edema vasogénico; o toxinas endógenas (preeclampsia, sepsis) o exógenas (inmunosupresores, quimioterapia) dañan el endotelio. Las regiones posteriores, con menor inervación simpática, son las más vulnerables.",
+      "esquema": [
+        "Lesión encefálica (TEC, hemorragia, edema)",
+        "PIC alta: cae la PPC (PAM − PIC)",
+        "Bajo el límite de autorregulación: isquemia",
+        "PRES: PA sobre el límite superior o daño endotelial: edema vasogénico posterior"
+      ],
+      "fuente": [
+        "btf2016",
+        "pres2017"
+      ],
+      "seccion": "BTF 2016: capítulo 17 (umbrales de PPC). Fischer 2017: pathophysiology"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Hipertensión intracraneal en TEC grave: tratar la PIC sobre 22 mmHg, porque valores mayores se asocian a más mortalidad (BTF 2016, nivel IIB). La decisión combina PIC, clínica y TC (nivel III).",
+        "Monitorizar PIC (BTF, recomendación de la 3ª edición que la 4ª mantiene pese a no alcanzar el estándar actual de evidencia): TEC rescatable con Glasgow 3-8 tras reanimar y TC anormal (hematomas, contusiones, edema, herniación o cisternas basales comprimidas). Con TC normal, si hay ≥2 de: edad >40 años, postura motora uni o bilateral, PAS <90 mmHg.",
+        "PRES, clínica: inicio agudo o subagudo (horas a semanas) con encefalopatía, convulsiones (~2/3; estado epiléptico en 3-13%), alteraciones visuales (~2/3: baja de agudeza, hemianopsia, ceguera cortical, alucinaciones visuales), cefalea, náuseas y vómitos; déficit focal en 5-15%. Cerca de 40% requiere UCI.",
+        "PRES, contextos: PA elevada en la mayoría, aunque ~30% tiene PA normal o levemente alta; (pre)eclampsia, sepsis, falla renal (55%), autoinmunidad, trasplante con inhibidores de calcineurina (tacrolimus) y antiangiogénicos (bevacizumab, sunitinib, sorafenib).",
+        "PRES, criterios propuestos (Fugate): síntomas neurológicos agudos, edema vasogénico (focal) en la neuroimagen y reversibilidad clínica o radiológica. Es en gran parte un diagnóstico de exclusión; el diferencial principal es el síndrome de vasoconstricción cerebral reversible."
+      ],
+      "fuente": [
+        "btf2016",
+        "pres2017"
+      ],
+      "seccion": "BTF 2016: Tablas 2 y 3 (umbrales de PIC, monitorización de PIC). Fischer 2017: clinical presentation y diagnostics"
+    },
+    "estudio": {
+      "puntos": [
+        "En PRES la RM es el examen más importante: hiperintensidad en T2/FLAIR por edema vasogénico, de predominio parieto-occipital (~70%), subcortical y bihemisférica aunque puede ser asimétrica; también patrón de surco frontal o de territorio limítrofe. El ADC aumentado es característico; la restricción extensa (ADC bajo) sugiere infarto y peor pronóstico. Refuerzo con contraste en ~20% y microsangrados en ~65%, sin relación clara con la gravedad.",
+        "La TC muestra edema vasogénico bihemisférico, pero la RM es más sensible.",
+        "EEG si se sospechan crisis no convulsivas o estado epiléptico. La punción lumbar sirve para excluir encefalitis o compromiso leptomeníngeo; en PRES suele mostrar proteína levemente alta sin pleocitosis.",
+        "En TEC grave con monitor de PIC (SIBICC, nivel 0): línea arterial para PA continua; se recomienda además CVC y capnografía. Si la PIC no responde, considerar EEG por crisis subclínicas."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Indicación",
+          "Hallazgo relevante"
+        ],
+        "filas": [
+          [
+            "TC de cerebro",
+            "TEC grave; sospecha de PRES",
+            "Lesiones que indican monitorizar PIC; edema bihemisférico"
+          ],
+          [
+            "Monitor de PIC (DVE o intraparenquimatoso)",
+            "TEC rescatable, Glasgow 3-8 y TC anormal",
+            "PIC >22 mmHg; el DVE permite drenar LCR"
+          ],
+          [
+            "RM con FLAIR y difusión (ADC)",
+            "Sospecha de PRES",
+            "Edema vasogénico parieto-occipital con ADC aumentado"
+          ],
+          [
+            "EEG",
+            "PRES; HIC sin causa clara",
+            "Crisis no convulsivas, estado epiléptico"
+          ],
+          [
+            "Punción lumbar",
+            "PRES con duda diagnóstica",
+            "Excluir encefalitis; proteína levemente alta sin pleocitosis"
+          ],
+          [
+            "Magnesio y albúmina séricos",
+            "PRES",
+            "Hipomagnesemia en las primeras 48 h; albúmina baja"
+          ]
+        ]
+      },
+      "fuente": [
+        "pres2017",
+        "btf2016",
+        "sibicc2019"
+      ],
+      "seccion": "Fischer 2017: diagnostics, neuroimaging, Tabla 1. BTF 2016: Tablas 2 y 3. SIBICC 2019: Fig. 1 y Tier-one"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Nivel 0 SIBICC (con monitor de PIC, cualquiera sea su valor): UCI, intubación y ventilación mecánica, examen neurológico y pupilar seriado, cabecera a 30-45°, analgesia y sedación no dirigidas a la PIC, evitar fiebre (temperatura central >38 °C), considerar anticonvulsivante solo por 1 semana (salvo otra indicación), PPC ≥60 mmHg, Hb >7 g/dL, evitar hiponatremia, cabeza en línea media y collar cervical no apretado, PA invasiva y SpO2 ≥94%.",
+        "Nivel 1 (PIC >22 mmHg): PPC 60-70 mmHg, más analgesia y sedación para bajar la PIC, PaCO2 en el límite bajo normal (35-38 mmHg), manitol en bolo (0,25-1 g/kg) o salino hipertónico en bolo, drenaje de LCR si hay DVE (si el sensor es parenquimatoso, considerar instalar un DVE), considerar EEG. Límites de SIBICC para ambos osmóticos: Na 155 mEq/L y osmolalidad 320 mOsm/kg (la NCS 2020 acepta Na hasta 155-160 mEq/L con salino hipertónico).",
+        "Nivel 2: hipocapnia leve (PaCO2 32-35 mmHg), bloqueo neuromuscular si hay respuesta en una prueba, y desafío de PAM (subir 10 mmHg por hasta 20 min) para evaluar la autorregulación y fijar la meta de PPC; si la autorregulación está intacta, subir la PPC con volumen o vasopresores baja la PIC.",
+        "Nivel 3: coma barbitúrico titulado al control de la PIC (sin pasar de la dosis que logra brote-supresión, evitando hipotensión), craniectomía descompresiva secundaria o hipotermia leve (35-36 °C).",
+        "No usar (SIBICC): manitol en infusión continua, osmoterapia programada cada 4-6 h, drenaje lumbar de LCR, furosemida, corticoides de rutina, hipotermia <35 °C, propofol en dosis altas para brote-supresión, PaCO2 <30 mmHg de rutina, PPC >90 mmHg.",
+        "BTF 2016: corticoides no recomendados (la metilprednisolona en dosis altas aumentó la mortalidad; nivel I); hipotermia profiláctica precoz no recomendada en lesión difusa; la craniectomía bifrontal no mejora el GOS-E a 6 meses en lesión difusa con PIC >20 mmHg refractaria, aunque baja la PIC y los días de UCI; si se hace, craniectomía frontotemporoparietal grande (≥12 × 15 cm); fenitoína para prevenir crisis tempranas (primeros 7 días), no las tardías; no hiperventilación profiláctica prolongada con PaCO2 ≤25 mmHg (la hiperventilación sirve solo como medida transitoria y se evita en las primeras 24 h; recomendación de la 3ª edición); PAS ≥100 mmHg entre 50 y 69 años y ≥110 mmHg entre 15-49 o >70 años.",
+        "NCS 2020: salino hipertónico sobre manitol como manejo inicial de la PIC elevada en TEC y en hemorragia intracerebral (condicional); en ACV isquémico, cualquiera de los dos; en TEC, manitol como alternativa si no se puede usar hipertónico. Cabecera a 30° (no más de 45°), hiperventilación breve para alzas agudas de PIC y derivación de LCR como adyuvantes. Corticoides contraindicados en hemorragia intracerebral.",
+        "PRES (Fischer 2017): tratamiento sintomático y de la causa. Antihipertensivo continuo con monitorización hemodinámica: bajar la PA ~25% de la basal y evitar fluctuaciones (no hay evidencia de que un control más estricto mejore la evolución). Anticonvulsivantes sin fármaco preferido. Retirar o reducir el fármaco gatillante (tacrolimus, quimioterapia). Evitar la hipomagnesemia y mantener el Mg en rango normal alto."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Nivel 0: medidas basales con monitor de PIC (cabecera 30-45°, PPC ≥60, SpO2 ≥94%, Hb >7, sin fiebre)"
+        },
+        {
+          "si": "¿PIC >22 mmHg?",
+          "entonces": "Nivel 1: más sedoanalgesia, PaCO2 35-38, osmoterapia en bolo, drenaje de LCR, PPC 60-70",
+          "sino": "Mantener nivel 0 y vigilancia"
+        },
+        {
+          "si": "¿Persiste la HIC?",
+          "entonces": "Reevaluar (TC, causas extracraneales, cirugía) y pasar a nivel 2: PaCO2 32-35, bloqueo neuromuscular, desafío de PAM",
+          "sino": "Mantener y desescalar"
+        },
+        {
+          "si": "¿Refractaria?",
+          "entonces": "Nivel 3: coma barbitúrico, craniectomía secundaria o hipotermia 35-36 °C",
+          "sino": "Mantener nivel 2"
+        }
+      ],
+      "fuente": [
+        "sibicc2019",
+        "btf2016",
+        "ncs2020",
+        "pres2017"
+      ],
+      "seccion": "SIBICC 2019: Fig. 1-2, Tabla 1 y texto de niveles. BTF 2016: Tablas 1 y 3. NCS 2020: TBI, ICH, AIS, non-pharmacological treatment. Fischer 2017: treatment"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Con salino hipertónico: medir Na, Cl y función renal (desde 2 veces al día hasta cada 2 h según la velocidad de los cambios); Na hasta 155-160 mEq/L y Cl hasta 110-115 mEq/L pueden ser límites razonables para bajar el riesgo de falla renal (NCS 2020).",
+        "Con manitol: preferir la brecha osmolar sobre la osmolalidad sérica para estimar el riesgo de falla renal, y vigilar la función renal (NCS 2020).",
+        "Antes de subir de nivel: reexaminar, considerar TC de control, revisar lesiones quirúrgicas y causas extracraneales, y considerar traslado a un centro de mayor complejidad (SIBICC).",
+        "Evitar la hiponatremia en toda lesión neurológica grave, porque empeora el edema cerebral (NCS 2020).",
+        "PRES: los anticonvulsivantes se retiran cuando el paciente está asintomático y las lesiones revirtieron en la imagen. El pronóstico depende de la causa: la mayoría revierte, pero en una serie 36% tuvo mal resultado funcional al alta (Rankin 2-6) y puede quedar epilepsia. Reintroducir el fármaco gatillante es una decisión individual."
+      ],
+      "fuente": [
+        "ncs2020",
+        "sibicc2019",
+        "pres2017"
+      ],
+      "seccion": "NCS 2020: hyperosmolar therapy safety. SIBICC 2019: inter-tier recommendations (Fig. 2). Fischer 2017: treatment y prognosis"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "uci-neurocritico-hic-pres-01",
+      "enunciado": "En un TEC grave con monitor de PIC, ¿sobre qué valor de PIC recomienda tratar la Brain Trauma Foundation 2016 (umbral que adopta SIBICC)?",
+      "alternativas": [
+        {
+          "texto": "15 mmHg",
+          "explicacion": "Está por debajo del umbral de tratamiento de la guía."
+        },
+        {
+          "texto": "20 mmHg",
+          "explicacion": "Se usó como criterio en estudios de craniectomía (PIC >20 mmHg por más de 15 min), pero la BTF 2016 recomienda tratar sobre 22 mmHg."
+        },
+        {
+          "texto": "22 mmHg",
+          "explicacion": "Correcta. Sobre 22 mmHg la mortalidad aumenta; SIBICC adopta 22 mmHg para PIC y 60 mmHg para PPC."
+        },
+        {
+          "texto": "25 mmHg",
+          "explicacion": "Es más alto que el umbral recomendado."
+        },
+        {
+          "texto": "30 mmHg",
+          "explicacion": "Esperar hasta 30 mmHg retrasa el tratamiento."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "sibicc2019",
+        "seccion": "Tier-one",
+        "respaldo": "SIBICC adopta los umbrales iniciales de la BTF: PIC de 22 mmHg y PPC de 60 mmHg.",
+        "cita": "recommendations for initial ICP and cerebral perfusion pressure (CPP) thresholds (22 mmHg and 60 mmHg, respectively)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863785/"
+      },
+      "puntoClave": "Tratar PIC >22 mmHg (BTF 2016)."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-02",
+      "enunciado": "Según la Brain Trauma Foundation 2016, ¿cuál es la meta de presión de perfusión cerebral (PPC) en el TEC grave?",
+      "alternativas": [
+        {
+          "texto": "60 a 70 mmHg",
+          "explicacion": "Correcta. Si el mínimo óptimo es 60 o 70 depende del estado de la autorregulación del paciente."
+        },
+        {
+          "texto": "Mayor de 90 mmHg",
+          "explicacion": "SIBICC desaconseja subir la PPC sobre 90 mmHg de rutina."
+        },
+        {
+          "texto": "50 a 60 mmHg",
+          "explicacion": "Es bajo el umbral mínimo de 60 mmHg."
+        },
+        {
+          "texto": "Mayor de 80 mmHg con volumen y vasopresores",
+          "explicacion": "La BTF sugiere evitar intentos agresivos de PPC >70 mmHg por riesgo de falla respiratoria."
+        },
+        {
+          "texto": "40 a 50 mmHg",
+          "explicacion": "Expone a isquemia cerebral."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "btf2016",
+        "seccion": "Tabla 3: umbrales de PPC, nivel IIB",
+        "respaldo": "La meta de PPC para sobrevida y buen resultado está entre 60 y 70 mmHg; el mínimo óptimo depende de la autorregulación.",
+        "cita": "The recommended target CPP value for survival and favorable outcomes is between 60 and 70 mm Hg.",
+        "enlace": "https://braintrauma.org/s/Management_of_Severe_TBI_ExecSmry_4th_Edition.pdf#page=6"
+      },
+      "puntoClave": "PPC meta 60-70 mmHg; no forzar >70 con volumen y vasopresores."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-03",
+      "enunciado": "Paciente con TEC grave y PIC de 26 mmHg pese a las medidas de nivel 1. Según SIBICC 2019, ¿qué corresponde respecto de la ventilación?",
+      "alternativas": [
+        {
+          "texto": "PaCO2 25-30 mmHg en forma sostenida",
+          "explicacion": "SIBICC no apoya PaCO2 menores de 32 y desaconseja bajar de 30 de rutina; la BTF no recomienda PaCO2 ≤25 prolongada."
+        },
+        {
+          "texto": "Hiperventilación profiláctica desde el ingreso",
+          "explicacion": "La hiperventilación profiláctica prolongada no se recomienda."
+        },
+        {
+          "texto": "PaCO2 40-45 mmHg para evitar isquemia",
+          "explicacion": "En nivel 1 ya se apunta al límite bajo normal (35-38 mmHg)."
+        },
+        {
+          "texto": "Hipocapnia leve con PaCO2 32-35 mmHg",
+          "explicacion": "Correcta. Es una medida de nivel 2 para la HIC que no responde al nivel 1."
+        },
+        {
+          "texto": "PaCO2 <30 mmHg hasta controlar la PIC",
+          "explicacion": "Bajar de 30 mmHg de rutina está en la lista de medidas a no usar."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "sibicc2019",
+        "seccion": "Tier-two",
+        "respaldo": "SIBICC recomienda hiperventilación leve (PaCO2 32-35 mmHg) como medida de nivel 2 y desaconseja la hiperventilación rutinaria bajo 30 mmHg.",
+        "cita": "the CWG recommended mild hyperventilation (PaCO2 32–35 mmHg/4.3–4.7 kPa) as a Tier-two treatment",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863785/"
+      },
+      "puntoClave": "Hipocapnia leve (32-35 mmHg) es nivel 2; nunca <30 de rutina."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-04",
+      "enunciado": "Según la Neurocritical Care Society (2020), en la PIC elevada o el edema cerebral por hemorragia intracerebral, ¿qué se sugiere?",
+      "alternativas": [
+        {
+          "texto": "Manitol en infusión continua",
+          "explicacion": "La infusión continua de manitol está entre las medidas que no se usan (SIBICC); la NCS sugiere hipertónico."
+        },
+        {
+          "texto": "Soluciones salinas hipertónicas por sobre manitol",
+          "explicacion": "Correcta. Recomendación condicional con evidencia de muy baja calidad."
+        },
+        {
+          "texto": "Dexametasona 10 mg cada 6 h",
+          "explicacion": "Se recomienda no usar corticoides en hemorragia intracerebral: más mortalidad e infecciones."
+        },
+        {
+          "texto": "Furosemida en bolo",
+          "explicacion": "No es una opción sugerida; SIBICC la incluye entre las medidas a no usar."
+        },
+        {
+          "texto": "Ninguna osmoterapia, por riesgo de expansión del hematoma",
+          "explicacion": "La guía sí sugiere osmoterapia, de preferencia hipertónica."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ncs2020",
+        "seccion": "Intracerebral hemorrhage: hyperosmolar therapy, recomendación 1",
+        "respaldo": "Se sugieren soluciones salinas hipertónicas por sobre manitol para la PIC elevada o el edema cerebral en hemorragia intracerebral (condicional, muy baja calidad).",
+        "cita": "We suggest using hypertonic sodium solutions over mannitol for the management of ICP or cerebral edema in patients with intracerebral",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7272487/"
+      },
+      "puntoClave": "Hemorragia intracerebral con edema: hipertónico por sobre manitol; nunca corticoides."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-05",
+      "enunciado": "¿Qué afirmación sobre los corticoides en el TEC grave es correcta según la Brain Trauma Foundation 2016?",
+      "alternativas": [
+        {
+          "texto": "La dexametasona baja la PIC y se recomienda en contusiones",
+          "explicacion": "La BTF no recomienda corticoides ni para el pronóstico ni para bajar la PIC."
+        },
+        {
+          "texto": "La metilprednisolona en dosis altas mejora la sobrevida",
+          "explicacion": "Es al revés: se asoció a mayor mortalidad."
+        },
+        {
+          "texto": "Se indican solo si hay edema perilesional extenso",
+          "explicacion": "No hay una indicación en TEC; tampoco en edema perilesional."
+        },
+        {
+          "texto": "Se usan si la PIC sigue alta pese al nivel 2",
+          "explicacion": "No forman parte del escalamiento; SIBICC los incluye entre las medidas a no usar."
+        },
+        {
+          "texto": "La metilprednisolona en dosis altas está contraindicada",
+          "explicacion": "Correcta. Nivel I: los corticoides no se recomiendan, y la metilprednisolona en dosis altas aumentó la mortalidad."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "btf2016",
+        "seccion": "Tabla 1: corticoides, nivel I",
+        "respaldo": "Los corticoides no se recomiendan para mejorar el pronóstico ni para bajar la PIC; la metilprednisolona en dosis altas aumentó la mortalidad y está contraindicada.",
+        "cita": "The use of steroids is not recommended for improving outcome or reducing ICP.",
+        "enlace": "https://braintrauma.org/s/Management_of_Severe_TBI_ExecSmry_4th_Edition.pdf#page=3"
+      },
+      "puntoClave": "TEC grave: corticoides contraindicados (nivel I)."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-06",
+      "enunciado": "Respecto de la profilaxis anticonvulsiva en el TEC grave, ¿qué afirmación es correcta según la Brain Trauma Foundation 2016?",
+      "alternativas": [
+        {
+          "texto": "Fenitoína o valproato previenen las crisis tardías",
+          "explicacion": "No se recomiendan para prevenir crisis tardías."
+        },
+        {
+          "texto": "El levetiracetam es superior a la fenitoína",
+          "explicacion": "La evidencia es insuficiente para preferir levetiracetam por eficacia o toxicidad."
+        },
+        {
+          "texto": "La fenitoína reduce las crisis tempranas (primeros 7 días)",
+          "explicacion": "Correcta. Se recomienda cuando el beneficio supera los riesgos (nivel IIA)."
+        },
+        {
+          "texto": "La profilaxis debe mantenerse por 6 meses",
+          "explicacion": "SIBICC limita la profilaxis a 1 semana salvo otra indicación."
+        },
+        {
+          "texto": "Se indica porque las crisis tempranas empeoran el pronóstico",
+          "explicacion": "La guía señala que las crisis tempranas no se han asociado a peor resultado."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "btf2016",
+        "seccion": "Tabla 1: profilaxis de crisis, nivel IIA",
+        "respaldo": "La fenitoína se recomienda para disminuir las crisis postraumáticas tempranas (primeros 7 días) cuando el beneficio supera los riesgos; no previene las tardías.",
+        "cita": "Phenytoin is recommended to decrease the incidence of early PTS (within 7 d of injury)",
+        "enlace": "https://braintrauma.org/s/Management_of_Severe_TBI_ExecSmry_4th_Edition.pdf#page=4"
+      },
+      "puntoClave": "Fenitoína profiláctica solo para crisis de los primeros 7 días."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-07",
+      "enunciado": "En una RM con hiperintensidades FLAIR occipitales bilaterales, ¿qué hallazgo en difusión apoya PRES por sobre infarto?",
+      "alternativas": [
+        {
+          "texto": "Restricción extensa con ADC bajo",
+          "explicacion": "Áreas grandes de restricción sugieren infarto y se asocian a peor pronóstico."
+        },
+        {
+          "texto": "ADC aumentado en las lesiones",
+          "explicacion": "Correcta. El ADC aumentado refleja edema vasogénico, característico del PRES."
+        },
+        {
+          "texto": "Refuerzo con contraste",
+          "explicacion": "Aparece en ~20% de los PRES, pero no lo distingue del infarto."
+        },
+        {
+          "texto": "Microsangrados en secuencia de susceptibilidad",
+          "explicacion": "Son frecuentes en PRES, pero no diferencian de isquemia."
+        },
+        {
+          "texto": "Compromiso del tronco encefálico",
+          "explicacion": "Es una localización poco frecuente y no discrimina."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "pres2017",
+        "seccion": "Neuroimaging",
+        "respaldo": "El ADC aumentado en la difusión es característico del PRES y refleja edema vasogénico; un ADC bajo indica isquemia y mal pronóstico.",
+        "cita": "Increased apparent diffusion coefficient (ADC) values on diffusion-weighted imaging (DWI) are characteristic and reflect vasogenic edema",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5533845/"
+      },
+      "puntoClave": "PRES: ADC aumentado (vasogénico); ADC bajo extenso sugiere infarto."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-08",
+      "enunciado": "¿Cuál afirmación sobre el PRES es correcta?",
+      "alternativas": [
+        {
+          "texto": "Siempre cursa con PA sobre el límite de autorregulación",
+          "explicacion": "Cerca de 30% no tiene esas cifras, lo que cuestiona la teoría hipertensiva como única causa."
+        },
+        {
+          "texto": "Se confirma con biopsia cerebral",
+          "explicacion": "El diagnóstico es clínico-radiológico."
+        },
+        {
+          "texto": "Las lesiones son siempre parieto-occipitales",
+          "explicacion": "El patrón parieto-occipital está en ~70%; hay patrones frontales y de territorio limítrofe."
+        },
+        {
+          "texto": "Cerca de 30% tiene PA normal o levemente elevada",
+          "explicacion": "Correcta. Por eso se propone también un mecanismo de disfunción endotelial."
+        },
+        {
+          "texto": "En la mayoría deja secuelas permanentes",
+          "explicacion": "Clínica e imagen revierten en la mayoría; la secuela más descrita es la epilepsia."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "pres2017",
+        "seccion": "Pathophysiology",
+        "respaldo": "Alrededor de 30% de los pacientes con PRES tiene PA normal o solo levemente elevada, que no supera el límite superior de autorregulación.",
+        "cita": "about 30% of patients with PRES show normal or only slightly elevated blood pressure values",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5533845/"
+      },
+      "puntoClave": "PRES sin HTA importante es posible (~30%)."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 41 años, trasplantada renal hace 4 meses, en tratamiento con tacrolimus y prednisona. Consulta por cefalea de 2 días y visión borrosa; en urgencia presenta una convulsión tónico-clónica generalizada. Ya vigil, refiere ver mal. PA 192/114 mmHg, afebril, sin signos meníngeos. TC de cerebro sin hemorragia ni lesiones agudas. Creatinina 1,4 mg/dL, Mg 1,3 mg/dL (VN: 1,7-2,4). ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Punción lumbar con estudio citoquímico",
+          "explicacion": "Sirve para excluir encefalitis si hay duda, pero no confirma PRES; sin fiebre ni meningismo no es el primer examen."
+        },
+        {
+          "texto": "Angio-TC de vasos del cuello",
+          "explicacion": "No aporta al diagnóstico del cuadro encefalopático posterior."
+        },
+        {
+          "texto": "Electroencefalograma como primer examen",
+          "explicacion": "Es útil si se sospechan crisis no convulsivas, pero la paciente está vigil y el diagnóstico se hace con RM."
+        },
+        {
+          "texto": "RM de cerebro con FLAIR y difusión",
+          "explicacion": "Correcta. La neuroimagen, en especial la RM, es la herramienta diagnóstica principal del PRES."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "pres2017",
+        "seccion": "Diagnostics",
+        "respaldo": "La neuroimagen, en particular la RM, es la herramienta diagnóstica más importante en el PRES.",
+        "cita": "Neuroimaging, in particular MRI, is the most important diagnostic tool.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5533845/"
+      },
+      "puntoClave": "Sospecha de PRES con TC normal: RM con FLAIR y difusión."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 58 años con cáncer de colon metastásico en tratamiento con bevacizumab. Lo traen por confusión y dos convulsiones en las últimas 6 horas. PA 214/122 mmHg, FC 96/min, afebril. RM: hiperintensidades FLAIR subcorticales occipitales bilaterales con ADC aumentado, sin restricción. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Bajar ~25% la PA en infusión EV, anticonvulsivante y retirar bevacizumab",
+          "explicacion": "Correcta. Bajar la PA ~25% de la basal sin fluctuaciones, tratar las crisis y retirar el fármaco gatillante."
+        },
+        {
+          "texto": "Bajar la PA a 120/80 mmHg en la primera hora y mantener bevacizumab",
+          "explicacion": "Una baja tan brusca no es la recomendación, y se debe retirar el gatillante."
+        },
+        {
+          "texto": "Dexametasona en dosis altas y antihipertensivo solo si la PAS supera 220",
+          "explicacion": "Los corticoides no son tratamiento del PRES, y la PA de 214/122 ya requiere manejo."
+        },
+        {
+          "texto": "Anticonvulsivante y no tratar la PA para no causar isquemia cerebral",
+          "explicacion": "El control de la PA es un componente esencial del tratamiento."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "pres2017",
+        "seccion": "Treatment",
+        "respaldo": "El manejo de la PA es esencial en el PRES: se recomienda bajarla 25% desde la basal, evitar fluctuaciones y usar antihipertensivos en infusión con monitorización; se retira el fármaco gatillante.",
+        "cita": "A reduction of blood pressure levels by 25% from baseline values is recommended.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5533845/"
+      },
+      "puntoClave": "PRES: bajar la PA ~25%, tratar crisis y retirar el gatillante."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 32 años, motociclista, sufre un TEC. Tras reanimación e intubación: Glasgow 6 (M4), pupilas isocóricas reactivas, PA 128/76 mmHg, SpO2 98%. TC: contusiones frontales bilaterales con compresión de cisternas basales, sin hematoma quirúrgico. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Hiperventilación profiláctica con PaCO2 de 25 mmHg",
+          "explicacion": "La hiperventilación profiláctica prolongada con PaCO2 ≤25 no se recomienda."
+        },
+        {
+          "texto": "Metilprednisolona en dosis altas",
+          "explicacion": "Contraindicada: aumentó la mortalidad."
+        },
+        {
+          "texto": "Monitorización de PIC y manejo guiado por PIC en UCI",
+          "explicacion": "Correcta. TEC rescatable con Glasgow 3-8 y TC anormal: indicación de monitorizar la PIC."
+        },
+        {
+          "texto": "Hipotermia profiláctica precoz a 33 °C",
+          "explicacion": "La hipotermia profiláctica precoz no se recomienda en lesión difusa, y SIBICC no apoya bajar de 35 °C."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "btf2016",
+        "seccion": "Tabla 2: monitorización de PIC",
+        "respaldo": "La PIC debe monitorizarse en todo TEC rescatable con Glasgow 3-8 tras la reanimación y TC anormal (hematomas, contusiones, edema, herniación o cisternas comprimidas).",
+        "cita": "ICP should be monitored in all salvageable patients with a TBI (GCS 3-8 after resuscitation) and an abnormal CT",
+        "enlace": "https://braintrauma.org/s/Management_of_Severe_TBI_ExecSmry_4th_Edition.pdf#page=5"
+      },
+      "puntoClave": "TEC con Glasgow 3-8 y TC anormal: monitorizar PIC."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 27 años con TEC grave, en UCI con drenaje ventricular externo (DVE) cerrado. Recibe medidas de nivel 0 (cabecera a 30°, normotermia, SpO2 97%, sedoanalgesia). Lleva 20 minutos con PIC de 29 mmHg y PAM de 84 mmHg. Na 141 mEq/L, osmolalidad 296 mOsm/kg. TC de control sin lesión quirúrgica nueva. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Craniectomía descompresiva secundaria inmediata",
+          "explicacion": "Es una medida de nivel 3; antes corresponden las de nivel 1."
+        },
+        {
+          "texto": "Drenar LCR por el DVE y bolo de osmoterapia",
+          "explicacion": "Correcta. Con PIC >22 y PPC de 55 mmHg corresponde el nivel 1: drenaje de LCR por el DVE y bolo de manitol o salino hipertónico."
+        },
+        {
+          "texto": "Coma barbitúrico con tiopental titulado a la PIC",
+          "explicacion": "Es de nivel 3, con más riesgos; se reserva para HIC refractaria."
+        },
+        {
+          "texto": "Manitol en infusión continua",
+          "explicacion": "SIBICC no recomienda manitol en infusión continua; se usa en bolos intermitentes."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "sibicc2019",
+        "seccion": "Tier-one",
+        "respaldo": "Si la PIC se mide con ventriculostomía, el drenaje de LCR es una medida de nivel 1, junto con la osmoterapia en bolo.",
+        "cita": "When ICP is monitored using ventriculostomy, the CWG recommended CSF drainage as a Tier-one treatment.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863785/"
+      },
+      "puntoClave": "HIC con DVE: drenar LCR y osmoterapia en bolo antes de escalar."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "uci-neurocritico-hic-pres-e01",
+      "tipo": "vf",
+      "afirmacion": "La NCS 2020 sugiere elevar la cabecera a 30°, sin pasar de 45°, como adyuvante para bajar la PIC.",
+      "verdadero": true,
+      "explicacion": "Es una recomendación condicional con evidencia de muy baja calidad, pero de bajo riesgo y uso extendido.",
+      "fuente": {
+        "ref": "ncs2020",
+        "seccion": "Non-pharmacological treatment, recomendación 1",
+        "respaldo": "Se sugiere elevar la cabecera a 30° (no más de 45°) como adyuvante para reducir la PIC.",
+        "cita": "We suggest that elevating the head of the bed to 30 degrees (but no greater than 45 degrees)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7272487/"
+      },
+      "puntoClave": "Cabecera 30-45° para bajar la PIC."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-e02",
+      "tipo": "vf",
+      "afirmacion": "La Brain Trauma Foundation 2016 recomienda hipotermia profiláctica precoz (dentro de 2,5 h, por 48 h) en la lesión difusa para mejorar el pronóstico.",
+      "verdadero": false,
+      "explicacion": "Falso. No se recomienda (nivel IIB). SIBICC solo acepta hipotermia leve (35-36 °C) como medida de nivel 3.",
+      "fuente": {
+        "ref": "btf2016",
+        "seccion": "Tabla 1: hipotermia profiláctica, nivel IIB",
+        "respaldo": "La hipotermia profiláctica precoz y breve no se recomienda para mejorar el resultado en la lesión difusa.",
+        "cita": "prophylactic hypothermia is not recommended to improve outcomes in patients with diffuse injury.",
+        "enlace": "https://braintrauma.org/s/Management_of_Severe_TBI_ExecSmry_4th_Edition.pdf#page=3"
+      },
+      "puntoClave": "No a la hipotermia profiláctica en TEC con lesión difusa."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-e03",
+      "tipo": "vf",
+      "afirmacion": "En el PRES las convulsiones son muy frecuentes y se presentan en cerca de dos tercios de los pacientes.",
+      "verdadero": true,
+      "explicacion": "Las crisis focales o generalizadas aparecen en ~2/3; el estado epiléptico ocurre en 3-13%.",
+      "fuente": {
+        "ref": "pres2017",
+        "seccion": "Clinical presentation",
+        "respaldo": "Las crisis epilépticas, focales o generalizadas, son muy comunes en el PRES y se observan en cerca de dos tercios de los pacientes.",
+        "cita": "are very common, and have been observed in about two third of all patients",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5533845/"
+      },
+      "puntoClave": "PRES: crisis en ~2/3; estado epiléptico en 3-13%."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-e04",
+      "tipo": "vf",
+      "afirmacion": "La Brain Trauma Foundation 2016 recomienda la craniectomía bifrontal para mejorar el GOS-E a 6 meses en lesión difusa con PIC >20 mmHg refractaria.",
+      "verdadero": false,
+      "explicacion": "Falso. No mejora el GOS-E a 6 meses (nivel IIA), aunque baja la PIC y los días de UCI. Si se opera, se prefiere una craniectomía frontotemporoparietal grande.",
+      "fuente": {
+        "ref": "btf2016",
+        "seccion": "Tabla 1: craniectomía descompresiva, nivel IIA",
+        "respaldo": "La craniectomía bifrontal no se recomienda para mejorar el GOS-E a 6 meses en lesión difusa con PIC elevada refractaria, aunque reduce la PIC y los días de UCI.",
+        "cita": "Bifrontal DC is not recommended to improve outcomes as measured by the GOS-E score at 6 mo post-injury",
+        "enlace": "https://braintrauma.org/s/Management_of_Severe_TBI_ExecSmry_4th_Edition.pdf#page=3"
+      },
+      "puntoClave": "Craniectomía bifrontal: baja la PIC pero no mejora el resultado funcional."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-e05",
+      "tipo": "cifra",
+      "texto": "El manitol controla la PIC elevada en dosis de 0,25 a ___ g/kg.",
+      "correcta": "1",
+      "distractores": [
+        "2",
+        "0,5",
+        "1,5"
+      ],
+      "explicacion": "La BTF mantiene el rango de 0,25-1 g/kg; SIBICC lo usa en bolos intermitentes, no en infusión.",
+      "fuente": {
+        "ref": "btf2016",
+        "seccion": "Tabla 1: terapia hiperosmolar",
+        "respaldo": "El manitol es eficaz para controlar la PIC elevada en dosis de 0,25 a 1 g/kg; evitar la hipotensión arterial.",
+        "cita": "Mannitol is effective for control of raised ICP at doses of 0.25 to 1 g/kg",
+        "enlace": "https://braintrauma.org/s/Management_of_Severe_TBI_ExecSmry_4th_Edition.pdf#page=3"
+      },
+      "puntoClave": "Manitol 0,25-1 g/kg en bolo."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-e06",
+      "tipo": "cifra",
+      "texto": "Según la NCS 2020, durante el uso de salino hipertónico puede ser razonable un límite superior de Na sérico de 155-___ mEq/L.",
+      "correcta": "160",
+      "distractores": [
+        "150",
+        "165",
+        "170"
+      ],
+      "explicacion": "El rango sugerido es 155-160 mEq/L para el Na y 110-115 mEq/L para el Cl, por la asociación con falla renal aguda.",
+      "fuente": {
+        "ref": "ncs2020",
+        "seccion": "Hyperosmolar therapy safety",
+        "respaldo": "Un límite superior de Na de 155-160 mEq/L y de Cl de 110-115 mEq/L puede ser razonable para disminuir el riesgo de falla renal aguda.",
+        "cita": "An upper serum sodium range of 155–160 mEq/L and a serum chloride range of 110–115 mEq/L",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7272487/"
+      },
+      "puntoClave": "Salino hipertónico: Na hasta 155-160 y Cl hasta 110-115 mEq/L."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-e07",
+      "tipo": "cifra",
+      "texto": "SIBICC define fiebre, que debe evitarse en el TEC grave, como temperatura central mayor de ___ °C.",
+      "correcta": "38",
+      "distractores": [
+        "37,5",
+        "38,5",
+        "39"
+      ],
+      "explicacion": "El nivel 0 incluye medir la temperatura central y tratar valores sobre 38 °C.",
+      "fuente": {
+        "ref": "sibicc2019",
+        "seccion": "Tier-zero",
+        "respaldo": "En el nivel 0 el manejo de temperatura busca evitar la fiebre, definida como temperatura central >38 °C.",
+        "cita": "Temperature management targets avoiding fever (defined by our CWG as core temperature > 38 °C)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863785/"
+      },
+      "puntoClave": "TEC grave: tratar temperatura central >38 °C."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada medida en TEC grave con lo que dice la Brain Trauma Foundation 2016.",
+      "pares": [
+        [
+          "Metilprednisolona en dosis altas",
+          "Aumenta la mortalidad"
+        ],
+        [
+          "Fenitoína profiláctica",
+          "Previene crisis de primeros 7 días"
+        ],
+        [
+          "Hiperventilación con PaCO2 ≤25 mmHg",
+          "No en forma profiláctica prolongada"
+        ],
+        [
+          "Barbitúricos en dosis altas",
+          "Solo para HIC refractaria"
+        ]
+      ],
+      "explicacion": "Corticoides: contraindicados; fenitoína: crisis tempranas; hiperventilación profiláctica prolongada: no; barbitúricos: HIC refractaria al tratamiento médico y quirúrgico máximo, con estabilidad hemodinámica.",
+      "fuente": {
+        "ref": "btf2016",
+        "seccion": "Tabla 1: anestésicos, analgésicos y sedantes, nivel IIB",
+        "respaldo": "Los barbitúricos en dosis altas se recomiendan para controlar la PIC refractaria al tratamiento médico y quirúrgico máximo, con estabilidad hemodinámica.",
+        "cita": "High-dose barbiturate administration is recommended to control elevated ICP refractory to maximum standard medical and surgical treatment.",
+        "enlace": "https://braintrauma.org/s/Management_of_Severe_TBI_ExecSmry_4th_Edition.pdf#page=3"
+      },
+      "puntoClave": "Barbitúricos: solo HIC refractaria y con hemodinamia estable."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada aspecto del PRES con el dato que corresponde.",
+      "pares": [
+        [
+          "Patrón típico en RM",
+          "Edema vasogénico parieto-occipital"
+        ],
+        [
+          "ADC en las lesiones de PRES",
+          "Aumentado"
+        ],
+        [
+          "Restricción extensa con ADC bajo",
+          "Sugiere isquemia"
+        ],
+        [
+          "Diagnóstico diferencial principal",
+          "Vasoconstricción cerebral reversible"
+        ]
+      ],
+      "explicacion": "El PRES da edema vasogénico (ADC alto) de predominio posterior; el ADC bajo extenso orienta a infarto. El síndrome de vasoconstricción cerebral reversible comparte clínica y angiografía.",
+      "fuente": {
+        "ref": "pres2017",
+        "seccion": "Diagnostics: differential diagnosis",
+        "respaldo": "Uno de los diagnósticos diferenciales más importantes del PRES es el síndrome de vasoconstricción cerebral reversible, con clínica y angiografía similares.",
+        "cita": "One of the most important differential diagnoses of PRES is reversible cerebral vasoconstriction syndrome (RCVS).",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5533845/"
+      },
+      "puntoClave": "Diferencial clave del PRES: síndrome de vasoconstricción cerebral reversible."
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el escalamiento del manejo de la hipertensión intracraneal según SIBICC.",
+      "pasos": [
+        "Medidas basales de nivel 0",
+        "Osmoterapia en bolo o drenaje de LCR",
+        "Hipocapnia leve o bloqueo neuromuscular",
+        "Coma barbitúrico o craniectomía secundaria"
+      ],
+      "explicacion": "Los niveles bajos tienen mejor perfil de efectos adversos y se usan primero; dentro de un nivel no hay orden, y se puede saltar un nivel si conviene.",
+      "fuente": {
+        "ref": "sibicc2019",
+        "seccion": "Fig. 2 y Conditions of tiered treatment",
+        "respaldo": "Los tratamientos de niveles bajos tienen un perfil de efectos adversos más favorable y en general se usan primero.",
+        "cita": "Lower tier treatments are viewed as having a more favorable side effect profile than higher tiers",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6863785/"
+      },
+      "puntoClave": "SIBICC: niveles 0 a 3, de menor a mayor riesgo."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "uci-neurocritico-hic-pres-t01",
+      "frente": "¿Cómo se calcula la presión de perfusión cerebral?",
+      "reverso": "PPC = PAM − PIC; solo se calcula si se mide la PIC.",
+      "ref": "btf2016"
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-t02",
+      "frente": "¿Cuándo monitorizar PIC con TC normal (BTF)?",
+      "reverso": "Glasgow 3-8 y ≥2 de: edad >40 años, postura motora, PAS <90 mmHg.",
+      "ref": "btf2016"
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-t03",
+      "frente": "¿Metas fisiológicas del nivel 0 de SIBICC?",
+      "reverso": "Cabecera 30-45°, temperatura ≤38 °C, PPC ≥60, Hb >7 g/dL, SpO2 ≥94%, sin hiponatremia.",
+      "ref": "sibicc2019"
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-t04",
+      "frente": "¿Límites de osmoterapia en SIBICC?",
+      "reverso": "Na 155 mEq/L y osmolalidad 320 mOsm/kg, para manitol y para salino hipertónico.",
+      "ref": "sibicc2019"
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-t05",
+      "frente": "¿Qué medidas desaconseja SIBICC en la HIC?",
+      "reverso": "Manitol continuo, osmoterapia programada, drenaje lumbar, furosemida, corticoides, hipotermia <35 °C, PaCO2 <30, PPC >90.",
+      "ref": "sibicc2019"
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-t06",
+      "frente": "¿Cómo vigilar el riesgo renal del manitol (NCS)?",
+      "reverso": "Con la brecha osmolar más que con la osmolalidad sérica, y control de función renal.",
+      "ref": "ncs2020"
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-t07",
+      "frente": "¿Contextos clásicos del PRES?",
+      "reverso": "Crisis hipertensiva, (pre)eclampsia, sepsis, falla renal, autoinmunidad, tacrolimus, quimioterapia y antiangiogénicos.",
+      "ref": "pres2017"
+    },
+    {
+      "id": "uci-neurocritico-hic-pres-t08",
+      "frente": "¿Qué hacer con el magnesio en el PRES?",
+      "reverso": "Evitar la hipomagnesemia y mantenerlo en rango normal alto.",
+      "ref": "pres2017"
+    }
+  ]
+}

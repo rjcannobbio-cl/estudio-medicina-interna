@@ -1,0 +1,842 @@
+{
+  "id": "uci-sedoanalgesia-delirium",
+  "especialidad": "Medicina intensiva",
+  "tema": "Sedoanalgesia, bloqueo neuromuscular y delirium",
+  "orden": 9,
+  "fuentes": [
+    {
+      "id": "padis2018",
+      "sociedad": "SCCM",
+      "guia": "Clinical Practice Guidelines for the Prevention and Management of Pain, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU (PADIS) (Crit Care Med 2018;46(9):e825-e873)",
+      "anio": 2018,
+      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-prevention-and-management-of-pa"
+    },
+    {
+      "id": "padis2025",
+      "sociedad": "SCCM",
+      "guia": "A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU (Crit Care Med 2025;53(3):e711-e727)",
+      "anio": 2025,
+      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
+    },
+    {
+      "id": "sccmbnm2026",
+      "sociedad": "SCCM",
+      "guia": "Guidelines for the Administration of Neuromuscular Blockade in Adults With Acute Respiratory Distress Syndrome (Crit Care Med 2026;54(3):634-643)",
+      "anio": 2026,
+      "url": "https://sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-administration-of-neuromuscular-blockade"
+    },
+    {
+      "id": "flapimcti2020",
+      "sociedad": "FEPIMCTI (Federación Panamericana e Ibérica de Sociedades de Medicina Crítica y Terapia Intensiva)",
+      "guia": "Guías de práctica clínica basadas en la evidencia para el manejo de la sedoanalgesia y delirium en el paciente adulto críticamente enfermo (Med Intensiva 2020;44(3):171-184). Guía latinoamericana; donde difiere de PADIS se indica.",
+      "anio": 2020,
+      "url": "https://www.medintensiva.org/es-guias-practica-clinica-basadas-evidencia-articulo-S0210569119301925"
+    },
+    {
+      "id": "fdapropofol",
+      "sociedad": "FDA (DailyMed)",
+      "guia": "Propofol injectable emulsion: información de prescripción, secciones 2.6 y 5.8-5.10 (revisión 3/2026)",
+      "anio": 2026,
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28d7ba00-f824-4e55-139a-03f509c099db"
+    },
+    {
+      "id": "fdacisatracurio",
+      "sociedad": "FDA (DailyMed)",
+      "guia": "Cisatracurium besylate injection: información de prescripción, sección 12.3 (farmacocinética)",
+      "anio": 2026,
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67908e20-044d-454d-9c51-bf106e817bd0"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El paciente crítico tiene dolor en reposo y durante procedimientos, además de ansiedad y estrés por la ventilación mecánica; los sedantes se usan para aliviarlos y evitar daño por agitación, pero aumentan la morbilidad. En el paciente crítico la farmacocinética es impredecible: interacciones, disfunción de órganos, unión a proteínas alterada, inestabilidad hemodinámica y acumulación de fármacos favorecen los efectos adversos. Por eso el dolor se trata antes de sedar, y la meta es una sedación ligera. La sedación profunda se asocia a extubación más tardía y a más traqueostomías, y las benzodiacepinas son un factor de riesgo modificable de delirium. El delirium es un diagnóstico clínico que se pesquisa con herramientas validadas; se asocia a deterioro cognitivo a los 3 y 12 meses del alta de UCI. El bloqueo neuromuscular suprime el movimiento pero no la conciencia ni el dolor, por lo que exige sedación profunda.",
+      "esquema": [
+        "Dolor, ansiedad y estrés por la ventilación mecánica",
+        "Analgesia primero; sedante solo si hace falta, en la menor dosis y con meta de sedación ligera",
+        "Sedación profunda: extubación más tardía; benzodiacepinas: delirium",
+        "Delirium: deterioro cognitivo a 3 y 12 meses"
+      ],
+      "fuente": "padis2018",
+      "seccion": "Agitation/Sedation (introducción) y Delirium (Outcomes)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Dolor: el autorreporte es el estándar de referencia si el paciente puede comunicarse; la escala numérica 0-10 (verbal o visual) es válida y factible.",
+        "Si no puede autorreportar y sus conductas son observables, BPS (intubado), BPS-NI (no intubado) y CPOT son las escalas con mejor validez y confiabilidad.",
+        "Los signos vitales (frecuencia cardíaca, PA, frecuencia respiratoria, SpO2, CO2 espirado) no son indicadores válidos de dolor: solo gatillan una evaluación con escala.",
+        "Con RASS ≤ −4 las escalas conductuales de dolor no se pueden aplicar.",
+        "Sedación: se mide con escalas validadas (RASS o SAS). En los estudios de PADIS 2018, RASS de −2 a +1 se consideró sedación ligera; no hay una definición universal.",
+        "Delirium: evaluar de forma regular con una herramienta válida (CAM-ICU o ICDSC); toma 2-5 minutos.",
+        "ICDSC ≥4 indica delirium; ICDSC de 1-3 sobre 8 corresponde a delirium subsindromal.",
+        "El nivel de alerta influye en la pesquisa: con RASS −2 la positividad del CAM-ICU es mayor. Evaluar antes y después de la interrupción diaria de la sedación permite reconocer el delirium rápidamente reversible.",
+        "Factores de riesgo con evidencia fuerte: modificables, benzodiacepinas y transfusiones; no modificables, edad, demencia, coma previo, cirugía de urgencia o trauma antes de la UCI, y APACHE y ASA altos."
+      ],
+      "fuente": "padis2018",
+      "seccion": "Pain (Assessment), Light Sedation, Delirium (Risk Factors, Assessment, Level of Arousal)"
+    },
+    "estudio": {
+      "puntos": [
+        "El BIS sirve sobre todo para titular la sedación en sedación profunda o bloqueo neuromuscular, cuando no se puede usar una escala clínica.",
+        "Los modelos PRE-DELIRIC (a las 24 h) y E-PRE-DELIRIC (al ingreso) predicen el delirium con rendimiento similar."
+      ],
+      "tabla": {
+        "columnas": [
+          "Herramienta",
+          "Qué evalúa y cómo se usa"
+        ],
+        "filas": [
+          [
+            "Escala numérica 0-10",
+            "Dolor autorreportado; de elección en formato visual"
+          ],
+          [
+            "BPS / BPS-NI y CPOT",
+            "Dolor en quien no puede autorreportar y tiene conductas observables"
+          ],
+          [
+            "RASS o SAS",
+            "Profundidad de sedación-agitación; RASS −2 a +1 se consideró sedación ligera"
+          ],
+          [
+            "CAM-ICU o ICDSC",
+            "Pesquisa de delirium; ICDSC ≥4 es delirium y 1-3 subsindromal"
+          ],
+          [
+            "BIS",
+            "Titulación en sedación profunda o con bloqueo neuromuscular"
+          ],
+          [
+            "Triglicéridos",
+            "Vigilar en infusión prolongada de propofol (emulsión lipídica)"
+          ]
+        ]
+      },
+      "fuente": "padis2018",
+      "seccion": "Pain Assessment, Objective Sedation Monitoring, Delirium; ficha de propofol 5.10"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Práctica recomendada: guiar el manejo del dolor por evaluación rutinaria y tratarlo antes de considerar un sedante. Se sugiere un enfoque escalonado por protocolo, basado en evaluación (analgesia primero o analgosedación).",
+        "Opioides (fentanilo, hidromorfona, morfina, remifentanilo) son la base; en procedimientos, opioide en la menor dosis efectiva. Coadyuvantes para ahorrar opioide: paracetamol, ketamina en dosis baja en el postoperatorio (0,5 mg/kg en bolo y luego 1-2 µg/kg/min) y fármacos para dolor neuropático (gabapentina, carbamazepina, pregabalina).",
+        "Sedación ligera (vs profunda) en el paciente ventilado; se logra con protocolo de enfermería o con interrupción diaria, que son equivalentes.",
+        "PADIS 2018: propofol o dexmedetomidina en vez de benzodiacepinas en el paciente ventilado; después de cirugía cardíaca, propofol en vez de benzodiacepina.",
+        "PADIS 2025: se sugiere dexmedetomidina en vez de propofol cuando la prioridad es la sedación ligera o reducir el delirium (certeza moderada). PADIS 2018 advierte que la dexmedetomidina no debe usarse cuando se requiere sedación profunda, con o sin bloqueo neuromuscular.",
+        "Dexmedetomidina (agonista α2): riesgo de hipotensión y bradicardia (FEPIMCTI); con bradicardia con repercusión hemodinámica, bajar o suspender la infusión.",
+        "Propofol: hipotensión que puede ser profunda; no superar 4 mg/kg/h salvo que el beneficio supere el riesgo; aporta 1,1 kcal/mL en lípidos (descontar del aporte lipídico) y puede elevar los triglicéridos.",
+        "Síndrome por infusión de propofol: acidosis metabólica grave, hiperkalemia, lipemia, rabdomiólisis, hepatomegalia, falla renal, cambios ECG tipo Brugada o falla cardíaca. Riesgo con infusiones >5 mg/kg/h por >48 h, sepsis o daño neurológico grave, y dosis altas de vasopresores, corticoides o inótropos. Si aparece acidosis metabólica o sube el requerimiento, cambiar de sedante.",
+        "Delirium, prevención (PADIS 2018): no usar de rutina haloperidol, antipsicótico atípico, dexmedetomidina, estatina ni ketamina; sí intervención multicomponente no farmacológica (sueño, movilidad, audición, visión, cognición).",
+        "FEPIMCTI 2020 difiere en grupos específicos: recomienda dexmedetomidina para prevenir delirium en el postoperatorio de cirugía no cardíaca de alto riesgo, sugiere haloperidol preventivo en mayores de 75 años en postoperatorio abdominal u ortopédico y quetiapina en el delirium hipoactivo.",
+        "Delirium, tratamiento: PADIS 2018 sugiere no usar de rutina haloperidol, antipsicóticos atípicos ni estatinas; se aceptan por corto plazo ante angustia, alucinaciones o agitación peligrosa. PADIS 2025 no logró emitir recomendación a favor ni en contra de los antipsicóticos.",
+        "Dexmedetomidina sugerida en el delirium con agitación que impide el destete o la extubación.",
+        "Sueño y movilidad (PADIS 2025): movilización/rehabilitación reforzada sobre la habitual; melatonina sobre no usarla (condicional, certeza baja). Reducir ruido y luz nocturnos; PADIS 2018 sugiere no usar propofol para mejorar el sueño.",
+        "Bloqueo neuromuscular en SDRA (SCCM 2026): se sugiere usarlo con PaO2/FiO2 <150 e hipoxemia persistente o sin lograr metas ventilatorias bajo sedación. Dosis fija o titulada por monitoreo (tren de cuatro) son igualmente aceptables. Otras guías difieren: ATS 2024 lo sugiere solo en SDRA precoz y grave (PaO2/FiO2 ≤100) y ESICM 2023 recomienda no usar infusión continua de rutina.",
+        "Con bloqueo neuromuscular: sedación profunda y monitoreo de actividad cerebral frontal (BIS) para evitar sub o sobresedación (FEPIMCTI, recomendación fuerte). SCCM 2026, en cambio, acepta monitorizar o no la profundidad de sedación durante el bloqueo.",
+        "Cisatracurio: eliminación de Hofmann (química, dependiente de pH y temperatura), independiente de riñón e hígado; útil en falla renal o hepática, aunque su metabolito laudanosina se acumula en ellas."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Evaluar dolor: escala 0-10 si se comunica; BPS o CPOT si no"
+        },
+        {
+          "si": "Hay dolor",
+          "entonces": "Analgesia primero: opioide en la menor dosis efectiva más coadyuvantes",
+          "sino": "Evaluar la necesidad real de sedación"
+        },
+        {
+          "si": "Requiere sedación",
+          "entonces": "Propofol o dexmedetomidina (no benzodiacepinas), meta RASS −2 a +1",
+          "sino": "Sin sedante; reevaluar periódicamente"
+        },
+        {
+          "si": "Requiere sedación profunda o bloqueo neuromuscular (SDRA con PaO2/FiO2 <150, SCCM 2026)",
+          "entonces": "Hipnótico + opioide, BIS; no dexmedetomidina",
+          "sino": "Mantener sedación ligera con protocolo o interrupción diaria"
+        },
+        {
+          "paso": "Pesquisar delirium con CAM-ICU o ICDSC; manejo no farmacológico multicomponente; dexmedetomidina si la agitación impide extubar"
+        }
+      ],
+      "fuente": "padis2018",
+      "seccion": "Protocol-Based Pain Assessment and Management; Choice of Sedative; Delirium (Pharmacologic Prevention and Treatment); PADIS 2025; SCCM 2026; fichas FDA"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Reevaluar dolor y sedación con frecuencia y con escalas validadas; el protocolo debe exigir evaluación regular y guía de dosis.",
+        "Interrupción diaria de la sedación: no debe justificar sedación profunda el resto del día si no está indicada.",
+        "Pesquisar delirium antes y después de la interrupción diaria para distinguir el delirium rápidamente reversible.",
+        "Los antipsicóticos iniciados en la UCI suelen mantenerse sin necesidad tras el alta: suspenderlos cuando ceden los síntomas.",
+        "Propofol prolongado: vigilar triglicéridos o suero turbio en pacientes con riesgo de hiperlipidemia, PA, y aparición de acidosis metabólica.",
+        "Dexmedetomidina: vigilar frecuencia cardíaca y PA; FEPIMCTI sugiere reevaluar su necesidad si se prolonga hasta 7 días.",
+        "Con bloqueo neuromuscular: evaluar la profundidad de sedación y analgesia antes de iniciarlo (SCCM 2026 acepta hacerlo con o sin escala) y monitorizarla con BIS durante la parálisis (FEPIMCTI; SCCM 2026 acepta monitorizar o no)."
+      ],
+      "fuente": "padis2018",
+      "seccion": "Daily Sedative Interruption, Rapidly Reversible Delirium, Delirium Treatment; ficha de propofol 5.9-5.10; FEPIMCTI C19-C20"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "uci-sedoanalgesia-delirium-01",
+      "enunciado": "Hombre de 58 años, intubado por neumonía, con RASS −3: abre los ojos a la voz pero no puede comunicarse de forma confiable, y hace muecas al aspirarlo. Según PADIS 2018, ¿con qué herramienta se evalúa mejor su dolor?",
+      "alternativas": [
+        {
+          "texto": "Escala numérica 0-10 aplicada en forma visual",
+          "explicacion": "Requiere que el paciente pueda autorreportar de forma confiable, lo que este paciente no puede."
+        },
+        {
+          "texto": "Frecuencia cardíaca y PA antes y después de la aspiración",
+          "explicacion": "Los signos vitales no son indicadores válidos de dolor; solo gatillan una evaluación con escala."
+        },
+        {
+          "texto": "Escala RASS",
+          "explicacion": "La RASS mide sedación-agitación, no dolor."
+        },
+        {
+          "texto": "BPS o CPOT",
+          "explicacion": "Correcta. En quien no puede autorreportar y tiene conductas observables, BPS y CPOT son las escalas con mejor validez y confiabilidad."
+        },
+        {
+          "texto": "Índice biespectral (BIS)",
+          "explicacion": "El BIS se usa para titular sedación profunda o con bloqueo neuromuscular, no para medir dolor."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "padis2018",
+        "seccion": "Pain, Assessment (Behavioral Assessment Tools)",
+        "respaldo": "En adultos críticos que no pueden autorreportar dolor y cuyas conductas son observables, la BPS (intubados), la BPS-NI (no intubados) y la CPOT muestran la mayor validez y confiabilidad.",
+        "cita": "the Critical-Care Pain Observation Tool (CPOT) demonstrate the greatest validity and reliability for monitoring pain",
+        "enlace": "https://escholarship.org/content/qt7rx6v813/qt7rx6v813.pdf#page=6"
+      },
+      "puntoClave": "Dolor en el paciente que no se comunica: BPS o CPOT; nunca solo signos vitales."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-02",
+      "enunciado": "En la evidencia que analizó PADIS 2018 sobre sedación ligera versus profunda, ¿qué rango de RASS se consideró sedación ligera?",
+      "alternativas": [
+        {
+          "texto": "RASS −4 a −3",
+          "explicacion": "Corresponde a sedación profunda."
+        },
+        {
+          "texto": "RASS −2 a +1",
+          "explicacion": "Correcta. En los estudios evaluados, RASS −2 a +1 (o su equivalente en otras escalas) se consideró sedación ligera."
+        },
+        {
+          "texto": "RASS −5 a −4",
+          "explicacion": "Es sedación profunda, en que el paciente no responde a la voz."
+        },
+        {
+          "texto": "RASS +1 a +3",
+          "explicacion": "Valores positivos sobre +1 indican agitación."
+        },
+        {
+          "texto": "RASS −3 a 0",
+          "explicacion": "−3 ya es sedación moderada; los estudios usaron −2 como límite inferior."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "padis2018",
+        "seccion": "Light Sedation (Rationale)",
+        "respaldo": "No existe definición universal de sedación ligera; en los estudios que usaron RASS, el rango −2 a +1 (o su equivalente) se consideró sedación ligera.",
+        "cita": "a RASS score of –2 to +1 range (or its equivalent using other scales) was considered as light sedation",
+        "enlace": "https://escholarship.org/content/qt7rx6v813/qt7rx6v813.pdf#page=15"
+      },
+      "puntoClave": "Sedación ligera = RASS −2 a +1."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-03",
+      "enunciado": "Mujer de 66 años en ventilación mecánica por shock séptico de foco abdominal, ya con analgesia adecuada, que requiere sedación. Según PADIS 2018, ¿qué sedante se sugiere?",
+      "alternativas": [
+        {
+          "texto": "Midazolam en infusión continua",
+          "explicacion": "Las benzodiacepinas en infusión se asocian a mayor tiempo hasta la extubación y son factor de riesgo de delirium."
+        },
+        {
+          "texto": "Lorazepam en bolos programados",
+          "explicacion": "Sigue siendo benzodiacepina; PADIS sugiere evitarlas como sedante de base."
+        },
+        {
+          "texto": "Haloperidol en bolos",
+          "explicacion": "No es un sedante de base y PADIS desaconseja su uso rutinario."
+        },
+        {
+          "texto": "Ketamina como sedante único",
+          "explicacion": "PADIS la plantea como coadyuvante analgésico en dosis baja en el postoperatorio, no como sedante único."
+        },
+        {
+          "texto": "Propofol o dexmedetomidina",
+          "explicacion": "Correcta. Se sugiere cualquiera de los dos en vez de benzodiacepinas en el adulto crítico ventilado."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "padis2018",
+        "seccion": "Choice of Sedative (Medical and Surgical Patients Not Undergoing Cardiac Surgery)",
+        "respaldo": "Se sugiere usar propofol o dexmedetomidina en vez de benzodiacepinas para sedar a adultos críticos en ventilación mecánica (recomendación condicional, evidencia de baja calidad).",
+        "cita": "We suggest using either propofol or dexmedetomidine over benzodiazepines for sedation in critically ill, mechanically ventilated adults.",
+        "enlace": "https://sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-prevention-and-management-of-pa"
+      },
+      "puntoClave": "Sedante de base en el ventilado: propofol o dexmedetomidina, no benzodiacepinas."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-04",
+      "enunciado": "¿Cuál de los siguientes hallazgos es característico del síndrome por infusión de propofol, según la ficha técnica del fármaco?",
+      "alternativas": [
+        {
+          "texto": "Alcalosis metabólica con hipokalemia",
+          "explicacion": "El síndrome cursa con acidosis metabólica grave e hiperkalemia, lo opuesto."
+        },
+        {
+          "texto": "Acidosis metabólica grave, hiperkalemia y rabdomiólisis",
+          "explicacion": "Correcta. Se agregan lipemia, hepatomegalia, falla renal, cambios ECG tipo Brugada y falla cardíaca."
+        },
+        {
+          "texto": "Hipertermia con rigidez muscular tras anestésicos inhalados",
+          "explicacion": "Describe la hipertermia maligna, desencadenada por anestésicos volátiles o succinilcolina."
+        },
+        {
+          "texto": "Hipoglicemia con hiponatremia",
+          "explicacion": "No forman parte del síndrome descrito en la ficha."
+        },
+        {
+          "texto": "Hipertrigliceridemia aislada sin repercusión",
+          "explicacion": "La elevación de triglicéridos es un efecto propio del vehículo lipídico; el síndrome es una falla multiorgánica con acidosis."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "fdapropofol",
+        "seccion": "5.9 Risks of Propofol Infusion Syndrome in Patients with ICU Sedation",
+        "respaldo": "La infusión de propofol para sedación en UCI se ha asociado a un síndrome de alteraciones metabólicas y falla de órganos, con acidosis metabólica grave, hiperkalemia, lipemia, rabdomiólisis, hepatomegalia, falla renal, cambios ECG tipo Brugada y falla cardíaca.",
+        "cita": "The syndrome is characterized by severe metabolic acidosis, hyperkalemia, lipemia, rhabdomyolysis, hepatomegaly, renal failure",
+        "enlace": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28d7ba00-f824-4e55-139a-03f509c099db"
+      },
+      "puntoClave": "Síndrome por infusión de propofol: acidosis metabólica, hiperkalemia, rabdomiólisis, lipemia, falla renal y cardíaca."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-05",
+      "enunciado": "Hombre de 79 años, recién ingresado a UCI en ventilación mecánica, sin delirium. Según PADIS 2018, ¿qué medida se sugiere para prevenir el delirium?",
+      "alternativas": [
+        {
+          "texto": "Haloperidol en dosis bajas programadas",
+          "explicacion": "PADIS sugiere no usar haloperidol para prevenir delirium en todos los adultos críticos."
+        },
+        {
+          "texto": "Dexmedetomidina nocturna profiláctica",
+          "explicacion": "La dexmedetomidina también está entre los fármacos que no se sugiere usar como profilaxis general."
+        },
+        {
+          "texto": "Intervención multicomponente no farmacológica",
+          "explicacion": "Correcta. Actúa sobre factores modificables: cognición, sueño, movilidad, audición y visión."
+        },
+        {
+          "texto": "Estatina en dosis altas",
+          "explicacion": "PADIS sugiere no usar estatinas para prevenir delirium."
+        },
+        {
+          "texto": "Ketamina en infusión de dosis baja",
+          "explicacion": "La ketamina tampoco se sugiere como profilaxis del delirium."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "padis2018",
+        "seccion": "Delirium, Nonpharmacologic Prevention and Treatment",
+        "respaldo": "Se sugiere una intervención multicomponente no farmacológica enfocada en reducir factores de riesgo modificables, mejorar la cognición y optimizar sueño, movilidad, audición y visión. Se sugiere no usar haloperidol, antipsicóticos atípicos, dexmedetomidina, estatinas ni ketamina para prevenir delirium en todos los adultos críticos.",
+        "cita": "We suggest using a multicomponent, nonpharmacologic intervention that is focused on (but not limited to) reducing modifiable risk factors",
+        "enlace": "https://sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-prevention-and-management-of-pa"
+      },
+      "puntoClave": "Prevenir delirium: medidas no farmacológicas multicomponente; ningún fármaco de rutina."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-06",
+      "enunciado": "Mujer de 61 años en ventilación mecánica, CAM-ICU positivo, que ya cumple criterios de destete pero cuya agitación impide progresar a la extubación. Según PADIS 2018, ¿qué fármaco se sugiere?",
+      "alternativas": [
+        {
+          "texto": "Midazolam en bolos",
+          "explicacion": "Las benzodiacepinas son factor de riesgo modificable de delirium."
+        },
+        {
+          "texto": "Quetiapina programada",
+          "explicacion": "PADIS sugiere no usar antipsicóticos atípicos de rutina para tratar el delirium."
+        },
+        {
+          "texto": "Rosuvastatina",
+          "explicacion": "Las estatinas no acortan el delirium y no se sugieren."
+        },
+        {
+          "texto": "Dexmedetomidina",
+          "explicacion": "Correcta. Se sugiere en el delirium del paciente ventilado cuya agitación impide el destete o la extubación."
+        },
+        {
+          "texto": "Propofol en dosis altas",
+          "explicacion": "Profundizar la sedación con propofol no trata el delirium y retrasa la extubación."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "padis2018",
+        "seccion": "Delirium Treatment, Dexmedetomidine",
+        "respaldo": "Se sugiere dexmedetomidina para el delirium en adultos ventilados cuya agitación impide el destete o la extubación (recomendación condicional, evidencia de baja calidad).",
+        "cita": "We suggest using dexmedetomidine for delirium in mechanically ventilated adults where agitation is precluding weaning/extubation.",
+        "enlace": "https://sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-prevention-and-management-of-pa"
+      },
+      "puntoClave": "Delirium con agitación que impide extubar: dexmedetomidina."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-07",
+      "enunciado": "¿Qué afirmación corresponde a la actualización 2025 de la guía PADIS (SCCM)?",
+      "alternativas": [
+        {
+          "texto": "Recomienda benzodiacepinas para tratar la ansiedad en la UCI",
+          "explicacion": "La evidencia fue insuficiente para recomendar benzodiacepinas en la ansiedad."
+        },
+        {
+          "texto": "Recomienda haloperidol para tratar el delirium",
+          "explicacion": "No logró emitir recomendación a favor ni en contra de los antipsicóticos."
+        },
+        {
+          "texto": "Sugiere no administrar melatonina en la UCI",
+          "explicacion": "Sugiere administrar melatonina en vez de no hacerlo (condicional, certeza baja)."
+        },
+        {
+          "texto": "Sugiere propofol sobre dexmedetomidina para sedación ligera",
+          "explicacion": "Es al revés: sugiere dexmedetomidina sobre propofol cuando se prioriza la sedación ligera."
+        },
+        {
+          "texto": "Sugiere dexmedetomidina sobre propofol para sedación ligera",
+          "explicacion": "Correcta. En adultos ventilados, cuando la sedación ligera o la reducción del delirium son la prioridad (condicional, certeza moderada)."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "padis2025",
+        "seccion": "Recomendación de sedación (dexmedetomidina vs propofol)",
+        "respaldo": "Se sugiere dexmedetomidina en vez de propofol para sedar a adultos ventilados en UCI cuando la sedación ligera o la reducción del delirium son la mayor prioridad (condicional, certeza moderada).",
+        "cita": "We suggest using dexmedetomidine over propofol for sedation in mechanically ventilated adult patients admitted to the ICU",
+        "enlace": "https://sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
+      },
+      "puntoClave": "PADIS 2025: dexmedetomidina sobre propofol si la prioridad es sedación ligera o menos delirium."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-08",
+      "enunciado": "Paciente con falla hepática y renal aguda que requiere bloqueo neuromuscular en infusión. ¿Qué propiedad del cisatracurio lo hace adecuado?",
+      "alternativas": [
+        {
+          "texto": "Se elimina sin cambios por vía renal",
+          "explicacion": "El riñón y el hígado tienen un papel menor en la eliminación del cisatracurio."
+        },
+        {
+          "texto": "Lo metaboliza el citocromo P450 hepático",
+          "explicacion": "Su degradación es en gran parte independiente del metabolismo hepático."
+        },
+        {
+          "texto": "Se elimina por vía de Hofmann, independiente de órganos",
+          "explicacion": "Correcta. Es una degradación química dependiente de pH y temperatura; los metabolitos, como la laudanosina, sí se acumulan en falla renal o hepática."
+        },
+        {
+          "texto": "Lo hidrolizan las colinesterasas plasmáticas",
+          "explicacion": "Ese es el mecanismo de la succinilcolina, no del cisatracurio."
+        },
+        {
+          "texto": "No tiene metabolitos",
+          "explicacion": "Genera laudanosina y un acrilato monocuaternario, aunque sin actividad bloqueadora."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "fdacisatracurio",
+        "seccion": "12.3 Pharmacokinetics (Elimination)",
+        "respaldo": "La eliminación de Hofmann, independiente de órganos y dependiente de pH y temperatura, es la vía predominante del cisatracurio; hígado y riñón tienen un papel menor, pero eliminan sus metabolitos.",
+        "cita": "Organ-independent Hofmann elimination (a chemical process dependent on pH and temperature) is the predominant pathway for the elimination of cisatracurium.",
+        "enlace": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67908e20-044d-454d-9c51-bf106e817bd0"
+      },
+      "puntoClave": "Cisatracurio: eliminación de Hofmann, útil en falla renal o hepática."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 64 años, día 3 de ventilación mecánica por neumonía, hemodinámicamente estable con noradrenalina 0,05 µg/kg/min. Recibe fentanilo y midazolam en infusión. BPS 3 (sin dolor), RASS −4, sin indicación de sedación profunda. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Mantener el esquema actual y aplicar CAM-ICU al despertar",
+          "explicacion": "Mantiene una sedación profunda sin indicación y una benzodiacepina, ambas asociadas a peores resultados."
+        },
+        {
+          "texto": "Cambiar midazolam por propofol o dexmedetomidina con meta RASS −2 a +1",
+          "explicacion": "Correcta. Sin indicación de sedación profunda, la meta es sedación ligera con un sedante no benzodiacepínico."
+        },
+        {
+          "texto": "Suspender el fentanilo y mantener el midazolam en igual dosis",
+          "explicacion": "Invierte la lógica: la analgesia va primero y la benzodiacepina es la que se debe reemplazar."
+        },
+        {
+          "texto": "Agregar haloperidol en dosis bajas para prevenir el delirium",
+          "explicacion": "PADIS sugiere no usar haloperidol como profilaxis del delirium."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "padis2018",
+        "seccion": "Light Sedation; Choice of Sedative",
+        "respaldo": "Se sugiere sedación ligera en vez de profunda en el adulto crítico ventilado, y propofol o dexmedetomidina en vez de benzodiacepinas.",
+        "cita": "We suggest using light sedation (vs deep sedation) in critically ill, mechanically ventilated adults.",
+        "enlace": "https://sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-prevention-and-management-of-pa"
+      },
+      "puntoClave": "Sin indicación de sedación profunda: sedación ligera y sin benzodiacepinas."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 72 años, día 5 en UCI por pielonefritis con shock, ya extubada. La enfermera refiere que en la tarde está somnolienta, se distrae y no sigue la conversación, y en la noche intentó retirarse la vía venosa. RASS −1, escala numérica de dolor 2/10. Glicemia y electrolitos normales. ¿Qué examen corresponde aplicar?",
+      "alternativas": [
+        {
+          "texto": "Escala CPOT",
+          "explicacion": "Evalúa dolor en quien no se comunica; la paciente se comunica y refiere dolor 2/10."
+        },
+        {
+          "texto": "Índice biespectral (BIS)",
+          "explicacion": "Se usa para titular sedación profunda o con bloqueo neuromuscular, no para diagnosticar delirium."
+        },
+        {
+          "texto": "CAM-ICU o ICDSC",
+          "explicacion": "Correcta. El cuadro fluctuante con inatención sugiere delirium, que se pesquisa con una herramienta validada."
+        },
+        {
+          "texto": "TC de cerebro sin contraste",
+          "explicacion": "No es el primer paso; el delirium es un diagnóstico clínico que se confirma con una herramienta validada."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "padis2018",
+        "seccion": "Delirium, Assessment",
+        "respaldo": "Los adultos críticos deben evaluarse regularmente para delirium con una herramienta válida. La pesquisa con CAM-ICU o ICDSC es rápida (2-5 min) y los falsos positivos son raros.",
+        "cita": "Delirium screening using the CAM-ICU or the ICDSC is quick (2–5 min)",
+        "enlace": "https://escholarship.org/content/qt7rx6v813/qt7rx6v813.pdf#page=21"
+      },
+      "puntoClave": "Sospecha de delirium en UCI: CAM-ICU o ICDSC."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 24 años con TEC grave, sedado 4 días con propofol a 6 mg/kg/h y noradrenalina. Aparece pH 7,18, lactato 7 mmol/L, K 6,3 mEq/L, CK 21.000 U/L, triglicéridos 780 mg/dL y elevación del ST en V1-V2 con morfología tipo Brugada. Temperatura 37,2 °C. El diagnóstico más probable es:",
+      "alternativas": [
+        {
+          "texto": "Hipertermia maligna",
+          "explicacion": "Cursa con hipertermia y se desencadena por anestésicos volátiles o succinilcolina; este paciente está afebril."
+        },
+        {
+          "texto": "Shock séptico con rabdomiólisis",
+          "explicacion": "No explica la lipemia ni el ECG tipo Brugada; además está afebril y el cuadro calza con la infusión de propofol en dosis alta."
+        },
+        {
+          "texto": "Síndrome neuroléptico maligno",
+          "explicacion": "Requiere antipsicóticos y cursa con fiebre y rigidez."
+        },
+        {
+          "texto": "Síndrome por infusión de propofol",
+          "explicacion": "Correcta. Infusión >5 mg/kg/h por >48 h con daño neurológico grave y vasopresor, más acidosis, hiperkalemia, rabdomiólisis, lipemia y ECG tipo Brugada."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "fdapropofol",
+        "seccion": "5.9 Risks of Propofol Infusion Syndrome in Patients with ICU Sedation",
+        "respaldo": "Son factores de riesgo la baja entrega de oxígeno, el daño neurológico grave o la sepsis, las dosis altas de vasoconstrictores, corticoides o inótropos y las infusiones prolongadas de propofol en dosis altas (>5 mg/kg/h por >48 h).",
+        "cita": "inotropes and/or prolonged, high-dose infusions of propofol (> 5 mg/kg/hour for > 48 hours)",
+        "enlace": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28d7ba00-f824-4e55-139a-03f509c099db"
+      },
+      "puntoClave": "Propofol >5 mg/kg/h por >48 h con acidosis, hiperkalemia y rabdomiólisis: síndrome por infusión de propofol."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años con SDRA por neumonía, día 1 de ventilación. Volumen corriente 6 mL/kg de peso ideal, PEEP 14 cmH2O, FiO2 0,8, PaO2 88 mmHg (PaO2/FiO2 110). Pese a fentanilo y propofol con RASS −3, persiste la asincronía y no se logran las metas ventilatorias. Según la guía SCCM 2026 de bloqueo neuromuscular, la conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Profundizar la sedación e iniciar bloqueo neuromuscular",
+          "explicacion": "Correcta. Con PaO2/FiO2 <150 e hipoxemia persistente sin lograr metas bajo sedación, SCCM 2026 sugiere bloqueo neuromuscular, siempre con sedación profunda. ATS 2024 lo reserva para PaO2/FiO2 ≤100 y ESICM 2023 desaconseja la infusión de rutina."
+        },
+        {
+          "texto": "Cambiar propofol por dexmedetomidina",
+          "explicacion": "La dexmedetomidina no debe usarse cuando se requiere sedación profunda o bloqueo neuromuscular."
+        },
+        {
+          "texto": "Iniciar bloqueo neuromuscular con meta RASS 0",
+          "explicacion": "El paciente paralizado necesita sedación profunda para evitar la conciencia durante la parálisis."
+        },
+        {
+          "texto": "Suspender la sedación para una prueba de despertar",
+          "explicacion": "Con hipoxemia grave y asincronía no corresponde aligerar la sedación."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "sccmbnm2026",
+        "seccion": "Recomendación 1 (administración de bloqueadores neuromusculares)",
+        "respaldo": "Se sugiere usar bloqueadores neuromusculares en adultos con SDRA y PaO2/FiO2 menor de 150 con hipoxemia persistente o que no logran las metas de ventilación bajo sedación (condicional, certeza baja).",
+        "cita": "We suggest using NMBAs over not using NMBAs in adults with ARDS with PaO2/FIO2 less than 150",
+        "enlace": "https://sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-administration-of-neuromuscular-blockade"
+      },
+      "puntoClave": "SDRA con PaO2/FiO2 <150 e hipoxemia persistente: bloqueo neuromuscular con sedación profunda."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "uci-sedoanalgesia-delirium-e01",
+      "tipo": "vf",
+      "afirmacion": "Los signos vitales no son indicadores válidos de dolor en el adulto crítico; solo sirven como señal para evaluarlo con una escala validada.",
+      "verdadero": true,
+      "explicacion": "Pueden subir con estímulos dolorosos y no dolorosos; el dolor se evalúa con autorreporte o con BPS/CPOT.",
+      "fuente": {
+        "ref": "padis2018",
+        "seccion": "Pain, Assessment (Physiologic Measures)",
+        "respaldo": "Frecuencia cardíaca, PA, frecuencia respiratoria, SpO2 y CO2 espirado no son indicadores válidos de dolor y solo deben usarse como señal para una evaluación con métodos validados.",
+        "cita": "are not valid indicators for pain in critically ill adults and should only be used as cues",
+        "enlace": "https://escholarship.org/content/qt7rx6v813/qt7rx6v813.pdf#page=7"
+      },
+      "puntoClave": "Taquicardia o hipertensión no diagnostican dolor: aplicar escala."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-e02",
+      "tipo": "vf",
+      "afirmacion": "PADIS 2018 sugiere haloperidol profiláctico en todos los adultos críticos para prevenir el delirium.",
+      "verdadero": false,
+      "explicacion": "Sugiere no usar haloperidol, antipsicóticos atípicos, dexmedetomidina, estatinas ni ketamina para prevenir delirium en todos los adultos críticos.",
+      "fuente": {
+        "ref": "padis2018",
+        "seccion": "Delirium, Pharmacologic Prevention",
+        "respaldo": "Se sugiere no usar haloperidol, antipsicótico atípico, dexmedetomidina, estatina ni ketamina para prevenir el delirium en todos los adultos críticos (condicional, calidad muy baja a baja).",
+        "cita": "We suggest not using haloperidol, an atypical antipsychotic, dexmedetomidine, a HMG-CoA reductase inhibitor (i.e., statin), or ketamine to prevent delirium",
+        "enlace": "https://sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-prevention-and-management-of-pa"
+      },
+      "puntoClave": "No hay profilaxis farmacológica rutinaria del delirium."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-e03",
+      "tipo": "vf",
+      "afirmacion": "Las benzodiacepinas y las transfusiones son los únicos factores de riesgo modificables con evidencia fuerte de asociación con delirium en la UCI.",
+      "verdadero": true,
+      "explicacion": "Los no modificables con evidencia fuerte son edad, demencia, coma previo, cirugía de urgencia o trauma, y APACHE y ASA altos.",
+      "fuente": {
+        "ref": "padis2018",
+        "seccion": "Delirium, Risk Factors",
+        "respaldo": "El uso de benzodiacepinas y la transfusión de sangre son los dos únicos factores modificables con evidencia fuerte de asociación con delirium detectado por herramientas de pesquisa.",
+        "cita": "Benzodiazepine use and blood transfusion administration are the only two modifiable factors with strong evidence",
+        "enlace": "https://escholarship.org/content/qt7rx6v813/qt7rx6v813.pdf#page=20"
+      },
+      "puntoClave": "Delirium: benzodiacepinas y transfusiones, factores modificables."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-e04",
+      "tipo": "vf",
+      "afirmacion": "La actualización 2025 de PADIS recomienda antipsicóticos para tratar el delirium en la UCI.",
+      "verdadero": false,
+      "explicacion": "El panel no pudo emitir recomendación a favor ni en contra de los antipsicóticos frente al manejo habitual (certeza baja).",
+      "fuente": {
+        "ref": "padis2025",
+        "seccion": "Recomendación de delirium (antipsicóticos)",
+        "respaldo": "No fue posible emitir una recomendación a favor ni en contra del uso de antipsicóticos sobre el manejo habitual para tratar el delirium en adultos en UCI.",
+        "cita": "We are unable to issue a recommendation for or against the use of antipsychotics over usual care",
+        "enlace": "https://sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
+      },
+      "puntoClave": "Antipsicóticos en el delirium: sin recomendación en 2025."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-e05",
+      "tipo": "cifra",
+      "texto": "Según la ficha técnica, el umbral de dosis sobre el cual una infusión de propofol mantenida por más de 48 h es factor de riesgo del síndrome por infusión es ___ mg/kg/h.",
+      "correcta": "5",
+      "distractores": [
+        "2",
+        "4",
+        "8"
+      ],
+      "explicacion": "Además, la ficha indica no superar 4 mg/kg/h en la sedación en UCI salvo que el beneficio supere el riesgo.",
+      "fuente": {
+        "ref": "fdapropofol",
+        "seccion": "5.9 Risks of Propofol Infusion Syndrome in Patients with ICU Sedation",
+        "respaldo": "Las infusiones prolongadas de propofol en dosis altas (más de 5 mg/kg/h por más de 48 h) son un factor de riesgo mayor del síndrome.",
+        "cita": "inotropes and/or prolonged, high-dose infusions of propofol (> 5 mg/kg/hour for > 48 hours)",
+        "enlace": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28d7ba00-f824-4e55-139a-03f509c099db"
+      },
+      "puntoClave": "Riesgo de síndrome por propofol: >5 mg/kg/h por >48 h."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-e06",
+      "tipo": "cifra",
+      "texto": "Cada mL de propofol en emulsión aporta aproximadamente ___ kcal en forma de lípidos.",
+      "correcta": "1,1",
+      "distractores": [
+        "0,1",
+        "2,0",
+        "9,0"
+      ],
+      "explicacion": "Contiene unos 0,1 g de grasa por mL; hay que descontarlo del aporte lipídico y vigilar los triglicéridos.",
+      "fuente": {
+        "ref": "fdapropofol",
+        "seccion": "5.10 Risk of Elevations in Serum Triglycerides",
+        "respaldo": "Como el propofol es una emulsión de aceite en agua, cada mL contiene cerca de 0,1 g de grasa (1,1 kcal) y puede elevar los triglicéridos en uso prolongado.",
+        "cita": "1 mL of propofol injectable emulsion contains approximately 0.1 g of fat (1.1 kcal)",
+        "enlace": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=28d7ba00-f824-4e55-139a-03f509c099db"
+      },
+      "puntoClave": "Propofol: 1,1 kcal/mL en lípidos."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-e07",
+      "tipo": "cifra",
+      "texto": "El umbral de PaO2/FiO2 bajo el cual SCCM 2026 sugiere bloqueo neuromuscular en el SDRA con hipoxemia persistente es ___.",
+      "correcta": "150",
+      "distractores": [
+        "100",
+        "200",
+        "300"
+      ],
+      "explicacion": "Aplica cuando la hipoxemia persiste o no se logran las metas ventilatorias bajo sedación (condicional, certeza baja). ATS 2024 usa otro umbral: SDRA precoz con PaO2/FiO2 ≤100.",
+      "fuente": {
+        "ref": "sccmbnm2026",
+        "seccion": "Recomendación 1",
+        "respaldo": "Se sugiere usar bloqueadores neuromusculares en adultos con SDRA y PaO2/FiO2 menor de 150 con hipoxemia persistente o sin lograr metas ventilatorias con sedación.",
+        "cita": "We suggest using NMBAs over not using NMBAs in adults with ARDS with PaO2/FIO2 less than 150",
+        "enlace": "https://sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-administration-of-neuromuscular-blockade"
+      },
+      "puntoClave": "Bloqueo neuromuscular en SDRA: PaO2/FiO2 <150."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco con el rasgo que destacan la guía o su ficha técnica.",
+      "pares": [
+        [
+          "Propofol",
+          "Aporta 1,1 kcal/mL en lípidos"
+        ],
+        [
+          "Dexmedetomidina",
+          "No apta para sedación profunda"
+        ],
+        [
+          "Cisatracurio",
+          "Eliminación de Hofmann"
+        ],
+        [
+          "Benzodiacepinas",
+          "Factor modificable de delirium"
+        ]
+      ],
+      "explicacion": "La dexmedetomidina no debe usarse cuando se requiere sedación profunda, con o sin bloqueo neuromuscular. Las benzodiacepinas tienen evidencia fuerte como factor de riesgo modificable de delirium.",
+      "fuente": {
+        "ref": "padis2018",
+        "seccion": "Choice of Sedative (Propofol Versus Dexmedetomidine)",
+        "respaldo": "La dexmedetomidina no debe usarse cuando se requiere sedación profunda (con o sin bloqueo neuromuscular); por eso el panel sugirió propofol o dexmedetomidina indistintamente para la sedación habitual.",
+        "cita": "Recognizing that dexmedetomidine should not be used when deep sedation (with or without neuromuscular blockade) is required",
+        "enlace": "https://escholarship.org/content/qt7rx6v813/qt7rx6v813.pdf#page=17"
+      },
+      "puntoClave": "Dexmedetomidina: sedación ligera, no profunda ni con bloqueo neuromuscular."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada escala con lo que evalúa.",
+      "pares": [
+        [
+          "Escala numérica 0-10",
+          "Dolor autorreportado"
+        ],
+        [
+          "CPOT",
+          "Dolor sin autorreporte"
+        ],
+        [
+          "RASS",
+          "Nivel de sedación-agitación"
+        ],
+        [
+          "CAM-ICU",
+          "Pesquisa de delirium"
+        ]
+      ],
+      "explicacion": "El autorreporte es el estándar de referencia para el dolor; BPS y CPOT se usan cuando no es posible.",
+      "fuente": {
+        "ref": "padis2018",
+        "seccion": "Pain, Assessment (Self-Report Scales)",
+        "respaldo": "El autorreporte del dolor es el estándar de referencia en pacientes que se comunican de forma confiable; la escala numérica 0-10 verbal o visual es válida y factible.",
+        "cita": "A patient’s self-report of pain is the reference standard for pain assessment in patients who can communicate reliably.",
+        "enlace": "https://escholarship.org/content/qt7rx6v813/qt7rx6v813.pdf#page=6"
+      },
+      "puntoClave": "Dolor: autorreporte primero; si no se puede, BPS o CPOT."
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el enfoque de sedoanalgesia según PADIS 2018.",
+      "pasos": [
+        "Evaluar el dolor con escala validada",
+        "Tratar el dolor (analgesia primero)",
+        "Agregar sedante solo si se requiere",
+        "Titular a meta de sedación ligera"
+      ],
+      "explicacion": "El manejo del dolor se guía por evaluación rutinaria y el dolor se trata antes de considerar un sedante; luego se apunta a sedación ligera.",
+      "fuente": {
+        "ref": "padis2018",
+        "seccion": "Protocol-Based Pain Assessment and Management (Good Practice Statement)",
+        "respaldo": "El manejo del dolor en UCI debe guiarse por evaluación rutinaria, y el dolor debe tratarse antes de considerar un sedante.",
+        "cita": "guided by routine pain assessment and pain should be treated before a sedative agent is considered",
+        "enlace": "https://escholarship.org/content/qt7rx6v813/qt7rx6v813.pdf#page=14"
+      },
+      "puntoClave": "Primero evaluar y tratar el dolor; después, si hace falta, sedar."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "uci-sedoanalgesia-delirium-t01",
+      "frente": "¿Estándar de referencia para evaluar el dolor en UCI?",
+      "reverso": "El autorreporte, idealmente con escala numérica 0-10 visual (PADIS 2018).",
+      "ref": "padis2018"
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-t02",
+      "frente": "¿Escalas de dolor si el paciente no puede comunicarse?",
+      "reverso": "BPS (intubado), BPS-NI (no intubado) y CPOT. No sirven con RASS ≤ −4.",
+      "ref": "padis2018"
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-t03",
+      "frente": "¿Qué recomienda PADIS 2018 sobre el sedante de base?",
+      "reverso": "Propofol o dexmedetomidina sobre benzodiacepinas; tras cirugía cardíaca, propofol sobre benzodiacepina.",
+      "ref": "padis2018"
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-t04",
+      "frente": "¿Qué rango de ICDSC define delirium y delirium subsindromal?",
+      "reverso": "ICDSC ≥4 es delirium; 1-3 sobre 8 es subsindromal.",
+      "ref": "padis2018"
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-t05",
+      "frente": "¿Qué sugiere PADIS 2025 sobre melatonina y movilización?",
+      "reverso": "Melatonina sobre no usarla (certeza baja) y movilización/rehabilitación reforzada sobre la habitual (certeza moderada).",
+      "ref": "padis2025"
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-t06",
+      "frente": "¿Factores de riesgo del síndrome por infusión de propofol?",
+      "reverso": "Baja entrega de O2, sepsis o daño neurológico grave, vasopresores, corticoides o inótropos en dosis altas, y propofol >5 mg/kg/h por >48 h.",
+      "ref": "fdapropofol"
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-t07",
+      "frente": "¿Efectos hemodinámicos a vigilar con dexmedetomidina?",
+      "reverso": "Hipotensión y bradicardia; si hay bradicardia con repercusión, bajar o suspender la infusión (FEPIMCTI).",
+      "ref": "flapimcti2020"
+    },
+    {
+      "id": "uci-sedoanalgesia-delirium-t08",
+      "frente": "¿Cómo monitorizar la sedación durante el bloqueo neuromuscular?",
+      "reverso": "FEPIMCTI: monitoreo de actividad cerebral frontal (BIS), porque las escalas clínicas no sirven en el paralizado. SCCM 2026 acepta monitorizar o no.",
+      "ref": "flapimcti2020"
+    }
+  ]
+}

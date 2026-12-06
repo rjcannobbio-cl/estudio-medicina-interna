@@ -1,0 +1,848 @@
+{
+  "id": "uci-sdra",
+  "especialidad": "Medicina intensiva",
+  "tema": "Síndrome de distrés respiratorio agudo",
+  "orden": 6,
+  "fuentes": [
+    {
+      "id": "global2024",
+      "sociedad": "Consenso internacional (Matthay et al., con aportes de sociedades de medicina intensiva)",
+      "guia": "A New Global Definition of Acute Respiratory Distress Syndrome (Am J Respir Crit Care Med 2024;209(1):37-47; propuesta 2023)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/"
+    },
+    {
+      "id": "esicm2023",
+      "sociedad": "ESICM",
+      "guia": "ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies (Intensive Care Med 2023;49:727-759)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+    },
+    {
+      "id": "ats2024",
+      "sociedad": "ATS",
+      "guia": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official ATS Clinical Practice Guideline (Am J Respir Crit Care Med 2024;209(1):24-36)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/"
+    },
+    {
+      "id": "ats2017",
+      "sociedad": "ATS/ESICM/SCCM",
+      "guia": "Mechanical Ventilation in Adult Patients with Acute Respiratory Distress Syndrome (Am J Respir Crit Care Med 2017;195:1253-1263); resumen oficial para clínicos en Ann Am Thorac Soc 2017;14(8):1235-1238",
+      "anio": 2017,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5566274/"
+    },
+    {
+      "id": "bra2013",
+      "sociedad": "AMIB/SBPT (Brasil)",
+      "guia": "Brazilian recommendations of mechanical ventilation 2013. Part I (J Bras Pneumol 2014;40(4):327-363)",
+      "anio": 2013,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El SDRA es una lesión pulmonar inflamatoria aguda y difusa desencadenada por un factor de riesgo: neumonía, infección no pulmonar, trauma, transfusión, quemadura, aspiración o shock. La lesión aumenta la permeabilidad del endotelio vascular y del epitelio alveolar y produce edema pulmonar inflamatorio; la atelectasia en las zonas dependientes suma pérdida de pulmón aireado (el pulmón queda funcionalmente pequeño, el 'baby lung'). El resultado es hipoxemia por shunt, aumento del espacio muerto alveolar y menor compliance, con opacidades difusas en la imagen. La presentación cambia con el manejo (posición, sedación, bloqueo neuromuscular, PEEP y balance hídrico). El daño alveolar difuso es el hallazgo histológico típico, pero no es necesario para el diagnóstico clínico. Como el pulmón aireado es pequeño, la ventilación mecánica puede agravar la lesión por estrés y deformación excesivos; de ahí la ventilación protectora, la PEEP y el prono, que homogeniza la distribución del estrés.",
+      "esquema": [
+        "Factor de riesgo: neumonía, sepsis no pulmonar, trauma, transfusión, aspiración, shock",
+        "Mayor permeabilidad alvéolo-capilar, edema inflamatorio y atelectasia dependiente",
+        "Shunt, espacio muerto y baja compliance: hipoxemia y riesgo de lesión por el ventilador"
+      ],
+      "fuente": [
+        "global2024",
+        "esicm2023"
+      ],
+      "seccion": "Definición global: Tabla 1 (modelo conceptual); ESICM 2023: Introducción"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Definición global (todas las categorías): factor de riesgo agudo; inicio o empeoramiento de la insuficiencia respiratoria hipoxémica dentro de 1 semana desde el factor de riesgo o desde síntomas respiratorios nuevos o peores; opacidades bilaterales en radiografía o TC, o líneas B bilaterales y/o consolidaciones en ecografía (operador entrenado), no explicadas del todo por derrames, atelectasias o nódulos.",
+        "El edema no se explica exclusiva ni principalmente por causa cardiogénica o sobrecarga de volumen, pero el SDRA puede diagnosticarse junto a ellas si además hay un factor de riesgo.",
+        "SDRA intubado (PEEP ≥5 cmH2O en todas las categorías): leve 200 < PaFi ≤300 mmHg (o 235 < SaFi ≤315), moderado 100 < PaFi ≤200 (o 148 < SaFi ≤235), grave PaFi ≤100 (o SaFi ≤148). El paciente puede cambiar de categoría durante la evolución.",
+        "SDRA no intubado (categoría nueva): PaFi ≤300 o SaFi ≤315 con cánula nasal de alto flujo ≥30 L/min o VMNI/CPAP con al menos 5 cmH2O.",
+        "Entornos con recursos limitados: SaFi ≤315 sin exigir PEEP ni flujo mínimo de oxígeno.",
+        "SaFi (SpO2/FiO2) válida solo con SpO2 ≤97%; no usar oximetría si se sospecha metahemoglobinemia o carboxihemoglobinemia. Medir en reposo y al menos 30 min después de cambios de posición, FiO2 o flujo. Sobre 1.000 m de altitud: multiplicar por presión barométrica/760.",
+        "Berlín 2012: exigía VMI o VMNI con PEEP ≥5 cmH2O (en el leve servía CPAP ≥5), imagen solo por radiografía o TC y PaFi para las 3 categorías. La definición global mantiene la ventana de 1 semana y los mismos puntos de corte de PaFi."
+      ],
+      "fuente": "global2024",
+      "seccion": "Tabla 1 (criterios) y Tabla 2 (diferencias con Berlín)"
+    },
+    "estudio": {
+      "puntos": [
+        "Gases arteriales con PaFi o, si no hay gases, SpO2/FiO2 con SpO2 ≤97%; FiO2 estimada con oxígeno de bajo flujo: 0,21 + 0,03 × flujo en L/min.",
+        "Imagen: radiografía o TC de tórax; la ecografía pulmonar es aceptada si el operador está entrenado, especialmente donde no hay radiografía.",
+        "Subfenotipos (hiperinflamatorio e hipoinflamatorio, focal o no focal, reclutable o no): distinguen pronóstico, con mayor mortalidad en el hiperinflamatorio y en el no focal, pero aún no guían el tratamiento rutinario (ESICM 2023).",
+        "En el paciente intubado, la meseta y la driving pressure se monitorizan junto con la oxigenación para ajustar PEEP y decidir sesiones de prono."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Gases arteriales",
+            "PaFi ≤300 mmHg; clasificar gravedad en el intubado con PEEP ≥5 cmH2O"
+          ],
+          [
+            "Oximetría de pulso",
+            "SaFi ≤315, válida solo si SpO2 ≤97% y sin hemoglobinopatía sospechada"
+          ],
+          [
+            "Radiografía o TC de tórax",
+            "Opacidades bilaterales no explicadas por derrame, atelectasia o nódulos"
+          ],
+          [
+            "Ecografía pulmonar",
+            "Líneas B bilaterales y/o consolidaciones (operador entrenado)"
+          ],
+          [
+            "Evaluación de causa cardiogénica o sobrecarga",
+            "No debe explicar por sí sola el edema"
+          ],
+          [
+            "Mecánica ventilatoria",
+            "Meseta <30 cmH2O y driving pressure en rango seguro"
+          ]
+        ]
+      },
+      "fuente": [
+        "global2024",
+        "esicm2023"
+      ],
+      "seccion": "Definición global: Tabla 1 y notas; ESICM 2023: Dominio 2 (subfenotipos) y Recomendación 7.2"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Paciente no intubado con insuficiencia respiratoria hipoxémica (no por edema cardiogénico ni EPOC): cánula nasal de alto flujo en vez de oxígeno convencional para reducir la intubación, sin efecto en mortalidad (ESICM 2023, fuerte). Sin recomendación entre alto flujo y VMNI, ni de VMNI frente a oxígeno convencional en causas no COVID.",
+        "Ventilación protectora: volumen corriente 4-8 mL/kg de peso predicho y meseta <30 cmH2O (ATS/ESICM/SCCM 2017, vigente en ATS 2024; ESICM 2023: fuerte). Partir con 6 mL/kg.",
+        "PEEP: ATS 2024 sugiere PEEP más alta sin maniobras de reclutamiento en SDRA moderado o grave (condicional); en el leve no hay datos suficientes y se observa tendencia a daño. ESICM 2023 no recomienda a favor ni en contra de PEEP alta frente a baja (tablas PEEP/FiO2) ni de titularla por mecánica.",
+        "Reclutamiento: ambas guías recomiendan fuertemente no usar maniobras prolongadas (≥35 cmH2O por ≥1 min). ESICM sugiere no usar de rutina las maniobras breves.",
+        "Prono (ESICM 2023, fuerte): SDRA moderado-grave con PaFi <150 mmHg y PEEP ≥5 pese a optimizar la ventilación; iniciarlo precozmente tras un período de estabilización con volumen bajo y PEEP ajustada, en sesiones de 16 h consecutivas o más. ATS 2017: más de 12 h al día en SDRA grave (fuerte).",
+        "Contraindicaciones del prono (AMIB/SBPT 2013): hipertensión intracraneal, fracturas de pelvis o columna, laparotomía, tórax volante, inestabilidad hemodinámica grave y equipo sin experiencia; relativas: hipertensión intraabdominal y embarazo.",
+        "Bloqueo neuromuscular: ESICM 2023 recomienda no usar infusión continua de rutina en SDRA moderado-grave no COVID (fuerte). ATS 2024 sugiere usarlo en SDRA precoz (<48 h) y grave (PaFi ≤100), por máximo 48 h (condicional): el beneficio se vio solo frente a sedación profunda (ACURASYS), no frente a sedación ligera (ROSE). Reduce el barotrauma y probablemente aumenta la debilidad adquirida en UCI.",
+        "Corticoides: ATS 2024 sugiere usarlos en SDRA (condicional, certeza moderada), sin fijar fármaco ni esquema; iniciarlos después de 2 semanas del inicio puede ser dañino. Aumentan la hiperglicemia grave. ESICM 2023 no aborda fármacos salvo el bloqueo neuromuscular.",
+        "ECMO venovenosa: ESICM 2023 la recomienda (fuerte) en SDRA grave que cumple criterios EOLIA, en un centro ECMO con estándares definidos: PaFi <50 mmHg por >3 h, PaFi <80 por >6 h o pH <7,25 con PaCO2 ≥60 mmHg por >6 h, con FR 35 y meseta ≤32 cmH2O. ATS 2024 la sugiere en pacientes seleccionados (condicional), con causa reversible, <7 días de evolución y tras ventilación protectora, PEEP alta, bloqueo y prono.",
+        "No usar de rutina: ventilación de alta frecuencia oscilatoria en SDRA moderado o grave (ATS 2017, fuerte) ni remoción extracorpórea de CO2 fuera de ensayos (ESICM 2023, fuerte)."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Confirmar SDRA con la definición global y tratar la causa; si no está intubado, alto flujo en vez de oxígeno convencional"
+        },
+        {
+          "paso": "VMI protectora: 6 mL/kg de peso predicho (4-8), meseta <30 cmH2O, sin maniobras de reclutamiento prolongadas"
+        },
+        {
+          "si": "PaFi <150 mmHg tras estabilizar con PEEP ≥5",
+          "entonces": "Prono precoz en sesiones ≥16 h (ESICM 2023); PEEP más alta (sugerencia ATS 2024)",
+          "sino": "Mantener ventilación protectora y reevaluar"
+        },
+        {
+          "si": "SDRA grave precoz (PaFi ≤100, <48 h) con sedación profunda o asincronía",
+          "entonces": "Considerar bloqueo neuromuscular por ≤48 h (ATS 2024; ESICM no lo recomienda de rutina)",
+          "sino": "Sedación ligera"
+        },
+        {
+          "paso": "Considerar corticoides (sugerencia ATS 2024), sin iniciarlos después de 2 semanas"
+        },
+        {
+          "si": "Criterios EOLIA pese al manejo óptimo",
+          "entonces": "ECMO venovenosa en centro con experiencia (traslado si es factible)",
+          "sino": "Continuar manejo y seguimiento"
+        }
+      ],
+      "fuente": [
+        "esicm2023",
+        "ats2024",
+        "ats2017",
+        "bra2013"
+      ],
+      "seccion": "ESICM 2023: Recomendaciones 3.1-9.2; ATS 2024: Preguntas 1-4 y Figura 1; ATS 2017: Preguntas 1-3; AMIB/SBPT 2013: prono"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Reclasificar la gravedad durante la evolución: el paciente puede cambiar de categoría.",
+        "Prono: mantenerlo aunque no mejore de inmediato la oxigenación, porque protege el pulmón. No hay ensayos sobre cuándo suspenderlo; pueden guiar la diferencia de PaFi entre prono y supino y la mecánica (driving pressure). AMIB/SBPT 2013 propone suspender con PaFi >150 mmHg y PEEP ≤10 en supino.",
+        "PEEP alta: monitoreo continuo de la mecánica, la hemodinamia y la respuesta fisiológica.",
+        "Corticoides: vigilar efectos adversos, sobre todo en inmunocomprometidos, síndrome metabólico y zonas endémicas de tuberculosis o parásitos; en varios ensayos se suspendieron al extubar.",
+        "Bloqueo neuromuscular: limitarlo a 48 h y vigilar la debilidad adquirida en UCI.",
+        "ECMO: vigilar hemorragia (riesgo aumentado); concentrar los casos en centros de alto volumen.",
+        "Sobrevivientes: discapacidad multidimensional prolongada frecuente; considerar resultados a largo plazo."
+      ],
+      "fuente": [
+        "global2024",
+        "esicm2023",
+        "ats2024",
+        "bra2013"
+      ],
+      "seccion": "Definición global: nota de Tabla 1; ESICM 2023: 7.2 y 9.1; ATS 2024: Preguntas 1-4"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "uci-sdra-01",
+      "enunciado": "Hombre de 55 años con neumonía neumocócica, no intubado, en cánula nasal de alto flujo a 40 L/min con FiO2 0,6 y SpO2 93% (SaFi 155). Radiografía con opacidades bilaterales; ecocardiograma normal. ¿Cómo se clasifica según la definición global de SDRA?",
+      "alternativas": [
+        {
+          "texto": "No es SDRA porque no recibe PEEP ≥5 cmH2O",
+          "explicacion": "Ese requisito era de Berlín; la definición global acepta alto flujo ≥30 L/min."
+        },
+        {
+          "texto": "SDRA no intubado",
+          "explicacion": "Correcta. Cumple factor de riesgo, imagen bilateral y SaFi ≤315 con alto flujo ≥30 L/min."
+        },
+        {
+          "texto": "SDRA grave",
+          "explicacion": "Las categorías de gravedad se aplican al paciente intubado con PEEP ≥5."
+        },
+        {
+          "texto": "No es SDRA porque la SaFi no es válida para el diagnóstico",
+          "explicacion": "La SaFi es válida si la SpO2 es ≤97%, como en este caso."
+        },
+        {
+          "texto": "SDRA en entorno con recursos limitados",
+          "explicacion": "Esa categoría es para lugares sin gases, alto flujo ni ventilación; aquí hay alto flujo disponible."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "global2024",
+        "seccion": "Tabla 2 (diferencias con Berlín)",
+        "respaldo": "La definición global crea la categoría de SDRA no intubado para pacientes con alto flujo ≥30 L/min (o VMNI/CPAP ≥5) que cumplen los demás criterios, con PaFi ≤300 o SaFi ≤315.",
+        "cita": "New category of nonintubated ARDS created for patients on HFNO at ⩾30 L/min who otherwise meet ARDS criteria",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/"
+      },
+      "puntoClave": "Definición global: SDRA no intubado con alto flujo ≥30 L/min y PaFi ≤300 o SaFi ≤315."
+    },
+    {
+      "id": "uci-sdra-02",
+      "enunciado": "Mujer de 47 años con pancreatitis aguda grave y opacidades bilaterales, en VMNI con PEEP 8 cmH2O y FiO2 0,5, con SpO2 99%. ¿Qué afirmación es correcta respecto de la SpO2/FiO2 para el diagnóstico de SDRA?",
+      "alternativas": [
+        {
+          "texto": "Su SaFi de 198 confirma SDRA moderado",
+          "explicacion": "La SaFi no es válida con SpO2 sobre 97%."
+        },
+        {
+          "texto": "No es válida: usar PaFi o bajar la FiO2",
+          "explicacion": "Correcta. Sobre 97% la curva de disociación es plana y la SaFi no refleja la gravedad."
+        },
+        {
+          "texto": "La SaFi solo se acepta en entornos con recursos limitados",
+          "explicacion": "También se acepta en las demás categorías, si la SpO2 es ≤97%."
+        },
+        {
+          "texto": "La SaFi reemplaza a la PaFi en cualquier rango de SpO2",
+          "explicacion": "Solo es válida con SpO2 ≤97% y sin hemoglobinopatía sospechada."
+        },
+        {
+          "texto": "La SaFi exige corrección por altitud aun bajo 1.000 m",
+          "explicacion": "La corrección se aplica sobre 1.000 m."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "global2024",
+        "seccion": "Tabla 1, nota sobre oxigenación",
+        "respaldo": "La SpO2/FiO2 puede usarse para diagnosticar y clasificar el SDRA solo si la SpO2 es ≤97%; sobre ese valor no es válida, y no se recomienda la oximetría si se sospecha una hemoglobinopatía.",
+        "cita": "SpO2:FiO2 is not valid above saturation values of 97%.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/"
+      },
+      "puntoClave": "SaFi solo con SpO2 ≤97%."
+    },
+    {
+      "id": "uci-sdra-03",
+      "enunciado": "Hombre de 63 años con shock séptico de foco urinario, intubado, con PEEP 10 cmH2O, FiO2 0,6 y PaO2 85 mmHg. Opacidades bilaterales, sin falla cardíaca. ¿Cuál es la gravedad del SDRA?",
+      "alternativas": [
+        {
+          "texto": "Leve",
+          "explicacion": "El leve corresponde a PaFi >200 y ≤300 mmHg."
+        },
+        {
+          "texto": "Grave",
+          "explicacion": "El grave es PaFi ≤100 mmHg."
+        },
+        {
+          "texto": "Moderado",
+          "explicacion": "Correcta. PaFi = 85/0,6 ≈ 142 mmHg, entre 100 y 200, con PEEP ≥5."
+        },
+        {
+          "texto": "No clasificable sin TC de tórax",
+          "explicacion": "La radiografía basta; la TC no es obligatoria."
+        },
+        {
+          "texto": "No clasificable porque la PEEP supera 5 cmH2O",
+          "explicacion": "Se exige PEEP mínima de 5, no máxima."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "global2024",
+        "seccion": "Tabla 1 (SDRA intubado)",
+        "respaldo": "En el SDRA intubado, con PEEP ≥5 cmH2O, el moderado corresponde a PaFi >100 y ≤200 mmHg (o SaFi >148 y ≤235).",
+        "cita": "Moderate: 100 < PaO2:FiO2 ⩽ 200 mm Hg or 148 < SpO2:FiO2 ⩽ 235",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/"
+      },
+      "puntoClave": "Intubado con PEEP ≥5: leve 201-300, moderado 101-200, grave ≤100 de PaFi."
+    },
+    {
+      "id": "uci-sdra-04",
+      "enunciado": "Según la guía ATS 2024, ¿en qué pacientes con SDRA se sugiere el bloqueo neuromuscular?",
+      "alternativas": [
+        {
+          "texto": "En todo SDRA moderado o grave con PaFi <150 mmHg, en infusión continua",
+          "explicacion": "La sugerencia se limitó al SDRA grave precoz; la infusión rutinaria en moderado-grave es lo que ESICM desaconseja."
+        },
+        {
+          "texto": "En SDRA grave precoz: menos de 48 h y PaFi ≤100 mmHg",
+          "explicacion": "Correcta. Los ensayos incluyeron pacientes con PaFi cercana a 100 en las primeras 48 h."
+        },
+        {
+          "texto": "En SDRA leve con asincronía",
+          "explicacion": "No se hizo recomendación para SDRA menos grave."
+        },
+        {
+          "texto": "Después de 7 días de ventilación sin mejoría",
+          "explicacion": "No hay recomendación para el inicio tardío."
+        },
+        {
+          "texto": "En ningún caso, por aumento de mortalidad",
+          "explicacion": "El análisis agrupado mostró una posible reducción de mortalidad; por eso se sugiere en grupo seleccionado."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ats2024",
+        "seccion": "Pregunta 3: bloqueo neuromuscular",
+        "respaldo": "La ATS 2024 limitó la sugerencia de bloqueo neuromuscular a SDRA precoz (<48 h desde el inicio) y grave (PaFi ≤100 mmHg), sin recomendación para inicio tardío o SDRA menos grave.",
+        "cita": "the panel limited this recommendation to early (<48 h since ARDS onset) severe (PaO2/FiO2 ratio ⩽100 mm Hg) ARDS",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/"
+      },
+      "puntoClave": "ATS 2024: bloqueo neuromuscular solo en SDRA grave (PaFi ≤100) y precoz (<48 h)."
+    },
+    {
+      "id": "uci-sdra-05",
+      "enunciado": "Según la guía ATS 2024, ¿qué afirmación sobre los corticoides en SDRA es correcta?",
+      "alternativas": [
+        {
+          "texto": "Se recomiendan fuertemente con un esquema fijo de metilprednisolona",
+          "explicacion": "La sugerencia es condicional y la guía no fija fármaco ni esquema."
+        },
+        {
+          "texto": "Se contraindican por aumentar la mortalidad",
+          "explicacion": "El análisis agrupado mostró que probablemente reducen la mortalidad."
+        },
+        {
+          "texto": "Solo se indican si el SDRA lleva más de 2 semanas",
+          "explicacion": "Es al revés: iniciarlos después de 2 semanas puede asociarse a daño."
+        },
+        {
+          "texto": "Se sugieren; no iniciarlos tras 2 semanas",
+          "explicacion": "Correcta. Sugerencia condicional con certeza moderada; vigilar efectos adversos."
+        },
+        {
+          "texto": "Solo se indican en SDRA por COVID-19",
+          "explicacion": "La sugerencia es para SDRA en general en pacientes intubados."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ats2024",
+        "seccion": "Pregunta 1: corticoides",
+        "respaldo": "Se sugiere usar corticoides en SDRA (condicional, certeza moderada). No se fija un esquema; iniciarlos más de 2 semanas después del inicio puede asociarse a daño.",
+        "cita": "the initiation of corticosteroid treatment >2 weeks after the onset of ARDS may be associated with harm",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/"
+      },
+      "puntoClave": "ATS 2024: corticoides sugeridos en SDRA; no iniciarlos después de 2 semanas."
+    },
+    {
+      "id": "uci-sdra-06",
+      "enunciado": "¿Qué intervención en SDRA recomiendan fuertemente NO usar tanto ESICM 2023 como ATS 2024?",
+      "alternativas": [
+        {
+          "texto": "Prono en SDRA moderado-grave",
+          "explicacion": "Ambas lo apoyan; ESICM con recomendación fuerte a favor."
+        },
+        {
+          "texto": "Volumen corriente de 4-8 mL/kg de peso predicho",
+          "explicacion": "Es una recomendación fuerte a favor."
+        },
+        {
+          "texto": "Reclutamiento prolongado de alta presión",
+          "explicacion": "Correcta. Presión ≥35 cmH2O mantenida por un minuto o más: más barotrauma y mortalidad."
+        },
+        {
+          "texto": "PEEP más alta en SDRA moderado-grave",
+          "explicacion": "ATS 2024 la sugiere y ESICM no se pronuncia."
+        },
+        {
+          "texto": "Cánula nasal de alto flujo en el no intubado",
+          "explicacion": "ESICM la recomienda frente al oxígeno convencional."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "esicm2023",
+        "seccion": "Recomendación 6.3",
+        "respaldo": "ESICM recomienda no usar maniobras de reclutamiento prolongadas de alta presión (≥35 cmH2O por al menos un minuto); ATS 2024 también recomienda en contra (PEEP ≥35 cmH2O por >60 s).",
+        "cita": "prolonged high-pressure recruitment maneuvers (defined as airway pressure maintained ≥ 35 cmH2O for at least one minute)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+      },
+      "puntoClave": "Reclutamiento prolongado (≥35 cmH2O por ≥1 min): no usar."
+    },
+    {
+      "id": "uci-sdra-07",
+      "enunciado": "En el paciente no intubado con insuficiencia respiratoria hipoxémica (no por edema cardiogénico ni EPOC), ¿qué beneficio tiene la cánula nasal de alto flujo frente al oxígeno convencional según ESICM 2023?",
+      "alternativas": [
+        {
+          "texto": "Reduce la mortalidad y la intubación",
+          "explicacion": "No se demostró efecto en mortalidad."
+        },
+        {
+          "texto": "Reduce la intubación, no la mortalidad",
+          "explicacion": "Correcta. Recomendación fuerte para reducir intubación; sin recomendación para mortalidad."
+        },
+        {
+          "texto": "No tiene beneficio y no se recomienda",
+          "explicacion": "Se recomienda para reducir el riesgo de intubación."
+        },
+        {
+          "texto": "Es inferior a la VMNI, que es de elección",
+          "explicacion": "ESICM no hace recomendación entre alto flujo y VMNI en causas no COVID."
+        },
+        {
+          "texto": "Solo se recomienda en COVID-19",
+          "explicacion": "La recomendación aplica a la insuficiencia hipoxémica en general y también a COVID-19."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "esicm2023",
+        "seccion": "Recomendación 3.1",
+        "respaldo": "Se recomienda alto flujo nasal frente a oxígeno convencional en el paciente no ventilado con insuficiencia respiratoria hipoxémica para reducir la intubación; no hay recomendación sobre mortalidad.",
+        "cita": "receive HFNO as compared to conventional oxygen therapy to reduce the risk of intubation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+      },
+      "puntoClave": "Alto flujo frente a oxígeno convencional: menos intubación, misma mortalidad."
+    },
+    {
+      "id": "uci-sdra-08",
+      "enunciado": "Respecto de la PEEP en SDRA moderado o grave, ¿qué afirmación refleja correctamente las guías ATS 2024 y ESICM 2023?",
+      "alternativas": [
+        {
+          "texto": "Ambas recomiendan fuertemente PEEP alta en todo SDRA",
+          "explicacion": "La ATS sugiere (condicional) PEEP alta solo en moderado-grave; ESICM no hace recomendación."
+        },
+        {
+          "texto": "ESICM 2023 recomienda titular la PEEP con presión esofágica",
+          "explicacion": "ESICM no recomienda a favor ni en contra de titular por mecánica."
+        },
+        {
+          "texto": "ATS 2024 sugiere PEEP alta también en SDRA leve",
+          "explicacion": "En el leve no hubo datos suficientes y hay tendencia a daño."
+        },
+        {
+          "texto": "Ambas recomiendan la tabla de PEEP baja/FiO2",
+          "explicacion": "Ninguna recomienda la estrategia de PEEP baja."
+        },
+        {
+          "texto": "ATS sugiere PEEP más alta; ESICM no se pronuncia",
+          "explicacion": "Correcta. Es una de las diferencias explícitas entre ambas guías."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ats2024",
+        "seccion": "Pregunta 4: PEEP y maniobras de reclutamiento",
+        "respaldo": "ATS 2024 sugiere PEEP más alta sin maniobras de reclutamiento en SDRA moderado o grave (condicional); reconoce que ESICM no hace recomendación sobre PEEP alta frente a baja.",
+        "cita": "We suggest using higher PEEP without LRMs rather than lower PEEP in patients with moderate to severe ARDS",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/"
+      },
+      "puntoClave": "PEEP: ATS 2024 sugiere más alta (moderado-grave, sin reclutamiento); ESICM 2023 sin recomendación."
+    },
+    {
+      "id": "uci-sdra-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años con neumonía neumocócica, intubado hace 20 horas. Ventilación con volumen 6 mL/kg de peso predicho, PEEP 12 cmH2O y FiO2 0,7; PaO2 84 mmHg (PaFi 120). Meseta 27 cmH2O. PA 112/68 mmHg con noradrenalina en dosis baja estable. Sin hipertensión intracraneal ni cirugía abdominal. Según la guía ESICM 2023, la conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Prono en sesiones de 16 h o más",
+          "explicacion": "Correcta. PaFi <150 tras estabilizar con volumen bajo y PEEP ajustada: prono precoz y prolongado."
+        },
+        {
+          "texto": "Conectar a ECMO venovenosa",
+          "explicacion": "No cumple criterios EOLIA (PaFi <80 por >6 h o <50 por >3 h) y aún no se ha usado prono."
+        },
+        {
+          "texto": "Maniobra de reclutamiento a 40 cmH2O por 2 minutos",
+          "explicacion": "Las maniobras prolongadas de alta presión están desaconsejadas por ambas guías."
+        },
+        {
+          "texto": "Ventilación de alta frecuencia oscilatoria",
+          "explicacion": "No se debe usar de rutina en SDRA moderado o grave."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "esicm2023",
+        "seccion": "Recomendaciones 7.1 y 7.2",
+        "respaldo": "Se recomienda iniciar el prono precozmente tras la intubación, después de estabilizar con volumen bajo y PEEP ajustada, si la PaFi sigue <150 mmHg, en sesiones prolongadas de 16 h consecutivas o más.",
+        "cita": "proning should be applied for prolonged sessions (16 consecutive hours or more) to reduce mortality",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+      },
+      "puntoClave": "PaFi <150 tras estabilizar: prono precoz en sesiones ≥16 h."
+    },
+    {
+      "id": "uci-sdra-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años, previamente sana, con neumonía por influenza y SDRA, intubada hace 3 días. Recibe volumen 6 mL/kg, PEEP 16 cmH2O, FR 35 rpm, meseta 31 cmH2O, prono y bloqueo neuromuscular. Hace 7 horas mantiene PaFi de 70 mmHg; pH 7,30 y PaCO2 55 mmHg. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Iniciar remoción extracorpórea de CO2",
+          "explicacion": "No corrige la hipoxemia y ESICM recomienda no usarla fuera de ensayos."
+        },
+        {
+          "texto": "ECMO venovenosa en centro experto",
+          "explicacion": "Correcta. Cumple criterio EOLIA (PaFi <80 por >6 h) pese a manejo óptimo, con causa reversible y <7 días."
+        },
+        {
+          "texto": "Cambiar a ventilación de alta frecuencia oscilatoria",
+          "explicacion": "Recomendación fuerte en contra de su uso rutinario."
+        },
+        {
+          "texto": "Maniobra de reclutamiento prolongada a 45 cmH2O",
+          "explicacion": "Aumenta barotrauma y mortalidad; recomendación fuerte en contra."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "esicm2023",
+        "seccion": "Recomendación 9.1 (criterios EOLIA)",
+        "respaldo": "Se recomienda ECMO en SDRA grave que cumple criterios EOLIA, en un centro ECMO: PaFi <50 mmHg por >3 h, <80 mmHg por >6 h, o pH <7,25 con PaCO2 ≥60 mmHg por >6 h, con FR 35 y meseta ≤32 cmH2O.",
+        "cita": "a PaO2/FiO2 < 50 mmHg for > 3 hours, or a PaO2/FiO2 of < 80 mmHg for > 6 hours",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+      },
+      "puntoClave": "ECMO VV si PaFi <80 por >6 h (o <50 por >3 h) pese a manejo óptimo, en centro experto."
+    },
+    {
+      "id": "uci-sdra-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 70 años con insuficiencia cardíaca conocida (FEVI 40% estable), hospitalizado por neumonía grave. Intubado al segundo día con PEEP 8 cmH2O, FiO2 0,8 y PaO2 88 mmHg (PaFi 110). Radiografía con opacidades bilaterales difusas. Ecocardiograma: FEVI 40% sin cambios, vena cava sin pletora; balance hídrico negativo. El diagnóstico más probable es:",
+      "alternativas": [
+        {
+          "texto": "Edema pulmonar cardiogénico",
+          "explicacion": "La función ventricular está estable y no hay sobrecarga que explique el edema."
+        },
+        {
+          "texto": "Neumonía sin SDRA",
+          "explicacion": "Las opacidades bilaterales con PaFi 110 bajo PEEP cumplen criterios de SDRA."
+        },
+        {
+          "texto": "SDRA moderado",
+          "explicacion": "Correcta. Hay factor de riesgo (neumonía); la insuficiencia cardíaca no impide el diagnóstico si no explica el cuadro. PaFi 110 es moderado."
+        },
+        {
+          "texto": "SDRA grave",
+          "explicacion": "Grave exige PaFi ≤100 mmHg."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "global2024",
+        "seccion": "Tabla 1: factores de riesgo y origen del edema",
+        "respaldo": "El edema no debe explicarse exclusiva o principalmente por causa cardiogénica o sobrecarga, pero el SDRA puede diagnosticarse en presencia de esas condiciones si además existe un factor de riesgo.",
+        "cita": "ARDS can be diagnosed in the presence of these conditions if a predisposing risk factor for ARDS is also present.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/"
+      },
+      "puntoClave": "La insuficiencia cardíaca no excluye SDRA si hay factor de riesgo y no explica el edema."
+    },
+    {
+      "id": "uci-sdra-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 40 años con SDRA por aspiración, intubada hace 30 horas, en sedación profunda. Volumen 6 mL/kg, PEEP 14 cmH2O, FiO2 0,9, PaO2 80 mmHg (PaFi 89). Persiste asincronía con doble disparo pese a ajustar el ventilador y la sedación. Según la guía ATS 2024, respecto del bloqueo neuromuscular la conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Indicarlo por un máximo de 48 horas",
+          "explicacion": "Correcta. SDRA grave (PaFi ≤100) y precoz (<48 h) con asincronía: bloqueo por un máximo de 48 h."
+        },
+        {
+          "texto": "No usarlo porque aumenta la mortalidad",
+          "explicacion": "El análisis agrupado mostró posible reducción de mortalidad en este grupo."
+        },
+        {
+          "texto": "Mantenerlo hasta la extubación",
+          "explicacion": "Los ensayos lo usaron hasta 48 h; prolongarlo aumenta el riesgo de debilidad adquirida."
+        },
+        {
+          "texto": "Indicarlo solo si la PaFi sube sobre 150 mmHg",
+          "explicacion": "La sugerencia es para el SDRA grave, no para el que mejora."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ats2024",
+        "seccion": "Pregunta 3: bloqueo neuromuscular (implementación)",
+        "respaldo": "La ATS 2024 propone reservar el bloqueo para SDRA grave precoz con sedación profunda o con asincronía significativa que no se corrige con ajustes, y limitar su duración a un máximo de 48 h.",
+        "cita": "NMBA duration should be limited to a maximum of 48 hours whenever possible",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870893/"
+      },
+      "puntoClave": "Bloqueo neuromuscular en SDRA grave precoz: máximo 48 h."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "uci-sdra-e01",
+      "tipo": "vf",
+      "afirmacion": "La definición global de SDRA mantiene el plazo de 1 semana desde el factor de riesgo o desde síntomas respiratorios nuevos o peores.",
+      "verdadero": true,
+      "explicacion": "El comité conservó la ventana de 1 semana de Berlín; incluir el alto flujo ya capta los cursos más lentos.",
+      "fuente": {
+        "ref": "global2024",
+        "seccion": "Tabla 1: tiempo",
+        "respaldo": "El inicio o empeoramiento de la insuficiencia respiratoria hipoxémica debe ocurrir dentro de 1 semana desde el factor de riesgo o desde síntomas respiratorios nuevos o que empeoran.",
+        "cita": "Acute onset or worsening of hypoxemic respiratory failure within 1 week of the estimated onset of the predisposing risk factor",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/"
+      },
+      "puntoClave": "SDRA: inicio dentro de 1 semana (igual en Berlín y en la definición global)."
+    },
+    {
+      "id": "uci-sdra-e02",
+      "tipo": "vf",
+      "afirmacion": "ESICM 2023 recomienda la infusión continua rutinaria de bloqueo neuromuscular en el SDRA moderado-grave no COVID.",
+      "verdadero": false,
+      "explicacion": "ESICM recomienda en contra de su uso rutinario (fuerte). La ATS 2024, en cambio, lo sugiere solo en el SDRA grave precoz.",
+      "fuente": {
+        "ref": "esicm2023",
+        "seccion": "Recomendación 8.1",
+        "respaldo": "ESICM recomienda no usar de rutina la infusión continua de bloqueadores neuromusculares para reducir la mortalidad en SDRA moderado-grave no COVID.",
+        "cita": "recommend against the routine use of continuous infusions of NMBA to reduce mortality",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+      },
+      "puntoClave": "ESICM 2023: no al bloqueo neuromuscular rutinario; ATS 2024: sí en SDRA grave precoz."
+    },
+    {
+      "id": "uci-sdra-e03",
+      "tipo": "vf",
+      "afirmacion": "El prono se mantiene aunque no haya una mejoría significativa inicial de la oxigenación.",
+      "verdadero": true,
+      "explicacion": "Su beneficio se atribuye también a la protección pulmonar por homogenizar el estrés, no solo a la oxigenación.",
+      "fuente": {
+        "ref": "esicm2023",
+        "seccion": "Recomendación 7.2 (opinión de expertos)",
+        "respaldo": "Continuar el prono aun sin mejoría inicial significativa de la oxigenación se basa en su potencial de proteger el pulmón homogenizando el estrés.",
+        "cita": "Continuing prone position even if there is no significant initial improvement in oxygenation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+      },
+      "puntoClave": "Prono: no suspenderlo solo porque la oxigenación no mejora al inicio."
+    },
+    {
+      "id": "uci-sdra-e04",
+      "tipo": "vf",
+      "afirmacion": "La remoción extracorpórea de CO2 se recomienda en el SDRA grave para reducir la mortalidad.",
+      "verdadero": false,
+      "explicacion": "ESICM recomienda no usarla fuera de ensayos: no redujo mortalidad y aumentó hemorragias. La que se recomienda en SDRA grave seleccionado es la ECMO venovenosa.",
+      "fuente": {
+        "ref": "esicm2023",
+        "seccion": "Recomendación 9.2",
+        "respaldo": "ESICM recomienda en contra de la remoción extracorpórea de CO2 para tratar el SDRA no COVID fuera de ensayos clínicos.",
+        "cita": "We recommend against the use of ECCO2R for the treatment of ARDS not due to COVID-19",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+      },
+      "puntoClave": "ECCO2R: no fuera de ensayos; ECMO VV sí en SDRA grave con criterios EOLIA."
+    },
+    {
+      "id": "uci-sdra-e05",
+      "tipo": "cifra",
+      "texto": "En la definición global, el umbral de SpO2/FiO2 que cumple el criterio de hipoxemia del SDRA (si SpO2 ≤97%) es ___.",
+      "correcta": "315",
+      "distractores": [
+        "300",
+        "275",
+        "235"
+      ],
+      "explicacion": "PaFi ≤300 o SaFi ≤315; 235 es el techo del SDRA moderado por SaFi.",
+      "fuente": {
+        "ref": "global2024",
+        "seccion": "Resumen y Tabla 1",
+        "respaldo": "Se usa PaFi ≤300 mmHg o SpO2/FiO2 ≤315 (con SpO2 ≤97%) para identificar la hipoxemia.",
+        "cita": "use PaO2:FiO2 ⩽ 300 mm Hg or oxygen saturation as measured by pulse oximetry SpO2:FiO2 ⩽ 315",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/"
+      },
+      "puntoClave": "Hipoxemia de SDRA: PaFi ≤300 o SaFi ≤315."
+    },
+    {
+      "id": "uci-sdra-e06",
+      "tipo": "cifra",
+      "texto": "El flujo mínimo de cánula nasal de alto flujo para diagnosticar SDRA no intubado es ___ L/min.",
+      "correcta": "30",
+      "distractores": [
+        "15",
+        "40",
+        "60"
+      ],
+      "explicacion": "Con 30 L/min el alto flujo genera algo de PEEP; alternativamente VMNI o CPAP con al menos 5 cmH2O.",
+      "fuente": {
+        "ref": "global2024",
+        "seccion": "Resumen (recomendaciones del comité)",
+        "respaldo": "La definición global incluye la cánula nasal de alto flujo con un flujo mínimo de 30 L/min.",
+        "cita": "include high-flow nasal oxygen with a minimum flow rate of ⩾30 L/min",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/"
+      },
+      "puntoClave": "SDRA no intubado: alto flujo ≥30 L/min o VMNI/CPAP ≥5 cmH2O."
+    },
+    {
+      "id": "uci-sdra-e07",
+      "tipo": "cifra",
+      "texto": "El umbral de PaO2/FiO2 bajo el cual ESICM 2023 recomienda prono (PEEP ≥5 cmH2O pese a optimizar la ventilación) es ___ mmHg.",
+      "correcta": "150",
+      "distractores": [
+        "100",
+        "200",
+        "80"
+      ],
+      "explicacion": "Es el umbral del ensayo PROSEVA; 100 es el corte de SDRA grave y 80 el de ECMO.",
+      "fuente": {
+        "ref": "esicm2023",
+        "seccion": "Recomendación 7.1",
+        "respaldo": "Se recomienda el prono frente al supino en SDRA moderado-grave, definido como PaFi <150 mmHg con PEEP ≥5 cmH2O pese a optimizar la ventilación.",
+        "cita": "moderate-severe ARDS (defined as PaO2/FiO2 < 150 mmHg and PEEP ≥ 5 cmH2O, despite optimization of ventilation settings)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+      },
+      "puntoClave": "Prono si PaFi <150 mmHg con PEEP ≥5 tras optimizar."
+    },
+    {
+      "id": "uci-sdra-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada intervención con la postura de ESICM 2023.",
+      "pares": [
+        [
+          "Prono con PaFi <150",
+          "Fuerte a favor"
+        ],
+        [
+          "Infusión rutinaria de bloqueo neuromuscular",
+          "Fuerte en contra"
+        ],
+        [
+          "Reclutamiento breve rutinario",
+          "Débil en contra"
+        ],
+        [
+          "PEEP alta frente a baja",
+          "Sin recomendación"
+        ]
+      ],
+      "explicacion": "ESICM separa la fuerza y dirección de cada recomendación; en PEEP no se pronuncia, a diferencia de la ATS 2024.",
+      "fuente": {
+        "ref": "esicm2023",
+        "seccion": "Recomendaciones 6.1, 6.4, 7.1 y 8.1",
+        "respaldo": "ESICM no puede recomendar a favor ni en contra de PEEP alta frente a baja por tabla PEEP/FiO2; sugiere no usar de rutina el reclutamiento breve; recomienda prono con PaFi <150 y en contra del bloqueo rutinario.",
+        "cita": "We are unable to make a recommendation for or against routine PEEP titration with a higher PEEP/FiO2 strategy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+      },
+      "puntoClave": "ESICM 2023: prono sí, bloqueo rutinario no, reclutamiento breve no de rutina, PEEP sin recomendación."
+    },
+    {
+      "id": "uci-sdra-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada categoría de la definición global con su criterio de SpO2/FiO2 (SpO2 ≤97%).",
+      "pares": [
+        [
+          "SDRA leve intubado",
+          "SaFi 236 a 315"
+        ],
+        [
+          "SDRA moderado intubado",
+          "SaFi 149 a 235"
+        ],
+        [
+          "SDRA grave intubado",
+          "SaFi 148 o menos"
+        ],
+        [
+          "Entorno con recursos limitados",
+          "SaFi ≤315 sin PEEP"
+        ]
+      ],
+      "explicacion": "La SaFi tiene equivalencias para cada categoría de PaFi; en recursos limitados no se exige PEEP ni flujo mínimo.",
+      "fuente": {
+        "ref": "global2024",
+        "seccion": "Tabla 1 (oxigenación)",
+        "respaldo": "En el SDRA intubado: leve SaFi >235 y ≤315, moderado >148 y ≤235, grave ≤148; en recursos limitados basta SaFi ≤315 sin PEEP ni flujo mínimo.",
+        "cita": "Severe: PaO2:FiO2 ⩽ 100 mm Hg or SpO2:FiO2 ⩽ 148 (if SpO2 ⩽ 97%)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/"
+      },
+      "puntoClave": "SaFi: leve 236-315, moderado 149-235, grave ≤148."
+    },
+    {
+      "id": "uci-sdra-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena la secuencia de manejo del SDRA moderado-grave según ESICM 2023.",
+      "pasos": [
+        "Intubar e iniciar volumen corriente bajo",
+        "Ajustar PEEP durante un período de estabilización",
+        "Reevaluar la PaFi al final de la estabilización",
+        "Si PaFi <150: prono en sesiones de 16 h o más",
+        "Si cumple criterios EOLIA: ECMO venovenosa en centro experto"
+      ],
+      "explicacion": "El prono se decide tras estabilizar con volumen bajo y PEEP; la ECMO queda para quienes siguen cumpliendo criterios EOLIA pese al manejo óptimo.",
+      "fuente": {
+        "ref": "esicm2023",
+        "seccion": "Recomendaciones 7.2 y 9.1",
+        "respaldo": "El prono se inicia precozmente después de un período de estabilización con volumen bajo y PEEP ajustada, si al final la PaFi sigue <150; la ECMO se reserva para SDRA grave con criterios EOLIA.",
+        "cita": "after a period of stabilization during which low tidal volume is applied and PEEP adjusted",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+      },
+      "puntoClave": "Volumen bajo y PEEP, reevaluar, prono si PaFi <150, ECMO si criterios EOLIA."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "uci-sdra-t01",
+      "frente": "¿Qué agrega la definición global respecto de Berlín?",
+      "reverso": "Alto flujo ≥30 L/min, SaFi ≤315, ecografía pulmonar y una versión sin PEEP para recursos limitados.",
+      "ref": "global2024"
+    },
+    {
+      "id": "uci-sdra-t02",
+      "frente": "¿Corrección de PaFi o SaFi por altitud?",
+      "reverso": "Sobre 1.000 m: multiplicar por presión barométrica/760.",
+      "ref": "global2024"
+    },
+    {
+      "id": "uci-sdra-t03",
+      "frente": "¿Criterios de ECMO VV según ATS 2024?",
+      "reverso": "Causa reversible, PaFi <80 o pH <7,25 con PaCO2 ≥60 pese a manejo óptimo, <7 días de SDRA.",
+      "ref": "ats2024"
+    },
+    {
+      "id": "uci-sdra-t04",
+      "frente": "¿Prono según ATS/ESICM/SCCM 2017?",
+      "reverso": "Más de 12 h al día en SDRA grave (recomendación fuerte).",
+      "ref": "ats2017"
+    },
+    {
+      "id": "uci-sdra-t05",
+      "frente": "¿Contraindicaciones absolutas del prono (AMIB/SBPT 2013)?",
+      "reverso": "Hipertensión intracraneal, fracturas de pelvis o columna, laparotomía, tórax volante, inestabilidad grave, equipo inexperto.",
+      "ref": "bra2013"
+    },
+    {
+      "id": "uci-sdra-t06",
+      "frente": "¿Ventilación de alta frecuencia oscilatoria en SDRA?",
+      "reverso": "No usar de rutina en SDRA moderado o grave (fuerte, ATS 2017).",
+      "ref": "ats2017"
+    },
+    {
+      "id": "uci-sdra-t07",
+      "frente": "¿Efectos del bloqueo neuromuscular en SDRA (ATS 2024)?",
+      "reverso": "Menos barotrauma; probablemente más debilidad adquirida en UCI.",
+      "ref": "ats2024"
+    },
+    {
+      "id": "uci-sdra-t08",
+      "frente": "¿Principal efecto adverso de corticoides en SDRA (ATS 2024)?",
+      "reverso": "Probable aumento de hiperglicemia grave; infecciones no evaluadas sistemáticamente (ATS 2024).",
+      "ref": "ats2024"
+    }
+  ]
+}

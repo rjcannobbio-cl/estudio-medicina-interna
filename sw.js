@@ -1,6 +1,6 @@
 // Service worker: funciona sin internet y se actualiza solo cuando hay conexión.
 // VERSION la reescribe tools/build-index.mjs en cada publicación.
-const VERSION = '03c095ffb9-485c43';
+const VERSION = '7341174999-485c43';
 const CACHE = 'estudio-' + VERSION;
 const BASE = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png',

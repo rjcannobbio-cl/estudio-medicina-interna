@@ -1,0 +1,559 @@
+{
+  "id": "uci-paro-cardiorrespiratorio",
+  "especialidad": "Medicina intensiva",
+  "tema": "Paro cardiorrespiratorio, bradicardia y taquicardia",
+  "orden": 2,
+  "fuentes": [
+    {
+      "id": "erc2025als",
+      "sociedad": "ERC (versión del Resuscitation Council UK)",
+      "guia": "Adult advanced life support guidelines 2025, basadas en ERC Guidelines 2025 Adult Advanced Life Support (Resuscitation 2025;215 Suppl 1:110769), con sus algoritmos de PCR, bradiarritmia y taquiarritmia",
+      "anio": 2025,
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+    },
+    {
+      "id": "erc2025post",
+      "sociedad": "ERC/ESICM (versión del Resuscitation Council UK)",
+      "guia": "Post-resuscitation care guidelines 2025, basadas en ERC-ESICM Guidelines 2025 Post-Resuscitation Care (Resuscitation 2025;215 Suppl 1:110809)",
+      "anio": 2025,
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/post-resuscitation-care-guidelines"
+    },
+    {
+      "id": "erc2025bls",
+      "sociedad": "ERC (versión del Resuscitation Council UK)",
+      "guia": "Adult basic life support guidelines 2025, basadas en ERC Guidelines 2025 Adult Basic Life Support (Resuscitation 2025;215 Suppl 1:110771)",
+      "anio": 2025,
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines"
+    },
+    {
+      "id": "erc2025esp",
+      "sociedad": "ERC (versión del Resuscitation Council UK)",
+      "guia": "Special circumstances guidelines 2025, basadas en ERC Guidelines 2025 Special Circumstances in Resuscitation (Resuscitation 2025;215 Suppl 1:110753)",
+      "anio": 2025,
+      "url": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/special-circumstances-guidelines"
+    },
+    {
+      "id": "aha2025",
+      "sociedad": "AHA (edición Heart and Stroke Foundation of Canada)",
+      "guia": "Highlights of the 2025 American Heart Association Guidelines for CPR and ECC (resumen oficial de las guías AHA 2025, Circulation 2025;152 Suppl 2)",
+      "anio": 2025,
+      "url": "https://cpr.heartandstroke.ca/resource/GuidelinesHighlightsEN2025"
+    },
+    {
+      "id": "aha2025acls",
+      "sociedad": "AHA / Heart and Stroke Foundation of Canada",
+      "guia": "2025 Interim Training Materials: ACLS Provider Manual changes (cambios de los algoritmos AHA de bradicardia, taquicardia y posparo)",
+      "anio": 2025,
+      "url": "https://cpr.heartandstroke.ca/resource/Guidelines2025InterimACLSProviderManualEN"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La enfermedad coronaria causa cerca del 80% de las muertes súbitas cardíacas y las miocardiopatías no isquémicas un 10-15%; en jóvenes predominan las cardiopatías hereditarias o congénitas, la miocarditis y el consumo de sustancias. Muchos paros, dentro y fuera del hospital, tienen signos previos y podrían prevenirse. El paro se presenta con ritmos desfibrilables (FV y TV sin pulso), que dependen de la desfibrilación precoz, o no desfibrilables (AESP y asistolia), donde pesan la adrenalina precoz y las causas reversibles. Las compresiones de calidad generan el flujo mínimo durante el paro y el ETCO2 refleja ese gasto cardíaco y la ventilación. Tras el retorno de circulación espontánea (RCE) aparece el síndrome posparo: lesión cerebral hipóxico-isquémica, disfunción miocárdica y la enfermedad que causó el paro. La sobrevida al alta es de alrededor de 10% fuera del hospital y 24% dentro.",
+      "esquema": [
+        "Causa: enfermedad coronaria (~80%), miocardiopatías, causas reversibles (4H y 4T)",
+        "Paro: FV/TV sin pulso (desfibrilables) o AESP/asistolia (no desfibrilables)",
+        "RCE: síndrome posparo con lesión cerebral hipóxico-isquémica y disfunción miocárdica"
+      ],
+      "fuente": ["erc2025als", "aha2025", "erc2025post"],
+      "seccion": "ERC ALS: prevención del paro extrahospitalario; AHA 2025 Highlights: Adult Advanced Life Support y Post-Cardiac Arrest Care"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Paciente que no responde con respiración ausente o anormal: asumir paro. La respiración lenta y dificultosa, las boqueadas o un breve episodio convulsivo al inicio son signos de paro.",
+        "Ritmos desfibrilables: FV (de cualquier amplitud, incluso fina) y TV sin pulso. No desfibrilables: AESP y asistolia.",
+        "Ante una asistolia, revisar el ECG buscando ondas P: esa forma responde más al marcapaso que la asistolia verdadera.",
+        "Signos de RCE que justifican pausar para analizar ritmo y pulso: recuperación de conciencia, movimiento con propósito, onda de presión arterial pulsátil o alza brusca del ETCO2. El alza del ETCO2 sola no basta para detener las compresiones.",
+        "Arritmia periparo inestable (ERC) si hay signos de amenaza vital: shock (PAS <90 mmHg con hipoperfusión), síncope, insuficiencia cardíaca o isquemia miocárdica, o si aparece inmediatamente tras el RCE.",
+        "Taquicardias: clasificar por QRS angosto (<0,12 s) o ancho y por ritmo regular o irregular. Bradicardias: evaluar riesgo de asistolia (asistolia reciente, BAV Mobitz II, BAV completo con QRS ancho, pausas >3 s)."
+      ],
+      "fuente": ["erc2025bls", "erc2025als"],
+      "seccion": "ERC BLS: reconocimiento del paro; ERC ALS: desfibrilación, bradicardia y arritmias periparo; algoritmos de bradi y taquiarritmia"
+    },
+    "estudio": {
+      "puntos": [
+        "Capnografía de onda: confirma el tubo (un trazo de ETCO2 sostenido descarta intubación esofágica), monitoriza la calidad de la RCP y sugiere RCE. No usar un ETCO2 bajo por sí solo para suspender la reanimación.",
+        "Monitorización invasiva durante el paro (si ya existe): apuntar a presión diastólica ≥30 mmHg y ETCO2 ≥25 mmHg.",
+        "Ecografía en el paro solo por operadores entrenados y sin prolongar las pausas: ayuda a identificar taponamiento y neumotórax a tensión. Un VD dilatado aislado no diagnostica TEP ni la contractilidad sirve sola para suspender.",
+        "Tras el RCE: ECG de 12 derivaciones, ecocardiograma precoz, gases arteriales y línea arterial; TC de cabeza a pelvis con angio-TC de tórax si la coronariografía no explica el paro o hay signos de causa no coronaria."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Monitor o desfibrilador", "Ritmo desfibrilable (FV, TV sin pulso) o no desfibrilable (AESP, asistolia)"],
+          ["Capnografía (ETCO2)", "Posición del tubo, calidad de la RCP, alza brusca sugerente de RCE"],
+          ["Ecografía en el paro", "Taponamiento, neumotórax a tensión, hipovolemia"],
+          ["ECG de 12 derivaciones post-RCE", "Supradesnivel ST persistente: coronariografía emergente"],
+          ["Ecocardiograma post-RCE", "Disfunción miocárdica y causa cardíaca"],
+          ["TC de cabeza a pelvis con angio-TC", "Causa no coronaria (HSA, TEP) y lesiones por la RCP"],
+          ["Potasio y gases", "Hiper o hipokalemia y otras causas metabólicas reversibles"]
+        ]
+      },
+      "fuente": ["erc2025als", "erc2025post"],
+      "seccion": "ERC ALS: capnografía, ecografía y RCP guiada por fisiología; ERC-ESICM posparo: diagnóstico de la causa"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Compresiones en la mitad inferior del esternón, 100-120/min, profundidad de al menos 5 cm sin superar 6 cm, reexpansión completa y mínimas interrupciones. Sin vía aérea avanzada, 30:2.",
+        "Con tubo o dispositivo supraglótico: 10 ventilaciones por minuto (AHA: 1 cada 6 s) sin pausar las compresiones; cada ventilación en 1 s con elevación visible del tórax. Intubar solo con alta tasa de éxito y capnografía.",
+        "Desfibrilación: parches anterolaterales (parche apical bajo la axila, en línea axilar media). Descargas únicas seguidas de 2 min de compresiones de inmediato; pausa perichoque <5 s. Bifásica (ERC): primera descarga de al menos 150 J (130-150 J si es pulsada); si no se conoce el equipo, la energía máxima.",
+        "FV refractaria (tras 3 descargas): considerar cambiar los parches a posición anteroposterior. Hasta 3 descargas seguidas solo en paro presenciado y monitorizado con desfibrilador a mano.",
+        "Acceso venoso primero; intraóseo si no se logra en 2 intentos.",
+        "Adrenalina 1 mg: lo antes posible en ritmo no desfibrilable; en ritmo desfibrilable, tras la 3.ª descarga (ERC) o tras fracasar los intentos iniciales de desfibrilación (AHA). Repetir cada 3-5 min.",
+        "Antiarrítmico en FV/TV sin pulso: amiodarona 300 mg EV tras 3 descargas y 150 mg tras 5; alternativa lidocaína 100 mg y luego 50 mg (ERC). La vasopresina no ofrece ventaja como sustituto de la adrenalina (AHA).",
+        "No dar de rutina calcio, bicarbonato ni corticoides. Fluidos solo si el paro es por hipovolemia.",
+        "Causas reversibles (ERC, 4H y 4T): hipoxia, hipovolemia, hipo/hiperkalemia y otras alteraciones metabólicas, hipo/hipertermia; trombosis coronaria o pulmonar, neumotórax a tensión, tóxicos y taponamiento. Si se sospecha TEP: trombolítico inmediato y considerar seguir la RCP 60-90 min.",
+        "Hiperkalemia con paro (ERC): cloruro de calcio 10% 10 mL EV y bicarbonato 50 mmol EV por vías separadas. AHA 2025 considera no bien establecida la eficacia del calcio EV en este escenario.",
+        "Bradicardia con signos de amenaza vital: atropina 500 µg EV cada 3-5 min hasta 3 mg (ERC); AHA usa dosis de 1 mg. Si falla: adrenalina 2-10 µg/min o isoprenalina 5 µg/min (ERC), dopamina 5-20 µg/kg/min (AHA), y marcapaso transcutáneo como puente al transvenoso. No atropina en BAV de alto grado con QRS ancho ni en trasplantados (aminofilina). Glucagón si la causa es un betabloqueador o un bloqueador de calcio.",
+        "Taquicardia inestable: cardioversión sincronizada, con sedación si está consciente, hasta 3 intentos; si falla, amiodarona 300 mg EV en 10-20 min (o procainamida) y repetir. Energía inicial AHA: complejo angosto 100 J, TV monomorfa 100 J, FA 200 J, flutter 200 J; TV polimorfa con dosis de desfibrilación. ERC: FA a energía máxima, flutter y TPSV 70-120 J, TV 120-150 J.",
+        "Taquicardia estable de complejo angosto regular (ERC): maniobras vagales; luego adenosina 6 mg en bolo rápido, 12 mg y 18 mg si no responde (sin preexcitación); luego verapamilo o betabloqueador. TV polimorfa con QT largo: magnesio 8 mmol EV y evitar amiodarona."
+      ],
+      "algoritmo": [
+        { "paso": "No responde y no respira normalmente: pedir ayuda, RCP 30:2 y conectar el desfibrilador" },
+        { "si": "Ritmo desfibrilable (FV o TV sin pulso)", "entonces": "Una descarga y reanudar 2 min de RCP de inmediato; adrenalina 1 mg y amiodarona 300 mg tras la 3.ª descarga (ERC; AHA: adrenalina tras fracasar las descargas iniciales)", "sino": "AESP o asistolia: adrenalina 1 mg lo antes posible y RCP 2 min" },
+        { "paso": "Adrenalina cada 3-5 min; amiodarona 150 mg tras la 5.ª descarga" },
+        { "paso": "Durante todo el ciclo: vía aérea y capnografía, acceso venoso y búsqueda de 4H y 4T" },
+        { "si": "Signos de RCE", "entonces": "Pausar para ritmo y pulso; iniciar cuidados posparo", "sino": "Seguir ciclos de 2 min" }
+      ],
+      "fuente": ["erc2025als", "erc2025bls", "aha2025", "aha2025acls", "erc2025esp"],
+      "seccion": "ERC ALS: desfibrilación, vía aérea, fármacos y arritmias periparo; ERC BLS: compresiones; AHA 2025 Highlights: Adult ALS; AHA ACLS interim: algoritmos de bradicardia y taquicardia; ERC circunstancias especiales: hiperkalemia"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Tras el RCE: O2 al 100% hasta medir saturación; luego SatO2 94-98% y PaO2 75-100 mmHg (ERC) o SatO2 90-98% y PaO2 60-105 mmHg (AHA). Evitar hipoxemia (PaO2 <60) e hiperoxemia.",
+        "Normocapnia: PaCO2 35-45 mmHg. Ventilación protectora con 6-8 mL/kg de peso ideal.",
+        "PAM >60-65 mmHg o PAS >100 mmHg (ERC); PAM mínima de 65 mmHg (AHA). Noradrenalina y/o dobutamina según necesidad; sin corticoides de rutina ni antiarrítmicos profilácticos.",
+        "Coronariografía emergente si hay supradesnivel ST persistente o alta sospecha de oclusión coronaria (inestabilidad hemodinámica o eléctrica). Sin supradesnivel, diferirla salvo esa sospecha.",
+        "Temperatura en el comatoso: ERC, prevenir activamente la fiebre (≤37,5 °C) por 36-72 h y no recalentar activamente una hipotermia leve; AHA, elegir una temperatura entre 32 y 37,5 °C por al menos 36 h. No enfriar con grandes volúmenes de fluidos fríos prehospitalarios.",
+        "Convulsiones: EEG para diagnóstico; levetiracetam o valproato de primera línea; sin profilaxis anticonvulsiva.",
+        "Pronóstico neurológico desde las 72 h tras el RCE, sin sedación residual ni otros confundidores y multimodal: ausencia bilateral de reflejos pupilar y corneal, estatus mioclónico ≤72 h, EEG altamente maligno >24 h, N20 ausente bilateral, NSE >60 µg/L a las 48-72 h, edema difuso en TC o RM. Mal pronóstico probable con 2 o más.",
+        "Antes del alta, evaluación funcional y rehabilitación; control dentro de 3 meses buscando problemas cognitivos, físicos, emocionales y fatiga."
+      ],
+      "fuente": ["erc2025post", "aha2025"],
+      "seccion": "ERC-ESICM 2025 posparo: oxigenación, ventilación, circulación, temperatura, convulsiones, pronóstico y rehabilitación; AHA 2025 Highlights: Post-Cardiac Arrest Care"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "uci-paro-cardiorrespiratorio-01",
+      "enunciado": "Durante una RCP en un adulto, ¿cuál es la técnica de compresiones recomendada?",
+      "alternativas": [
+        { "texto": "80-100/min y 4-5 cm de profundidad", "explicacion": "Frecuencia y profundidad insuficientes." },
+        { "texto": "100-120/min y al menos 5 cm, sin superar 6 cm", "explicacion": "Es la técnica de las guías ERC 2025, con reexpansión completa y mínimas interrupciones." },
+        { "texto": "120-140/min y 6-7 cm de profundidad", "explicacion": "Supera los límites recomendados de frecuencia y profundidad." },
+        { "texto": "100-120/min y 3-4 cm para evitar fracturas costales", "explicacion": "Es poco profunda; el riesgo de daño por la RCP es bajo y no justifica comprimir menos." },
+        { "texto": "Al menos 100/min sin límite superior y 5 cm", "explicacion": "Hay un rango de frecuencia: 100-120/min." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "erc2025bls",
+        "seccion": "High-quality chest compressions",
+        "respaldo": "Comprimir en la mitad inferior del esternón a 100-120/min, con una profundidad de al menos 5 cm sin superar 6 cm, permitiendo la reexpansión completa del tórax.",
+        "cita": "Compress to a depth of at least 5 cm, but not more than 6 cm.",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-basic-life-support-guidelines"
+      },
+      "puntoClave": "Compresiones: 100-120/min, 5-6 cm, reexpansión completa."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-02",
+      "enunciado": "Mujer de 78 años hospitalizada que se encuentra en paro. El monitor muestra asistolia. Se inicia RCP y se obtiene una vía venosa. ¿Cuándo corresponde la primera dosis de adrenalina?",
+      "alternativas": [
+        { "texto": "Tras 3 ciclos de 2 min de RCP", "explicacion": "Ese esquema corresponde al ritmo desfibrilable según ERC (tras la 3.ª descarga)." },
+        { "texto": "Solo si persiste en asistolia tras 10 min", "explicacion": "Retrasarla no corresponde; en ritmos no desfibrilables va lo antes posible." },
+        { "texto": "Tras una descarga de prueba", "explicacion": "La asistolia no es un ritmo desfibrilable." },
+        { "texto": "Después de intubar al paciente", "explicacion": "La vía aérea avanzada no condiciona el momento de la adrenalina." },
+        { "texto": "Lo antes posible, 1 mg EV, y luego cada 3-5 min", "explicacion": "En ritmo no desfibrilable la adrenalina va lo antes posible y se repite cada 3-5 min." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Drugs and fluids: vasopressor drugs",
+        "respaldo": "Dar adrenalina 1 mg lo antes posible en adultos en paro con ritmo no desfibrilable, y repetir 1 mg cada 3-5 min mientras siga el soporte vital avanzado.",
+        "cita": "Give adrenaline 1 mg as soon as possible for adult patients in cardiac arrest with a non-shockable rhythm.",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+      },
+      "puntoClave": "AESP o asistolia: adrenalina 1 mg lo antes posible, luego cada 3-5 min."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-03",
+      "enunciado": "Hombre de 62 años en FV presenciada. Recibe una descarga, 2 min de RCP, una 2.ª descarga y 2 min más de RCP. Según ERC 2025, ¿cuándo corresponde la primera adrenalina?",
+      "alternativas": [
+        { "texto": "Ahora, antes de la 3.ª descarga", "explicacion": "ERC la indica después de la 3.ª descarga." },
+        { "texto": "Después de la 3.ª descarga, junto con amiodarona 300 mg", "explicacion": "ERC 2025: adrenalina 1 mg y amiodarona 300 mg tras la 3.ª descarga." },
+        { "texto": "Antes de la 1.ª descarga, lo antes posible", "explicacion": "En ritmos desfibrilables se prioriza la desfibrilación." },
+        { "texto": "Después de la 5.ª descarga", "explicacion": "Tras la 5.ª descarga corresponde la segunda dosis de amiodarona (150 mg)." },
+        { "texto": "Solo si el ritmo pasa a asistolia", "explicacion": "La adrenalina también está indicada en la FV que persiste tras las descargas." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Drugs and fluids: vasopressor and antiarrhythmic drugs",
+        "respaldo": "Dar adrenalina 1 mg tras la tercera descarga en ritmo desfibrilable y amiodarona 300 mg tras un total de 3 descargas. AHA 2025 dice que es razonable dar adrenalina después de que fracasen los intentos iniciales de desfibrilación.",
+        "cita": "Give adrenaline 1 mg after the third shock for adult patients in cardiac arrest with a shockable rhythm.",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+      },
+      "puntoClave": "Ritmo desfibrilable (ERC): adrenalina y amiodarona 300 mg tras la 3.ª descarga."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-04",
+      "enunciado": "Según las guías AHA 2025, ¿qué papel tiene la vasopresina en el paro cardiorrespiratorio del adulto?",
+      "alternativas": [
+        { "texto": "Puede reemplazar la primera o la segunda dosis de adrenalina", "explicacion": "Ni sola ni combinada ofrece ventaja como sustituto de la adrenalina." },
+        { "texto": "Se agrega a la adrenalina en ritmos no desfibrilables", "explicacion": "La combinación no mejora la sobrevida frente a la adrenalina sola." },
+        { "texto": "Es de elección en la FV refractaria tras la amiodarona", "explicacion": "No tiene ese rol en las guías 2025." },
+        { "texto": "No ofrece ventaja como sustituto de la adrenalina, sola ni combinada", "explicacion": "Revisiones de ensayos y estudios observacionales no muestran diferencias en sobrevida." },
+        { "texto": "Se usa en asistolia cuando no hay acceso venoso", "explicacion": "Sin acceso venoso se busca una vía intraósea; la vasopresina no tiene ese rol." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aha2025",
+        "seccion": "Adult Advanced Life Support: Vasopressor Medications",
+        "respaldo": "La vasopresina sola o combinada con adrenalina no ofrece ventaja como sustituto de la adrenalina en el paro del adulto; los metaanálisis no muestran diferencias en sobrevida.",
+        "cita": "Vasopressin alone or vasopressin in combination with epinephrine offers no advantage as a substitute for epinephrine",
+        "enlace": "https://cpr.heartandstroke.ca/resource/GuidelinesHighlightsEN2025#page=17"
+      },
+      "puntoClave": "En el PCR la vasopresina no reemplaza a la adrenalina."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-05",
+      "enunciado": "Paciente en paro que ya fue intubado, con capnografía que confirma el tubo. ¿Cómo debe ventilarse a partir de ahora?",
+      "alternativas": [
+        { "texto": "10 ventilaciones por minuto sin pausar las compresiones", "explicacion": "Con vía aérea avanzada las compresiones son continuas (AHA: 1 ventilación cada 6 s)." },
+        { "texto": "Mantener 30:2, pausando para cada par de ventilaciones", "explicacion": "El 30:2 corresponde a la ventilación sin vía aérea avanzada (o con fuga en el supraglótico)." },
+        { "texto": "20 ventilaciones por minuto para corregir la acidosis", "explicacion": "La hiperventilación es perjudicial; la frecuencia es 10/min." },
+        { "texto": "15:2 con pausas cortas", "explicacion": "No es la relación recomendada en adultos." },
+        { "texto": "6 ventilaciones por minuto con volumen de 10 mL/kg", "explicacion": "Frecuencia baja y volumen excesivo; se usan 6-8 mL/kg de peso ideal en el ventilador." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Airway and ventilation",
+        "respaldo": "Con tubo endotraqueal o dispositivo supraglótico se ventila a 10 por minuto y se continúan las compresiones sin pausar para ventilar.",
+        "cita": "ventilate the lungs at a rate of 10 min–1 and continue chest compressions without pausing during ventilations",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+      },
+      "puntoClave": "Con vía aérea avanzada: 10 ventilaciones/min y compresiones continuas."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-06",
+      "enunciado": "Hombre de 70 años intubado en paro, en AESP tras 22 min de RCP de buena calidad. El ETCO2 se mantiene en 8 mmHg. ¿Qué afirmación es correcta según ERC 2025?",
+      "alternativas": [
+        { "texto": "Un ETCO2 <10 mmHg a los 20 min obliga a suspender", "explicacion": "La guía indica no usar un ETCO2 bajo por sí solo para decidir suspender." },
+        { "texto": "El ETCO2 bajo indica que el tubo está en el esófago", "explicacion": "Un trazo sostenido de ETCO2 confirma el tubo; un valor bajo puede reflejar bajo gasto." },
+        { "texto": "Un ETCO2 bajo no basta por sí solo para suspender la reanimación", "explicacion": "La decisión integra el contexto clínico, las causas reversibles y otros factores." },
+        { "texto": "Hay que aumentar la ventilación hasta normalizar el ETCO2", "explicacion": "La hiperventilación es perjudicial; el ETCO2 sigue sobre todo al gasto cardíaco." },
+        { "texto": "El ETCO2 no sirve durante la RCP", "explicacion": "Sirve para confirmar el tubo, monitorizar la calidad de la RCP y sugerir RCE." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Waveform capnography during advanced life support",
+        "respaldo": "La capnografía se usa para confirmar el tubo y vigilar la calidad de la RCP; no se debe usar un valor bajo de ETCO2 por sí solo para decidir suspender la reanimación.",
+        "cita": "Do not use a low ETCO2 value alone to decide if a resuscitation attempt should be stopped.",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+      },
+      "puntoClave": "Un ETCO2 bajo por sí solo no decide suspender la RCP."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-07",
+      "enunciado": "Paciente con RCE tras paro extrahospitalario, intubado. Según ERC-ESICM 2025, ¿qué metas de oxigenación y ventilación corresponden?",
+      "alternativas": [
+        { "texto": "SatO2 100% y PaCO2 30-35 mmHg", "explicacion": "Hay que evitar la hiperoxemia y la hipocapnia." },
+        { "texto": "SatO2 88-92% y PaCO2 45-55 mmHg", "explicacion": "Metas propias de retenedores crónicos de CO2, no del posparo." },
+        { "texto": "SatO2 >90% y PaCO2 libre si el pH es normal", "explicacion": "Se busca normocapnia activa: PaCO2 35-45 mmHg." },
+        { "texto": "SatO2 94-98% y PaCO2 35-45 mmHg", "explicacion": "ERC-ESICM: SatO2 94-98% (PaO2 75-100 mmHg) y normocapnia. AHA 2025 acepta SatO2 90-98%." },
+        { "texto": "PaO2 >150 mmHg en las primeras 24 h", "explicacion": "La hiperoxemia debe evitarse tras el RCE." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "erc2025post",
+        "seccion": "Control of oxygenation and ventilation",
+        "respaldo": "Tras el RCE, titular la FiO2 para SatO2 94-98% o PaO2 75-100 mmHg, evitar hipoxemia e hiperoxemia, y apuntar a normocapnia con PaCO2 35-45 mmHg.",
+        "cita": "titrate the inspired oxygen to achieve an arterial oxygen saturation of 94-98% or arterial partial pressure of oxygen",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/post-resuscitation-care-guidelines"
+      },
+      "puntoClave": "Posparo: SatO2 94-98% (ERC) o 90-98% (AHA) y PaCO2 35-45 mmHg."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-08",
+      "enunciado": "Mujer de 55 años sigue comatosa tras un paro extrahospitalario. La familia pregunta por el pronóstico neurológico. Según ERC-ESICM 2025, ¿cuándo corresponde la evaluación pronóstica?",
+      "alternativas": [
+        { "texto": "A las 24 h del RCE, con el examen clínico", "explicacion": "Antes de 72 h la sedación y otros confundidores pueden dar falsos pesimismos." },
+        { "texto": "Al ingreso, con la duración del paro", "explicacion": "La duración del paro no basta para predecir el pronóstico." },
+        { "texto": "A las 72 h o más del RCE, multimodal y sin confundidores", "explicacion": "Se considera en quien no obedece órdenes (motor <6) a las 72 h o más, con varios predictores." },
+        { "texto": "Solo con la ausencia del reflejo pupilar a las 12 h", "explicacion": "Ningún predictor aislado es 100% exacto; se requiere un enfoque multimodal y a las 72 h o más." },
+        { "texto": "A los 14 días, cuando se retira la ventilación", "explicacion": "La guía fija el momento a las 72 h o más tras el RCE, no a los 14 días." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "erc2025post",
+        "seccion": "Predicting neurological outcome",
+        "respaldo": "Considerar el pronóstico neurológico en quienes no están despiertos ni obedecen órdenes (motor de Glasgow <6) a las 72 h o más tras el RCE, tras excluir confundidores y con estrategia multimodal.",
+        "cita": "not awake and obeying commands (Glasgow coma scale motor score < 6) at 72 h or later",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/post-resuscitation-care-guidelines"
+      },
+      "puntoClave": "Pronóstico neurológico: desde las 72 h tras el RCE, multimodal y sin sedación residual."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 76 años, derivado desde el consultorio por mareos y dos síncopes en 24 h. Usa losartán. PA 74/40 mmHg, FC 32/min, confuso y sudoroso. ECG: BAV completo con escape de QRS ancho (0,16 s). Potasio 4,3 mEq/L. Se toma vía venosa y se monitoriza. Según ERC 2025, la conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Atropina 500 µg EV, repetir hasta 3 mg", "explicacion": "En BAV de alto grado con QRS ancho la atropina es ineficaz y puede empeorar el bloqueo." },
+        { "texto": "Amiodarona 300 mg EV en 20 min", "explicacion": "Es un antiarrítmico para taquiarritmias; en bradicardia empeora el cuadro." },
+        { "texto": "Marcapaso transcutáneo como puente al transvenoso", "explicacion": "Correcta. Bradicardia inestable con riesgo de asistolia que no responderá a atropina: estimulación cardíaca." },
+        { "texto": "Adenosina 6 mg EV en bolo rápido", "explicacion": "La adenosina enlentece la conducción AV; se usa en taquicardias regulares de complejo angosto." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Peri-arrest arrhythmias: bradycardia",
+        "respaldo": "No dar atropina en BAV de alto grado con QRS ancho. En bradicardia sintomática inestable refractaria, establecer marcapaso transvenoso precoz y considerar el transcutáneo como puente.",
+        "cita": "Consider transthoracic (transcutaneous) pacing as a bridge to transvenous pacing or when transvenous pacing is not readily available.",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+      },
+      "puntoClave": "BAV completo con QRS ancho e inestable: marcapaso, no atropina."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 69 años consulta en urgencia por palpitaciones de 6 h y dolor torácico opresivo. PA 76/44 mmHg, FC 168/min irregular, sudorosa y somnolienta. ECG: fibrilación auricular con respuesta ventricular rápida, QRS angosto. Según AHA 2025, la conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Diltiazem EV para controlar la frecuencia", "explicacion": "Con inestabilidad hemodinámica la prioridad es la cardioversión eléctrica; el diltiazem agravaría la hipotensión." },
+        { "texto": "Adenosina 6 mg EV en bolo rápido", "explicacion": "No está indicada en ritmos irregulares como la FA." },
+        { "texto": "Desfibrilación no sincronizada a 200 J", "explicacion": "La FA se cardiovierte con descarga sincronizada; la no sincronizada se reserva para FV, TV sin pulso o TV polimorfa." },
+        { "texto": "Cardioversión sincronizada con al menos 200 J, previa sedación", "explicacion": "Correcta. Taquiarritmia inestable: cardioversión sincronizada; en FA, AHA 2025 propone ≥200 J iniciales." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aha2025",
+        "seccion": "Atrial Fibrillation or Flutter With Rapid Ventricular Response",
+        "respaldo": "Para la cardioversión sincronizada de la FA con desfibrilador bifásico es razonable una energía inicial de al menos 200 J, aumentando si falla.",
+        "cita": "an initial energy setting of at least 200 J is reasonable and incremented in the event of shock failure",
+        "enlace": "https://cpr.heartandstroke.ca/resource/GuidelinesHighlightsEN2025#page=17"
+      },
+      "puntoClave": "FA inestable: cardioversión sincronizada, ≥200 J iniciales (AHA 2025)."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años, sin cardiopatía, consulta por palpitaciones de inicio súbito hace 40 min. PA 118/72 mmHg, FC 186/min, sin dolor ni disnea. ECG: taquicardia regular de QRS angosto, sin ondas P visibles ni preexcitación previa conocida. La maniobra vagal no tuvo efecto. Según ERC 2025, la conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Adenosina 6 mg EV en bolo rápido", "explicacion": "Correcta. Si las maniobras vagales fallan: adenosina 6 mg en bolo rápido; luego 12 mg y 18 mg si no responde." },
+        { "texto": "Cardioversión sincronizada con 70-120 J", "explicacion": "Está estable; la cardioversión es para inestabilidad o falla de las demás medidas." },
+        { "texto": "Amiodarona 300 mg EV en 20 min", "explicacion": "No es el paso siguiente en la taquicardia regular de complejo angosto estable." },
+        { "texto": "Verapamilo EV como primer fármaco", "explicacion": "Verapamilo o betabloqueador van si la adenosina es ineficaz." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Algoritmo de taquiarritmia del adulto (complejo angosto regular)",
+        "respaldo": "Taquicardia regular de complejo angosto estable: maniobras vagales; si fallan, adenosina (sin preexcitación) 6 mg en bolo rápido, luego 12 mg y 18 mg; si es ineficaz, verapamilo o betabloqueador; si falla, cardioversión sincronizada.",
+        "cita": "adenosine (if no pre-excitation) 6 mg rapid IV bolus, if unsuccessful give 12 mg, if unsuccessful give 18 mg",
+        "enlace": "https://www.resus.org.uk/sites/default/files/2026-03/Adult%20tachyarrhythmia%20algorithm%20V3%20March%202026.pdf#page=1"
+      },
+      "puntoClave": "TPSV estable: maniobras vagales y luego adenosina 6 mg en bolo rápido."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 58 años con paro extrahospitalario presenciado en FV; RCE tras 2 descargas en 12 min. Llega intubado, Glasgow 3T, PA 104/66 mmHg con noradrenalina 0,08 µg/kg/min. ECG post-RCE: supradesnivel ST de 4 mm de V1 a V4, persistente. Potasio 4,0 mEq/L. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "TC de cerebro y decidir la coronariografía según el resultado", "explicacion": "La TC se reserva si el cateterismo no explica el paro o hay signos de causa no coronaria; aquí no debe retrasar la reperfusión." },
+        { "texto": "Coronariografía emergente con angioplastía si corresponde", "explicacion": "Correcta. RCE con supradesnivel ST persistente: evaluación emergente en el laboratorio de hemodinamia." },
+        { "texto": "Coronariografía diferida antes del alta", "explicacion": "Diferir corresponde al paciente sin supradesnivel ST y sin alta sospecha de oclusión." },
+        { "texto": "Esperar 72 h para evaluar pronóstico neurológico", "explicacion": "El coma post-RCE no contraindica la reperfusión y el pronóstico no se define antes de 72 h." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "erc2025post",
+        "seccion": "Circulation: coronary reperfusion",
+        "respaldo": "Se debe realizar evaluación emergente en el laboratorio de hemodinamia (y angioplastía primaria si corresponde) en adultos con RCE tras un paro de probable origen cardíaco con supradesnivel ST persistente. Sin supradesnivel, se difiere salvo alta sospecha de oclusión coronaria.",
+        "cita": "should be performed in adult patients with ROSC after cardiac arrest of suspected cardiac origin with persistent ST-elevation",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/post-resuscitation-care-guidelines"
+      },
+      "puntoClave": "RCE con supradesnivel ST persistente: coronariografía emergente."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "uci-paro-cardiorrespiratorio-e01",
+      "tipo": "vf",
+      "afirmacion": "Tras cada descarga se reanudan de inmediato 2 minutos de compresiones, sin chequear antes el pulso.",
+      "verdadero": true,
+      "explicacion": "Solo si hay signos clínicos y fisiológicos de RCE se considera pausar para analizar ritmo y pulso.",
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Energy levels and number of shocks",
+        "respaldo": "Usar descargas únicas seguidas de un ciclo de 2 min de compresiones, reanudadas inmediatamente tras la descarga.",
+        "cita": "Use single shocks followed by a 2-minute cycle of chest compressions.",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+      },
+      "puntoClave": "Descarga única y 2 min de RCP de inmediato."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-e02",
+      "tipo": "vf",
+      "afirmacion": "En el paro del adulto se recomienda el acceso intraóseo como primera opción, por ser más rápido que la vía venosa.",
+      "verdadero": false,
+      "explicacion": "Primero se intenta la vía venosa; la intraósea es alternativa si no se logra en 2 intentos. El acceso intraóseo se asoció a menos RCE sostenido.",
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Vascular access",
+        "respaldo": "Intentar primero acceso venoso antes que intraóseo; si no se logra rápidamente en dos intentos, considerar la vía intraósea.",
+        "cita": "Attempt intravenous (IV) rather than intraosseous (IO) access first, to enable drug delivery in adults in cardiac arrest.",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+      },
+      "puntoClave": "En el PCR: vía venosa primero; intraósea si falla en 2 intentos."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-e03",
+      "tipo": "vf",
+      "afirmacion": "Ante una asistolia hay que revisar el ECG buscando ondas P, porque ese ritmo puede responder al marcapaso.",
+      "verdadero": true,
+      "explicacion": "A diferencia de la asistolia verdadera, la que conserva ondas P responde más a la estimulación cardíaca.",
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Bradycardia",
+        "respaldo": "Siempre que se diagnostique asistolia, revisar el ECG buscando ondas P, porque ese ritmo responde más al marcapaso que la asistolia verdadera.",
+        "cita": "Whenever a diagnosis of asystole is made, check the ECG carefully for the presence of P waves",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+      },
+      "puntoClave": "Asistolia: buscar ondas P (candidato a marcapaso)."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-e04",
+      "tipo": "vf",
+      "afirmacion": "Durante el paro se recomienda dar de rutina gluconato de calcio, bicarbonato de sodio y corticoides.",
+      "verdadero": false,
+      "explicacion": "No se dan de rutina. El calcio y el bicarbonato tienen indicación en escenarios específicos como la hiperkalemia (ERC).",
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Drugs and fluids: other drugs",
+        "respaldo": "No dar de rutina calcio, bicarbonato de sodio ni corticoides durante el paro cardíaco.",
+        "cita": "Do not routinely give calcium, sodium bicarbonate or corticosteroids during cardiac arrest.",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+      },
+      "puntoClave": "Sin calcio, bicarbonato ni corticoides de rutina en el PCR."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-e05",
+      "tipo": "cifra",
+      "texto": "En FV o TV sin pulso, tras 3 descargas se administra amiodarona ___ mg EV.",
+      "correcta": "300",
+      "distractores": ["150", "450", "600"],
+      "explicacion": "Tras 5 descargas se da una segunda dosis de 150 mg, sea la FV continua o recurrente.",
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Antiarrhythmic drugs",
+        "respaldo": "Dar amiodarona 300 mg EV a adultos en FV/TV sin pulso tras 3 descargas, y 150 mg tras 5 descargas.",
+        "cita": "Give amiodarone 300 mg IV for adult patients in cardiac arrest who are in VF/pVT",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+      },
+      "puntoClave": "Amiodarona: 300 mg tras 3 descargas y 150 mg tras 5."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-e06",
+      "tipo": "cifra",
+      "texto": "En el algoritmo AHA de bradicardia, la dosis de atropina es ___ mg EV.",
+      "correcta": "1",
+      "distractores": ["0,5", "2", "0,25"],
+      "explicacion": "AHA subió la dosis de 0,5 a 1 mg; la guía europea mantiene 500 µg, repetibles cada 3-5 min hasta 3 mg.",
+      "fuente": {
+        "ref": "aha2025acls",
+        "seccion": "Adult Bradycardia Algorithm (cambios de dosis)",
+        "respaldo": "En el algoritmo AHA de bradicardia la atropina pasó de 0,5 mg a 1 mg, y el rango de dopamina pasó de 2-20 a 5-20 µg/kg/min.",
+        "cita": "Atropine was changed from 0.5 mg to 1 mg.",
+        "enlace": "https://cpr.heartandstroke.ca/resource/Guidelines2025InterimACLSProviderManualEN#page=4"
+      },
+      "puntoClave": "Atropina: 1 mg (AHA) o 500 µg hasta 3 mg (ERC)."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-e07",
+      "tipo": "cifra",
+      "texto": "Según AHA 2025, en el adulto que no responde a órdenes verbales tras el RCE, el control de temperatura se mantiene al menos ___ h.",
+      "correcta": "36",
+      "distractores": ["24", "12", "96"],
+      "explicacion": "AHA elige una temperatura entre 32 y 37,5 °C; ERC-ESICM previene activamente la fiebre (≤37,5 °C) por 36-72 h.",
+      "fuente": {
+        "ref": "aha2025",
+        "seccion": "Temperature Control for Adults After Cardiac Arrest",
+        "respaldo": "Es razonable mantener el control de temperatura por al menos 36 h en adultos que siguen sin responder a órdenes verbales tras el RCE.",
+        "cita": "It is reasonable that temperature control be maintained for at least 36 hours in adult patients who remain unresponsive",
+        "enlace": "https://cpr.heartandstroke.ca/resource/GuidelinesHighlightsEN2025#page=18"
+      },
+      "puntoClave": "Control de temperatura posparo: al menos 36 h (AHA); evitar fiebre 36-72 h (ERC)."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada arritmia periparo con el tratamiento que propone ERC 2025.",
+      "pares": [
+        ["Taquicardia angosta regular estable", "Adenosina en bolo rápido"],
+        ["TV polimorfa con QT largo", "Magnesio EV"],
+        ["Bradicardia por betabloqueador", "Glucagón"],
+        ["Bradicardia en trasplantado cardíaco", "Aminofilina"]
+      ],
+      "explicacion": "En el trasplantado la atropina puede causar BAV de alto grado o paro sinusal. En la TV polimorfa con QT largo se evita la amiodarona.",
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Peri-arrest arrhythmias y algoritmo de taquiarritmia",
+        "respaldo": "Aminofilina en bradicardia de trasplantados o con lesión medular, glucagón si la causa es un betabloqueador o bloqueador de calcio, magnesio en TV polimorfa con QT largo y adenosina en la taquicardia regular de complejo angosto.",
+        "cita": "For bradycardia in patients with cardiac transplant or spinal cord injury, consider giving aminophylline (100–200 mg slow intravenous injection).",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+      },
+      "puntoClave": "Adenosina (TPSV), magnesio (TV polimorfa con QT largo), glucagón (betabloqueador), aminofilina (trasplantado)."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación del paro con el fármaco que indica ERC 2025.",
+      "pares": [
+        ["AESP o asistolia", "Adrenalina lo antes posible"],
+        ["FV/TV sin pulso tras 3 descargas", "Amiodarona 300 mg"],
+        ["FV/TV sin pulso tras 5 descargas", "Amiodarona 150 mg"],
+        ["TEP como causa sospechada", "Trombolítico inmediato"]
+      ],
+      "explicacion": "Tras la 3.ª descarga también se da la primera adrenalina. Tras un trombolítico por TEP se puede prolongar la RCP 60-90 min.",
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Drugs and fluids",
+        "respaldo": "Adrenalina lo antes posible en ritmo no desfibrilable; amiodarona 300 mg tras 3 descargas y 150 mg tras 5; trombolítico inmediato si el TEP es la causa sospechada o confirmada.",
+        "cita": "Give a further dose of amiodarone 150 mg IV for adult patients in cardiac arrest",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+      },
+      "puntoClave": "No desfibrilable: adrenalina ya; desfibrilable: amiodarona 300 y luego 150 mg."
+    },
+    {
+      "id": "uci-paro-cardiorrespiratorio-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena la secuencia de un paro con ritmo desfibrilable según ERC 2025.",
+      "pasos": [
+        "RCP 30:2 mientras se conecta el desfibrilador",
+        "Analizar el ritmo",
+        "Una descarga si hay FV o TV sin pulso",
+        "Reanudar compresiones de inmediato por 2 minutos",
+        "Tras la 3.ª descarga: adrenalina y amiodarona"
+      ],
+      "explicacion": "Se siguen las compresiones mientras carga el desfibrilador, con una pausa perichoque menor de 5 s.",
+      "fuente": {
+        "ref": "erc2025als",
+        "seccion": "Defibrillation strategy",
+        "respaldo": "Seguir la RCP mientras se trae el desfibrilador y se ponen los parches, descargar con mínima interrupción de las compresiones y reanudarlas de inmediato; adrenalina y amiodarona tras la 3.ª descarga.",
+        "cita": "Deliver shocks with minimal interruption to chest compressions and minimise the pre-shock and post-shock pause.",
+        "enlace": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/adult-advanced-life-support-guidelines"
+      },
+      "puntoClave": "RCP, ritmo, descarga, 2 min de RCP; fármacos tras la 3.ª descarga."
+    }
+  ],
+  "tarjetas": [
+    { "id": "uci-paro-cardiorrespiratorio-t01", "frente": "¿Causas reversibles del paro (4H y 4T, ERC)?", "reverso": "Hipoxia, hipovolemia, hipo/hiperkalemia y otras metabólicas, hipo/hipertermia; trombosis, neumotórax a tensión, tóxicos, taponamiento.", "ref": "erc2025als" },
+    { "id": "uci-paro-cardiorrespiratorio-t02", "frente": "¿Posición inicial de los parches del desfibrilador (ERC)?", "reverso": "Anterolateral, con el parche apical bajo la axila en línea axilar media; anteroposterior tras 3 descargas fallidas.", "ref": "erc2025als" },
+    { "id": "uci-paro-cardiorrespiratorio-t03", "frente": "¿Energía de la primera descarga con desfibrilador bifásico (ERC)?", "reverso": "Al menos 150 J (130-150 J si es bifásica pulsada); si no se conoce el equipo, la máxima.", "ref": "erc2025als" },
+    { "id": "uci-paro-cardiorrespiratorio-t04", "frente": "¿Energía inicial de cardioversión sincronizada según AHA 2025?", "reverso": "Complejo angosto 100 J, TV monomorfa 100 J, FA 200 J, flutter 200 J; TV polimorfa con dosis de desfibrilación.", "ref": "aha2025acls" },
+    { "id": "uci-paro-cardiorrespiratorio-t05", "frente": "¿Fármacos de segunda línea si la atropina falla en bradicardia inestable?", "reverso": "Adrenalina 2-10 µg/min o isoprenalina 5 µg/min (ERC); dopamina 5-20 µg/kg/min (AHA); marcapaso transcutáneo.", "ref": "erc2025als" },
+    { "id": "uci-paro-cardiorrespiratorio-t06", "frente": "¿Meta de presión arterial tras el RCE?", "reverso": "PAM mínima de 65 mmHg (AHA); PAM >60-65 o PAS >100 mmHg (ERC).", "ref": "aha2025" },
+    { "id": "uci-paro-cardiorrespiratorio-t07", "frente": "¿Convulsiones tras el paro?", "reverso": "Diagnóstico con EEG; levetiracetam o valproato de primera línea; sin profilaxis anticonvulsiva.", "ref": "erc2025post" },
+    { "id": "uci-paro-cardiorrespiratorio-t08", "frente": "¿Paro por hiperkalemia según ERC?", "reverso": "Cloruro de calcio 10% 10 mL EV y bicarbonato 50 mmol EV por vías separadas; AHA 2025 duda de la eficacia del calcio.", "ref": "erc2025esp" }
+  ]
+}

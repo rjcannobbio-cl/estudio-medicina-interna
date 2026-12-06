@@ -1,0 +1,855 @@
+{
+  "id": "uci-destete-vmi",
+  "especialidad": "Medicina intensiva",
+  "tema": "Destete de la ventilación mecánica y traqueostomía",
+  "orden": 10,
+  "fuentes": [
+    {
+      "id": "atsaccp2017",
+      "sociedad": "ATS/ACCP (CHEST)",
+      "guia": "Official Executive Summary of an ATS/ACCP Clinical Practice Guideline: Liberation from Mechanical Ventilation in Critically Ill Adults (Am J Respir Crit Care Med 2017;195(1):115-119)",
+      "anio": 2017,
+      "url": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf"
+    },
+    {
+      "id": "ats2017clt",
+      "sociedad": "ATS/ACCP (CHEST)",
+      "guia": "Liberation from Mechanical Ventilation in Critically Ill Adults: Rehabilitation Protocols, Ventilator Liberation Protocols, and Cuff Leak Tests (Am J Respir Crit Care Med 2017;195(1):120-133)",
+      "anio": 2017,
+      "url": "https://www.thoracic.org/statements/resources/cc/weaning-rehab-protocols-CLT.pdf"
+    },
+    {
+      "id": "accp2017",
+      "sociedad": "ACCP (CHEST)/ATS",
+      "guia": "Liberation from Mechanical Ventilation: An Official American College of Chest Physicians/American Thoracic Society Clinical Practice Guideline (Chest 2017;151(1):166-180), manuscrito aceptado",
+      "anio": 2017,
+      "url": "https://www.chestnet.org/~/media/chesnetorg/Publications/Documents/CHEST_758.ashx"
+    },
+    {
+      "id": "ksccm2024",
+      "sociedad": "KSCCM (Sociedad Coreana de Medicina Crítica)",
+      "guia": "Liberation from mechanical ventilation in critically ill patients: Korean Society of Critical Care Medicine Clinical Practice Guidelines (Acute Crit Care 2024;39(1):1-23)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11002621/"
+    },
+    {
+      "id": "sfar2019",
+      "sociedad": "SFAR/SRLF",
+      "guia": "Experts' guidelines of intubation and extubation of the ICU patient (Ann Intensive Care 2019;9:13)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+    },
+    {
+      "id": "esicm2020",
+      "sociedad": "ESICM",
+      "guia": "The role for high flow nasal cannula as a respiratory support strategy in adults: a clinical practice guideline (Intensive Care Med 2020;46(12):2226-2237)",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7670292/"
+    },
+    {
+      "id": "srlf2018",
+      "sociedad": "SRLF/SFAR",
+      "guia": "Tracheotomy in the intensive care unit: guidelines from a French expert panel (Ann Intensive Care 2018;8:37)",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5854567/"
+    },
+    {
+      "id": "amib2013",
+      "sociedad": "AMIB/SBPT (Brasil)",
+      "guia": "Brazilian recommendations of mechanical ventilation 2013. Part 2 (J Bras Pneumol 2014;40(5):458-486). Recomendación latinoamericana; donde difiere de ATS/ACCP se indica.",
+      "anio": 2013,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4263328/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La ventilación mecánica prolongada se asocia a lesión traqueal, barotrauma y neumonía asociada a la ventilación, que aumentan la mortalidad; por eso la liberación del ventilador se plantea apenas la causa de la insuficiencia respiratoria mejora. Los clínicos tienden a subestimar la capacidad del paciente para respirar sin el ventilador, de modo que la conducta es buscar activamente la oportunidad de destete y probarla con una prueba de ventilación espontánea (PVE). Aprobar la PVE no basta: también cuentan la tos, las secreciones, la deglución y el nivel de conciencia. El tubo endotraqueal daña la mucosa laríngea y produce edema, que tras la extubación puede causar estridor y reintubación. La extubación fracasa en alrededor de 10% y ese fracaso se asocia a mal pronóstico.",
+      "esquema": [
+        "Causa de la falla respiratoria en mejoría + sedación mínima",
+        "Pesquisa diaria → PVE 30-120 min",
+        "Vía aérea: conciencia, tos, secreciones, edema laríngeo (prueba de fuga)",
+        "Extubación con soporte según riesgo; fracaso = reintubación en 48 h"
+      ],
+      "fuente": "ksccm2024",
+      "seccion": "KQ1 (Background); ACCP 2017 Question 1; SFAR 2019 R5.2 e Introducción"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Pesquisa activa diaria de los pacientes en ventilación para detectar la posibilidad de suspenderla (AMIB), con interrupción diaria de la sedación.",
+        "Éxito del destete: completar la PVE aún conectado al ventilador. Éxito de la extubación: no requerir reintubación en las 48 h siguientes (AMIB).",
+        "Fracaso de extubación: necesidad de reintubar dentro de 48 h desde el retiro del tubo (SFAR); ocurre en alrededor de 10%.",
+        "Clasificación por duración (AMIB): simple, éxito en la primera PVE; difícil, falla la primera y requiere hasta 3 PVE o hasta 7 días desde la primera; prolongado, falla más de 3 PVE consecutivas o requiere más de 7 días desde la primera PVE.",
+        "Ventilación mecánica prolongada: necesidad de ventilación ≥21 días consecutivos, al menos 6 h diarias (AMIB).",
+        "PVE exitosa: patrón respiratorio, intercambio gaseoso, estabilidad hemodinámica y confort adecuados durante la prueba.",
+        "Índice de respiración rápida y superficial (Tobin, f/VT): un valor <105 se asocia a mayor probabilidad de destete exitoso (KSCCM). No debe usarse como única herramienta (AMIB); ACCP/ATS 2017 señala que los predictores de destete no tienen valor predictivo suficiente para uso rutinario."
+      ],
+      "fuente": "amib2013",
+      "seccion": "Discontinuation of mechanical ventilation; Patients with prolonged weaning; KSCCM KQ5; SFAR 2019 Introducción"
+    },
+    "estudio": {
+      "puntos": [
+        "La PVE es insuficiente por sí sola: antes de extubar, buscar tos ineficaz, secreciones excesivas, trastornos de deglución y compromiso de conciencia (SFAR R5.2).",
+        "Prueba de fuga del cuff: aspirar boca y laringe antes de desinflar el cuff. Los estudios definieron la falla con umbrales variables (volumen de fuga de 50 a 283 mL, mediana 110 mL); no hay un corte único."
+      ],
+      "tabla": {
+        "columnas": [
+          "Evaluación antes de extubar",
+          "Criterio"
+        ],
+        "filas": [
+          [
+            "PVE",
+            "30-120 min en tubo T o con presión de soporte baja (5-8 cmH2O)"
+          ],
+          [
+            "Índice de Tobin (f/VT)",
+            "<105 se asocia a éxito; no decide por sí solo"
+          ],
+          [
+            "Nivel de conciencia",
+            "Glasgow >8"
+          ],
+          [
+            "Tos",
+            "Efectiva: prueba de la tarjeta blanca positiva y flujo espiratorio máximo >60 L/min"
+          ],
+          [
+            "Secreciones",
+            "Escasas, sin necesidad de aspirar cada 1-2 h"
+          ],
+          [
+            "Prueba de fuga del cuff",
+            "En riesgo alto de estridor; fuga baja o nula sugiere edema laríngeo"
+          ]
+        ]
+      },
+      "fuente": "amib2013",
+      "seccion": "Predictive indices; Spontaneous breathing trial; Assessment of airway protection and patency; KSCCM KQ3"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Protocolos de liberación del ventilador (conducidos por personal o computador) y protocolos que minimizan la sedación en pacientes ventilados >24 h (ATS/ACCP, condicionales).",
+        "Rehabilitación protocolizada dirigida a movilización precoz en ventilados >24 h (ATS/ACCP); KSCCM agrega entrenamiento muscular inspiratorio.",
+        "PVE antes de toda extubación en pacientes ventilados más de 48 h (SFAR, recomendación fuerte).",
+        "Método de la PVE: ATS/ACCP 2017 sugiere que la primera PVE se haga con presión de soporte de 5-8 cmH2O y no en tubo T ni CPAP (ventilados >24 h). KSCCM 2024 acepta tubo T o presión de soporte indistintamente, y AMIB describe tubo T o presión de soporte de 5-7 cmH2O.",
+        "Si falla la PVE: reinstalar un soporte confortable con buen intercambio gaseoso por 24 h, buscar la causa y repetir la prueba; evitar SIMV como método gradual (AMIB).",
+        "Prueba de fuga del cuff en riesgo alto de estridor postextubación: intubación traumática, intubación >6 días, tubo grande, sexo femenino, reintubación tras extubación no planificada (ATS/ACCP; SFAR, fuerte). SFAR además sugiere hacerla probablemente antes de toda extubación.",
+        "Si falla la prueba de fuga y el paciente está listo: corticoide sistémico al menos 4 h antes de extubar (ATS/ACCP y KSCCM); no es necesario repetir la prueba. SFAR pide iniciarlo al menos 6 h antes. AMIB describe metilprednisolona 20-40 mg EV cada 4-6 h, iniciada al menos 4 h y más a menudo 12-24 h antes.",
+        "VNI preventiva inmediatamente tras extubar en pacientes de alto riesgo ventilados >24 h que pasaron la PVE: hipercapnia, EPOC, insuficiencia cardíaca u otras comorbilidades graves (ATS/ACCP, única recomendación fuerte).",
+        "Cánula nasal de alto flujo (CNAF): ESICM sugiere CNAF sobre oxígeno convencional tras extubar a pacientes intubados >24 h con algún rasgo de alto riesgo; si se planeaba VNI, mantener VNI. SFAR la sugiere en hipoxémicos y en bajo riesgo de reintubación. KSCCM 2024 sugiere CNAF sobre oxígeno convencional en toda extubación programada y deja la elección entre CNAF y VNI al clínico.",
+        "Insuficiencia respiratoria postextubación: no usar VNI como tratamiento ni retrasar la reintubación (AMIB, excepto postoperatorio; SFAR, excepto EPOC o edema pulmonar cardiogénico).",
+        "Traqueostomía: no antes del cuarto día de ventilación (SRLF, recomendación fuerte); la precoz no reduce mortalidad, neumonía asociada a la ventilación ni duración de la ventilación. KSCCM recomienda no hacer traqueostomía precoz (≤7 días) para mejorar el destete.",
+        "Proponer traqueostomía en el destete prolongado (más de 7 días desde la primera PVE) y en trastornos neuromusculares adquiridos potencialmente reversibles. La percutánea por dilatación es la técnica estándar.",
+        "No hacer traqueostomía en UCI con inestabilidad hemodinámica, presión intracraneana >15 mmHg, PaO2/FiO2 <100 con PEEP >10 cmH2O o coagulopatía no corregida (plaquetas <50.000/mm3, INR >1,5)."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Pesquisa diaria: causa en mejoría, sedación mínima, estabilidad"
+        },
+        {
+          "si": "Cumple criterios de destete",
+          "entonces": "PVE 30-120 min con presión de soporte 5-8 cmH2O (o tubo T)",
+          "sino": "Mantener ventilación y repetir la pesquisa al día siguiente"
+        },
+        {
+          "si": "Falla la PVE",
+          "entonces": "Soporte confortable por 24 h, buscar causa y repetir PVE",
+          "sino": "Evaluar conciencia, tos, secreciones y prueba de fuga si hay riesgo de estridor"
+        },
+        {
+          "si": "Falla la prueba de fuga",
+          "entonces": "Corticoide sistémico ≥4 h antes de extubar (ATS/ACCP; SFAR ≥6 h), sin repetir la prueba",
+          "sino": "Extubar"
+        },
+        {
+          "si": "Alto riesgo de fracaso (hipercapnia, EPOC, insuficiencia cardíaca)",
+          "entonces": "VNI preventiva inmediata",
+          "sino": "CNAF u oxígeno convencional según riesgo e hipoxemia"
+        },
+        {
+          "paso": "Destete prolongado (>7 días desde la primera PVE): plantear traqueostomía percutánea, nunca antes del día 4"
+        }
+      ],
+      "fuente": "atsaccp2017",
+      "seccion": "Questions 1-6; SFAR R5-R7; ESICM PICO 2; SRLF R1.1-R2.1; KSCCM KQ9; AMIB"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Vigilar 48 h tras la extubación: es la ventana que define el éxito o el fracaso.",
+        "El estridor postextubación y el fracaso de extubación se asocian a más días de hospitalización, morbilidad y mortalidad.",
+        "Ante fracaso de extubación: reintubar lo antes posible, tratar la causa y reiniciar el proceso de destete apenas se pueda (AMIB).",
+        "Kinesiología antes y después de la extubación en ventilados más de 48 h, para acortar el destete y reducir el fracaso (SFAR).",
+        "En destete prolongado, considerar el traslado a una unidad especializada en destete (AMIB) y buscar causas: neuromusculares, cardíacas, metabólicas y nutricionales."
+      ],
+      "fuente": "amib2013",
+      "seccion": "How to manage patients with extubation failure; Patients with prolonged weaning; SFAR R7.6; KSCCM KQ3"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "uci-destete-vmi-01",
+      "enunciado": "Según ATS/ACCP 2017, en un paciente ventilado más de 24 h, ¿cómo se sugiere realizar la primera prueba de ventilación espontánea?",
+      "alternativas": [
+        {
+          "texto": "En tubo T por 2 h",
+          "explicacion": "ATS/ACCP sugiere hacerla con presión inspiratoria y no sin ella (tubo T o CPAP)."
+        },
+        {
+          "texto": "Con CPAP de 5 cmH2O sin presión de soporte",
+          "explicacion": "La CPAP sin presión inspiratoria es una de las modalidades que la guía no prefiere."
+        },
+        {
+          "texto": "Con presión de soporte de 5-8 cmH2O",
+          "explicacion": "Correcta. Con presión inspiratoria la prueba tuvo más éxito y más extubaciones exitosas."
+        },
+        {
+          "texto": "Con presión de soporte de 15 cmH2O",
+          "explicacion": "Es un soporte alto que no evalúa la capacidad de respirar sola."
+        },
+        {
+          "texto": "Con SIMV de frecuencia decreciente",
+          "explicacion": "La SIMV como método gradual puede prolongar el destete y no es una prueba de ventilación espontánea."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "atsaccp2017",
+        "seccion": "Question 1 (recomendación)",
+        "respaldo": "En pacientes hospitalizados ventilados más de 24 h, se sugiere que la PVE inicial se realice con presión inspiratoria de 5-8 cmH2O y no sin ella (tubo T o CPAP) (condicional, certeza moderada).",
+        "cita": "we suggest that the initial SBT be conducted with inspiratory pressure augmentation (5–8 cm H2O) rather than without",
+        "enlace": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf#page=3"
+      },
+      "puntoClave": "Primera PVE (ATS/ACCP): presión de soporte 5-8 cmH2O."
+    },
+    {
+      "id": "uci-destete-vmi-02",
+      "enunciado": "¿Cómo se define el fracaso de extubación en las guías SFAR/SRLF?",
+      "alternativas": [
+        {
+          "texto": "Falla de la primera prueba de ventilación espontánea",
+          "explicacion": "Eso es fracaso del destete, no de la extubación."
+        },
+        {
+          "texto": "Necesidad de VNI en las primeras 6 h",
+          "explicacion": "La VNI preventiva no define fracaso; la definición se basa en la reintubación."
+        },
+        {
+          "texto": "Reintubación dentro de 24 h",
+          "explicacion": "El plazo es de 48 h desde el retiro del tubo, no 24 h."
+        },
+        {
+          "texto": "Necesidad de reintubar dentro de 48 h",
+          "explicacion": "Correcta. Fracaso de extubación es la reintubación dentro de 48 h tras retirar el tubo; si se usó VNI postextubación, la guía plantea que 7 días lo definen mejor."
+        },
+        {
+          "texto": "Estridor postextubación",
+          "explicacion": "El estridor es una causa posible de fracaso, no su definición."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "sfar2019",
+        "seccion": "Introducción",
+        "respaldo": "El fracaso de extubación se define como la necesidad de reintubación dentro de 48 h del retiro del tubo, y ocurre en alrededor de 10% de los casos.",
+        "cita": "An extubation failure is defined as the need for reintubation within 48 h of tube removal",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+      },
+      "puntoClave": "Fracaso de extubación = reintubación en 48 h."
+    },
+    {
+      "id": "uci-destete-vmi-03",
+      "enunciado": "Hombre de 63 años ventilado por neumonía. Falló la primera PVE el día 6, falló la segunda el día 7 y aprobó la tercera el día 9, siendo extubado con éxito. Según la clasificación por duración, su destete fue:",
+      "alternativas": [
+        {
+          "texto": "Simple",
+          "explicacion": "El destete simple exige éxito en la primera PVE."
+        },
+        {
+          "texto": "Difícil",
+          "explicacion": "Correcta. Falló la primera PVE y necesitó hasta 3 pruebas en menos de 7 días desde la primera."
+        },
+        {
+          "texto": "Prolongado",
+          "explicacion": "Requiere más de 3 PVE fallidas o más de 7 días desde la primera; aquí fueron 3 pruebas en 3 días."
+        },
+        {
+          "texto": "Ventilación mecánica prolongada",
+          "explicacion": "Se define por ≥21 días consecutivos de ventilación, al menos 6 h diarias."
+        },
+        {
+          "texto": "Fracaso de extubación",
+          "explicacion": "No fue reintubado; el fracaso de extubación es la reintubación en 48 h."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "amib2013",
+        "seccion": "Patients with prolonged weaning",
+        "respaldo": "Destete simple: éxito en la primera PVE; difícil: falla la primera y requiere hasta tres PVE o hasta siete días desde la primera; prolongado: más de tres PVE fallidas consecutivas o más de 7 días desde la primera.",
+        "cita": "difficult weaning (when patients fail their first SBT and require up to three SBTs or up to seven days",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4263328/"
+      },
+      "puntoClave": "Destete difícil: falla la primera PVE y requiere hasta 3 PVE o hasta 7 días."
+    },
+    {
+      "id": "uci-destete-vmi-04",
+      "enunciado": "Según ATS/ACCP 2017, ¿cuál de los siguientes es un factor de riesgo de estridor postextubación que justifica hacer la prueba de fuga del cuff?",
+      "alternativas": [
+        {
+          "texto": "Sexo masculino",
+          "explicacion": "El factor de riesgo descrito es el sexo femenino."
+        },
+        {
+          "texto": "Tubo endotraqueal de calibre pequeño",
+          "explicacion": "El riesgo se asocia a tubo grande, no pequeño."
+        },
+        {
+          "texto": "Intubación por más de 6 días",
+          "explicacion": "Correcta. También intubación traumática, tubo grande, sexo femenino y reintubación tras extubación no planificada."
+        },
+        {
+          "texto": "Ventilación con presión de soporte",
+          "explicacion": "La modalidad ventilatoria no figura entre los factores de riesgo."
+        },
+        {
+          "texto": "Edad menor de 40 años",
+          "explicacion": "La edad no está entre los factores de riesgo de estridor citados."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "atsaccp2017",
+        "seccion": "Question 6a (Remarks)",
+        "respaldo": "Son factores de riesgo de estridor postextubación la intubación traumática, la intubación por más de 6 días, el tubo grande, el sexo femenino y la reintubación tras una extubación no planificada.",
+        "cita": "Risk factors for PES include: traumatic intubation, intubation longer than 6 days, large endotracheal tube, female sex",
+        "enlace": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf#page=4"
+      },
+      "puntoClave": "Riesgo de estridor: intubación traumática, >6 días, tubo grande, mujer, reintubación."
+    },
+    {
+      "id": "uci-destete-vmi-05",
+      "enunciado": "Mujer de 70 años lista para extubar, con prueba de fuga del cuff fallida. Según ATS/ACCP 2017, ¿qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Traqueostomía",
+          "explicacion": "La prueba fallida no indica traqueostomía; se trata el edema laríngeo con corticoides."
+        },
+        {
+          "texto": "Extubar de inmediato a VNI",
+          "explicacion": "La VNI no trata el edema laríngeo; la guía sugiere corticoides antes de extubar."
+        },
+        {
+          "texto": "Corticoide sistémico al menos 4 h antes y repetir la prueba hasta que sea normal",
+          "explicacion": "No es necesario repetir la prueba de fuga tras los corticoides."
+        },
+        {
+          "texto": "Diferir la extubación 7 días",
+          "explicacion": "No hay indicación de diferir; los corticoides retrasan la extubación solo unas horas."
+        },
+        {
+          "texto": "Corticoide sistémico al menos 4 h antes de extubar, sin repetir la prueba",
+          "explicacion": "Correcta. Reduce el estridor y la reintubación (condicional, certeza moderada)."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "atsaccp2017",
+        "seccion": "Question 6b",
+        "respaldo": "En adultos que fallan la prueba de fuga pero están listos para extubar, se sugiere corticoide sistémico al menos 4 h antes de la extubación; no es necesario repetir la prueba.",
+        "cita": "we suggest administering systemic steroids at least 4 hours before extubation",
+        "enlace": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf#page=4"
+      },
+      "puntoClave": "Prueba de fuga fallida: corticoide ≥4 h antes de extubar, sin repetir la prueba."
+    },
+    {
+      "id": "uci-destete-vmi-06",
+      "enunciado": "¿Cuál es la única recomendación FUERTE de la guía ATS/ACCP 2017 de liberación de la ventilación mecánica?",
+      "alternativas": [
+        {
+          "texto": "VNI preventiva tras extubar a pacientes de alto riesgo",
+          "explicacion": "Correcta. En alto riesgo, ventilados >24 h y que pasaron la PVE (fuerte, certeza moderada)."
+        },
+        {
+          "texto": "PVE con presión inspiratoria de 5-8 cmH2O",
+          "explicacion": "Es condicional, con certeza moderada."
+        },
+        {
+          "texto": "Prueba de fuga del cuff en pacientes de alto riesgo",
+          "explicacion": "Es condicional, con certeza muy baja."
+        },
+        {
+          "texto": "Protocolos de liberación del ventilador",
+          "explicacion": "Es condicional, con certeza baja."
+        },
+        {
+          "texto": "Rehabilitación protocolizada con movilización precoz",
+          "explicacion": "Es condicional, con certeza baja."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "atsaccp2017",
+        "seccion": "Summary",
+        "respaldo": "Solo una recomendación, la extubación a VNI preventiva en pacientes de alto riesgo, es fuerte; todas las demás son condicionales.",
+        "cita": "Only one recommendation, extubation to preventive noninvasive mechanical ventilation in high-risk patients, is strongly suggested.",
+        "enlace": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf#page=5"
+      },
+      "puntoClave": "Única recomendación fuerte ATS/ACCP 2017: VNI preventiva en alto riesgo."
+    },
+    {
+      "id": "uci-destete-vmi-07",
+      "enunciado": "Durante una PVE, un paciente tiene frecuencia respiratoria de 24/min y volumen corriente de 400 mL. ¿Cómo se interpreta su índice de respiración rápida y superficial?",
+      "alternativas": [
+        {
+          "texto": "60, sobre el umbral: predice fracaso",
+          "explicacion": "Valores bajos indican respiración más eficiente; el umbral de fracaso es alto, no bajo."
+        },
+        {
+          "texto": "60, bajo 105: se asocia a éxito, sin decidir por sí solo",
+          "explicacion": "Correcta. f/VT = 24/0,4 = 60; bajo 105 se asocia a destete exitoso, pero no se usa como única herramienta."
+        },
+        {
+          "texto": "9,6, bajo 105: indica extubar sin otra evaluación",
+          "explicacion": "El cálculo usa el volumen en litros (24/0,4 = 60) y el índice no reemplaza la evaluación clínica."
+        },
+        {
+          "texto": "600, sobre 105: predice fracaso",
+          "explicacion": "El volumen corriente debe expresarse en litros, no en mL."
+        },
+        {
+          "texto": "60; solo es válido medido con presión de soporte de 15 cmH2O",
+          "explicacion": "El índice se mide en respiración espontánea sin asistencia significativa."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ksccm2024",
+        "seccion": "KQ5 (Rapid Shallow Breathing Index, Background)",
+        "respaldo": "El índice es la razón entre frecuencia respiratoria y volumen corriente (f/VT) durante respiración espontánea; un valor menor de 105 se asocia a mayor probabilidad de destete exitoso. La evidencia no basta para recomendar su medición rutinaria.",
+        "cita": "An RSBI of less than 105 f/VT is associated with an increased likelihood of successful weaning.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11002621/"
+      },
+      "puntoClave": "Tobin = f/VT (en litros); <105 se asocia a éxito, pero no decide solo."
+    },
+    {
+      "id": "uci-destete-vmi-08",
+      "enunciado": "Según las guías francesas SRLF/SFAR de traqueostomía en UCI, ¿qué afirmación sobre su momento es correcta?",
+      "alternativas": [
+        {
+          "texto": "Debe hacerse en las primeras 48 h si se prevé ventilación prolongada",
+          "explicacion": "La guía indica no hacerla antes del cuarto día de ventilación."
+        },
+        {
+          "texto": "La traqueostomía precoz reduce la mortalidad",
+          "explicacion": "La precoz no se asocia a menor mortalidad, neumonía asociada a la ventilación ni duración de la ventilación."
+        },
+        {
+          "texto": "No debe hacerse antes del cuarto día de ventilación",
+          "explicacion": "Correcta. Recomendación fuerte (GRADE 1+)."
+        },
+        {
+          "texto": "Debe esperarse hasta 21 días de ventilación",
+          "explicacion": "No hay tal plazo; se propone en el destete prolongado (>7 días desde la primera PVE)."
+        },
+        {
+          "texto": "La técnica estándar es la quirúrgica abierta",
+          "explicacion": "La técnica estándar en UCI es la percutánea."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "srlf2018",
+        "seccion": "R1.3",
+        "respaldo": "La traqueostomía en UCI no debe realizarse antes del cuarto día de ventilación mecánica (GRADE 1+, acuerdo fuerte); la precoz no reduce mortalidad, neumonía asociada a la ventilación ni duración de la ventilación.",
+        "cita": "Tracheotomy in intensive care should not be performed before the fourth day of mechanical ventilation.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5854567/"
+      },
+      "puntoClave": "Traqueostomía: nunca antes del día 4 de ventilación."
+    },
+    {
+      "id": "uci-destete-vmi-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 71 años con EPOC e insuficiencia cardíaca, intubado hace 5 días por exacerbación con acidosis respiratoria. Hoy aprueba una PVE de 60 min con presión de soporte 7 y PEEP 5 cmH2O; gases al final de la prueba: pH 7,37 y PaCO2 52 mmHg. Glasgow 15, tos eficaz. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Extubar a oxígeno convencional y usar VNI si falla",
+          "explicacion": "La VNI usada como rescate tras la falla no se recomienda; en alto riesgo se aplica preventiva e inmediata."
+        },
+        {
+          "texto": "Extubar e iniciar VNI preventiva de inmediato",
+          "explicacion": "Correcta. Hipercapnia, EPOC e insuficiencia cardíaca lo ponen en alto riesgo: VNI preventiva inmediata (recomendación fuerte)."
+        },
+        {
+          "texto": "Prolongar la PVE a 24 h antes de extubar",
+          "explicacion": "Ya aprobó la PVE; prolongarla no está indicado y retrasa la extubación."
+        },
+        {
+          "texto": "Programar traqueostomía por alto riesgo de fracaso",
+          "explicacion": "No cumple criterio de destete prolongado; corresponde extubar con VNI preventiva."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "atsaccp2017",
+        "seccion": "Question 3",
+        "respaldo": "En pacientes de alto riesgo ventilados más de 24 h que pasaron la PVE, se recomienda extubar a VNI preventiva (fuerte). El alto riesgo incluye hipercapnia, EPOC, insuficiencia cardíaca u otras comorbilidades graves, y la VNI debe aplicarse inmediatamente.",
+        "cita": "we recommend extubation to preventive NIV (strong recommendation, moderate certainty in the evidence)",
+        "enlace": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf#page=4"
+      },
+      "puntoClave": "Alto riesgo (hipercapnia, EPOC, insuficiencia cardíaca): extubar a VNI preventiva inmediata."
+    },
+    {
+      "id": "uci-destete-vmi-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 46 años, intubada hace 8 días por neumonía grave; la intubación inicial fue difícil, con tres intentos. Hoy aprueba una PVE de 30 min, Glasgow 15, tos eficaz, secreciones escasas. Radiografía de tórax sin cambios. ¿Qué examen corresponde solicitar antes de extubar?",
+      "alternativas": [
+        {
+          "texto": "Repetir el índice de Tobin",
+          "explicacion": "Ya aprobó la PVE; el índice no evalúa el edema laríngeo."
+        },
+        {
+          "texto": "Gases arteriales seriados por 24 h",
+          "explicacion": "No aporta a la evaluación de la vía aérea superior."
+        },
+        {
+          "texto": "Prueba de fuga del cuff",
+          "explicacion": "Correcta. Tiene factores de riesgo de estridor: mujer, intubación traumática y más de 6 días intubada."
+        },
+        {
+          "texto": "TC de cuello",
+          "explicacion": "No es el examen de pesquisa; la prueba de fuga se hace al lado de la cama."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "sfar2019",
+        "seccion": "R6.2",
+        "respaldo": "Antes de extubar se debe hacer la prueba de fuga en pacientes de UCI con al menos un factor de riesgo de estridor inspiratorio, para reducir el fracaso por edema laríngeo (GRADE 1+).",
+        "cita": "cuff leak test should be performed before extubation in ICU patients with at least one risk factor for inspiratory stridor",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+      },
+      "puntoClave": "Riesgo de estridor (mujer, intubación traumática, >6 días): prueba de fuga antes de extubar."
+    },
+    {
+      "id": "uci-destete-vmi-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 55 años, sin EPOC, con FEVI normal, ventilado 6 días por neumonía y extubado hace 18 h a CNAF. Ahora tiene frecuencia respiratoria de 34/min, uso de musculatura accesoria, SpO2 88% con FiO2 0,6 y pH 7,30 con PaCO2 50 mmHg. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Iniciar VNI y reevaluar en 2 h",
+          "explicacion": "La VNI como tratamiento de la falla postextubación no se recomienda fuera de EPOC, edema cardiogénico o postoperatorio, y retrasa la reintubación."
+        },
+        {
+          "texto": "Subir el flujo de la CNAF a 60 L/min y observar",
+          "explicacion": "Insistir con soporte no invasivo retrasa una reintubación que ya está indicada."
+        },
+        {
+          "texto": "Nebulizar adrenalina y dar corticoide",
+          "explicacion": "Sería el manejo del estridor laríngeo, que el caso no describe."
+        },
+        {
+          "texto": "Reintubar sin demora",
+          "explicacion": "Correcta. En la insuficiencia respiratoria dentro de 48 h de la extubación no se debe retrasar la reintubación."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "amib2013",
+        "seccion": "Use of noninvasive ventilation in respiratory failure after extubation",
+        "respaldo": "Evitar la VNI en extubados que vuelven a presentar insuficiencia respiratoria dentro de 48 h; no retrasar la reintubación, salvo en pacientes quirúrgicos con falla postoperatoria.",
+        "cita": "Avoid the use of NIV in extubated patients who again develop respiratory failure within 48 hours.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4263328/"
+      },
+      "puntoClave": "Falla respiratoria postextubación: reintubar sin demora; la VNI de rescate no se recomienda."
+    },
+    {
+      "id": "uci-destete-vmi-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 67 años con neumonía grave y debilidad adquirida en UCI. Ha fallado 4 PVE y lleva 10 días desde la primera. Hemodinámicamente estable sin vasopresores, PaO2/FiO2 260 con PEEP 6 cmH2O, plaquetas 190.000/mm3, INR 1,1. Cuello sin cirugías previas. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Destete difícil; continuar PVE diarias sin otra medida",
+          "explicacion": "Más de 3 PVE fallidas y más de 7 días desde la primera es destete prolongado, no difícil."
+        },
+        {
+          "texto": "Destete prolongado; contraindicar traqueostomía por la PEEP",
+          "explicacion": "La contraindicación es PaO2/FiO2 <100 con PEEP >10 cmH2O, que no tiene."
+        },
+        {
+          "texto": "Destete prolongado; plantear traqueostomía percutánea",
+          "explicacion": "Correcta. Se propone traqueostomía en el destete prolongado y en la debilidad neuromuscular adquirida, y la percutánea es la técnica estándar."
+        },
+        {
+          "texto": "Destete prolongado; traqueostomía quirúrgica abierta de elección",
+          "explicacion": "La percutánea es la técnica estándar; la quirúrgica se reserva para situaciones de riesgo anatómico."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "srlf2018",
+        "seccion": "R1.1 y R2.1",
+        "respaldo": "Se sugiere proponer la traqueostomía en el destete prolongado (más de 7 días después de la primera PVE) y en trastornos neuromusculares adquiridos potencialmente reversibles; la percutánea es el método estándar en UCI.",
+        "cita": "The experts suggest that tracheotomy be proposed in cases of prolonged weaning from mechanical ventilation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5854567/"
+      },
+      "puntoClave": "Destete prolongado: plantear traqueostomía percutánea."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "uci-destete-vmi-e01",
+      "tipo": "vf",
+      "afirmacion": "Tras administrar corticoides por una prueba de fuga fallida, ATS/ACCP no exige repetir la prueba antes de extubar.",
+      "verdadero": true,
+      "explicacion": "La guía indica explícitamente que no se requiere repetir la prueba de fuga después de los corticoides.",
+      "fuente": {
+        "ref": "atsaccp2017",
+        "seccion": "Question 6 (Remarks)",
+        "respaldo": "No es necesario repetir la prueba de fuga después de administrar corticoides sistémicos.",
+        "cita": "A repeat CLT is not required after the administration of systemic steroids.",
+        "enlace": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf#page=4"
+      },
+      "puntoClave": "Corticoide tras prueba de fuga fallida: no repetir la prueba."
+    },
+    {
+      "id": "uci-destete-vmi-e02",
+      "tipo": "vf",
+      "afirmacion": "ATS/ACCP 2017 sugiere realizar la prueba de fuga del cuff a todos los pacientes antes de extubarlos.",
+      "verdadero": false,
+      "explicacion": "La sugiere solo en pacientes que cumplen criterios de extubación y tienen alto riesgo de estridor, por su alta tasa de falsos positivos.",
+      "fuente": {
+        "ref": "atsaccp2017",
+        "seccion": "Question 6a",
+        "respaldo": "Se sugiere hacer la prueba de fuga en adultos ventilados que cumplen criterios de extubación y son de alto riesgo de estridor postextubación (condicional, certeza muy baja).",
+        "cita": "We suggest performing a CLT in mechanically ventilated adults who meet extubation criteria and are deemed high risk for PES",
+        "enlace": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf#page=4"
+      },
+      "puntoClave": "Prueba de fuga: solo en alto riesgo de estridor."
+    },
+    {
+      "id": "uci-destete-vmi-e03",
+      "tipo": "vf",
+      "afirmacion": "Según ATS/ACCP, quien decide usar VNI preventiva debe aplicarla inmediatamente después de la extubación.",
+      "verdadero": true,
+      "explicacion": "El beneficio en éxito de extubación y mortalidad se obtiene con VNI inmediata, no diferida.",
+      "fuente": {
+        "ref": "atsaccp2017",
+        "seccion": "Question 3 (Remarks)",
+        "respaldo": "Los médicos que usen VNI deben aplicarla inmediatamente después de la extubación para obtener los beneficios.",
+        "cita": "Physicians who choose to use NIV should apply such treatment immediately after extubation",
+        "enlace": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf#page=4"
+      },
+      "puntoClave": "VNI preventiva: inmediata tras extubar."
+    },
+    {
+      "id": "uci-destete-vmi-e04",
+      "tipo": "vf",
+      "afirmacion": "La traqueostomía precoz, antes del cuarto día de ventilación, reduce la mortalidad y la neumonía asociada a la ventilación.",
+      "verdadero": false,
+      "explicacion": "No se asocia a menor mortalidad, neumonía asociada a la ventilación ni duración de la ventilación; solo parece reducir el consumo de hipnóticos.",
+      "fuente": {
+        "ref": "srlf2018",
+        "seccion": "R1.3 (Rationale)",
+        "respaldo": "La traqueostomía precoz (en general antes del cuarto día) no se asocia a reducción de la mortalidad, de la lesión pulmonar asociada a la ventilación ni de la duración de la ventilación.",
+        "cita": "Early tracheotomy (in general before the fourth day of mechanical ventilation) is not associated with decreases in mortality",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5854567/"
+      },
+      "puntoClave": "Traqueostomía precoz: no reduce mortalidad."
+    },
+    {
+      "id": "uci-destete-vmi-e05",
+      "tipo": "cifra",
+      "texto": "Según las recomendaciones brasileñas, la PVE se realiza en tubo T o con presión de soporte baja durante 30 a ___ minutos.",
+      "correcta": "120",
+      "distractores": [
+        "60",
+        "180",
+        "240"
+      ],
+      "explicacion": "Durante la prueba se vigilan signos de intolerancia; es exitosa si se mantienen patrón respiratorio, intercambio gaseoso, hemodinamia y confort.",
+      "fuente": {
+        "ref": "amib2013",
+        "seccion": "Autonomous breathing trial (spontaneous breathing trial)",
+        "respaldo": "En la PVE, el paciente se deja en tubo T o con presión de soporte de 5-7 cmH2O durante 30-120 minutos, vigilando signos de falla.",
+        "cita": "In the SBT, patients should be placed on T-tube or ventilated with PSV of 5-7 cmH2O for 30-120 minutes.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4263328/"
+      },
+      "puntoClave": "PVE: 30-120 minutos."
+    },
+    {
+      "id": "uci-destete-vmi-e06",
+      "tipo": "cifra",
+      "texto": "El umbral del índice de respiración rápida y superficial bajo el cual aumenta la probabilidad de destete exitoso es ___ respiraciones/min/L.",
+      "correcta": "105",
+      "distractores": [
+        "50",
+        "80",
+        "150"
+      ],
+      "explicacion": "KSCCM permite calcularlo a criterio del clínico, pero la evidencia no basta para recomendarlo de rutina.",
+      "fuente": {
+        "ref": "ksccm2024",
+        "seccion": "KQ5 (Background)",
+        "respaldo": "Un índice f/VT menor de 105 se asocia a mayor probabilidad de destete exitoso.",
+        "cita": "An RSBI of less than 105 f/VT is associated with an increased likelihood of successful weaning.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11002621/"
+      },
+      "puntoClave": "Índice de Tobin: <105."
+    },
+    {
+      "id": "uci-destete-vmi-e07",
+      "tipo": "cifra",
+      "texto": "Según ATS/ACCP 2017, tras una prueba de fuga fallida el plazo mínimo entre el corticoide sistémico y la extubación es de ___ h.",
+      "correcta": "4",
+      "distractores": [
+        "1",
+        "12",
+        "24"
+      ],
+      "explicacion": "SFAR/SRLF pide iniciarlo al menos 6 h antes; las recomendaciones brasileñas describen 12-24 h como lo más habitual.",
+      "fuente": {
+        "ref": "atsaccp2017",
+        "seccion": "Question 6b",
+        "respaldo": "Se sugiere administrar corticoides sistémicos al menos 4 h antes de la extubación a los adultos que fallan la prueba de fuga.",
+        "cita": "we suggest administering systemic steroids at least 4 hours before extubation",
+        "enlace": "https://www.thoracic.org/statements/resources/cc/weaning-exec-summary.pdf#page=4"
+      },
+      "puntoClave": "Corticoide por prueba de fuga fallida: ≥4 h antes (ATS/ACCP)."
+    },
+    {
+      "id": "uci-destete-vmi-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada categoría con su definición.",
+      "pares": [
+        [
+          "Destete simple",
+          "Éxito en la primera PVE"
+        ],
+        [
+          "Destete difícil",
+          "Hasta 3 PVE o 7 días"
+        ],
+        [
+          "Destete prolongado",
+          "Más de 3 PVE o >7 días"
+        ],
+        [
+          "Ventilación mecánica prolongada",
+          "≥21 días, ≥6 h diarias"
+        ]
+      ],
+      "explicacion": "Los plazos del destete difícil y prolongado se cuentan desde la primera PVE.",
+      "fuente": {
+        "ref": "amib2013",
+        "seccion": "Patients with prolonged weaning",
+        "respaldo": "Prolongado: falla más de tres PVE consecutivas o requiere más de 7 días de ventilación después de la primera PVE. Ventilación mecánica prolongada: ≥21 días consecutivos, 6 h diarias.",
+        "cita": "prolonged weaning (when patients fail more than three consecutive SBTs or require >7 days of MV following the first SBT)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4263328/"
+      },
+      "puntoClave": "Prolongado: >3 PVE fallidas o >7 días desde la primera."
+    },
+    {
+      "id": "uci-destete-vmi-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada parámetro de la evaluación previa a la extubación con su criterio.",
+      "pares": [
+        [
+          "Nivel de conciencia",
+          "Glasgow >8"
+        ],
+        [
+          "Tos",
+          "Flujo espiratorio máximo >60 L/min"
+        ],
+        [
+          "Secreciones",
+          "Sin aspirar cada 1-2 h"
+        ],
+        [
+          "Índice de Tobin",
+          "f/VT <105"
+        ]
+      ],
+      "explicacion": "Tras aprobar la PVE se evalúa si el paciente puede proteger la vía aérea y si esta es permeable.",
+      "fuente": {
+        "ref": "amib2013",
+        "seccion": "Assessment of airway protection",
+        "respaldo": "Determinar si el paciente tiene el nivel de conciencia necesario (Glasgow >8), tos efectiva (tarjeta blanca positiva y flujo máximo >60 L/min) y pocas secreciones, sin necesidad de aspiración cada 1-2 h.",
+        "cita": "Determine whether the patient has the required level of consciousness (a Glasgow coma scale score > 8)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4263328/"
+      },
+      "puntoClave": "Protección de vía aérea: Glasgow >8, tos eficaz y pocas secreciones."
+    },
+    {
+      "id": "uci-destete-vmi-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos de la liberación de la ventilación mecánica.",
+      "pasos": [
+        "Pesquisa diaria de criterios de destete",
+        "Prueba de ventilación espontánea de 30-120 min",
+        "Evaluar protección y permeabilidad de la vía aérea",
+        "Extubar",
+        "Soporte postextubación según riesgo"
+      ],
+      "explicacion": "Tras una PVE exitosa se evalúa la vía aérea antes de extubar; luego se elige VNI, CNAF u oxígeno convencional según el riesgo.",
+      "fuente": {
+        "ref": "amib2013",
+        "seccion": "Autonomous breathing trial; How to determine the timing of extubation",
+        "respaldo": "Después de una PVE exitosa, determinar si la vía aérea es permeable y si el paciente puede protegerla.",
+        "cita": "After a successful SBT, determine whether the airways are patent and whether the patient is able to protect them.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4263328/"
+      },
+      "puntoClave": "Pesquisa → PVE → vía aérea → extubación → soporte según riesgo."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "uci-destete-vmi-t01",
+      "frente": "¿Cuándo se considera exitosa la extubación?",
+      "reverso": "Sin reintubación en las 48 h siguientes; reintubar dentro de 48 h es fracaso de extubación.",
+      "ref": "sfar2019"
+    },
+    {
+      "id": "uci-destete-vmi-t02",
+      "frente": "¿Qué método de PVE inicial sugiere ATS/ACCP 2017?",
+      "reverso": "Presión de soporte de 5-8 cmH2O, no tubo T ni CPAP. KSCCM 2024 acepta ambos.",
+      "ref": "atsaccp2017"
+    },
+    {
+      "id": "uci-destete-vmi-t03",
+      "frente": "¿Factores de riesgo de estridor postextubación?",
+      "reverso": "Intubación traumática, >6 días intubado, tubo grande, sexo femenino, reintubación tras extubación no planificada.",
+      "ref": "atsaccp2017"
+    },
+    {
+      "id": "uci-destete-vmi-t04",
+      "frente": "¿Corticoide si falla la prueba de fuga: cuándo?",
+      "reverso": "Al menos 4 h antes de extubar (ATS/ACCP); SFAR pide 6 h. No repetir la prueba.",
+      "ref": "atsaccp2017"
+    },
+    {
+      "id": "uci-destete-vmi-t05",
+      "frente": "¿Quién recibe VNI preventiva tras la extubación?",
+      "reverso": "Alto riesgo de fracaso: hipercapnia, EPOC, insuficiencia cardíaca u otras comorbilidades graves; aplicada de inmediato.",
+      "ref": "atsaccp2017"
+    },
+    {
+      "id": "uci-destete-vmi-t06",
+      "frente": "¿Qué sugiere ESICM 2020 sobre CNAF postextubación?",
+      "reverso": "CNAF sobre oxígeno convencional si estuvo intubado >24 h y tiene algún rasgo de alto riesgo; si se planeaba VNI, mantener VNI.",
+      "ref": "esicm2020"
+    },
+    {
+      "id": "uci-destete-vmi-t07",
+      "frente": "¿Cuándo proponer traqueostomía en UCI?",
+      "reverso": "Destete prolongado (>7 días desde la primera PVE) o trastorno neuromuscular adquirido reversible; nunca antes del día 4.",
+      "ref": "srlf2018"
+    },
+    {
+      "id": "uci-destete-vmi-t08",
+      "frente": "¿Contraindicaciones de traqueostomía en UCI?",
+      "reverso": "Inestabilidad hemodinámica, PIC >15 mmHg, PaO2/FiO2 <100 con PEEP >10, plaquetas <50.000 o INR >1,5.",
+      "ref": "srlf2018"
+    }
+  ]
+}

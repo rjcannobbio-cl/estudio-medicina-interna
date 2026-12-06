@@ -1,0 +1,860 @@
+{
+  "id": "uci-monitorizacion-hemodinamica-fluidos",
+  "especialidad": "Medicina intensiva",
+  "tema": "Monitorización hemodinámica y fluidoterapia",
+  "orden": 4,
+  "fuentes": [
+    {
+      "id": "esicm2014",
+      "sociedad": "ESICM",
+      "guia": "Consensus on circulatory shock and hemodynamic monitoring. Task force of the European Society of Intensive Care Medicine (Intensive Care Med 2014;40:1795-1815). Actualizado por la guía ESICM 2025; se usa por ser texto completo abierto",
+      "anio": 2014,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+    },
+    {
+      "id": "esicm2025",
+      "sociedad": "ESICM",
+      "guia": "ESICM guidelines on circulatory shock and hemodynamic monitoring 2025 (Intensive Care Med 2025;51:1971-2012). Solo el resumen es de acceso abierto",
+      "anio": 2025,
+      "url": "https://link.springer.com/article/10.1007/s00134-025-08137-z"
+    },
+    {
+      "id": "ssc2026",
+      "sociedad": "SCCM/ESICM",
+      "guia": "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026 (Intensive Care Med 2026;52:863-936)",
+      "anio": 2026,
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+    },
+    {
+      "id": "ssc2021",
+      "sociedad": "SCCM/ESICM",
+      "guia": "Surviving Sepsis Campaign 2021 (Intensive Care Med 2021;47:1181-1247). Se usa para el detalle de la elevación pasiva de piernas",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/"
+    },
+    {
+      "id": "esicmf1",
+      "sociedad": "ESICM",
+      "guia": "Clinical practice guideline on fluid therapy in adult critically ill patients. Part 1: the choice of resuscitation fluids (Intensive Care Med 2024;50:813-831). Solo el resumen es de acceso abierto",
+      "anio": 2024,
+      "url": "https://link.springer.com/article/10.1007/s00134-024-07369-9"
+    },
+    {
+      "id": "esicmf2",
+      "sociedad": "ESICM",
+      "guia": "Clinical practice guideline on fluid therapy in adult critically ill patients. Part 2: the volume of resuscitation fluids (Intensive Care Med 2025;51:461-477). Solo el resumen es de acceso abierto",
+      "anio": 2025,
+      "url": "https://link.springer.com/article/10.1007/s00134-025-07840-1"
+    },
+    {
+      "id": "esicmf26",
+      "sociedad": "ESICM (autores de la guía)",
+      "guia": "De Backer D, Cecconi M, Ostermann M. ESICM Clinical Practice Guideline on fluid therapy in adult critically ill patients: a path toward improved patient management (J Intensive Med 2026). Resumen de las partes 1 a 3 y de la guía de shock 2025",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13184491/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La reanimación busca que el flujo sanguíneo entregue el oxígeno que los tejidos necesitan. Cuando el consumo de O2 pasa a depender del aporte aparece disoxia y sube el lactato, aunque el lactato también puede subir por otros mecanismos con oxigenación adecuada. La ScvO2 refleja el balance entre transporte y demanda de O2: baja indica transporte insuficiente, pero normal o alta no descarta hipoperfusión regional. El gap venoarterial de CO2 muestra si el flujo alcanza para lavar el CO2 tisular, incluso con ScvO2 normal. Responder a volumen significa que el volumen sistólico sube con más precarga, porque el corazón trabaja en la parte ascendente de la curva de Frank-Starling. En ventilación a presión positiva el llenado del VD cae 20-70% en cada inspiración, y la caída del volumen sistólico se amplifica con la hipovolemia: esa es la base de los índices dinámicos. Tanto la hipovolemia como la hipervolemia son dañinas, y responder a volumen no significa necesitarlo.",
+      "esquema": [
+        "Flujo insuficiente para la demanda de O2",
+        "Disoxia: lactato alto, ScvO2 baja, gap de CO2 alto, llene capilar lento",
+        "Respondedor a precarga: volumen con prueba; no respondedor: vasopresor o inótropo y evitar sobrecarga"
+      ],
+      "fuente": "esicm2014",
+      "seccion": "Plasma lactate, ScvO2 and other perfusion markers; Monitoring preload and fluid responsiveness"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Signos clínicos de hipoperfusión: piel fría, moteada o pálida, llene capilar prolongado, diuresis <0,5 mL/kg/h y compromiso de conciencia.",
+        "Lactato: típicamente >2 mmol/L en el shock; en shock séptico, valores >1,5 mmol/L ya se asocian a mayor mortalidad. Su valor pronóstico supera al de la presión arterial.",
+        "ScvO2 <70%: transporte de O2 insuficiente, sobre todo con hiperlactatemia. Una ScvO2 alta con lactato alto aporta poco, porque puede no detectar hipoperfusión local.",
+        "Gap venoarterial de CO2 >6 mmHg: flujo tisular insuficiente aunque la ScvO2 sea >70%.",
+        "Con catéter venoso central: medir de forma seriada la ScvO2 y el gap de CO2 (ESICM 2014 y 2025).",
+        "Llene capilar: marcador de perfusión periférica que cambia en minutos (≈10 min), más rápido que el lactato. Su lectura depende de la luz, la temperatura, la pigmentación de la piel y la enfermedad vascular periférica. ESICM 2025: monitorizar la perfusión cutánea con llene capilar, complementado con temperatura de la piel y moteado."
+      ],
+      "fuente": [
+        "esicm2014",
+        "esicm2025",
+        "ssc2026"
+      ],
+      "seccion": "ESICM 2014: Plasma lactate, mixed venous oxygen saturation...; ESICM 2025: resumen; SSC 2026: recomendación 52"
+    },
+    "estudio": {
+      "puntos": [
+        "Tras la reanimación inicial, si persiste el shock, evaluar la respuesta a volumen antes de seguir dando fluidos (ESICM 2025).",
+        "Usar índices dinámicos sobre marcadores estáticos de precarga cuando sean aplicables (ESICM 2014 y 2025; SSC 2026).",
+        "Respuesta positiva: aumento de 10-15% del volumen sistólico o del gasto cardíaco tras un desafío de volumen o una elevación pasiva de piernas. Los cambios de la PA no predicen bien la respuesta.",
+        "Un alza de la PVC o del volumen de fin de diástole solo muestra que se cargó la precarga; no indica si subió el gasto.",
+        "Ecografía (POCUS): la reanimación guiada por POCUS probablemente reduce la mortalidad a 28 días (SSC 2026). La ecocardiografía permite estimar el volumen sistólico por la integral velocidad-tiempo subaórtica y seguir sus cambios con la elevación de piernas."
+      ],
+      "tabla": {
+        "columnas": [
+          "Herramienta",
+          "Cuándo sirve",
+          "Qué indica respuesta o límite"
+        ],
+        "filas": [
+          [
+            "Elevación pasiva de piernas",
+            "Ventilación espontánea o mecánica",
+            "Alza de 10-15% del VS o gasto; sin medir gasto, alza >15% de la presión de pulso en 60-90 s (SSC 2021)"
+          ],
+          [
+            "Desafío de volumen",
+            "Cuando ya se decidió dar volumen",
+            "200-500 mL de cristaloide en 5-10 min, midiendo gasto o presión de pulso (ESICM 2025)"
+          ],
+          [
+            "Variación de presión de pulso o de VS",
+            "VM controlada, sedado sin esfuerzos, ritmo sinusal",
+            "Sin valor predictivo con respiración espontánea; depende del volumen corriente"
+          ],
+          [
+            "PVC o presión de oclusión",
+            "Valores extremos (PVC 0 con sangrado)",
+            "No guiar el volumen ni perseguir un valor; ESICM 2025: medir PVC si hay CVC"
+          ],
+          [
+            "Vena cava inferior",
+            "Poco útil para decidir volumen",
+            "Su diámetro o colapso refleja la PVC y comparte sus limitaciones (SSC 2026)"
+          ]
+        ]
+      },
+      "fuente": [
+        "esicm2014",
+        "esicm2025",
+        "ssc2026",
+        "ssc2021",
+        "esicmf26"
+      ],
+      "seccion": "ESICM 2014: Monitoring preload and fluid responsiveness, Echocardiography; SSC 2026: recomendación 49; ESICM 2025 (vía resumen J Intensive Med 2026)"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Cristaloides como fluido de primera línea (recomendación fuerte, SSC 2026).",
+        "Cristaloides balanceados (por ejemplo, Ringer lactato) sobre SF 0,9%: SSC 2026 (condicional, certeza moderada) y ESICM 2024 (condicional, certeza baja), también en lesión renal. El SF 0,9% se asocia a acidosis hiperclorémica y lesión renal aguda; los balanceados reducen la necesidad de nueva terapia de reemplazo renal.",
+        "SF 0,9% en TEC (SSC 2026 y ESICM 2024). También es aceptable si no hay balanceados, y se considera en hipocloremia o alcalosis metabólica (ESICM).",
+        "Albúmina: no de rutina (cristaloides sobre albúmina en críticos y en sepsis). Puede ser apropiada tras grandes volúmenes de cristaloide; preferida en cirrosis (ESICM 2024); evitarla en TEC.",
+        "No usar almidones (recomendación fuerte en contra) y se sugiere no usar gelatinas.",
+        "Volumen inicial en sepsis: SSC 2026 sugiere al menos 30 mL/kg de cristaloide en las primeras 3 h; ESICM 2025 sugiere hasta 30 mL/kg en la fase inicial, ajustando y reevaluando. Calcular con peso real, o peso ajustado o ideal si el IMC es >30.",
+        "Fase de optimización en sepsis: SSC 2026 acepta estrategia liberal o restrictiva según el paciente; ESICM 2025 no recomienda a favor ni en contra y sugiere individualizar. Ambos: guiar con índices dinámicos.",
+        "Otros shocks (ESICM 2025): hemorrágico traumático, estrategia restrictiva; cardiogénico izquierdo, el volumen no es el tratamiento principal; taponamiento, fluidos con cautela hasta el tratamiento definitivo; TEP, guiados por signos de congestión derecha.",
+        "Lactato: individualizar el volumen tras el bolo inicial según su descenso; no seguir dando fluidos hasta normalizarlo (SSC 2026).",
+        "Desescalada: tras la fase aguda, retiro activo de fluidos (SSC 2026); ESICM sugiere diuréticos protocolizados y no ultrafiltración de rutina sin otra indicación de diálisis."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Hipoperfusión (lactato, llene capilar, diuresis, conciencia): cristaloide balanceado inicial"
+        },
+        {
+          "si": "Persiste el shock tras la reanimación inicial",
+          "entonces": "Evaluar respuesta a volumen: elevación pasiva de piernas o VPP si aplica",
+          "sino": "Reevaluar perfusión y planificar la desescalada"
+        },
+        {
+          "si": "Respondedor y sin riesgo alto de sobrecarga",
+          "entonces": "Desafío de 200-500 mL en 5-10 min midiendo gasto o presión de pulso",
+          "sino": "No más volumen: vasopresor o inótropo según la causa"
+        },
+        {
+          "paso": "Seguir lactato cada 2 h (meta: que descienda) y llene capilar"
+        },
+        {
+          "paso": "Tras la fase aguda: retiro activo de fluidos"
+        }
+      ],
+      "fuente": [
+        "ssc2026",
+        "esicmf1",
+        "esicmf2",
+        "esicmf26"
+      ],
+      "seccion": "SSC 2026: recomendaciones 10, 43-49, 51 y 89; ESICM 2024 parte 1 y ESICM 2025 parte 2: resúmenes"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Lactato seriado: cada 2 h en las primeras 8 h y luego cada 8-12 h (ESICM 2014). Un descenso ≥10% cada 2 h se asocia a mejor evolución (SSC 2026).",
+        "Llene capilar como complemento de otras medidas de perfusión. En ANDROMEDA-SHOCK la meta fue ≤3 s, y suspender fluidos con llene ≤3 s pareció seguro.",
+        "Gasto cardíaco: no medirlo de rutina si el paciente responde a la terapia inicial; sí en quien no responde. Catéter de arteria pulmonar: no de rutina.",
+        "Presión arterial (SSC 2026): invasiva o no invasiva; la invasiva se aconseja con vasopresor en dosis intermedias a altas o crecientes, varios vasopresores, gases frecuentes o mediciones discordantes. ESICM 2025: línea arterial si el shock no responde o requiere vasopresor.",
+        "Aun en respondedores, titular el volumen con cuidado si las presiones de llenado o el agua pulmonar extravascular están elevadas."
+      ],
+      "fuente": [
+        "esicm2014",
+        "ssc2026",
+        "esicm2025"
+      ],
+      "seccion": "ESICM 2014: Tablas 2 y 4; SSC 2026: recomendaciones 42, 51 y 52; ESICM 2025: resumen"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-01",
+      "enunciado": "Paciente con shock séptico que recibió el bolo inicial de cristaloide. El lactato baja de 6,2 a 5,4 y luego a 4,6 mmol/L en 4 h; PAM 68 mmHg con noradrenalina y llene capilar de 2 s. Según SSC 2026, ¿cuál es la conducta respecto de los fluidos?",
+      "alternativas": [
+        {
+          "texto": "Seguir con bolos hasta normalizar el lactato",
+          "explicacion": "La guía advierte que dar fluidos hasta normalizar el lactato puede dañar."
+        },
+        {
+          "texto": "Suspender la medición de lactato porque no es confiable",
+          "explicacion": "Se sugiere usar lactato seriado para guiar la reanimación."
+        },
+        {
+          "texto": "Individualizar el volumen según el descenso del lactato",
+          "explicacion": "Correcta. El lactato desciende y la perfusión clínica mejoró: se individualiza en vez de perseguir su normalización."
+        },
+        {
+          "texto": "Cambiar a albúmina hasta que el lactato sea <2 mmol/L",
+          "explicacion": "La albúmina no se usa para normalizar el lactato."
+        },
+        {
+          "texto": "Medir la ScvO2 y transfundir hasta superar 70%",
+          "explicacion": "No corresponde perseguir valores absolutos de transporte de O2."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 51",
+        "respaldo": "Se sugiere lactato seriado para guiar la reanimación; tras el bolo inicial el volumen se individualiza según el descenso del lactato, en vez de seguir con fluidos hasta normalizarlo.",
+        "cita": "monitoring of lactate decrement, rather than continuing fluids until lactate normalization is achieved",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Lactato: guiarse por su descenso, no dar volumen hasta normalizarlo."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-02",
+      "enunciado": "Paciente en shock con catéter venoso central: ScvO2 74%, gap venoarterial de CO2 de 9 mmHg y lactato de 4 mmol/L. ¿Cuál es la interpretación más correcta?",
+      "alternativas": [
+        {
+          "texto": "El flujo sanguíneo aún es insuficiente pese a la ScvO2 normal",
+          "explicacion": "Correcta. Un gap >6 mmHg indica flujo tisular insuficiente aun con ScvO2 >70%."
+        },
+        {
+          "texto": "El transporte de O2 es adecuado porque la ScvO2 es >70%",
+          "explicacion": "Una ScvO2 normal o alta con hiperlactatemia aporta poco y no descarta hipoperfusión."
+        },
+        {
+          "texto": "El gap alto indica hipoventilación alveolar",
+          "explicacion": "El gap venoarterial de CO2 refleja la suficiencia del flujo, no la ventilación."
+        },
+        {
+          "texto": "El lactato alto se explica solo por disfunción hepática",
+          "explicacion": "Con gap alto, la explicación más probable es flujo insuficiente."
+        },
+        {
+          "texto": "Es un patrón normal en la fase de desescalada",
+          "explicacion": "Lactato y gap altos indican reanimación incompleta."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Plasma lactate, ScvO2 and other perfusion markers",
+        "respaldo": "La diferencia venoarterial de pCO2 identifica pacientes subreanimados: valores >6 mmHg sugieren flujo tisular insuficiente aun con ScvO2 >70%.",
+        "cita": "Values of >6 mmHg suggest an insufficient blood flow in the tissues even when the ScvO2 is >70 %",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "Gap de CO2 >6 mmHg = flujo insuficiente, aunque la ScvO2 sea normal."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-03",
+      "enunciado": "¿En cuál de estos pacientes la variación de presión de pulso es válida para predecir respuesta a volumen?",
+      "alternativas": [
+        {
+          "texto": "En ventilación espontánea con cánula nasal de alto flujo",
+          "explicacion": "Con respiración espontánea la variación de presión de pulso no tiene valor predictivo."
+        },
+        {
+          "texto": "En VM con fibrilación auricular",
+          "explicacion": "Requiere ritmo sinusal."
+        },
+        {
+          "texto": "En presión de soporte con esfuerzos inspiratorios",
+          "explicacion": "Requiere ventilación totalmente controlada, sin esfuerzos."
+        },
+        {
+          "texto": "En VM controlada, sedado sin esfuerzos y en ritmo sinusal",
+          "explicacion": "Correcta. Son las condiciones en que la variación de presión de pulso predice bien la respuesta; además depende del volumen corriente."
+        },
+        {
+          "texto": "En cualquier paciente con línea arterial",
+          "explicacion": "Tener línea arterial no basta: se necesitan las condiciones de ventilación y ritmo."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Monitoring preload and fluid responsiveness",
+        "respaldo": "La variación de presión de pulso y la del volumen sistólico predicen bien la respuesta a volumen en pacientes en VM sedados sin respiración espontánea y en ritmo sinusal; además dependen del volumen corriente.",
+        "cita": "good predictors of fluid responsiveness in sedated mechanically ventilated patients without spontaneous breathing activities and in sinus rhythm",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "VPP: solo en VM controlada sin esfuerzos y ritmo sinusal."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-04",
+      "enunciado": "Paciente en shock, con ventilación espontánea y fibrilación auricular, en quien se evalúa si dar más volumen. ¿Qué prueba es la más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Variación de presión de pulso en la línea arterial",
+          "explicacion": "No es válida con respiración espontánea ni con arritmia."
+        },
+        {
+          "texto": "Elevación pasiva de piernas midiendo el volumen sistólico",
+          "explicacion": "Correcta. Sirve en ventilación espontánea y en ventilación a presión positiva, sin dar volumen."
+        },
+        {
+          "texto": "Valor aislado de PVC",
+          "explicacion": "Las medidas estáticas aisladas no deben guiar el volumen."
+        },
+        {
+          "texto": "Colapso de la vena cava inferior",
+          "explicacion": "Refleja la PVC y comparte sus limitaciones."
+        },
+        {
+          "texto": "Presión de oclusión de arteria pulmonar",
+          "explicacion": "Es una medida estática que no predice respuesta a volumen."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Monitoring preload and fluid responsiveness",
+        "respaldo": "La elevación pasiva de piernas aumenta la precarga de ambos ventrículos y ayuda a predecir la respuesta a volumen en respiración espontánea y con presión positiva, sin el riesgo de cargar volumen innecesario.",
+        "cita": "Such a test may help in predicting individual fluid responsiveness during spontaneous and positive pressure breaths",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "Respiración espontánea o arritmia: elevación pasiva de piernas con medición del gasto."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-05",
+      "enunciado": "Paciente séptico con PVC de 4 mmHg. ¿Qué indica el consenso ESICM sobre el uso de la PVC para guiar el volumen?",
+      "alternativas": [
+        {
+          "texto": "Una PVC <8 mmHg obliga a dar volumen",
+          "explicacion": "No hay que perseguir un valor de presión de llenado."
+        },
+        {
+          "texto": "Hay que dar volumen hasta una PVC de 8-12 mmHg",
+          "explicacion": "La guía recomienda no apuntar a ningún valor de presión o volumen de llenado."
+        },
+        {
+          "texto": "La PVC predice la respuesta a volumen mejor que la elevación de piernas",
+          "explicacion": "Los índices dinámicos son mejores que los estáticos."
+        },
+        {
+          "texto": "La PVC no sirve en ninguna circunstancia",
+          "explicacion": "Es útil en valores extremos y para seguir tendencias; ESICM 2025 indica medirla si hay CVC."
+        },
+        {
+          "texto": "No usarla aislada ni como meta para decidir el volumen",
+          "explicacion": "Correcta. Las medidas de precarga aisladas no deben guiar la reanimación y no se persigue un valor de llenado."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Monitoring preload and fluid responsiveness",
+        "respaldo": "Se recomienda no usar las medidas de precarga (PVC, presión de oclusión) aisladas para guiar la reanimación ni apuntar a ningún valor de presión o volumen de llenado.",
+        "cita": "We recommend not to target any ventricular filling pressure or volume",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "PVC: ni meta ni guía aislada del volumen."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-06",
+      "enunciado": "Según SSC 2026, ¿qué fluido se sugiere en la reanimación inicial de un adulto con shock séptico sin TEC?",
+      "alternativas": [
+        {
+          "texto": "Suero fisiológico 0,9%",
+          "explicacion": "Se sugieren balanceados sobre SF 0,9%, que se asocia a acidosis hiperclorémica y lesión renal."
+        },
+        {
+          "texto": "Albúmina al 20%",
+          "explicacion": "Se sugieren cristaloides solos sobre cristaloides con albúmina."
+        },
+        {
+          "texto": "Ringer lactato",
+          "explicacion": "Correcta. Es un cristaloide balanceado: recomendación condicional, con certeza moderada."
+        },
+        {
+          "texto": "Hidroxietilalmidón",
+          "explicacion": "Recomendación fuerte en contra."
+        },
+        {
+          "texto": "Gelatina",
+          "explicacion": "Se sugiere no usarla."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 43-47",
+        "respaldo": "Se recomiendan cristaloides como primera línea y se sugieren balanceados sobre SF 0,9% en la reanimación inicial; se recomienda no usar almidones y se sugiere no usar gelatinas.",
+        "cita": "For adults with sepsis or septic shock undergoing initial resuscitation, we “suggest” using balanced crystalloids over 0.9% saline",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Reanimación séptica: cristaloide balanceado sobre SF 0,9%."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-07",
+      "enunciado": "Hombre con TEC grave que requiere reanimación con volumen. Según la guía ESICM 2024 de elección de fluidos, ¿qué cristaloide corresponde?",
+      "alternativas": [
+        {
+          "texto": "Suero fisiológico 0,9%",
+          "explicacion": "Correcta. En TEC se sugiere SF isotónico sobre balanceados, y SF sobre albúmina."
+        },
+        {
+          "texto": "Ringer lactato",
+          "explicacion": "En TEC se sugiere SF isotónico en vez de balanceados."
+        },
+        {
+          "texto": "Albúmina al 4%",
+          "explicacion": "En TEC se sugiere SF isotónico sobre albúmina."
+        },
+        {
+          "texto": "Solución hipertónica en volumen pequeño como fluido de reanimación",
+          "explicacion": "Se sugieren cristaloides isotónicos sobre hipertónicos de pequeño volumen."
+        },
+        {
+          "texto": "Hidroxietilalmidón",
+          "explicacion": "Los almidones no se usan para reanimar."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "esicmf1",
+        "seccion": "Resumen (recomendaciones de la parte 1)",
+        "respaldo": "Hay una recomendación condicional de usar SF isotónico en vez de cristaloides balanceados, y SF en vez de albúmina, en pacientes con TEC.",
+        "cita": "There is a conditional recommendation for using isotonic saline rather than balanced crystalloids in patients with traumatic brain injury",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-024-07369-9"
+      },
+      "puntoClave": "TEC: SF 0,9%, no balanceados ni albúmina."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-08",
+      "enunciado": "¿Cuál de las siguientes afirmaciones sobre coloides en sepsis es correcta según SSC 2026?",
+      "alternativas": [
+        {
+          "texto": "Los almidones son de elección si hay lesión renal",
+          "explicacion": "Hay recomendación fuerte en contra de los almidones."
+        },
+        {
+          "texto": "La gelatina se prefiere sobre los cristaloides",
+          "explicacion": "Se sugiere no usar gelatinas."
+        },
+        {
+          "texto": "La albúmina es de primera línea en el shock séptico",
+          "explicacion": "Se sugieren cristaloides solos sobre cristaloides con albúmina."
+        },
+        {
+          "texto": "La albúmina cabe tras mucho cristaloide o en cirrosis",
+          "explicacion": "Correcta. Es la excepción que plantea la guía; en TEC debe evitarse."
+        },
+        {
+          "texto": "La albúmina se prefiere en el TEC",
+          "explicacion": "En TEC la albúmina debe evitarse."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 45 (remark)",
+        "respaldo": "Se sugieren cristaloides solos sobre cristaloides con albúmina; la albúmina puede ser apropiada en quienes ya recibieron grandes volúmenes de cristaloide o tienen cirrosis, y debe evitarse en el TEC.",
+        "cita": "Use of supplemental albumin may be appropriate for patients who already received large crystalloid volumes or have cirrhosis",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Albúmina: solo tras grandes volúmenes o en cirrosis; nunca almidones."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 64 años con pielonefritis y shock séptico. Recibió 30 mL/kg de cristaloide balanceado; noradrenalina 0,12 µg/kg/min, PAM 66 mmHg. Respira espontáneamente con mascarilla, fibrilación auricular a 110 lpm, llene capilar 4 s, lactato de 4,4 a 3,9 mmol/L. Tiene línea arterial. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Nuevo bolo de 30 mL/kg de cristaloide",
+          "explicacion": "Antes de seguir dando volumen hay que evaluar si responde; un bolo grande arriesga sobrecarga."
+        },
+        {
+          "texto": "Decidir el volumen según la variación de presión de pulso",
+          "explicacion": "Con respiración espontánea y fibrilación auricular, la variación de presión de pulso no es válida."
+        },
+        {
+          "texto": "Elevación pasiva de piernas midiendo el volumen sistólico",
+          "explicacion": "Correcta. Con shock persistente tras la reanimación inicial se evalúa la respuesta a volumen, y esta prueba sirve en respiración espontánea."
+        },
+        {
+          "texto": "Furosemida para evitar la sobrecarga",
+          "explicacion": "Persiste la hipoperfusión; el retiro de fluidos corresponde tras la fase aguda."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "esicm2025",
+        "seccion": "Resumen",
+        "respaldo": "En el shock persistente tras la reanimación inicial con fluidos, debe evaluarse la respuesta a volumen antes de continuar con fluidos, y se recomiendan índices dinámicos sobre estáticos cuando sean aplicables.",
+        "cita": "In patients with persistent shock after initial fluid resuscitation, fluid responsiveness should be assessed before continuing fluid resuscitation",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-025-08137-z"
+      },
+      "puntoClave": "Shock persistente tras la reanimación inicial: evaluar respuesta a volumen antes de más fluidos."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 59 años en su primer día tras cirugía por peritonitis, en shock séptico. Tiene CVC y línea arterial. Con noradrenalina 0,15 µg/kg/min la PAM es 70 mmHg; ScvO2 78%, llene capilar 4 s y lactato 3,6 mmol/L sin descenso en 4 h. ¿Qué examen solicita para evaluar si el flujo sanguíneo es suficiente?",
+      "alternativas": [
+        {
+          "texto": "Nueva ScvO2 por el catéter en 6 horas",
+          "explicacion": "Con hiperlactatemia, una ScvO2 normal o alta aporta poca información."
+        },
+        {
+          "texto": "Gases central y arterial para gap de CO2",
+          "explicacion": "Correcta. Un gap >6 mmHg sugiere flujo insuficiente aunque la ScvO2 sea >70%."
+        },
+        {
+          "texto": "PVC seriada cada hora por el catéter",
+          "explicacion": "La PVC no indica si el flujo es suficiente ni predice respuesta a volumen."
+        },
+        {
+          "texto": "Lactato arterial de control en 24 horas",
+          "explicacion": "El lactato se controla cada 2 h en las primeras 8 h, y no informa directamente sobre el flujo."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Plasma lactate, ScvO2 and other perfusion markers",
+        "respaldo": "En pacientes con CVC se sugiere medir ScvO2 y diferencia venoarterial de pCO2 para evaluar la suficiencia del gasto y guiar la terapia. ESICM 2025 indica mediciones seriadas de ambas.",
+        "cita": "we suggest measurements of central venous oxygen saturation (ScvO2) and venoarterial difference in PCO2 (V-ApCO2)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "ScvO2 normal con lactato alto: pedir el gap venoarterial de CO2."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 61 años con cirrosis Child-Pugh C, en shock séptico por peritonitis bacteriana espontánea. Recibió 2 L de cristaloide; la elevación pasiva de piernas aumenta el volumen sistólico en 14%. PAM 63 mmHg y lactato 3,4 mmol/L. Según la guía ESICM 2024, el fluido más adecuado para continuar es:",
+      "alternativas": [
+        {
+          "texto": "Ringer lactato",
+          "explicacion": "En cirrosis la guía sugiere albúmina en vez de cristaloides."
+        },
+        {
+          "texto": "Suero fisiológico 0,9%",
+          "explicacion": "En cirrosis se sugiere albúmina en vez de cristaloides."
+        },
+        {
+          "texto": "Hidroxietilalmidón",
+          "explicacion": "Los almidones no se usan para reanimar."
+        },
+        {
+          "texto": "Albúmina",
+          "explicacion": "Correcta. Es respondedor a volumen y la guía sugiere albúmina sobre cristaloides en cirrosis."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "esicmf1",
+        "seccion": "Resumen (recomendaciones de la parte 1)",
+        "respaldo": "Hay una recomendación condicional de usar albúmina en vez de cristaloides en pacientes con cirrosis; en el resto de los críticos y en sepsis se sugieren cristaloides sobre albúmina.",
+        "cita": "There is a conditional recommendation for using albumin rather than crystalloids in patients with cirrhosis",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-024-07369-9"
+      },
+      "puntoClave": "Cirrosis: albúmina sobre cristaloides (ESICM 2024)."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-p04",
+      "estilo": "prueba",
+      "enunciado": "Cuatro pacientes en shock son evaluados para decidir más volumen. ¿Cuál es respondedor a volumen?",
+      "alternativas": [
+        {
+          "texto": "Elevación pasiva de piernas: volumen sistólico de 50 a 58 mL",
+          "explicacion": "Correcta. Subió 16%, sobre el umbral de 10-15% que define respuesta."
+        },
+        {
+          "texto": "Elevación pasiva de piernas: volumen sistólico de 50 a 52 mL",
+          "explicacion": "Subió solo 4%, dentro de la variabilidad de la medición."
+        },
+        {
+          "texto": "Desafío de 500 mL: PVC de 4 a 9 mmHg, gasto sin cambio",
+          "explicacion": "El alza de la PVC solo muestra que se cargó la precarga; el gasto no aumentó."
+        },
+        {
+          "texto": "Desafío de 500 mL: PAM de 60 a 66 mmHg, gasto sin cambio",
+          "explicacion": "Los cambios de presión arterial no predicen la respuesta; el gasto no subió."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Evaluation of response to therapy",
+        "respaldo": "Una respuesta positiva a fluidos se define por un aumento del gasto de al menos 10-15%; los cambios de presión arterial son impredecibles y un alza de la PVC solo indica que se modificó la precarga.",
+        "cita": "changes in cardiac output by at least 10–15 % (to ascertain that these changes are not due to measurement variability)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "Respondedor: gasto o VS sube ≥10-15%; PVC y PA no sirven para juzgarlo."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-e01",
+      "tipo": "vf",
+      "afirmacion": "Una ScvO2 normal o alta con lactato elevado no asegura que el transporte de O2 sea adecuado.",
+      "verdadero": true,
+      "explicacion": "La ScvO2 puede quedar ciega a la hipoperfusión regional; por eso se complementa con el gap de CO2 y el lactato.",
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Plasma lactate, ScvO2 and other perfusion markers",
+        "respaldo": "Una ScvO2 alta en presencia de hiperlactatemia es de poca utilidad, porque valores normales o altos no permiten saber si el transporte de O2 es adecuado.",
+        "cita": "In practice, a high ScvO2 value in the context of hyperlactatemia is of limited use",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "ScvO2 normal no descarta hipoperfusión."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-e02",
+      "tipo": "vf",
+      "afirmacion": "El diámetro y el colapso de la vena cava inferior son índices superiores a la PVC para predecir respuesta a volumen.",
+      "verdadero": false,
+      "explicacion": "Falso. Según SSC 2026 reflejan principalmente la PVC y comparten sus limitaciones.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 49 (rationale)",
+        "respaldo": "Las mediciones del diámetro o del colapso de la vena cava inferior reflejan principalmente la PVC y tienen sus mismas limitaciones.",
+        "cita": "measurements of inferior vena cava diameter or collapsibility principally reflect central venous pressure (CVP)",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Vena cava inferior = PVC, con las mismas limitaciones."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-e03",
+      "tipo": "vf",
+      "afirmacion": "En adultos con sepsis y TEC se sugiere SF 0,9% en vez de cristaloides balanceados.",
+      "verdadero": true,
+      "explicacion": "En TEC hay evidencia de daño con balanceados y con albúmina.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 44 (remark)",
+        "respaldo": "En pacientes con sepsis y TEC se sugiere usar SF 0,9%.",
+        "cita": "For patients with sepsis and traumatic brain injury, we suggest using 0.9% saline",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Sepsis con TEC: SF 0,9%."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-e04",
+      "tipo": "vf",
+      "afirmacion": "Si un paciente responde a volumen, está indicado darle más fluido.",
+      "verdadero": false,
+      "explicacion": "Falso. Responder a volumen no implica que el fluido sea seguro ni necesario; se pondera el riesgo de sobrecarga.",
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Therapeutic interventions to improve perfusion",
+        "respaldo": "La respuesta a precarga no implica que los fluidos puedan darse con seguridad ni que deban darse.",
+        "cita": "does not imply that fluids can be administered safely or that they should be administered at all",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "Responder a volumen no es lo mismo que necesitarlo."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-e05",
+      "tipo": "cifra",
+      "texto": "El umbral del gap venoarterial de CO2 sobre el cual se sugiere flujo tisular insuficiente, aun con ScvO2 >70%, es ___ mmHg.",
+      "correcta": "6",
+      "distractores": [
+        "2",
+        "10",
+        "15"
+      ],
+      "explicacion": "Identifica pacientes subreanimados pese a una ScvO2 normal.",
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Plasma lactate, ScvO2 and other perfusion markers",
+        "respaldo": "Valores de diferencia venoarterial de pCO2 >6 mmHg sugieren flujo insuficiente aun con ScvO2 >70%.",
+        "cita": "Values of >6 mmHg suggest an insufficient blood flow in the tissues even when the ScvO2 is >70 %",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "Gap de CO2 >6 mmHg = flujo insuficiente."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-e06",
+      "tipo": "cifra",
+      "texto": "ESICM 2025 define el desafío de volumen como 200-500 mL de cristaloide en ___ minutos.",
+      "correcta": "5-10",
+      "distractores": [
+        "30-60",
+        "60-90",
+        "1-2"
+      ],
+      "explicacion": "Se evalúa su efecto en el gasto cardíaco o, si no se mide, en la presión de pulso o los índices de perfusión.",
+      "fuente": {
+        "ref": "esicmf26",
+        "seccion": "Guía ESICM 2025 de shock (citada en el resumen de los autores)",
+        "respaldo": "La guía ESICM 2025 de shock define el desafío de volumen como un bolo de 200-500 mL de cristaloide en 5-10 min, evaluando su efecto en el gasto o, si no se dispone, en la presión de pulso o la perfusión.",
+        "cita": "defined as a bolus of 200–500 mL of crystalloids over 5–10 minutes",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13184491/"
+      },
+      "puntoClave": "Desafío de volumen: 200-500 mL en 5-10 min."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-e07",
+      "tipo": "cifra",
+      "texto": "ESICM 2014 sugiere medir el lactato cada 2 h durante las primeras ___ h, y luego cada 8-12 h.",
+      "correcta": "8",
+      "distractores": [
+        "4",
+        "12",
+        "24"
+      ],
+      "explicacion": "El lactato seriado sirve para guiar, monitorizar y evaluar la reanimación.",
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Plasma lactate, ScvO2 and other perfusion markers",
+        "respaldo": "El lactato puede medirse cada 2 h en las primeras 8 h y luego cada 8-12 h.",
+        "cita": "lactate measurements can be performed every 2 h in the first 8 h and every 8–12 h thereafter",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "Lactato cada 2 h las primeras 8 h."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada marcador de hipoperfusión con su umbral.",
+      "pares": [
+        [
+          "Lactato",
+          ">2 mmol/L"
+        ],
+        [
+          "ScvO2",
+          "<70%"
+        ],
+        [
+          "Gap venoarterial de CO2",
+          ">6 mmHg"
+        ],
+        [
+          "Diuresis",
+          "<0,5 mL/kg/h"
+        ]
+      ],
+      "explicacion": "Ningún marcador aislado basta: la guía recomienda no usar una sola variable para diagnosticar ni manejar el shock.",
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Plasma lactate, ScvO2 and other perfusion markers; General considerations",
+        "respaldo": "El lactato suele ser >2 mmol/L en el shock; una ScvO2 <70% indica transporte insuficiente; un gap >6 mmHg indica flujo insuficiente; la diuresis <0,5 mL/kg/h es la ventana renal.",
+        "cita": "Lactate levels are typically >2 mEq/L (or mmol/L) in shock states",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "Lactato >2, ScvO2 <70%, gap >6, diuresis <0,5."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fluido con lo que indican las guías.",
+      "pares": [
+        [
+          "Cristaloide balanceado",
+          "Sugerido sobre SF en sepsis"
+        ],
+        [
+          "SF 0,9%",
+          "Preferido en TEC"
+        ],
+        [
+          "Albúmina",
+          "Preferida en cirrosis"
+        ],
+        [
+          "Almidones",
+          "Recomendación fuerte en contra"
+        ]
+      ],
+      "explicacion": "SSC 2026 y ESICM 2024 coinciden en balanceados en general, SF en TEC y albúmina en cirrosis; los almidones no se usan.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 44-46",
+        "respaldo": "Se sugieren balanceados sobre SF 0,9%, SF en TEC, albúmina posible en cirrosis o tras grandes volúmenes, y se recomienda no usar almidones.",
+        "cita": "For adults with sepsis or septic shock, we “recommend against” using starches for resuscitation",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Balanceado por defecto; SF en TEC; albúmina en cirrosis; nunca almidones."
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de fluidos en el shock según ESICM y SSC.",
+      "pasos": [
+        "Reanimación inicial con cristaloide",
+        "Reevaluar perfusión: lactato, llene capilar, diuresis",
+        "Si persiste el shock, evaluar respuesta a volumen",
+        "Si responde, desafío de volumen midiendo el gasto",
+        "Tras la fase aguda, retiro activo de fluidos"
+      ],
+      "explicacion": "La respuesta a volumen se evalúa antes de seguir con fluidos; tras la fase aguda se desescala.",
+      "fuente": {
+        "ref": "esicm2025",
+        "seccion": "Resumen",
+        "respaldo": "En el shock persistente tras la reanimación inicial debe evaluarse la respuesta a volumen antes de continuar con fluidos.",
+        "cita": "In patients with persistent shock after initial fluid resuscitation, fluid responsiveness should be assessed before continuing fluid resuscitation",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-025-08137-z"
+      },
+      "puntoClave": "Reanimar, reevaluar, probar respuesta, desafiar, desescalar."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-t01",
+      "frente": "¿Qué indica una ScvO2 bajo 70%?",
+      "reverso": "Transporte de O2 insuficiente para la demanda, sobre todo si hay hiperlactatemia.",
+      "ref": "esicm2014"
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-t02",
+      "frente": "¿Condiciones para que la variación de presión de pulso sea válida?",
+      "reverso": "VM controlada sin esfuerzos espontáneos y ritmo sinusal; además depende del volumen corriente.",
+      "ref": "esicm2014"
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-t03",
+      "frente": "¿Ventaja del llene capilar sobre el lactato?",
+      "reverso": "Cambia en minutos (≈10 min), así que permite evaluar rápido un desafío de volumen o un vasopresor.",
+      "ref": "ssc2026"
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-t04",
+      "frente": "¿Qué define una elevación pasiva de piernas positiva?",
+      "reverso": "Alza de 10-15% del volumen sistólico o del gasto cardíaco.",
+      "ref": "ssc2026"
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-t05",
+      "frente": "¿Volumen inicial en sepsis: SSC 2026 frente a ESICM 2025?",
+      "reverso": "SSC: al menos 30 mL/kg en 3 h. ESICM: hasta 30 mL/kg, ajustando y reevaluando.",
+      "ref": "esicmf2"
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-t06",
+      "frente": "¿Desventajas del SF 0,9% frente a balanceados?",
+      "reverso": "Acidosis hiperclorémica y lesión renal aguda; los balanceados reducen la nueva terapia de reemplazo renal.",
+      "ref": "ssc2026"
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-t07",
+      "frente": "¿Rol del volumen en el shock cardiogénico izquierdo?",
+      "reverso": "No es el tratamiento principal (ESICM 2025, parte 2).",
+      "ref": "esicmf2"
+    },
+    {
+      "id": "uci-monitorizacion-hemodinamica-fluidos-t08",
+      "frente": "¿Cuándo usar línea arterial en shock séptico (SSC 2026)?",
+      "reverso": "Vasopresor en dosis intermedias-altas o crecientes, varios vasopresores, gases frecuentes o presión no invasiva discordante.",
+      "ref": "ssc2026"
+    }
+  ]
+}

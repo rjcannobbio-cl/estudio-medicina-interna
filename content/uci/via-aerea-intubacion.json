@@ -1,0 +1,852 @@
+{
+  "id": "uci-via-aerea-intubacion",
+  "especialidad": "Medicina intensiva",
+  "tema": "Vía aérea e intubación",
+  "orden": 8,
+  "fuentes": [
+    {
+      "id": "sfar2019",
+      "sociedad": "SFAR/SRLF",
+      "guia": "Experts' guidelines of intubation and extubation of the ICU patient (Ann Intensive Care 2019;9:13), con algoritmo de intubación en UCI y puntaje MACOCHA (figura 1)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+    },
+    {
+      "id": "cafg2021a",
+      "sociedad": "Canadian Airway Focus Group",
+      "guia": "Updated consensus-based recommendations for management of the difficult airway: part 1. Difficult airway management encountered in an unconscious patient (Can J Anaesth 2021;68:1373-1404)",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8212585/"
+    },
+    {
+      "id": "cafg2021b",
+      "sociedad": "Canadian Airway Focus Group",
+      "guia": "Updated consensus-based recommendations for management of the difficult airway: part 2. Planning and implementing safe management of the patient with an anticipated difficult airway (Can J Anaesth 2021;68:1405-1436)",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/"
+    },
+    {
+      "id": "das2018",
+      "sociedad": "DAS/ICS/FICM/RCoA",
+      "guia": "Guidelines for the management of tracheal intubation in critically ill adults (Br J Anaesth 2018;120:323-352). Solo se pudo leer el resumen; el texto completo bloquea la lectura automática",
+      "anio": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29406182/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La intubación en UCI suele ser de urgencia, en pacientes con inestabilidad cardiovascular o respiratoria, y es un procedimiento de alto riesgo: 20-50% presenta complicaciones graves, sobre todo hipotensión e insuficiencia respiratoria. A la dificultad anatómica se suma la dificultad fisiológica: intolerancia a la apnea (capacidad residual funcional baja, consumo de O2 aumentado, hipoxemia basal, acidosis con compensación respiratoria), riesgo de aspiración e inestabilidad hemodinámica. El tiempo de apnea segura depende de la capacidad residual funcional, de cuánto nitrógeno se lavó con la preoxigenación y del consumo de O2; con gran shunt, la preoxigenación rinde poco. Cada intento adicional de laringoscopia aumenta la hipoxemia, la intubación esofágica, el trauma de vía aérea y el paro. La mayoría de las catástrofes de vía aérea en UCI ocurren después de la intubación, por tubos desplazados u obstruidos.",
+      "esquema": [
+        "Paciente crítico: vía aérea difícil anatómica más fisiológica (apnea poco tolerada, aspiración, hipotensión)",
+        "Desaturación rápida e hipotensión post-inducción; riesgo que crece con cada intento",
+        "Hipoxemia, paro cardíaco y daño cerebral; luego, tubo desplazado u obstruido"
+      ],
+      "fuente": [
+        "sfar2019",
+        "cafg2021b",
+        "cafg2021a",
+        "das2018"
+      ],
+      "seccion": "SFAR 2019 introducción; CAFG parte 2 tabla 7 y sección de preoxigenación; CAFG parte 1 (intentos); DAS 2018 resumen"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Todo paciente de UCI debe considerarse en riesgo de intubación complicada; se distinguen los factores de riesgo de intubación complicada (fisiológicos) de los predictores de intubación difícil (anatómicos).",
+        "MACOCHA (SFAR, figura 1): Mallampati III-IV 5 puntos; SAHOS 2; movilidad cervical reducida 1; apertura bucal <3 cm 1; coma 1; hipoxemia (SpO2 <80%) 1; operador no anestesiólogo 1. Total 12; ≥3 predice intubación difícil.",
+        "Predictores de laringoscopia directa difícil (CAFG): edad >46 años, sexo masculino, Mallampati 3-4, distancia tiromentoniana <6 cm, extensión cervical limitada, apertura interincisiva limitada, radioterapia cervical, SAHOS, cuello ancho, mordida del labio superior alterada y antecedente de intubación difícil.",
+        "Predictores de ventilación difícil con mascarilla: edad ≥46, IMC ≥35, sexo masculino, ronquido o SAHOS, barba, cuello grueso o irradiado, edentulia, Mallampati 3-4, protrusión mandibular limitada.",
+        "La probabilidad de dificultad aumenta con el número de predictores anatómicos. Si se predice dificultad con dos o más modalidades (intubación y mascarilla), considerar intubación vigil.",
+        "Definiciones (CAFG): intubación difícil, más de un intento optimizado o cambio de operador o de técnica; CVCO (no ventilo, no oxigeno), fracaso de intubación, mascarilla y dispositivo supraglótico con hipoxemia actual o inminente."
+      ],
+      "fuente": [
+        "sfar2019",
+        "cafg2021b",
+        "cafg2021a"
+      ],
+      "seccion": "SFAR 2019 R1.1-R1.3 y figura 1; CAFG parte 2 tablas 1, 4 y 7; CAFG parte 1 definiciones"
+    },
+    "estudio": {
+      "puntos": [
+        "Antes de intubar: evaluación de vía aérea (MACOCHA), de la fisiología (hipoxemia, shock, acidosis, estómago lleno) y del contexto (lugar, ayuda disponible, experiencia del operador).",
+        "Preparación (SFAR, figura 1): posición semisentada y en rampa; carga de volumen si no hay sobrecarga; carro de vía aérea difícil, broncoscopio, vasopresores, capnógrafo y equipo de acceso frontal del cuello; dos médicos y una enfermera.",
+        "Confirmación del tubo: capnografía de onda continua, con varias ondas sostenidas; un trazado plano es tubo mal puesto hasta demostrar lo contrario."
+      ],
+      "tabla": {
+        "columnas": [
+          "Ítem MACOCHA",
+          "Puntos"
+        ],
+        "filas": [
+          [
+            "Mallampati III o IV",
+            "5"
+          ],
+          [
+            "Síndrome de apnea obstructiva del sueño",
+            "2"
+          ],
+          [
+            "Movilidad cervical reducida",
+            "1"
+          ],
+          [
+            "Apertura bucal <3 cm",
+            "1"
+          ],
+          [
+            "Coma",
+            "1"
+          ],
+          [
+            "Hipoxemia (SpO2 <80%)",
+            "1"
+          ],
+          [
+            "Operador no anestesiólogo",
+            "1"
+          ],
+          [
+            "Total (≥3 predice intubación difícil)",
+            "12"
+          ]
+        ]
+      },
+      "fuente": [
+        "sfar2019",
+        "cafg2021a"
+      ],
+      "seccion": "SFAR 2019 figura 1 y R2.1; CAFG parte 1, confirmación de la intubación"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Protocolo de intubación con componente respiratorio y cardiovascular: carga de volumen definida y uso precoz de vasopresores.",
+        "Preoxigenación universal si es factible: O2 100% por 3 min a volumen corriente, 8 respiraciones de capacidad vital en 60 s o hasta FeO2 >0,9. En el hipoxémico, VMNI (SFAR); la CNAF es posible si la hipoxemia no es grave. Posición semisentada o en Trendelenburg invertido.",
+        "Oxigenación apneica: cánula nasal estándar a 5-15 L/min o CNAF a 40-70 L/min; al menos en laringoscopia difícil o prolongada prevista y en el paciente que no tolera la apnea.",
+        "Secuencia rápida modificada (DAS 2018). Hipnótico según historia y situación clínica: etomidato, ketamina o propofol (SFAR R3.1).",
+        "Bloqueo neuromuscular según SFAR: succinilcolina probablemente de elección en la secuencia rápida (1 mg/kg en su figura); si está contraindicada, rocuronio >0,9 mg/kg (1,0-1,2 mg/kg), con sugammadex disponible. El CAFG, en cambio, no encontró evidencia de beneficio de la succinilcolina sobre un bloqueador no despolarizante intermedio cuando se anticipa dificultad, y pide sugammadex disponible de inmediato.",
+        "Presión cricoidea: la figura SFAR incluye la maniobra de Sellick en la secuencia rápida (liberarla para el videolaringoscopio o el supraglótico). El CAFG (10 N antes y 30 N tras la pérdida de conciencia) considera la evidencia contradictoria y deja su uso a criterio del operador; se retira si dificulta la laringoscopia o el supraglótico.",
+        "Videolaringoscopio de inicio o tras fracasar la laringoscopia directa (SFAR); el CAFG y la DAS lo recomiendan precozmente o para toda intubación.",
+        "Intentos limitados: SFAR, no más de 2 intentos en 2 min por paso; CAFG, máximo 3 intentos antes de declarar el fracaso, y reintentar solo si la SpO2 sigue en rango seguro (≥90%).",
+        "Rescate: dispositivo supraglótico de segunda generación para oxigenar. CVCO: confirmar bloqueo neuromuscular y cricotiroidotomía con técnica bisturí-bougie-tubo sin demora.",
+        "Intubación vigil (anestesia tópica, fibrobroncoscopio o videolaringoscopio) cuando se predice dificultad con más de una modalidad o con gran compromiso fisiológico, si el paciente coopera."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Evaluar MACOCHA, fisiología y contexto; preparar equipo, fármacos, vasopresores y capnógrafo"
+        },
+        {
+          "si": "Paciente hipoxémico",
+          "entonces": "Preoxigenar con VMNI (CNAF si la hipoxemia no es grave) más oxigenación apneica",
+          "sino": "Mascarilla facial con O2 100% por 3 min o CNAF"
+        },
+        {
+          "si": "MACOCHA ≥3 (figura SFAR)",
+          "entonces": "Videolaringoscopio o laringoscopia directa con guía; si falla, ventilar con bolsa, pedir ayuda y pasar al supraglótico",
+          "sino": "Laringoscopia directa con estilete; si falla, ventilar con bolsa, pedir ayuda y pasar al videolaringoscopio"
+        },
+        {
+          "paso": "Secuencia rápida: etomidato, ketamina o propofol más succinilcolina o rocuronio 1,0-1,2 mg/kg"
+        },
+        {
+          "si": "Falla la intubación tras intentos limitados",
+          "entonces": "Oxigenar con dispositivo supraglótico de segunda generación o mascarilla",
+          "sino": "Confirmar con capnografía de onda"
+        },
+        {
+          "si": "No se puede ventilar ni oxigenar (CVCO)",
+          "entonces": "Cricotiroidotomía bisturí-bougie-tubo",
+          "sino": "Despertar, intentar una vez más con otra técnica o acceso quirúrgico planificado"
+        }
+      ],
+      "fuente": [
+        "sfar2019",
+        "cafg2021a",
+        "cafg2021b",
+        "das2018"
+      ],
+      "seccion": "SFAR 2019 R2.4-R4.6 y figura 1; CAFG parte 1 resumen y sección CVCO; CAFG parte 2 preoxigenación, oxigenación apneica, bloqueo neuromuscular y aspiración; DAS 2018 resumen"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Capnografía de onda continua como estándar para confirmar y vigilar la posición del tubo.",
+        "Después de intubar a un hipoxémico: PEEP de al menos 5 cmH2O, ventilación protectora y maniobra de reclutamiento (FiO2 100%, 40 cmH2O por 30 s en la figura SFAR).",
+        "Monitorizar la presión del manguito y usar vasopresor para mantener presión diastólica >35 mmHg (figura SFAR).",
+        "La mayoría de las catástrofes de vía aérea en UCI ocurren después de la intubación por tubos desplazados u obstruidos: vigilar fijación y permeabilidad.",
+        "Tras una intubación difícil: registrar lo ocurrido y planificar la extubación como de riesgo."
+      ],
+      "fuente": [
+        "cafg2021a",
+        "sfar2019",
+        "das2018"
+      ],
+      "seccion": "CAFG parte 1 confirmación de la intubación; SFAR 2019 R4.4-R4.5 y figura 1; DAS 2018 resumen"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "uci-via-aerea-intubacion-01",
+      "enunciado": "Según la guía SFAR/SRLF, ¿qué complicaciones graves caracterizan a la intubación de urgencia en UCI, que ocurren en 20-50% de los casos?",
+      "alternativas": [
+        {
+          "texto": "Hipotensión e insuficiencia respiratoria",
+          "explicacion": "Correcta. Son las complicaciones graves que destaca la guía."
+        },
+        {
+          "texto": "Neumotórax y enfisema subcutáneo",
+          "explicacion": "Pueden ocurrir, pero no son las que la guía describe como frecuentes."
+        },
+        {
+          "texto": "Laringoespasmo y broncoespasmo",
+          "explicacion": "No son las complicaciones principales de la intubación en el paciente crítico."
+        },
+        {
+          "texto": "Lesión dental y de partes blandas",
+          "explicacion": "Son complicaciones técnicas menores frente a la hipotensión y la hipoxemia."
+        },
+        {
+          "texto": "Arritmias ventriculares graves e hiperkalemia",
+          "explicacion": "No son las complicaciones que la guía cuantifica en 20-50%."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "sfar2019",
+        "seccion": "Introducción",
+        "respaldo": "La intubación en UCI suele ser de urgencia en pacientes inestables y es un procedimiento de alto riesgo con complicaciones graves en 20-50%, como hipotensión e insuficiencia respiratoria.",
+        "cita": "it is a high-risk procedure with life-threatening complications (20–50%) such as hypotension and respiratory failure",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+      },
+      "puntoClave": "Intubar en UCI: 20-50% de complicaciones graves, sobre todo hipotensión e hipoxemia."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-02",
+      "enunciado": "Según la guía SFAR/SRLF, ¿en qué paciente de UCI es aceptable usar CNAF para la preoxigenación?",
+      "alternativas": [
+        {
+          "texto": "En el paciente con hipoxemia grave, de preferencia a la VMNI",
+          "explicacion": "En el hipoxémico la guía prefiere la VMNI."
+        },
+        {
+          "texto": "Solo si no se dispone de mascarilla facial",
+          "explicacion": "La guía no la limita a la falta de mascarilla."
+        },
+        {
+          "texto": "En el paciente sin hipoxemia grave",
+          "explicacion": "Correcta. Es posible usar CNAF, especialmente si la hipoxemia no es grave (opinión de expertos)."
+        },
+        {
+          "texto": "Nunca, porque no genera presión positiva",
+          "explicacion": "La guía la acepta para preoxigenar y genera algo de presión positiva."
+        },
+        {
+          "texto": "Solo en el paciente obeso",
+          "explicacion": "La guía no la restringe a obesos."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "sfar2019",
+        "seccion": "R 4.2",
+        "respaldo": "Es posible usar oxígeno nasal de alto flujo para preoxigenar en UCI, en especial en pacientes sin hipoxemia grave (opinión de expertos).",
+        "cita": "It is possible to use high-flow nasal oxygen (HFNO) for pre-oxygenation in ICU, especially for patients not severely hypoxaemic.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+      },
+      "puntoClave": "Preoxigenar: VMNI si hay hipoxemia; CNAF posible si no es grave."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-03",
+      "enunciado": "Según el Canadian Airway Focus Group, ¿cuál es una técnica estándar de preoxigenación en el paciente con bajo riesgo de desaturación?",
+      "alternativas": [
+        {
+          "texto": "O2 al 50% por 5 minutos",
+          "explicacion": "Se usa O2 al 100%."
+        },
+        {
+          "texto": "O2 al 100% por 1 minuto a volumen corriente",
+          "explicacion": "El tiempo es insuficiente; son 3 minutos a volumen corriente."
+        },
+        {
+          "texto": "Cuatro respiraciones profundas en 10 segundos",
+          "explicacion": "La alternativa descrita son 8 respiraciones de capacidad vital en 60 s."
+        },
+        {
+          "texto": "O2 al 100% por 3 minutos a volumen corriente",
+          "explicacion": "Correcta. También sirven 8 respiraciones de capacidad vital en 60 s o llegar a FeO2 >0,9."
+        },
+        {
+          "texto": "Ventilación con bolsa a 20/min durante 2 minutos",
+          "explicacion": "No es la técnica de preoxigenación descrita y aumenta la insuflación gástrica."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "cafg2021b",
+        "seccion": "Preoxigenación",
+        "respaldo": "Con riesgo bajo o moderado de desaturación, se desnitrogena con O2 100% por 3 min a volumen corriente, 8 respiraciones de capacidad vital en 60 s o hasta FeO2 >0,9.",
+        "cita": "pre-oxygenation with 100% oxygen for three minutes of tidal volume breathing, eight vital capacity breaths over 60 sec",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/"
+      },
+      "puntoClave": "Preoxigenar: O2 100% 3 min, u 8 capacidades vitales en 60 s, o FeO2 >0,9."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-04",
+      "enunciado": "Según la guía SFAR/SRLF, ¿qué bloqueador neuromuscular es probablemente de elección para la secuencia rápida en el paciente crítico sin contraindicaciones?",
+      "alternativas": [
+        {
+          "texto": "Vecuronio",
+          "explicacion": "No es el agente de elección propuesto para secuencia rápida."
+        },
+        {
+          "texto": "Atracurio",
+          "explicacion": "Su inicio es lento para una secuencia rápida."
+        },
+        {
+          "texto": "Rocuronio en dosis de 0,6 mg/kg",
+          "explicacion": "El rocuronio se reserva para cuando la succinilcolina está contraindicada y en dosis >0,9 mg/kg."
+        },
+        {
+          "texto": "Intubar sin bloqueador neuromuscular",
+          "explicacion": "La ausencia de bloqueo es predictor de intubación y ventilación difícil."
+        },
+        {
+          "texto": "Succinilcolina",
+          "explicacion": "Correcta. La guía la propone para facilitar la intubación durante la secuencia rápida."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "sfar2019",
+        "seccion": "R 3.2",
+        "respaldo": "En pacientes críticos, para facilitar la intubación durante la secuencia rápida, probablemente se recomienda la succinilcolina (grado 2+).",
+        "cita": "to facilitate tracheal intubation during RSI (rapid sequence induction), succinylcholine use is probably recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+      },
+      "puntoClave": "SFAR, secuencia rápida en UCI: succinilcolina; si está contraindicada, rocuronio 1,0-1,2 mg/kg."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-05",
+      "enunciado": "Según el Canadian Airway Focus Group, ¿cuál es el estándar para confirmar que el tubo endotraqueal quedó en la tráquea?",
+      "alternativas": [
+        {
+          "texto": "Auscultación pulmonar bilateral",
+          "explicacion": "Es poco confiable para descartar intubación esofágica."
+        },
+        {
+          "texto": "Radiografía de tórax",
+          "explicacion": "Sirve para la altura del tubo, no para descartar a tiempo una intubación esofágica."
+        },
+        {
+          "texto": "Capnografía de onda continua",
+          "explicacion": "Correcta. Con varias ondas sostenidas es el estándar."
+        },
+        {
+          "texto": "Empañamiento del tubo",
+          "explicacion": "Puede ocurrir con un tubo esofágico."
+        },
+        {
+          "texto": "Mejoría de la SpO2",
+          "explicacion": "La SpO2 puede mantenerse un tiempo por la preoxigenación aunque el tubo esté en el esófago."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "cafg2021a",
+        "seccion": "Confirmación de la intubación",
+        "respaldo": "La capnografía de onda continua es el estándar para confirmar la posición del tubo, con varias ondas de amplitud sostenida para evitar falsos positivos.",
+        "cita": "The CAFG advocates continuous waveform capnography as the gold standard for confirming correct tracheal tube placement.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8212585/"
+      },
+      "puntoClave": "Confirmar tubo: capnografía de onda con varias ondas sostenidas."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-06",
+      "enunciado": "Según el Canadian Airway Focus Group, ¿cuántos intentos de intubación se permiten antes de declarar intubación fallida y considerar la estrategia de salida?",
+      "alternativas": [
+        {
+          "texto": "Uno",
+          "explicacion": "Tras un intento fallido se puede reintentar si se mantiene la oxigenación."
+        },
+        {
+          "texto": "Tres o menos",
+          "explicacion": "Correcta. Los intentos totales se limitan a tres o menos antes de declarar el fracaso."
+        },
+        {
+          "texto": "Cinco",
+          "explicacion": "Excede lo recomendado: las complicaciones crecen con cada intento."
+        },
+        {
+          "texto": "Sin límite mientras la SpO2 sea mayor de 90%",
+          "explicacion": "La SpO2 segura es condición para reintentar, pero igual se limita el número de intentos."
+        },
+        {
+          "texto": "Dos por cada operador, sin límite total",
+          "explicacion": "La guía limita el total de intentos."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "cafg2021a",
+        "seccion": "Resumen e intentos de intubación",
+        "respaldo": "Los intentos totales deben limitarse a tres o menos antes de declarar el fracaso y considerar opciones de salida.",
+        "cita": "total attempts should be limited (to three or fewer) before declaring failure and pausing to consider",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8212585/"
+      },
+      "puntoClave": "Máximo 3 intentos; luego declarar intubación fallida."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-07",
+      "enunciado": "Tras un intento fallido de intubación en UCI, el paciente desatura. Según la guía DAS 2018 para el paciente crítico, ¿qué dispositivo se recomienda para el rescate de la vía aérea?",
+      "alternativas": [
+        {
+          "texto": "Cánula orofaríngea sola",
+          "explicacion": "Ayuda a la ventilación con mascarilla, pero no es el dispositivo de rescate recomendado."
+        },
+        {
+          "texto": "Ventilación jet transtraqueal",
+          "explicacion": "No es la técnica recomendada; el acceso frontal se hace con bisturí-bougie-tubo."
+        },
+        {
+          "texto": "Tubo nasotraqueal a ciegas",
+          "explicacion": "No es una técnica de rescate recomendada."
+        },
+        {
+          "texto": "Dispositivo supraglótico de segunda generación",
+          "explicacion": "Correcta. La DAS recomienda supraglóticos de segunda generación para el rescate."
+        },
+        {
+          "texto": "Fibrobroncoscopio flexible por vía oral, sin supraglótico",
+          "explicacion": "Útil para intubar a través de un supraglótico, no para rescatar la oxigenación."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "das2018",
+        "seccion": "Resumen",
+        "respaldo": "La guía recomienda el uso precoz del videolaringoscopio, con pantalla visible para todos, y supraglóticos de segunda generación para el rescate de la vía aérea.",
+        "cita": "recommend early use of a videolaryngoscope, with a screen visible to all, and second generation supraglottic airways",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/29406182/"
+      },
+      "puntoClave": "Rescate tras intubación fallida: supraglótico de segunda generación."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-08",
+      "enunciado": "Según la guía SFAR/SRLF, ¿qué debe incluir el componente cardiovascular del protocolo de intubación en UCI?",
+      "alternativas": [
+        {
+          "texto": "Condiciones de carga de volumen y uso precoz de vasopresores",
+          "explicacion": "Correcta. Busca disminuir las complicaciones cardiovasculares."
+        },
+        {
+          "texto": "Betabloqueador antes de la laringoscopia",
+          "explicacion": "No es parte del protocolo; aumentaría el riesgo de hipotensión."
+        },
+        {
+          "texto": "Evitar vasopresores hasta después de intubar",
+          "explicacion": "La guía propone su uso precoz."
+        },
+        {
+          "texto": "Restricción de volumen en todos los pacientes antes de la inducción",
+          "explicacion": "Se indica carga de volumen si no hay sobrecarga."
+        },
+        {
+          "texto": "Nitroglicerina para atenuar la respuesta presora",
+          "explicacion": "No es parte del componente cardiovascular descrito."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "sfar2019",
+        "seccion": "R 4.6",
+        "respaldo": "El protocolo de intubación en UCI debe incluir un componente cardiovascular, definiendo la carga de volumen y el uso precoz de aminas para disminuir las complicaciones cardiovasculares.",
+        "cita": "A cardiovascular component should probably be included in the protocol during intubation of ICU patients",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+      },
+      "puntoClave": "Protocolo de intubación: volumen y vasopresores precoces."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 63 años con neumonía grave, en UCI con CNAF a 60 L/min y FiO2 0,9. SpO2 86%, FR 38/min, PA 108/64 mmHg, Glasgow 15. PaO2/FiO2 de 70. Se decide intubar; MACOCHA de 1 punto. La estrategia de preoxigenación más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Mascarilla con reservorio a 15 L/min por 3 min",
+          "explicacion": "En el hipoxémico grave rinde menos que la presión positiva."
+        },
+        {
+          "texto": "Ventilación con bolsa-mascarilla a 20/min",
+          "explicacion": "No es la estrategia recomendada y favorece la insuflación gástrica."
+        },
+        {
+          "texto": "VMNI con FiO2 1,0",
+          "explicacion": "Correcta. En el paciente hipoxémico de UCI la VMNI es la preoxigenación sugerida."
+        },
+        {
+          "texto": "Mantener la CNAF sin cambios",
+          "explicacion": "La CNAF es aceptable cuando la hipoxemia no es grave; aquí es grave."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "sfar2019",
+        "seccion": "R 4.1",
+        "respaldo": "La VMNI probablemente debe usarse para la preoxigenación de los pacientes hipoxémicos en UCI (grado 2+).",
+        "cita": "Non-invasive ventilation should probably be used for pre-oxygenation of hypoxaemic patients in ICU.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+      },
+      "puntoClave": "Hipoxémico grave a intubar: preoxigenar con VMNI."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 49 años intubándose en UCI. Tras 3 intentos fallidos con videolaringoscopio y 2 con dispositivo supraglótico, la ventilación con mascarilla a dos manos no logra capnografía. SpO2 76% y en descenso, con bloqueo neuromuscular confirmado. Cuello delgado con membrana cricotiroidea palpable. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Nuevo intento con laringoscopia directa",
+          "explicacion": "Más intentos en una situación CVCO retrasan la oxigenación."
+        },
+        {
+          "texto": "Cricotiroidotomía con técnica bisturí-bougie-tubo",
+          "explicacion": "Correcta. Es la técnica recomendada para el acceso frontal del cuello de emergencia."
+        },
+        {
+          "texto": "Administrar sugammadex y esperar ventilación espontánea",
+          "explicacion": "Con desaturación en curso no hay tiempo seguro para esperar el retorno de la ventilación."
+        },
+        {
+          "texto": "Fibrobroncoscopia por vía nasal",
+          "explicacion": "Requiere tiempo y no oxigena en una situación de no ventilo, no oxigeno."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "das2018",
+        "seccion": "Resumen",
+        "respaldo": "Para el acceso frontal del cuello de emergencia, la guía recomienda la técnica bisturí-bougie-tubo, reconociendo el valor de otras técnicas en manos expertas. El CAFG indica realizarlo sin demora una vez declarada la situación CVCO.",
+        "cita": "Recommendations for emergency front of neck airway are for a scalpel-bougie-tube technique",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/29406182/"
+      },
+      "puntoClave": "No intubo, no oxigeno: cricotiroidotomía bisturí-bougie-tubo sin demora."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 70 años intubado en UCI por neumonía con videolaringoscopio en un intento. El residente ausculta murmullo pulmonar bilateral y ve expansión torácica, pero el capnógrafo muestra un trazado plano en 5 ventilaciones. PA 124/70 mmHg, ritmo sinusal, SpO2 95%. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Asumir tubo mal ubicado, retirarlo y oxigenar",
+          "explicacion": "Correcta. Sin paro cardíaco, un trazado plano se considera tubo mal ubicado hasta demostrar lo contrario."
+        },
+        {
+          "texto": "Solicitar radiografía de tórax para confirmar",
+          "explicacion": "Retrasa la corrección de una probable intubación esofágica."
+        },
+        {
+          "texto": "Seguir ventilando porque la auscultación es normal",
+          "explicacion": "La auscultación no descarta una intubación esofágica."
+        },
+        {
+          "texto": "Cambiar el sensor del capnógrafo y repetir en 10 min",
+          "explicacion": "No se debe atribuir el trazado plano a una falla técnica mientras el paciente puede estar sin ventilar."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "cafg2021a",
+        "seccion": "Confirmación de la intubación y acceso frontal del cuello",
+        "respaldo": "Un trazado de capnografía plano debe considerarse un tubo mal ubicado hasta demostrar lo contrario y no debe atribuirse a paro cardíaco hipoxémico.",
+        "cita": "A flat trace should be considered to represent a mal-positioned tracheal tube until proven otherwise",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8212585/"
+      },
+      "puntoClave": "Capnografía plana = tubo mal ubicado hasta demostrar lo contrario."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 52 años, IMC 44 kg/m2, SAHOS, antecedente de intubación difícil. En UCI por insuficiencia respiratoria hipercápnica en VMNI, con empeoramiento gradual; lúcida y cooperadora, SpO2 93%, PA 130/80 mmHg. Mallampati IV, distancia tiromentoniana 5 cm, barba. Se decide intubar. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Secuencia rápida con laringoscopia directa",
+          "explicacion": "Con dificultad prevista para intubar y ventilar con mascarilla, inducir primero quita el margen de seguridad."
+        },
+        {
+          "texto": "Inducción inhalatoria con ventilación espontánea",
+          "explicacion": "El CAFG no respalda la inducción inhalatoria como única estrategia en dificultad prevista."
+        },
+        {
+          "texto": "Inducción y prueba de ventilación con mascarilla antes del bloqueador",
+          "explicacion": "El CAFG no halló evidencia para recomendar probar la mascarilla antes del bloqueador, y no resuelve la doble dificultad."
+        },
+        {
+          "texto": "Intubación vigil con anestesia tópica",
+          "explicacion": "Correcta. Dificultad prevista en dos modalidades en una paciente cooperadora y sin urgencia extrema."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "cafg2021b",
+        "seccion": "Decisión cuando se predice intubación difícil",
+        "respaldo": "Cuando se predice dificultad significativa en dos o más modalidades (por ejemplo, intubación y ventilación con mascarilla), debe considerarse con fuerza la intubación vigil.",
+        "cita": "When significant difficulty is predicted with two or more modes, (e.g., tracheal intubation and FMV), ATI should be strongly considered",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/"
+      },
+      "puntoClave": "Dificultad prevista para intubar y ventilar, paciente cooperador: intubación vigil."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "uci-via-aerea-intubacion-e01",
+      "tipo": "vf",
+      "afirmacion": "Según la SFAR/SRLF, todo paciente ingresado en UCI debe considerarse en riesgo de intubación complicada.",
+      "verdadero": true,
+      "explicacion": "Verdadero. Es la recomendación 1.1, con grado 1+.",
+      "fuente": {
+        "ref": "sfar2019",
+        "seccion": "R 1.1",
+        "respaldo": "Todos los pacientes ingresados a UCI deben considerarse en riesgo de intubación complicada (grado 1+).",
+        "cita": "All patients admitted to intensive care units must be considered at risk of complicated intubation.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+      },
+      "puntoClave": "En UCI toda intubación es potencialmente complicada."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-e02",
+      "tipo": "vf",
+      "afirmacion": "Según la SFAR/SRLF, el videolaringoscopio en UCI se reserva para después de fracasar la laringoscopia directa.",
+      "verdadero": false,
+      "explicacion": "Falso. Se usa de inicio o tras el fracaso de la laringoscopia directa; el CAFG lo recomienda para toda intubación si hay recursos.",
+      "fuente": {
+        "ref": "sfar2019",
+        "seccion": "R 2.4",
+        "respaldo": "Para limitar los fracasos, los videolaringoscopios deben usarse en UCI de inicio o después del fracaso de la laringoscopia directa (grado 2+).",
+        "cita": "videolaryngoscopes (VL) for intubation in intensive care must be used either initially or after failure of direct laryngoscopy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+      },
+      "puntoClave": "Videolaringoscopio: de inicio o tras falla de la laringoscopia directa."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-e03",
+      "tipo": "vf",
+      "afirmacion": "El Canadian Airway Focus Group recomienda tener sugammadex disponible de inmediato en todos los lugares donde se maneja la vía aérea.",
+      "verdadero": true,
+      "explicacion": "Verdadero. El tiempo para obtenerlo y administrarlo puede ser crítico en una situación CVCO.",
+      "fuente": {
+        "ref": "cafg2021b",
+        "seccion": "Bloqueo neuromuscular de acción corta o intermedia",
+        "respaldo": "Se recomienda la disponibilidad inmediata de sugammadex en todos los lugares de manejo de vía aérea, aunque no revierte una CVCO por patología obstructiva.",
+        "cita": "the immediate availability of sugammadex is recommended in all airway management locations",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/"
+      },
+      "puntoClave": "Si se usa rocuronio, sugammadex a mano."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-e04",
+      "tipo": "vf",
+      "afirmacion": "Según el Canadian Airway Focus Group, cuando se anticipa una intubación difícil, la succinilcolina ha demostrado mejores resultados que un bloqueador no despolarizante de acción intermedia.",
+      "verdadero": false,
+      "explicacion": "Falso. El CAFG no encontró beneficio en resultados que justifique preferirla; su efecto puede no pasar a tiempo para evitar la hipoxemia.",
+      "fuente": {
+        "ref": "cafg2021b",
+        "seccion": "Bloqueo neuromuscular de acción corta o intermedia",
+        "respaldo": "Con dificultad anticipada, no hay evidencia de beneficio en resultados para recomendar succinilcolina sobre un bloqueador no despolarizante de acción intermedia.",
+        "cita": "could not find evidence of an outcome benefit to justify recommending use of succinylcholine",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/"
+      },
+      "puntoClave": "Dificultad prevista: la succinilcolina no es un plan de rescate confiable."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-e05",
+      "tipo": "cifra",
+      "texto": "Después de intubar a un paciente hipoxémico en UCI se aplica una PEEP de al menos ___ cmH2O.",
+      "correcta": "5",
+      "distractores": [
+        "3",
+        "8",
+        "10"
+      ],
+      "explicacion": "PEEP ≥5 cmH2O, además de maniobra de reclutamiento en el componente respiratorio del protocolo.",
+      "fuente": {
+        "ref": "sfar2019",
+        "seccion": "R 4.5",
+        "respaldo": "Probablemente debe aplicarse una PEEP de al menos 5 cmH2O después de intubar a pacientes hipoxémicos (grado 2+).",
+        "cita": "A PEEP of at least 5 cmH2O should probably be applied after intubation of hypoxaemic patients.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+      },
+      "puntoClave": "Post-intubación del hipoxémico: PEEP ≥5 cmH2O."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-e06",
+      "tipo": "cifra",
+      "texto": "Según la SFAR/SRLF, si la succinilcolina está contraindicada, se usa rocuronio en dosis de ___ mg/kg.",
+      "correcta": "1,0-1,2",
+      "distractores": [
+        "0,3-0,4",
+        "0,6",
+        "2,0-2,5"
+      ],
+      "explicacion": "Dosis mayor de 0,9 mg/kg (1,0-1,2 mg/kg), con sugammadex disponible.",
+      "fuente": {
+        "ref": "sfar2019",
+        "seccion": "R 3.3",
+        "respaldo": "Cuando la succinilcolina está contraindicada debe usarse rocuronio en dosis mayor de 0,9 mg/kg (1,0-1,2 mg/kg) (grado 1+).",
+        "cita": "Rocuronium at a dose above 0.9 mg/kg [1.0–1.2 mg/kg] should be used when succinylcholine is contraindicated.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+      },
+      "puntoClave": "Rocuronio para secuencia rápida: 1,0-1,2 mg/kg."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-e07",
+      "tipo": "cifra",
+      "texto": "La oxigenación apneica con cánula nasal estándar se administra a ___ L/min.",
+      "correcta": "5-15",
+      "distractores": [
+        "1-4",
+        "20-30",
+        "40-70"
+      ],
+      "explicacion": "Con cánula estándar 5-15 L/min; con CNAF 40-70 L/min. Requiere vía aérea superior permeable.",
+      "fuente": {
+        "ref": "cafg2021b",
+        "seccion": "Oxigenación apneica",
+        "respaldo": "La oxigenación apneica suele hacerse con cánula nasal estándar a 5-15 L/min o con dispositivos de alto flujo calentado y humidificado a 40-70 L/min.",
+        "cita": "Apneic oxygenation is most often accomplished with the use of standard nasal cannulae at flows of 5–15 L·min−1",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/"
+      },
+      "puntoClave": "Oxigenación apneica: cánula 5-15 L/min o CNAF 40-70 L/min."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con la acción que indican las guías.",
+      "pares": [
+        [
+          "Preoxigenar a un hipoxémico",
+          "VMNI"
+        ],
+        [
+          "Rescate tras intubación fallida",
+          "Dispositivo supraglótico"
+        ],
+        [
+          "No ventilo, no oxigeno",
+          "Cricotiroidotomía bisturí-bougie-tubo"
+        ],
+        [
+          "Confirmar la posición del tubo",
+          "Capnografía de onda"
+        ]
+      ],
+      "explicacion": "Cada paso del algoritmo tiene una herramienta definida.",
+      "fuente": {
+        "ref": "sfar2019",
+        "seccion": "R 2.5 y figura 1",
+        "respaldo": "Los dispositivos supraglóticos deben usarse en la intubación difícil en UCI para oxigenar al paciente y facilitar la intubación bajo broncoscopía.",
+        "cita": "Supraglottic devices (SGD) must be used in the management of difficult intubation in intensive care, to oxygenate the patient",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6342741/"
+      },
+      "puntoClave": "VMNI, supraglótico, bisturí-bougie-tubo y capnografía: una herramienta por paso."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco con su papel en la secuencia rápida.",
+      "pares": [
+        [
+          "Etomidato",
+          "Hipnótico inductor"
+        ],
+        [
+          "Succinilcolina",
+          "Bloqueador despolarizante"
+        ],
+        [
+          "Rocuronio",
+          "Bloqueador no despolarizante"
+        ],
+        [
+          "Sugammadex",
+          "Revierte el rocuronio"
+        ]
+      ],
+      "explicacion": "Etomidato, ketamina y propofol son los hipnóticos citados por la SFAR; el sugammadex revierte rocuronio o vecuronio.",
+      "fuente": {
+        "ref": "cafg2021b",
+        "seccion": "Bloqueo neuromuscular de acción corta o intermedia",
+        "respaldo": "La guía compara la succinilcolina con bloqueadores no despolarizantes de acción intermedia y describe el sugammadex como reversor de rocuronio o vecuronio.",
+        "cita": "a proportion of patients given sugammadex for reversal of rocuronium or vecuronium would also critically desaturate",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8186352/"
+      },
+      "puntoClave": "Sugammadex revierte rocuronio, pero puede no llegar a tiempo."
+    },
+    {
+      "id": "uci-via-aerea-intubacion-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos del manejo de la vía aérea en el paciente crítico.",
+      "pasos": [
+        "Evaluar MACOCHA y preoxigenar (VMNI si hay hipoxemia)",
+        "Secuencia rápida con hipnótico y bloqueador",
+        "Laringoscopia con intentos limitados",
+        "Oxigenar con supraglótico si falla la intubación",
+        "Cricotiroidotomía si no se logra oxigenar"
+      ],
+      "explicacion": "Limitar los intentos y pasar pronto al siguiente paso evita la fijación en una técnica fallida.",
+      "fuente": {
+        "ref": "das2018",
+        "seccion": "Resumen",
+        "respaldo": "La guía enfatiza limitar los intentos, reconocer pronto el fracaso y pasar al siguiente paso del algoritmo para evitar demoras y fijación en la tarea.",
+        "cita": "the importance of limiting procedural attempts, promptly recognizing failure, and transitioning to the next algorithm step are emphasized",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/29406182/"
+      },
+      "puntoClave": "Evaluar, preoxigenar, inducir, intentos limitados, supraglótico, acceso frontal."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "uci-via-aerea-intubacion-t01",
+      "frente": "¿Qué ítem de MACOCHA vale más puntos?",
+      "reverso": "Mallampati III o IV: 5 de 12 puntos; SAHOS vale 2.",
+      "ref": "sfar2019"
+    },
+    {
+      "id": "uci-via-aerea-intubacion-t02",
+      "frente": "¿Qué puntaje MACOCHA predice intubación difícil?",
+      "reverso": "3 o más: videolaringoscopio o laringoscopia directa con guía; si falla, pasar directo al supraglótico.",
+      "ref": "sfar2019"
+    },
+    {
+      "id": "uci-via-aerea-intubacion-t03",
+      "frente": "¿Dosis de succinilcolina en el algoritmo SFAR?",
+      "reverso": "1 mg/kg (rocuronio 1,2 mg/kg si está contraindicada).",
+      "ref": "sfar2019"
+    },
+    {
+      "id": "uci-via-aerea-intubacion-t04",
+      "frente": "¿Límite de intentos por paso en el algoritmo SFAR?",
+      "reverso": "No más de 2 intentos en 2 minutos; luego ventilar con bolsa y pasar al siguiente paso.",
+      "ref": "sfar2019"
+    },
+    {
+      "id": "uci-via-aerea-intubacion-t05",
+      "frente": "¿Meta hemodinámica post-intubación en la figura SFAR?",
+      "reverso": "Vasopresor para mantener presión arterial diastólica >35 mmHg.",
+      "ref": "sfar2019"
+    },
+    {
+      "id": "uci-via-aerea-intubacion-t06",
+      "frente": "¿Fuerza de la presión cricoidea?",
+      "reverso": "10 N despierto y 30 N tras la pérdida de conciencia; uso a criterio del operador.",
+      "ref": "cafg2021b"
+    },
+    {
+      "id": "uci-via-aerea-intubacion-t07",
+      "frente": "¿Cuándo ocurren la mayoría de las catástrofes de vía aérea en UCI?",
+      "reverso": "Después de intubar: tubos desplazados u obstruidos.",
+      "ref": "das2018"
+    },
+    {
+      "id": "uci-via-aerea-intubacion-t08",
+      "frente": "¿Componentes de la dificultad fisiológica de la vía aérea?",
+      "reverso": "Intolerancia a la apnea, riesgo de aspiración e inestabilidad hemodinámica.",
+      "ref": "cafg2021b"
+    }
+  ]
+}

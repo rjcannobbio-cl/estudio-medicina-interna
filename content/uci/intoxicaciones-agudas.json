@@ -1,0 +1,862 @@
+{
+  "id": "uci-intoxicaciones-agudas",
+  "especialidad": "Medicina intensiva",
+  "tema": "Intoxicaciones agudas graves",
+  "orden": 11,
+  "fuentes": [
+    {
+      "id": "aha2023",
+      "sociedad": "AHA",
+      "guia": "2023 American Heart Association Focused Update on the Management of Patients With Cardiac Arrest or Life-Threatening Toxicity Due to Poisoning (Circulation 2023;148:e149-e184). Cubre benzodiacepinas, betabloqueadores, bloqueadores de calcio, cocaína, cianuro, digoxina, anestésicos locales, metahemoglobinemia, opioides, organofosforados y bloqueadores de canales de sodio",
+      "anio": 2023,
+      "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001161"
+    },
+    {
+      "id": "anz2020",
+      "sociedad": "Toxicólogos clínicos y Centros de Información Toxicológica de Australia y Nueva Zelanda",
+      "guia": "Updated guidelines for the management of paracetamol poisoning in Australia and New Zealand (Med J Aust 2020;212:175-183). Se usa por ser texto completo abierto; el consenso de EE. UU. y Canadá (JAMA Netw Open 2023) no se pudo leer en forma automática",
+      "anio": 2020,
+      "url": "https://www.mja.com.au/journal/2020/212/4/updated-guidelines-management-paracetamol-poisoning-australia-and-new-zealand"
+    },
+    {
+      "id": "pol2025",
+      "sociedad": "Sociedad Médica Polaca, Sección de Toxicología Clínica",
+      "guia": "Management of acute intoxication with carbon monoxide: position statement (Int J Occup Med Environ Health 2025;38:457-473)",
+      "anio": 2025,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12658967/"
+    },
+    {
+      "id": "extripli2015",
+      "sociedad": "EXTRIP Workgroup",
+      "guia": "Extracorporeal Treatment for Lithium Poisoning: Systematic Review and Recommendations from the EXTRIP Workgroup (Clin J Am Soc Nephrol 2015;10:875-887)",
+      "anio": 2015,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246/"
+    },
+    {
+      "id": "extripeg2023",
+      "sociedad": "EXTRIP Workgroup",
+      "guia": "Extracorporeal treatment for ethylene glycol poisoning: systematic review and recommendations from the EXTRIP workgroup (Crit Care 2023;27:56)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921105/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Una intoxicación es la lesión que resulta de la exposición a una sustancia exógena; cada tóxico altera un mecanismo molecular específico y produce un conjunto de signos (toxidrome) que orienta al grupo de tóxico antes de identificarlo. Los organofosforados y carbamatos inhiben la acetilcolinesterasa y causan exceso muscarínico, nicotínico y del SNC; los organofosforados terminan uniéndose en forma covalente a la enzima (\"envejecimiento\"), por eso las oximas sirven solo si se dan temprano. Los bloqueadores de canales de sodio (tricíclicos, cocaína y otros) enlentecen la fase 0 del potencial de acción: QRS ancho, hipotensión, convulsiones y arritmias ventriculares. Betabloqueadores y bloqueadores de calcio causan bradicardia e hipotensión por menor contractilidad y vasodilatación. El CO forma carboxihemoglobina y causa hipoxia tisular, más efectos no hipóxicos (estrés oxidativo, alteración del óxido nítrico) que explican la secuela neurológica tardía. En el paracetamol, la depleción de glutatión (ayuno, alcoholismo, inductores del CYP450) aumenta el riesgo de daño hepático.",
+      "esquema": [
+        "Exposición a un tóxico",
+        "Bloqueo de un blanco molecular: enzima, canal iónico, receptor o hemoglobina",
+        "Toxidrome que orienta al grupo de tóxico",
+        "Falla de órgano: SNC, corazón, hígado, riñón"
+      ],
+      "fuente": [
+        "aha2023",
+        "pol2025",
+        "anz2020"
+      ],
+      "seccion": "AHA 2023: Major concepts; secciones 4, 5, 12 y 13. Sociedad Polaca 2025: pathophysiology. ANZ 2020: repeated supratherapeutic ingestion"
+    },
+    "diagnostico": {
+      "puntos": [
+        "El soporte (vía aérea, ventilación, hemodinamia, corrección metabólica) va antes que identificar el tóxico o dar el antídoto. El toxidrome orienta mientras se reúne la información (AHA 2023).",
+        "Paracetamol (ANZ 2020): dosis con riesgo de daño hepático en ingesta aguda ≥10 g o ≥200 mg/kg, lo que sea menor. En toda ingesta intencional se mide la paracetamolemia, sea cual sea la dosis declarada. El nomograma solo sirve en ingesta aguda de paracetamol de liberación inmediata con hora conocida.",
+        "Bloqueadores de canales de sodio: el ECG cambia antes de las arritmias ventriculares: QRS ancho y desviación terminal del eje a derecha, mejor vista en aVR (AHA 2023).",
+        "Organofosforados y carbamatos: muscarínico (bradicardia, broncoespasmo, broncorrea, miosis, sialorrea, lagrimeo, diarrea, vómitos, sudoración), nicotínico (taquicardia, midriasis, fasciculaciones que progresan a parálisis) y SNC (compromiso de conciencia, apnea central, convulsiones).",
+        "Cocaína: toxidrome simpaticomimético (taquicardia, HTA, hipertermia, diaforesis, agitación, convulsiones), con QRS ancho y QT largo por bloqueo de canales de sodio y potasio (AHA 2023).",
+        "CO (Sociedad Médica Polaca 2025): síntomas inespecíficos (cefalea, mareo, fatiga, náuseas). La oximetría de pulso no distingue carboxihemoglobina (COHb) de oxihemoglobina y puede dar cifras falsamente normales. La COHb no siempre refleja la gravedad; los fumadores pueden tener 5-12% basal.",
+        "Litio (EXTRIP 2015): toxicidad predominante en el SNC (temblor, ataxia, hiperreflexia, confusión; en lo grave coma, convulsiones, mioclonías y colapso cardiovascular). La correlación entre litemia y clínica es controvertida, por eso la clínica pesa tanto como el nivel."
+      ],
+      "fuente": [
+        "aha2023",
+        "anz2020",
+        "pol2025",
+        "extripli2015"
+      ],
+      "seccion": "AHA 2023: secciones 2, 6, 12 y 13. ANZ 2020: Box 1 y Risk assessment. Sociedad Polaca 2025: clinical presentation y diagnosis. EXTRIP litio: introducción"
+    },
+    "estudio": {
+      "puntos": [
+        "Paracetamol: paracetamolemia a las 4 h o más de la ingesta y ALT basal. Si la paracetamolemia no estará disponible antes de 8 h de la ingesta, iniciar acetilcisteína mientras se espera (ANZ 2020).",
+        "CO: COHb por cooximetría en gases, lactato, ECG y marcadores de daño miocárdico; radiografía de tórax en víctimas de incendio (Sociedad Médica Polaca 2025).",
+        "Etilenglicol: apoyan el diagnóstico la brecha osmolar elevada, la acidosis con anión gap alto y, en forma inespecífica, los cristales de oxalato de calcio en orina (EXTRIP 2023).",
+        "Centros toxicológicos regionales dan apoyo experto en cada caso (AHA 2023); en Chile, CITUC."
+      ],
+      "tabla": {
+        "columnas": [
+          "Intoxicación",
+          "Examen clave",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Paracetamol",
+            "Paracetamolemia a las ≥4 h y ALT",
+            "Nivel sobre la línea del nomograma; más del doble de la línea exige más acetilcisteína"
+          ],
+          [
+            "Tricíclicos y otros bloqueadores de sodio",
+            "ECG",
+            "QRS ancho, R terminal en aVR, taquicardia de complejo ancho"
+          ],
+          [
+            "CO",
+            "COHb por cooximetría, lactato, ECG, troponina",
+            "COHb alta (no gradúa la gravedad por sí sola), acidosis, isquemia"
+          ],
+          [
+            "Organofosforados",
+            "Clínica",
+            "Bradicardia, broncorrea, broncoespasmo, miosis, fasciculaciones"
+          ],
+          [
+            "Litio",
+            "Litemia seriada y creatinina",
+            ">4,0 mEq/L con falla renal; >5,0 mEq/L; compromiso neurológico"
+          ],
+          [
+            "Etilenglicol",
+            "Brecha osmolar, anión gap, glicolato",
+            "Brecha osmolar >50; anión gap >27 mmol/L; glicolato >12 mmol/L"
+          ]
+        ]
+      },
+      "fuente": [
+        "anz2020",
+        "aha2023",
+        "pol2025",
+        "extripli2015",
+        "extripeg2023"
+      ],
+      "seccion": "ANZ 2020: Box 3 y acetylcysteine; Sociedad Polaca 2025: diagnosis; AHA 2023: secciones 2 y 13; EXTRIP litio y etilenglicol: recomendaciones"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Paracetamol (ANZ 2020): carbón activado 50 g al adulto vigil y cooperador si consulta dentro de 2 h de una dosis tóxica, o dentro de 4 h si ingirió >30 g. Acetilcisteína EV en dos bolsas: 200 mg/kg en 4 h y luego 100 mg/kg en 16 h; reemplaza al esquema clásico de tres bolsas (150 mg/kg, 50 mg/kg y 100 mg/kg, aún usado por otras guías), con eficacia similar y menos reacciones adversas. Si el nivel inicial supera el doble de la línea del nomograma, la segunda bolsa sube a 200 mg/kg en 16 h.",
+        "Tricíclicos y otros bloqueadores de sodio (AHA 2023): bicarbonato de sodio hipertónico en bolo (adulto 50-150 mEq), titulado hasta corregir la hipotensión y el ensanchamiento del QRS. No superar Na 150-155 mEq/L ni pH 7,50-7,55; vigilar hipokalemia. Lidocaína para toxicidad por antiarrítmicos Ia o Ic, ECMO VA si hay shock refractario y emulsión lipídica solo si todo lo anterior falla.",
+        "Cocaína (AHA 2023): benzodiacepinas son el pilar para la agitación y la PA. Enfriamiento externo rápido si hay hipertermia; bicarbonato o lidocaína para taquicardia de complejo ancho; vasodilatadores (nitratos, fentolamina, bloqueadores de calcio) para vasoespasmo coronario o emergencia hipertensiva. El uso de betabloqueadores es controvertido (estudios con beneficio y con daño).",
+        "Betabloqueadores (AHA 2023): vasopresores e insulina en dosis altas (1 U/kg y luego 1-10 U/kg/h con glucosa, vigilando glicemia, potasio y volemia); glucagón 2-10 mg en bolo y luego 1-15 mg/h; atropina y marcapaso para la bradicardia; ECMO VA si hay shock cardiogénico refractario; hemodiálisis en atenolol o sotalol. La emulsión lipídica no se recomienda.",
+        "Bloqueadores de calcio (AHA 2023): vasopresores, insulina en dosis altas, calcio (cloruro de calcio 2 g o gluconato de calcio 6 g en adultos), atropina y ECMO VA si es refractario. Glucagón y azul de metileno de utilidad incierta; emulsión lipídica no de rutina.",
+        "Benzodiacepinas y opioides (AHA 2023): si se sospecha mezcla, naloxona primero. Naloxona si hay pulso sin respiración normal: 0,2-2 mg EV/IM/IO o 2-4 mg intranasal, repetible cada 2-3 min. En paro cardiorrespiratorio la RCP de calidad prima sobre la naloxona. Flumazenil solo en casos seleccionados de benzodiacepina pura sin contraindicaciones; dañino si hay riesgo de convulsiones o arritmias y sin rol en el paro.",
+        "Organofosforados y carbamatos (AHA 2023): equipo de protección y descontaminación cutánea; atropina inmediata 1-2 mg EV duplicando cada 5 min hasta atropinización (tórax limpio, FC >80/min, PAS >80 mmHg) y luego infusión (10-20% de la dosis de carga total por hora, hasta 2 mg/h); intubación precoz sin succinilcolina; benzodiacepinas para convulsiones; pralidoxima 1-2 g y luego 400-600 mg/h.",
+        "CO (Sociedad Médica Polaca 2025): O2 al 100% con mascarilla de no reinhalación a alto flujo sin esperar confirmación, hasta COHb ~3% y no menos de 6 h. Cámara hiperbárica, idealmente antes de 6 h: siempre en embarazo y si persisten síntomas neurológicos o cardíacos o acidosis pese al O2 normobárico, con cualquier COHb. La guía polaca prioriza la clínica y el tiempo de exposición sobre la COHb; otras recomendaciones usan un umbral de COHb ≥25% en adultos no embarazadas (la guía polaca lo atribuye a la AHA; la actualización AHA 2023 de intoxicaciones no aborda el CO).",
+        "Litio (EXTRIP 2015): suspender el litio y dar cristaloide isotónico; el carbón activado no lo adsorbe. Terapia extracorpórea recomendada si hay falla renal con litemia >4,0 mEq/L o compromiso de conciencia, convulsiones o arritmias graves (con cualquier litemia); sugerida si litemia >5,0 mEq/L, confusión significativa o si bajar a <1,0 mEq/L tomaría >36 h. De preferencia hemodiálisis intermitente.",
+        "Etilenglicol (EXTRIP 2023): inhibir la alcohol deshidrogenasa con fomepizol o etanol. Terapia extracorpórea si glicolato >12 mmol/L o anión gap >27 mmol/L, o si hay coma, convulsiones o falla renal aguda; también si etilenglicol >50 mmol/L (~310 mg/dL) o brecha osmolar >50 (recomendada si se usa etanol, sugerida si se usa fomepizol). Ajustar la dosis del antídoto durante la diálisis."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Vía aérea, ventilación, hemodinamia, glicemia y temperatura"
+        },
+        {
+          "si": "¿Toxidrome o tóxico identificado con antídoto?",
+          "entonces": "Antídoto lo antes posible (naloxona, atropina, bicarbonato, insulina en dosis altas, acetilcisteína)",
+          "sino": "Soporte y estudio dirigido: ECG, gases con cooximetría, paracetamolemia"
+        },
+        {
+          "si": "¿Paracetamol ingerido dentro de 2 h (4 h si >30 g) y paciente cooperador?",
+          "entonces": "Carbón activado 50 g",
+          "sino": "Sin carbón; nivel y acetilcisteína según nomograma"
+        },
+        {
+          "si": "¿Criterio de diálisis (litio o etilenglicol según EXTRIP; atenolol o sotalol grave según AHA)?",
+          "entonces": "Hemodiálisis intermitente",
+          "sino": "Soporte; ECMO VA si hay shock cardiogénico refractario"
+        },
+        {
+          "paso": "Consultar al centro toxicológico (CITUC en Chile)"
+        }
+      ],
+      "fuente": [
+        "anz2020",
+        "aha2023",
+        "pol2025",
+        "extripli2015",
+        "extripeg2023"
+      ],
+      "seccion": "ANZ 2020: gastric decontamination, acetylcysteine, Box 7. AHA 2023: Tabla 2 y secciones 3-6, 11-13 y 15. Sociedad Polaca 2025: prehospital and hospital management. EXTRIP: resúmenes de recomendaciones"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Acetilcisteína (ANZ 2020): repetir ALT 2 h antes de terminar la infusión (y la paracetamolemia si el nivel inicial superaba el doble de la línea). Continuar si paracetamol >10 mg/L o si la ALT está >50 U/L y en ascenso. En el daño hepático por paracetamol, ALT y AST suben durante 3-4 días antes de mejorar.",
+        "Consultar a un centro de trasplante hepático (ANZ 2020) si: INR >3,0 a las 48 h o >4,5 en cualquier momento; oliguria o creatinina >200 µmol/L (~2,3 mg/dL); pH <7,3 o lactato arterial >3 mmol/L; PAS <80 mmHg pese a reanimación; hipoglicemia, trombocitopenia grave o encefalopatía.",
+        "Opioides (AHA 2023): tras responder a naloxona, observar en un centro de salud hasta que el riesgo de recurrencia sea bajo y la conciencia y los signos vitales se normalicen; si recurre, dosis pequeñas repetidas o infusión (dos tercios de la dosis que despertó al paciente, por hora).",
+        "CO (Sociedad Médica Polaca 2025): secuela neurológica tardía en hasta 40% de los casos graves, entre 3 y 240 días después; seguimiento neurológico prolongado y evaluación psiquiátrica antes del alta si fue intento suicida.",
+        "Litio (EXTRIP 2015): mantener la terapia extracorpórea hasta la mejoría clínica o litemia <1,0 mEq/L; mínimo 6 h si la litemia no se puede medir a tiempo.",
+        "Etilenglicol (EXTRIP 2023): suspender la terapia extracorpórea cuando el anión gap baje de 18 mmol/L (recomendado) o el etilenglicol baje de 4 mmol/L (sugerido)."
+      ],
+      "fuente": [
+        "anz2020",
+        "aha2023",
+        "pol2025",
+        "extripli2015",
+        "extripeg2023"
+      ],
+      "seccion": "ANZ 2020: acetylcysteine, acute liver injury, liver transplant criteria. AHA 2023: sección 11. Sociedad Polaca 2025: delayed neurological sequelae y conclusiones. EXTRIP: cessation"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "uci-intoxicaciones-agudas-01",
+      "enunciado": "Según la guía de Australia y Nueva Zelanda (ANZ 2020), ¿cuál es el régimen de acetilcisteína EV recomendado en la intoxicación por paracetamol?",
+      "alternativas": [
+        {
+          "texto": "150 mg/kg en 15-60 min, luego 50 mg/kg en 4 h y 100 mg/kg en 16 h",
+          "explicacion": "Es el esquema clásico de tres bolsas, que otras guías aún usan: eficaz, pero con más reacciones adversas y propenso a errores; la ANZ 2020 lo reemplazó por el de dos bolsas."
+        },
+        {
+          "texto": "140 mg/kg VO de carga y luego 70 mg/kg VO cada 4 h por 72 h",
+          "explicacion": "Es un esquema oral; la guía ANZ indica acetilcisteína EV en dos bolsas."
+        },
+        {
+          "texto": "200 mg/kg en 4 h y luego 100 mg/kg en 16 h",
+          "explicacion": "Correcta. Esquema de dos bolsas: eficacia similar al de tres bolsas, con carga más lenta, menos reacciones adversas y protocolo más simple."
+        },
+        {
+          "texto": "100 mg/kg en 1 h y luego 200 mg/kg en 20 h",
+          "explicacion": "Invierte las dosis: la carga es la bolsa de 200 mg/kg y dura 4 h."
+        },
+        {
+          "texto": "200 mg/kg en 4 h y suspender si la ALT basal es normal",
+          "explicacion": "Se completan ambas bolsas; la decisión de suspender o continuar se toma con ALT y nivel cerca del final de la infusión."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "anz2020",
+        "seccion": "Acetylcysteine infusions; Box 7",
+        "respaldo": "La acetilcisteína se administra en dos bolsas (200 mg/kg en 4 h y luego 100 mg/kg en 16 h); la carga más lenta simplifica el protocolo y reduce las reacciones adversas frente al esquema de tres bolsas.",
+        "cita": "A two‐bag acetylcysteine regimen slows the initial loading dose and simplifies the protocol",
+        "enlace": "https://www.mja.com.au/journal/2020/212/4/updated-guidelines-management-paracetamol-poisoning-australia-and-new-zealand"
+      },
+      "puntoClave": "Acetilcisteína EV en dos bolsas: 200 mg/kg en 4 h y 100 mg/kg en 16 h."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-02",
+      "enunciado": "Mujer de 30 años, 55 kg, con ingesta aguda de paracetamol de liberación inmediata. La paracetamolemia a las 4 h supera el doble de la línea de tratamiento del nomograma. Según la guía ANZ 2020, ¿cómo se ajusta la acetilcisteína?",
+      "alternativas": [
+        {
+          "texto": "Se duplica la segunda bolsa: 200 mg/kg en 16 h",
+          "explicacion": "Correcta. Con nivel inicial mayor al doble de la línea, el riesgo de daño hepático con dosis estándar es mayor y se duplica la segunda bolsa."
+        },
+        {
+          "texto": "Se duplica la primera bolsa: 400 mg/kg en 4 h",
+          "explicacion": "La guía aumenta la segunda bolsa, no la carga."
+        },
+        {
+          "texto": "Se agrega hemodiálisis a la dosis estándar",
+          "explicacion": "La guía no indica diálisis por este criterio; ajusta la dosis de acetilcisteína."
+        },
+        {
+          "texto": "Se mantiene la dosis estándar y se mide ALT a las 24 h",
+          "explicacion": "Con dosis estándar estos pacientes tienen más riesgo de daño hepático agudo."
+        },
+        {
+          "texto": "Se cambia a acetilcisteína oral por 72 h",
+          "explicacion": "No es la conducta de la guía ANZ, que mantiene la vía EV y sube la dosis."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "anz2020",
+        "seccion": "Large or massive overdoses",
+        "respaldo": "Si la concentración inicial supera el doble de la línea del nomograma, la segunda bolsa se duplica a 200 mg/kg EV en 16 h; con concentraciones aún mayores (≥3 veces la línea) se consulta a un toxicólogo.",
+        "cita": "The second bag in the two‐bag acetylcysteine regimen should be doubled to 200 mg/kg intravenous acetylcysteine over 16 hours",
+        "enlace": "https://www.mja.com.au/journal/2020/212/4/updated-guidelines-management-paracetamol-poisoning-australia-and-new-zealand"
+      },
+      "puntoClave": "Paracetamolemia >2 veces la línea: segunda bolsa de acetilcisteína a 200 mg/kg en 16 h."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-03",
+      "enunciado": "Hombre de 28 años llega agitado tras consumir cocaína: PA 178/104 mmHg, FC 128/min, T 37,9 °C; ECG con taquicardia sinusal y QRS de 90 ms. Según la AHA 2023, ¿cuál es el pilar del manejo inicial de la agitación y la presión arterial?",
+      "alternativas": [
+        {
+          "texto": "Labetalol EV",
+          "explicacion": "La seguridad de los betabloqueadores en la toxicidad grave por cocaína es controvertida: hay estudios con beneficio y con daño."
+        },
+        {
+          "texto": "Bicarbonato de sodio en bolo",
+          "explicacion": "Se reserva para taquicardia de complejo ancho o paro por cocaína; aquí el QRS es normal."
+        },
+        {
+          "texto": "Haloperidol IM",
+          "explicacion": "No es el manejo que plantea la AHA; el pilar son las benzodiacepinas."
+        },
+        {
+          "texto": "Benzodiacepinas EV",
+          "explicacion": "Correcta. Son el pilar del manejo inicial de la PA y de la agitación psicomotora en la intoxicación aguda por cocaína."
+        },
+        {
+          "texto": "Lidocaína EV",
+          "explicacion": "Es razonable para taquicardia de complejo ancho por cocaína, no para agitación con QRS normal."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aha2023",
+        "seccion": "Sección 6: cocaína, introducción",
+        "respaldo": "Las benzodiacepinas siguen siendo el pilar del manejo inicial de la PA y de la agitación en la intoxicación aguda por cocaína; bloqueadores de calcio, α1-bloqueadores y nitratos sirven para la HTA grave y el dolor torácico.",
+        "cita": "Benzodiazepines remain the mainstay of initial management of blood pressure and psychomotor agitation for patients with acute cocaine poisoning",
+        "enlace": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001161"
+      },
+      "puntoClave": "Cocaína con agitación e HTA: benzodiacepinas primero."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-04",
+      "enunciado": "Mujer de 60 años con ingesta masiva de propranolol: FC 42/min y PA 70/40 mmHg pese a noradrenalina. Según la AHA 2023, ¿qué terapia tiene recomendación clase 1 para la hipotensión?",
+      "alternativas": [
+        {
+          "texto": "Emulsión lipídica EV",
+          "explicacion": "Clase 3 (sin beneficio) en la intoxicación grave por betabloqueadores; se han descrito efectos adversos."
+        },
+        {
+          "texto": "Insulina en dosis altas con glucosa",
+          "explicacion": "Correcta. Se recomienda para la hipotensión refractaria a vasopresores o junto con ellos; mejora la inotropía."
+        },
+        {
+          "texto": "Flumazenil EV",
+          "explicacion": "Es un antagonista de benzodiacepinas; no actúa sobre el bloqueo β."
+        },
+        {
+          "texto": "Vasopresina como fármaco único",
+          "explicacion": "Los vasopresores no adrenérgicos como la vasopresina no tienen evidencia suficiente para una recomendación."
+        },
+        {
+          "texto": "Hemodiálisis de urgencia",
+          "explicacion": "La guía la plantea en atenolol o sotalol graves con falla renal (y menciona el nadolol), no en propranolol."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "aha2023",
+        "seccion": "Sección 4: betabloqueadores, recomendación 1",
+        "respaldo": "Se recomienda insulina en dosis altas para la hipotensión por betabloqueadores, refractaria a vasopresores o junto con ellos (clase 1).",
+        "cita": "We recommend that high-dose insulin be administered for hypotension due to β-blocker poisoning refractory to or in conjunction with",
+        "enlace": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001161"
+      },
+      "puntoClave": "Shock por betabloqueador: vasopresor más insulina en dosis altas con glucosa."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-05",
+      "enunciado": "En la intoxicación grave por organofosforados, ¿cómo se administra la atropina según la AHA 2023?",
+      "alternativas": [
+        {
+          "texto": "0,5-1 mg cada 3-5 min hasta un máximo de 3 mg",
+          "explicacion": "Es la dosis para bradicardia por betabloqueadores o bloqueadores de calcio; en organofosforados suele hacer falta mucho más."
+        },
+        {
+          "texto": "Dosis única de 2 mg seguida de pralidoxima",
+          "explicacion": "La atropina se repite y titula; una dosis única no basta."
+        },
+        {
+          "texto": "Solo si aparecen fasciculaciones o parálisis",
+          "explicacion": "La atropina no revierte los efectos nicotínicos en la placa motora; se usa para bradicardia, broncorrea y broncoespasmo."
+        },
+        {
+          "texto": "Titulada cada 5 min hasta lograr midriasis",
+          "explicacion": "El objetivo es tórax limpio a la auscultación, FC >80/min y PAS >80 mmHg, no el tamaño pupilar."
+        },
+        {
+          "texto": "1-2 mg EV, duplicando cada 5 min hasta atropinizar",
+          "explicacion": "Correcta. Se duplica cada 5 min hasta tórax limpio, FC >80/min y PAS >80 mmHg, y luego se mantiene en infusión."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "aha2023",
+        "seccion": "Sección 12: organofosforados y carbamatos; Tabla 2",
+        "respaldo": "La dosis inicial de atropina se duplica cada 5 min hasta la atropinización completa (tórax limpio, FC >80/min, PAS >80 mmHg) y se mantiene con infusión.",
+        "cita": "The initial dose is doubled every 5 minutes until full atropinization is achieved",
+        "enlace": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001161"
+      },
+      "puntoClave": "Organofosforados: atropina 1-2 mg duplicando cada 5 min hasta tórax limpio, FC >80 y PAS >80."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-06",
+      "enunciado": "Hombre de 50 años, usuario crónico de clonazepam, llega en coma tras una ingesta de fármacos no identificados; ECG con QRS de 130 ms. Según la AHA 2023, ¿qué corresponde respecto del flumazenil?",
+      "alternativas": [
+        {
+          "texto": "Darlo en bolo de 0,2 mg para revertir el coma",
+          "explicacion": "La dependencia crónica y la coingesta posiblemente cardiotóxica son condiciones de alto riesgo para el flumazenil."
+        },
+        {
+          "texto": "Darlo antes de la naloxona",
+          "explicacion": "Si se sospecha mezcla con opioides, la naloxona va primero."
+        },
+        {
+          "texto": "Evitarlo por riesgo de convulsiones y arritmias",
+          "explicacion": "Correcta. El flumazenil se asocia a daño en pacientes con mayor riesgo de convulsiones o arritmias (clase 3: daño)."
+        },
+        {
+          "texto": "Darlo si evoluciona a paro cardiorrespiratorio",
+          "explicacion": "No tiene rol en el paro: no restablece la circulación."
+        },
+        {
+          "texto": "Darlo en infusión continua durante 24 h",
+          "explicacion": "No hay indicación de infusión; en este paciente está contraindicado."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "aha2023",
+        "seccion": "Sección 3: benzodiacepinas, recomendaciones 1-4",
+        "respaldo": "El flumazenil se asocia a daño en pacientes con mayor riesgo de convulsiones o arritmias; en coma no diferenciado sus riesgos probablemente superan el beneficio.",
+        "cita": "Flumazenil administration is associated with harm in patients who are at increased risk for seizures or dysrhythmias",
+        "enlace": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001161"
+      },
+      "puntoClave": "Flumazenil: no en dependencia crónica, coingesta proconvulsivante o arritmogénica, ni en paro."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-07",
+      "enunciado": "Según la Sociedad Médica Polaca de Toxicología Clínica (2025), ¿hasta cuándo se mantiene el oxígeno normobárico al 100% en la intoxicación por CO?",
+      "alternativas": [
+        {
+          "texto": "Hasta que la SpO2 sea ≥94%",
+          "explicacion": "La oximetría de pulso no distingue la COHb y puede ser normal en plena intoxicación."
+        },
+        {
+          "texto": "Hasta COHb ~3% y no menos de 6 h",
+          "explicacion": "Correcta. Se mantiene a flujo máximo hasta COHb ~3% (umbral de alta en asintomáticos) y no menos de 6 h en los demás."
+        },
+        {
+          "texto": "Por 30 min y luego aire ambiental",
+          "explicacion": "Es insuficiente: con O2 al 100% la vida media de la COHb sigue siendo de 60-90 min."
+        },
+        {
+          "texto": "Hasta que la COHb baje del 10%",
+          "explicacion": "La meta es más baja (~3%) y además hay un mínimo de 6 h."
+        },
+        {
+          "texto": "Por 24 h en todos los casos",
+          "explicacion": "No es la meta de la guía; en embarazo sí se prolonga (5 veces más tras llegar a ~3%)."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "pol2025",
+        "seccion": "Hospital management",
+        "respaldo": "Al ingreso se mantiene O2 normobárico a flujo máximo hasta que la COHb baje a ~3% y por no menos de 6 h; en embarazo se prolonga.",
+        "cita": "continue high-flow normobaric oxygen at maximum rates until COHb decreases to approx. 3%",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12658967/"
+      },
+      "puntoClave": "CO: O2 al 100% hasta COHb ~3% y mínimo 6 h."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-08",
+      "enunciado": "Según EXTRIP (2015), ¿en cuál de estos pacientes intoxicados con litio está RECOMENDADA la terapia extracorpórea?",
+      "alternativas": [
+        {
+          "texto": "Litemia 3,2 mEq/L, vigil, con temblor fino y función renal normal",
+          "explicacion": "No cumple criterios: litemia <4,0 con riñón normal y sin compromiso neurológico grave."
+        },
+        {
+          "texto": "Litemia 2,0 mEq/L, asintomático, creatinina normal",
+          "explicacion": "No cumple criterios; manejo de soporte y suspensión del litio."
+        },
+        {
+          "texto": "Litemia 3,8 mEq/L con creatinina elevada, sin compromiso neurológico",
+          "explicacion": "Con falla renal el umbral es >4,0 mEq/L; 3,8 no lo alcanza."
+        },
+        {
+          "texto": "Litemia 2,1 mEq/L con convulsiones",
+          "explicacion": "Correcta. Con compromiso de conciencia, convulsiones o arritmias graves se recomienda, cualquiera sea la litemia."
+        },
+        {
+          "texto": "Litemia 4,5 mEq/L, vigil, función renal normal",
+          "explicacion": "Sin falla renal el criterio es >5,0 mEq/L (sugerida), salvo clínica grave; requiere vigilancia estrecha."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "extripli2015",
+        "seccion": "Resumen de recomendaciones",
+        "respaldo": "La terapia extracorpórea se recomienda con función renal alterada y litemia >4,0 mEq/L, o ante compromiso de conciencia, convulsiones o arritmias graves sin importar la litemia (1D).",
+        "cita": "or in the presence of a decreased level of consciousness, seizures, or life-threatening dysrhythmias irrespective of the [Li+]",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246/"
+      },
+      "puntoClave": "Litio con convulsiones, compromiso de conciencia o arritmias: diálisis con cualquier litemia."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 22 años, 60 kg, consulta en urgencia 3 horas después de ingerir 40 g de paracetamol de liberación inmediata con fines suicidas. Está vigil y cooperadora, PA 118/72 mmHg, FC 96/min, sin vómitos. Abdomen blando, indoloro. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Lavado gástrico y acetilcisteína oral por 72 h",
+          "explicacion": "La guía ANZ usa carbón activado y acetilcisteína EV según la paracetamolemia; no propone lavado."
+        },
+        {
+          "texto": "Carbón activado 50 g y paracetamolemia a las 4 h",
+          "explicacion": "Correcta. Con >30 g el carbón se ofrece hasta 4 h post ingesta; el nivel de las 4 h define la acetilcisteína."
+        },
+        {
+          "texto": "Esperar la paracetamolemia de las 4 h sin otra medida",
+          "explicacion": "Pierde la ventana del carbón activado, que en ingestas >30 g se extiende hasta las 4 h."
+        },
+        {
+          "texto": "Hemodiálisis de urgencia y acetilcisteína",
+          "explicacion": "La guía no plantea hemodiálisis en esta situación; el manejo es descontaminación y acetilcisteína según nivel."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "anz2020",
+        "seccion": "Gastric decontamination",
+        "respaldo": "Se dan 50 g de carbón activado al adulto vigil y cooperador dentro de 2 h de una dosis tóxica de paracetamol de liberación inmediata, o dentro de 4 h si la ingesta supera 30 g.",
+        "cita": "or within 4 hours of immediate release paracetamol overdoses greater than 30 g",
+        "enlace": "https://www.mja.com.au/journal/2020/212/4/updated-guidelines-management-paracetamol-poisoning-australia-and-new-zealand"
+      },
+      "puntoClave": "Paracetamol >30 g: carbón activado hasta 4 h post ingesta."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 38 años consulta en julio junto a sus dos hijos por cefalea, náuseas y mareo desde la mañana; los tres durmieron en una pieza cerrada con un calefactor a gas. Está vigil, PA 124/78 mmHg, FC 104/min, SpO2 99% al aire ambiente, examen neurológico normal. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "TC de cerebro sin contraste",
+          "explicacion": "Los síntomas compartidos y la fuente de combustión orientan a CO; la TC no confirma el diagnóstico."
+        },
+        {
+          "texto": "Oximetría de pulso seriada",
+          "explicacion": "La oximetría no distingue COHb de oxihemoglobina: una SpO2 de 99% no descarta la intoxicación."
+        },
+        {
+          "texto": "ECG y troponina como único estudio",
+          "explicacion": "Sirven para buscar daño cardíaco, pero no confirman la exposición."
+        },
+        {
+          "texto": "Carboxihemoglobina por cooximetría en gases",
+          "explicacion": "Correcta. La COHb por cooximetría en el analizador de gases es esencial, porque la oximetría estándar no la distingue."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "pol2025",
+        "seccion": "Diagnosis",
+        "respaldo": "La medición de COHb por cooximetría en el analizador de gases es esencial, ya que la oximetría de pulso estándar no distingue COHb de oxihemoglobina.",
+        "cita": "Measurement of COHb via co-oximetry on blood gas analyzers remains essential, as standard pulse oximetry cannot distinguish COHb from oxyhemoglobin",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12658967/"
+      },
+      "puntoClave": "Sospecha de CO: COHb por cooximetría; la SpO2 normal no la descarta."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 45 años, trabajador agrícola, es traído 1 hora después de fumigar sin protección. Está sudoroso, con miosis, sialorrea, broncorrea abundante y fasciculaciones. FC 44/min, PA 86/50 mmHg, SpO2 88% con sibilancias difusas. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Atropina 1-2 mg EV duplicando cada 5 min y pralidoxima",
+          "explicacion": "Correcta. Atropina inmediata en dosis crecientes por broncorrea, broncoespasmo y bradicardia; la pralidoxima es razonable en organofosforados."
+        },
+        {
+          "texto": "Intubación con succinilcolina y luego atropina 1 mg",
+          "explicacion": "La succinilcolina se metaboliza por colinesterasa y no se recomienda; además retrasa la atropina."
+        },
+        {
+          "texto": "Atropina 0,5 mg EV cada 5 min hasta 3 mg",
+          "explicacion": "Es la dosis de bradicardia habitual; en organofosforados suele requerirse mucho más."
+        },
+        {
+          "texto": "Flumazenil EV y observación en monitor",
+          "explicacion": "No es un cuadro por benzodiacepinas; el toxidrome es colinérgico."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "aha2023",
+        "seccion": "Sección 12: organofosforados y carbamatos, recomendaciones 1, 6 y 7",
+        "respaldo": "Se recomienda atropina inmediata en la intoxicación grave por organofosforados o carbamatos (broncoespasmo, broncorrea, convulsiones o bradicardia significativa); la pralidoxima es razonable y no se recomienda succinilcolina.",
+        "cita": "We recommend giving atropine immediately for severe poisoning, such as bronchospasm, bronchorrhea, seizures, or significant bradycardia",
+        "enlace": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001161"
+      },
+      "puntoClave": "Toxidrome colinérgico grave: atropina inmediata en dosis crecientes; intubar sin succinilcolina."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años con depresión es encontrada somnolienta junto a envases vacíos de amitriptilina. Glasgow 10, PA 82/48 mmHg, FC 128/min. ECG: taquicardia de complejo ancho con QRS de 150 ms y onda R terminal alta en aVR. Gases: pH 7,30. ¿El tratamiento de elección es?",
+      "alternativas": [
+        {
+          "texto": "Amiodarona EV en bolo",
+          "explicacion": "No es la terapia recomendada para la cardiotoxicidad por bloqueo de canales de sodio."
+        },
+        {
+          "texto": "Flumazenil EV",
+          "explicacion": "Contraindicado: con tricíclicos aumenta el riesgo de convulsiones y arritmias."
+        },
+        {
+          "texto": "Bicarbonato de sodio hipertónico en bolo",
+          "explicacion": "Correcta. Es la terapia recomendada (clase 1) para la cardiotoxicidad grave por tricíclicos."
+        },
+        {
+          "texto": "Emulsión lipídica EV como primera línea",
+          "explicacion": "Solo puede considerarse si la toxicidad es refractaria a las otras terapias (clase 2b)."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "aha2023",
+        "seccion": "Sección 13: bloqueadores de canales de sodio, recomendación 1",
+        "respaldo": "Se recomienda bicarbonato de sodio para la cardiotoxicidad grave por antidepresivos tricíclicos o tetracíclicos, en bolos hipertónicos titulados a la hipotensión y al QRS.",
+        "cita": "We recommend using sodium bicarbonate to treat life-threatening cardiotoxicity from tricyclic and/or tetracyclic antidepressant poisoning",
+        "enlace": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001161"
+      },
+      "puntoClave": "Tricíclicos con QRS ancho e hipotensión: bicarbonato de sodio hipertónico en bolo."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "uci-intoxicaciones-agudas-e01",
+      "tipo": "vf",
+      "afirmacion": "En el paro cardiorrespiratorio por opioides, la RCP de calidad tiene prioridad sobre la administración de naloxona.",
+      "verdadero": true,
+      "explicacion": "No hay beneficio probado de la naloxona en el paro; lo prioritario son compresiones y ventilación. Con pulso y sin respiración normal, la naloxona sí es razonable.",
+      "fuente": {
+        "ref": "aha2023",
+        "seccion": "Sección 11: opioides, recomendación 2",
+        "respaldo": "En paro conocido o sospechado, a falta de beneficio probado de la naloxona, las medidas estándar de reanimación con RCP de calidad tienen prioridad.",
+        "cita": "standard resuscitative measures should take priority over naloxone administration, with a focus on high-quality CPR",
+        "enlace": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001161"
+      },
+      "puntoClave": "Paro por opioides: RCP primero; naloxona si hay pulso sin respiración normal."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-e02",
+      "tipo": "vf",
+      "afirmacion": "La emulsión lipídica EV está recomendada de rutina en la intoxicación grave por bloqueadores de calcio.",
+      "verdadero": false,
+      "explicacion": "Falso. La AHA 2023 no recomienda su uso rutinario (clase 3: sin beneficio); la base son vasopresores, insulina en dosis altas y calcio.",
+      "fuente": {
+        "ref": "aha2023",
+        "seccion": "Sección 5: bloqueadores de calcio, recomendación 9",
+        "respaldo": "El uso rutinario de emulsión lipídica EV en la intoxicación por bloqueadores de calcio no se recomienda.",
+        "cita": "The routine use of intravenous lipid emulsion (ILE) therapy for CCB poisoning is not recommended.",
+        "enlace": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001161"
+      },
+      "puntoClave": "Bloqueadores de calcio: vasopresor, insulina en dosis altas y calcio; no emulsión lipídica de rutina."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-e03",
+      "tipo": "vf",
+      "afirmacion": "Según la Sociedad Médica Polaca (2025), toda embarazada intoxicada con CO tiene indicación de cámara hiperbárica, sea cual sea su COHb.",
+      "verdadero": true,
+      "explicacion": "En el embarazo la cámara hiperbárica está siempre indicada, por la eliminación fetal más lenta del CO y el riesgo de hipoxia fetal.",
+      "fuente": {
+        "ref": "pol2025",
+        "seccion": "Resumen y recomendaciones de oxigenoterapia hiperbárica",
+        "respaldo": "En la embarazada, la oxigenoterapia hiperbárica está siempre indicada, independiente de la COHb y del cuadro clínico.",
+        "cita": "In pregnant women, HBOT is always indicated, irrespective of COHb concentration or clinical presentation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12658967/"
+      },
+      "puntoClave": "CO en embarazo: cámara hiperbárica siempre."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-e04",
+      "tipo": "vf",
+      "afirmacion": "En la intoxicación aguda por litio, el carbón activado es útil porque adsorbe el litio.",
+      "verdadero": false,
+      "explicacion": "Falso. El carbón activado no adsorbe el litio; el manejo es suspenderlo, hidratar con cristaloide isotónico y dializar si hay criterios.",
+      "fuente": {
+        "ref": "extripli2015",
+        "seccion": "Introducción: manejo de la intoxicación grave",
+        "respaldo": "El carbón activado no se recomienda para descontaminar tras una sobredosis de litio porque no lo adsorbe.",
+        "cita": "Activated charcoal is not favored for gastrointestinal decontamination after an acute overdose because it does not bind lithium",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246/"
+      },
+      "puntoClave": "El carbón activado no adsorbe litio."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-e05",
+      "tipo": "cifra",
+      "texto": "Al alcalinizar con bicarbonato en la intoxicación por bloqueadores de canales de sodio, los expertos aconsejan que el pH sérico no supere 7,50-___.",
+      "correcta": "7,55",
+      "distractores": [
+        "7,45",
+        "7,60",
+        "7,65"
+      ],
+      "explicacion": "La AHA 2023 recoge límites de 150-155 mEq/L para el Na y de 7,50-7,55 para el pH, para evitar daño iatrogénico.",
+      "fuente": {
+        "ref": "aha2023",
+        "seccion": "Sección 13: texto de apoyo de recomendaciones 1 y 2",
+        "respaldo": "Los expertos recomiendan evitar la hipernatremia extrema (Na no mayor de 150-155 mEq/L) y la alcalemia extrema (pH no mayor de 7,50-7,55).",
+        "cita": "(serum sodium not to exceed 150–155 mEq/L) and alkalemia (serum pH not to exceed 7.50–7.55)",
+        "enlace": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001161"
+      },
+      "puntoClave": "Bicarbonato: Na ≤150-155 mEq/L y pH ≤7,50-7,55."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-e06",
+      "tipo": "cifra",
+      "texto": "Respirando aire ambiental (O2 21%), la vida media de la COHb es de aproximadamente ___ minutos.",
+      "correcta": "320",
+      "distractores": [
+        "90",
+        "23",
+        "45"
+      ],
+      "explicacion": "Con aire es ~320 min; con O2 al 100% baja a <90 min, y con cámara hiperbárica a 3 ATA, a ~23 min.",
+      "fuente": {
+        "ref": "pol2025",
+        "seccion": "Toxicokinetics",
+        "respaldo": "Con O2 al 21% la vida media de la COHb es de ~320 min; con O2 al 100% baja a menos de 90 min y con cámara hiperbárica a 3 ATA a unos 23 min.",
+        "cita": "at 21% O2, carboxyhaemoglobin (COHb) half-life is approx. 320 min",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12658967/"
+      },
+      "puntoClave": "Vida media de la COHb: ~320 min con aire, <90 con O2 al 100%, ~23 con hiperbárica."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-e07",
+      "tipo": "cifra",
+      "texto": "En la intoxicación por litio con función renal normal y sin compromiso neurológico grave, el umbral de litemia sobre el cual EXTRIP sugiere terapia extracorpórea es ___ mEq/L.",
+      "correcta": "5,0",
+      "distractores": [
+        "2,5",
+        "3,5",
+        "4,0"
+      ],
+      "explicacion": "Sobre 5,0 mEq/L se sugiere (2D) por el riesgo de toxicidad aunque no haya síntomas; 4,0 mEq/L es el umbral recomendado solo si hay falla renal.",
+      "fuente": {
+        "ref": "extripli2015",
+        "seccion": "Resumen de recomendaciones",
+        "respaldo": "Se sugiere terapia extracorpórea si la litemia es >5,0 mEq/L, si hay confusión significativa o si llevar la litemia a <1,0 mEq/L tomaría más de 36 h (2D).",
+        "cita": "Extracorporeal treatment is suggested if the [Li+] is >5.0 mEq/L, significant confusion is present",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4422246/"
+      },
+      "puntoClave": "Litio: diálisis sugerida sobre 5,0 mEq/L; recomendada sobre 4,0 si hay falla renal."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada antídoto con la intoxicación que trata.",
+      "pares": [
+        [
+          "Naloxona",
+          "Opioides"
+        ],
+        [
+          "Pralidoxima",
+          "Organofosforados"
+        ],
+        [
+          "Hidroxocobalamina",
+          "Cianuro"
+        ],
+        [
+          "Fomepizol",
+          "Etilenglicol"
+        ]
+      ],
+      "explicacion": "Naloxona revierte la depresión respiratoria por opioides; la pralidoxima reactiva la acetilcolinesterasa si se da antes del envejecimiento; la hidroxocobalamina trata el cianuro; el fomepizol bloquea la alcohol deshidrogenasa.",
+      "fuente": {
+        "ref": "aha2023",
+        "seccion": "Sección 12 y Tabla 2",
+        "respaldo": "Las oximas, dadas temprano (antes del envejecimiento), reactivan la acetilcolinesterasa; la Tabla 2 lista naloxona para opioides e hidroxocobalamina para cianuro.",
+        "cita": "When administered early (before aging), oximes reactivate the acetylcholinesterase enzyme",
+        "enlace": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001161"
+      },
+      "puntoClave": "Pralidoxima sirve si se da antes del envejecimiento de la enzima."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada intoxicación con la medida específica que recomienda la AHA 2023.",
+      "pares": [
+        [
+          "Atenolol o sotalol graves",
+          "Hemodiálisis"
+        ],
+        [
+          "Bloqueador de calcio",
+          "Calcio EV"
+        ],
+        [
+          "Benzodiacepina pura, sin contraindicaciones",
+          "Flumazenil en casos seleccionados"
+        ],
+        [
+          "Cocaína con hipertermia",
+          "Enfriamiento externo rápido"
+        ]
+      ],
+      "explicacion": "Atenolol y sotalol son dializables; el calcio es razonable en bloqueadores de calcio; el flumazenil sirve en benzodiacepina pura sin contraindicaciones; la hipertermia por cocaína se enfría rápido.",
+      "fuente": {
+        "ref": "aha2023",
+        "seccion": "Secciones 3-6",
+        "respaldo": "Es razonable dar calcio en la intoxicación por bloqueadores de calcio; la hemodiálisis puede ser razonable en atenolol o sotalol, el flumazenil en benzodiacepina pura seleccionada y el enfriamiento rápido en la hipertermia por cocaína.",
+        "cita": "It is reasonable to administer calcium for CCB poisoning.",
+        "enlace": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001161"
+      },
+      "puntoClave": "Medidas específicas: calcio en bloqueadores de calcio, diálisis en atenolol o sotalol."
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el esquema de acetilcisteína EV de la guía ANZ 2020.",
+      "pasos": [
+        "Primera bolsa: 200 mg/kg en 4 h",
+        "Segunda bolsa: 100 mg/kg en 16 h",
+        "ALT (y nivel si alto) 2 h antes de terminar",
+        "Suspender o continuar según ALT y paracetamolemia"
+      ],
+      "explicacion": "Cerca del final de la infusión se repite ALT; se continúa si el paracetamol sigue >10 mg/L o si la ALT está >50 U/L y en ascenso.",
+      "fuente": {
+        "ref": "anz2020",
+        "seccion": "Acetylcysteine infusions",
+        "respaldo": "Cerca del término de la acetilcisteína (2 h antes) se repite la ALT en todos; se continúa si el paracetamol es >10 mg/L o la ALT >50 U/L y en ascenso.",
+        "cita": "Near the completion of acetylcysteine (ie, 2 h before completion of the infusion), alanine aminotransferase (ALT) should be repeated",
+        "enlace": "https://www.mja.com.au/journal/2020/212/4/updated-guidelines-management-paracetamol-poisoning-australia-and-new-zealand"
+      },
+      "puntoClave": "ALT 2 h antes de terminar la acetilcisteína decide si se prolonga."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "uci-intoxicaciones-agudas-t01",
+      "frente": "¿Dosis aguda de paracetamol con riesgo hepático (ANZ 2020)?",
+      "reverso": "≥10 g o ≥200 mg/kg, lo que sea menor.",
+      "ref": "anz2020"
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-t02",
+      "frente": "¿Cuándo iniciar acetilcisteína sin esperar la paracetamolemia?",
+      "reverso": "Si el resultado no estará disponible antes de 8 h desde la ingesta.",
+      "ref": "anz2020"
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-t03",
+      "frente": "¿Criterios ANZ para consultar a trasplante hepático?",
+      "reverso": "INR >3 a 48 h o >4,5; oliguria o creatinina >2,3 mg/dL; pH <7,3 o lactato >3; PAS <80; encefalopatía.",
+      "ref": "anz2020"
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-t04",
+      "frente": "¿Signos de atropinización adecuada en organofosforados?",
+      "reverso": "Tórax limpio a la auscultación, FC >80/min y PAS >80 mmHg.",
+      "ref": "aha2023"
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-t05",
+      "frente": "¿Dosis de naloxona en sobredosis de opioides (AHA 2023)?",
+      "reverso": "0,2-2 mg EV/IM/IO o 2-4 mg intranasal; repetir cada 2-3 min según respuesta.",
+      "ref": "aha2023"
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-t06",
+      "frente": "¿Esquema de insulina en dosis altas para betabloqueadores o bloqueadores de calcio?",
+      "reverso": "Bolo 1 U/kg y luego 1-10 U/kg/h; vigilar hipoglicemia, hipokalemia y sobrecarga de volumen.",
+      "ref": "aha2023"
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-t07",
+      "frente": "¿Indicaciones de cámara hiperbárica en CO (Sociedad Polaca 2025)?",
+      "reverso": "Embarazo; síntomas neurológicos, cardíacos o acidosis que persisten pese a O2 normobárico, con cualquier COHb.",
+      "ref": "pol2025"
+    },
+    {
+      "id": "uci-intoxicaciones-agudas-t08",
+      "frente": "¿Cuándo dializar en intoxicación por etilenglicol (EXTRIP)?",
+      "reverso": "Glicolato >12 mmol/L o anión gap >27; coma, convulsiones o falla renal; etilenglicol >50 mmol/L u osmol gap >50.",
+      "ref": "extripeg2023"
+    }
+  ]
+}

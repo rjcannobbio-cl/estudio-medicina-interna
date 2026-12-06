@@ -1,0 +1,834 @@
+{
+  "id": "uci-shock-drogas-vasoactivas",
+  "especialidad": "Medicina intensiva",
+  "tema": "Shock y drogas vasoactivas",
+  "orden": 3,
+  "fuentes": [
+    {
+      "id": "esicm2014",
+      "sociedad": "ESICM",
+      "guia": "Consensus on circulatory shock and hemodynamic monitoring. Task force of the European Society of Intensive Care Medicine (Intensive Care Med 2014;40:1795-1815). Actualizado por la guía ESICM 2025; se usa por ser texto completo abierto",
+      "anio": 2014,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+    },
+    {
+      "id": "esicm2025",
+      "sociedad": "ESICM",
+      "guia": "ESICM guidelines on circulatory shock and hemodynamic monitoring 2025 (Intensive Care Med 2025;51:1971-2012). Solo el resumen es de acceso abierto",
+      "anio": 2025,
+      "url": "https://link.springer.com/article/10.1007/s00134-025-08137-z"
+    },
+    {
+      "id": "ssc2026",
+      "sociedad": "SCCM/ESICM",
+      "guia": "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026 (Intensive Care Med 2026;52:863-936)",
+      "anio": 2026,
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+    },
+    {
+      "id": "ssc2021",
+      "sociedad": "SCCM/ESICM",
+      "guia": "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2021 (Intensive Care Med 2021;47:1181-1247). Se usa para farmacología y dosis de vasopresores, que la versión 2026 no repite",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El shock es una falla circulatoria aguda y generalizada, con riesgo vital, en la que las células no logran utilizar suficiente oxígeno; el resultado es disoxia celular con hiperlactatemia. Puede deberse a uno o varios de cuatro mecanismos: caída del retorno venoso por pérdida de volumen (hipovolémico), falla de bomba por pérdida de contractilidad o arritmia mayor (cardiogénico), obstrucción por TEP, neumotórax a tensión o taponamiento (obstructivo) y pérdida del tono vascular con mala distribución del flujo por sepsis, anafilaxia o lesión medular (distributivo). Los tres primeros son estados de bajo flujo; el distributivo suele ser hiperdinámico, con gasto cardíaco elevado. Los mecanismos se superponen: un shock cardiogénico o hemorrágico puede sumar un shock séptico. En el estudio SOAP II, el séptico fue la causa más frecuente (62%), seguido del cardiogénico (17%) y del hipovolémico (16%). La hipotensión es frecuente pero no obligatoria, porque la vasoconstricción compensatoria puede sostener la presión cuando la perfusión ya cayó.",
+      "esquema": [
+        "Pérdida de volumen, falla de bomba, obstrucción o pérdida del tono vascular",
+        "Entrega o utilización de O2 insuficiente: disoxia celular e hiperlactatemia",
+        "Hipoperfusión de piel, riñón y cerebro; disfunción multiorgánica"
+      ],
+      "fuente": "esicm2014",
+      "seccion": "Definition, pathophysiology, features and epidemiology of shock"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Definición (ESICM): falla circulatoria aguda y generalizada, con riesgo vital, asociada a utilización inadecuada de oxígeno por las células.",
+        "Hipotensión (PAS <90 mmHg, PAM <65 mmHg o caída ≥40 mmHg desde la basal): frecuente, pero no se exige para diagnosticar shock.",
+        "Tres \"ventanas\" de perfusión: piel (fría, sudorosa, pálida, moteada, llene capilar lento), riñón (diuresis <0,5 mL/kg/h) y cerebro (obnubilación, desorientación, confusión).",
+        "Lactato: medirlo en toda sospecha de shock; suele estar >2 mmol/L.",
+        "No usar una sola variable para diagnosticar ni para manejar el shock.",
+        "\"Shock séptico\" (Sepsis-3) es una definición más estrecha: exige vasopresor para PAM ≥65 mmHg y lactato >2 mmol/L pese a volumen adecuado (ver tema de sepsis).",
+        "Identificar el tipo de shock por el contexto (trauma, infección, dolor torácico) y el examen (perfusión de piel, ingurgitación yugular). Si el examen no lo aclara, evaluación hemodinámica adicional, con ecocardiografía como modalidad inicial preferida (ESICM 2014 y 2025)."
+      ],
+      "fuente": "esicm2014",
+      "seccion": "Diagnosis of shock; Identification of the type of shock"
+    },
+    "estudio": {
+      "puntos": [
+        "Ecocardiografía como primera modalidad de imagen para tipificar el shock, antes que técnicas invasivas (ESICM 2014 y 2025).",
+        "En pacientes complejos: catéter de arteria pulmonar o termodilución transpulmonar para definir el tipo de shock. El catéter de arteria pulmonar no se usa de rutina.",
+        "Línea arterial y catéter venoso central si el shock no responde a la terapia inicial o requiere vasopresor (ESICM 2014).",
+        "SSC 2026 en shock séptico: presión arterial invasiva o no invasiva; la invasiva se aconseja con dosis intermedias a altas o crecientes de vasopresor, varios vasopresores, gases arteriales frecuentes o presiones no invasivas discordantes.",
+        "La PVC solo orienta en valores extremos (por ejemplo, 0 mmHg con sangrado); fuera de ellos se interpreta junto con otras variables."
+      ],
+      "tabla": {
+        "columnas": [
+          "Tipo de shock",
+          "Mecanismo o causas",
+          "Patrón hemodinámico o ecográfico"
+        ],
+        "filas": [
+          [
+            "Hipovolémico",
+            "Pérdida de volumen interna o externa",
+            "Presiones y volúmenes bajos"
+          ],
+          [
+            "Cardiogénico",
+            "Isquemia, infarto, miocarditis, miocardiopatía; TV o bloqueo AV de alto grado",
+            "Gasto bajo con presiones y volúmenes aumentados"
+          ],
+          [
+            "Obstructivo",
+            "TEP, neumotórax a tensión, taponamiento",
+            "PAP alta y cavidades derechas dilatadas; taponamiento: compresión de todas las cavidades, presiones altas y volúmenes pequeños"
+          ],
+          [
+            "Distributivo",
+            "Sepsis, anafilaxia, lesión medular",
+            "Gasto cardíaco habitualmente elevado"
+          ]
+        ]
+      },
+      "fuente": [
+        "esicm2014",
+        "esicm2025",
+        "ssc2026"
+      ],
+      "seccion": "ESICM 2014: Identification of the type of shock, Tablas 1-4; ESICM 2025: resumen; SSC 2026: recomendación 42"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Tratamiento precoz: estabilización hemodinámica (volumen y vasopresor si hace falta) más tratamiento de la causa, con reevaluación frecuente (ESICM).",
+        "Meta inicial de PAM ≥65 mmHg e individualizarla (ESICM 2014): tolerar cifras más bajas en sangrado no controlado sin TEC grave. ESICM 2014 sugería una PAM más alta en sépticos con hipertensión crónica; SSC 2026 no apoya metas más altas en el shock séptico.",
+        "Shock séptico (SSC 2026): meta inicial de PAM de 65 mmHg (rango de ±5 mmHg); en ≥65 años se sugiere 60-65 mmHg. Primero bolo de cristaloide y vasopresor si persiste la hipotensión; en shock inestable, ambos a la vez.",
+        "Se sugiere iniciar el vasopresor por vía periférica antes que retrasarlo hasta tener un CVC (complicaciones agrupadas ~6%, con protocolo de vigilancia de extravasación).",
+        "Noradrenalina: primera línea (recomendación fuerte sobre dopamina, adrenalina y selepresina; condicional sobre vasopresina y angiotensina II). Actúa sobre todo en α1 (vasoconstricción potente) con β1 leve, sin aumentar mucho la frecuencia cardíaca.",
+        "Dopamina: efecto dependiente de la dosis; frente a noradrenalina tiene mayor mortalidad (RR 0,89 a favor de noradrenalina) y más arritmias (RR 0,48). Solo si no hay noradrenalina.",
+        "Vasopresina (receptores V1): no se titula; dosis fija de 0,03 U/min (hasta 0,06 U/min en ensayos). Dosis más altas se asocian a isquemia cardíaca, digital y esplácnica. Se agrega cuando la noradrenalina va en aumento; SSC 2021 propone iniciarla con noradrenalina de 0,25-0,5 µg/kg/min (panel SSC 2026: mediana 0,3 µg/kg/min). Ahorra catecolaminas, da menos fibrilación auricular y posiblemente más isquemia digital.",
+        "Adrenalina: a dosis bajas predomina β1 (sube el gasto, baja la resistencia vascular); a dosis altas sube también la resistencia. Riesgos: arritmias, isquemia esplácnica y alza del lactato por estímulo β2, lo que dificulta guiar la reanimación con lactato. Se agrega si la PAM sigue baja con noradrenalina y vasopresina (o directo sobre noradrenalina si no hay vasopresina).",
+        "Shock séptico con disfunción cardíaca (SSC 2026): noradrenalina o adrenalina como primera línea; noradrenalina si hay taquiarritmia o taquicardia sinusal marcada, adrenalina si hay bradiarritmia o bradicardia marcada.",
+        "Inótropo solo si la disfunción cardíaca se acompaña de gasto bajo o inadecuado e hipoperfusión persistente tras optimizar la precarga y la PA: dobutamina sumada a noradrenalina, o adrenalina sola. Siempre junto con el vasopresor, no en su reemplazo. No dar inótropos por disfunción cardíaca aislada (ESICM). No se sugiere levosimendán; los datos no bastan para elegir entre dobutamina y milrinona.",
+        "Otros en shock séptico (SSC 2026): se sugiere no usar terlipresina ni betabloqueadores EV; evidencia insuficiente para azul de metileno como rescate y para midodrina. No perseguir valores absolutos de entrega de O2 (ESICM)."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Sospecha de shock: lactato, perfusión (piel, diuresis, conciencia), PA; buscar el tipo de shock"
+        },
+        {
+          "si": "El examen no aclara el tipo de shock",
+          "entonces": "Ecocardiografía como primera modalidad",
+          "sino": "Tratar la causa identificada"
+        },
+        {
+          "paso": "Volumen y vasopresor si hace falta, con noradrenalina como primera línea; PAM inicial ≥65 mmHg"
+        },
+        {
+          "si": "Shock séptico con noradrenalina en aumento",
+          "entonces": "Agregar vasopresina 0,03 U/min",
+          "sino": "Seguir titulando la noradrenalina"
+        },
+        {
+          "si": "PAM insuficiente con noradrenalina y vasopresina",
+          "entonces": "Agregar adrenalina",
+          "sino": "Mantener y reevaluar"
+        },
+        {
+          "si": "Disfunción cardíaca con hipoperfusión pese a volumen y PAM adecuados",
+          "entonces": "Dobutamina sumada a noradrenalina, o adrenalina sola",
+          "sino": "Sin inótropo"
+        }
+      ],
+      "fuente": [
+        "esicm2014",
+        "ssc2026",
+        "ssc2021"
+      ],
+      "seccion": "ESICM 2014: Target blood pressure, Therapeutic interventions; SSC 2026: recomendaciones 11-14 y 53-64; SSC 2021: rationale de vasopresores"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Evaluación secuencial del estado hemodinámico durante el shock; la ecocardiografía sirve para seguir la función cardíaca.",
+        "No medir de rutina el gasto cardíaco si el paciente responde a la terapia inicial; sí medir gasto o volumen sistólico en quien no responde, para evaluar el efecto de fluidos o inótropos.",
+        "Catéter de arteria pulmonar: no de rutina; se sugiere en shock refractario con disfunción del VD. Termodilución transpulmonar o catéter de arteria pulmonar en shock grave, sobre todo con SDRA.",
+        "Lactato seriado para guiar, monitorizar y evaluar la reanimación (ver tema de monitorización hemodinámica).",
+        "Vasopresor por vía periférica: vía de buena calidad, vigilancia frecuente de extravasación y paso a vía central según dosis, sitio y número de fármacos."
+      ],
+      "fuente": [
+        "esicm2014",
+        "ssc2026"
+      ],
+      "seccion": "ESICM 2014: Evaluation of response to therapy, Tabla 4; SSC 2026: recomendación 12"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "uci-shock-drogas-vasoactivas-01",
+      "enunciado": "Según el consenso ESICM, ¿cuál de los siguientes tipos de shock se asocia típicamente a un estado hiperdinámico, con gasto cardíaco elevado?",
+      "alternativas": [
+        {
+          "texto": "Hipovolémico",
+          "explicacion": "Es un estado de bajo flujo, con presiones y volúmenes bajos."
+        },
+        {
+          "texto": "Cardiogénico",
+          "explicacion": "Es de bajo flujo: gasto bajo con presiones y volúmenes cardíacos aumentados."
+        },
+        {
+          "texto": "Obstructivo por TEP",
+          "explicacion": "Es de bajo flujo, con PAP alta y cavidades derechas dilatadas."
+        },
+        {
+          "texto": "Distributivo",
+          "explicacion": "Correcta. Es el único patrón hiperdinámico; los otros tres son estados de bajo flujo."
+        },
+        {
+          "texto": "Obstructivo por taponamiento",
+          "explicacion": "Es de bajo flujo, con compresión de todas las cavidades."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Identification of the type of shock",
+        "respaldo": "El shock distributivo suele tener gasto cardíaco elevado, mientras que los otros tipos se asocian a gasto bajo. Tres patrones son de bajo flujo (hipovolémico, cardiogénico, obstructivo) y uno hiperdinámico (distributivo).",
+        "cita": "Distributive shock is usually characterized by an elevated cardiac output",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "Shock de bajo flujo: hipovolémico, cardiogénico y obstructivo. Hiperdinámico: distributivo."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-02",
+      "enunciado": "Hombre de 70 años con colangitis. PA 112/70 mmHg, FC 118 lpm, piel moteada, llene capilar de 5 s, diuresis de 0,2 mL/kg/h y confusión. Lactato 4,1 mmol/L. Según el consenso ESICM sobre shock circulatorio, ¿cuál es la interpretación correcta?",
+      "alternativas": [
+        {
+          "texto": "No es shock, porque la PAS es >90 mmHg y la PAM >65 mmHg",
+          "explicacion": "La hipotensión es frecuente, pero no se exige para definir shock."
+        },
+        {
+          "texto": "Es shock aunque no tenga hipotensión",
+          "explicacion": "Correcta. Tiene hipoperfusión en las tres ventanas (piel, riñón, cerebro) e hiperlactatemia; la vasoconstricción compensatoria puede sostener la PA. Para rotularlo \"shock séptico\" según Sepsis-3 haría falta además requerir vasopresor."
+        },
+        {
+          "texto": "Es shock solo si la PA cae ≥40 mmHg desde su basal",
+          "explicacion": "La caída ≥40 mmHg es uno de los criterios de hipotensión, que tampoco es requisito."
+        },
+        {
+          "texto": "Solo sería shock con lactato >5 mmol/L",
+          "explicacion": "No existe ese umbral; en el shock el lactato suele estar >2 mmol/L."
+        },
+        {
+          "texto": "Hay que confirmar con un catéter de arteria pulmonar antes de diagnosticarlo",
+          "explicacion": "El diagnóstico es clínico, hemodinámico y bioquímico; el catéter no se usa de rutina."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Hypotension and shock (recomendación nivel 1)",
+        "respaldo": "La guía recomienda que la hipotensión (PAS <90, PAM <65 o caída ≥40 mmHg desde la basal), aunque frecuente, no sea requisito para definir shock.",
+        "cita": "while commonly present, should not be required to define shock",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "El shock se define por hipoperfusión y disoxia, no por la presión arterial."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-03",
+      "enunciado": "En la ecocardiografía de un paciente en shock se observa un ventrículo derecho dilatado con presión de arteria pulmonar elevada, sin derrame pericárdico. ¿Qué tipo de shock sugiere?",
+      "alternativas": [
+        {
+          "texto": "Hipovolémico",
+          "explicacion": "Se asocia a presiones y volúmenes bajos, no a cavidades derechas dilatadas."
+        },
+        {
+          "texto": "Distributivo",
+          "explicacion": "Suele tener gasto alto y no produce por sí mismo dilatación derecha con PAP alta."
+        },
+        {
+          "texto": "Cardiogénico por falla del VI",
+          "explicacion": "Se caracteriza por gasto bajo con presiones y volúmenes izquierdos aumentados."
+        },
+        {
+          "texto": "Obstructivo por taponamiento",
+          "explicacion": "El taponamiento comprime todas las cavidades, que se ven pequeñas."
+        },
+        {
+          "texto": "Obstructivo, como en un TEP",
+          "explicacion": "Correcta. El shock obstructivo se asocia a PAP alta y cavidades derechas dilatadas."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Identification of the type of shock",
+        "respaldo": "El shock obstructivo se asocia a presión de arteria pulmonar alta y cavidades derechas dilatadas; el taponamiento, a compresión de todas las cavidades con volúmenes pequeños.",
+        "cita": "Obstructive shock is associated with increased pulmonary artery pressure and dilated right-sided cavities",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "VD dilatado con PAP alta = shock obstructivo (TEP); cavidades comprimidas = taponamiento."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-04",
+      "enunciado": "Según SSC 2026, ¿cuál es el vasopresor de primera línea en el shock séptico?",
+      "alternativas": [
+        {
+          "texto": "Noradrenalina",
+          "explicacion": "Correcta. Recomendación fuerte sobre dopamina, adrenalina y selepresina, y condicional sobre vasopresina y angiotensina II."
+        },
+        {
+          "texto": "Dopamina",
+          "explicacion": "Tiene más mortalidad y más arritmias que la noradrenalina."
+        },
+        {
+          "texto": "Vasopresina",
+          "explicacion": "Se sugiere noradrenalina sobre vasopresina como primera línea; la vasopresina se agrega si la noradrenalina va en aumento."
+        },
+        {
+          "texto": "Adrenalina",
+          "explicacion": "Es el fármaco a agregar si la PAM sigue baja con noradrenalina y vasopresina; en shock con disfunción cardíaca es alternativa a la noradrenalina."
+        },
+        {
+          "texto": "Angiotensina II",
+          "explicacion": "No hay ensayos que la comparen como primera línea, y es más cara y menos disponible."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 53 y 55",
+        "respaldo": "Se recomienda noradrenalina como primera línea sobre dopamina, adrenalina o selepresina (fuerte) y se sugiere sobre vasopresina o angiotensina II (condicional).",
+        "cita": "we “recommend” using norepinephrine as the first-line agent over dopamine, epinephrine, or selepressin",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Shock séptico: noradrenalina de primera línea."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-05",
+      "enunciado": "¿Cómo se administra habitualmente la vasopresina en el shock séptico?",
+      "alternativas": [
+        {
+          "texto": "Titulada desde 0,1 µg/kg/min según la PAM",
+          "explicacion": "No se titula según respuesta y su dosis no se ajusta por peso."
+        },
+        {
+          "texto": "Bolo de 40 U y luego infusión titulada",
+          "explicacion": "No es el esquema descrito para shock séptico."
+        },
+        {
+          "texto": "Dosis fija de 0,03 U/min, sin titular",
+          "explicacion": "Correcta. En ensayos se llegó a 0,06 U/min; dosis más altas se asocian a isquemia cardíaca, digital y esplácnica."
+        },
+        {
+          "texto": "Dosis fija de 0,3 U/min",
+          "explicacion": "Es diez veces la dosis habitual, en el rango asociado a isquemia."
+        },
+        {
+          "texto": "Titulada hasta 0,5 U/min para suspender la noradrenalina",
+          "explicacion": "La vasopresina se suma a la noradrenalina en dosis fija; dosis altas causan isquemia."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ssc2021",
+        "seccion": "Rationale de vasopresores (vasopresina)",
+        "respaldo": "A diferencia de la mayoría de los vasopresores, la vasopresina no se titula: se usa en dosis fija de 0,03 U/min. En ensayos se usó hasta 0,06 U/min, y dosis mayores se asociaron a isquemia cardíaca, digital y esplácnica.",
+        "cita": "it is usually administered at a fixed dose of 0.03 units/min for the treatment of septic shock",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/"
+      },
+      "puntoClave": "Vasopresina: 0,03 U/min fija, sin titular."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-06",
+      "enunciado": "Paciente con shock séptico y disfunción cardíaca en que se inicia adrenalina. A las 4 h la PAM es 70 mmHg, el llene capilar es 2 s y la diuresis 1 mL/kg/h, pero el lactato subió de 3,0 a 4,8 mmol/L. ¿Cuál es la explicación más probable del alza?",
+      "alternativas": [
+        {
+          "texto": "Isquemia mesentérica por la vasopresina",
+          "explicacion": "El paciente no recibe vasopresina."
+        },
+        {
+          "texto": "Fracaso de la reanimación con hipoperfusión global",
+          "explicacion": "La perfusión clínica mejoró: PAM en meta, llene capilar normal y buena diuresis."
+        },
+        {
+          "texto": "Hemólisis por la infusión",
+          "explicacion": "No es un efecto descrito de la adrenalina."
+        },
+        {
+          "texto": "Producción aeróbica de lactato por estímulo β2",
+          "explicacion": "Correcta. La adrenalina estimula receptores β2 del músculo esquelético y sube el lactato sin hipoxia, lo que complica guiarse por el lactato."
+        },
+        {
+          "texto": "Acidosis por el diluyente de la adrenalina",
+          "explicacion": "No es un mecanismo descrito."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ssc2021",
+        "seccion": "Rationale de vasopresores (adrenalina)",
+        "respaldo": "La adrenalina puede aumentar la producción aeróbica de lactato por estímulo de receptores β2 del músculo esquelético, lo que dificulta usar el lactato para guiar la reanimación.",
+        "cita": "Epinephrine may increase aerobic lactate production via stimulation of skeletal muscle β-2 adrenergic receptors",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/"
+      },
+      "puntoClave": "La adrenalina sube el lactato por β2: interpretarlo junto con la clínica."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-07",
+      "enunciado": "¿Por qué la dopamina ya no se usa como vasopresor de primera línea en el shock séptico?",
+      "alternativas": [
+        {
+          "texto": "Porque es menos potente que la vasopresina",
+          "explicacion": "El argumento de la guía es la comparación con noradrenalina."
+        },
+        {
+          "texto": "Porque frente a noradrenalina tiene más mortalidad y más arritmias",
+          "explicacion": "Correcta. En el metaanálisis, la noradrenalina tuvo menor mortalidad (RR 0,89) y menos arritmias (RR 0,48)."
+        },
+        {
+          "texto": "Porque no tiene efecto β1",
+          "explicacion": "Sí tiene efecto β1; justamente ese efecto produce arritmias que limitan su dosis."
+        },
+        {
+          "texto": "Porque solo puede darse por vía central",
+          "explicacion": "La vía no es el motivo de la recomendación."
+        },
+        {
+          "texto": "Porque produce vasodilatación renal que causa lesión renal",
+          "explicacion": "La vasodilatación renal ocurre a dosis bajas, pero no es la razón de la recomendación."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ssc2021",
+        "seccion": "Rationale de vasopresores (dopamina)",
+        "respaldo": "Frente a dopamina, la noradrenalina redujo la mortalidad y el riesgo de arritmias. Aunque el efecto β1 de la dopamina podría servir en disfunción miocárdica, el mayor riesgo de arritmias limita su uso.",
+        "cita": "dopamine may be useful in patients with myocardial dysfunction, the higher risk of arrhythmias limits its use",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/"
+      },
+      "puntoClave": "Dopamina: más arritmias y más mortalidad que noradrenalina; solo si no hay noradrenalina."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-08",
+      "enunciado": "Según ESICM, ¿en cuál de estos pacientes en shock corresponde agregar un inótropo?",
+      "alternativas": [
+        {
+          "texto": "FEVI 35% con lactato normal, llene capilar normal y gasto cardíaco adecuado",
+          "explicacion": "Es disfunción cardíaca aislada, sin hipoperfusión; la guía recomienda no dar inótropos en ese caso."
+        },
+        {
+          "texto": "FEVI normal, gasto cardíaco bajo y respuesta positiva a la elevación pasiva de piernas",
+          "explicacion": "Primero se optimiza la precarga: es respondedor a volumen."
+        },
+        {
+          "texto": "Shock séptico con PAM de 55 mmHg sin vasopresor",
+          "explicacion": "Primero se restaura la PAM con vasopresor; el inótropo va además del vasopresor."
+        },
+        {
+          "texto": "Cualquier paciente con entrega de O2 bajo un valor predefinido",
+          "explicacion": "La guía recomienda no perseguir valores absolutos de entrega de oxígeno."
+        },
+        {
+          "texto": "FEVI 25%, gasto bajo e hipoperfusión que persiste tras optimizar la precarga",
+          "explicacion": "Correcta. El inótropo se agrega cuando la función alterada se acompaña de gasto bajo o inadecuado e hipoperfusión persistente tras optimizar la precarga."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Therapeutic interventions to improve perfusion",
+        "respaldo": "Se sugiere agregar inótropos cuando la función cardíaca alterada se acompaña de gasto bajo o inadecuado y persiste la hipoperfusión tras optimizar la precarga; se recomienda no darlos por disfunción cardíaca aislada.",
+        "cita": "We recommend not to give inotropes for isolated impaired cardiac function",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "Inótropo = disfunción cardíaca + gasto inadecuado + hipoperfusión tras optimizar precarga."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 58 años con pielonefritis obstructiva, en shock séptico. Recibió 30 mL/kg de cristaloide balanceado y antibiótico. Noradrenalina en ascenso, hoy 0,35 µg/kg/min, con PAM de 60 mmHg. FC 104 lpm sinusal, llene capilar 4 s, lactato 3,8 mmol/L. Ecocardiografía con FEVI normal. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Agregar dobutamina",
+          "explicacion": "La FEVI es normal: no hay disfunción cardíaca que justifique un inótropo."
+        },
+        {
+          "texto": "Cambiar noradrenalina por dopamina",
+          "explicacion": "La dopamina tiene más mortalidad y arritmias que la noradrenalina."
+        },
+        {
+          "texto": "Agregar vasopresina 0,03 U/min",
+          "explicacion": "Correcta. Con noradrenalina en aumento (rango 0,25-0,5 µg/kg/min) se sugiere sumar vasopresina en vez de seguir subiendo la noradrenalina."
+        },
+        {
+          "texto": "Agregar adrenalina en infusión",
+          "explicacion": "La adrenalina se agrega si la PAM sigue baja pese a noradrenalina y vasopresina."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ssc2021",
+        "seccion": "Rationale de vasopresores (vasopresina)",
+        "respaldo": "El umbral para agregar vasopresina varió entre estudios; parece razonable iniciarla con noradrenalina entre 0,25 y 0,5 µg/kg/min. SSC 2026 mantiene la sugerencia de agregar vasopresina ante dosis crecientes de noradrenalina.",
+        "cita": "Starting vasopressin when norepinephrine dose is in the range of 0.25–0.5 μg/kg/min seems sensible",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/"
+      },
+      "puntoClave": "Noradrenalina en ascenso (≈0,25-0,5 µg/kg/min): sumar vasopresina; después, adrenalina."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 67 años en su quinto día posoperatorio de prótesis de cadera, derivado por el traumatólogo por disnea súbita e hipotensión. PA 78/50 mmHg, FC 124 lpm, yugulares ingurgitadas, pulmones sin crépitos, extremidades frías. Lactato 4,6 mmol/L. ¿Qué examen solicita primero para identificar el tipo de shock?",
+      "alternativas": [
+        {
+          "texto": "Ecocardiografía a pie de cama",
+          "explicacion": "Correcta. Si el examen no aclara el tipo de shock, la ecocardiografía es la modalidad inicial preferida antes que técnicas invasivas."
+        },
+        {
+          "texto": "Catéter de arteria pulmonar",
+          "explicacion": "Se reserva para pacientes complejos o refractarios; no es la primera evaluación."
+        },
+        {
+          "texto": "Medición aislada de la PVC",
+          "explicacion": "Un valor aislado de PVC no basta para tipificar el shock ni guiar el manejo."
+        },
+        {
+          "texto": "Termodilución transpulmonar",
+          "explicacion": "Es monitorización avanzada para shock grave o complejo, no el primer examen."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Identification of the type of shock",
+        "respaldo": "Cuando se necesita evaluación hemodinámica, se sugiere la ecocardiografía como modalidad preferida para evaluar inicialmente el tipo de shock, en vez de tecnologías más invasivas. ESICM 2025 mantiene esta sugerencia.",
+        "cita": "echocardiography is the preferred modality to initially evaluate the type of shock as opposed to more invasive technologies",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "Shock de tipo incierto: ecocardiografía primero (busca VD dilatado, taponamiento, falla de bomba, hipovolemia)."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 72 años con neumonía y shock séptico. Tras volumen adecuado (elevación pasiva de piernas sin aumento del volumen sistólico) y noradrenalina 0,2 µg/kg/min, la PAM es 68 mmHg. Persiste llene capilar de 5 s, lactato 4,5 mmol/L en ascenso y ScvO2 de 55%. Ecocardiografía: FEVI 25%, sin derrame pericárdico. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Subir la noradrenalina para lograr PAM de 80 mmHg",
+          "explicacion": "No se recomienda una meta inicial más alta; el problema es el flujo, no la presión."
+        },
+        {
+          "texto": "Agregar dobutamina a la noradrenalina",
+          "explicacion": "Correcta. Disfunción cardíaca con hipoperfusión persistente pese a volumen y PAM adecuados: dobutamina sumada a noradrenalina (o adrenalina sola)."
+        },
+        {
+          "texto": "Nuevo bolo de cristaloide de 30 mL/kg",
+          "explicacion": "No responde a volumen: la elevación pasiva de piernas no aumentó el volumen sistólico."
+        },
+        {
+          "texto": "Agregar levosimendán",
+          "explicacion": "SSC sugiere no usar levosimendán en esta situación."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 60-62",
+        "respaldo": "En shock séptico con disfunción cardíaca e hipoperfusión persistente pese a volumen y presión adecuados, se sugiere agregar dobutamina a la noradrenalina o usar adrenalina sola, y no usar levosimendán.",
+        "cita": "we “suggest” adding dobutamine to norepinephrine or using epinephrine alone",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Disfunción cardíaca séptica con hipoperfusión: dobutamina + noradrenalina, o adrenalina sola; no levosimendán."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 81 años, sin hipertensión previa, en shock séptico por colecistitis ya drenada. Con noradrenalina 0,08 µg/kg/min tiene PAM de 62 mmHg, llene capilar 2 s, diuresis 0,8 mL/kg/h y lactato de 3,1 a 1,9 mmol/L en 6 h. Según SSC 2026, la conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Subir la noradrenalina hasta PAM de 75 mmHg",
+          "explicacion": "En ≥65 años no se sugieren metas más altas; además la perfusión ya mejoró."
+        },
+        {
+          "texto": "Agregar vasopresina",
+          "explicacion": "La dosis de noradrenalina es baja y la PAM está en el rango sugerido."
+        },
+        {
+          "texto": "Bolo de cristaloide de 30 mL/kg",
+          "explicacion": "La perfusión se normalizó; más volumen arriesga sobrecarga."
+        },
+        {
+          "texto": "Mantener la dosis actual de noradrenalina",
+          "explicacion": "Correcta. En shock séptico de ≥65 años se sugiere una PAM inicial de 60-65 mmHg, y este paciente la cumple con buena perfusión."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 14",
+        "respaldo": "En adultos de 65 años o más con shock séptico se sugiere un rango inicial de PAM de 60-65 mmHg en vez de rangos más altos.",
+        "cita": "For adults with septic shock 65 years old or older, we “suggest” an initial MAP range of 60–65 mmHg",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Shock séptico en ≥65 años: PAM inicial 60-65 mmHg (SSC 2026)."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "uci-shock-drogas-vasoactivas-e01",
+      "tipo": "vf",
+      "afirmacion": "En el shock séptico se sugiere iniciar el vasopresor por vía periférica en vez de esperar a tener un catéter venoso central.",
+      "verdadero": true,
+      "explicacion": "Retrasar el vasopresor para instalar un CVC no se justifica; se usa una vía periférica de buena calidad con vigilancia de extravasación.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 12",
+        "respaldo": "Se sugiere iniciar vasopresores por vía periférica para restaurar la PAM en vez de retrasarlos hasta asegurar un acceso venoso central.",
+        "cita": "we “suggest” starting vasopressors peripherally to restore mean arterial pressure rather than delaying initiation until central venous access is secured",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "No retrasar el vasopresor por falta de CVC."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-e02",
+      "tipo": "vf",
+      "afirmacion": "La vasopresina se titula según la PAM, como la noradrenalina.",
+      "verdadero": false,
+      "explicacion": "Falso. La vasopresina se usa en dosis fija (habitualmente 0,03 U/min), sin titular según respuesta.",
+      "fuente": {
+        "ref": "ssc2021",
+        "seccion": "Rationale de vasopresores (vasopresina)",
+        "respaldo": "A diferencia de la mayoría de los vasopresores, la vasopresina no se titula según respuesta; se administra en dosis fija.",
+        "cita": "Unlike most vasopressors, vasopressin is not titrated to response",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/"
+      },
+      "puntoClave": "Vasopresina = dosis fija, no titulada."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-e03",
+      "tipo": "vf",
+      "afirmacion": "En shock séptico con disfunción cardíaca y taquiarritmia, se prefiere noradrenalina sobre adrenalina como vasopresor inicial.",
+      "verdadero": true,
+      "explicacion": "Con taquiarritmia o taquicardia sinusal marcada se prefiere noradrenalina; con bradiarritmia o bradicardia, adrenalina.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 58",
+        "respaldo": "En shock séptico con disfunción cardíaca se sugiere noradrenalina o adrenalina como primera línea; la noradrenalina puede preferirse con taquiarritmia y la adrenalina con bradiarritmia.",
+        "cita": "Norepinephrine may be preferred in patients with tachyarrhythmia or significant sinus tachycardia",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Disfunción cardíaca séptica: taquicardia → noradrenalina; bradicardia → adrenalina."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-e04",
+      "tipo": "vf",
+      "afirmacion": "En shock séptico con disfunción cardíaca, la dobutamina puede reemplazar a la noradrenalina en un paciente que necesita vasopresor para mantener la PAM.",
+      "verdadero": false,
+      "explicacion": "Falso. Si se necesita vasopresor para la PAM, el inótropo se agrega al vasopresor, no lo reemplaza, por el riesgo de vasodilatación e hipotensión.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 60 (remark)",
+        "respaldo": "En pacientes que requieren vasopresores para mantener la PAM en meta, los inótropos deben usarse además de los vasopresores, no en su lugar.",
+        "cita": "inotropes should be used in addition to (not instead of) vasopressors",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "El inótropo se suma al vasopresor, nunca lo reemplaza."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-e05",
+      "tipo": "cifra",
+      "texto": "SSC 2021 considera razonable agregar vasopresina cuando la noradrenalina está en ___ µg/kg/min.",
+      "correcta": "0,25-0,5",
+      "distractores": [
+        "0,05-0,1",
+        "1-2",
+        "0,01-0,03"
+      ],
+      "explicacion": "El umbral exacto varió entre estudios; en el panel SSC 2026 la mediana de inicio fue 0,3 µg/kg/min.",
+      "fuente": {
+        "ref": "ssc2021",
+        "seccion": "Rationale de vasopresores (vasopresina)",
+        "respaldo": "Parece razonable iniciar vasopresina cuando la dosis de noradrenalina está entre 0,25 y 0,5 µg/kg/min.",
+        "cita": "Starting vasopressin when norepinephrine dose is in the range of 0.25–0.5 μg/kg/min seems sensible",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/"
+      },
+      "puntoClave": "Vasopresina con noradrenalina de 0,25-0,5 µg/kg/min."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-e06",
+      "tipo": "cifra",
+      "texto": "En shock séptico en personas de 65 años o más, SSC 2026 sugiere una PAM inicial de ___ mmHg.",
+      "correcta": "60-65",
+      "distractores": [
+        "65-70",
+        "70-75",
+        "80-85"
+      ],
+      "explicacion": "Es una sugerencia nueva de 2026; para el resto de los adultos la meta inicial sigue siendo 65 mmHg.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 14",
+        "respaldo": "En adultos de 65 años o más con shock séptico se sugiere una PAM inicial de 60-65 mmHg en vez de rangos más altos.",
+        "cita": "For adults with septic shock 65 years old or older, we “suggest” an initial MAP range of 60–65 mmHg",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "≥65 años: PAM 60-65 mmHg; resto: 65 mmHg."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-e07",
+      "tipo": "cifra",
+      "texto": "ESICM define hipotensión como PAS <90 mmHg, PAM <65 mmHg o una caída ≥___ mmHg desde la basal.",
+      "correcta": "40",
+      "distractores": [
+        "20",
+        "30",
+        "50"
+      ],
+      "explicacion": "Aun así, la hipotensión no es requisito para diagnosticar shock.",
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Hypotension and shock",
+        "respaldo": "La hipotensión se define como PAS <90 mmHg, PAM <65 mmHg o caída ≥40 mmHg desde la basal, y no se exige para definir shock.",
+        "cita": "or mean arterial pressure (MAP) of <65 mmHg, or a decrease of ≥40 mmHg from baseline",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "Hipotensión: PAS <90, PAM <65 o caída ≥40 mmHg."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada tipo de shock con su mecanismo o causa.",
+      "pares": [
+        [
+          "Hipovolémico",
+          "Pérdida de volumen circulante"
+        ],
+        [
+          "Cardiogénico",
+          "Falla de bomba o arritmia mayor"
+        ],
+        [
+          "Obstructivo",
+          "Neumotórax a tensión"
+        ],
+        [
+          "Distributivo",
+          "Anafilaxia"
+        ]
+      ],
+      "explicacion": "Los mecanismos pueden combinarse; el obstructivo incluye TEP, neumotórax a tensión y taponamiento, y el distributivo sepsis, anafilaxia y lesión medular.",
+      "fuente": {
+        "ref": "esicm2014",
+        "seccion": "Pathophysiology and features of shock",
+        "respaldo": "Los cuatro mecanismos son pérdida de volumen, falla de bomba, obstrucción (TEP, neumotórax a tensión, taponamiento) y pérdida del tono vascular (sepsis, anafilaxia, lesión medular).",
+        "cita": "The third is an obstruction due to pulmonary embolism, tension pneumothorax or cardiac tamponade",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4239778/"
+      },
+      "puntoClave": "Obstructivo: TEP, neumotórax a tensión, taponamiento."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco con su característica.",
+      "pares": [
+        [
+          "Noradrenalina",
+          "Predominio α1, β1 leve"
+        ],
+        [
+          "Vasopresina",
+          "Receptores V1, dosis fija"
+        ],
+        [
+          "Adrenalina",
+          "Sube el lactato por β2"
+        ],
+        [
+          "Levosimendán",
+          "SSC sugiere no usarlo"
+        ]
+      ],
+      "explicacion": "La noradrenalina vasocontrae con poco efecto en la frecuencia cardíaca; la vasopresina actúa por receptores V1 sin titulación; la adrenalina eleva el lactato por β2.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Rationale de vasopresores e inótropos",
+        "respaldo": "La noradrenalina actúa sobre todo en receptores α1 con vasoconstricción potente y efecto β1 leve; la adrenalina estimula β1, β2 y α1 y eleva el lactato; se sugiere no usar levosimendán.",
+        "cita": "Norepinephrine acts predominantly on alpha-1 receptors, producing strong vasoconstriction",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Noradrenalina α1; vasopresina V1; adrenalina β1-β2-α1."
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el escalamiento vasoactivo en shock séptico según SSC 2026.",
+      "pasos": [
+        "Bolo inicial de cristaloide",
+        "Noradrenalina si persiste la hipotensión",
+        "Agregar vasopresina si la noradrenalina sigue subiendo",
+        "Agregar adrenalina si la PAM sigue baja"
+      ],
+      "explicacion": "En shock inestable el vasopresor puede iniciarse junto con el volumen. Sin vasopresina disponible, la adrenalina se agrega directamente a la noradrenalina.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 11, 53, 56 y 57",
+        "respaldo": "Se sugiere bolo de cristaloide seguido de vasopresor si persiste la hipotensión, noradrenalina de primera línea, agregar vasopresina con dosis crecientes y luego adrenalina si la PAM sigue insuficiente.",
+        "cita": "For adults with septic shock and inadequate MAP levels despite norepinephrine and vasopressin, we “suggest” adding epinephrine",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Cristaloide → noradrenalina → vasopresina → adrenalina."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "uci-shock-drogas-vasoactivas-t01",
+      "frente": "¿Cuáles son los cuatro tipos de shock y cuál es hiperdinámico?",
+      "reverso": "Hipovolémico, cardiogénico y obstructivo (bajo flujo); distributivo (gasto cardíaco habitualmente alto).",
+      "ref": "esicm2014"
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-t02",
+      "frente": "¿Cuáles son las tres ventanas clínicas de hipoperfusión?",
+      "reverso": "Piel (fría, moteada, llene lento), riñón (diuresis <0,5 mL/kg/h) y cerebro (confusión, obnubilación).",
+      "ref": "esicm2014"
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-t03",
+      "frente": "¿Primera modalidad de imagen para tipificar el shock?",
+      "reverso": "Ecocardiografía, antes que catéter de arteria pulmonar o termodilución (ESICM 2014 y 2025).",
+      "ref": "esicm2025"
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-t04",
+      "frente": "¿Dosis de vasopresina en shock séptico y su riesgo?",
+      "reverso": "0,03 U/min fija; dosis mayores producen isquemia cardíaca, digital y esplácnica.",
+      "ref": "ssc2021"
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-t05",
+      "frente": "¿Qué agregar si la PAM no sube con noradrenalina y vasopresina?",
+      "reverso": "Adrenalina. Si no hay vasopresina, la adrenalina se suma directo a la noradrenalina (SSC 2026).",
+      "ref": "ssc2026"
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-t06",
+      "frente": "¿Efecto de la adrenalina según la dosis?",
+      "reverso": "Dosis bajas: β1, sube el gasto y baja la resistencia; dosis altas: también sube la resistencia vascular.",
+      "ref": "ssc2021"
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-t07",
+      "frente": "¿Qué sugiere SSC 2026 no usar en shock séptico?",
+      "reverso": "Terlipresina, levosimendán y betabloqueadores EV. Azul de metileno y midodrina: evidencia insuficiente.",
+      "ref": "ssc2026"
+    },
+    {
+      "id": "uci-shock-drogas-vasoactivas-t08",
+      "frente": "¿Cuándo instalar línea arterial y CVC en shock?",
+      "reverso": "Si no responde a la terapia inicial o requiere infusión de vasopresor (ESICM 2014).",
+      "ref": "esicm2014"
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "id": "uci-sepsis-shock-septico",
+  "especialidad": "Medicina intensiva",
+  "tema": "Sepsis y shock séptico",
+  "orden": 1,
+  "fuentes": [
+    {
+      "id": "ssc2026",
+      "sociedad": "SCCM/ESICM (Surviving Sepsis Campaign)",
+      "guia": "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2026 (Intensive Care Med 2026; publicada también en Crit Care Med)",
+      "anio": 2026,
+      "url": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+    },
+    {
+      "id": "ssc2021",
+      "sociedad": "SCCM/ESICM (Surviving Sepsis Campaign)",
+      "guia": "Surviving Sepsis Campaign: international guidelines for management of sepsis and septic shock 2021 (Intensive Care Med 2021;47:1181-1247). Se usa solo para recomendaciones que la versión 2026 mantuvo sin cambios y remite a 2021",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/"
+    },
+    {
+      "id": "sepsis3",
+      "sociedad": "SCCM/ESICM (Sepsis-3 Task Force)",
+      "guia": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3). JAMA 2016;315(8):801-810",
+      "anio": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La sepsis es una disfunción orgánica que amenaza la vida, causada por una respuesta desregulada del huésped a la infección. Lo que la separa de una infección simple es esa respuesta aberrante más la disfunción de órganos. La respuesta del huésped activa desde el inicio mecanismos proinflamatorios y antiinflamatorios, y altera vías no inmunológicas: cardiovascular, neuronal, autonómica, hormonal, bioenergética, metabólica y de la coagulación. La disfunción orgánica, incluso grave, ocurre sin gran muerte celular, lo que explica que pueda revertir. El cuadro depende del patógeno y del huésped (edad, comorbilidades, genética) y cambia en el tiempo. El shock séptico es el subgrupo con alteraciones circulatorias y celulares o metabólicas tan profundas que la mortalidad hospitalaria supera el 40%; el lactato elevado marca esa disfunción celular.",
+      "esquema": [
+        "Infección + respuesta desregulada del huésped (pro y antiinflamatoria, con alteración de vías no inmunológicas)",
+        "Disfunción orgánica: alza aguda del SOFA ≥2 puntos (mortalidad hospitalaria ~10%)",
+        "Shock séptico: vasopresor para PAM ≥65 mmHg y lactato >2 mmol/L pese a volumen adecuado (mortalidad >40%)"
+      ],
+      "fuente": "sepsis3",
+      "seccion": "Background, Box 3 y definición de shock séptico"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Sepsis (Sepsis-3): disfunción orgánica por respuesta desregulada a la infección, identificada como alza aguda del SOFA total ≥2 puntos atribuible a la infección. Si no se conoce disfunción previa, el SOFA basal se asume en 0.",
+        "Shock séptico (Sepsis-3): hipotensión persistente que requiere vasopresores para mantener PAM ≥65 mmHg y lactato >2 mmol/L (18 mg/dL) pese a reanimación con volumen adecuada.",
+        "El término \"sepsis severa\" quedó obsoleto. Los criterios SIRS (fiebre, leucocitosis) siguen ayudando a sospechar infección, pero no definen sepsis.",
+        "qSOFA (≥2 de: FR ≥22/min, alteración del estado mental, PAS ≤100 mmHg) identifica fuera de la UCI a infectados con mayor riesgo de muerte o de UCI prolongada; no es una definición de sepsis.",
+        "Tamizaje en el hospital (SSC 2026, fuerte): usar NEWS, NEWS2, MEWS o SIRS antes que qSOFA como herramienta única, porque qSOFA es poco sensible. Un qSOFA positivo igual debe alertar.",
+        "La sepsis es un diagnóstico clínico: no se confirma ni se descarta con un biomarcador o examen único (SSC 2026).",
+        "SSC 2026 gradúa la sospecha en sepsis definida, probable, posible o improbable; esa categoría define el plazo del antibiótico.",
+        "Hipoperfusión inducida por sepsis: hipotensión (PAM <65 mmHg, PAS <90 mmHg o PAS muy bajo la basal) o lactato elevado. El lactato intermedio (>2 y <4 mmol/L) también se asocia a mayor mortalidad."
+      ],
+      "fuente": ["sepsis3", "ssc2026"],
+      "seccion": "Sepsis-3 Box 3 y Box 4; SSC 2026 recomendaciones 4, 5 y 10, y Tabla 3"
+    },
+    "estudio": {
+      "puntos": [
+        "Hemocultivos lo antes posible e idealmente antes del antimicrobiano, sin retrasarlo (SSC 2026, fuerte). Habitualmente 2 sets de sitios distintos con 10 mL por frasco. Los antimicrobianos previos bajan el rendimiento.",
+        "Repetir hemocultivos para confirmar negativización en bacteriemia por S. aureus, S. lugdunensis y Candida.",
+        "Lactato en toda sepsis posible, probable o definida (débil) y lactato seriado para guiar la reanimación si estaba elevado.",
+        "Procalcitonina: no usarla para decidir el inicio del antimicrobiano (basta la evaluación clínica); sí sirve, junto con la clínica, para decidir cuándo suspenderlo.",
+        "Respuesta a volumen: preferir medidas dinámicas (elevación pasiva de piernas o bolo, midiendo volumen sistólico, su variación o la variación de presión de pulso) sobre el examen físico o medidas estáticas. El diámetro de la vena cava refleja la PVC y comparte sus limitaciones.",
+        "Presión arterial invasiva o no invasiva (débil). Línea arterial si hay vasopresores en dosis intermedias a altas, en aumento o múltiples, o mediciones no invasivas inconsistentes."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Hemocultivos (2 sets)", "Agente y sensibilidad; tomarlos antes del antimicrobiano sin retrasarlo"],
+          ["Lactato", ">2 mmol/L: criterio de shock séptico con vasopresor; seriado para guiar la reanimación"],
+          ["Cultivos e imagen del foco", "Foco anatómico que requiera control precoz (idealmente <6 h)"],
+          ["Procalcitonina", "Solo para apoyar la suspensión del antimicrobiano, no su inicio"],
+          ["SOFA (PaFi, plaquetas, bilirrubina, PAM/vasopresor, Glasgow, creatinina o diuresis)", "Alza aguda ≥2 puntos = disfunción orgánica"],
+          ["Llene capilar", "Complemento de otras medidas de perfusión durante la reanimación"],
+          ["Medidas dinámicas (elevación pasiva de piernas, VPP)", "Respuesta a volumen antes de dar más fluidos"]
+        ]
+      },
+      "fuente": "ssc2026",
+      "seccion": "Recomendaciones 7, 8, 22, 40, 42, 49, 51 y 52"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Sepsis y shock séptico son emergencias: el tratamiento y la reanimación empiezan de inmediato.",
+        "Antimicrobiano: en shock (posible, probable o definido) y en sepsis probable o definida sin shock, de inmediato e idealmente dentro de 1 h (fuerte). En sepsis posible sin shock, evaluación rápida y, si la sospecha persiste, antimicrobiano dentro de 3 h. Con baja probabilidad de infección y sin shock, diferirlo y vigilar.",
+        "Cobertura empírica de multirresistentes solo con alto riesgo (colonización o infección previa por ese agente, antibióticos de amplio espectro o internación prolongados en unidad con alta prevalencia). Sin antifúngico empírico de rutina; sin cobertura anaeróbica si no hay factores de riesgo.",
+        "Betalactámicos en infusión prolongada tras una dosis de carga (SSC 2026, fuerte).",
+        "Control de foco precoz, idealmente dentro de 6 h del diagnóstico.",
+        "Fluidos: al menos 30 mL/kg de cristaloide EV en las primeras 3 h si hay hipoperfusión o shock (SSC 2026, débil; ESICM 2025 sugiere hasta 30 mL/kg), con peso real, o peso ajustado o ideal si IMC >30, y reevaluación frecuente.",
+        "Cristaloides como primera línea (fuerte); balanceados antes que SF 0,9% (débil; SF 0,9% si hay TEC). Albúmina no de rutina: considerarla si ya recibió grandes volúmenes o tiene cirrosis. No almidones (fuerte) ni gelatinas.",
+        "Vasopresor si la hipotensión persiste tras el bolo inicial (en shock inestable, junto con los fluidos). Iniciarlo por vía periférica en vez de esperar el CVC.",
+        "Meta inicial de PAM 65 mmHg (fuerte). En ≥65 años, SSC 2026 sugiere un rango inicial de 60-65 mmHg.",
+        "Noradrenalina de primera línea. Con noradrenalina en dosis crecientes, agregar vasopresina; si la PAM sigue baja, agregar adrenalina. SSC 2021 describía iniciar vasopresina con noradrenalina de 0,25-0,5 µg/kg/min; SSC 2026 no fija umbral (mediana de práctica del panel: 0,3 µg/kg/min). No terlipresina, no betabloqueadores.",
+        "Shock séptico con disfunción cardíaca: noradrenalina o adrenalina como primer vasopresor (SSC 2026). Si persiste la hipoperfusión pese a volumen y PAM adecuados: agregar dobutamina a la noradrenalina o usar adrenalina sola. No levosimendán.",
+        "Corticoides EV en shock séptico (débil): hidrocortisona 200 mg/día (50 mg EV c/6 h o infusión). SSC 2021 la indicaba con noradrenalina o adrenalina ≥0,25 µg/kg/min por al menos 4 h; SSC 2026 no fija dosis de vasopresor ni plazo para iniciarla. Sin beneficio adicional sobre 260 mg/día ni en sepsis sin shock.",
+        "Transfusión restrictiva (fuerte): umbral habitual de Hb 7 g/dL, salvo isquemia miocárdica aguda, hipoxemia grave o hemorragia (SSC 2021).",
+        "Insulina desde glicemia ≥180 mg/dL. Profilaxis de TEV farmacológica con HBPM sobre heparina no fraccionada. IBP si hay riesgo de hemorragia digestiva. Nutrición enteral precoz (<72 h).",
+        "Bicarbonato: no para mejorar la hemodinamia en acidosis láctica; sí sugerido si pH ≤7,2 con LRA AKIN 2-3. Sin vitamina C, inmunoglobulinas ni técnicas de purificación sanguínea.",
+        "SDRA por sepsis: volumen corriente 6 mL/kg de peso ideal, presión meseta ≤30 cmH2O, PEEP alta y prono >12 h/día en SDRA moderado a grave."
+      ],
+      "algoritmo": [
+        { "paso": "Tamizaje con NEWS/NEWS2/MEWS/SIRS; graduar la sospecha (definida, probable, posible) y buscar shock" },
+        { "si": "Shock, o sepsis probable o definida", "entonces": "Hemocultivos y antimicrobiano de inmediato, idealmente <1 h", "sino": "Sepsis posible sin shock: evaluación rápida y antimicrobiano dentro de 3 h si persiste la sospecha" },
+        { "si": "Hipotensión o lactato elevado", "entonces": "Cristaloide balanceado ≥30 mL/kg en 3 h, con reevaluación frecuente", "sino": "Vigilar perfusión y lactato" },
+        { "si": "Hipotensión persiste tras el bolo", "entonces": "Noradrenalina (periférica si aún no hay CVC), meta PAM 65 mmHg", "sino": "Más fluidos solo guiados por medidas dinámicas y llene capilar" },
+        { "si": "Noradrenalina en dosis crecientes", "entonces": "Agregar vasopresina, luego adrenalina si la PAM sigue baja; hidrocortisona 200 mg/día" },
+        { "paso": "Control de foco idealmente <6 h; desescalar con cultivos y reevaluar a diario" }
+      ],
+      "fuente": ["ssc2026", "ssc2021"],
+      "seccion": "SSC 2026 recomendaciones 9-29, 33, 43-47, 53-64, 71-79, 87-99; SSC 2021 recomendación 61 y remarks de corticoides y vasopresina"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Lactato seriado si estaba elevado; individualizar los fluidos tras los bolos iniciales en vez de seguir hasta normalizar el lactato.",
+        "Reevaluar a diario y buscar diagnósticos alternativos; suspender el antimicrobiano empírico si se demuestra o sospecha fuertemente otra causa.",
+        "Desescalar con diagnóstico microbiológico y antibiograma (fuerte), y también cuando los cultivos finales son negativos (débil).",
+        "Con buen control de foco, preferir cursos más cortos; usar procalcitonina más la clínica si la duración óptima no está clara.",
+        "Tras la fase aguda de reanimación, retiro activo de fluidos (diuréticos y, si no bastan, ultrafiltración).",
+        "Conversar objetivos de cuidado y pronóstico con el paciente o la familia.",
+        "Al alta: conciliación de fármacos, evaluación física, cognitiva y emocional, rehabilitación física si estuvo >48 h en ventilación mecánica y apoyo de salud mental."
+      ],
+      "fuente": "ssc2026",
+      "seccion": "Recomendaciones 35-40, 51, 89, 100 y 111-128"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "uci-sepsis-shock-septico-01",
+      "enunciado": "Según Sepsis-3, ¿cómo se identifica clínicamente la disfunción orgánica que define la sepsis en un paciente con infección?",
+      "alternativas": [
+        { "texto": "Dos o más criterios SIRS", "explicacion": "SIRS refleja una respuesta del huésped que muchas veces es adaptativa; Sepsis-3 lo dejó fuera de la definición." },
+        { "texto": "qSOFA ≥2 puntos", "explicacion": "qSOFA identifica infectados con mayor riesgo de mala evolución, pero no es la definición de sepsis." },
+        { "texto": "Lactato >4 mmol/L", "explicacion": "El lactato no forma parte de la definición de sepsis; >2 mmol/L con vasopresor define shock séptico." },
+        { "texto": "Alza aguda del SOFA total ≥2 puntos atribuible a la infección", "explicacion": "Es la operacionalización de Sepsis-3; el SOFA basal se asume 0 si no hay disfunción previa conocida." },
+        { "texto": "Hipotensión que requiere vasopresores", "explicacion": "Es parte del criterio de shock séptico, un subgrupo de la sepsis." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "sepsis3",
+        "seccion": "Box 3",
+        "respaldo": "Sepsis-3 define la disfunción orgánica como un cambio agudo del SOFA total de 2 o más puntos a consecuencia de la infección, y asume un SOFA basal de 0 si no hay disfunción previa conocida.",
+        "cita": "Organ dysfunction can be identified as an acute change in total SOFA score ≥2 points consequent to the infection.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/"
+      },
+      "puntoClave": "Sepsis-3: disfunción orgánica = alza aguda del SOFA ≥2 puntos por la infección."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-02",
+      "enunciado": "Mujer de 70 años con colangitis. Tras 30 mL/kg de cristaloide requiere noradrenalina para mantener PAM de 65 mmHg. Según Sepsis-3, ¿qué dato adicional se necesita para catalogarla como shock séptico?",
+      "alternativas": [
+        { "texto": "Hemocultivos positivos", "explicacion": "La definición no exige confirmación microbiológica." },
+        { "texto": "Lactato >2 mmol/L pese a volumen adecuado", "explicacion": "Vasopresor para PAM ≥65 mmHg más lactato >2 mmol/L sin hipovolemia definen el shock séptico." },
+        { "texto": "Lactato >4 mmol/L al ingreso", "explicacion": "El umbral de Sepsis-3 es >2 mmol/L (18 mg/dL), no 4." },
+        { "texto": "qSOFA de 3 puntos", "explicacion": "qSOFA es una herramienta pronóstica, no un criterio de shock." },
+        { "texto": "Diuresis <0,5 mL/kg/h por 6 h", "explicacion": "Es un dato de disfunción renal, no el criterio de shock séptico." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "sepsis3",
+        "seccion": "Box 3 (shock séptico)",
+        "respaldo": "El shock séptico se identifica por hipotensión persistente que requiere vasopresores para mantener PAM ≥65 mmHg y lactato >2 mmol/L (18 mg/dL) pese a volumen adecuado; con estos criterios la mortalidad hospitalaria supera el 40%.",
+        "cita": "persisting hypotension requiring vasopressors to maintain MAP ≥65 mm Hg and having a serum lactate level >2 mmol/L",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/"
+      },
+      "puntoClave": "Shock séptico = vasopresor para PAM ≥65 mmHg + lactato >2 mmol/L pese a volumen adecuado."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-03",
+      "enunciado": "Un hospital quiere implementar el tamizaje de sepsis en sus salas de medicina. ¿Qué recomienda la Surviving Sepsis Campaign 2026?",
+      "alternativas": [
+        { "texto": "qSOFA como herramienta única, por su simplicidad", "explicacion": "qSOFA tiene baja sensibilidad; la guía recomienda no usarlo como herramienta única de tamizaje." },
+        { "texto": "Procalcitonina en todo paciente con fiebre", "explicacion": "La sepsis es un diagnóstico clínico y ningún biomarcador aislado la confirma o descarta." },
+        { "texto": "NEWS, NEWS2, MEWS o SIRS en vez de qSOFA como herramienta única", "explicacion": "Recomendación fuerte: son más sensibles que qSOFA para detectar sepsis." },
+        { "texto": "SOFA completo diario a todos los hospitalizados", "explicacion": "El SOFA operacionaliza la disfunción orgánica, pero no es la herramienta de tamizaje recomendada." },
+        { "texto": "Lactato de rutina a todo paciente que ingresa", "explicacion": "El lactato se sugiere ante sepsis posible, probable o definida, no como tamizaje universal." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 4 (tamizaje en el hospital)",
+        "respaldo": "En pacientes hospitalizados agudamente enfermos, se recomienda usar NEWS, NEWS2, MEWS o SIRS antes que qSOFA como herramienta única de tamizaje de sepsis (recomendación fuerte, certeza moderada).",
+        "cita": "we “recommend” using NEWS, NEW2, MEWS, or SIRS over qSOFA as a single tool to screen for sepsis",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Tamizaje de sepsis: NEWS/NEWS2/MEWS/SIRS antes que qSOFA como herramienta única."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-04",
+      "enunciado": "Hombre de 59 años con fiebre y confusión leve, PA 128/74 mmHg, lactato 1,6 mmol/L. La neumonía es posible, pero también se plantea una causa no infecciosa. Según SSC 2026, ¿cuál es el plazo para el antimicrobiano?",
+      "alternativas": [
+        { "texto": "Inmediato, idealmente dentro de 1 hora en todos los casos", "explicacion": "El plazo de 1 h corresponde a shock o a sepsis probable o definida." },
+        { "texto": "Diferirlo 24 h hasta tener cultivos", "explicacion": "Solo se difiere si la probabilidad de infección es baja; aquí la sepsis es posible." },
+        { "texto": "Iniciarlo solo si la procalcitonina está elevada", "explicacion": "La guía sugiere decidir el inicio con la evaluación clínica, sin procalcitonina." },
+        { "texto": "Dentro de 6 horas, junto con el control de foco", "explicacion": "6 h es el plazo ideal del control de foco, no del antimicrobiano." },
+        { "texto": "Estudio rápido y, si persiste la sospecha, dentro de 3 horas", "explicacion": "En sepsis posible sin shock se sugiere un período acotado de estudio rápido y antimicrobiano dentro de 3 h si la sospecha persiste." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 16-20 (momento del antimicrobiano)",
+        "respaldo": "En sepsis posible sin shock se sugiere un período acotado de investigación rápida y, si persiste la sospecha de infección, administrar el antimicrobiano dentro de 3 h desde la primera sospecha. En shock o sepsis probable o definida, de inmediato, idealmente en 1 h.",
+        "cita": "a time-limited course of rapid investigation and if concern for infection persists, the administration of antimicrobial therapy within 3 h",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Sepsis posible sin shock: estudio rápido y antimicrobiano dentro de 3 h; shock o sepsis probable: <1 h."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-05",
+      "enunciado": "Mujer de 64 años con shock séptico de foco urinario, sin traumatismo encéfalo craneano ni cirrosis. ¿Qué fluido sugiere la SSC 2026 para la reanimación inicial?",
+      "alternativas": [
+        { "texto": "Cristaloide balanceado, como Ringer lactato", "explicacion": "Se sugiere sobre el SF 0,9% (certeza moderada): probablemente menos mortalidad y menos terapia de reemplazo renal." },
+        { "texto": "Suero fisiológico 0,9%", "explicacion": "Es aceptable, pero la guía prefiere los balanceados; el SF 0,9% se sugiere si hay TEC." },
+        { "texto": "Albúmina 4% como fluido inicial", "explicacion": "Se sugiere cristaloide solo sobre cristaloide con albúmina; la albúmina se reserva para grandes volúmenes o cirrosis." },
+        { "texto": "Hidroxietilalmidón", "explicacion": "La guía recomienda fuertemente no usar almidones." },
+        { "texto": "Gelatina succinilada", "explicacion": "Se sugiere no usar gelatinas para la reanimación." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 43-47 (tipo de fluido)",
+        "respaldo": "Se recomienda cristaloide como primera línea, y se sugieren cristaloides balanceados sobre SF 0,9% en la reanimación inicial; en TEC se sugiere SF 0,9%. Se recomienda no usar almidones y se sugiere no usar gelatinas.",
+        "cita": "undergoing initial resuscitation, we “suggest” using balanced crystalloids over 0.9% saline",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Reanimación en sepsis: cristaloide balanceado; nunca almidones."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-06",
+      "enunciado": "Hombre de 48 años con shock séptico por peritonitis, ya con noradrenalina. Hipertenso crónico. ¿Qué meta inicial de PAM recomienda la SSC 2026?",
+      "alternativas": [
+        { "texto": "80-85 mmHg por su hipertensión crónica", "explicacion": "Metas más altas no reducen la mortalidad y se asocian a más fibrilación auricular." },
+        { "texto": "≥75 mmHg para proteger la función renal", "explicacion": "La guía no apoya metas más altas que 65 mmHg." },
+        { "texto": "65 mmHg, dentro de un rango razonable de ±5", "explicacion": "Recomendación fuerte: PAM inicial de 65 mmHg sobre metas más altas." },
+        { "texto": "60 mmHg para reducir la exposición a vasopresores", "explicacion": "El rango 60-65 mmHg se sugiere solo en pacientes de 65 años o más." },
+        { "texto": "Sin meta de PAM; guiarse solo por el lactato", "explicacion": "La guía fija una meta inicial de PAM y usa el lactato como complemento." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 13 y 14 (metas de PAM)",
+        "respaldo": "En shock séptico se recomienda una meta inicial de PAM de 65 mmHg sobre metas más altas, con un rango razonable de unos 5 mmHg. En adultos de 65 años o más se sugiere un rango de 60-65 mmHg.",
+        "cita": "we “recommend” an initial MAP target of 65 mmHg over higher MAP targets",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Shock séptico: PAM inicial 65 mmHg (60-65 mmHg en ≥65 años, SSC 2026)."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-07",
+      "enunciado": "Paciente con shock séptico y noradrenalina que hay que subir progresivamente para sostener la PAM. Ecocardiograma con función ventricular normal. ¿Cuál es el paso siguiente que sugiere la SSC 2026?",
+      "alternativas": [
+        { "texto": "Cambiar la noradrenalina por dopamina", "explicacion": "La noradrenalina es de primera línea sobre la dopamina (evidencia de alta certeza)." },
+        { "texto": "Agregar dobutamina", "explicacion": "La dobutamina se reserva para disfunción cardíaca con hipoperfusión persistente." },
+        { "texto": "Agregar terlipresina", "explicacion": "La guía sugiere no usar terlipresina en shock séptico." },
+        { "texto": "Agregar vasopresina", "explicacion": "Ante noradrenalina en dosis crecientes se sugiere agregar vasopresina; si la PAM sigue baja, luego adrenalina." },
+        { "texto": "Agregar esmolol para bajar la frecuencia", "explicacion": "Se sugiere no usar betabloqueadores como tratamiento del shock séptico." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 53-57 (vasopresores)",
+        "respaldo": "En shock séptico con noradrenalina en dosis crecientes se sugiere agregar vasopresina (certeza moderada) y, si la PAM sigue inadecuada pese a ambas, agregar adrenalina.",
+        "cita": "For adults with septic shock on escalating doses of norepinephrine, we “suggest” adding vasopressin",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Noradrenalina en ascenso: agregar vasopresina; luego adrenalina."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-08",
+      "enunciado": "Hombre de 66 años con shock séptico que, tras 5 h, sigue con noradrenalina 0,3 µg/kg/min. ¿Qué corticoide y dosis corresponde según la Surviving Sepsis Campaign 2021?",
+      "alternativas": [
+        { "texto": "Dexametasona 6 mg/día por 10 días", "explicacion": "Es el esquema de otras indicaciones; no es el estudiado en shock séptico." },
+        { "texto": "Metilprednisolona 1 g/día por 3 días", "explicacion": "Dosis altas no aportan beneficio adicional; sobre 260 mg/día de hidrocortisona no hay más beneficio." },
+        { "texto": "Hidrocortisona 200 mg/día EV (50 mg cada 6 h)", "explicacion": "Es la dosis típica; SSC 2021 la iniciaba con noradrenalina ≥0,25 µg/kg/min por al menos 4 h." },
+        { "texto": "Ningún corticoide; solo están indicados en sepsis sin shock", "explicacion": "Es al revés: el beneficio se ve en shock séptico; en sepsis sin shock no hubo efecto favorable." },
+        { "texto": "Hidrocortisona 400 mg/día con fludrocortisona obligatoria", "explicacion": "No hay beneficio sobre 260 mg/día y la fludrocortisona no es obligatoria." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ssc2021",
+        "seccion": "Recomendación de corticoides (remarks)",
+        "respaldo": "El corticoide típico en shock séptico es hidrocortisona EV 200 mg/día, en 50 mg cada 6 h o infusión continua, iniciada con noradrenalina o adrenalina ≥0,25 µg/kg/min al menos 4 h después de comenzar. La SSC 2026 mantiene la sugerencia de corticoides EV en shock séptico.",
+        "cita": "The typical corticosteroid used in adults with septic shock is IV hydrocortisone at a dose of 200 mg/day",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/"
+      },
+      "puntoClave": "Shock séptico con vasopresor sostenido: hidrocortisona 200 mg/día EV."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 72 años, diabética, derivada desde el SAPU por fiebre y disuria de 3 días. Ingresa somnolienta, PA 78/42 mmHg (PAM 54), FC 118/min, FR 26/min, llene capilar 5 s. Lactato 4,6 mmol/L. Se toman hemocultivos, se inicia ceftriaxona y recibe 30 mL/kg de Ringer lactato en 2 h; persiste con PAM 58 mmHg. Aún no tiene catéter venoso central. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Noradrenalina por vía periférica ahora", "explicacion": "Correcta. Si la hipotensión persiste tras el bolo, se inicia vasopresor y se sugiere hacerlo por vía periférica en vez de esperar el CVC." },
+        { "texto": "Otro bolo de 30 mL/kg y reevaluar", "explicacion": "Ya recibió 30 mL/kg y sigue hipotensa; más volumen solo guiado por medidas dinámicas, sin postergar el vasopresor." },
+        { "texto": "Instalar CVC antes de iniciar vasopresor", "explicacion": "Esperar el acceso central retrasa el vasopresor; la guía sugiere iniciarlo por vía periférica." },
+        { "texto": "Dopamina por vía periférica ahora", "explicacion": "La noradrenalina es de primera línea sobre la dopamina." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 11, 12 y 53",
+        "respaldo": "Ante hipotensión inducida por sepsis se sugiere un bolo inicial de cristaloide seguido de vasopresor si la hipotensión persiste, e iniciar los vasopresores por vía periférica en vez de esperar el acceso venoso central. La noradrenalina es el vasopresor de primera línea.",
+        "cita": "we “suggest” starting vasopressors peripherally to restore mean arterial pressure rather than delaying initiation until central venous access is secured",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Hipotensión tras el bolo: noradrenalina de inmediato, por vía periférica si no hay CVC."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 57 años, derivado desde el consultorio por fiebre de 39 °C, calofríos y tos productiva de 2 días. En urgencia: PA 96/58 mmHg, FC 112/min, FR 24/min, SatO2 91% ambiental. Radiografía con condensación basal derecha. Se decide iniciar antimicrobiano de inmediato. ¿Qué examen corresponde solicitar antes de la primera dosis?",
+      "alternativas": [
+        { "texto": "Procalcitonina para decidir si iniciarlo", "explicacion": "Se sugiere decidir el inicio con la evaluación clínica sola, no con procalcitonina." },
+        { "texto": "Hemocultivos, sin retrasar el antimicrobiano", "explicacion": "Correcta. Se recomiendan hemocultivos lo antes posible e idealmente antes del antimicrobiano, sin demorarlo." },
+        { "texto": "Biomarcadores de Candida (β-D-glucano)", "explicacion": "Se sugiere no usarlos para iniciar antifúngicos, y aquí no hay riesgo especial de Candida." },
+        { "texto": "Tomografía de tórax antes del antibiótico", "explicacion": "No debe retrasar el antimicrobiano y no cambia la conducta inicial en una neumonía evidente." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 7 (hemocultivos)",
+        "respaldo": "En sepsis posible, probable o definida se recomienda tomar hemocultivos lo antes posible e idealmente antes del antimicrobiano. Los antimicrobianos previos reducen la positividad, pero los cultivos no deben retrasar el tratamiento.",
+        "cita": "we “recommend” collecting blood cultures as soon as possible and ideally before the administration of antimicrobial therapy",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Hemocultivos antes del antimicrobiano, pero sin retrasarlo."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 61 años con shock séptico por neumonía, en UCI. Recibió 35 mL/kg de cristaloide balanceado. Lleva 6 h con noradrenalina, que se subió de 0,1 a 0,35 µg/kg/min para mantener PAM 65 mmHg. Ecocardiograma: FEVI 60%. Lactato 3,8 mmol/L. Ya recibe hidrocortisona 50 mg c/6 h. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Agregar levosimendán", "explicacion": "Se sugiere no usar levosimendán; además no hay disfunción cardíaca." },
+        { "texto": "Agregar dobutamina", "explicacion": "Los inótropos se reservan para disfunción cardíaca con hipoperfusión persistente; la FEVI es normal." },
+        { "texto": "Agregar azul de metileno", "explicacion": "La evidencia es insuficiente para recomendarlo como rescate." },
+        { "texto": "Agregar vasopresina", "explicacion": "Correcta. Con noradrenalina en dosis crecientes se sugiere agregar vasopresina antes de seguir subiendo la noradrenalina." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 56, 59, 60 y 62",
+        "respaldo": "Con noradrenalina en dosis crecientes se sugiere agregar vasopresina. Los inótropos se sugieren solo con disfunción cardíaca e hipoperfusión persistente, no se sugiere levosimendán, y no hay evidencia suficiente para el azul de metileno.",
+        "cita": "For adults with septic shock on escalating doses of norepinephrine, we “suggest” adding vasopressin",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Noradrenalina en ascenso con función cardíaca normal: agregar vasopresina."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 79 años, derivado desde un ELEAM por tos y somnolencia de 1 día. PA 84/50 mmHg, FC 108/min, FR 28/min, Glasgow 13. Condensación en la radiografía. Creatinina 2,2 mg/dL (basal 0,9), plaquetas 92.000/mm³. Tras 30 mL/kg de cristaloide la PA sube a 116/68 mmHg y se mantiene sin vasopresores. Lactato 3,1 mmol/L. El diagnóstico más probable es:",
+      "alternativas": [
+        { "texto": "Shock séptico", "explicacion": "Exige vasopresor para mantener PAM ≥65 mmHg además del lactato >2 mmol/L; este paciente respondió al volumen." },
+        { "texto": "Sepsis sin shock séptico", "explicacion": "Correcta. Hay infección con disfunción orgánica (renal, hematológica, neurológica, respiratoria = SOFA ≥2), pero sin requerimiento de vasopresor." },
+        { "texto": "Neumonía sin disfunción orgánica", "explicacion": "La creatinina, las plaquetas y el Glasgow muestran disfunción orgánica: el SOFA subió al menos 2 puntos." },
+        { "texto": "Shock hipovolémico por deshidratación", "explicacion": "Hay foco infeccioso evidente con disfunción orgánica; la respuesta al volumen no descarta sepsis." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "sepsis3",
+        "seccion": "Box 3",
+        "respaldo": "La sepsis es disfunción orgánica (alza del SOFA ≥2 puntos) causada por una respuesta desregulada a la infección. El shock séptico requiere además hipotensión persistente con vasopresores para PAM ≥65 mmHg y lactato >2 mmol/L pese a volumen adecuado.",
+        "cita": "persisting hypotension requiring vasopressors to maintain MAP ≥65 mm Hg and having a serum lactate level >2 mmol/L",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/"
+      },
+      "puntoClave": "Sin vasopresor no hay shock séptico, aunque el lactato esté >2 mmol/L."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "uci-sepsis-shock-septico-e01",
+      "tipo": "vf",
+      "afirmacion": "En shock séptico se sugiere iniciar la noradrenalina por vía periférica en vez de retrasarla hasta tener un catéter venoso central.",
+      "verdadero": true,
+      "explicacion": "La guía no define duración, dosis ni calibre de la vía periférica; la mayoría del panel cambia a vía central según dosis y sitio de acceso.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 12",
+        "respaldo": "En shock séptico se sugiere iniciar vasopresores por vía periférica para restaurar la PAM en vez de retrasar su inicio hasta asegurar el acceso venoso central.",
+        "cita": "we “suggest” starting vasopressors peripherally to restore mean arterial pressure rather than delaying initiation until central venous access is secured",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "No esperar el CVC para iniciar el vasopresor."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-e02",
+      "tipo": "vf",
+      "afirmacion": "La SSC 2026 sugiere usar procalcitonina más la evaluación clínica para decidir si iniciar el antimicrobiano en sospecha de sepsis.",
+      "verdadero": false,
+      "explicacion": "Para iniciar basta la evaluación clínica. La procalcitonina más la clínica se sugiere para decidir cuándo suspender el antimicrobiano.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 22 y 40",
+        "respaldo": "Para decidir el inicio del antimicrobiano se sugiere la evaluación clínica sola sobre procalcitonina más clínica. Para decidir la suspensión, cuando la duración óptima no es clara, se sugiere procalcitonina más clínica.",
+        "cita": "we “suggest” using clinical evaluation alone over procalcitonin plus clinical evaluation to decide whether to start antimicrobial therapy",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Procalcitonina: para suspender el antimicrobiano, no para iniciarlo."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-e03",
+      "tipo": "vf",
+      "afirmacion": "En sepsis y shock séptico se recomienda una estrategia transfusional restrictiva, con un umbral habitual de Hb de 7 g/dL.",
+      "verdadero": true,
+      "explicacion": "La decisión no se basa solo en la Hb: se consideran isquemia miocárdica aguda, hipoxemia grave o hemorragia aguda.",
+      "fuente": {
+        "ref": "ssc2021",
+        "seccion": "Recomendación 61 (transfusión de glóbulos rojos)",
+        "respaldo": "Se recomienda una estrategia restrictiva, que típicamente usa un umbral de Hb de 70 g/L (7 g/dL), considerando el estado clínico global. La SSC 2026 mantiene esta recomendación fuerte.",
+        "cita": "A restrictive transfusion strategy typically includes a haemoglobin concentration transfusion trigger of 70 g/L",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8486643/"
+      },
+      "puntoClave": "Sepsis: transfundir con Hb <7 g/dL salvo isquemia, hipoxemia grave o hemorragia."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-e04",
+      "tipo": "vf",
+      "afirmacion": "En todo adulto con shock séptico se sugiere agregar un antifúngico empírico al esquema antibacteriano.",
+      "verdadero": false,
+      "explicacion": "Se sugiere no usar antifúngico empírico de rutina; se considera caso a caso con inmunosupresión, antibióticos u hospitalización prolongados o foco intraabdominal.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 27",
+        "respaldo": "En sepsis o shock séptico se sugiere no usar terapia antifúngica empírica; se considera en pacientes seleccionados con factores de riesgo de infección fúngica.",
+        "cita": "For adults with sepsis or septic shock, we “suggest against” using empirical antifungal therapy",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Antifúngico empírico: no de rutina, solo con factores de riesgo."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-e05",
+      "tipo": "cifra",
+      "texto": "En sepsis o shock séptico se recomienda iniciar insulina con una glicemia ≥ ___ mg/dL.",
+      "correcta": "180",
+      "distractores": ["140", "200", "150"],
+      "explicacion": "Es una recomendación fuerte, mantenida desde la SSC 2021.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 92",
+        "respaldo": "Se recomienda iniciar insulina con glicemia ≥180 mg/dL (10 mmol/L).",
+        "cita": "we “recommend” initiating insulin therapy at a glucose level of ≥ 180 mg/dL (10 mmol/L)",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Insulina en sepsis desde glicemia ≥180 mg/dL."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-e06",
+      "tipo": "cifra",
+      "texto": "Ante hipoperfusión inducida por sepsis o shock séptico se sugiere administrar al menos ___ mL/kg de cristaloide EV en las primeras 3 h.",
+      "correcta": "30",
+      "distractores": ["20", "40", "15"],
+      "explicacion": "Se calcula con el peso real, o con peso ajustado o ideal si el IMC es >30, y exige reevaluación frecuente.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 10",
+        "respaldo": "En hipoperfusión inducida por sepsis o shock séptico se sugiere administrar al menos 30 mL/kg de cristaloide EV en las primeras 3 h, con reevaluación frecuente.",
+        "cita": "we “suggest” administering at least 30 mL/kg of IV crystalloid in the first 3 h",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Volumen inicial: ≥30 mL/kg de cristaloide en 3 h."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-e07",
+      "tipo": "cifra",
+      "texto": "Según SSC 2026, en shock séptico de pacientes de 65 años o más se sugiere un rango inicial de PAM de 60 a ___ mmHg.",
+      "correcta": "65",
+      "distractores": ["70", "75", "80"],
+      "explicacion": "Se basa en el ensayo 65, con menor exposición a vasopresores y mortalidad similar o menor.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendación 14",
+        "respaldo": "En adultos de 65 años o más con shock séptico se sugiere un rango inicial de PAM de 60-65 mmHg sobre rangos más altos.",
+        "cita": "For adults with septic shock 65 years old or older, we “suggest” an initial MAP range of 60–65 mmHg",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "≥65 años: PAM inicial 60-65 mmHg (SSC 2026)."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación del shock séptico con el fármaco que corresponde según la SSC 2026.",
+      "pares": [
+        ["Vasopresor de primera línea", "Noradrenalina"],
+        ["Segundo vasopresor ante noradrenalina creciente", "Vasopresina"],
+        ["Inótropo sumado a noradrenalina", "Dobutamina"],
+        ["Vasopresor que se sugiere no usar", "Terlipresina"]
+      ],
+      "explicacion": "Si la PAM sigue baja pese a noradrenalina y vasopresina, se agrega adrenalina. Con disfunción cardíaca, la alternativa a sumar dobutamina es usar adrenalina sola.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 53-61",
+        "respaldo": "Noradrenalina de primera línea; agregar vasopresina si la noradrenalina va en aumento; con disfunción cardíaca e hipoperfusión persistente, agregar dobutamina a la noradrenalina o usar adrenalina sola; se sugiere no usar terlipresina.",
+        "cita": "we “suggest” adding dobutamine to norepinephrine or using epinephrine alone",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Noradrenalina, luego vasopresina, luego adrenalina; dobutamina si hay disfunción cardíaca."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada intervención con el plazo que propone la SSC 2026.",
+      "pares": [
+        ["Antimicrobiano en shock séptico", "Idealmente dentro de 1 h"],
+        ["Antimicrobiano en sepsis posible sin shock", "Dentro de 3 h"],
+        ["Control de foco", "Idealmente dentro de 6 h"],
+        ["Inicio de nutrición enteral", "Dentro de 72 h"]
+      ],
+      "explicacion": "El ingreso a UCI, cuando se requiere, también se sugiere dentro de 6 h.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 15-18, 24 y 91",
+        "respaldo": "Antimicrobiano idealmente en 1 h en shock; dentro de 3 h en sepsis posible sin shock si persiste la sospecha; control de foco precoz, idealmente dentro de 6 h; nutrición enteral precoz dentro de 72 h.",
+        "cita": "early source control over late source control, ideally within 6 h of diagnosis of sepsis or septic shock",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Plazos: antimicrobiano 1 h (shock) o 3 h (posible); foco 6 h; enteral 72 h."
+    },
+    {
+      "id": "uci-sepsis-shock-septico-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el escalamiento hemodinámico del shock séptico según la SSC 2026.",
+      "pasos": [
+        "Bolo de cristaloide de al menos 30 mL/kg",
+        "Noradrenalina con meta de PAM 65 mmHg",
+        "Agregar vasopresina si la noradrenalina sigue subiendo",
+        "Agregar adrenalina si la PAM sigue baja"
+      ],
+      "explicacion": "En shock inestable el vasopresor puede iniciarse junto con los fluidos. Donde no hay vasopresina, la adrenalina se agrega a la noradrenalina sola.",
+      "fuente": {
+        "ref": "ssc2026",
+        "seccion": "Recomendaciones 10, 11, 13, 56 y 57",
+        "respaldo": "Bolo inicial de cristaloide seguido de vasopresor si la hipotensión persiste, con PAM de 65 mmHg; con noradrenalina creciente se agrega vasopresina y, si la PAM sigue inadecuada, adrenalina.",
+        "cita": "For adults with septic shock and inadequate MAP levels despite norepinephrine and vasopressin, we “suggest” adding epinephrine",
+        "enlace": "https://link.springer.com/article/10.1007/s00134-026-08361-1"
+      },
+      "puntoClave": "Volumen, noradrenalina, vasopresina, adrenalina."
+    }
+  ],
+  "tarjetas": [
+    { "id": "uci-sepsis-shock-septico-t01", "frente": "¿Criterios de qSOFA?", "reverso": "FR ≥22/min, alteración del estado mental y PAS ≤100 mmHg; ≥2 indica mayor riesgo de mala evolución.", "ref": "sepsis3" },
+    { "id": "uci-sepsis-shock-septico-t02", "frente": "¿Mortalidad hospitalaria del shock séptico definido por Sepsis-3?", "reverso": "Mayor de 40%; la de la sepsis (SOFA ≥2) es cercana al 10%.", "ref": "sepsis3" },
+    { "id": "uci-sepsis-shock-septico-t03", "frente": "¿Cómo se administran los betalactámicos en sepsis?", "reverso": "Infusión prolongada (extendida o continua) tras una dosis de carga, sobre bolos (SSC 2026, fuerte).", "ref": "ssc2026" },
+    { "id": "uci-sepsis-shock-septico-t04", "frente": "¿Cuándo usar albúmina en la reanimación de la sepsis?", "reverso": "No de rutina; considerarla tras grandes volúmenes de cristaloide o en cirrosis. Evitarla en TEC.", "ref": "ssc2026" },
+    { "id": "uci-sepsis-shock-septico-t05", "frente": "¿Cuándo se sugiere bicarbonato en shock séptico?", "reverso": "pH ≤7,2 con LRA AKIN 2 o 3; no para mejorar la hemodinamia en la acidosis láctica.", "ref": "ssc2026" },
+    { "id": "uci-sepsis-shock-septico-t06", "frente": "¿Qué heparina se prefiere para profilaxis de TEV en sepsis?", "reverso": "HBPM sobre heparina no fraccionada, sin agregar profilaxis mecánica de rutina.", "ref": "ssc2026" },
+    { "id": "uci-sepsis-shock-septico-t07", "frente": "¿Factores de riesgo para cubrir un multirresistente empíricamente?", "reverso": "Colonización o infección previa por ese agente, antibióticos de amplio espectro prolongados, internación prolongada en unidad con alta prevalencia.", "ref": "ssc2026" },
+    { "id": "uci-sepsis-shock-septico-t08", "frente": "¿Vitamina C, inmunoglobulinas o hemoperfusión en sepsis?", "reverso": "Se sugiere no usarlas (SSC 2026).", "ref": "ssc2026" }
+  ]
+}

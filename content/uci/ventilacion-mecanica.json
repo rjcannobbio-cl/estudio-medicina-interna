@@ -1,0 +1,828 @@
+{
+  "id": "uci-ventilacion-mecanica",
+  "especialidad": "Medicina intensiva",
+  "tema": "Ventilación mecánica invasiva",
+  "orden": 5,
+  "fuentes": [
+    {
+      "id": "bra2013",
+      "sociedad": "AMIB/SBPT (Brasil)",
+      "guia": "Brazilian recommendations of mechanical ventilation 2013. Part I (J Bras Pneumol 2014;40(4):327-363)",
+      "anio": 2013,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+    },
+    {
+      "id": "ats2017",
+      "sociedad": "ATS/ESICM/SCCM",
+      "guia": "Mechanical Ventilation in Adult Patients with Acute Respiratory Distress Syndrome (Am J Respir Crit Care Med 2017;195:1253-1263); resumen oficial para clínicos en Ann Am Thorac Soc 2017;14(8):1235-1238",
+      "anio": 2017,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5566274/"
+    },
+    {
+      "id": "esicm2023",
+      "sociedad": "ESICM",
+      "guia": "ESICM guidelines on acute respiratory distress syndrome: definition, phenotyping and respiratory support strategies (Intensive Care Med 2023;49:727-759)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10354163/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La ventilación mecánica reemplaza total o parcialmente la ventilación espontánea en la insuficiencia respiratoria aguda o crónica agudizada: mejora el intercambio gaseoso y reduce el trabajo respiratorio. La presión positiva también puede dañar el pulmón (lesión inducida por el ventilador): el estrés y la deformación excesivos sobre el pulmón aireado, y la apertura y cierre cíclicos de unidades colapsadas, empeoran la lesión. Por eso el volumen corriente se calcula por peso predicho y se limita la presión alveolar, que se estima con la presión meseta (pausa inspiratoria). La presión pico suma el componente resistivo de la vía aérea; la driving pressure (meseta menos PEEP) refleja la distensión del pulmón en relación con su compliance. En asma y EPOC el flujo espiratorio está limitado: si la espiración no termina antes del ciclo siguiente queda aire atrapado y una presión alveolar positiva al final de la espiración (auto-PEEP), que causa hipotensión, barotrauma y esfuerzos que no logran gatillar el ventilador.",
+      "esquema": [
+        "Presión positiva sobre un pulmón con menos tejido aireado o con flujo espiratorio limitado",
+        "Sobredistensión (meseta y driving pressure altas) o vaciamiento incompleto (auto-PEEP)",
+        "Lesión inducida por el ventilador, barotrauma, hipotensión y asincronías"
+      ],
+      "fuente": [
+        "bra2013",
+        "esicm2023"
+      ],
+      "seccion": "AMIB/SBPT: indicaciones y monitoreo de la mecánica; ESICM 2023: Introducción y Dominio 5"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Indicación general: insuficiencia respiratoria aguda o crónica agudizada; la VM puede ser no invasiva (interfaz) o invasiva (tubo endotraqueal o traqueostomía).",
+        "Paciente en ventilación no invasiva que empeora o no mejora: intubar de inmediato por riesgo de perder la protección de la vía aérea y de paro respiratorio. El éxito de la VMNI se evalúa en 30 min a 2 h.",
+        "EPOC exacerbada: la VMNI es el primer soporte; la VMI se considera cuando la VMNI está contraindicada o fracasa (alrededor de 25% de los casos).",
+        "Asma: indicaciones de VMI son paro cardíaco o respiratorio, Glasgow <12, hipoxemia (PaO2 <60 mmHg o SpO2 <90%) que no corrige con mascarilla a FiO2 40-50%, arritmia grave o fatiga progresiva con hipercapnia creciente. Sugeridas además: isquemia miocárdica y acidosis láctica tras broncodilatadores.",
+        "Hipotensión asociada a la ventilación con presión positiva: buscar hipovolemia, auto-PEEP y neumotórax."
+      ],
+      "fuente": "bra2013",
+      "seccion": "Indicaciones de soporte ventilatorio; VM en asma (indicaciones); VM en EPOC (indicaciones); Ajuste inicial"
+    },
+    "estudio": {
+      "puntos": [
+        "Monitorear la mecánica en todo paciente en VMI: volumen corriente espirado, presión pico, presión meseta (en ventilación controlada), PEEP extrínseca y auto-PEEP. En casos seleccionados calcular resistencia y compliance estática y revisar curvas de flujo, presión y volumen.",
+        "Requisitos para medir la meseta: sin esfuerzo muscular del paciente, sin fugas y pausa inspiratoria de 2 a 3 s (AMIB/SBPT). La guía ATS/ESICM/SCCM 2017 define la meseta tras una pausa de 0,5 s.",
+        "Meseta >28-30 cmH2O indica compliance estática baja: buscar compromiso del parénquima o de la pared torácica (incluida la hipertensión intraabdominal, que obliga a medir la presión intraabdominal).",
+        "En broncoespasmo grave se tolera una presión pico de hasta 45 cmH2O si la meseta es <30 cmH2O: el pico alto con meseta normal refleja resistencia de la vía aérea, no distensión alveolar.",
+        "Auto-PEEP: el flujo espiratorio no vuelve a cero al final de la espiración. Se mide con pausa espiratoria en ventilación controlada."
+      ],
+      "tabla": {
+        "columnas": [
+          "Parámetro",
+          "Cómo se obtiene",
+          "Qué indica"
+        ],
+        "filas": [
+          [
+            "Presión pico",
+            "Presión inspiratoria máxima",
+            "Incluye el componente resistivo; no representa la hiperinflación alveolar"
+          ],
+          [
+            "Presión meseta",
+            "Pausa inspiratoria sin esfuerzo ni fugas",
+            "Estima la presión alveolar; meta <30 cmH2O"
+          ],
+          [
+            "Driving pressure",
+            "Meseta menos PEEP",
+            "Distensión pulmonar; ≤15 cmH2O en SDRA moderado-grave (AMIB/SBPT)"
+          ],
+          [
+            "Compliance estática",
+            "Volumen corriente / (meseta − PEEP)",
+            "Baja si la meseta sube con el mismo volumen"
+          ],
+          [
+            "Auto-PEEP",
+            "Pausa espiratoria en ventilación controlada",
+            "Aire atrapado por espiración incompleta"
+          ],
+          [
+            "Gases arteriales",
+            "A los 30 min de ventilación estable",
+            "Verificar metas de ventilación y oxigenación"
+          ]
+        ]
+      },
+      "fuente": [
+        "bra2013",
+        "ats2017"
+      ],
+      "seccion": "AMIB/SBPT: Monitoreo de la mecánica ventilatoria y VM en EPOC; ATS/ESICM/SCCM 2017: Pregunta 1"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Modo inicial: asistido-controlado, por volumen (VCV) o por presión (PCV); reevaluar en las primeras horas.",
+        "Volumen corriente de 6 mL/kg de peso predicho. Peso predicho: hombres 50 + 0,91 × (talla en cm − 152,4); mujeres 45,5 + 0,91 × (talla en cm − 152,4).",
+        "FR inicial 12-16 rpm con relación I:E 1:2 o 1:3; menor (<12) en enfermedad obstructiva y mayor (>20) en restrictiva si se requiere. PEEP inicial 3-5 cmH2O, salvo en SDRA. FiO2 para SpO2 93-97%. Sensibilidad en el nivel más sensible que no produzca autodisparo. Alarma de presión máxima inicial en 40 cmH2O.",
+        "VCV: volumen fijo y presión variable según la mecánica (vigilar pico y meseta); permite medir meseta, compliance y resistencia. PCV: presión fija y ciclado por tiempo, volumen variable (vigilar el volumen espirado). PSV: solo lo gatilla el paciente y cicla cuando el flujo cae, típicamente al 25% del pico; es el modo preferido en ventilación asistida. Evitar SIMV: retrasa el destete.",
+        "Si no necesita reposo muscular, pasar a modo asistido lo antes posible: la disfunción diafragmática suele aparecer tras 18 h de ventilación controlada. Reposo de 24-48 h si hay fatiga muscular o inestabilidad hemodinámica.",
+        "SDRA (ATS/ESICM/SCCM 2017 y ESICM 2023): volumen corriente de 4-8 mL/kg de peso predicho y meseta <30 cmH2O; partir con 6 mL/kg y subir hasta 8 solo ante efectos indeseados como el doble disparo.",
+        "Asincronías: buscarlas activamente. Esfuerzo inefectivo: aumentar la sensibilidad sin autodisparo, preferir trigger por flujo y, si hay auto-PEEP, PEEP externa al 70-85% del auto-PEEP. Doble disparo: en VCV subir flujo o volumen dentro de límites seguros o cambiar a PCV o PSV. Autodisparo: corregir fugas o condensado y bajar la sensibilidad. Flujo insuficiente: subir el flujo o pasar a un modo de flujo libre. Ciclado tardío en PSV: subir el porcentaje de ciclado (de 25% a 40% o más).",
+        "Asma: secuencia rápida, tubo de mayor diámetro posible (>8 mm); inducción con ketamina 1-2 mg/kg, propofol 2-2,5 mg/kg o etomidato 0,2-0,3 mg/kg EV; rocuronio de elección y evitar atracurio y cisatracurio (liberación de histamina). Programación sugerida: VCV o PCV, volumen 5-6 mL/kg de peso predicho, FR 8-12, flujo 60-100 L/min en VCV, PEEP baja (3-5), meseta <35 cmH2O, auto-PEEP <15 cmH2O y pico <50 cmH2O. Hipercapnia permisiva con PaCO2 <80 mmHg y pH >7,20.",
+        "EPOC: volumen corriente 6 mL/kg de peso predicho, FR 8-12, volumen minuto ajustado a un pH normal y no a una PaCO2 normal; en VCV flujo desacelerado de 40-60 L/min con I:E <1:3. En ventilación gatillada con auto-PEEP: trigger por flujo y PEEP externa cercana al 85% del auto-PEEP."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Intubar y programar asistido-controlado (VCV o PCV): volumen 6 mL/kg de peso predicho, FR 12-16, PEEP 3-5 cmH2O, FiO2 para SpO2 93-97%"
+        },
+        {
+          "si": "Enfermedad obstructiva (asma o EPOC)",
+          "entonces": "FR 8-12, I:E <1:3, PEEP baja y tolerar hipercapnia con pH >7,20",
+          "sino": "Si es SDRA: volumen 4-8 mL/kg, meseta <30 y PEEP según la guía de SDRA"
+        },
+        {
+          "paso": "Revisar volumen y curvas; gases arteriales a los 30 min de ventilación estable"
+        },
+        {
+          "si": "Meseta >30 cmH2O o driving pressure >15 cmH2O",
+          "entonces": "Reducir el volumen corriente y buscar la causa (parénquima, pared torácica, hipertensión intraabdominal)",
+          "sino": "Mantener y pasar a modo asistido (PSV) apenas no requiera reposo muscular"
+        },
+        {
+          "si": "Hipotensión con la ventilación",
+          "entonces": "Descartar hipovolemia, auto-PEEP (pausa espiratoria) y neumotórax",
+          "sino": "Monitorear mecánica y asincronías en cada evaluación"
+        }
+      ],
+      "fuente": [
+        "bra2013",
+        "ats2017",
+        "esicm2023"
+      ],
+      "seccion": "AMIB/SBPT: Ajuste inicial, Modos convencionales, Asincronías, VM en asma y en EPOC; ATS/ESICM/SCCM 2017: Pregunta 1; ESICM 2023: Recomendación 5.1"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Monitorear la mecánica de forma rutinaria en todo paciente en VMI y buscar asincronías en cada evaluación: ocurren en 10-80% de los ciclos y se asocian a VM y estadía en UCI más prolongadas.",
+        "Gases arteriales después de cada ajuste relevante; oximetría continua.",
+        "Asma: vigilar periódicamente la meseta y la PEEP intrínseca (no el pico). Radiografía de tórax si hay inestabilidad hemodinámica (riesgo de neumotórax). Iniciar el destete apenas se controlen el broncoespasmo y la hiperinflación; se puede extubar con sedación leve.",
+        "Asma: evitar el bloqueo neuromuscular prolongado por riesgo de miopatía y neuropatía, mayor con corticoides.",
+        "EPOC: tras 24-48 h de reposo muscular, usar VMNI para retirar precozmente la VMI en equipos entrenados. En PSV, subir el criterio de ciclado a 40-60% para acortar el tiempo inspiratorio.",
+        "Sedación leve a moderada para permitir la movilización precoz."
+      ],
+      "fuente": "bra2013",
+      "seccion": "Asincronías; Monitoreo de la mecánica; VM en asma; VM en EPOC; Sedación y analgesia"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "uci-ventilacion-mecanica-01",
+      "enunciado": "Hombre de 58 años, 175 cm de talla y 110 kg de peso real, intubado por neumonía grave, sin SDRA. ¿Qué volumen corriente inicial corresponde programar según las recomendaciones AMIB/SBPT 2013?",
+      "alternativas": [
+        {
+          "texto": "Alrededor de 660 mL",
+          "explicacion": "Es 6 mL/kg del peso real; el volumen se calcula con el peso predicho por talla y sexo, no con el peso real."
+        },
+        {
+          "texto": "Alrededor de 280 mL",
+          "explicacion": "Corresponde a 4 mL/kg de peso predicho, el extremo inferior del rango en SDRA, no el valor inicial."
+        },
+        {
+          "texto": "Alrededor de 420 mL",
+          "explicacion": "Correcta. Peso predicho = 50 + 0,91 × (175 − 152,4) ≈ 70,6 kg; 6 mL/kg ≈ 424 mL."
+        },
+        {
+          "texto": "Alrededor de 880 mL",
+          "explicacion": "Es 8 mL/kg del peso real: excesivo y calculado con el peso equivocado."
+        },
+        {
+          "texto": "Alrededor de 565 mL",
+          "explicacion": "Es 8 mL/kg de peso predicho, el techo permitido, no el volumen inicial recomendado."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "Ajuste inicial de la ventilación invasiva; VM en SDRA (volumen corriente)",
+        "respaldo": "La guía recomienda un volumen corriente de 6 mL/kg de peso predicho y entrega las fórmulas del peso predicho por talla para hombres y mujeres.",
+        "cita": "males: 50 + 0.91 x (height in cm - 152.4); females: 45.5 + 0.91 x (height in cm - 152.4).",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Volumen corriente por peso predicho (talla y sexo), no por peso real: 6 mL/kg al inicio."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-02",
+      "enunciado": "Paciente con EPOC exacerbada, intubado, en ventilación controlada por volumen: volumen 6 mL/kg, PEEP 5 cmH2O, presión pico 44 cmH2O y presión meseta 24 cmH2O. ¿Cuál es la interpretación más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Neumotórax a tensión",
+          "explicacion": "El neumotórax disminuye la compliance y eleva también la meseta, que aquí es normal."
+        },
+        {
+          "texto": "Intubación monobronquial",
+          "explicacion": "Ventilar un solo pulmón con el mismo volumen eleva la meseta; aquí la meseta es aceptable."
+        },
+        {
+          "texto": "Edema pulmonar agudo",
+          "explicacion": "El edema reduce la compliance y eleva la meseta, no solo el pico."
+        },
+        {
+          "texto": "Broncoespasmo",
+          "explicacion": "Correcta. Pico alto con meseta <30 indica un problema resistivo; en broncoespasmo grave se tolera pico de hasta 45 cmH2O si la meseta es <30."
+        },
+        {
+          "texto": "Hipertensión intraabdominal",
+          "explicacion": "Reduce la compliance de la pared torácica y eleva la meseta, lo que no ocurre aquí."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "VM en EPOC (monitoreo)",
+        "respaldo": "En la EPOC exacerbada se monitorizan pico, meseta, auto-PEEP y resistencia; con broncoespasmo grave, un pico de hasta 45 cmH2O puede tolerarse si la meseta es <30 cmH2O.",
+        "cita": "a peak pressure as high as 45cmH2O may be well tolerated, provided the plateau pressure is <30cmH2O",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Pico alto con meseta normal = problema resistivo; pico y meseta altos = problema de compliance."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-03",
+      "enunciado": "¿Cómo se identifica el auto-PEEP en las curvas del ventilador?",
+      "alternativas": [
+        {
+          "texto": "La curva de presión se vuelve cóncava hacia arriba durante la inspiración",
+          "explicacion": "Ese patrón indica flujo inspiratorio insuficiente para la demanda del paciente."
+        },
+        {
+          "texto": "El volumen espirado es mayor que el inspirado",
+          "explicacion": "La diferencia entre volúmenes orienta a fugas o autodisparo, no a auto-PEEP."
+        },
+        {
+          "texto": "El flujo espiratorio no vuelve a cero al final de la espiración",
+          "explicacion": "Correcta. El vaciamiento incompleto deja flujo espiratorio cuando parte el ciclo siguiente."
+        },
+        {
+          "texto": "La presión pico supera 40 cmH2O",
+          "explicacion": "El pico alto refleja resistencia o baja compliance; no identifica auto-PEEP."
+        },
+        {
+          "texto": "Aparecen dos ciclos seguidos sin espiración entre ellos",
+          "explicacion": "Eso describe el doble disparo."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "Monitoreo de la mecánica ventilatoria",
+        "respaldo": "El auto-PEEP se identifica en la curva flujo-tiempo cuando el flujo espiratorio no llega a cero al final de la espiración y se mide con una pausa espiratoria en ventilación controlada.",
+        "cita": "identified on the flow-time curve when the expiratory flow does not return to zero at the end of expiration",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Auto-PEEP: flujo espiratorio que no llega a cero; se cuantifica con pausa espiratoria."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-04",
+      "enunciado": "Paciente en ventilación controlada por volumen que presenta doble disparo frecuente: dos ciclos consecutivos ante un solo esfuerzo inspiratorio. ¿Qué ajuste corresponde?",
+      "alternativas": [
+        {
+          "texto": "Aumentar la sensibilidad del trigger",
+          "explicacion": "Se usa en el esfuerzo inefectivo; aquí el paciente sí gatilla, y de más."
+        },
+        {
+          "texto": "Reducir el volumen corriente a 4 mL/kg",
+          "explicacion": "Acortaría aún más el tiempo inspiratorio mecánico; en VCV la guía indica subir el flujo o el volumen dentro de límites seguros, o cambiar a un modo de flujo libre."
+        },
+        {
+          "texto": "Pasar a PCV o PSV (flujo libre)",
+          "explicacion": "Correcta. En VCV el flujo es fijo; en PCV o PSV varía con el esfuerzo y acompaña mejor el tiempo inspiratorio neural."
+        },
+        {
+          "texto": "Aumentar la FR programada",
+          "explicacion": "No corrige el desacople entre tiempo inspiratorio mecánico y neural."
+        },
+        {
+          "texto": "Bajar la PEEP a cero",
+          "explicacion": "No tiene relación con el doble disparo y favorece el colapso alveolar."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "Asincronías: doble disparo",
+        "respaldo": "En el doble disparo el tiempo inspiratorio mecánico es menor que el neural. En VCV se sugiere subir el flujo o el volumen dentro de límites seguros o cambiar a PCV o PSV, en que el flujo varía con el esfuerzo.",
+        "cita": "VCV could be shifted to PCV or PSV, in which the inspiratory flow rate varies",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Doble disparo: tiempo inspiratorio mecánico más corto que el neural; flujo libre (PCV/PSV) o más flujo o volumen en VCV."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-05",
+      "enunciado": "¿Cuál característica corresponde a la ventilación con presión de soporte (PSV)?",
+      "alternativas": [
+        {
+          "texto": "Entrega un volumen fijo y la presión varía según la mecánica",
+          "explicacion": "Describe la ventilación controlada por volumen."
+        },
+        {
+          "texto": "Cicla por un tiempo inspiratorio fijado por el operador",
+          "explicacion": "Describe la ventilación controlada por presión (PCV), ciclada por tiempo."
+        },
+        {
+          "texto": "Garantiza una frecuencia de respaldo programada",
+          "explicacion": "PSV no tiene ciclos mandatorios; depende de que el paciente gatille."
+        },
+        {
+          "texto": "Es el modo inicial de elección en las primeras 48-72 h del SDRA",
+          "explicacion": "En SDRA se recomiendan modos controlados al inicio."
+        },
+        {
+          "texto": "La gatilla solo el paciente; cicla por caída de flujo",
+          "explicacion": "Correcta. Es exclusivamente gatillada por el paciente y cicla típicamente al caer el flujo al 25% del pico."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "Modos convencionales de ventilación",
+        "respaldo": "La PSV es el modo preferido en la ventilación asistida; la gatilla solo el paciente, por flujo o presión, y cicla cuando el flujo inspiratorio cae, típicamente al 25% del pico.",
+        "cita": "This is an exclusively patient-triggered mode, and can be flow- or pressure-triggered.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "PSV: sin FR de respaldo, gatillo del paciente y ciclado por caída de flujo (25% del pico)."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-06",
+      "enunciado": "Según las recomendaciones AMIB/SBPT, ¿qué modo ventilatorio se debe evitar por asociarse a retraso del destete?",
+      "alternativas": [
+        {
+          "texto": "Presión de soporte (PSV)",
+          "explicacion": "Es el modo preferido en ventilación asistida y en el destete."
+        },
+        {
+          "texto": "SIMV",
+          "explicacion": "Correcta. Se asocia a retraso del destete y se reserva para pocos casos, pasando a PSV apenas se estabilice el estímulo respiratorio."
+        },
+        {
+          "texto": "Asistido-controlado por volumen (VCV)",
+          "explicacion": "Es uno de los modos iniciales recomendados."
+        },
+        {
+          "texto": "Asistido-controlado por presión (PCV)",
+          "explicacion": "También es modo inicial recomendado, útil con mecánica alterada."
+        },
+        {
+          "texto": "CPAP",
+          "explicacion": "No es el modo señalado por retrasar el destete."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "Modos convencionales de ventilación (SIMV)",
+        "respaldo": "Se recomienda evitar SIMV porque se asocia a retraso en el destete; su uso queda restringido a casos que requieren un volumen minuto mínimo al inicio del destete.",
+        "cita": "Avoid the use of Synchronized Intermittent Mandatory Ventilation (SIMV) because it has been shown to be associated with a delay",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "SIMV retrasa el destete: evitarla y pasar a PSV."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-07",
+      "enunciado": "Mujer de 24 años con crisis asmática grave, intubada. En VCV con volumen 6 mL/kg y FR 10: meseta 28 cmH2O, auto-PEEP 8 cmH2O, PA 118/70 mmHg. Gases: pH 7,24 y PaCO2 68 mmHg. ¿Cuál es la conducta más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Subir la FR a 20 rpm para normalizar la PaCO2",
+          "explicacion": "Acortaría la espiración y aumentaría el atrapamiento aéreo y el auto-PEEP."
+        },
+        {
+          "texto": "Subir el volumen corriente a 10 mL/kg",
+          "explicacion": "Aumentaría la hiperinflación y la meseta."
+        },
+        {
+          "texto": "Mantener la programación actual",
+          "explicacion": "Correcta. Con PaCO2 <80 mmHg y pH >7,20 se tolera la hipercapnia para evitar la hiperinflación."
+        },
+        {
+          "texto": "Iniciar ECMO por acidosis respiratoria",
+          "explicacion": "La ECMO se considera solo en casos graves que no responden al tratamiento; esta acidosis es tolerable."
+        },
+        {
+          "texto": "Subir la PEEP a 15 cmH2O",
+          "explicacion": "Una PEEP de 15, mayor que el auto-PEEP de 8, aumentaría la hiperinflación; la programación sugerida usa PEEP baja (3-5)."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "VM en asma: monitoreo y reducción de la hiperinflación",
+        "respaldo": "En asma se usa volumen de 5-6 mL/kg y FR baja para evitar la hiperinflación; la hipercapnia resultante se acepta manteniendo la PaCO2 <80 mmHg y el pH >7,20.",
+        "cita": "the PaCO2 should be monitored and maintained <80mmHg, and the pH should be maintained >7.20 (permissive hypercapnia).",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Asma ventilada: hipercapnia permisiva con PaCO2 <80 mmHg y pH >7,20."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-08",
+      "enunciado": "Hombre de 72 años con EPOC grave y retención crónica de CO2 (bicarbonato basal 34 mEq/L), intubado por exacerbación. ¿A qué se debe ajustar el volumen minuto?",
+      "alternativas": [
+        {
+          "texto": "A una PaCO2 de 40 mmHg",
+          "explicacion": "Normalizar la PaCO2 en un retenedor crónico produce alcalosis y obliga a volúmenes minuto altos con más atrapamiento."
+        },
+        {
+          "texto": "A un pH normal",
+          "explicacion": "Correcta. La guía indica ajustar el volumen minuto a un pH normal."
+        },
+        {
+          "texto": "A una PaCO2 menor de 35 mmHg",
+          "explicacion": "Hiperventilar aumenta el auto-PEEP y la alcalosis."
+        },
+        {
+          "texto": "A una SpO2 de 100%",
+          "explicacion": "El volumen minuto se ajusta según la ventilación (pH), y la FiO2 según la oxigenación."
+        },
+        {
+          "texto": "A una FR fija de 20 rpm",
+          "explicacion": "En EPOC la FR inicial recomendada es 8-12 rpm."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "VM en EPOC: frecuencia y volumen minuto",
+        "respaldo": "En EPOC se programa una FR inicial de 8-12 rpm y el volumen minuto se ajusta para lograr un pH normal y no una PaCO2 normal.",
+        "cita": "Minute volume should be adjusted to achieve a normal pH, rather than a normal PaCO2.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "EPOC ventilado: FR 8-12 y volumen minuto para pH normal, no PaCO2 normal."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 68 años con EPOC grave, intubado hace 1 hora por exacerbación con acidosis respiratoria y fracaso de la VMNI. Programación: VCV, volumen 420 mL (6 mL/kg), FR 22 rpm, I:E 1:2, PEEP 5 cmH2O. Evoluciona con PA 78/40 mmHg. La curva de flujo no llega a cero al final de la espiración y la pausa espiratoria muestra auto-PEEP de 14 cmH2O. Auscultación simétrica. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Bajar la FR y alargar la espiración",
+          "explicacion": "Correcta. La hipotensión se explica por hiperinflación dinámica; hay que dar tiempo espiratorio: FR 8-12 e I:E <1:3."
+        },
+        {
+          "texto": "Subir la PEEP externa a 15 cmH2O",
+          "explicacion": "En ventilación controlada, la PEEP externa solo se usa con monitoreo de la meseta; subirla a ese nivel puede agravar la hiperinflación."
+        },
+        {
+          "texto": "Iniciar noradrenalina sin cambiar el ventilador",
+          "explicacion": "Trata la consecuencia y deja la causa: el atrapamiento aéreo por espiración corta."
+        },
+        {
+          "texto": "Aumentar el volumen corriente a 8 mL/kg",
+          "explicacion": "Más volumen con el mismo tiempo espiratorio aumenta el atrapamiento."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "VM en EPOC: flujo inspiratorio y relación I:E; Ajuste inicial (hipotensión)",
+        "respaldo": "En EPOC se usa FR inicial de 8-12 y una relación I:E <1:3 para dar un tiempo espiratorio que permita desinflar el pulmón y reducir el atrapamiento. Ante hipotensión con ventilación a presión positiva se debe buscar auto-PEEP.",
+        "cita": "adjust the I:E rate to <1:3, thus allowing for an expiratory time long enough to promote pulmonary deflation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Hipotensión con auto-PEEP: bajar FR y alargar la espiración (I:E <1:3)."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 31 años con asma grave, intubada hace 6 horas. En VCV con volumen 5 mL/kg y FR 10 presenta caída brusca de la PA a 80/45 mmHg y SpO2 de 85%. La presión pico subió de 38 a 52 cmH2O y la meseta de 26 a 40 cmH2O. Auto-PEEP medido: 4 cmH2O. Murmullo vesicular disminuido en el hemitórax derecho. ¿Qué examen solicita?",
+      "alternativas": [
+        {
+          "texto": "Ecocardiograma transtorácico",
+          "explicacion": "Evalúa función cardíaca, pero el cuadro (subida de meseta, auto-PEEP bajo y asimetría) apunta a neumotórax."
+        },
+        {
+          "texto": "AngioTAC de tórax",
+          "explicacion": "Traslado riesgoso en un paciente inestable; no es el primer examen ante sospecha de neumotórax."
+        },
+        {
+          "texto": "Troponina y ECG seriados",
+          "explicacion": "No explican la subida brusca de la meseta ni la asimetría auscultatoria."
+        },
+        {
+          "texto": "Radiografía de tórax",
+          "explicacion": "Correcta. En el asmático ventilado con inestabilidad hemodinámica la guía indica radiografía por riesgo de neumotórax."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "VM en asma: monitoreo y reducción de la hiperinflación",
+        "respaldo": "En pacientes asmáticos ventilados con inestabilidad hemodinámica se recomienda radiografía de tórax por el riesgo de neumotórax, además de monitorizar la mecánica para detectar auto-PEEP.",
+        "cita": "Perform chest radiographs in patients with hemodynamic instability, due to the risk of pneumothorax.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Asmático ventilado e inestable: medir auto-PEEP y pedir radiografía de tórax (neumotórax)."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 61 años en el segundo día de una laparotomía por obstrucción intestinal, intubado. VCV con volumen 6 mL/kg y PEEP 8 cmH2O: presión pico 38 cmH2O y meseta 33 cmH2O. Abdomen distendido y tenso, diuresis 0,3 mL/kg/h. Radiografía de tórax sin infiltrados nuevos, auscultación simétrica y tubo en posición. ¿Qué examen solicita?",
+      "alternativas": [
+        {
+          "texto": "Presión intraabdominal",
+          "explicacion": "Correcta. Meseta alta sin causa pulmonar con abdomen tenso sugiere baja compliance de la pared por hipertensión intraabdominal; la guía indica monitorizar la presión intraabdominal."
+        },
+        {
+          "texto": "Fibrobroncoscopia",
+          "explicacion": "Útil en problemas resistivos (secreciones u obstrucción); aquí la diferencia pico-meseta es pequeña."
+        },
+        {
+          "texto": "TAC de tórax",
+          "explicacion": "La radiografía no muestra causa pulmonar y el abdomen explica la alteración."
+        },
+        {
+          "texto": "Ecocardiograma transtorácico",
+          "explicacion": "No explica la caída de compliance con abdomen tenso."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "Monitoreo de la mecánica ventilatoria",
+        "respaldo": "Una presión alveolar >28-30 cmH2O indica compliance baja; si la causa es la pared torácica o la hipertensión intraabdominal, se debe medir la presión intraabdominal y descomprimir cuando corresponda.",
+        "cita": "the intra-abdominal pressure should be monitored and decompression should be started when needed",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Meseta >30 sin causa pulmonar y abdomen tenso: medir presión intraabdominal."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 70 años con EPOC, ventilada en PSV 12 cmH2O con PEEP 0 y trigger por presión. Se observan contracciones de músculos accesorios que no generan ciclos del ventilador. La pausa espiratoria muestra auto-PEEP de 8 cmH2O. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Aumentar la presión de soporte a 20 cmH2O",
+          "explicacion": "Más soporte alarga la inspiración y aumenta el auto-PEEP; la guía sugiere más bien reducirlo."
+        },
+        {
+          "texto": "Bajar el porcentaje de ciclado a 10%",
+          "explicacion": "Prolonga el tiempo inspiratorio y empeora el atrapamiento; se sugiere lo contrario."
+        },
+        {
+          "texto": "PEEP externa ~85% del auto-PEEP",
+          "explicacion": "Correcta. La PEEP externa cercana al 85% del auto-PEEP, junto con trigger por flujo, reduce el umbral que el paciente debe vencer para gatillar."
+        },
+        {
+          "texto": "Sedación profunda y bloqueo neuromuscular",
+          "explicacion": "Suprime el síntoma sin corregir la causa y retrasa el destete."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "VM en EPOC: PEEP en ventilación asistida/espontánea",
+        "respaldo": "Con auto-PEEP, el paciente con trigger por presión no logra iniciar ciclos asistidos; se sugiere trigger por flujo y PEEP externa cercana al 85% del auto-PEEP.",
+        "cita": "external PEEP should be applied at approximately 85% of auto-PEEP to help the patient reach the ventilator trigger threshold",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Esfuerzo inefectivo por auto-PEEP: PEEP externa ~85% del auto-PEEP y trigger por flujo."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "uci-ventilacion-mecanica-e01",
+      "tipo": "vf",
+      "afirmacion": "Para medir bien la presión meseta, el paciente no debe hacer esfuerzo muscular y no debe haber fugas en el circuito.",
+      "verdadero": true,
+      "explicacion": "Son requisitos obligatorios junto con una pausa inspiratoria de 2 a 3 s.",
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "Monitoreo de la mecánica ventilatoria",
+        "respaldo": "Para medir con exactitud la presión de pausa se requiere ausencia de esfuerzo muscular, pausa de 2-3 s y ausencia de fugas.",
+        "cita": "absence of respiratory muscle effort, pause duration of two to three seconds, and absence of leaks",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Meseta confiable: sin esfuerzo, sin fugas y con pausa inspiratoria."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-e02",
+      "tipo": "vf",
+      "afirmacion": "En el asmático ventilado, la presión pico es la mejor medida de la hiperinflación alveolar.",
+      "verdadero": false,
+      "explicacion": "El pico no representa la hiperinflación; se vigilan la meseta y la PEEP intrínseca.",
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "VM en asma: monitoreo y reducción de la hiperinflación",
+        "respaldo": "En asma se monitorizan la meseta, la PEEP intrínseca y la resistencia; la presión pico no es representativa de la hiperinflación alveolar.",
+        "cita": "The peak pressure is not a representative measure of alveolar hyperinflation.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Hiperinflación en asma: meseta y auto-PEEP, no el pico."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-e03",
+      "tipo": "vf",
+      "afirmacion": "En la ventilación controlada por volumen, la presión de la vía aérea varía según la mecánica del paciente.",
+      "verdadero": true,
+      "explicacion": "El volumen es fijo; la presión depende de la resistencia y la compliance, por eso hay que vigilar pico y meseta.",
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "Modos convencionales de ventilación (VCV)",
+        "respaldo": "En VCV el ciclo termina al alcanzar el volumen programado y la presión de vía aérea es variable según la mecánica, lo que permite calcular compliance y resistencia.",
+        "cita": "The airway pressure is variable and depends on the patient's ventilatory mechanics",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "VCV: volumen fijo, presión variable; PCV: presión fija, volumen variable."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-e04",
+      "tipo": "vf",
+      "afirmacion": "En el paciente asmático, el atracurio y el cisatracurio son los relajantes musculares de elección.",
+      "verdadero": false,
+      "explicacion": "Se evitan por el alto riesgo de liberar histamina; el de elección es el rocuronio (1 mg/kg).",
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "VM en asma: relajación muscular",
+        "respaldo": "En asma el rocuronio es el relajante de elección y no se recomienda usar atracurio ni cisatracurio por riesgo de liberación de histamina.",
+        "cita": "Do not use atracurium or cisatracurium due to the high risk of histamine release.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Asma: rocuronio; evitar atracurio y cisatracurio."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-e05",
+      "tipo": "cifra",
+      "texto": "Según AMIB/SBPT 2013, en el SDRA moderado o grave el umbral máximo de driving pressure (meseta menos PEEP) es ___ cmH2O.",
+      "correcta": "15",
+      "distractores": [
+        "10",
+        "20",
+        "25"
+      ],
+      "explicacion": "La AMIB/SBPT pide driving pressure ≤15 cmH2O aun cuando una PEEP alta eleve la meseta.",
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "Monitoreo de la mecánica ventilatoria",
+        "respaldo": "La presión de distensión (meseta menos PEEP) debe ser ≤15 cmH2O en SDRA moderado o grave.",
+        "cita": "The distending pressure should always be ≤15cmH2O in cases of moderate or severe ARDS",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Driving pressure = meseta − PEEP; meta ≤15 cmH2O."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-e06",
+      "tipo": "cifra",
+      "texto": "La disfunción diafragmática inducida por el ventilador suele aparecer tras ___ horas de ventilación controlada.",
+      "correcta": "18",
+      "distractores": [
+        "6",
+        "48",
+        "72"
+      ],
+      "explicacion": "Por eso se pasa a un modo asistido lo antes posible en quien no necesita reposo muscular.",
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "Ajuste inicial de la ventilación invasiva",
+        "respaldo": "En pacientes que no necesitan reposo muscular se recomienda iniciar un modo asistido apenas sea posible para evitar la disfunción diafragmática, que suele ocurrir tras 18 h de ventilación controlada.",
+        "cita": "Avoid ventilator-induced diaphragmatic dysfunction, which usually occurs after 18 hours of controlled ventilation.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Pasar a modo asistido pronto: disfunción diafragmática tras ~18 h de modo controlado."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-e07",
+      "tipo": "cifra",
+      "texto": "Al iniciar la VMI, la FiO2 se ajusta para mantener una SpO2 entre 93 y ___%.",
+      "correcta": "97",
+      "distractores": [
+        "95",
+        "99",
+        "100"
+      ],
+      "explicacion": "La AMIB/SBPT recomienda la FiO2 necesaria para SpO2 93-97%; en SDRA basta con SpO2 >92%.",
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "Ajuste inicial de la ventilación invasiva",
+        "respaldo": "Se recomienda usar la FiO2 necesaria para mantener la SpO2 en 93-97%.",
+        "cita": "Use the FIO2 needed to maintain SpO2 at 93 - 97%.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Meta inicial de SpO2 en VMI: 93-97%."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada asincronía con su corrección según la guía.",
+      "pares": [
+        [
+          "Doble disparo en PCV",
+          "Alargar el tiempo inspiratorio"
+        ],
+        [
+          "Autodisparo",
+          "Corregir fugas y bajar sensibilidad"
+        ],
+        [
+          "Overshoot en PSV",
+          "Reducir el rise time"
+        ],
+        [
+          "Ciclado tardío en PSV",
+          "Subir el porcentaje de ciclado"
+        ]
+      ],
+      "explicacion": "Cada asincronía se corrige ajustando el parámetro que la genera: tiempo inspiratorio, sensibilidad, velocidad de presurización o criterio de ciclado.",
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "Asincronías paciente-ventilador",
+        "respaldo": "En el ciclado tardío en PSV se puede subir el criterio de ciclado (por ejemplo de 25% a 40% o más); en el doble disparo en PCV, aumentar el tiempo inspiratorio o la presión; en el autodisparo, corregir fugas y reducir la sensibilidad; en el overshoot, reducir el rise time.",
+        "cita": "In PSV, the percentage of the cycling criterion might be increased (e.g., from 25% to 40% or even higher).",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Asincronías: identificar el parámetro responsable y ajustarlo antes de sedar."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada parámetro con el valor sugerido por la guía en pacientes obstructivos.",
+      "pares": [
+        [
+          "Volumen corriente en asma",
+          "5-6 mL/kg de peso predicho"
+        ],
+        [
+          "Flujo inspiratorio en EPOC (VCV)",
+          "40-60 L/min desacelerado"
+        ],
+        [
+          "Flujo inspiratorio en asma (VCV)",
+          "60-100 L/min"
+        ],
+        [
+          "Auto-PEEP tolerado en asma",
+          "Menor de 15 cmH2O"
+        ]
+      ],
+      "explicacion": "En ambos cuadros el objetivo es acortar la inspiración y alargar la espiración para limitar la hiperinflación.",
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "VM en asma (ajustes) y VM en EPOC (flujo inspiratorio y relación I:E)",
+        "respaldo": "En EPOC se usa en VCV un flujo desacelerado de 40-60 L/min con I:E <1:3; en asma, flujo de 60-100 L/min, volumen de 5-6 mL/kg y auto-PEEP <15 cmH2O.",
+        "cita": "use a decelerating inspiratory flow rate of 40 to 60L/min, and adjust the I:E rate to <1:3",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Obstructivos: volumen bajo, flujo alto, FR baja y espiración larga."
+    },
+    {
+      "id": "uci-ventilacion-mecanica-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos al iniciar la ventilación invasiva según la guía.",
+      "pasos": [
+        "Programar asistido-controlado con 6 mL/kg de peso predicho",
+        "Verificar volumen y curvas de presión y flujo",
+        "Gases arteriales a los 30 minutos de ventilación estable",
+        "Pasar a modo asistido si no requiere reposo muscular"
+      ],
+      "explicacion": "Primero los parámetros iniciales, luego la verificación de curvas, los gases a los 30 min y, apenas sea posible, un modo asistido.",
+      "fuente": {
+        "ref": "bra2013",
+        "seccion": "Ajuste inicial de la ventilación invasiva",
+        "respaldo": "Definidos los parámetros iniciales se revisan volumen y curvas; los gases arteriales se evalúan tras 30 min de ventilación estable, y en quien no necesita reposo muscular se inicia un modo asistido lo antes posible.",
+        "cita": "Arterial blood gases must be assessed after 30 minutes of steady ventilation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4201165/"
+      },
+      "puntoClave": "Gases arteriales a los 30 min de ventilación estable para ajustar la programación."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "uci-ventilacion-mecanica-t01",
+      "frente": "¿Fórmula del peso predicho en mujeres?",
+      "reverso": "45,5 + 0,91 × (talla en cm − 152,4). En hombres se parte de 50.",
+      "ref": "bra2013"
+    },
+    {
+      "id": "uci-ventilacion-mecanica-t02",
+      "frente": "¿PEEP inicial en VMI fuera del SDRA?",
+      "reverso": "3 a 5 cmH2O (AMIB/SBPT 2013).",
+      "ref": "bra2013"
+    },
+    {
+      "id": "uci-ventilacion-mecanica-t03",
+      "frente": "¿FR y relación I:E iniciales en VMI general?",
+      "reverso": "FR 12-16 rpm con I:E 1:2 o 1:3; en obstructivos FR menor.",
+      "ref": "bra2013"
+    },
+    {
+      "id": "uci-ventilacion-mecanica-t04",
+      "frente": "¿Cómo se mide el auto-PEEP?",
+      "reverso": "Pausa espiratoria en ventilación controlada, sin esfuerzo del paciente ni fugas.",
+      "ref": "bra2013"
+    },
+    {
+      "id": "uci-ventilacion-mecanica-t05",
+      "frente": "¿Meseta alta sin causa pulmonar evidente: qué buscar?",
+      "reverso": "Baja compliance de pared torácica, incluida hipertensión intraabdominal: medir presión intraabdominal.",
+      "ref": "bra2013"
+    },
+    {
+      "id": "uci-ventilacion-mecanica-t06",
+      "frente": "¿Inductores para intubar al asmático?",
+      "reverso": "Ketamina 1-2 mg/kg, propofol 2-2,5 mg/kg o etomidato 0,2-0,3 mg/kg EV.",
+      "ref": "bra2013"
+    },
+    {
+      "id": "uci-ventilacion-mecanica-t07",
+      "frente": "¿Volumen corriente y meseta en SDRA (ATS/ESICM/SCCM 2017)?",
+      "reverso": "4-8 mL/kg de peso predicho (inicio en 6) y meseta <30 cmH2O.",
+      "ref": "ats2017"
+    },
+    {
+      "id": "uci-ventilacion-mecanica-t08",
+      "frente": "¿Cuándo subir de 6 a 8 mL/kg en SDRA?",
+      "reverso": "Ante efectos indeseados como doble disparo, o si la presión inspiratoria cae bajo la PEEP.",
+      "ref": "ats2017"
+    }
+  ]
+}

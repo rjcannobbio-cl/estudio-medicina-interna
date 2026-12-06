@@ -15,6 +15,9 @@ const ORDEN_ESP = Object.keys(NOMBRES);
 // --solo=endocrino,nefro publica solo esas especialidades (para no publicar contenido aún en revisión).
 const argSolo = process.argv.find(a => a.startsWith('--solo='));
 const SOLO = argSolo ? argSolo.slice(7).split(',') : null;
+// --sin=endocrino/dislipidemia,endocrino/obesidad deja fuera temas sueltos aún en revisión.
+const argSin = process.argv.find(a => a.startsWith('--sin='));
+const SIN = argSin ? argSin.slice(6).split(',').map(s => s.replace(/\.json$/, '')) : [];
 const conPrueba = process.argv.includes('--prueba'); // incluye content/_prueba (solo para probar en local)
 
 const errores = [];
@@ -30,6 +33,7 @@ for (const esp of readdirSync(dirContenido).sort((a, b) => (ORDEN_ESP.indexOf(a)
   if (SOLO && !SOLO.includes(esp)) continue;
   const temas = [];
   for (const archivo of readdirSync(dirEsp).filter(f => f.endsWith('.json') && !f.startsWith('_')).sort()) {
+    if (SIN.includes(`${esp}/${archivo.replace(/\.json$/, '')}`)) continue;
     const ruta = `content/${esp}/${archivo}`;
     const crudo = readFileSync(join(dirEsp, archivo), 'utf8');
     hash.update(crudo);
