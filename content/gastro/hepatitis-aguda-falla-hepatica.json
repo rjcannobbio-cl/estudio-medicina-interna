@@ -1,0 +1,548 @@
+{
+  "id": "gastro-hepatitis-aguda-falla-hepatica",
+  "especialidad": "Gastroenterología",
+  "tema": "Hepatitis aguda y falla hepática aguda",
+  "orden": 5,
+  "fuentes": [
+    {
+      "id": "easl_fha2017",
+      "sociedad": "EASL",
+      "guia": "EASL Clinical Practical Guidelines on the management of acute (fulminant) liver failure (J Hepatol 2017;66:1047-1081)",
+      "anio": 2017,
+      "url": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf"
+    },
+    {
+      "id": "aasld_dili2023",
+      "sociedad": "AASLD",
+      "guia": "AASLD practice guidance on drug, herbal, and dietary supplement-induced liver injury (Hepatology 2023;77:1036-1065)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/"
+    },
+    {
+      "id": "bsg2018",
+      "sociedad": "BSG",
+      "guia": "Guidelines on the management of abnormal liver blood tests (Gut 2018;67:6-19)",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5754852/"
+    },
+    {
+      "id": "aasld_wilson2022",
+      "sociedad": "AASLD",
+      "guia": "Wilson disease: a summary of the updated AASLD Practice Guidance 2022 (Hepatol Commun 2023;7:e0150)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10187853/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Las pruebas hepáticas alteradas se agrupan en un patrón hepatocelular (predominio de ALT y AST, que se liberan cuando el hepatocito se daña o muere), colestásico (predominio de FA y GGT, de origen biliar) o mixto; el índice R permite cuantificarlo. El daño por fármacos puede ser directo y dosis-dependiente, como el del paracetamol, más probable con ayuno, desnutrición, alcohol o inductores del citocromo P450 que aumentan su metabolito tóxico, o idiosincrático, independiente de la dosis y con latencia de semanas a meses. Cuando la lesión aguda compromete la síntesis (ictericia e INR >1,5) se habla de daño hepático agudo grave; si además aparece encefalopatía en un hígado sin enfermedad crónica previa, es falla hepática aguda. El intervalo entre ictericia y encefalopatía define fenotipos: el hiperagudo (paracetamol, hepatitis A y E, isquemia) tiene más falla de otros órganos y más riesgo de edema cerebral, pero mejor sobrevida espontánea; el subagudo tiene transaminasas menos elevadas, ictericia profunda y pocas probabilidades de sobrevivir sin trasplante.",
+      "esquema": [
+        "Agresión: virus (A, B, E), fármacos (paracetamol dosis-dependiente o reacción idiosincrática), isquemia, autoinmunidad, Wilson",
+        "Daño hepatocelular (ALT/AST) o colestasis (FA/GGT); el índice R define el patrón",
+        "Falla de síntesis (ictericia, INR >1,5): daño hepático agudo grave",
+        "Encefalopatía sin hepatopatía previa: falla hepática aguda, con edema cerebral, hipoglicemia y falla multiorgánica"
+      ],
+      "fuente": ["easl_fha2017", "aasld_dili2023", "bsg2018"],
+      "seccion": "EASL 2017: Definitions and main clinical features of ALF; AASLD 2023: Table 1 y APAP hepatotoxicity; BSG 2018: interpretación de patrones"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Patrón hepatocelular: predominio de ALT y AST (virus, hígado graso, alcohol, hepatitis autoinmune, fármacos). Patrón colestásico: predominio de FA y GGT (colangitis biliar primaria, colangitis esclerosante, obstrucción biliar, congestión hepática, fármacos).",
+        "Índice R = (ALT/LSN) ÷ (FA/LSN), calculado al momento de la presentación: >5 hepatocelular, <2 colestásico, entre 2 y 5 mixto. La fórmula usa la ALT, no la AST.",
+        "Hiperbilirrubinemia aislada a predominio no conjugado, sin hemólisis: casi siempre síndrome de Gilbert, que no es una enfermedad hepática; se tranquiliza al paciente. Si hay anemia, descartar hemólisis.",
+        "Daño hepático por fármacos (DILI) clínicamente significativo: AST o ALT >5× LSN o FA >2× LSN en dos ocasiones; bilirrubina total >2,5 mg/dL con enzimas elevadas; o INR >1,5 con enzimas elevadas.",
+        "Ley de Hy: ALT >3× LSN con bilirrubina >2,5 mg/dL y FA <2× LSN; marca riesgo de falla hepática o muerte en el DILI hepatocelular.",
+        "Hepatitis isquémica (hipóxica): AST a menudo >10.000 UI/L y al menos el doble de la ALT, LDH alta, bilirrubina normal al inicio y caída rápida al estabilizar la hemodinamia. Puede ocurrir sin hipotensión documentada.",
+        "Paracetamol: transaminasas muy altas (habitualmente >10.000 UI/L) con bilirrubina normal; puede haber acidosis metabólica, lactato alto, hipoglicemia y lesión renal aguda precoces.",
+        "Falla hepática aguda (FHA): daño hepático agudo con coagulopatía (INR habitualmente >1,5) y encefalopatía clínica, sin hepatopatía crónica previa. Excepciones que se aceptan como FHA pese a enfermedad previa: presentación aguda de hepatitis autoinmune, enfermedad de Wilson y síndrome de Budd-Chiari.",
+        "Clasificación de O'Grady según el intervalo ictericia-encefalopatía: hiperaguda ≤7 días, aguda 8-28 días, subaguda 5-12 semanas. Más de 28 semanas se considera enfermedad hepática crónica (EASL).",
+        "La encefalopatía inicial puede ser sutil: buscarla activamente en todo daño hepático agudo grave. La FHA subaguda puede confundirse con cirrosis en la clínica y en las imágenes."
+      ],
+      "fuente": ["bsg2018", "aasld_dili2023", "easl_fha2017"],
+      "seccion": "BSG 2018: Recomendaciones 1-5 y patrones; AASLD 2023: Initial laboratory assessment, Guidance statements 13-15, Table 8; EASL 2017: Definitions, Table 2, Acute ischaemic injury, Paracetamol overdose"
+    },
+    "estudio": {
+      "puntos": [
+        "DILI: registrar todos los fármacos, hierbas y suplementos de los 180 días previos (fechas de inicio y suspensión). Es un diagnóstico de exclusión: siempre descartar virus, autoinmunidad, causas metabólicas y biliares, y hacer al menos una ecografía. La biopsia no es necesaria para el diagnóstico.",
+        "Panel etiológico de adultos con pruebas alteradas (BSG): ecografía abdominal, HBsAg, anti-VHC (con PCR si es positivo), antimitocondriales, antimúsculo liso, antinucleares, inmunoglobulinas, ferritina y saturación de transferrina.",
+        "Virus en hepatitis aguda: IgM anti-VHA, HBsAg e IgM anti-HBc, ARN VHC (excluye hepatitis C aguda) e IgM anti-VHE si no hay fármaco sospechoso claro o en adultos mayores con transaminasas muy altas. En FHA de causa no aclarada, PCR para VHS, VZV, CMV y VEB.",
+        "Toda FHA: nivel de paracetamol y screening toxicológico al ingreso, aunque el nivel suele ser indetectable al llegar.",
+        "Wilson en FHA: anemia hemolítica Coombs negativa, razón bilirrubina/FA alta (FA/bilirrubina total <4 y AST/ALT >2,2 según AASLD), ácido úrico bajo y cobre sérico y urinario muy elevados; anillo de Kayser-Fleischer en la mitad. La ceruloplasmina puede ser normal en la fase aguda y está baja en la mitad de las FHA de otra causa."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["ALT, AST, FA, GGT, bilirrubina", "Patrón por índice R; AST >10.000 UI/L orienta a isquemia o paracetamol"],
+          ["INR o tiempo de protrombina", "INR >1,5: falla de síntesis (daño hepático agudo grave)"],
+          ["IgM anti-VHA", "Hepatitis A aguda"],
+          ["HBsAg e IgM anti-HBc", "Hepatitis B aguda o reactivación"],
+          ["ARN VHC", "Excluir hepatitis C aguda"],
+          ["IgM anti-VHE", "Hepatitis E (sin fármaco claro, adultos mayores, embarazo)"],
+          ["ANA, antimúsculo liso, IgG", "Hepatitis autoinmune"],
+          ["Paracetamol sérico y toxicológico", "Intoxicación (suele ser indetectable al llegar con FHA)"],
+          ["Ecografía con Doppler", "Cirrosis, obstrucción biliar, permeabilidad vascular (Budd-Chiari)"],
+          ["Amonio arterial, lactato, gases, glicemia, lipasa", "Gravedad, riesgo de hipertensión endocraneana y complicaciones"]
+        ]
+      },
+      "fuente": ["aasld_dili2023", "bsg2018", "easl_fha2017", "aasld_wilson2022"],
+      "seccion": "AASLD 2023: Medication history, Competing causes, Guidance statements 14-19; BSG 2018: Recomendación 5; EASL 2017: Table 8, Wilson disease, Table 6; AASLD Wilson 2022: tabla de diagnóstico"
+    },
+    "tratamiento": {
+      "puntos": [
+        "DILI idiosincrático: suspender de inmediato el fármaco sospechoso y dar soporte. El 80% se recupera por completo. Evitar la reexposición salvo beneficio alto en una condición grave.",
+        "Corticoides por 1-3 meses en hipersensibilidad grave, DRESS o rasgos autoinmunes en la biopsia (dosis y duración óptimas no definidas).",
+        "Paracetamol: carbón activado (1 g/kg, máximo 50 g) si consulta dentro de 4 h. N-acetilcisteína (NAC) según el nomograma de Rumack-Matthew modificado en ingesta única; casi evita el daño si se da antes de 12 h, pero también se indica si consulta más tarde, en ingestas escalonadas o si ya tiene coagulopatía y transaminasas altas.",
+        "NAC IV: 150 mg/kg en 15-60 min, luego 50 mg/kg en 4 h y 100 mg/kg en 16 h (300 mg/kg en total); si hay daño hepático, seguir a 6,25 mg/kg/h hasta que la ALT baje y el INR sea <2. Vía oral: 140 mg/kg de carga y 70 mg/kg cada 4 h.",
+        "FHA no causada por paracetamol: NAC IV por 3 días en adultos, sobre todo con encefalopatía leve (mejoró la evolución en esos grados); no se recomienda en niños.",
+        "Hablar precozmente con un centro de trasplante; trasladar si hay INR >1,5 con encefalopatía, hipoglicemia o acidosis metabólica. Encefalopatía grado 2 o más: unidad crítica. Grado 3-4: intubar.",
+        "No dar plasma ni factores de coagulación profilácticos: alteran el INR, que es pronóstico; reservarlos para sangrado o procedimientos. Sin evidencia para lactulosa ni rifaximina. No usar sedantes en sala.",
+        "Metabólico: infusión de glucosa con controles frecuentes (la hipoglicemia aumenta la mortalidad), sodio 140-145 mEq/L y evitar >150. Hipotensión: cristaloides y luego noradrenalina.",
+        "Causas específicas: hepatitis autoinmune con corticoides precoces, pero si no mejora en 7 días se lista para trasplante; VHB con antiviral; HELLP e hígado graso agudo del embarazo con interrupción del embarazo; ascitis importante obliga a buscar Budd-Chiari por imagen; la hepatitis isquémica se resuelve tratando la causa hemodinámica y no es indicación de trasplante.",
+        "Trasplante si cumple criterios de King's College o Clichy. King's College por paracetamol: pH <7,3 tras reanimación y >24 h de la ingesta; o lactato >3 mmol/L; o los tres siguientes: encefalopatía grado ≥3, creatinina >3,4 mg/dL (300 µmol/L) e INR >6,5. No paracetamol: INR >6,5, o 3 de 5 (causa indeterminada o por fármacos, edad <10 o >40 años, ictericia-encefalopatía >7 días, bilirrubina >17,6 mg/dL, INR >3,5)."
+      ],
+      "algoritmo": [
+        { "paso": "Pruebas hepáticas alteradas: calcular índice R y buscar fármacos, virus, isquemia, autoinmunidad y Wilson" },
+        { "si": "INR >1,5 con transaminasas altas (daño hepático agudo grave)", "entonces": "Buscar encefalopatía, nivel de paracetamol y contactar centro de trasplante", "sino": "Estudio etiológico según patrón y suspender fármacos sospechosos" },
+        { "si": "Paracetamol posible o confirmado", "entonces": "NAC IV de inmediato (carbón activado si consulta antes de 4 h)", "sino": "Tratar la causa; NAC en adultos con FHA no paracetamol y encefalopatía leve" },
+        { "si": "Encefalopatía grado 2 o más", "entonces": "Unidad crítica; intubar si llega a grado 3-4", "sino": "Control neurológico cada 2 h en sala" },
+        { "paso": "Aplicar criterios de King's College o Clichy y listar para trasplante si los cumple" }
+      ],
+      "fuente": ["aasld_dili2023", "easl_fha2017"],
+      "seccion": "AASLD 2023: Guidance statements 34-50, Tables 9 y 10; EASL 2017: Table 4, Table 9, Table 11 y recomendaciones de manejo general, metabólico y neurológico"
+    },
+    "seguimiento": {
+      "puntos": [
+        "En sala: control neurológico cada 2 h; en formas hiperagudas, glicemia capilar cada 2 h.",
+        "Riesgo de hipertensión endocraneana: fenotipo hiperagudo o agudo, edad joven, falla renal, vasopresores y amonio arterial persistentemente >150-200 µmol/L. Crisis de presión intracraneana: manitol o NaCl hipertónico.",
+        "Pronóstico: la aparición de encefalopatía es clave; en la forma subaguda incluso la encefalopatía leve es de mal pronóstico. La bilirrubina no es pronóstica en el paracetamol, pero sí en las otras causas. Los criterios de trasplante se evalúan desde el primer hospital.",
+        "La FHA por DILI idiosincrático tiene solo ~25% de sobrevida espontánea: trasladar precozmente. El 10-20% de los DILI evoluciona a daño crónico (>6-12 meses), más en los colestásicos.",
+        "Trasplantados por hepatitis B aguda: mantener terapia antiviral para suprimir la replicación."
+      ],
+      "fuente": ["easl_fha2017", "aasld_dili2023"],
+      "seccion": "EASL 2017: General support management, Intracranial hypertension, Prognosis, recomendaciones de trasplante; AASLD 2023: Guidance statements 35-37"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-01",
+      "enunciado": "Mujer de 45 años en estudio por sospecha de hepatotoxicidad: ALT 600 U/L (LSN 40), AST 420 U/L y FA 150 U/L (LSN 120). ¿Cuál es su índice R y el patrón de daño?",
+      "alternativas": [
+        { "texto": "R = 0,08; patrón colestásico", "explicacion": "Es el cociente invertido (FA sobre ALT). El índice R pone la ALT normalizada en el numerador." },
+        { "texto": "R = 4; patrón mixto", "explicacion": "Resulta de dividir ALT por FA sin normalizar cada una por su límite superior." },
+        { "texto": "R = 12; patrón hepatocelular", "explicacion": "Correcta. (600/40) ÷ (150/120) = 15 ÷ 1,25 = 12; un R >5 indica daño hepatocelular." },
+        { "texto": "R = 8,4; patrón hepatocelular", "explicacion": "Ese valor usa la AST en lugar de la ALT; la fórmula de la guía usa la ALT." },
+        { "texto": "R = 1,25; patrón colestásico", "explicacion": "Es solo la FA normalizada (150/120), sin dividir la ALT normalizada por ella." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "aasld_dili2023",
+        "seccion": "Initial laboratory assessment",
+        "respaldo": "El patrón se cuantifica con el valor R, definido como ALT/LSN dividido por FA/LSN. Un R >5 identifica daño hepatocelular, <2 colestásico y entre 2 y 5 mixto; se calcula idealmente al momento de la presentación.",
+        "cita": "An R value > 5 identifies cases of hepatocellular liver injury",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/"
+      },
+      "puntoClave": "Índice R = (ALT/LSN) ÷ (FA/LSN): >5 hepatocelular, <2 colestásico, 2-5 mixto."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-02",
+      "enunciado": "Hombre de 72 años con ictericia y prurito de 1 semana. Hace 4 semanas completó 7 días de amoxicilina-clavulánico por una sinusitis. ALT 110 U/L (LSN 40), FA 520 U/L (LSN 120), bilirrubina total 6,8 mg/dL. Ecografía sin dilatación de la vía biliar. ¿Cuál afirmación es correcta?",
+      "alternativas": [
+        { "texto": "Se descarta hepatotoxicidad porque el antibiótico se suspendió hace un mes", "explicacion": "El amoxicilina-clavulánico puede manifestarse incluso después de suspenderlo." },
+        { "texto": "El patrón es hepatocelular, con índice R mayor de 5", "explicacion": "R = (110/40) ÷ (520/120) ≈ 0,6: patrón colestásico." },
+        { "texto": "Se requiere biopsia hepática antes de atribuirlo al fármaco", "explicacion": "La biopsia no es necesaria para diagnosticar DILI; se reserva para casos graves, prolongados o con duda diagnóstica." },
+        { "texto": "La historia de fármacos debe limitarse a las 2 semanas previas", "explicacion": "La guía pide revisar fármacos, hierbas y suplementos de los 180 días previos." },
+        { "texto": "Es compatible con hepatotoxicidad colestásica por amoxicilina-clavulánico", "explicacion": "Correcta. Es una causa típica de daño colestásico o mixto y puede aparecer tras la suspensión." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "aasld_dili2023",
+        "seccion": "Guidance statement 14 y Table 4",
+        "respaldo": "La mayoría de los fármacos producen daño en los primeros 6 meses, pero algunos tienen latencias mayores o aparecen tras la suspensión, como el amoxicilina-clavulánico; por eso la historia debe cubrir los 180 días previos. El amoxicilina-clavulánico se asocia a hepatitis colestásica o mixta.",
+        "cita": "occasionally have longer latency intervals or may even present after drug discontinuation (e.g., amoxicillin‐clavulanate)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/"
+      },
+      "puntoClave": "Amoxicilina-clavulánico: daño colestásico que puede aparecer después de suspenderlo; revisar 180 días de fármacos."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-03",
+      "enunciado": "En un paciente con sospecha de hepatotoxicidad hepatocelular, ¿qué examen recomienda la guía AASLD para excluir una hepatitis C aguda?",
+      "alternativas": [
+        { "texto": "Anticuerpo anti-VHC aislado", "explicacion": "La guía pide ARN del VHC para excluir la forma aguda; el anticuerpo solo no confirma ni descarta infección activa." },
+        { "texto": "ARN del VHC", "explicacion": "Correcta. Junto a IgM anti-VHA, HBsAg e IgM anti-HBc, se pide ARN VHC a todo paciente con sospecha de DILI." },
+        { "texto": "Genotipo del VHC", "explicacion": "El genotipo orienta el tratamiento en algunos casos, no diagnostica infección aguda." },
+        { "texto": "Ecografía abdominal con Doppler", "explicacion": "Se hace a todo paciente con sospecha de DILI, pero no diagnostica hepatitis C." },
+        { "texto": "IgM anti-HBc", "explicacion": "Sirve para descartar hepatitis B aguda, no C." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "aasld_dili2023",
+        "seccion": "Competing causes of liver injury",
+        "respaldo": "En todo paciente con sospecha de DILI se recomienda estudiar hepatitis viral aguda: IgM anti-VHA, HBsAg, IgM anti-HBc y ARN del VHC para excluir hepatitis C aguda. La IgM anti-VHE se considera en casos seleccionados.",
+        "cita": "anti–hepatitis B core antibody IgM, and HCV RNA to exclude acute hepatitis C infection",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/"
+      },
+      "puntoClave": "Para excluir hepatitis C aguda en un DILI sospechado se pide ARN VHC."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-04",
+      "enunciado": "Hombre de 24 años, asintomático, con bilirrubina total 2,4 mg/dL (directa 0,3 mg/dL), ALT, AST, FA y GGT normales y hemograma normal sin anemia. Según la guía británica, ¿cuál es la conducta?",
+      "alternativas": [
+        { "texto": "Colangiorresonancia", "explicacion": "La hiperbilirrubinemia es no conjugada y las enzimas de colestasis son normales; no hay sospecha de obstrucción." },
+        { "texto": "Biopsia hepática", "explicacion": "No hay ninguna enfermedad hepática que estudiar." },
+        { "texto": "Panel etiológico completo con serologías y autoanticuerpos", "explicacion": "El panel se usa cuando hay enzimas alteradas; la bilirrubina no conjugada aislada sin hemólisis corresponde a Gilbert." },
+        { "texto": "Tranquilizar al paciente: corresponde a síndrome de Gilbert", "explicacion": "Correcta. Gilbert no se asocia a enfermedad hepática; la guía indica tranquilizar." },
+        { "texto": "Estudio de hemólisis con LDH y reticulocitos", "explicacion": "Se pide si el paciente está anémico; aquí el hemograma es normal." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "bsg2018",
+        "seccion": "What constitutes an abnormal liver blood test? (Bilirubin) y patrón de bilirrubina aislada",
+        "respaldo": "Si la mayor parte de la bilirrubina elevada es no conjugada y no hay hemólisis, la causa es casi siempre síndrome de Gilbert, que no se asocia a enfermedad hepática; se debe tranquilizar. Si hay anemia, se excluye hemólisis.",
+        "cita": "the cause, in the absence of haemolysis, is virtually always Gilbert’s syndrome",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5754852/"
+      },
+      "puntoClave": "Bilirrubina no conjugada aislada, sin anemia ni hemólisis: Gilbert, tranquilizar."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-05",
+      "enunciado": "¿En cuál de los siguientes pacientes con enfermedad hepática previa se acepta igualmente el diagnóstico de falla hepática aguda si aparece encefalopatía?",
+      "alternativas": [
+        { "texto": "Mujer de 18 años con presentación aguda de enfermedad de Wilson", "explicacion": "Correcta. Wilson, la hepatitis autoinmune aguda y el Budd-Chiari son las excepciones aceptadas por EASL." },
+        { "texto": "Hombre de 55 años con cirrosis alcohólica conocida y hepatitis alcohólica", "explicacion": "Es una falla hepática aguda sobre crónica, que requiere otro manejo." },
+        { "texto": "Mujer de 60 años con cirrosis por VHC descompensada por una infección", "explicacion": "Es una descompensación de cirrosis (falla aguda sobre crónica), no FHA." },
+        { "texto": "Hombre de 48 años con cirrosis por hígado graso y hemorragia variceal", "explicacion": "Es una descompensación de cirrosis, no FHA." },
+        { "texto": "Hombre de 70 años con hepatocarcinoma sobre cirrosis", "explicacion": "La infiltración tumoral y la cirrosis previa excluyen la FHA." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "easl_fha2017",
+        "seccion": "Definitions and main clinical features of ALF",
+        "respaldo": "La FHA exige ausencia de enfermedad hepática crónica previa, con excepciones: la presentación aguda de hepatitis autoinmune, el Budd-Chiari y la enfermedad de Wilson, que se consideran FHA porque comparten el mal pronóstico y el cuadro clínico.",
+        "cita": "Wilson disease is another exception category; a clinical scenario when there is a clear chronic liver disease",
+        "enlace": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf#page=2"
+      },
+      "puntoClave": "Se aceptan como FHA pese a hepatopatía previa: Wilson, hepatitis autoinmune aguda y Budd-Chiari."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-06",
+      "enunciado": "Mujer de 30 años sin antecedentes, ictérica desde hace 5 días, hoy desorientada, con INR 3,8. ¿Cómo se clasifica su falla hepática según O'Grady?",
+      "alternativas": [
+        { "texto": "Subaguda", "explicacion": "La subaguda presenta encefalopatía entre 5 y 12 semanas después de la ictericia." },
+        { "texto": "Aguda", "explicacion": "La aguda presenta encefalopatía entre 8 y 28 días después de la ictericia." },
+        { "texto": "Hiperaguda", "explicacion": "Correcta. Encefalopatía dentro de 7 días de la ictericia: más riesgo de edema cerebral, pero mejor probabilidad de recuperación espontánea." },
+        { "texto": "Falla hepática aguda sobre crónica", "explicacion": "No tiene hepatopatía previa." },
+        { "texto": "Daño hepático agudo grave sin falla", "explicacion": "La encefalopatía con coagulopatía ya define falla hepática aguda." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "easl_fha2017",
+        "seccion": "Definitions and main clinical features of ALF (Fig. 1)",
+        "respaldo": "Tomando la ictericia como primer síntoma, la falla hiperaguda presenta encefalopatía dentro de 7 días; la aguda entre 8 y 28 días; y la subaguda entre 5 y 12 semanas.",
+        "cita": "hyperacute liver failure describes patients developing HE within 7 days of noting jaundice",
+        "enlace": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf#page=2"
+      },
+      "puntoClave": "O'Grady: hiperaguda ≤7 días, aguda 8-28 días, subaguda 5-12 semanas entre ictericia y encefalopatía."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-07",
+      "enunciado": "Mujer de 22 años llega 30 horas después de ingerir una cantidad desconocida de paracetamol. ALT 3.900 U/L, INR 2,0, sin encefalopatía. ¿Cuál es la conducta respecto de la N-acetilcisteína?",
+      "alternativas": [
+        { "texto": "No indicarla porque pasaron más de 24 horas", "explicacion": "La NAC se recomienda también en quienes consultan tarde y con daño ya establecido." },
+        { "texto": "Indicarla solo si el nivel de paracetamol queda sobre la línea del nomograma", "explicacion": "El nomograma sirve para ingestas únicas con hora conocida; en consulta tardía el nivel suele ser indetectable." },
+        { "texto": "Dar carbón activado y observar", "explicacion": "El carbón activado se usa dentro de 4 h de la ingesta." },
+        { "texto": "Iniciarla de inmediato por vía IV, aunque hayan pasado más de 12 horas", "explicacion": "Correcta. Casi evita el daño si se da antes de 12 h, pero también está indicada en quienes llegan más tarde." },
+        { "texto": "Indicarla solo si aparece encefalopatía", "explicacion": "Con coagulopatía y transaminasas altas ya está indicada; esperar la encefalopatía es tardío." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aasld_dili2023",
+        "seccion": "Guidance statement 49 y Table 10",
+        "respaldo": "La NAC oral o IV previene casi por completo el daño si se da dentro de 12 h de la ingesta, pero también se recomienda en pacientes que consultan más tarde. El nivel de paracetamol suele ser indetectable en las ingestas no intencionales o tardías.",
+        "cita": "if given within 12 h of ingestion, but is also recommended for patients presenting later",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/"
+      },
+      "puntoClave": "Paracetamol con daño hepático: NAC IV aunque hayan pasado más de 12-24 h."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-08",
+      "enunciado": "Mujer de 19 años con ictericia, confusión e INR 3,2. Hb 7,9 g/dL con Coombs directo negativo, bilirrubina total 22 mg/dL, FA 35 U/L, AST 180 U/L, ALT 60 U/L y ácido úrico bajo. ¿Cuál es la etiología más probable?",
+      "alternativas": [
+        { "texto": "Hepatitis autoinmune", "explicacion": "Se sospecha con otras enfermedades autoinmunes, globulinas elevadas y autoanticuerpos; no explica la hemólisis Coombs negativa." },
+        { "texto": "Enfermedad de Wilson", "explicacion": "Correcta. Hemólisis Coombs negativa, FA baja respecto de la bilirrubina (FA/BT ≈ 1,6), AST/ALT 3 y ácido úrico bajo." },
+        { "texto": "Intoxicación por paracetamol", "explicacion": "Da transaminasas muy altas (>10.000 UI/L) con bilirrubina inicialmente normal." },
+        { "texto": "Hepatitis A fulminante", "explicacion": "Da transaminasas altas y no explica la hemólisis con FA baja." },
+        { "texto": "Síndrome HELLP", "explicacion": "Ocurre en el tercer trimestre del embarazo, con hipertensión y plaquetas bajas." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "easl_fha2017",
+        "seccion": "Recomendaciones de causas menos frecuentes; Table 6",
+        "respaldo": "La anemia hemolítica Coombs negativa y una razón bilirrubina/FA alta caracterizan la FHA por Wilson, típicamente en jóvenes, con ácido úrico bajo, cobre urinario muy elevado y anillos de Kayser-Fleischer en la mitad de los casos.",
+        "cita": "Coombs negative haemolytic anaemia and high bilirubin to alkaline phosphatase ratio are features of ALF due to Wilson disease",
+        "enlace": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf#page=9"
+      },
+      "puntoClave": "FHA en joven con hemólisis Coombs negativa y FA baja para la bilirrubina: Wilson."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 41 años, sin hepatopatía conocida, hospitalizada en sala de medicina por hepatitis aguda en estudio, con serologías virales pendientes. Al tercer día está somnolienta pero obedece órdenes y tiene asterixis. INR 2,6, bilirrubina 9 mg/dL, glicemia 82 mg/dL, creatinina 0,9 mg/dL. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Mantenerla en sala e iniciar lactulosa oral más rifaximina", "explicacion": "No hay evidencia para lactulosa ni rifaximina en la FHA, y la paciente no debe seguir en sala." },
+        { "texto": "Intubar de inmediato en sala", "explicacion": "La intubación se indica al llegar a grado 3-4; ahora corresponde trasladarla a una unidad crítica." },
+        { "texto": "Trasladar a unidad crítica y contactar centro de trasplante", "explicacion": "Correcta. Encefalopatía grado 2 con coagulopatía es FHA: unidad crítica y discusión precoz con un centro de trasplante." },
+        { "texto": "Transfundir plasma fresco congelado para corregir el INR", "explicacion": "No se dan factores de coagulación profilácticos: alteran el INR, que es pronóstico." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "easl_fha2017",
+        "seccion": "General support management outside ICU; Table 4",
+        "respaldo": "La aparición de encefalopatía grado 2 o más obliga al traslado a una unidad crítica capaz de manejar la vía aérea. Se debe trasladar a un centro especializado a quien tenga INR >1,5 y encefalopatía, y discutir precozmente con un centro de trasplante.",
+        "cita": "Development of HE grade 2 or more should result in transfer to a critical care area",
+        "enlace": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf#page=10"
+      },
+      "puntoClave": "FHA con encefalopatía grado 2: unidad crítica y contacto con centro de trasplante."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 67 años, derivado desde el consultorio por ALT 2.300 U/L (LSN 40), AST 1.800 U/L, FA 160 U/L (LSN 120) y bilirrubina 4,2 mg/dL. No usa fármacos, hierbas ni suplementos y no bebe alcohol. IgM anti-VHA, HBsAg, IgM anti-HBc y ARN VHC negativos. ANA y antimúsculo liso negativos, IgG normal. Ecografía sin dilatación biliar. ¿Qué examen corresponde solicitar?",
+      "alternativas": [
+        { "texto": "IgM anti-VHE", "explicacion": "Correcta. Sin fármaco sospechoso y con transaminasas muy altas en un adulto mayor, la guía sugiere estudiar hepatitis E." },
+        { "texto": "Biopsia hepática", "explicacion": "Antes de la biopsia falta descartar una causa viral frecuente y no invasiva de estudiar." },
+        { "texto": "Colangiorresonancia", "explicacion": "El patrón es hepatocelular (R ≈ 43) y la vía biliar no está dilatada." },
+        { "texto": "Anticuerpos antimitocondriales", "explicacion": "Se piden en patrones colestásicos para buscar colangitis biliar primaria." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "aasld_dili2023",
+        "seccion": "Competing causes of liver injury",
+        "respaldo": "La hepatitis E aguda imita al DILI y se debe estudiar en casos seleccionados: sin un agente sospechoso claro o con transaminasas muy elevadas en adultos mayores.",
+        "cita": "testing for acute HEV infection should be considered in selected instances, including cases without a clear suspect agent",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/"
+      },
+      "puntoClave": "Hepatitis aguda sin fármaco ni virus clásicos en adulto mayor: pedir IgM anti-VHE."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 26 años ingresa a la UCI 36 horas después de ingerir 30 g de paracetamol con fines suicidas. Recibe NAC IV y reanimación con volumen. Encefalopatía grado 2, creatinina 2,1 mg/dL, INR 4,8, lactato 2,4 mmol/L y pH arterial 7,22 después de la reanimación. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Suspender la NAC porque pasaron más de 24 horas", "explicacion": "La NAC se mantiene en la FHA por paracetamol aunque la consulta sea tardía." },
+        { "texto": "Esperar a que el INR supere 6,5 para listarla", "explicacion": "El INR >6,5 es parte de otro criterio; el pH ya cumple King's College por sí solo." },
+        { "texto": "Iniciar lactulosa y reevaluar en 48 horas", "explicacion": "La lactulosa no tiene evidencia en FHA y esperar retrasa el listado." },
+        { "texto": "Listar para trasplante hepático de urgencia", "explicacion": "Correcta. pH <7,3 tras la reanimación y más de 24 h desde la ingesta cumple los criterios de King's College." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "easl_fha2017",
+        "seccion": "Table 11 (King's College criteria)",
+        "respaldo": "En la FHA por paracetamol, los criterios de King's College incluyen pH arterial <7,3 tras la reanimación y más de 24 h desde la ingesta, o lactato >3 mmol/L, o la tríada de encefalopatía grado ≥3, creatinina >300 µmol/L e INR >6,5. EASL recomienda considerar trasplante en quienes cumplen King's College o Clichy.",
+        "cita": "Arterial pH <7.3 after resuscitation and >24 h since ingestion",
+        "enlace": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf#page=24"
+      },
+      "puntoClave": "FHA por paracetamol con pH <7,3 tras reanimación (>24 h): cumple King's College, listar."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 78 años con insuficiencia cardíaca con fracción de eyección reducida, ingresado por shock cardiogénico. A las 48 horas: AST 9.800 U/L, ALT 4.100 U/L, LDH 3.200 U/L, bilirrubina 1,1 mg/dL, INR 2,3, creatinina 2,4 mg/dL, sin encefalopatía. Serologías virales negativas y sin fármacos hepatotóxicos. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Derivar a centro de trasplante para trasplante urgente", "explicacion": "La hepatitis isquémica es una falla secundaria y no es indicación de trasplante." },
+        { "texto": "Optimizar la hemodinamia y controlar las pruebas hepáticas", "explicacion": "Correcta. El daño isquémico se resuelve al mejorar la hemodinamia; se trata la falla primaria." },
+        { "texto": "Iniciar corticoides por posible hepatitis autoinmune", "explicacion": "El contexto (shock, AST > ALT, LDH alta, bilirrubina normal) es típico de isquemia." },
+        { "texto": "Solicitar biopsia hepática transyugular", "explicacion": "No aporta: el cuadro clínico y bioquímico es característico." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "easl_fha2017",
+        "seccion": "Acute ischaemic injury; recomendaciones",
+        "respaldo": "La hepatitis hipóxica muestra AST a menudo >10.000 UI/L y al menos el doble de la ALT, con bilirrubina normal al inicio. Es una forma secundaria: se debe manejar la falla orgánica primaria y se resuelve al mejorar la hemodinamia, sin indicación de trasplante.",
+        "cita": "Acute ischaemic injury will resolve after improvement of haemodynamic status, and is not an indication for",
+        "enlace": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf#page=5"
+      },
+      "puntoClave": "Hepatitis isquémica: tratar la causa hemodinámica; no es indicación de trasplante."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-e01",
+      "tipo": "vf",
+      "afirmacion": "En la falla hepática aguda no se recomienda administrar plasma ni factores de coagulación de forma profiláctica para corregir el INR.",
+      "verdadero": true,
+      "explicacion": "Alteran el INR, uno de los principales marcadores pronósticos, y casi nunca están indicados; se reservan para sangrado activo o procedimientos.",
+      "fuente": {
+        "ref": "easl_fha2017",
+        "seccion": "General support management outside ICU",
+        "respaldo": "No se aconseja la administración profiláctica de factores de coagulación porque modifica el INR o el tiempo de protrombina, los factores pronósticos más importantes, y rara vez está clínicamente indicada.",
+        "cita": "Prophylactic administration of coagulation factors is not advised because it will",
+        "enlace": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf#page=11"
+      },
+      "puntoClave": "FHA: no corregir el INR con plasma profiláctico."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-e02",
+      "tipo": "vf",
+      "afirmacion": "La lactulosa y la rifaximina son el tratamiento de primera línea de la encefalopatía en la falla hepática aguda.",
+      "verdadero": false,
+      "explicacion": "No hay evidencia para ellas en la FHA y la lactulosa puede producir íleo y distensión. El manejo es de soporte en unidad crítica e intubación en grado 3-4.",
+      "fuente": {
+        "ref": "easl_fha2017",
+        "seccion": "General support management outside ICU",
+        "respaldo": "No existe evidencia para usar lactulosa o rifaximina en la FHA; la lactulosa se asocia a mayor riesgo de íleo y distensión intestinal.",
+        "cita": "There is no evidence for the use of lactulose or rifaximin in the setting of ALF",
+        "enlace": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf#page=10"
+      },
+      "puntoClave": "La encefalopatía de la FHA no se trata con lactulosa ni rifaximina."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-e03",
+      "tipo": "vf",
+      "afirmacion": "En la falla hepática aguda por hepatitis autoinmune se pueden usar corticoides precoces, pero si no hay mejoría en 7 días se debe listar para trasplante.",
+      "verdadero": true,
+      "explicacion": "Los corticoides pueden aumentar la mortalidad por sepsis si se prolongan sin respuesta.",
+      "fuente": {
+        "ref": "easl_fha2017",
+        "seccion": "Recomendaciones de etiología (autoimmune hepatitis)",
+        "respaldo": "El tratamiento precoz con corticoides puede ser eficaz, pero la falta de mejoría en 7 días debe llevar a listar para trasplante de urgencia sin demora, porque los corticoides pueden aumentar la mortalidad por complicaciones sépticas.",
+        "cita": "lack of an improvement within seven days should lead to listing for emergency LTx without any delay",
+        "enlace": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf#page=8"
+      },
+      "puntoClave": "Hepatitis autoinmune con FHA: corticoides, y si no mejora en 7 días, listar."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-e04",
+      "tipo": "vf",
+      "afirmacion": "La biopsia hepática es necesaria para confirmar el diagnóstico de hepatotoxicidad idiosincrática.",
+      "verdadero": false,
+      "explicacion": "El diagnóstico es clínico y de exclusión; la biopsia se reserva para casos graves, prolongados o con duda diagnóstica.",
+      "fuente": {
+        "ref": "aasld_dili2023",
+        "seccion": "Guidance statement 19",
+        "respaldo": "La biopsia no se requiere para diagnosticar DILI idiosincrático, pero puede ser útil en casos graves o prolongados y cuando hay incertidumbre diagnóstica.",
+        "cita": "Liver biopsy is not required to make a diagnosis of idiosyncratic DILI",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/"
+      },
+      "puntoClave": "DILI: diagnóstico de exclusión, la biopsia no es obligatoria."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-e05",
+      "tipo": "cifra",
+      "texto": "El umbral del índice R sobre el cual el daño se clasifica como hepatocelular es ___.",
+      "correcta": "5",
+      "distractores": ["2", "3", "10"],
+      "explicacion": "Menos de 2 es colestásico y entre 2 y 5 es mixto; se calcula con la ALT al momento de la presentación.",
+      "fuente": {
+        "ref": "aasld_dili2023",
+        "seccion": "Guidance statement 15",
+        "respaldo": "Los casos de DILI idiosincrático se clasifican por el valor R al presentarse en hepatocelular (≥5), mixto (entre 2 y 5) y colestásico (≤2), lo que orienta el estudio de causas alternativas.",
+        "cita": "Idiosyncratic DILI cases should be categorized by the R value at presentation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/"
+      },
+      "puntoClave": "R >5 hepatocelular; R <2 colestásico."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-e06",
+      "tipo": "cifra",
+      "texto": "Según EASL, en la hepatitis isquémica la AST supera a menudo el umbral de ___ UI/L y al menos duplica a la ALT.",
+      "correcta": "10.000",
+      "distractores": ["1.000", "3.000", "50.000"],
+      "explicacion": "La bilirrubina suele ser normal al inicio; el patrón se parece al del paracetamol, y se resuelve al mejorar la hemodinamia.",
+      "fuente": {
+        "ref": "easl_fha2017",
+        "seccion": "Acute ischaemic injury",
+        "respaldo": "En la hepatitis hipóxica la AST suele ser >10.000 UI/L y al menos el doble de la ALT, con bilirrubina frecuentemente normal al inicio.",
+        "cita": "Aspartate transaminase (AST) are often >10,000 IU/L and at least twice the value of alanine aminotransferase (ALT)",
+        "enlace": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf#page=5"
+      },
+      "puntoClave": "Isquemia hepática: AST >10.000 UI/L, AST ≥2× ALT, bilirrubina normal."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-e07",
+      "tipo": "cifra",
+      "texto": "En la falla hepática aguda por enfermedad de Wilson, el umbral de la razón FA/bilirrubina total bajo el cual se sospecha es ___ (junto a AST/ALT >2,2).",
+      "correcta": "4",
+      "distractores": ["2", "1", "10"],
+      "explicacion": "Refleja una FA baja en relación con la bilirrubina, sumada a hemólisis Coombs negativa.",
+      "fuente": {
+        "ref": "aasld_wilson2022",
+        "seccion": "Tabla de diagnóstico (presentación como ALF)",
+        "respaldo": "En la presentación como falla hepática aguda, la guía AASLD de Wilson usa FA/bilirrubina total <4 y AST/ALT >2,2.",
+        "cita": "ALP: total bilirubin <4 and AST: ALT >2.2",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10187853/"
+      },
+      "puntoClave": "Wilson fulminante: FA/BT <4 y AST/ALT >2,2."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada sospecha de hepatitis viral aguda con el examen que la diagnostica.",
+      "pares": [
+        ["Hepatitis A aguda", "IgM anti-VHA"],
+        ["Hepatitis B aguda", "HBsAg e IgM anti-HBc"],
+        ["Hepatitis C aguda", "ARN del VHC"],
+        ["Hepatitis E aguda", "IgM anti-VHE"]
+      ],
+      "explicacion": "Este panel se pide a todo paciente con sospecha de hepatotoxicidad; la IgM anti-VHE se agrega en casos seleccionados.",
+      "fuente": {
+        "ref": "aasld_dili2023",
+        "seccion": "Competing causes of liver injury",
+        "respaldo": "Se recomienda estudiar hepatitis viral aguda en todo DILI sospechado: IgM anti-VHA, HBsAg, IgM anti-HBc y ARN VHC; la hepatitis E se estudia en casos seleccionados.",
+        "cita": "Testing for acute viral hepatitis is recommended for all patients with suspected DILI including hepatitis A IgM",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/"
+      },
+      "puntoClave": "Panel viral agudo: IgM anti-VHA, HBsAg + IgM anti-HBc, ARN VHC, IgM anti-VHE."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada categoría con el intervalo entre ictericia y encefalopatía (O'Grady, EASL).",
+      "pares": [
+        ["Hiperaguda", "Hasta 7 días"],
+        ["Aguda", "Entre 8 y 28 días"],
+        ["Subaguda", "Entre 5 y 12 semanas"],
+        ["Enfermedad hepática crónica", "Más de 28 semanas"]
+      ],
+      "explicacion": "La hiperaguda tiene más edema cerebral pero mejor sobrevida espontánea; la subaguda, peor pronóstico sin trasplante.",
+      "fuente": {
+        "ref": "easl_fha2017",
+        "seccion": "Definitions and main clinical features of ALF",
+        "respaldo": "La falla hiperaguda presenta encefalopatía dentro de 7 días de la ictericia, la aguda entre 8 y 28 días, la subaguda entre 5 y 12 semanas, y una duración mayor de 28 semanas antes de la encefalopatía se clasifica como enfermedad hepática crónica.",
+        "cita": "Disease duration of greater than 28 weeks before the onset of encephalopathy is categorised as chronic liver disease",
+        "enlace": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf#page=2"
+      },
+      "puntoClave": "O'Grady: ≤7 días hiperaguda, 8-28 días aguda, 5-12 semanas subaguda."
+    },
+    {
+      "id": "gastro-hepatitis-aguda-falla-hepatica-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo escalonado de la encefalopatía en la falla hepática aguda según EASL.",
+      "pasos": [
+        "Control neurológico cada 2 horas en sala",
+        "Encefalopatía grado 2: traslado a unidad crítica",
+        "Grado 3-4: intubación y ventilación mecánica",
+        "Alto riesgo de hipertensión endocraneana: considerar monitoreo de PIC",
+        "Alza sostenida de PIC: manitol o NaCl hipertónico"
+      ],
+      "explicacion": "El monitoreo invasivo de presión intracraneana se reserva para pacientes en grado 3-4, intubados y con alto riesgo (joven, hiperaguda, amonio persistente >150-200 µmol/L, falla renal, vasopresores).",
+      "fuente": {
+        "ref": "easl_fha2017",
+        "seccion": "General support management outside ICU; Neurological management (recomendaciones)",
+        "respaldo": "Se vigila la encefalopatía cada 2 h; con grado 2 o más se traslada a unidad crítica; en grado 3-4 se intuba; el monitoreo de presión intracraneana se considera en pacientes seleccionados de alto riesgo, y las alzas se tratan con manitol o suero salino hipertónico.",
+        "cita": "Monitoring for neurological signs of worsening HE should be instituted at 2-hourly intervals",
+        "enlace": "https://easl.eu/wp-content/uploads/2018/10/LiverFailure-English-report.pdf#page=10"
+      },
+      "puntoClave": "Encefalopatía en FHA: control cada 2 h, grado 2 a UCI, grado 3-4 intubar."
+    }
+  ],
+  "tarjetas": [
+    { "id": "gastro-hepatitis-aguda-falla-hepatica-t01", "frente": "¿Fórmula del índice R?", "reverso": "(ALT/LSN) ÷ (FA/LSN). Usa ALT, no AST.", "ref": "aasld_dili2023" },
+    { "id": "gastro-hepatitis-aguda-falla-hepatica-t02", "frente": "¿Qué es la ley de Hy?", "reverso": "ALT >3× LSN con bilirrubina >2,5 mg/dL y FA <2× LSN: DILI hepatocelular de mal pronóstico.", "ref": "aasld_dili2023" },
+    { "id": "gastro-hepatitis-aguda-falla-hepatica-t03", "frente": "¿Definición de falla hepática aguda?", "reverso": "Coagulopatía (INR habitualmente >1,5) y encefalopatía, sin hepatopatía crónica previa.", "ref": "easl_fha2017" },
+    { "id": "gastro-hepatitis-aguda-falla-hepatica-t04", "frente": "¿Plazo de fármacos a interrogar ante sospecha de DILI?", "reverso": "Los 180 días previos, incluidos hierbas y suplementos.", "ref": "aasld_dili2023" },
+    { "id": "gastro-hepatitis-aguda-falla-hepatica-t05", "frente": "¿King's College en FHA por paracetamol?", "reverso": "pH <7,3 tras reanimación (>24 h); o lactato >3 mmol/L; o encefalopatía ≥3 + creatinina >3,4 mg/dL + INR >6,5.", "ref": "easl_fha2017" },
+    { "id": "gastro-hepatitis-aguda-falla-hepatica-t06", "frente": "¿King's College en FHA no paracetamol?", "reverso": "INR >6,5, o 3 de 5: causa indeterminada o fármaco, edad <10 o >40, ictericia-encefalopatía >7 días, bilirrubina >17,6 mg/dL, INR >3,5.", "ref": "easl_fha2017" },
+    { "id": "gastro-hepatitis-aguda-falla-hepatica-t07", "frente": "¿Esquema IV de N-acetilcisteína en paracetamol?", "reverso": "150 mg/kg en 15-60 min, 50 mg/kg en 4 h y 100 mg/kg en 16 h.", "ref": "aasld_dili2023" },
+    { "id": "gastro-hepatitis-aguda-falla-hepatica-t08", "frente": "¿Riesgo de hipertensión endocraneana en FHA?", "reverso": "Hiperaguda o aguda, edad joven, falla renal, vasopresores y amonio persistente >150-200 µmol/L.", "ref": "easl_fha2017" }
+  ]
+}

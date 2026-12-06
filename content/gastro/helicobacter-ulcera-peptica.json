@@ -1,0 +1,565 @@
+{
+  "id": "gastro-helicobacter-ulcera-peptica",
+  "especialidad": "Gastroenterología",
+  "tema": "Helicobacter pylori y úlcera péptica",
+  "orden": 4,
+  "fuentes": [
+    {
+      "id": "minsal2026",
+      "sociedad": "MINSAL (Chile)",
+      "guia": "Lineamientos técnico-administrativos para la prevención universal de cánceres digestivos en Atención Primaria de Salud, capítulo VII: prevención primaria del cáncer gástrico y PS GES N°80 (Subsecretaría de Redes Asistenciales, 2026)",
+      "anio": 2026,
+      "url": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf"
+    },
+    {
+      "id": "gescg",
+      "sociedad": "MINSAL (Chile), GES",
+      "guia": "Guía de Práctica Clínica Cáncer Gástrico, Problema de Salud GES N°27 (2020; recomendaciones vigentes de la guía 2014 y descripción epidemiológica)",
+      "anio": 2020,
+      "url": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/cancer-gastrico/recomendaciones-vigentes-de-la-guia-anterior/"
+    },
+    {
+      "id": "brasil2026",
+      "sociedad": "Federação Brasileira de Gastroenterologia / Núcleo Brasileiro para o Estudo do H. pylori",
+      "guia": "Vth Brazilian Consensus Conference on Helicobacter pylori infection (Arq Gastroenterol 2026)",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13460752/"
+    },
+    {
+      "id": "acg2024",
+      "sociedad": "ACG",
+      "guia": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection (Chey et al., Am J Gastroenterol 2024;119:1730-1753). Leído: resumen",
+      "anio": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39626064/"
+    },
+    {
+      "id": "agarefr2021",
+      "sociedad": "AGA",
+      "guia": "AGA Clinical Practice Update on the Management of Refractory Helicobacter pylori Infection: Expert Review (Shah et al., Gastroenterology 2021;160:1831-1841)",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8281326/"
+    },
+    {
+      "id": "agagim2020",
+      "sociedad": "AGA",
+      "guia": "AGA Clinical Practice Guidelines on Management of Gastric Intestinal Metaplasia (Gupta et al., Gastroenterology 2020;158:693-702)",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7340330/"
+    },
+    {
+      "id": "jsge2020",
+      "sociedad": "JSGE",
+      "guia": "Evidence-based clinical practice guidelines for peptic ulcer disease 2020 (Kamada et al., J Gastroenterol 2021;56:303-322)",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005399/"
+    },
+    {
+      "id": "icg2019",
+      "sociedad": "International Consensus Group",
+      "guia": "Management of Nonvariceal Upper Gastrointestinal Bleeding: Guideline Recommendations From the International Consensus Group (Barkun et al., Ann Intern Med 2019;171:805-822)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233308/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "H. pylori se adquiere sobre todo en la infancia, por vía fecal-oral, y la transmisión intrafamiliar es posible; la IARC lo clasifica como carcinógeno del grupo 1. La gastritis de predominio antral aumenta la secreción ácida, induce metaplasia gástrica en el duodeno, que luego coloniza H. pylori, y lleva a la úlcera duodenal. La pangastritis produce atrofia, menor secreción ácida y cáncer gástrico, según la cascada de Correa: gastritis atrófica, metaplasia intestinal, displasia y cáncer. H. pylori sigue siendo la principal causa de úlcera gástrica y duodenal, aunque crecen las úlceras por aspirina y AINE: en una serie coreana, las causas de úlcera fueron H. pylori 42%, aspirina o AINE 36% e indeterminada 22%. Sin erradicar, la úlcera recurre en 52% (gástrica) y 64% (duodenal); tras erradicar, la recurrencia anual es de 0-2,3%. En Chile, el cáncer gástrico es el tercer cáncer más frecuente, con más carga en hombres y en el centro-sur y sur del país.",
+      "esquema": [
+        "Infección en la infancia (fecal-oral, intrafamiliar); carcinógeno IARC grupo 1",
+        "Gastritis antral con hiperacidez (úlcera duodenal) o pangastritis con atrofia y metaplasia intestinal",
+        "Úlcera péptica recurrente o cáncer gástrico (cascada de Correa)"
+      ],
+      "fuente": ["brasil2026", "minsal2026", "gescg"],
+      "seccion": "Brasil 2026: enunciados 1-2 y 5 (discusión); MINSAL 2026: 7.1; GPC Cáncer gástrico: descripción y epidemiología"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Todo infectado debe recibir tratamiento erradicador (Brasil 2026, enunciado 4). La GPC GES de cáncer gástrico mantiene que con test de ureasa positivo es indispensable tratar y educar al paciente y su familia.",
+        "Indicaciones de buscar y erradicar: úlcera gástrica o duodenal; dispepsia; atrofia, metaplasia intestinal o displasia; linfoma MALT gástrico; tras resección de cáncer gástrico; familiares de primer grado de cáncer gástrico; antes de aspirina, AINE o antiplaquetarios; anemia ferropénica sin causa y PTI; ERGE con antisecretor crónico; antes de cirugía bariátrica (Brasil 2026).",
+        "Chile, APS (MINSAL 2026): a personas de 30 a 39 años con síntomas digestivos altos sin signos de alarma se les pide un test no invasivo (antígeno en deposiciones o test de aire espirado). Si es positivo, se activa el GES N°80 y se trata en APS.",
+        "EDA directa (MINSAL 2026): cáncer gástrico previo, gastritis atrófica o metaplasia intestinal conocidas, familiar de primer grado con cáncer gástrico, síndromes hereditarios (PAF, Lynch), signos de alarma, gastrectomía parcial o bypass gástrico, e ingesta de cáusticos (esta última, a urgencia).",
+        "Signos de alarma (MINSAL 2026): baja de peso involuntaria >10% en 6 meses, anemia ferropénica, melena o hematemesis, disfagia, ictericia e hiporexia sin causa evidente.",
+        "Si la EDA estará disponible antes de 8 semanas, no se piden tests no invasivos; si la espera es ≥8 semanas, un test positivo permite tratar mientras tanto, sin cancelar la EDA (MINSAL 2026).",
+        "Diferencia con el consenso brasileño: test and treat hasta los 45 años en dispepsia sin alarma, y EDA con biopsias desde los 40 años con dispepsia y en familiares de cáncer gástrico desde los 30 años."
+      ],
+      "fuente": ["minsal2026", "brasil2026", "gescg"],
+      "seccion": "MINSAL 2026: 7.3-7.5; Brasil 2026: enunciados 4-16 y 18; GPC Cáncer gástrico: recomendación vigente 2"
+    },
+    "estudio": {
+      "puntos": [
+        "Suspender antes de cualquier test (salvo la serología): IBP o vonoprazán 2 semanas; antibióticos y bismuto 4 semanas; anti-H2, 2 h. Sucralfato y antiácidos no se suspenden (Brasil 2026; MINSAL 2026).",
+        "La serología IgG solo demuestra contacto: si es positiva, confirmar infección activa con antígeno en deposiciones o test de aire espirado. No sirve para controlar la erradicación.",
+        "EDA: al menos 4 biopsias (2 del antro y 2 del cuerpo, en frascos separados; idealmente también de la incisura). El test rápido de ureasa sirve para diagnosticar, no para confirmar la erradicación.",
+        "Estudio de susceptibilidad (cultivo o PCR): tras dos fracasos con buena adherencia según la AGA; tras tres fracasos según el consenso brasileño."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Test de aire espirado con urea marcada", "Infección activa y control; S 89-95%, E 95-100%; 4 h de ayuno y sin fumar"],
+          ["Antígeno en deposiciones monoclonal", "Infección activa y control; S 94% y E 97% antes del tratamiento; la diarrea da falsos negativos"],
+          ["Serología IgG", "Solo contacto previo; no diagnostica infección activa ni sirve de control"],
+          ["EDA con biopsias (protocolo de Sydney)", "Infección, atrofia, metaplasia intestinal, displasia o cáncer"],
+          ["Test rápido de ureasa", "Diagnóstico durante la EDA; no confirma la erradicación"],
+          ["Pepsinógenos I/II y gastrina-17", "Atrofia gástrica; no reemplazan a la EDA con biopsias"]
+        ]
+      },
+      "fuente": ["minsal2026", "brasil2026", "agarefr2021"],
+      "seccion": "MINSAL 2026: 7.2, 7.7 y anexo 2; Brasil 2026: enunciados 17, 19-21 y 31; AGA 2021: BPA 10"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Chile (MINSAL 2026): la resistencia nacional a claritromicina es de 26%, sobre el umbral de 15% de Maastricht VI, por lo que se desaconseja la triterapia estándar con claritromicina.",
+        "Primera línea sugerida en Chile (sujeta a financiamiento), por 14 días: esomeprazol 40 mg cada 8 h, amoxicilina 1 g cada 8 h (50 mg/kg/día si pesa >80 kg), metronidazol 500 mg cada 8 h y subsalicilato de bismuto cada 8 h (20 mL de suspensión o 1-2 comprimidos). Erradica >90% en Chile y Latinoamérica, con o sin resistencia a metronidazol.",
+        "Contraindicaciones: la alergia a la aspirina contraindica el subsalicilato de bismuto, y la alergia a penicilina contraindica la amoxicilina. Sin esomeprazol o bismuto disponibles, usar la terapia cuádruple de la canasta GES N°80.",
+        "ACG 2024: sin susceptibilidad conocida, el esquema preferido es la cuádruple con bismuto por 14 días; alternativas sin alergia a penicilina: triple con rifabutina o vonoprazán más amoxicilina por 14 días. Tras un fracaso: cuádruple con bismuto optimizada por 14 días si no la recibió; si ya la recibió, triple con rifabutina. Los rescates con claritromicina o levofloxacino solo con susceptibilidad confirmada.",
+        "Consenso brasileño: cuádruple con bismuto clásica (tetraciclina y metronidazol) por 10-14 días; si no hay bismuto, dual con amoxicilina 3-4 g/día más IBP en dosis alta o vonoprazán por 14 días. La triple con IBP solo con resistencia a claritromicina <15% o susceptibilidad confirmada.",
+        "Fracaso de la primera línea: no repetir el esquema. Evitar claritromicina o levofloxacino si hubo exposición previa a macrólidos o quinolonas. Tras fracaso de la cuádruple con bismuto: triple con levofloxacino o rifabutina con IBP en dosis alta y amoxicilina, u otra cuádruple con bismuto. Metronidazol 1,5-2 g/día con bismuto; amoxicilina ≥2 g/día. En Chile, la segunda línea se deriva según el mapa de red.",
+        "Úlcera por AINE: suspender el AINE y dar antisecretor; si no se puede suspender, IBP. Úlcera sin AINE: buscar H. pylori y erradicar. Úlcera sin H. pylori ni AINE (idiopática): IBP y luego mantención con IBP o anti-H2 (JSGE 2020).",
+        "Prevención: con úlcera sangrante previa que requiere AINE, celecoxib más IBP; con aspirina en dosis baja y úlcera previa, IBP; en usuario de AINE sin exposición previa, erradicar H. pylori (JSGE 2020, ICG 2019)."
+      ],
+      "algoritmo": [
+        { "paso": "Paciente con síntomas digestivos altos en APS" },
+        { "si": "Criterio de EDA directa (alarma, familiar con cáncer gástrico, condición premaligna, etc.)", "entonces": "EDA con biopsias (Sydney) y test de ureasa", "sino": "30-39 años: antígeno en deposiciones o test de aire espirado" },
+        { "si": "H. pylori positivo", "entonces": "Activar GES N°80: cuádruple con bismuto por 14 días", "sino": "Buscar otras causas (dispepsia funcional, ERGE, causas biliares o colónicas)" },
+        { "paso": "Confirmar erradicación 6-8 semanas después de terminar (sin IBP 2 semanas ni antibióticos o bismuto 4 semanas)" },
+        { "si": "Persiste la infección", "entonces": "Derivar a segunda línea sin repetir el esquema; susceptibilidad tras fracasos repetidos", "sino": "Alta del seguimiento específico" }
+      ],
+      "fuente": ["minsal2026", "acg2024", "brasil2026", "agarefr2021", "jsge2020", "icg2019"],
+      "seccion": "MINSAL 2026: 7.6-7.8; ACG 2024 (resumen); Brasil 2026: enunciados 26-32; AGA 2021: BPA 2, 4-6; JSGE 2020: CQ 11-18 y algoritmos; ICG E2"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Confirmar la erradicación en todos, entre 6 y 8 semanas después de terminar el tratamiento, con test de aire espirado o antígeno en deposiciones monoclonal (MINSAL 2026). Nunca con serología.",
+        "Si el control es negativo: educar y dar de alta. La reinfección en adultos con erradicación confirmada es infrecuente, por lo que no se justifica volver a tamizar.",
+        "Si es positivo: derivar a segunda línea, informando esquema, dosis, duración y adherencia del tratamiento fallido.",
+        "Úlcera péptica sangrante: buscar H. pylori, erradicar y confirmar; un test negativo durante el episodio agudo debe repetirse (ICG 2019).",
+        "Metaplasia intestinal: la AGA recomienda buscar y erradicar H. pylori, y sugiere no hacer vigilancia endoscópica rutinaria (decisión compartida, considerando metaplasia incompleta o extensa y familiar con cáncer gástrico). El consenso brasileño, en cambio, indica EDA cada 3 años en atrofia o metaplasia de alto riesgo (OLGA/OLGIM III-IV o metaplasia incompleta), y cada 1-2 años si hay familiar con cáncer gástrico."
+      ],
+      "fuente": ["minsal2026", "icg2019", "agagim2020", "brasil2026"],
+      "seccion": "MINSAL 2026: 7.5 y 7.6.2; ICG D5-D6; AGA 2020: recomendaciones 1-3; Brasil 2026: enunciado 22"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-01",
+      "enunciado": "Según los lineamientos MINSAL 2026, ¿cuál es el esquema de primera línea sugerido para erradicar H. pylori en Chile?",
+      "alternativas": [
+        { "texto": "Omeprazol, amoxicilina y claritromicina por 7 días", "explicacion": "La triterapia estándar con claritromicina se desaconseja en Chile por una resistencia de 26%." },
+        { "texto": "Omeprazol, amoxicilina y claritromicina por 14 días", "explicacion": "Alargar la triterapia no resuelve la resistencia a claritromicina, que supera el 15%." },
+        { "texto": "Esomeprazol, amoxicilina, metronidazol y bismuto por 14 días", "explicacion": "Correcta. Es la cuádruple con bismuto, con erradicación >90% en Chile y Latinoamérica." },
+        { "texto": "Esomeprazol, amoxicilina y levofloxacino por 10 días", "explicacion": "El levofloxacino no es primera línea; se reserva para rescate." },
+        { "texto": "Esomeprazol y amoxicilina en dosis habituales, ambos por 7 días", "explicacion": "La dual en dosis habitual no es el esquema sugerido; la dual del consenso brasileño usa amoxicilina 3-4 g/día por 14 días." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "minsal2026",
+        "seccion": "7.8 Tratamiento de erradicación recomendado",
+        "respaldo": "Se sugiere como primera línea la terapia cuádruple con bismuto: esomeprazol 40 mg, amoxicilina 1 g, metronidazol 500 mg y subsalicilato de bismuto, todos cada 8 h por 14 días.",
+        "cita": "Se sugiere, sujeto a financiamiento, como esquema de primera línea la terapia cuádruple con bismuto",
+        "enlace": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf#page=22"
+      },
+      "puntoClave": "Chile: cuádruple con bismuto (esomeprazol, amoxicilina, metronidazol, bismuto) por 14 días."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-02",
+      "enunciado": "Mujer de 58 años con úlcera duodenal sin uso de AINE ni aspirina. Biopsias, test de ureasa y antígeno en deposiciones, hechos sin IBP, son negativos para H. pylori. Según la JSGE 2020, ¿cuál es el manejo?",
+      "alternativas": [
+        { "texto": "Cuádruple con bismuto empírica", "explicacion": "Sin infección demostrada no hay indicación de erradicación." },
+        { "texto": "Cirugía por úlcera refractaria", "explicacion": "No hay complicación ni refractariedad que la justifique." },
+        { "texto": "Sucralfato por 4 semanas y alta", "explicacion": "La guía sugiere IBP inicial y luego mantención, por la alta recurrencia de la úlcera idiopática." },
+        { "texto": "Triple con claritromicina por si los tests fueron falsos negativos", "explicacion": "Con tests negativos sin IBP, la úlcera se considera idiopática." },
+        { "texto": "IBP inicial y luego mantención con IBP o anti-H2", "explicacion": "Correcta. La úlcera sin H. pylori ni AINE es idiopática; se trata con IBP y se previene la recurrencia." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "jsge2020",
+        "seccion": "Úlcera no H. pylori, no AINE (CQ-26)",
+        "respaldo": "En úlceras idiopáticas, sin H. pylori ni AINE, se sugiere IBP como tratamiento inicial y luego IBP o anti-H2 para prevenir la recurrencia, porque son más refractarias y recurren más.",
+        "cita": "PPIs are suggested for the initial treatment of non-H. pylori and non-NSAID idiopathic ulcers",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005399/"
+      },
+      "puntoClave": "Úlcera sin H. pylori ni AINE = idiopática: IBP y mantención."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-03",
+      "enunciado": "Mujer de 44 años con trombocitopenia inmune (PTI) crónica, plaquetas 42.000/µL, sin síntomas digestivos. ¿Qué estudio corresponde agregar según el consenso brasileño 2026?",
+      "alternativas": [
+        { "texto": "Buscar H. pylori y erradicarlo si está presente", "explicacion": "Correcta. La anemia ferropénica sin causa y el PTI son indicaciones de test and treat." },
+        { "texto": "Serología IgG anual para H. pylori", "explicacion": "La serología no demuestra infección activa." },
+        { "texto": "EDA con biopsias para tamizaje de cáncer gástrico", "explicacion": "No tiene criterios de EDA; basta un test no invasivo." },
+        { "texto": "Nada: H. pylori no se relaciona con el PTI", "explicacion": "El consenso recomienda buscar y erradicar H. pylori en adultos con PTI." },
+        { "texto": "Gastrina sérica en ayunas", "explicacion": "No es el estudio indicado en el PTI." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "brasil2026",
+        "seccion": "Enunciado 13",
+        "respaldo": "Se recomienda buscar y erradicar H. pylori en adultos con anemia ferropénica no explicada o trombocitopenia inmune.",
+        "cita": "Testing for and eradicating H. pylori are recommended for adults with unexplained iron deficiency anemia and/or immune thrombocytopenic purpura (ITP)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13460752/"
+      },
+      "puntoClave": "PTI y anemia ferropénica sin causa: buscar y erradicar H. pylori."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-04",
+      "enunciado": "Hombre de 37 años trae un panel serológico gástrico con IgG anti-H. pylori positiva. Tiene pirosis ocasional, sin alarma. Según MINSAL 2026, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "Activar el GES N°80 e iniciar la erradicación según la serología", "explicacion": "La serología indica contacto, no infección activa; antes hay que confirmarla." },
+        { "texto": "Repetir la serología en 3 meses", "explicacion": "Repetir la serología no aclara si la infección está activa." },
+        { "texto": "Confirmar con antígeno en deposiciones o test de aire espirado", "explicacion": "Correcta. La IgG refleja memoria inmunológica; la infección activa se confirma con un test no invasivo." },
+        { "texto": "EDA con biopsias por tener serología positiva", "explicacion": "La serología positiva no es criterio de EDA directa." },
+        { "texto": "Medir pepsinógenos para decidir el tratamiento", "explicacion": "Los pepsinógenos estiman atrofia, no infección activa." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "minsal2026",
+        "seccion": "7.7 Activación del PS GES N°80",
+        "respaldo": "La serología IgG, sola o en panel gástrico, identifica contacto con la bacteria; por la memoria inmunológica, la infección activa debe corroborarse con otro método no invasivo como el antígeno en deposiciones o el test de aire espirado.",
+        "cita": "para confirmar si existe infección activa, se debe corroborar con otro método no invasivo, como SAT o TAE",
+        "enlace": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf#page=22"
+      },
+      "puntoClave": "Serología positiva: confirmar con antígeno en deposiciones o test de aire espirado."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-05",
+      "enunciado": "Mujer de 72 años usa naproxeno por artrosis de rodilla. La EDA muestra una úlcera gástrica no complicada; biopsias negativas para H. pylori y para neoplasia. Según la JSGE 2020, ¿cuál es el manejo inicial?",
+      "alternativas": [
+        { "texto": "Mantener el naproxeno y agregar anti-H2", "explicacion": "Si el AINE no puede suspenderse, se usa IBP, no anti-H2." },
+        { "texto": "Suspender el naproxeno y dar antisecretor", "explicacion": "Correcta. Las úlceras por AINE cicatrizan en alta proporción al suspenderlo, con IBP como antisecretor de elección." },
+        { "texto": "Cuádruple con bismuto empírica", "explicacion": "Las biopsias son negativas para H. pylori." },
+        { "texto": "Cambiar a otro AINE no selectivo de vida media corta", "explicacion": "Cambiar de AINE no selectivo no elimina la causa." },
+        { "texto": "Misoprostol como única terapia", "explicacion": "Los IBP tuvieron mayor tasa de cicatrización que los análogos de prostaglandina." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "jsge2020",
+        "seccion": "CQ-11 (úlcera por AINE)",
+        "respaldo": "En la úlcera por AINE se recomienda suspender el AINE y dar antiulcerosos; si no se puede suspender, el IBP es la primera línea.",
+        "cita": "NSAIDs should be discontinued, and administration of anti-ulcer drugs is recommended.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005399/"
+      },
+      "puntoClave": "Úlcera por AINE: suspender el AINE e IBP; si no se puede suspender, IBP."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-06",
+      "enunciado": "Hombre de 65 años con antecedente de úlcera gástrica sangrante, ya erradicado de H. pylori, necesita un antiinflamatorio por una artritis. ¿Qué estrategia reduce más el riesgo de resangrado según la ICG 2019?",
+      "alternativas": [
+        { "texto": "AINE no selectivo más anti-H2", "explicacion": "Los anti-H2 no son la protección recomendada." },
+        { "texto": "AINE no selectivo más IBP", "explicacion": "Sigue teniendo un riesgo clínicamente importante de resangrado." },
+        { "texto": "Inhibidor de COX-2 solo", "explicacion": "La combinación con IBP reduce el riesgo respecto del COX-2 solo." },
+        { "texto": "Inhibidor de COX-2 más IBP", "explicacion": "Correcta. Es la combinación recomendada en úlcera sangrante previa que requiere AINE." },
+        { "texto": "AINE no selectivo con sucralfato", "explicacion": "El sucralfato no es la estrategia de prevención recomendada." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "icg2019",
+        "seccion": "Recomendaciones E1 y E2",
+        "respaldo": "En úlcera sangrante previa que requiere AINE, un AINE tradicional con IBP o un COX-2 solo mantienen un riesgo importante de resangrado; se recomienda combinar IBP con inhibidor de COX-2.",
+        "cita": "the combination of a PPI and a COX-2 inhibitor is recommended to reduce the risk for recurrent bleeding",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233308/"
+      },
+      "puntoClave": "Úlcera sangrante previa que requiere AINE: COX-2 más IBP."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-07",
+      "enunciado": "En una EDA por dispepsia se informa metaplasia intestinal gástrica en el antro. Según la AGA 2020, ¿qué se recomienda?",
+      "alternativas": [
+        { "texto": "Repetir la EDA con biopsias a los 3 meses", "explicacion": "La AGA sugiere no repetir la endoscopía a corto plazo de rutina." },
+        { "texto": "Vigilancia endoscópica anual de rutina", "explicacion": "La AGA sugiere no hacer vigilancia de rutina; se decide de forma compartida." },
+        { "texto": "Gastrectomía subtotal profiláctica", "explicacion": "No hay indicación quirúrgica en la metaplasia intestinal." },
+        { "texto": "IBP indefinido", "explicacion": "El IBP no revierte la metaplasia ni reduce el riesgo de cáncer." },
+        { "texto": "Buscar H. pylori y erradicarlo", "explicacion": "Correcta. Es una recomendación fuerte, con evidencia moderada, para reducir el riesgo de cáncer gástrico." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "agagim2020",
+        "seccion": "Recomendaciones 1-3",
+        "respaldo": "En metaplasia intestinal gástrica, la AGA recomienda buscar y erradicar H. pylori, y sugiere no hacer vigilancia endoscópica rutinaria ni endoscopía repetida a corto plazo.",
+        "cita": "In patients with GIM, the AGA recommends testing for H pylori followed by eradication over no testing and eradication",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7340330/"
+      },
+      "puntoClave": "Metaplasia intestinal: buscar y erradicar H. pylori; vigilancia no rutinaria (AGA)."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-08",
+      "enunciado": "Hombre de 50 años con H. pylori persistente tras cuádruple con bismuto bien cumplida. Recibió ciprofloxacino por una infección urinaria hace un año. No es alérgico a penicilina. Según la AGA 2021, ¿qué esquema corresponde?",
+      "alternativas": [
+        { "texto": "Triple con levofloxacino", "explicacion": "La exposición previa a quinolonas hace probable la resistencia; se evita el levofloxacino." },
+        { "texto": "Repetir la misma cuádruple por 7 días", "explicacion": "La AGA acepta otra cuádruple con bismuto alternativa, no la misma, y en refractarios prefiere 14 días sobre 7." },
+        { "texto": "Triple con rifabutina, IBP en dosis alta y amoxicilina", "explicacion": "Correcta. Tras fracaso de la cuádruple con bismuto, la rifabutina es una opción y la resistencia a ella es rara." },
+        { "texto": "Triple con claritromicina por 14 días", "explicacion": "Sin susceptibilidad confirmada, la claritromicina no se usa empíricamente." },
+        { "texto": "Controlar con serología y tratar solo si persisten síntomas", "explicacion": "La serología no sirve como control y la infección persistente debe tratarse." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "agarefr2021",
+        "seccion": "Best Practice Advice 2 y 4",
+        "respaldo": "Si hubo exposición a macrólidos o quinolonas, se evitan esquemas con claritromicina o levofloxacino. Tras fracaso de la cuádruple con bismuto, se elige entre triple con levofloxacino o rifabutina con IBP en dosis alta y amoxicilina, u otra cuádruple con bismuto.",
+        "cita": "then clarithromycin- or levofloxacin-based regimens, respectively, should be avoided given the high likelihood of resistance",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8281326/"
+      },
+      "puntoClave": "Rescate: no repetir el esquema y evitar el antibiótico ya recibido (macrólido o quinolona)."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 34 años, sin comorbilidades, consulta en CESFAM por epigastralgia y plenitud posprandial de 2 meses. Su padre falleció de cáncer gástrico a los 61 años. Peso estable, examen físico normal, hemograma normal. La espera local para EDA es de 5 meses. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Antígeno en deposiciones y tratar si es positivo", "explicacion": "El familiar de primer grado con cáncer gástrico es criterio de EDA directa; el test no invasivo no reemplaza la derivación." },
+        { "texto": "IBP por 8 semanas y reevaluar los síntomas al término", "explicacion": "El IBP empírico no estudia H. pylori ni las lesiones premalignas en un paciente con criterio de EDA." },
+        { "texto": "Derivar a EDA con biopsias sin importar la espera", "explicacion": "Correcta. Con espera ≥8 semanas puede agregarse un test no invasivo y tratar si es positivo, sin cancelar la EDA." },
+        { "texto": "Serología IgG y derivar solo si es positiva", "explicacion": "La serología no confirma infección activa y la derivación no depende de ella." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "minsal2026",
+        "seccion": "7.4 Criterios de indicación endoscópica directa",
+        "respaldo": "Las personas con antecedentes familiares de primer grado de cáncer gástrico deben ser evaluadas y derivadas a EDA, sin importar el tiempo de espera. Si la espera es de 8 semanas o más, puede pedirse un test no invasivo y tratar si es positivo, sin cancelar la EDA.",
+        "cita": "deberán ser evaluadas por médico y derivadas a EDA, independientemente del tiempo de espera local",
+        "enlace": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf#page=19"
+      },
+      "puntoClave": "Familiar de primer grado con cáncer gástrico: EDA directa, aunque la espera sea larga."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 33 años consulta en SAPU por dolor epigástrico urente de 3 meses que mejora con antiácidos. Sin baja de peso, disfagia, vómitos ni sangrado. Sin antecedentes familiares de cáncer gástrico. Examen físico normal, Hb 13,4 g/dL. No usa IBP. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "Serología IgG para H. pylori", "explicacion": "La serología solo indica contacto y no permite activar el tratamiento sin confirmación." },
+        { "texto": "Test de aire espirado o antígeno en deposiciones", "explicacion": "Correcta. Entre 30 y 39 años, con síntomas altos sin alarma, se pide un test no invasivo, incluso en el SAPU." },
+        { "texto": "EDA con biopsias y test rápido de ureasa en el antro", "explicacion": "No tiene criterios de EDA directa; la EDA no es método de tamizaje masivo." },
+        { "texto": "Ecografía abdominal", "explicacion": "No estudia la infección por H. pylori, que es lo que indica el lineamiento en este grupo." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "minsal2026",
+        "seccion": "7.3 y 7.5",
+        "respaldo": "En personas de 30 a 39 años con síntomas digestivos altos y sin criterios de EDA directa, un profesional de salud debe indicar el test no invasivo disponible (antígeno en deposiciones o test de aire espirado), también desde los dispositivos de urgencia.",
+        "cita": "un profesional de la salud deberá indicar la realización del método no invasivo para detección de Helicobacter pylori",
+        "enlace": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf#page=20"
+      },
+      "puntoClave": "30-39 años con dispepsia sin alarma: test de aire espirado o antígeno en deposiciones."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 36 años con antígeno en deposiciones positivo terminó hace 1 semana la cuádruple con bismuto por 14 días, con buena adherencia. Sigue con omeprazol 20 mg/día por pirosis. Pide confirmar la erradicación. ¿Qué examen solicita?",
+      "alternativas": [
+        { "texto": "Antígeno en deposiciones ahora, manteniendo el omeprazol", "explicacion": "Es demasiado pronto y el IBP produce falsos negativos." },
+        { "texto": "Serología IgG a los 3 meses", "explicacion": "La serología no sirve para confirmar la erradicación." },
+        { "texto": "EDA con test de ureasa a las 4 semanas, manteniendo el omeprazol diario", "explicacion": "No tiene indicación de EDA y el IBP falsea el test de ureasa." },
+        { "texto": "Test de aire espirado a las 6-8 semanas, sin IBP 2 semanas antes", "explicacion": "Correcta. Se confirma 6-8 semanas después de terminar, con IBP suspendido 2 semanas y sin antibióticos ni bismuto por 4." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "minsal2026",
+        "seccion": "7.6.2 Confirmación de erradicación",
+        "respaldo": "La erradicación se confirma entre 6 y 8 semanas después de terminar el tratamiento, suspendiendo el IBP 2 semanas antes y los antibióticos o el bismuto 4 semanas antes, para evitar falsos negativos.",
+        "cita": "Confirmar erradicación entre 6 y 8 semanas posteriores al término del tratamiento",
+        "enlace": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf#page=21"
+      },
+      "puntoClave": "Control de erradicación: 6-8 semanas después, sin IBP 2 semanas; nunca serología."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 63 años ingresa por melena. Recibe omeprazol 80 mg EV antes de la EDA, que muestra una úlcera duodenal con vaso visible tratada con clips. El test rápido de ureasa es negativo. No usa AINE ni aspirina. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Descartar H. pylori y dejar IBP de mantención indefinido", "explicacion": "Un test negativo en la fase aguda y con IBP puede ser falso negativo." },
+        { "texto": "Repetir el estudio de H. pylori más adelante, sin IBP", "explicacion": "Correcta. Los tests negativos obtenidos en el episodio agudo deben repetirse." },
+        { "texto": "Triple con claritromicina empírica al alta", "explicacion": "No se trata sin infección demostrada y la claritromicina no se usa empíricamente en Chile." },
+        { "texto": "Serología IgG y tratar solo si es positiva", "explicacion": "La serología no confirma infección activa." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "icg2019",
+        "seccion": "Recomendaciones D5 y D6",
+        "respaldo": "Los pacientes con úlcera péptica sangrante deben estudiarse para H. pylori y recibir erradicación con confirmación posterior; los tests negativos obtenidos en la fase aguda deben repetirse.",
+        "cita": "Negative H pylori diagnostic tests obtained in the acute setting should be repeated",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233308/"
+      },
+      "puntoClave": "Úlcera sangrante con test de H. pylori negativo en agudo: repetir el test."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-e01",
+      "tipo": "vf",
+      "afirmacion": "Una persona con alergia conocida a la aspirina no debe recibir subsalicilato de bismuto en la cuádruple de erradicación.",
+      "verdadero": true,
+      "explicacion": "Es una contraindicación formal; la alergia a penicilina, en cambio, contraindica la amoxicilina.",
+      "fuente": {
+        "ref": "minsal2026",
+        "seccion": "7.8 Tratamiento de erradicación recomendado",
+        "respaldo": "La alergia conocida a la aspirina es contraindicación formal para el subsalicilato de bismuto, y la alergia a penicilina o betalactámicos impide usar amoxicilina.",
+        "cita": "las personas con alergia conocida al ácido acetilsalicílico (aspirina) poseen contraindicación formal de utilizar subsalicilato bismuto",
+        "enlace": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf#page=23"
+      },
+      "puntoClave": "Alergia a aspirina: no usar subsalicilato de bismuto."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-e02",
+      "tipo": "vf",
+      "afirmacion": "La serología IgG negativa a los 3 meses del tratamiento confirma la erradicación de H. pylori.",
+      "verdadero": false,
+      "explicacion": "La serología no tiene papel en la confirmación de la erradicación; se usa el test de aire espirado o el antígeno monoclonal en deposiciones.",
+      "fuente": {
+        "ref": "brasil2026",
+        "seccion": "Enunciado 17",
+        "respaldo": "El test de aire espirado con urea marcada es el estándar no invasivo para diagnosticar y confirmar la erradicación; el antígeno monoclonal en deposiciones es una alternativa válida; la serología no sirve para confirmar la erradicación.",
+        "cita": "Serological testing may be indicated in epidemiological studies and specific clinical conditions but has no role in confirming infection eradication",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13460752/"
+      },
+      "puntoClave": "La serología nunca sirve como control de erradicación."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-e03",
+      "tipo": "vf",
+      "afirmacion": "En un adulto con erradicación confirmada, no se justifica repetir periódicamente el tamizaje de H. pylori.",
+      "verdadero": true,
+      "explicacion": "La reinfección en adultos tras una erradicación confirmada es infrecuente.",
+      "fuente": {
+        "ref": "minsal2026",
+        "seccion": "7.5 Mecanismos de detección oportuna",
+        "respaldo": "Como la reinfección es infrecuente en adultos con erradicación exitosa confirmada, no se justifica un tamizaje posterior en la población general adulta.",
+        "cita": "no se justifica un screening posterior a la erradicación confirmada en la población general adulta",
+        "enlace": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf#page=20"
+      },
+      "puntoClave": "Erradicación confirmada: alta, sin tamizaje periódico."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-e04",
+      "tipo": "vf",
+      "afirmacion": "La AGA 2020 recomienda vigilancia endoscópica rutinaria en todo paciente con metaplasia intestinal gástrica.",
+      "verdadero": false,
+      "explicacion": "La AGA sugiere no hacer vigilancia rutinaria y decidirla de forma compartida; el consenso brasileño sí la indica cada 3 años en atrofia o metaplasia de alto riesgo.",
+      "fuente": {
+        "ref": "agagim2020",
+        "seccion": "Recomendación 2",
+        "respaldo": "En metaplasia intestinal gástrica, la AGA sugiere no usar de rutina la vigilancia endoscópica (recomendación condicional, evidencia muy baja).",
+        "cita": "In patients with GIM the AGA suggests against routine use of endoscopic surveillance",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7340330/"
+      },
+      "puntoClave": "AGA: en metaplasia intestinal, vigilancia no rutinaria y decisión compartida."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-e05",
+      "tipo": "cifra",
+      "texto": "Según MINSAL 2026, la resistencia nacional de H. pylori a claritromicina es de ___%, sobre el umbral de 15% de Maastricht VI.",
+      "correcta": "26",
+      "distractores": ["8", "12", "45"],
+      "explicacion": "Por eso se desaconseja en Chile la triterapia estándar con claritromicina.",
+      "fuente": {
+        "ref": "minsal2026",
+        "seccion": "7.8 Tratamiento de erradicación recomendado",
+        "respaldo": "Con una prevalencia nacional de resistencia a claritromicina de 26%, sobre el umbral de 15% del consenso Maastricht VI, se desaconseja la triterapia estándar con claritromicina.",
+        "cita": "considerando la prevalencia nacional de resistencia a claritromicina (26%) que supera el umbral de 15%",
+        "enlace": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf#page=22"
+      },
+      "puntoClave": "Chile: 26% de resistencia a claritromicina; no triterapia con claritromicina."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-e06",
+      "tipo": "cifra",
+      "texto": "Antes de un test de aire espirado o de antígeno en deposiciones, el IBP se suspende al menos ___ semanas.",
+      "correcta": "2",
+      "distractores": ["1", "4", "6"],
+      "explicacion": "Los antibióticos y el bismuto se suspenden 4 semanas antes; no suspenderlos es la causa más frecuente de falsos negativos en el control.",
+      "fuente": {
+        "ref": "minsal2026",
+        "seccion": "Anexo N°2",
+        "respaldo": "Antes del test se suspende el IBP al menos dos semanas, y los antibióticos y el bismuto un mes; para el test de aire espirado, 4 h de ayuno y sin fumar.",
+        "cita": "Suspensión IBP por al menos dos semanas previo a la toma del examen.",
+        "enlace": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf#page=41"
+      },
+      "puntoClave": "IBP fuera 2 semanas; antibióticos y bismuto fuera 4 semanas."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-e07",
+      "tipo": "cifra",
+      "texto": "Si una persona con criterio de EDA directa puede hacerse la EDA dentro de ___ semanas, no se piden tests no invasivos de H. pylori.",
+      "correcta": "8",
+      "distractores": ["4", "12", "24"],
+      "explicacion": "La infección se evalúa en la EDA con test de ureasa o biopsias; con espera mayor, el test no invasivo positivo permite tratar sin cancelar la EDA.",
+      "fuente": {
+        "ref": "minsal2026",
+        "seccion": "7.4 Criterios de indicación endoscópica directa",
+        "respaldo": "Si la EDA está disponible dentro de 8 semanas se omiten los tests no invasivos, porque la infección se evalúa en el procedimiento con test de ureasa o biopsias según el protocolo de Sydney.",
+        "cita": "Si la EDA se encuentra disponible dentro de las 8 semanas siguientes, se omitirán los métodos de detección no invasivos",
+        "enlace": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf#page=19"
+      },
+      "puntoClave": "EDA disponible en <8 semanas: no pedir test no invasivo."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco de la cuádruple con bismuto (MINSAL 2026) con su dosis.",
+      "pares": [
+        ["Esomeprazol", "40 mg cada 8 h"],
+        ["Amoxicilina", "1 g cada 8 h"],
+        ["Metronidazol", "500 mg cada 8 h"],
+        ["Subsalicilato de bismuto", "20 mL cada 8 h"]
+      ],
+      "explicacion": "Todos por 14 días. En personas de más de 80 kg se sugiere ajustar la amoxicilina a 50 mg/kg/día.",
+      "fuente": {
+        "ref": "minsal2026",
+        "seccion": "7.8 Tratamiento de erradicación recomendado",
+        "respaldo": "Esomeprazol 40 mg, amoxicilina 1 g, metronidazol 500 mg y subsalicilato de bismuto 20 mL de suspensión o 1-2 comprimidos, todos cada 8 h por 14 días.",
+        "cita": "Amoxicilina 1 g cada 8 horas por 14 días",
+        "enlace": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf#page=22"
+      },
+      "puntoClave": "Cuádruple con bismuto: todo cada 8 h por 14 días."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada test de H. pylori con su característica.",
+      "pares": [
+        ["Test de aire espirado", "Requiere 4 h de ayuno"],
+        ["Antígeno en deposiciones", "La diarrea da falsos negativos"],
+        ["Serología IgG", "Solo demuestra contacto previo"],
+        ["Test rápido de ureasa", "Se hace durante la EDA"]
+      ],
+      "explicacion": "El test de aire espirado y el antígeno monoclonal sirven para diagnóstico y control; la serología y el test de ureasa no confirman la erradicación.",
+      "fuente": {
+        "ref": "minsal2026",
+        "seccion": "7.2, 7.4, 7.7 y anexo N°2",
+        "respaldo": "El test de aire espirado exige 4 h de ayuno y no fumar; la diarrea diluye la muestra de deposiciones; la serología identifica contacto pero no infección activa; el test de ureasa se hace durante la EDA.",
+        "cita": "Test de aire espirado: 4 horas de ayuno y no fumar.",
+        "enlace": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf#page=41"
+      },
+      "puntoClave": "Aire espirado: ayuno; deposiciones: ojo con diarrea; serología: solo contacto."
+    },
+    {
+      "id": "gastro-helicobacter-ulcera-peptica-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena la vía de detección de H. pylori en APS según MINSAL 2026.",
+      "pasos": [
+        "Identificar a una persona de 30-39 años con síntomas altos",
+        "Descartar criterios de EDA directa",
+        "Pedir antígeno en deposiciones o test de aire espirado",
+        "Si es positivo, activar GES N°80 y tratar",
+        "Confirmar erradicación 6-8 semanas después de terminar"
+      ],
+      "explicacion": "Si el control es negativo se da de alta; si es positivo se deriva a segunda línea.",
+      "fuente": {
+        "ref": "minsal2026",
+        "seccion": "7.5-7.6",
+        "respaldo": "Ante síntomas altos en personas de 30 a 39 años, y descartados los criterios de EDA directa, se indica el test no invasivo; si es positivo se activa el GES N°80 y se trata en APS, y luego se confirma la erradicación a las 6-8 semanas.",
+        "cita": "Ante la identificación de síntomas gastrointestinales altos y una vez descartados los criterios de indicación endoscópica directa",
+        "enlace": "https://www.minsal.cl/wp-content/uploads/2026/11/LT_Prevencion_Canceres_Digestivos_Final-2-1.pdf#page=20"
+      },
+      "puntoClave": "APS: síntomas, descartar EDA directa, test, tratar por GES, confirmar."
+    }
+  ],
+  "tarjetas": [
+    { "id": "gastro-helicobacter-ulcera-peptica-t01", "frente": "¿Primera línea de erradicación en Chile?", "reverso": "Cuádruple con bismuto 14 días: esomeprazol 40 mg, amoxicilina 1 g, metronidazol 500 mg y bismuto, cada 8 h.", "ref": "minsal2026" },
+    { "id": "gastro-helicobacter-ulcera-peptica-t02", "frente": "¿Por qué no triterapia con claritromicina en Chile?", "reverso": "Resistencia nacional de 26%, sobre el umbral de 15% de Maastricht VI.", "ref": "minsal2026" },
+    { "id": "gastro-helicobacter-ulcera-peptica-t03", "frente": "¿Cuándo y cómo se confirma la erradicación?", "reverso": "6-8 semanas tras terminar, con aire espirado o antígeno en deposiciones; sin IBP 2 semanas ni antibióticos o bismuto 4.", "ref": "minsal2026" },
+    { "id": "gastro-helicobacter-ulcera-peptica-t04", "frente": "¿Criterios de EDA directa en APS (MINSAL)?", "reverso": "Cáncer gástrico previo, atrofia o metaplasia, familiar de primer grado, síndrome hereditario, alarma, gastrectomía o bypass, cáusticos.", "ref": "minsal2026" },
+    { "id": "gastro-helicobacter-ulcera-peptica-t05", "frente": "¿Signos de alarma digestivos según MINSAL 2026?", "reverso": "Baja de peso >10% en 6 meses, anemia ferropénica, melena o hematemesis, disfagia, ictericia, hiporexia sin causa.", "ref": "minsal2026" },
+    { "id": "gastro-helicobacter-ulcera-peptica-t06", "frente": "¿Esquema preferido por la ACG 2024 sin susceptibilidad conocida?", "reverso": "Cuádruple con bismuto 14 días. Alternativas: triple con rifabutina o vonoprazán más amoxicilina.", "ref": "acg2024" },
+    { "id": "gastro-helicobacter-ulcera-peptica-t07", "frente": "¿Secuencia de la cascada de Correa?", "reverso": "Gastritis atrófica, metaplasia intestinal, displasia y cáncer gástrico, favorecida por H. pylori.", "ref": "gescg" },
+    { "id": "gastro-helicobacter-ulcera-peptica-t08", "frente": "¿Vigilancia de la metaplasia de alto riesgo (consenso brasileño)?", "reverso": "OLGA/OLGIM III-IV o metaplasia incompleta: EDA cada 3 años; cada 1-2 años con familiar con cáncer gástrico.", "ref": "brasil2026" }
+  ]
+}

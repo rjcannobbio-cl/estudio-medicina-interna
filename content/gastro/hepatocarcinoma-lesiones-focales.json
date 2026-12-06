@@ -1,0 +1,539 @@
+{
+  "id": "gastro-hepatocarcinoma-lesiones-focales",
+  "especialidad": "Gastroenterología",
+  "tema": "Hepatocarcinoma y lesiones hepáticas focales",
+  "orden": 9,
+  "fuentes": [
+    {
+      "id": "aasld2023",
+      "sociedad": "AASLD",
+      "guia": "AASLD Practice Guidance on prevention, diagnosis, and treatment of hepatocellular carcinoma (Singal et al., Hepatology 2023;78(6):1922-1965)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+    },
+    {
+      "id": "bclc2022",
+      "sociedad": "BCLC",
+      "guia": "BCLC strategy for prognosis prediction and treatment recommendation: the 2022 update (Reig et al., J Hepatol 2022;76(3):681-693)",
+      "anio": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8866082/"
+    },
+    {
+      "id": "easl2016",
+      "sociedad": "EASL",
+      "guia": "EASL Clinical Practice Guidelines on the management of benign liver tumours (J Hepatol 2016;65(2):386-398)",
+      "anio": 2016,
+      "url": "https://easl.eu/wp-content/uploads/2016/10/EASL-CPG-on-Management-of-benign-liver-tumours.pdf"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El hepatocarcinoma (HCC) es el cáncer primario de hígado más frecuente (75-86% de los casos) y afecta 2 a 3 veces más a hombres. Su factor de riesgo más fuerte es la cirrosis de cualquier causa, presente en más del 80% de los pacientes; un cirrótico tiene un riesgo anual cercano al 2%. La hepatitis B crónica puede producir HCC sin cirrosis, y la enfermedad hepática esteatósica metabólica es hoy la principal causa de HCC en hígado no cirrótico. El alcohol (que multiplica el riesgo hasta 5 veces con otras etiologías), la obesidad, la diabetes y el tabaco actúan como cofactores sinérgicos. A diferencia de casi todos los cánceres, en el paciente de riesgo el HCC se diagnostica por imagen: el realce en fase arterial con lavado en fase portal o tardía es su sello radiológico. Entre las lesiones benignas, el hemangioma es el tumor hepático primario más común; la hiperplasia nodular focal (HNF) es una respuesta hiperplásica policlonal a una malformación arterial, sin relación con anticonceptivos; el adenoma es una proliferación clonal ligada a anticonceptivos orales, andrógenos y obesidad, con riesgo de hemorragia y de transformación maligna.",
+      "esquema": [
+        "Cirrosis de cualquier causa (>80% de los HCC) o hepatitis B crónica; cofactores: alcohol, obesidad, diabetes, tabaco",
+        "Riesgo anual de HCC ~2% en cirrosis: vigilancia semestral en quien podría recibir tratamiento curativo",
+        "Nódulo con realce arterial y lavado en TC o RM multifásica: diagnóstico sin biopsia en el paciente de riesgo",
+        "Lesiones benignas: hemangioma (conservador), HNF (sin seguimiento), adenoma (riesgo de rotura y malignización si ≥5 cm, hombre o β-catenina)"
+      ],
+      "fuente": ["aasld2023", "easl2016"],
+      "seccion": "AASLD: Epidemiology and prevention, Diagnosis; EASL 2016: Epidemiology and pathophysiology de cada lesión"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Vigilar a quien tiene riesgo suficiente y sería candidato a tratamiento: cirrosis Child-Pugh A o B de cualquier causa (riesgo ≥1%/año), Child-Pugh C solo si es candidato a trasplante, y hepatitis B crónica sin cirrosis de riesgo (hombre de zona endémica >40 años, mujer >50 años, origen africano a edad menor, antecedente familiar de HCC o PAGE-B >10).",
+        "No vigilar de rutina (AASLD): hepatitis C con respuesta viral sostenida y fibrosis avanzada sin cirrosis (el protocolo MINSAL de VHC sí vigila F3-F4 tras la curación), enfermedad hepática esteatósica con fibrosis avanzada sin cirrosis (la EASL lo decide según riesgo individual), Child-Pugh C no trasplantable, y comorbilidad que limite la vida (expectativa <1-2 años) y no sea corregible.",
+        "Método: ecografía + AFP cada 6 meses. No se recomiendan TC ni RM de rutina; la RM con contraste o la TC multifásica son alternativa si la visualización ecográfica es deficiente.",
+        "Nódulo <1 cm en ecografía: repetir ecografía + AFP en 3-6 meses; si se mantiene estable en dos o más controles, volver a la vigilancia semestral.",
+        "Nódulo ≥1 cm, AFP ≥20 ng/mL o AFP en ascenso: TC o RM multifásica con contraste.",
+        "En cirrosis o hepatitis B de riesgo, el diagnóstico se basa en criterios no invasivos (LI-RADS) o en histología. El realce arterial (APHE) y el lavado son los rasgos más asociados a HCC. Nódulo ≥2 cm: APHE + un criterio adicional (lavado, cápsula realzada o crecimiento umbral). Nódulo de 10-19 mm: APHE + lavado o crecimiento umbral, o APHE + dos criterios mayores.",
+        "Sin cirrosis ni hepatitis B de riesgo, LI-RADS no es aplicable: el HCC se confirma con biopsia.",
+        "La AFP no sirve para diagnosticar HCC: más del 40% de los HCC tienen AFP normal. Un nódulo con imagen no característica se biopsia, independiente de la AFP.",
+        "RM vs TC: la RM es más sensible (82% vs 66%) con especificidad similar; la AASLD recomienda ambas por igual.",
+        "Hemangioma (EASL): en hígado sano, una lesión <3 cm hiperecogénica homogénea, de márgenes nítidos, con refuerzo posterior y sin halo se diagnostica solo con ecografía. En pacientes oncológicos o con hepatopatía se requiere imagen con contraste: realce periférico y globular en fase arterial con llenado central en fases tardías.",
+        "HNF (EASL): realce arterial intenso y homogéneo que se iguala al hígado en fases portal y tardía, cicatriz central (hiperintensa en T2, realce tardío con contraste extracelular) y ausencia de cápsula. Con los rasgos típicos combinados, la especificidad es cercana al 100%. La RM tiene el mejor rendimiento global; la CEUS es más exacta en HNF <3 cm.",
+        "Adenoma (EASL): la RM permite subtipificar hasta el 80%. HNF1α: caída difusa y homogénea de la señal en fase opuesta (grasa). Inflamatorio: hiperseñal intensa en T2 (signo del atolón) y realce persistente en fase tardía. El adenoma con β-catenina activada no se distingue del HCC por imagen."
+      ],
+      "fuente": ["aasld2023", "easl2016"],
+      "seccion": "AASLD: Tabla 1, Guidance statements 7-18, Recall and management of surveillance results; EASL 2016: recomendaciones de hemangioma, HNF y adenoma"
+    },
+    "estudio": {
+      "puntos": [
+        "Etapificación: TC o RM multifásica de abdomen en todos; TC de tórax sin contraste, sobre todo si el tumor mide ≥2 cm. No se recomiendan PET-CT (sensibilidad 50-65%) ni cintigrafía ósea de rutina; esta última puede considerarse con AFP >1.000 ng/mL, invasión macrovascular o enfermedad bilobar.",
+        "Documentar al diagnóstico la carga tumoral, la función hepática y el ECOG, y etapificar con BCLC. Discutir el caso en comité multidisciplinario.",
+        "Biopsia: sensibilidad 70-93%, hasta ~60% en tumores <2 cm. Una biopsia negativa no descarta HCC; complicaciones (siembra y sangrado) ~3%.",
+        "BCLC 2022 evalúa la función hepática más allá del Child-Pugh (MELD, ALBI) e incorpora la AFP."
+      ],
+      "tabla": {
+        "columnas": ["Categoría LI-RADS", "Probabilidad de HCC", "Conducta (AASLD 2023)"],
+        "filas": [
+          ["LR-3", "~30%", "TC o RM en 3-6 meses"],
+          ["LR-4", "~75%", "Comité: TC o RM en ≤3 meses o biopsia"],
+          ["LR-5", "95-99%", "Diagnóstico de HCC sin biopsia; etapificar"],
+          ["LR-M", "93-100% malignas, solo 29-44% HCC", "Biopsia (riesgo de tumor mixto o no HCC)"],
+          ["LR-TIV (tumor en vena)", "Menor valor predictivo de HCC", "Biopsia"]
+        ]
+      },
+      "fuente": "aasld2023",
+      "seccion": "Diagnosis (Figura 8), Staging, Guidance statements 19-26"
+    },
+    "tratamiento": {
+      "puntos": [
+        "BCLC 0 (muy precoz): nódulo único ≤2 cm, sin invasión vascular ni diseminación, función hepática preservada y sin síntomas. Si el trasplante es una opción y el paciente es operable, primero resección (la histología de alto riesgo puede llevar a trasplante); si no hay opción de trasplante, ablación (radiofrecuencia o microondas), con sobrevida similar a la resección.",
+        "BCLC A (precoz): nódulo único de cualquier tamaño o hasta 3 nódulos ≤3 cm, sin invasión macrovascular ni diseminación, ECOG 0 y función preservada. Único sin hipertensión portal clínicamente significativa (GPVH >10 mmHg): resección; la ablación compite con la resección si mide ≤3 cm. Con hipertensión portal significativa o multifocal dentro de Milán: trasplante.",
+        "Criterios de Milán: 1 tumor ≤5 cm o 2-3 tumores ≤3 cm, sin invasión vascular. AFP >1.000 ng/mL es contraindicación ampliamente aceptada de trasplante; si baja a <500 ng/mL con terapia locorregional, el resultado es comparable al de pacientes dentro de Milán.",
+        "BCLC B (intermedio): multifocal más allá de A, función preservada, ECOG 0, sin invasión vascular: quimioembolización transarterial (TACE). Trasplante si cumple criterios extendidos; terapia sistémica si es infiltrativo difuso o no es candidato a TACE.",
+        "BCLC C (avanzado): invasión vascular o extrahepática, ECOG ≤2 y función preservada: terapia sistémica. Primera línea en Child-Pugh A: atezolizumab + bevacizumab o durvalumab + tremelimumab; sorafenib o lenvatinib si ambos están contraindicados.",
+        "Antes de atezolizumab + bevacizumab: EDA para buscar estigmas de alto riesgo de sangrado. Várices grandes: al menos una sesión de ligadura (carvedilol como alternativa). Sangrado en los últimos 6 meses o estigmas de alto riesgo: tratar las várices antes, o preferir durvalumab + tremelimumab.",
+        "BCLC D (terminal): ECOG >2 o disfunción hepática sin opción de trasplante: manejo sintomático y cuidados paliativos. Sobrevida esperada: >5 años en BCLC 0/A, 2,5 años en B, 2 años en C y 3 meses en D.",
+        "Sin cirrosis, la resección es el tratamiento de elección del HCC localizado.",
+        "Hemangioma: manejo conservador en casos típicos; embarazo y anticonceptivos no están contraindicados. Derivar a equipo multidisciplinario si hay síndrome de Kasabach-Merritt, crecimiento o síntomas por compresión; la cirugía rara vez está indicada.",
+        "HNF: no se recomienda tratamiento; no hay que suspender anticonceptivos. Imagen atípica o síntomas: derivar a equipo multidisciplinario.",
+        "Adenoma: suspender anticonceptivos orales y bajar de peso. Hombre: resección siempre, independiente del tamaño. Mujer: RM a los 6 meses; resección si persiste ≥5 cm o crece (≥20% del diámetro). β-catenina mutada demostrada: resección a cualquier tamaño. Adenoma sangrante con inestabilidad: embolización."
+      ],
+      "algoritmo": [
+        { "paso": "Cirrosis Child A-B o hepatitis B de riesgo: ecografía + AFP cada 6 meses" },
+        { "si": "Nódulo ≥1 cm, AFP ≥20 ng/mL o AFP en ascenso", "entonces": "TC o RM multifásica y clasificar con LI-RADS", "sino": "Nódulo <1 cm: ecografía + AFP en 3-6 meses" },
+        { "si": "LR-5 en paciente de riesgo", "entonces": "Diagnóstico de HCC sin biopsia; etapificar con BCLC", "sino": "LR-3: imagen en 3-6 meses; LR-4: comité (imagen ≤3 meses o biopsia); LR-M: biopsia" },
+        { "paso": "BCLC 0-A: ablación, resección o trasplante; B: TACE; C: atezolizumab + bevacizumab (EDA previa); D: cuidados paliativos" }
+      ],
+      "fuente": ["bclc2022", "aasld2023", "easl2016"],
+      "seccion": "BCLC 2022: Treatment y Clinical decision-making; AASLD: Guidance statements 28-47; EASL 2016: Management de cada lesión"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Tras resección: TC o RM multifásica cada 3-6 meses, en forma indefinida. Inmunoterapia adyuvante si hay alto riesgo de recurrencia tras resección o ablación.",
+        "Pacientes en lista de trasplante (incluso Child-Pugh C): vigilancia semestral de HCC, porque el diagnóstico precoz cambia la prioridad.",
+        "Terapia puente locorregional si la espera para trasplante es prolongada (BCLC: si se esperan más de 6 meses).",
+        "Tras trasplante: TC o RM abdominal multifásica más TC de tórax para detectar recurrencia. Las recurrencias son principalmente pulmonares (~40%) y hepáticas (33%).",
+        "Planificación anticipada de cuidados para todo paciente en terapia paliativa o de soporte.",
+        "Hemangioma típico: sin seguimiento con imágenes. HNF típica: alta sin seguimiento, salvo enfermedad vascular hepática subyacente.",
+        "Adenoma en mujer <5 cm estable: reevaluar al año y luego imagen anual. Embarazo con adenoma: ecografía cada 6-12 semanas."
+      ],
+      "fuente": ["aasld2023", "bclc2022", "easl2016"],
+      "seccion": "AASLD: Guidance statements 7, 31-37 y 50; BCLC 2022: BCLC-A patients; EASL 2016: recomendaciones"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-01",
+      "enunciado": "Hombre de 59 años con cirrosis por alcohol Child-Pugh A, sin comorbilidades relevantes. Según la AASLD, ¿cuál es la vigilancia de HCC recomendada?",
+      "alternativas": [
+        { "texto": "Ecografía abdominal anual", "explicacion": "El intervalo recomendado es semestral; la vigilancia semestral se asocia a etapas más precoces y mejor sobrevida que la anual." },
+        { "texto": "AFP cada 6 meses, sin imagen", "explicacion": "La AFP complementa a la ecografía; sola no basta para vigilar ni para diagnosticar." },
+        { "texto": "TC trifásica cada 6 meses", "explicacion": "La AASLD no recomienda TC ni RM de rutina para vigilancia; quedan como alternativa si la ecografía es inadecuada." },
+        { "texto": "Ecografía y AFP cada 6 meses", "explicacion": "Correcta. Es la recomendación fuerte de la AASLD 2023 para cirróticos candidatos a tratamiento." },
+        { "texto": "Ecografía y AFP cada 3 meses", "explicacion": "Un ensayo aleatorizado mostró que la vigilancia trimestral no mejora la detección precoz ni la sobrevida frente a la semestral." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Guidance statement 10",
+        "respaldo": "La vigilancia de HCC debe hacerse con ecografía y AFP en intervalos semestrales (aproximadamente cada 6 meses). La vigilancia trimestral no mejoró la detección precoz ni la sobrevida.",
+        "cita": "HCC surveillance should be performed using ultrasound and AFP at semiannual (approximately every 6 months) intervals",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "Vigilancia de HCC en cirrosis: ecografía + AFP cada 6 meses."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-02",
+      "enunciado": "¿En cuál de los siguientes pacientes la AASLD recomienda NO incluir en vigilancia de HCC?",
+      "alternativas": [
+        { "texto": "Cirrosis por hepatitis C con respuesta viral sostenida, Child-Pugh A", "explicacion": "La cirrosis por VHC, virémica o con respuesta viral sostenida, mantiene riesgo suficiente para vigilancia." },
+        { "texto": "Cirrosis Child-Pugh C en lista de trasplante hepático", "explicacion": "Todo paciente en lista de trasplante debe vigilarse cada 6 meses, porque el HCC precoz cambia su prioridad." },
+        { "texto": "Cirrosis Child-Pugh C que no es candidato a trasplante", "explicacion": "Correcta. Sin opción de trasplante, la alta mortalidad hepática competitiva anula el beneficio de la vigilancia." },
+        { "texto": "Hepatitis B crónica sin cirrosis con antecedente familiar de HCC", "explicacion": "La hepatitis B sin cirrosis con antecedente familiar de HCC tiene riesgo suficiente (≥0,2%/año) para vigilar." },
+        { "texto": "Cirrosis por esteatohepatitis metabólica, Child-Pugh B", "explicacion": "La cirrosis Child-Pugh A o B de cualquier causa justifica la vigilancia." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Guidance statement 7 y Tabla 1",
+        "respaldo": "Los pacientes con cirrosis Child-Pugh C no deben entrar en programas de vigilancia salvo que sean elegibles para trasplante hepático; los que están en lista deben vigilarse cada 6 meses.",
+        "cita": "Patients with Child-Turcotte-Pugh class C cirrhosis should not be enrolled in surveillance programs unless they are eligible for liver transplantation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "Child-Pugh C sin opción de trasplante no se vigila; en lista de trasplante, sí."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-03",
+      "enunciado": "Mujer de 63 años con cirrosis por hepatitis C, en vigilancia. La ecografía muestra un nódulo nuevo de 7 mm, con buena visualización hepática, y la AFP es de 4 ng/mL. ¿Cuál es la conducta recomendada?",
+      "alternativas": [
+        { "texto": "RM con contraste hepatoespecífico", "explicacion": "La TC y la RM rinden poco para diagnosticar HCC en lesiones <1 cm; se reservan para nódulos ≥1 cm o AFP elevada." },
+        { "texto": "Biopsia percutánea guiada por ecografía", "explicacion": "Un nódulo subcentimétrico tiene bajo riesgo de HCC; la biopsia no es el paso siguiente." },
+        { "texto": "Volver a la vigilancia semestral habitual", "explicacion": "Se puede volver al control semestral solo después de demostrar estabilidad en dos o más ecografías." },
+        { "texto": "PET-CT con FDG", "explicacion": "El PET tiene baja sensibilidad para HCC y no se usa en este escenario." },
+        { "texto": "Ecografía y AFP en 3 a 6 meses", "explicacion": "Correcta. Un nódulo <1 cm se controla con ecografía y AFP a intervalo corto por su bajo riesgo de HCC." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Recall and management of surveillance results; Guidance statement 13",
+        "respaldo": "Un nódulo subcentimétrico en ecografía puede observarse con ecografía y AFP a intervalo corto (3-6 meses), por su bajo riesgo de HCC y el pobre rendimiento de TC o RM en lesiones <1 cm. Con estabilidad en dos o más controles, se vuelve a la vigilancia semestral.",
+        "cita": "can be safely observed with repeat short-interval surveillance using ultrasound and AFP in 3–6 months",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "Nódulo <1 cm en cirrótico: ecografía + AFP en 3-6 meses."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-04",
+      "enunciado": "Hombre de 66 años con cirrosis por hepatitis B. La RM multifásica muestra un nódulo de 2,4 cm con realce arterial no periférico y cápsula realzada, sin lavado evidente. Según el algoritmo LI-RADS que adopta la AASLD, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "HCC (LR-5): no requiere biopsia", "explicacion": "Correcta. En nódulos ≥2 cm basta el realce arterial más un criterio adicional: lavado, cápsula realzada o crecimiento umbral." },
+        { "texto": "Biopsia obligatoria porque no hay lavado", "explicacion": "El lavado no es indispensable en nódulos ≥2 cm; la cápsula realzada cumple como criterio adicional." },
+        { "texto": "LR-3: repetir la RM en 3 a 6 meses", "explicacion": "Este nódulo cumple los criterios de LR-5." },
+        { "texto": "Medir AFP: si es >400 ng/mL se confirma HCC", "explicacion": "La AFP ya no se usa para diagnosticar HCC por su baja exactitud." },
+        { "texto": "Repetir con TC trifásica para confirmar", "explicacion": "La RM y la TC multifásicas se recomiendan por igual; no es necesario confirmar con la otra técnica." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Diagnosis: imaging-based diagnosis (Figura 6)",
+        "respaldo": "LI-RADS considera el tamaño porque la exactitud cae en lesiones <2 cm. En nódulos ≥2 cm, el realce arterial más un criterio adicional (lavado, cápsula realzada o crecimiento umbral) basta para diagnosticar HCC.",
+        "cita": "for nodules ≥ 2 cm, APHE and one additional criteria (washout, enhancing capsule, or threshold growth) suffices for HCC diagnosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "Nódulo ≥2 cm en paciente de riesgo: realce arterial + lavado, cápsula o crecimiento = LR-5."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-05",
+      "enunciado": "Mujer de 48 años sin hepatopatía conocida, con serología de VHB y VHC negativa y elastografía normal. La TC muestra una lesión hepática de 5 cm con realce arterial y lavado portal. ¿Cuál es el paso diagnóstico correcto según la AASLD?",
+      "alternativas": [
+        { "texto": "Diagnosticar HCC por imagen y etapificar", "explicacion": "Los criterios no invasivos solo son válidos en pacientes con cirrosis o hepatitis B de riesgo." },
+        { "texto": "Medir AFP y diagnosticar HCC si es >400 ng/mL", "explicacion": "La AFP no tiene exactitud suficiente para diagnosticar HCC." },
+        { "texto": "Biopsia de la lesión", "explicacion": "Correcta. Sin cirrosis ni hepatitis B de riesgo, el diagnóstico de HCC debe confirmarse con histología." },
+        { "texto": "Control con RM en 3 meses", "explicacion": "Postergar el diagnóstico de una lesión sospechosa de 5 cm no corresponde; se requiere histología." },
+        { "texto": "Ecografía con contraste para confirmar el lavado", "explicacion": "Ninguna técnica de imagen basta para diagnosticar HCC sin cirrosis ni hepatitis B." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Guidance statement 17",
+        "respaldo": "Sin cirrosis ni infección crónica por VHB de riesgo, el diagnóstico de HCC debe confirmarse por patología, porque los criterios de imagen no son suficientemente exactos en esa población.",
+        "cita": "In the absence of cirrhosis or at-risk chronic HBV infection, the diagnosis of HCC should be confirmed by pathology.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "Sin cirrosis ni hepatitis B, el HCC se confirma con biopsia: LI-RADS no aplica."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-06",
+      "enunciado": "Hombre de 57 años con cirrosis compensada Child-Pugh A, ECOG 0, con HCC único de 4 cm, sin invasión vascular ni metástasis. Plaquetas 210.000/mm³, sin várices en la EDA ni otros signos de hipertensión portal. Según BCLC 2022, ¿cuál es el tratamiento indicado?",
+      "alternativas": [
+        { "texto": "Quimioembolización transarterial", "explicacion": "La TACE es la primera opción en BCLC B; en BCLC A se reserva si no son factibles las terapias curativas." },
+        { "texto": "Atezolizumab más bevacizumab", "explicacion": "La terapia sistémica es para BCLC C o para B no candidato a TACE." },
+        { "texto": "Trasplante hepático como primera opción", "explicacion": "El trasplante se prefiere en nódulo único con hipertensión portal significativa o en multifocal dentro de Milán." },
+        { "texto": "Resección quirúrgica", "explicacion": "Correcta. BCLC A con nódulo único sin hipertensión portal clínicamente significativa: resección." },
+        { "texto": "Ablación por radiofrecuencia como primera opción", "explicacion": "Sobre 2 cm la ablación por radiofrecuencia es menos eficaz (menos respuestas completas y más recurrencia local), por lo que se favorece la resección." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "bclc2022",
+        "seccion": "Early stage (BCLC-A): solitary HCC",
+        "respaldo": "En el HCC único sin hipertensión portal clínicamente significativa se considera la resección. La ablación puede competir con la resección en tumores ≤3 cm, pero sobre 2 cm la radiofrecuencia es menos eficaz y se favorece la resección.",
+        "cita": "In the absence of CSPH, patients are considered for resection",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8866082/"
+      },
+      "puntoClave": "BCLC A único sin hipertensión portal significativa: resección; ablación si ≤3 cm."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-07",
+      "enunciado": "Mujer de 41 años, sin antecedentes oncológicos ni hepatopatía, con una ecografía que muestra una lesión hepática de 2 cm hiperecogénica, homogénea, de márgenes nítidos, con refuerzo acústico posterior y sin halo. Según la EASL, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "RM con contraste para confirmar", "explicacion": "La imagen con contraste se exige en pacientes oncológicos, con hepatopatía o con ecografía atípica; no es el caso." },
+        { "texto": "No requiere más estudio ni seguimiento", "explicacion": "Correcta. Con aspecto ecográfico típico en lesión <3 cm e hígado sano, la ecografía basta para diagnosticar hemangioma, y este no requiere seguimiento." },
+        { "texto": "Ecografía de control en 6 meses y luego anual", "explicacion": "Por su curso benigno, el hemangioma típico no requiere seguimiento con imágenes." },
+        { "texto": "Biopsia percutánea", "explicacion": "La biopsia se reserva para cuando la imagen no logra el diagnóstico." },
+        { "texto": "Suspender anticonceptivos orales", "explicacion": "Los anticonceptivos y el embarazo no están contraindicados con un hemangioma estable." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "easl2016",
+        "seccion": "Recomendaciones de hemangioma hepático",
+        "respaldo": "En hígado sano, una lesión hiperecogénica <3 cm con radiología típica (homogénea, margen nítido, refuerzo posterior, sin halo) se diagnostica con ecografía. El hemangioma típico no requiere seguimiento con imágenes.",
+        "cita": "in a lesion less than 3 cm, ultrasound is sufficient to establish the diagnosis",
+        "enlace": "https://easl.eu/wp-content/uploads/2016/10/EASL-CPG-on-Management-of-benign-liver-tumours.pdf#page=4"
+      },
+      "puntoClave": "Hemangioma típico <3 cm en hígado sano: basta la ecografía y no se sigue."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-08",
+      "enunciado": "Hombre de 33 años, fisicoculturista con uso de esteroides anabolizantes. La RM muestra una lesión de 3 cm compatible con adenoma hepatocelular. Según la EASL, ¿cuál es la conducta?",
+      "alternativas": [
+        { "texto": "Suspender anabolizantes y RM en 6 meses", "explicacion": "El período de observación tras cambios de estilo de vida es para mujeres; en hombres se reseca." },
+        { "texto": "Resección o tratamiento curativo", "explicacion": "Correcta. En hombres se reseca todo adenoma, independiente de su tamaño, por mayor riesgo de transformación maligna." },
+        { "texto": "Observación: se reseca solo si supera 5 cm", "explicacion": "El umbral de 5 cm se aplica a mujeres." },
+        { "texto": "Ecografía anual", "explicacion": "El seguimiento anual es para adenomas <5 cm estables en mujeres." },
+        { "texto": "Embolización arterial", "explicacion": "La embolización se reserva para el adenoma sangrante o el mal candidato quirúrgico." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "easl2016",
+        "seccion": "Hepatocellular adenoma: management",
+        "respaldo": "Independiente del tamaño, se recomienda resección o tratamiento curativo de todo adenoma diagnosticado en hombres, por su incidencia significativamente mayor de transformación maligna.",
+        "cita": "Irrespective of size, however, resection or curative treatment is recommended for all HCA diagnosed in men",
+        "enlace": "https://easl.eu/wp-content/uploads/2016/10/EASL-CPG-on-Management-of-benign-liver-tumours.pdf#page=9"
+      },
+      "puntoClave": "Adenoma en hombre: resección a cualquier tamaño."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 61 años con cirrosis por hepatitis C tratada con respuesta viral sostenida, Child-Pugh A, derivado desde consultorio por hallazgo en su ecografía de vigilancia: nódulo sólido nuevo de 1,6 cm en el segmento VI, con buena visualización del parénquima. AFP 9 ng/mL (previa 7). ¿Qué examen corresponde solicitar?",
+      "alternativas": [
+        { "texto": "Ecografía y AFP en 3 meses", "explicacion": "El control a intervalo corto es para nódulos <1 cm; este mide 1,6 cm." },
+        { "texto": "Biopsia hepática percutánea", "explicacion": "En el cirrótico se intenta primero el diagnóstico no invasivo; la biopsia se reserva para LR-4 seleccionados, LR-M o imagen no concluyente." },
+        { "texto": "TC o RM multifásica con contraste", "explicacion": "Correcta. Todo nódulo sospechoso ≥1 cm en ecografía de vigilancia requiere TC o RM multifásica." },
+        { "texto": "PET-CT con FDG", "explicacion": "El PET tiene baja sensibilidad para HCC y no se usa para caracterizar nódulos." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Guidance statement 14",
+        "respaldo": "Todo paciente con una lesión sospechosa ≥1 cm en ecografía debe estudiarse con TC o RM multifásica con contraste.",
+        "cita": "Patients with any suspicious lesion ≥ 1 cm on ultrasound should undergo diagnostic evaluation with multiphasic contrast-enhanced CT or MRI",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "Nódulo ≥1 cm en ecografía de vigilancia: TC o RM multifásica."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años usuaria de anticonceptivos orales hace 10 años, IMC 31. Derivada desde ginecología por lesión hepática incidental. RM: lesión de 4 cm hiperintensa en T2 con signo del atolón y realce persistente en fase tardía, compatible con adenoma inflamatorio. Asintomática, pruebas hepáticas normales. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Resección quirúrgica inmediata por riesgo de rotura", "explicacion": "En mujeres con adenoma <5 cm la resección no es inmediata: primero cambios de estilo de vida y reevaluación a 6 meses." },
+        { "texto": "Suspender anticonceptivos, bajar de peso y RM en 6 meses", "explicacion": "Correcta. En mujeres se suspenden los anticonceptivos, se baja de peso y se reevalúa con RM a los 6 meses." },
+        { "texto": "Biopsia percutánea para subtipificar el adenoma", "explicacion": "La biopsia se reserva para cuando el diagnóstico es incierto y hay que descartar malignidad; aquí la RM es característica." },
+        { "texto": "Mantener anticonceptivos y control ecográfico anual", "explicacion": "Ante un adenoma se deben suspender los anticonceptivos orales." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "easl2016",
+        "seccion": "Hepatocellular adenoma: management (Fig. 4)",
+        "respaldo": "En mujeres se recomienda cambiar el estilo de vida (suspender anticonceptivos orales y controlar el peso) y reevaluar con RM con contraste a los 6 meses. Se reseca si persiste ≥5 cm o crece.",
+        "cita": "For all presumed HCA, a reassessment with CE-MRI is advised after 6 months.",
+        "enlace": "https://easl.eu/wp-content/uploads/2016/10/EASL-CPG-on-Management-of-benign-liver-tumours.pdf#page=9"
+      },
+      "puntoClave": "Adenoma <5 cm en mujer: suspender anticonceptivos, bajar de peso y RM a los 6 meses."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 66 años con cirrosis por alcohol Child-Pugh A6, en abstinencia, ECOG 1. Derivado desde radiología: HCC de 7 cm en lóbulo derecho con trombosis tumoral de la rama portal derecha, sin metástasis en TC de tórax. Se plantea atezolizumab más bevacizumab. Antes de iniciarlo, ¿qué examen corresponde solicitar?",
+      "alternativas": [
+        { "texto": "PET-CT con FDG", "explicacion": "El PET no se recomienda de rutina para etapificar el HCC por su baja sensibilidad." },
+        { "texto": "AFP-L3 y des-gamma-carboxiprotrombina", "explicacion": "La AASLD no recomienda de rutina biomarcadores distintos de la AFP para vigilar ni para diagnosticar, y no condicionan el inicio de la terapia sistémica." },
+        { "texto": "Gradiente de presión venosa hepática", "explicacion": "El GPVH orienta la decisión de resecar en BCLC A, no la terapia sistémica." },
+        { "texto": "Endoscopía digestiva alta", "explicacion": "Correcta. Antes de atezolizumab más bevacizumab hay que buscar várices y estigmas de sangrado, y tratarlos si existen." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Guidance statement 46",
+        "respaldo": "Los pacientes considerados para atezolizumab más bevacizumab deben tener una EDA para buscar estigmas de alto riesgo de sangrado variceal u otro; las várices grandes se tratan antes (al menos una sesión de ligadura).",
+        "cita": "Patients considered for atezolizumab plus bevacizumab should undergo an EGD to assess for high-risk stigmata of variceal",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "Antes de atezolizumab + bevacizumab: EDA y tratar las várices de alto riesgo."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 29 años usuaria de anticonceptivos orales, sin hepatopatía. Derivada por lesión hepática incidental en ecografía. RM: lesión de 3,5 cm con realce arterial intenso y homogéneo, isointensa en fase portal, cicatriz central hiperintensa en T2 con realce tardío y sin cápsula. Asintomática. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Suspender anticonceptivos y RM en 6 meses", "explicacion": "Esa conducta corresponde al adenoma; en la HNF no hay indicación de suspender anticonceptivos." },
+        { "texto": "Resección quirúrgica electiva", "explicacion": "En la HNF no se recomienda tratamiento; la resección se reserva para casos excepcionales (pediculada, en crecimiento, exofítica)." },
+        { "texto": "Alta, sin seguimiento con imágenes", "explicacion": "Correcta. La imagen es típica de HNF; no requiere seguimiento salvo enfermedad vascular hepática subyacente." },
+        { "texto": "Biopsia percutánea para confirmar", "explicacion": "La biopsia se indica en HNF con imagen atípica; aquí los rasgos típicos dan especificidad cercana al 100%." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "easl2016",
+        "seccion": "Recomendaciones de hiperplasia nodular focal",
+        "respaldo": "Ante una lesión típica de HNF no es necesario seguimiento, salvo enfermedad vascular hepática subyacente. No se recomienda tratamiento ni suspender anticonceptivos.",
+        "cita": "For a lesion typical of FNH follow-up is not necessary, unless there is underlying vascular liver disease",
+        "enlace": "https://easl.eu/wp-content/uploads/2016/10/EASL-CPG-on-Management-of-benign-liver-tumours.pdf#page=6"
+      },
+      "puntoClave": "HNF típica: sin tratamiento ni seguimiento; no suspender anticonceptivos."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-e01",
+      "tipo": "vf",
+      "afirmacion": "En un paciente con hepatitis C curada (respuesta viral sostenida) y fibrosis avanzada F3 sin cirrosis, la AASLD no recomienda vigilancia rutinaria de HCC.",
+      "verdadero": true,
+      "explicacion": "Su riesgo es <0,2% al año, insuficiente para vigilancia rutinaria según la AASLD. Ojo: el protocolo MINSAL de VHC sí indica ecografía y AFP cada 6 meses en F3-F4 tras la curación.",
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Guidance statement 8",
+        "respaldo": "La AASLD recomienda no vigilar de rutina el HCC en pacientes con VHC tras respuesta viral sostenida con fibrosis avanzada pero sin cirrosis.",
+        "cita": "AASLD recommends against routine use of HCC surveillance in patients with HCV infection post-SVR with advanced fibrosis but without cirrhosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "Hepatitis C curada con F3 sin cirrosis: sin vigilancia rutinaria de HCC."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-e02",
+      "tipo": "vf",
+      "afirmacion": "En un cirrótico con un nódulo de imagen no característica, una AFP mayor de 400 ng/mL permite diagnosticar HCC sin biopsia.",
+      "verdadero": false,
+      "explicacion": "La AFP ya no se usa para diagnosticar HCC: más del 40% tiene AFP normal y se eleva en otros cánceres. Con imagen no característica se biopsia, independiente de la AFP.",
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Diagnosis: diagnostic biomarkers",
+        "respaldo": "El umbral de AFP de 400 ng/mL se usó antes como criterio diagnóstico, pero por su baja exactitud la AFP ya no se recomienda para diagnosticar HCC; con imagen no característica se indica biopsia.",
+        "cita": "Given insufficient accuracy, AFP is no longer recommended for HCC diagnosis.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "La AFP sirve para vigilar, no para diagnosticar HCC."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-e03",
+      "tipo": "vf",
+      "afirmacion": "El hemangioma hepático típico no requiere seguimiento con imágenes.",
+      "verdadero": true,
+      "explicacion": "Por su curso benigno, la EASL no indica seguimiento del hemangioma típico; el manejo es conservador.",
+      "fuente": {
+        "ref": "easl2016",
+        "seccion": "Recomendaciones de hemangioma hepático",
+        "respaldo": "Por su curso benigno, el hemangioma típico no requiere seguimiento con imágenes, y el manejo conservador es apropiado.",
+        "cita": "Due to its benign course, imaging follow-up is not required for typical haemangioma",
+        "enlace": "https://easl.eu/wp-content/uploads/2016/10/EASL-CPG-on-Management-of-benign-liver-tumours.pdf#page=4"
+      },
+      "puntoClave": "Hemangioma típico: manejo conservador, sin control con imágenes."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-e04",
+      "tipo": "vf",
+      "afirmacion": "Ante el diagnóstico de hiperplasia nodular focal se deben suspender los anticonceptivos orales.",
+      "verdadero": false,
+      "explicacion": "Los anticonceptivos y el embarazo no influyen en la HNF; no hay que suspenderlos ni seguir el embarazo. Suspenderlos es la conducta en el adenoma.",
+      "fuente": {
+        "ref": "easl2016",
+        "seccion": "Focal nodular hyperplasia: management",
+        "respaldo": "No hay indicación de suspender los anticonceptivos orales en la HNF, ni de seguimiento durante el embarazo.",
+        "cita": "There is no indication for discontinuing OCPs and follow-up during pregnancy",
+        "enlace": "https://easl.eu/wp-content/uploads/2016/10/EASL-CPG-on-Management-of-benign-liver-tumours.pdf#page=5"
+      },
+      "puntoClave": "HNF: no se suspenden los anticonceptivos; adenoma: sí."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-e05",
+      "tipo": "cifra",
+      "texto": "Una observación LR-4 tiene una probabilidad de HCC de aproximadamente ___%.",
+      "correcta": "75",
+      "distractores": ["30", "50", "95"],
+      "explicacion": "Por eso el LR-4 se discute en comité: imagen en ≤3 meses o biopsia. LR-3 es ~30% y LR-5 95-99%.",
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Diagnosis (Figura 8)",
+        "respaldo": "La probabilidad de HCC es ~75% en LR-4, por lo que se aconseja biopsia o imagen de control a 3 meses según el escenario clínico.",
+        "cita": "Conversely, HCC probability is ~75% for LR-4 lesions",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "LR-3 ~30%, LR-4 ~75%, LR-5 95-99% de probabilidad de HCC."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-e06",
+      "tipo": "cifra",
+      "texto": "En los criterios de Milán, el diámetro máximo permitido para un tumor único es ___ cm.",
+      "correcta": "5",
+      "distractores": ["3", "6,5", "8"],
+      "explicacion": "Milán: 1 tumor ≤5 cm o 2 a 3 tumores ≤3 cm, sin invasión vascular. Es el objetivo habitual del downstaging antes del trasplante.",
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Tabla de criterios de downstaging UNOS",
+        "respaldo": "Los criterios de Milán corresponden a una lesión ≤5 cm o 2-3 lesiones ≤3 cm.",
+        "cita": "Residual tumor size and diameter within Milan criteria (1 lesion ≤ 5 cm, 2–3 lesions ≤ 3 cm)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "Milán: 1 tumor ≤5 cm o 2-3 tumores ≤3 cm."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-e07",
+      "tipo": "cifra",
+      "texto": "En vigilancia de HCC, el umbral de AFP desde el cual la AASLD indica TC o RM multifásica es ___ ng/mL.",
+      "correcta": "20",
+      "distractores": ["10", "200", "400"],
+      "explicacion": "Ese umbral da sensibilidad ~60% y especificidad ~90%; la elevación de la AFP indica imagen aunque la ecografía sea normal.",
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Guidance statement 15",
+        "respaldo": "La AASLD aconseja TC o RM multifásica en pacientes con AFP ≥20 ng/mL o en ascenso.",
+        "cita": "AASLD advises diagnostic evaluation with multiphasic contrast-enhanced CT or MRI in patients with AFP ≥ 20 ng/ml or rising AFP",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "AFP ≥20 ng/mL o en ascenso: TC o RM multifásica."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada lesión con su hallazgo característico en imagen.",
+      "pares": [
+        ["Hemangioma", "Realce periférico globular, llenado central"],
+        ["Hiperplasia nodular focal", "Cicatriz central hiperintensa en T2"],
+        ["Adenoma HNF1α", "Caída de señal en fase opuesta"],
+        ["Adenoma inflamatorio", "Signo del atolón en T2"]
+      ],
+      "explicacion": "El hemangioma realza en forma periférica y globular con llenado centrípeto; la HNF tiene cicatriz central; el adenoma HNF1α es rico en grasa; el inflamatorio es telangiectásico.",
+      "fuente": {
+        "ref": "easl2016",
+        "seccion": "Recomendaciones de hemangioma; imaging de HNF y adenoma",
+        "respaldo": "El diagnóstico de hemangioma con imagen con contraste se basa en un realce periférico y globular en fase arterial seguido de llenado central en fases tardías.",
+        "cita": "peripheral and globular enhancement on arterial phase followed by a central enhancement on delayed phases",
+        "enlace": "https://easl.eu/wp-content/uploads/2016/10/EASL-CPG-on-Management-of-benign-liver-tumours.pdf#page=4"
+      },
+      "puntoClave": "Hemangioma: llenado centrípeto; HNF: cicatriz central; adenoma: grasa o telangiectasias según subtipo."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada etapa BCLC con su tratamiento de primera línea.",
+      "pares": [
+        ["BCLC A, único, sin hipertensión portal", "Resección quirúrgica"],
+        ["BCLC B", "Quimioembolización transarterial (TACE)"],
+        ["BCLC C, Child-Pugh A", "Atezolizumab más bevacizumab"],
+        ["BCLC D", "Cuidados paliativos"]
+      ],
+      "explicacion": "La etapa BCLC orienta la primera opción: curativa en 0-A, locorregional en B, sistémica en C y de soporte en D.",
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Guidance statements 29, 41 y 46",
+        "respaldo": "Los pacientes con HCC BCLC B deben tratarse con quimioembolización transarterial; en BCLC C con Child-Pugh A se ofrece atezolizumab más bevacizumab o durvalumab más tremelimumab.",
+        "cita": "Patients with BCLC Stage B HCC should be treated with transarterial chemoembolization",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "BCLC: A resección/ablación/trasplante, B TACE, C sistémica, D soporte."
+    },
+    {
+      "id": "gastro-hepatocarcinoma-lesiones-focales-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos desde la vigilancia hasta el diagnóstico de HCC en un cirrótico.",
+      "pasos": [
+        "Ecografía y AFP cada 6 meses",
+        "Nódulo ≥1 cm o AFP ≥20 ng/mL",
+        "TC o RM multifásica con contraste",
+        "Clasificar la observación según LI-RADS",
+        "LR-5: diagnóstico de HCC y etapificación BCLC"
+      ],
+      "explicacion": "En el paciente de riesgo, el diagnóstico es no invasivo con LI-RADS; solo después se etapifica para decidir el tratamiento.",
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Guidance statements 10, 14-16 y 23-25",
+        "respaldo": "Tras la vigilancia con ecografía y AFP, la lesión ≥1 cm o la AFP elevada se estudian con TC o RM multifásica y se aplican los criterios LI-RADS para diagnosticar HCC; luego se etapifica con BCLC.",
+        "cita": "Noninvasive imaging criteria as defined by LI-RADS (see Figure 6) should be applied for HCC diagnosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
+      },
+      "puntoClave": "Vigilancia → nódulo ≥1 cm o AFP ≥20 → TC/RM → LI-RADS → BCLC."
+    }
+  ],
+  "tarjetas": [
+    { "id": "gastro-hepatocarcinoma-lesiones-focales-t01", "frente": "¿Factor de riesgo más fuerte de HCC?", "reverso": "Cirrosis de cualquier causa: presente en >80% de los HCC, con riesgo anual ~2%.", "ref": "aasld2023" },
+    { "id": "gastro-hepatocarcinoma-lesiones-focales-t02", "frente": "¿Qué hacer con una observación LR-3?", "reverso": "Repetir TC o RM en 3-6 meses (probabilidad de HCC ~30%).", "ref": "aasld2023" },
+    { "id": "gastro-hepatocarcinoma-lesiones-focales-t03", "frente": "¿Qué estudio de extensión pide un HCC de 2 cm o más?", "reverso": "TC o RM multifásica abdominal y TC de tórax sin contraste; no PET ni cintigrafía de rutina.", "ref": "aasld2023" },
+    { "id": "gastro-hepatocarcinoma-lesiones-focales-t04", "frente": "¿AFP >1.000 ng/mL y trasplante hepático?", "reverso": "Contraindicación ampliamente aceptada; si baja a <500 ng/mL con terapia locorregional, el resultado es comparable a Milán.", "ref": "bclc2022" },
+    { "id": "gastro-hepatocarcinoma-lesiones-focales-t05", "frente": "¿Definición de BCLC A?", "reverso": "Único de cualquier tamaño o hasta 3 nódulos ≤3 cm, sin invasión macrovascular ni diseminación, ECOG 0, función preservada.", "ref": "bclc2022" },
+    { "id": "gastro-hepatocarcinoma-lesiones-focales-t06", "frente": "¿Seguimiento tras resección de HCC?", "reverso": "TC o RM multifásica cada 3-6 meses, en forma indefinida.", "ref": "aasld2023" },
+    { "id": "gastro-hepatocarcinoma-lesiones-focales-t07", "frente": "¿Cuándo se reseca un adenoma hepatocelular en una mujer?", "reverso": "Si persiste ≥5 cm o crece ≥20% tras 6 meses sin anticonceptivos, o si tiene β-catenina mutada.", "ref": "easl2016" },
+    { "id": "gastro-hepatocarcinoma-lesiones-focales-t08", "frente": "¿Adenoma sangrante con inestabilidad hemodinámica?", "reverso": "Embolización; si queda lesión viable en el control, resección.", "ref": "easl2016" }
+  ]
+}

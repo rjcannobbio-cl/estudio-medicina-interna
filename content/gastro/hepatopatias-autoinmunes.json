@@ -1,0 +1,548 @@
+{
+  "id": "gastro-hepatopatias-autoinmunes",
+  "especialidad": "Gastroenterología",
+  "tema": "Hepatitis autoinmune, colangitis biliar primaria y colangitis esclerosante",
+  "orden": 8,
+  "fuentes": [
+    {
+      "id": "easl2025hai",
+      "sociedad": "EASL",
+      "guia": "EASL Clinical Practice Guidelines on the management of autoimmune hepatitis (J Hepatol 2025; doi:10.1016/j.jhep.2025.03.017)",
+      "anio": 2025,
+      "url": "https://easlcampus.eu/sites/default/files/2025-05/EASL_CPGs_on_the_management_of_AIH.pdf"
+    },
+    {
+      "id": "aasldaga2026",
+      "sociedad": "AASLD-AGA",
+      "guia": "AASLD AGA Clinical Practice Guideline on management of primary biliary cholangitis (Hepatology y Gastroenterology 2026). Texto completo bloqueado para lectura automática; se usaron las 6 recomendaciones publicadas por AASLD",
+      "anio": 2026,
+      "url": "https://doi.org/10.1097/HEP.0000000000001875"
+    },
+    {
+      "id": "bsg2018cbp",
+      "sociedad": "BSG/UK-PBC",
+      "guia": "The British Society of Gastroenterology/UK-PBC primary biliary cholangitis treatment and management guidelines (Gut 2018;67(9):1568-1594)",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6109281/"
+    },
+    {
+      "id": "aasld2022cep",
+      "sociedad": "AASLD",
+      "guia": "AASLD practice guidance on primary sclerosing cholangitis and cholangiocarcinoma (Hepatology 2023;77(2):659-702)",
+      "anio": 2022,
+      "url": "https://www.aasld.org/sites/default/files/2023-01/Hepatology%20-%202022%20-%20Bowlus%20-%20AASLD%20practice%20guidance%20on%20primary%20sclerosing%20cholangitis%20and%20cholangiocarcinoma.pdf"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Son tres enfermedades hepáticas inmunomediadas con blancos distintos. La hepatitis autoinmune (HAI) es una inflamación crónica del parénquima, de causa desconocida, que afecta a cualquier edad, sexo y etnia; va desde casos asintomáticos hasta la falla hepática aguda, cerca de un tercio ya tiene cirrosis al diagnóstico y sin tratamiento su mortalidad es alta. La colangitis biliar primaria (CBP) es un daño inmunomediado del epitelio de los conductos biliares pequeños intrahepáticos que causa colestasis y fibrosis progresiva hasta la cirrosis biliar; es unas 10 veces más frecuente en mujeres, con mediana de edad al diagnóstico de 65 años, y el AMA está presente en ~95%. La colangitis esclerosante primaria (CEP) es un daño fibroinflamatorio crónico de los conductos intra y/o extrahepáticos que forma estenosis; dos tercios son hombres, el peak es entre 25 y 45 años, al menos 70-80% tiene enfermedad inflamatoria intestinal y aumenta el riesgo de colangiocarcinoma y cáncer colorrectal.",
+      "esquema": [
+        "Predisposición genética (HLA) más desencadenantes ambientales; en la CEP, eje intestino-hígado",
+        "HAI: inflamación del parénquima (hepatitis de interfase). CBP: destrucción de conductos pequeños. CEP: fibrosis y estenosis de conductos grandes",
+        "Patrón hepatocelular con IgG alta (HAI) o colestásico con FA y GGT altas (CBP y CEP)",
+        "Fibrosis progresiva, cirrosis y cáncer (hepatocarcinoma; colangiocarcinoma y cáncer colorrectal en CEP)"
+      ],
+      "fuente": ["easl2025hai", "bsg2018cbp", "aasld2022cep"],
+      "seccion": "EASL 2025: Introduction, Tabla 3; BSG 2018: Epidemiology, Diagnosis; AASLD 2022: Epidemiology, Etiology of PSC"
+    },
+    "diagnostico": {
+      "puntos": [
+        "HAI: sospechar ante transaminasas elevadas sin causa (con cualquier magnitud), sobre todo con IgG alta y autoanticuerpos, y ante cirrosis de causa desconocida aunque las transaminasas sean normales. Una IgG normal no la descarta.",
+        "HAI: el diagnóstico se basa en IgG elevada, autoanticuerpos e histología probable o posible, excluyendo otras causas (puede coexistir con MASLD, alcohol o virus). La biopsia es obligatoria.",
+        "Criterios simplificados (anticuerpos, IgG, histología, virus negativos): ≥6 puntos HAI probable y ≥7 definitiva. Usarlos con cautela en formas agudas, variantes y hepatitis autoinmune inducida por fármacos.",
+        "Autoanticuerpos de HAI: ANA y anti-músculo liso (60-70% de los casos, solos o combinados), anti-LKM1 y anti-LC1 (sobre todo en niños) y anti-SLA/LP (10-20%, poco sensible pero muy específico). Si la inmunofluorescencia es negativa, repetir a dilución 1:40 en adultos. EASL 2025 ya no recomienda subclasificar en tipo 1 y 2.",
+        "Histología (criterios IAHPG 2022): infiltrado linfoplasmocitario portal con hepatitis de interfase y/o hepatitis lobulillar. La emperipolesis y las rosetas ya no se consideran lesiones típicas por ser inespecíficas.",
+        "Hepatitis autoinmune aguda grave: ictericia con INR ≥1,5 y <2, sin encefalopatía.",
+        "CBP: estudiar con AMA y ANA a todo paciente con FA o GGT persistentemente elevadas sin otra causa. AMA >1:40, o ANA específicos de CBP, con bioquímica colestásica bastan para el diagnóstico sin biopsia. Ecografía abdominal basal en todos.",
+        "CBP con AMA negativo: AASLD/AGA 2026 recomienda anti-sp100 y anti-gp210, que pueden evitar la biopsia. Biopsia si los anticuerpos diagnósticos son negativos o si se sospecha superposición con HAI.",
+        "CEP: colangioRM 3D que muestre estenosis intra y/o extrahepáticas alternadas con segmentos normales o levemente dilatados. Evitar la CPRE para diagnosticar. Medir IgG4 sérica a todos para excluir colangitis esclerosante por IgG4. Biopsia solo si la colangioRM es normal (CEP de pequeño conducto) o si se sospecha superposición con HAI."
+      ],
+      "fuente": ["easl2025hai", "bsg2018cbp", "aasldaga2026", "aasld2022cep"],
+      "seccion": "EASL 2025: Diagnosis (Tablas 3, 6), autoantibodies, histology; BSG 2018: Diagnosis; AASLD/AGA 2026: rec. 1; AASLD 2022: guidance statements 1-6"
+    },
+    "estudio": {
+      "puntos": [
+        "Antes de inmunosuprimir en HAI: serologías de VHB y VHA (vacunar a susceptibles), TSH y anticuerpos antitiroideos, anticuerpos de enfermedad celíaca, densitometría en adultos y control de presión intraocular si usará corticoides.",
+        "HBsAg positivo con inmunosupresión: antiviral. Anti-HBc positivo con HBsAg negativo y alto riesgo de reactivación: profilaxis.",
+        "En HAI con colestasis, buscar primero anticuerpos específicos de CBP; si son negativos, colangioRM.",
+        "En CBP: tamizar al inicio enfermedad celíaca, tiroidea y síndrome de Sjögren. Las transaminasas >5 veces el LSN con IgG alta orientan a pedir biopsia por posible superposición con HAI.",
+        "En CEP sin EII conocida: ileocolonoscopía con biopsias al diagnóstico."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Transaminasas e IgG", "HAI: patrón hepatocelular, IgG alta (normal no descarta)"],
+          ["ANA, anti-músculo liso, anti-LKM1, anti-LC1", "HAI; positivos desde 1:40 en adultos"],
+          ["Anti-SLA/LP", "HAI muy específica; puede requerir inmunosupresión permanente"],
+          ["Biopsia hepática", "HAI: obligatoria (hepatitis de interfase, infiltrado linfoplasmocitario)"],
+          ["FA, GGT y AMA", "CBP: AMA >1:40 con colestasis confirma sin biopsia"],
+          ["Anti-sp100 y anti-gp210", "CBP con AMA negativo"],
+          ["ColangioRM 3D", "CEP: estenosis multifocales alternadas con segmentos normales"],
+          ["IgG4 sérica", "Excluir colangitis esclerosante por IgG4"],
+          ["Ileocolonoscopía con biopsias", "EII asociada a CEP"],
+          ["Elastografía transitoria", "Fibrosis y riesgo de progresión (HAI, CBP, CEP)"]
+        ]
+      },
+      "fuente": ["easl2025hai", "bsg2018cbp", "aasldaga2026", "aasld2022cep"],
+      "seccion": "EASL 2025: Pretreatment evaluation, HBV reactivation, variants; BSG 2018: Diagnosis, Associated conditions; AASLD 2022: statements 1-10"
+    },
+    "tratamiento": {
+      "puntos": [
+        "HAI: tratar toda enfermedad activa, incluida la fibrosis avanzada o la cirrosis compensada. Meta: remisión bioquímica, clínica e histológica.",
+        "Primera línea en HAI: prednisona/prednisolona ≥0,5 mg/kg/día (hasta 1 mg/kg/día en enfermedad grave) más azatioprina, iniciada idealmente 2 semanas después del corticoide y con bilirrubina <6 mg/dL, en dosis inicial de 50 mg/día hasta 1-2 mg/kg/día; o micofenolato 1,5-2 g/día (teratogénico, aconsejar a hombres y mujeres). Bajar el corticoide según respuesta.",
+        "Budesonida: no es primera línea y está contraindicada en cirrosis; puede usarse por efectos adversos en dependientes de corticoide sin cirrosis.",
+        "HAI con intolerancia a tiopurinas: micofenolato como segunda línea. Respuesta insuficiente: confirmar adherencia (metabolitos 6-TGN y 6-MMP), optimizar azatioprina hasta 2 mg/kg/día; tercera línea en centros expertos: tacrolimus, infliximab, rituximab o belimumab.",
+        "HAI aguda grave sin falla hepática: prednisolona 0,5-1 mg/kg/día (o metilprednisolona EV) precoz; si no mejora en 3-7 días, derivar a centro de trasplante. Con falla hepática aguda o ACLF: evaluar trasplante directamente.",
+        "Mantención de HAI: casi siempre de por vida; intentar suspender solo con remisión bioquímica estable ≥2 años en monoterapia a dosis baja. Anti-SLA/LP positivo puede requerir inmunosupresión permanente.",
+        "CBP: ácido ursodeoxicólico (AUDC) 13-15 mg/kg/día como primera línea, de por vida si se tolera. Respuesta inadecuada o intolerancia: agregar (o reemplazar por) un agonista PPAR (AASLD/AGA 2026). El ácido obeticólico fue retirado del mercado estadounidense a fines de 2025.",
+        "Prurito de CBP: colestiramina de primera línea separada del AUDC y rifampicina de segunda (BSG 2018); AASLD/AGA 2026 sugiere linerixibat en prurito moderado a grave. Buscar y tratar otras causas de fatiga.",
+        "CEP: sin fármaco aprobado; considerar ensayos clínicos. Con FA o GGT persistentemente elevadas puede usarse AUDC 13-23 mg/kg/día y mantenerlo solo si mejora la FA o los síntomas a 12 meses; evitar ≥28 mg/kg/día.",
+        "CEP: colangitis bacteriana con antibióticos (CPRE si no responde); prurito con secuestrantes de ácidos biliares y luego sertralina, naltrexona o rifampicina; trasplante ante cirrosis descompensada, colangitis recurrente, prurito intratable o cáncer hepatobiliar precoz."
+      ],
+      "algoritmo": [
+        { "paso": "FA o GGT persistentemente elevadas sin causa evidente: ecografía, AMA y ANA" },
+        { "si": "AMA >1:40 o ANA específicos de CBP (anti-sp100, anti-gp210)", "entonces": "CBP: AUDC 13-15 mg/kg/día", "sino": "ColangioRM 3D" },
+        { "si": "ColangioRM con estenosis multifocales", "entonces": "CEP: IgG4 sérica, ileocolonoscopía y plan de vigilancia", "sino": "Biopsia hepática (CEP de pequeño conducto, CBP sin anticuerpos)" },
+        { "si": "CBP con FA >1,67 veces el LSN o bilirrubina elevada al año de AUDC", "entonces": "Agregar agonista PPAR", "sino": "Mantener AUDC y control anual" }
+      ],
+      "fuente": ["easl2025hai", "bsg2018cbp", "aasldaga2026", "aasld2022cep"],
+      "seccion": "EASL 2025: Treatment and monitoring, acute severe AIH; BSG 2018: Treatment, symptoms; AASLD/AGA 2026: rec. 2, 4, 5; AASLD 2022: statements 11-17, 26, 30"
+    },
+    "seguimiento": {
+      "puntos": [
+        "HAI: respuesta bioquímica completa = normalización de transaminasas e IgG a los 6 meses (a más tardar 12). No respuesta = caída de transaminasas <50% a las 4 semanas. Remisión histológica: mHAI <4/18.",
+        "HAI: elastografía transitoria periódica; calcio y vitamina D con corticoides prolongados. Tras suspender el tratamiento, control al menos cada 3 meses el primer año; si recae, no reintentar la suspensión.",
+        "HAI con cirrosis: endoscopía si la rigidez es ≥20 kPa o las plaquetas ≤150.000/mm³; ecografía con o sin AFP cada 6 meses para hepatocarcinoma.",
+        "CBP: estratificar el riesgo con índices de respuesta al año de AUDC; FA >1,67 veces el LSN y/o bilirrubina elevada (<2 veces el LSN) es alto riesgo. Pruebas hepáticas anuales y nueva evaluación de riesgo cada 3 años; medir rigidez hepática (AASLD/AGA 2026).",
+        "CBP: evaluar osteoporosis; vigilar hepatocarcinoma si hay cirrosis; discutir trasplante con bilirrubina >50 µmol/L (~2,9 mg/dL) o descompensación. AUDC profiláctico después del trasplante.",
+        "CEP: vigilancia anual de colangiocarcinoma y cáncer vesicular con imagen (de preferencia RM/colangioRM) con o sin CA 19-9; no en menores de 18 años ni en CEP de pequeño conducto. CA 19-9 elevado por sí solo no diagnostica colangiocarcinoma.",
+        "CEP: colecistectomía si hay pólipo vesicular >8 mm; si es ≤8 mm, ecografía cada 6 meses. CEP de pequeño conducto: colangioRM cada 3-5 años.",
+        "CEP con EII: colonoscopía de alta definición con biopsias cada 1-2 años desde el diagnóstico (no antes de los 15 años). Sin EII: ileocolonoscopía cada 5 años. Densitometría al diagnóstico y cada 2-3 años; vitaminas liposolubles anuales."
+      ],
+      "fuente": ["easl2025hai", "bsg2018cbp", "aasldaga2026", "aasld2022cep"],
+      "seccion": "EASL 2025: Tabla 7, monitoring, withdrawal, cirrhosis; BSG 2018: Risk stratification, follow-up; AASLD/AGA 2026: rec. 3, 6; AASLD 2022: statements 7, 17-22, 28-29"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "gastro-hepatopatias-autoinmunes-01",
+      "enunciado": "Según la guía EASL 2025 de hepatitis autoinmune, ¿qué característica tiene el anticuerpo anti-SLA/LP?",
+      "alternativas": [
+        { "texto": "Se detecta por inmunofluorescencia en cortes de roedor", "explicacion": "No se detecta por inmunofluorescencia; solo con ensayos de fase sólida con el antígeno recombinante." },
+        { "texto": "Define la hepatitis autoinmune tipo 2", "explicacion": "La tipo 2 se asociaba a anti-LKM1 y anti-LC1; además, EASL 2025 ya no recomienda subclasificar por anticuerpos." },
+        { "texto": "Su título se sigue para ajustar el tratamiento", "explicacion": "La guía no recomienda monitorizar títulos de autoanticuerpos en adultos." },
+        { "texto": "Es marcador de colangitis biliar primaria", "explicacion": "Los marcadores de CBP son el AMA y los ANA específicos (anti-sp100, anti-gp210)." },
+        { "texto": "Tiene baja sensibilidad y alta especificidad", "explicacion": "Correcta. Está en 10-20% de los pacientes, pero es muy específico; quienes lo tienen pueden requerir inmunosupresión permanente." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "easl2025hai",
+        "seccion": "Autoantibodies",
+        "respaldo": "Un metaanálisis mostró que ANA tiene sensibilidad y especificidad moderadas, anti-músculo liso sensibilidad moderada y alta especificidad, y anti-SLA/LP baja sensibilidad pero alta especificidad. Anti-SLA/LP solo se mide por ensayos de fase sólida.",
+        "cita": "SMA moderate sensitivity and high specificity, and anti-SLA/LP low sensitivity but high specificity",
+        "enlace": "https://easlcampus.eu/sites/default/files/2025-05/EASL_CPGs_on_the_management_of_AIH.pdf#page=10"
+      },
+      "puntoClave": "Anti-SLA/LP: poco sensible, muy específico de HAI; se mide por fase sólida."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-02",
+      "enunciado": "Mujer de 47 años con ALT 6 veces el LSN por 3 meses, ANA 1:160 y anti-músculo liso 1:80. IgG dentro de rango normal. Serologías virales negativas, sin fármacos ni alcohol. ¿Cuál es el paso siguiente?",
+      "alternativas": [
+        { "texto": "Descartar HAI por la IgG normal y controlar en 6 meses", "explicacion": "Una IgG normal no excluye la hepatitis autoinmune." },
+        { "texto": "Iniciar prednisona sin biopsia", "explicacion": "El diagnóstico de HAI requiere biopsia antes de comprometer al paciente con inmunosupresión prolongada." },
+        { "texto": "Biopsia hepática", "explicacion": "Correcta. La biopsia es necesaria para establecer el diagnóstico y además grada actividad y etapifica fibrosis." },
+        { "texto": "ColangioRM", "explicacion": "Se indica si hay rasgos colestásicos; el patrón aquí es hepatocelular." },
+        { "texto": "Medir anticuerpos antimitocondriales y tratar con AUDC", "explicacion": "El cuadro es hepatocelular con ANA y anti-músculo liso, no colestásico." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "easl2025hai",
+        "seccion": "Diagnosis: role of liver biopsy",
+        "respaldo": "La biopsia hepática es necesaria para establecer el diagnóstico de HAI; el informe debe incluir actividad, fibrosis y la clasificación como HAI probable, posible o improbable. Una IgG normal no debe excluir el diagnóstico.",
+        "cita": "Liver biopsy is required to establish the diagnosis of AIH",
+        "enlace": "https://easlcampus.eu/sites/default/files/2025-05/EASL_CPGs_on_the_management_of_AIH.pdf#page=11"
+      },
+      "puntoClave": "Sospecha de HAI (aun con IgG normal): biopsia hepática antes de tratar."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-03",
+      "enunciado": "Hombre de 40 años con hepatitis autoinmune recién diagnosticada, bilirrubina 2,1 mg/dL, sin cirrosis. Inicia prednisolona 0,5 mg/kg/día. Según EASL 2025, ¿cómo se indica la azatioprina?",
+      "alternativas": [
+        { "texto": "Desde el día 1 a 2 mg/kg/día junto con el corticoide", "explicacion": "La guía sugiere separar su inicio del corticoide y partir con 50 mg/día." },
+        { "texto": "Idealmente 2 semanas después del corticoide, desde 50 mg/día", "explicacion": "Correcta. Se inicia si la bilirrubina es <6 mg/dL, idealmente 2 semanas después del corticoide, con 50 mg/día hasta 1-2 mg/kg/día." },
+        { "texto": "Solo si no hay respuesta al corticoide a los 6 meses", "explicacion": "La azatioprina es parte de la terapia de inducción de primera línea, no un rescate." },
+        { "texto": "No se usa si se puede dar micofenolato", "explicacion": "Ambos son primera línea en combinación con el corticoide." },
+        { "texto": "Solo si la bilirrubina supera 6 mg/dL", "explicacion": "Es al revés: se inicia cuando la bilirrubina es <6 mg/dL." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "easl2025hai",
+        "seccion": "Induction therapy: recomendaciones",
+        "respaldo": "Primera línea: prednisona/prednisolona ≥0,5 mg/kg/día más azatioprina (si la bilirrubina es <6 mg/dL, idealmente 2 semanas después del corticoide, desde 50 mg/día hasta 1-2 mg/kg/día) o micofenolato 1,5-2 g/día.",
+        "cita": "in combination with azathioprine (whenever bilirubin is <6 mg/dl and ideally 2 weeks apart from corticosteroid start",
+        "enlace": "https://easlcampus.eu/sites/default/files/2025-05/EASL_CPGs_on_the_management_of_AIH.pdf#page=15"
+      },
+      "puntoClave": "Azatioprina en HAI: con bilirrubina <6 mg/dL, ~2 semanas después del corticoide, de 50 mg/día a 1-2 mg/kg/día."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-04",
+      "enunciado": "Mujer de 58 años con prurito, FA 2,3 veces el LSN y GGT elevada por 8 meses, AMA 1:160. Ecografía abdominal sin dilatación de la vía biliar. Sin fármacos. Según BSG/UK-PBC, ¿cuál es la conducta?",
+      "alternativas": [
+        { "texto": "Biopsia hepática para confirmar el diagnóstico", "explicacion": "Con AMA >1:40 y bioquímica colestásica sin otra explicación, el diagnóstico de CBP se hace sin biopsia." },
+        { "texto": "ColangioRM para descartar colangitis esclerosante", "explicacion": "Con AMA positivo y ecografía normal no es necesaria para el diagnóstico." },
+        { "texto": "Prednisona más azatioprina", "explicacion": "Es el tratamiento de la HAI, no de la CBP." },
+        { "texto": "Ácido ursodeoxicólico 13-15 mg/kg/día", "explicacion": "Correcta. El diagnóstico de CBP está hecho y el AUDC es la primera línea, de por vida si se tolera." },
+        { "texto": "Controlar pruebas hepáticas en 6 meses sin tratar", "explicacion": "La CBP se trata desde el diagnóstico con AUDC." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "bsg2018cbp",
+        "seccion": "Diagnosis: recomendaciones",
+        "respaldo": "La presencia de AMA (>1:40) o de ANA muy específicos de CBP, en contexto de bioquímica colestásica sin otra explicación, suele bastar para diagnosticar CBP con confianza. El AUDC 13-15 mg/kg/día es la primera línea.",
+        "cita": "the presence of AMA (>1 in 40) or highly PBC-specific ANA, in the appropriate context of cholestatic liver biochemistry",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6109281/"
+      },
+      "puntoClave": "CBP: AMA >1:40 más colestasis basta para diagnosticar; tratar con AUDC sin biopsia."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-05",
+      "enunciado": "Mujer de 61 años con CBP en tratamiento con AUDC 14 mg/kg/día por 12 meses, con buena adherencia. FA 2,1 veces el LSN, bilirrubina normal, sin cirrosis. Según AASLD/AGA 2026, ¿cuál es la conducta?",
+      "alternativas": [
+        { "texto": "Suspender AUDC y cambiar a prednisona", "explicacion": "La CBP no se trata con corticoides salvo superposición demostrada con HAI." },
+        { "texto": "Agregar ácido obeticólico", "explicacion": "Fue retirado del mercado estadounidense a fines de 2025; la guía 2026 sugiere agonistas PPAR." },
+        { "texto": "Subir el AUDC a 30 mg/kg/día", "explicacion": "La dosis recomendada es 13-15 mg/kg/día; la respuesta inadecuada se maneja agregando un segundo fármaco." },
+        { "texto": "Mantener AUDC solo y repetir en 3 años", "explicacion": "Una FA >1,67 veces el LSN al año define respuesta inadecuada y alto riesgo; corresponde escalar." },
+        { "texto": "Agregar un agonista PPAR al AUDC", "explicacion": "Correcta. AASLD/AGA 2026 sugiere agonistas PPAR como terapia agregada en respuesta inadecuada al AUDC." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "aasldaga2026",
+        "seccion": "Recomendación 4",
+        "respaldo": "AASLD y AGA sugieren considerar agonistas PPAR como terapia agregada en pacientes con CBP sin respuesta adecuada al AUDC, o como alternativa en quienes no lo toleran. El ácido obeticólico fue retirado del mercado de EE.UU. a fines de 2025.",
+        "cita": "Consider peroxisome proliferator-activated receptor agonists as add-on therapy for people with PBC who do not respond adequately",
+        "enlace": "https://www.aasld.org/aasld-and-aga-offer-first-medication-focused-guideline-treating-pbc"
+      },
+      "puntoClave": "CBP con respuesta inadecuada al AUDC: agregar agonista PPAR, sin suspender el AUDC."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-06",
+      "enunciado": "Hombre de 36 años con CEP de grandes conductos y colitis ulcerosa en remisión. Prurito persistente que no cede con emolientes, evitar el calor ni antihistamínicos. ColangioRM reciente sin estenosis relevantes ni cambios. Según AASLD, ¿cuál es el tratamiento inicial del prurito?",
+      "alternativas": [
+        { "texto": "Sertralina 100 mg/día", "explicacion": "Es alternativa para prurito refractario, no la terapia inicial." },
+        { "texto": "Colestiramina", "explicacion": "Correcta. Los secuestrantes de ácidos biliares son la terapia inicial cuando fallan las medidas conservadoras." },
+        { "texto": "AUDC 28 mg/kg/día", "explicacion": "Dosis de 28 mg/kg/día o más deben evitarse en CEP, y el AUDC no ha demostrado efecto sobre el prurito." },
+        { "texto": "Rifampicina 150-300 mg cada 12 horas", "explicacion": "Es alternativa para el prurito refractario." },
+        { "texto": "Prednisona 40 mg/día", "explicacion": "Los corticoides no han demostrado eficacia en CEP sin superposición con HAI." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "aasld2022cep",
+        "seccion": "Guidance statement 26",
+        "respaldo": "Los secuestrantes de ácidos biliares son la terapia inicial del prurito que no responde a medidas conservadoras; las alternativas para el refractario son sertralina 100 mg/día, naltrexona 50-100 mg/día y rifampicina 150-300 mg dos veces al día.",
+        "cita": "Bile acid sequestrants should be used as initial therapy for patients with PSC who have pruritus",
+        "enlace": "https://www.aasld.org/sites/default/files/2023-01/Hepatology%20-%202022%20-%20Bowlus%20-%20AASLD%20practice%20guidance%20on%20primary%20sclerosing%20cholangitis%20and%20cholangiocarcinoma.pdf#page=19"
+      },
+      "puntoClave": "Prurito en CEP: colestiramina primero; sertralina, naltrexona o rifampicina si es refractario."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-07",
+      "enunciado": "Respecto del diagnóstico de colangitis esclerosante primaria según AASLD, ¿cuál afirmación es correcta?",
+      "alternativas": [
+        { "texto": "La CPRE debe evitarse como examen diagnóstico", "explicacion": "Correcta. El diagnóstico se hace con colangioRM de buena calidad; la CPRE se reserva para intervención y muestreo de estenosis relevantes." },
+        { "texto": "La biopsia hepática se hace aunque la colangioRM sea típica", "explicacion": "Con colangioRM típica no se biopsia, salvo sospecha de superposición con HAI." },
+        { "texto": "La IgG4 sérica solo se mide si hay pancreatitis", "explicacion": "Se mide en todo paciente con posible CEP para excluir colangitis por IgG4." },
+        { "texto": "Los p-ANCA positivos confirman el diagnóstico", "explicacion": "Los autoanticuerpos en CEP son muy variables y no la diagnostican." },
+        { "texto": "La colonoscopía solo se pide si hay diarrea", "explicacion": "Se indica ileocolonoscopía con biopsias en toda CEP nueva sin EII conocida." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "aasld2022cep",
+        "seccion": "Guidance statements 1-6",
+        "respaldo": "Ante sospecha de CEP se pide colangioRM 3D; la CPRE debe evitarse para el diagnóstico; se mide IgG4 en todos; no se biopsia con colangioRM típica salvo sospecha de HAI; e ileocolonoscopía si no hay EII conocida.",
+        "cita": "ERCP should be avoided for the diagnosis of PSC",
+        "enlace": "https://www.aasld.org/sites/default/files/2023-01/Hepatology%20-%202022%20-%20Bowlus%20-%20AASLD%20practice%20guidance%20on%20primary%20sclerosing%20cholangitis%20and%20cholangiocarcinoma.pdf#page=7"
+      },
+      "puntoClave": "CEP: diagnóstico con colangioRM; la CPRE no es examen diagnóstico."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-08",
+      "enunciado": "Hombre de 42 años con CEP y colitis ulcerosa. La ecografía de control muestra un pólipo vesicular de 11 mm. ¿Cuál es la conducta según AASLD?",
+      "alternativas": [
+        { "texto": "Ecografía de control en 6 meses", "explicacion": "Es la conducta para pólipos de 8 mm o menos." },
+        { "texto": "Ecografía anual", "explicacion": "Un pólipo >8 mm en CEP tiene riesgo de malignidad; no basta con vigilar." },
+        { "texto": "CPRE con cepillado", "explicacion": "El cepillado biliar se usa en estenosis relevantes, no en pólipos vesiculares." },
+        { "texto": "Colecistectomía", "explicacion": "Correcta. Con pólipo vesicular >8 mm en CEP se considera colecistectomía, idealmente en centro con experiencia si la enfermedad es avanzada." },
+        { "texto": "Tomografía con contraste en 3 meses", "explicacion": "No cambia la conducta: el tamaño ya indica cirugía." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aasld2022cep",
+        "seccion": "Guidance statement 20",
+        "respaldo": "Se debe considerar la colecistectomía en pacientes con CEP y pólipos vesiculares >8 mm; los de 8 mm o menos pueden seguirse con ecografía cada 6 meses.",
+        "cita": "Cholecystectomy should be considered for patients with PSC with gallbladder polyps >8 mm",
+        "enlace": "https://www.aasld.org/sites/default/files/2023-01/Hepatology%20-%202022%20-%20Bowlus%20-%20AASLD%20practice%20guidance%20on%20primary%20sclerosing%20cholangitis%20and%20cholangiocarcinoma.pdf#page=16"
+      },
+      "puntoClave": "CEP con pólipo vesicular >8 mm: colecistectomía."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 29 años con colitis ulcerosa extensa hace 6 años, derivado por su gastroenterólogo por FA 3 veces el LSN y GGT elevada persistentes por 6 meses. Asintomático. AMA y ANA negativos. Ecografía abdominal sin dilatación de la vía biliar, vesícula normal. ¿Qué examen solicita para confirmar el diagnóstico?",
+      "alternativas": [
+        { "texto": "CPRE diagnóstica", "explicacion": "La CPRE debe evitarse para diagnosticar CEP por su riesgo; se reserva para intervenir." },
+        { "texto": "Biopsia hepática percutánea", "explicacion": "Se considera solo si una colangioRM de buena calidad es normal (CEP de pequeño conducto)." },
+        { "texto": "Colangioresonancia 3D", "explicacion": "Correcta. Es el examen de elección ante sospecha de CEP: busca estenosis alternadas con segmentos normales o dilatados." },
+        { "texto": "Tomografía de abdomen con contraste", "explicacion": "No evalúa adecuadamente los conductos biliares para el diagnóstico de CEP." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "aasld2022cep",
+        "seccion": "Guidance statement 1",
+        "respaldo": "Ante sospecha de CEP se debe obtener una RM/colangioRM 3D con secuencias T1 y T2 y contraste para buscar estenosis intra y/o extrahepáticas alternadas con segmentos normales o levemente dilatados.",
+        "cita": "In patients with suspected PSC, a 3D MRI/ MRCP with T1w and T2w axial images",
+        "enlace": "https://www.aasld.org/sites/default/files/2023-01/Hepatology%20-%202022%20-%20Bowlus%20-%20AASLD%20practice%20guidance%20on%20primary%20sclerosing%20cholangitis%20and%20cholangiocarcinoma.pdf#page=7"
+      },
+      "puntoClave": "Colestasis en paciente con colitis ulcerosa: colangioRM para buscar CEP."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 38 años, sin fármacos ni alcohol, con ictericia de 3 semanas. Bilirrubina 9 mg/dL, ALT 1.200 U/L, INR 1,8, sin encefalopatía. ANA 1:320, anti-músculo liso 1:80, IgG 2 veces el LSN. Serologías virales negativas. Ecografía sin signos de cirrosis. Biopsia transyugular compatible con hepatitis autoinmune. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Prednisolona 0,5-1 mg/kg/día y reevaluar en 3-7 días", "explicacion": "Correcta. Hepatitis autoinmune aguda grave sin falla hepática: corticoides precoces; si no mejora en 3-7 días, derivar a centro de trasplante." },
+        { "texto": "Inscribir en lista de trasplante sin tratar", "explicacion": "La evaluación directa para trasplante corresponde a falla hepática aguda o ACLF; aquí no hay encefalopatía." },
+        { "texto": "Budesonida 9 mg/día", "explicacion": "La budesonida no es primera línea en HAI." },
+        { "texto": "Azatioprina 2 mg/kg/día en monoterapia", "explicacion": "La azatioprina no se usa sola en la inducción y se evita con bilirrubina ≥6 mg/dL." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "easl2025hai",
+        "seccion": "Acute severe AIH: recomendaciones",
+        "respaldo": "En HAI aguda grave sin falla hepática aguda ni ACLF se recomienda un ensayo precoz con prednisolona 0,5-1 mg/kg/día (o metilprednisolona EV); si no mejora en 3-7 días, derivar a un centro de trasplante.",
+        "cita": "Failure to improve after 3-7 days of treatment initiation should trigger referral to a LT centre",
+        "enlace": "https://easlcampus.eu/sites/default/files/2025-05/EASL_CPGs_on_the_management_of_AIH.pdf#page=26"
+      },
+      "puntoClave": "HAI aguda grave sin falla hepática: corticoides precoces; sin mejoría en 3-7 días, centro de trasplante."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 54 años derivada desde el consultorio por prurito de 6 meses. FA 2,5 veces el LSN y GGT elevada en dos controles. Transaminasas levemente elevadas, IgG normal. Ecografía abdominal normal, sin dilatación biliar. AMA negativo por inmunofluorescencia. Según AASLD/AGA 2026, ¿qué examen solicita?",
+      "alternativas": [
+        { "texto": "Biopsia hepática percutánea", "explicacion": "La guía 2026 propone primero anticuerpos específicos, que pueden evitar la biopsia." },
+        { "texto": "Anticuerpos anti-sp100 y anti-gp210", "explicacion": "Correcta. Ayudan a diagnosticar CBP en pacientes con AMA negativo." },
+        { "texto": "Colangiopancreatografía retrógrada endoscópica", "explicacion": "La CPRE no es un examen diagnóstico de primera línea en colestasis sin dilatación biliar." },
+        { "texto": "Anticuerpos anti-LKM1", "explicacion": "Son marcadores de hepatitis autoinmune, no de colestasis." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "aasldaga2026",
+        "seccion": "Recomendación 1",
+        "respaldo": "AASLD y AGA recomiendan usar anticuerpos anti-sp100 y anti-gp210 para diagnosticar CBP sospechada en quienes tienen AMA negativo; pueden evitar la biopsia en algunos pacientes.",
+        "cita": "Use SP100 and GP210 antibodies to help diagnose suspected PBC in those who test negative for antimitochondrial antibodies",
+        "enlace": "https://www.aasld.org/aasld-and-aga-offer-first-medication-focused-guideline-treating-pbc"
+      },
+      "puntoClave": "Sospecha de CBP con AMA negativo: anti-sp100 y anti-gp210."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 41 años con CEP de grandes conductos diagnosticada hace 3 años y colitis ulcerosa en remisión con colonoscopía al día. Asintomático, FA estable, sin cirrosis por elastografía (9 kPa). Consulta por su control anual. ¿Qué examen solicita para vigilar colangiocarcinoma?",
+      "alternativas": [
+        { "texto": "CPRE con cepillado anual", "explicacion": "La CPRE se indica ante estenosis relevantes o síntomas, no como vigilancia rutinaria." },
+        { "texto": "CA 19-9 cada 6 meses como único examen", "explicacion": "El CA 19-9 solo no basta ni para vigilar ni para diagnosticar colangiocarcinoma." },
+        { "texto": "PET-CT anual", "explicacion": "El PET no se usa para diagnosticar el tumor primario." },
+        { "texto": "ColangioRM anual con o sin CA 19-9", "explicacion": "Correcta. La vigilancia es anual con imagen, de preferencia RM/colangioRM, con o sin CA 19-9." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aasld2022cep",
+        "seccion": "Guidance statement 18",
+        "respaldo": "La vigilancia de colangiocarcinoma y cáncer vesicular debe ser anual, con imagen abdominal (de preferencia RM/colangioRM) con o sin CA 19-9; no se recomienda en menores de 18 años ni en CEP de pequeño conducto.",
+        "cita": "CCA and gallbladder carcinoma surveillance should be performed annually and include abdominal imaging, preferably by MRI/MRCP",
+        "enlace": "https://www.aasld.org/sites/default/files/2023-01/Hepatology%20-%202022%20-%20Bowlus%20-%20AASLD%20practice%20guidance%20on%20primary%20sclerosing%20cholangitis%20and%20cholangiocarcinoma.pdf#page=16"
+      },
+      "puntoClave": "CEP: vigilancia anual de colangiocarcinoma y vesícula con colangioRM, con o sin CA 19-9."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "gastro-hepatopatias-autoinmunes-e01",
+      "tipo": "vf",
+      "afirmacion": "Una IgG sérica normal no excluye el diagnóstico de hepatitis autoinmune.",
+      "verdadero": true,
+      "explicacion": "Parte de los pacientes tiene IgG normal; si la sospecha persiste, se biopsia.",
+      "fuente": {
+        "ref": "easl2025hai",
+        "seccion": "Biochemical tests: recomendaciones",
+        "respaldo": "Los niveles normales de IgG no deben excluir el diagnóstico de HAI.",
+        "cita": "Normal IgG levels should not exclude the diagnosis of AIH",
+        "enlace": "https://easlcampus.eu/sites/default/files/2025-05/EASL_CPGs_on_the_management_of_AIH.pdf#page=7"
+      },
+      "puntoClave": "IgG normal no descarta HAI."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-e02",
+      "tipo": "vf",
+      "afirmacion": "La budesonida es una alternativa de primera línea a la prednisona en hepatitis autoinmune con cirrosis compensada.",
+      "verdadero": false,
+      "explicacion": "La budesonida no es primera línea y está contraindicada en cirrosis (por el shunt portosistémico pierde su primer paso hepático); se reserva para dependientes de corticoide sin cirrosis.",
+      "fuente": {
+        "ref": "easl2025hai",
+        "seccion": "Budesonide: recomendaciones",
+        "respaldo": "La budesonida no se recomienda como primera línea en HAI y está contraindicada en cirrosis; puede sugerirse por efectos adversos en dependientes de prednisona sin cirrosis.",
+        "cita": "Budesonide is not recommended as part of first-line treatment for AIH and is contraindicated in patients with cirrhosis",
+        "enlace": "https://easlcampus.eu/sites/default/files/2025-05/EASL_CPGs_on_the_management_of_AIH.pdf#page=17"
+      },
+      "puntoClave": "Budesonida en HAI: no es primera línea y está contraindicada en cirrosis."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-e03",
+      "tipo": "vf",
+      "afirmacion": "En colangitis biliar primaria, el ácido ursodeoxicólico se indica a 13-15 mg/kg/día como primera línea y, si se tolera, de por vida.",
+      "verdadero": true,
+      "explicacion": "Es la recomendación fuerte de BSG/UK-PBC, ratificada por AASLD/AGA 2026 como primera línea.",
+      "fuente": {
+        "ref": "bsg2018cbp",
+        "seccion": "Treatment: first-line therapy",
+        "respaldo": "Se recomienda AUDC oral 13-15 mg/kg/día como primera línea en todos los pacientes con CBP; si se tolera, el tratamiento suele ser de por vida.",
+        "cita": "We recommend oral UDCA at 13–15 mg/kg/day is used as the first-line pharmacotherapy in all patients with PBC",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6109281/"
+      },
+      "puntoClave": "CBP: AUDC 13-15 mg/kg/día, de por vida."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-e04",
+      "tipo": "vf",
+      "afirmacion": "La emperipolesis y las rosetas hepatocitarias son lesiones típicas que apoyan el diagnóstico histológico de hepatitis autoinmune.",
+      "verdadero": false,
+      "explicacion": "EASL 2025 ya no las considera típicas por ser inespecíficas; si aparecen, pueden informarse como marcadores de gravedad. Lo característico es el infiltrado linfoplasmocitario portal con hepatitis de interfase y/o lobulillar.",
+      "fuente": {
+        "ref": "easl2025hai",
+        "seccion": "Role of liver biopsy (criterios IAHPG)",
+        "respaldo": "La emperipolesis y las rosetas ya no se consideran lesiones típicas de HAI por su falta de especificidad; si se detectan, pueden informarse como marcadores de gravedad.",
+        "cita": "Emperipolesis and hepatocyte rosettes are no longer considered as typical lesions of AIH as they are not specific",
+        "enlace": "https://easlcampus.eu/sites/default/files/2025-05/EASL_CPGs_on_the_management_of_AIH.pdf#page=11"
+      },
+      "puntoClave": "Histología de HAI: hepatitis de interfase; emperipolesis y rosetas ya no son típicas."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-e05",
+      "tipo": "cifra",
+      "texto": "En CBP tratada con AUDC, el umbral de FA al año sobre el cual el paciente es de alto riesgo es ___ veces el LSN (BSG/UK-PBC).",
+      "correcta": "1,67",
+      "distractores": ["1,25", "2,5", "3"],
+      "explicacion": "Junto con la bilirrubina elevada (<2 veces el LSN), define respuesta inadecuada y el grupo que se beneficia de terapia de segunda línea.",
+      "fuente": {
+        "ref": "bsg2018cbp",
+        "seccion": "Risk stratification",
+        "respaldo": "Los pacientes tratados con AUDC con FA >1,67 veces el LSN y/o bilirrubina elevada (<2 veces el LSN) son de alto riesgo, con evidencia de ensayos para agregar terapia de segunda línea.",
+        "cita": "UDCA treated patients with an ALP >1.67 x ULN and/or elevated bilirubin <2 x ULN",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6109281/"
+      },
+      "puntoClave": "CBP al año de AUDC: FA >1,67 veces el LSN = respuesta inadecuada."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-e06",
+      "tipo": "cifra",
+      "texto": "En hepatitis autoinmune, se define no respuesta como una caída de transaminasas menor de 50% a las ___ semanas de iniciar la inmunosupresión.",
+      "correcta": "4",
+      "distractores": ["1", "2", "12"],
+      "explicacion": "La no respuesta primaria obliga a revisar la adherencia o replantear el diagnóstico.",
+      "fuente": {
+        "ref": "easl2025hai",
+        "seccion": "Treatment and monitoring; Tabla 7",
+        "respaldo": "La no respuesta se definió como una reducción de AST/ALT menor de 50% respecto del basal dentro de las 4 semanas de iniciar la inmunosupresión.",
+        "cita": "Non-response was defined as reduction of AST/ALT of <50% from baseline levels within 4 weeks",
+        "enlace": "https://easlcampus.eu/sites/default/files/2025-05/EASL_CPGs_on_the_management_of_AIH.pdf#page=13"
+      },
+      "puntoClave": "No respuesta en HAI: caída de transaminasas <50% a las 4 semanas."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-e07",
+      "tipo": "cifra",
+      "texto": "En colangitis esclerosante primaria deben evitarse dosis de AUDC de ___ mg/kg/día o más.",
+      "correcta": "28",
+      "distractores": ["13", "18", "23"],
+      "explicacion": "Si se usa AUDC en CEP, la dosis es 13-23 mg/kg/día y se mantiene solo si mejora la FA o los síntomas a 12 meses.",
+      "fuente": {
+        "ref": "aasld2022cep",
+        "seccion": "Medical management; guidance statement 12",
+        "respaldo": "Deben evitarse dosis de AUDC de 28 mg/kg/día o más; con FA o GGT persistentemente elevadas puede considerarse AUDC 13-23 mg/kg/día.",
+        "cita": "Ursodeoxycholic acid doses of 28 mg/kg/day or greater should be avoided",
+        "enlace": "https://www.aasld.org/sites/default/files/2023-01/Hepatology%20-%202022%20-%20Bowlus%20-%20AASLD%20practice%20guidance%20on%20primary%20sclerosing%20cholangitis%20and%20cholangiocarcinoma.pdf#page=13"
+      },
+      "puntoClave": "CEP: AUDC opcional a 13-23 mg/kg/día; nunca ≥28 mg/kg/día."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada hallazgo con la enfermedad que sugiere.",
+      "pares": [
+        ["Hepatitis de interfase linfoplasmocitaria", "Hepatitis autoinmune"],
+        ["Estenosis biliares multifocales", "Colangitis esclerosante primaria"],
+        ["AMA positivo con FA elevada", "Colangitis biliar primaria"],
+        ["IgG4 sérica elevada", "Colangitis esclerosante por IgG4"]
+      ],
+      "explicacion": "Ante una posible CEP se mide IgG4 en todos para no confundirla con la colangitis por IgG4, que responde a corticoides.",
+      "fuente": {
+        "ref": "aasld2022cep",
+        "seccion": "Guidance statement 4",
+        "respaldo": "En todo paciente con posible CEP se debe medir IgG4 sérica para excluir la colangitis esclerosante por IgG4.",
+        "cita": "In all patients with possible PSC, serum IgG4 levels should be measured",
+        "enlace": "https://www.aasld.org/sites/default/files/2023-01/Hepatology%20-%202022%20-%20Bowlus%20-%20AASLD%20practice%20guidance%20on%20primary%20sclerosing%20cholangitis%20and%20cholangiocarcinoma.pdf#page=7"
+      },
+      "puntoClave": "Posible CEP: medir IgG4 para excluir colangitis por IgG4."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada examen de seguimiento en CEP con su frecuencia según AASLD.",
+      "pares": [
+        ["ColangioRM para vigilar colangiocarcinoma", "Anual"],
+        ["Colonoscopía en CEP con EII", "Cada 1-2 años"],
+        ["Ileocolonoscopía en CEP sin EII", "Cada 5 años"],
+        ["Densitometría ósea", "Cada 2-3 años"]
+      ],
+      "explicacion": "La EII de la CEP puede ser silente y el riesgo de cáncer colorrectal es alto, por eso se busca y se vigila de forma estrecha.",
+      "fuente": {
+        "ref": "aasld2022cep",
+        "seccion": "Guidance statements 6, 18, 22 y 29",
+        "respaldo": "Vigilancia anual de colangiocarcinoma con imagen; colonoscopía de alta definición cada 1-2 años en CEP con EII; ileocolonoscopía cada 5 años si no hay EII; densitometría al diagnóstico y cada 2-3 años.",
+        "cita": "In patients without IBD, subsequent ileocolonoscopy should be considered at 5-year intervals",
+        "enlace": "https://www.aasld.org/sites/default/files/2023-01/Hepatology%20-%202022%20-%20Bowlus%20-%20AASLD%20practice%20guidance%20on%20primary%20sclerosing%20cholangitis%20and%20cholangiocarcinoma.pdf#page=7"
+      },
+      "puntoClave": "CEP: colangioRM anual, colonoscopía cada 1-2 años con EII y cada 5 años sin EII."
+    },
+    {
+      "id": "gastro-hepatopatias-autoinmunes-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos del manejo inicial de la hepatitis autoinmune según EASL 2025.",
+      "pasos": [
+        "Confirmar el diagnóstico con biopsia hepática",
+        "Iniciar prednisolona 0,5-1 mg/kg/día",
+        "Agregar azatioprina unas 2 semanas después",
+        "Evaluar respuesta bioquímica completa a los 6-12 meses"
+      ],
+      "explicacion": "La biopsia precede a la inmunosupresión prolongada; la azatioprina se agrega en forma diferida y la respuesta se juzga a los 6-12 meses.",
+      "fuente": {
+        "ref": "easl2025hai",
+        "seccion": "Induction therapy: recomendaciones",
+        "respaldo": "En adultos con HAI se inicia prednisona/prednisolona de al menos 0,5 mg/kg/día, hasta 1 mg/kg/día en enfermedad más grave, combinada con azatioprina (idealmente 2 semanas después) o micofenolato.",
+        "cita": "predniso(lo)ne of at least 0.5 mg/kg/day, and potentially up to 1 mg/kg/day in more severe and advanced disease",
+        "enlace": "https://easlcampus.eu/sites/default/files/2025-05/EASL_CPGs_on_the_management_of_AIH.pdf#page=15"
+      },
+      "puntoClave": "HAI: biopsia, corticoide, azatioprina diferida y evaluación de respuesta a 6-12 meses."
+    }
+  ],
+  "tarjetas": [
+    { "id": "gastro-hepatopatias-autoinmunes-t01", "frente": "¿Qué define respuesta bioquímica completa en HAI?", "reverso": "Normalizar transaminasas e IgG a los 6 meses, a más tardar 12.", "ref": "easl2025hai" },
+    { "id": "gastro-hepatopatias-autoinmunes-t02", "frente": "¿Dosis de micofenolato como primera línea en HAI?", "reverso": "1,5-2 g/día con corticoide; es teratogénico, suspenderlo al menos 3 meses antes de concebir.", "ref": "easl2025hai" },
+    { "id": "gastro-hepatopatias-autoinmunes-t03", "frente": "¿Cuándo intentar suspender la inmunosupresión en HAI?", "reverso": "Solo con remisión bioquímica estable ≥2 años en monoterapia a dosis baja.", "ref": "easl2025hai" },
+    { "id": "gastro-hepatopatias-autoinmunes-t04", "frente": "¿Qué tamizajes pide al diagnosticar HAI?", "reverso": "Tiroides y enfermedad celíaca, VHB/VHA (vacunar), densitometría en adultos.", "ref": "easl2025hai" },
+    { "id": "gastro-hepatopatias-autoinmunes-t05", "frente": "¿Qué pasó con el ácido obeticólico en CBP?", "reverso": "Retirado del mercado de EE.UU. a fines de 2025; AASLD/AGA 2026 sugiere agonistas PPAR.", "ref": "aasldaga2026" },
+    { "id": "gastro-hepatopatias-autoinmunes-t06", "frente": "¿Cuándo discutir trasplante en CBP?", "reverso": "Bilirrubina >50 µmol/L (~2,9 mg/dL), descompensación o prurito refractario seleccionado.", "ref": "bsg2018cbp" },
+    { "id": "gastro-hepatopatias-autoinmunes-t07", "frente": "¿Qué proporción de pacientes con CEP tiene EII?", "reverso": "Al menos 70-80%; dos tercios colitis ulcerosa.", "ref": "aasld2022cep" },
+    { "id": "gastro-hepatopatias-autoinmunes-t08", "frente": "¿Cuándo endoscopía para várices en HAI con cirrosis?", "reverso": "Rigidez ≥20 kPa o plaquetas ≤150.000/mm³, o signos indirectos de hipertensión portal.", "ref": "easl2025hai" }
+  ]
+}

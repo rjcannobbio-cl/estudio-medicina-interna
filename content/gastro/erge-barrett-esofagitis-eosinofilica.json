@@ -1,0 +1,557 @@
+{
+  "id": "gastro-erge-barrett-esofagitis-eosinofilica",
+  "especialidad": "Gastroenterología",
+  "tema": "ERGE, esófago de Barrett y esofagitis eosinofílica",
+  "orden": 10,
+  "fuentes": [
+    {
+      "id": "acg2022",
+      "sociedad": "ACG",
+      "guia": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease (Katz et al., Am J Gastroenterol 2022;117(1):27-56)",
+      "anio": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+    },
+    {
+      "id": "lyon2024",
+      "sociedad": "Consenso de Lyon 2.0",
+      "guia": "Updates to the modern diagnosis of GERD: Lyon consensus 2.0 (Gyawali et al., Gut 2024;73(2):361-371)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10846564/"
+    },
+    {
+      "id": "aga2022",
+      "sociedad": "AGA",
+      "guia": "AGA Clinical Practice Update on the Personalized Approach to the Evaluation and Management of GERD: Expert Review (Yadlapati et al., Clin Gastroenterol Hepatol 2022;20(5):984-994)",
+      "anio": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9838103/"
+    },
+    {
+      "id": "acgbe2022",
+      "sociedad": "ACG",
+      "guia": "Diagnosis and Management of Barrett's Esophagus: An Updated ACG Guideline (Shaheen et al., Am J Gastroenterol 2022;117(4):559-587)",
+      "anio": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/"
+    },
+    {
+      "id": "agaeoe2020",
+      "sociedad": "AGA/JTF",
+      "guia": "AGA Institute and the Joint Task Force on Allergy-Immunology Practice Parameters Clinical Guidelines for the Management of Eosinophilic Esophagitis (Hirano et al., Gastroenterology 2020;158(6):1776-1786)",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9473154/"
+    },
+    {
+      "id": "caneoe2025",
+      "sociedad": "Consenso canadiense (CAG)",
+      "guia": "Recommendations for the diagnosis and management of eosinophilic esophagitis in adults and children in Canada: a Delphi consensus project (Avinashi, Gupta et al., J Can Assoc Gastroenterol 2025;8(6):207-227)",
+      "anio": 2025,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12698229/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La ERGE es el reflujo de contenido gástrico al esófago que produce síntomas o complicaciones, y se define objetivamente por daño mucoso característico en la endoscopía o por exposición ácida esofágica anormal en la monitorización de reflujo. Su base es una unión esofagogástrica que funciona mal (esfínter esofágico inferior y crura diafragmática), sumada a una depuración esofágica alterada y a menor integridad de la mucosa; la esofagitis aparece cuando el reflujo gatilla la liberación de citoquinas y quimioquinas que atraen células inflamatorias. También contribuyen la menor salivación, el vaciamiento gástrico lento y la hipersensibilidad esofágica. El esófago de Barrett es el reemplazo del epitelio escamoso distal por epitelio columnar especializado con células caliciformes; lo tiene el 5-12% de quienes tienen ERGE crónica y es el único precursor conocido del adenocarcinoma esofágico. La esofagitis eosinofílica (EoE) es una enfermedad inflamatoria crónica de tipo 2, con disfunción de barrera y respuesta alérgica tardía (no IgE) a alimentos; sin tratamiento evoluciona a fibrosis y estenosis.",
+      "esquema": [
+        "Unión esofagogástrica incompetente (esfínter inferior y crura) + mala depuración esofágica",
+        "Reflujo de contenido gástrico → citoquinas e inflamación de la mucosa (esofagitis)",
+        "Complicaciones: estenosis péptica y esófago de Barrett → adenocarcinoma",
+        "EoE: inflamación tipo 2 por alérgenos alimentarios → remodelación, fibrosis y estenosis"
+      ],
+      "fuente": ["acg2022", "acgbe2022", "caneoe2025"],
+      "seccion": "ACG 2022: Defining GERD y Pathophysiology; ACG Barrett 2022: Introduction; Consenso canadiense: Statements #1-#4"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Pirosis y regurgitación sin síntomas de alarma: prueba empírica con IBP una vez al día antes de una comida por 8 semanas (ACG). La respuesta al IBP tiene sensibilidad de 78% y especificidad de solo 54% para ERGE.",
+        "Si los síntomas responden, intentar suspender el IBP. Si no responden o recaen al suspender, EDA, idealmente tras 2-4 semanas sin IBP (permite ver esofagitis y diagnosticar EoE).",
+        "EDA como primer examen si hay disfagia u otros síntomas de alarma (baja de peso, sangrado, vómitos, anemia) o múltiples factores de riesgo de Barrett.",
+        "Lyon 2.0: la esofagitis Los Ángeles B, C o D, el Barrett confirmado con biopsia y la estenosis péptica son concluyentes de ERGE. La esofagitis LA A no basta. La ACG 2022 considera la LA B diagnóstica si hay síntomas típicos y respuesta al IBP, y la LA C prácticamente siempre.",
+        "Si el diagnóstico es dudoso y la EDA no muestra evidencia objetiva, monitorización de reflujo sin IBP. No es necesaria para diagnosticar ERGE si ya hay esofagitis LA C o D o Barrett largo.",
+        "Umbrales de Lyon 2.0 (sin IBP): tiempo de exposición ácida (TEA) >6% es diagnóstico; <4% en todos los días con asociación síntoma-reflujo negativa excluye ERGE; 4-6% no es concluyente. Episodios de reflujo: <40/día fisiológico, >80/día patológico, 40-80 no concluyente.",
+        "Dolor torácico sin pirosis, ya descartada la causa cardíaca: pruebas objetivas (EDA y/o monitorización de reflujo). Síntomas extraesofágicos sin síntomas típicos: pruebas de reflujo antes de dar IBP.",
+        "El esofagograma con bario y la manometría no sirven por sí solos para diagnosticar ERGE.",
+        "Barrett (ACG): metaplasia intestinal en el esófago tubular con al menos 1 cm de mucosa columnar. Toda displasia debe confirmarla un segundo patólogo experto en patología digestiva.",
+        "EoE: síntomas de disfunción esofágica (disfagia, impactación alimentaria, conductas adaptativas como comer lento o tomar agua con cada bocado) más ≥15 eosinófilos por campo de gran aumento. No se requiere prueba con IBP para el diagnóstico. Hallazgos endoscópicos EREFS: edema, anillos, exudados, surcos lineales y estenosis, aunque pueden faltar."
+      ],
+      "fuente": ["acg2022", "lyon2024", "acgbe2022", "caneoe2025"],
+      "seccion": "ACG 2022: Diagnosis of GERD; Lyon 2.0: Tabla de statements; ACG Barrett: recomendaciones 1-4; Consenso canadiense: Statements #5-#13"
+    },
+    "estudio": {
+      "puntos": [
+        "Tamizaje de Barrett (ACG): una sola EDA en ERGE crónica con 3 o más factores adicionales: hombre, >50 años, raza blanca, tabaquismo, obesidad, o familiar de primer grado con Barrett o adenocarcinoma esofágico. Si es negativa, no se repite. La cápsula no endoscópica con biomarcador es una alternativa aceptable.",
+        "En el tamizaje con hallazgo sugerente de Barrett: al menos 8 biopsias; protocolo de Seattle si el segmento mide más de 4 cm.",
+        "En la EDA de ERGE describir esofagitis (clasificación de Los Ángeles), hiato (válvula de Hill), largo de la hernia hiatal y Barrett (clasificación de Praga, con biopsias)."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Cuándo", "Qué buscar"],
+        "filas": [
+          ["EDA (idealmente 2-4 semanas sin IBP)", "Alarma, falta de respuesta al IBP, factores de riesgo de Barrett", "Esofagitis LA B-D, Barrett, estenosis péptica; biopsias si se sospecha EoE"],
+          ["pH-metría o pH-impedanciometría sin IBP", "ERGE no demostrada con EDA no concluyente", "TEA >6% confirma; <4% excluye"],
+          ["pH-impedanciometría con IBP", "ERGE ya demostrada que no responde a IBP dos veces al día", "TEA >4% con >80 episodios/día: ERGE refractaria"],
+          ["Manometría de alta resolución", "Antes de cirugía o terapia endoscópica antirreflujo", "Descartar acalasia y contractilidad ausente"],
+          ["Biopsias esofágicas (≥2 por nivel en ≥2 niveles)", "Disfagia o sospecha de EoE, aunque la mucosa se vea normal", "≥15 eosinófilos por campo de gran aumento"]
+        ]
+      },
+      "fuente": ["acg2022", "lyon2024", "aga2022", "acgbe2022", "caneoe2025"],
+      "seccion": "ACG 2022: Diagnosis y Refractory GERD; Lyon 2.0; AGA 2022: BPA 7; ACG Barrett: recomendaciones 3 y 5-7; Consenso canadiense: Statement #12"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Estilo de vida: bajar de peso si hay sobrepeso u obesidad (recomendación fuerte); evitar comer 2-3 h antes de acostarse, suspender el tabaco, evitar alimentos gatillantes y elevar la cabecera si hay síntomas nocturnos.",
+        "IBP 30-60 min antes de una comida (no al acostarse). Los IBP superan a los antagonistas H2 para cicatrizar la esofagitis erosiva y para mantenerla cicatrizada.",
+        "Sin esofagitis ni Barrett y con síntomas resueltos: intentar suspender el IBP. Si se requiere mantención: la dosis mínima eficaz. En la ERGE no erosiva se sugiere IBP a demanda o intermitente.",
+        "Esofagitis LA C o D: IBP de mantención indefinida o cirugía antirreflujo. Barrett: IBP al menos una vez al día.",
+        "No usar procinéticos salvo gastroparesia demostrada, ni baclofeno sin ERGE objetiva. Sucralfato solo en el embarazo. No agregar fármacos de rutina en quien no responde al IBP.",
+        "ERGE refractaria: primero optimizar el IBP; luego pH-metría sin IBP si la ERGE no estaba demostrada, o pH-impedanciometría con IBP si ya estaba demostrada y no responde a dosis doble.",
+        "Cirugía antirreflujo por cirujano experto en ERGE objetiva, sobre todo con esofagitis LA C/D, hernia hiatal grande o síntomas persistentes; antes, manometría para descartar acalasia y contractilidad ausente. En obesos, el bypass gástrico en Y de Roux trata la ERGE; la manga gástrica puede empeorarla.",
+        "Barrett con displasia de alto grado o cáncer intramucoso: terapia de erradicación endoscópica (recomendación fuerte), con resección previa de toda lesión visible. Displasia de bajo grado confirmada: se sugiere erradicación endoscópica frente a vigilancia estrecha. La cirugía antirreflujo no es una medida antineoplásica.",
+        "EoE, opciones iniciales: IBP, corticoide tópico deglutido (budesonida o fluticasona; la única recomendación fuerte de AGA 2020) y dieta de eliminación empírica, idealmente partiendo por leche de vaca o leche y trigo (consenso canadiense). No usar corticoides sistémicos de rutina.",
+        "EoE: la dilatación trata la estenosis pero no la inflamación, y debe ir junto al tratamiento antiinflamatorio. Dupilumab (anti IL-4/IL-13) en enfermedad refractaria, intolerancia al tratamiento convencional o con condiciones alérgicas graves concomitantes.",
+        "Diferencia entre guías en EoE: la AGA 2020 sugería la dieta guiada por pruebas de alergia frente a no tratar; el consenso canadiense 2025 no recomienda pruebas de alergia para elegir la dieta y prefiere la eliminación empírica."
+      ],
+      "algoritmo": [
+        { "paso": "Pirosis o regurgitación: buscar síntomas de alarma y factores de riesgo de Barrett" },
+        { "si": "Disfagia, baja de peso, sangrado, anemia o vómitos", "entonces": "EDA como primer examen", "sino": "IBP una vez al día antes de una comida por 8 semanas" },
+        { "si": "Responde al IBP", "entonces": "Intentar suspender; si recae, dosis mínima eficaz", "sino": "EDA tras 2-4 semanas sin IBP" },
+        { "si": "EDA con esofagitis LA B-D, Barrett o estenosis péptica", "entonces": "ERGE confirmada: tratar (LA C/D: IBP indefinido o cirugía)", "sino": "Monitorización de reflujo sin IBP: TEA >6% confirma, <4% excluye" }
+      ],
+      "fuente": ["acg2022", "aga2022", "acgbe2022", "agaeoe2020", "caneoe2025"],
+      "seccion": "ACG 2022: GERD management, Refractory GERD, Surgical and endoscopic options; AGA 2022: BPA 13-14; ACG Barrett: recomendaciones 14-19; AGA/JTF 2020: recomendaciones 1-8; Consenso canadiense: Statements #18-#29"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Esofagitis LA C o D: repetir la EDA después del tratamiento con IBP para confirmar la cicatrización y buscar Barrett, que puede quedar oculto por la esofagitis.",
+        "Barrett sin displasia <3 cm: EDA cada 5 años; ≥3 cm: cada 3 años.",
+        "Barrett indefinido para displasia: subir el IBP a dos veces al día y repetir la EDA en 6 meses.",
+        "Displasia de bajo grado en vigilancia: EDA a los 6 y 12 meses del diagnóstico y luego anual. Tras erradicación endoscópica exitosa: programa de vigilancia endoscópica.",
+        "Vigilancia del Barrett con luz blanca más cromoendoscopía y un protocolo estructurado de biopsias.",
+        "IBP a largo plazo sin otros factores de riesgo: no medir de rutina densidad ósea, vitamina B12 ni creatinina.",
+        "IBP continuado en ERGE no demostrada: revisar indicación y dosis antes de 12 meses y ofrecer EDA con pH-metría inalámbrica prolongada sin IBP (AGA).",
+        "EoE: repetir EDA con biopsias 6-12 semanas después de cada cambio de tratamiento, porque los síntomas no bastan para evaluar la respuesta. Respuesta histológica: <15 eosinófilos por campo. Tras la remisión con corticoide tópico, la AGA sugiere continuarlo."
+      ],
+      "fuente": ["acg2022", "acgbe2022", "aga2022", "agaeoe2020", "caneoe2025"],
+      "seccion": "ACG 2022: Endoscopy y Long-term PPI issues; ACG Barrett: recomendaciones 8-11 y 21, Tabla 5; AGA 2022: BPA 5; AGA/JTF 2020: recomendación 7; Consenso canadiense: Statement #34"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-01",
+      "enunciado": "Mujer de 35 años con pirosis y regurgitación posprandial de 3 meses, sin disfagia, baja de peso, sangrado ni vómitos. Según la ACG 2022, ¿cuál es la conducta inicial?",
+      "alternativas": [
+        { "texto": "Endoscopía digestiva alta", "explicacion": "La EDA inicial se reserva para síntomas de alarma, múltiples factores de riesgo de Barrett o falta de respuesta al IBP." },
+        { "texto": "IBP una vez al día antes de una comida por 8 semanas", "explicacion": "Correcta. Con síntomas clásicos sin alarma se recomienda una prueba empírica de 8 semanas con IBP una vez al día." },
+        { "texto": "pH-metría de 24 horas sin tratamiento", "explicacion": "La monitorización de reflujo se usa cuando el diagnóstico es dudoso y la EDA no muestra evidencia objetiva." },
+        { "texto": "Antagonista H2 por 4 semanas", "explicacion": "Los IBP son superiores a los antagonistas H2 en ERGE." },
+        { "texto": "IBP dos veces al día por 12 semanas y luego suspender", "explicacion": "La prueba inicial es con dosis única diaria; la dosis doble se reserva para la respuesta inadecuada." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "acg2022",
+        "seccion": "Diagnosis of GERD, recomendación 1",
+        "respaldo": "En pacientes con pirosis y regurgitación clásicas sin síntomas de alarma, se recomienda una prueba empírica de 8 semanas con IBP una vez al día antes de una comida.",
+        "cita": "we recommend an 8-week trial of empiric proton pump inhibitor (PPI) once daily before a meal",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+      },
+      "puntoClave": "ERGE típica sin alarma: IBP una vez al día por 8 semanas, sin EDA previa."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-02",
+      "enunciado": "Según el Consenso de Lyon 2.0, ¿cuál de los siguientes hallazgos es concluyente para el diagnóstico de ERGE?",
+      "alternativas": [
+        { "texto": "Esofagitis Los Ángeles A", "explicacion": "La LA A no basta para un diagnóstico definitivo porque no se distingue con confiabilidad de lo normal." },
+        { "texto": "Tiempo de exposición ácida de 5% sin IBP", "explicacion": "Un TEA de 4-6% no es concluyente; se requiere >6%." },
+        { "texto": "60 episodios de reflujo al día en impedanciometría", "explicacion": "Entre 40 y 80 episodios al día no es concluyente como métrica aislada." },
+        { "texto": "Esofagitis Los Ángeles B", "explicacion": "Correcta. Lyon 2.0 consideró la LA B concluyente (el Lyon original la consideraba no concluyente)." },
+        { "texto": "Mejoría de los síntomas con IBP", "explicacion": "La respuesta al IBP tiene baja especificidad y no confirma ERGE." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "lyon2024",
+        "seccion": "Statements: endoscopía",
+        "respaldo": "La esofagitis LA B, C y D, el Barrett confirmado con biopsia y la estenosis péptica son concluyentes de ERGE. La LA B pasó a ser concluyente respecto del consenso original.",
+        "cita": "LA grades B, C and D oesophagitis, biopsy proven Barrett’s oesophagus and peptic stricture are conclusive",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10846564/"
+      },
+      "puntoClave": "Lyon 2.0: LA B, C, D, Barrett con biopsia o estenosis péptica confirman ERGE; LA A no."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-03",
+      "enunciado": "Hombre de 55 años con dolor torácico opresivo recurrente sin pirosis. Coronariografía y ecocardiograma normales. Según la ACG 2022, ¿qué corresponde para evaluar ERGE?",
+      "alternativas": [
+        { "texto": "Prueba terapéutica con IBP dos veces al día", "explicacion": "La respuesta al IBP en dolor torácico solo se observó en quienes tenían esofagitis o pH-metría anormal; la ACG prefiere pruebas objetivas." },
+        { "texto": "Esofagograma con bario", "explicacion": "El bario no se recomienda como prueba diagnóstica de ERGE." },
+        { "texto": "Manometría esofágica de alta resolución", "explicacion": "La manometría no diagnostica ERGE por sí sola." },
+        { "texto": "Laringoscopía", "explicacion": "No evalúa ERGE en el dolor torácico." },
+        { "texto": "EDA y/o monitorización de reflujo", "explicacion": "Correcta. Descartada la causa cardíaca, el dolor torácico sin pirosis se estudia con pruebas objetivas de ERGE." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "acg2022",
+        "seccion": "Diagnosis of GERD, recomendación 4",
+        "respaldo": "En pacientes con dolor torácico sin pirosis, con estudio cardiológico adecuado, se recomiendan pruebas objetivas de ERGE (endoscopía y/o monitorización de reflujo).",
+        "cita": "who have had adequate evaluation to exclude heart disease, objective testing for GERD (endoscopy and/or reflux monitoring) is recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+      },
+      "puntoClave": "Dolor torácico no cardíaco sin pirosis: pruebas objetivas de ERGE, no prueba empírica."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-04",
+      "enunciado": "Mujer de 47 años con ERGE demostrada por pH-metría, con regurgitación persistente pese a IBP, que será sometida a funduplicatura. ¿Qué examen debe hacerse antes de la cirugía y para qué?",
+      "alternativas": [
+        { "texto": "Manometría de alta resolución, para descartar acalasia", "explicacion": "Correcta. La acalasia puede imitar una ERGE y la cirugía en ese caso causa disfagia grave; la contractilidad ausente contraindica la funduplicatura." },
+        { "texto": "Esofagograma con bario, para confirmar el reflujo", "explicacion": "El bario no confirma ERGE y la paciente ya tiene ERGE demostrada." },
+        { "texto": "Nueva pH-metría con IBP, para confirmar el diagnóstico", "explicacion": "El diagnóstico ya está demostrado; la pH-impedanciometría con IBP se usa para estudiar la refractariedad, no como requisito quirúrgico." },
+        { "texto": "Cintigrafía de vaciamiento gástrico, para elegir la técnica", "explicacion": "No es un requisito universal antes de la cirugía antirreflujo." },
+        { "texto": "TC de tórax, para medir la hernia hiatal", "explicacion": "La hernia hiatal se evalúa en la EDA; la TC no es requisito." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "acg2022",
+        "seccion": "Tabla 2 (Key concepts): surgical and endoscopic therapy",
+        "respaldo": "Se recomienda manometría de alta resolución antes de la cirugía o terapia endoscópica antirreflujo para descartar acalasia y contractilidad ausente.",
+        "cita": "We recommend HRM before antireflux surgery or endoscopic therapy to rule out achalasia and absent contractility.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+      },
+      "puntoClave": "Antes de cirugía antirreflujo: manometría para descartar acalasia y contractilidad ausente."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-05",
+      "enunciado": "Hombre de 52 años con esofagitis Los Ángeles D que cicatrizó tras 8 semanas de IBP. ¿Cuál es el manejo a largo plazo según la ACG 2022?",
+      "alternativas": [
+        { "texto": "Suspender el IBP y reiniciarlo si reaparecen síntomas", "explicacion": "La suspensión se intenta en ERGE sin esofagitis ni Barrett; en LA C/D la recaída es frecuente y rápida." },
+        { "texto": "IBP a demanda", "explicacion": "El IBP a demanda se sugiere en la ERGE no erosiva." },
+        { "texto": "Cambiar a antagonista H2 de mantención", "explicacion": "Los IBP superan a los antagonistas H2 para mantener cicatrizada la esofagitis." },
+        { "texto": "IBP de mantención indefinida o cirugía antirreflujo", "explicacion": "Correcta. En esofagitis LA C o D se recomienda IBP de mantención indefinida o cirugía antirreflujo." },
+        { "texto": "IBP por 6 meses más y luego suspender", "explicacion": "No hay plazo de término: la mantención es indefinida." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "acg2022",
+        "seccion": "Tabla 1: GERD management",
+        "respaldo": "Se recomienda IBP de mantención indefinida o cirugía antirreflujo en pacientes con esofagitis LA grado C o D.",
+        "cita": "We recommend maintenance PPI therapy indefinitely or antireflux surgery for patients with LA grade C or D esophagitis.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+      },
+      "puntoClave": "Esofagitis LA C/D: IBP indefinido o cirugía antirreflujo."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-06",
+      "enunciado": "Según la ACG 2022, ¿en cuál de estos pacientes se sugiere una endoscopía de tamizaje de esófago de Barrett?",
+      "alternativas": [
+        { "texto": "Mujer de 45 años con pirosis semanal hace 8 años, sin otros factores de riesgo", "explicacion": "Tiene ERGE crónica pero ningún factor adicional; se requieren 3 o más." },
+        { "texto": "Hombre de 60 años, fumador y obeso, sin síntomas de reflujo", "explicacion": "La recomendación de la ACG exige ERGE crónica como punto de partida." },
+        { "texto": "Hombre de 56 años con pirosis semanal hace 10 años, fumador, IMC 32", "explicacion": "Correcta. ERGE crónica más 4 factores (hombre, >50 años, tabaco y obesidad)." },
+        { "texto": "Hombre de 58 años con ERGE crónica y EDA de tamizaje normal hace 4 años", "explicacion": "Tras una EDA de tamizaje negativa se sugiere no repetir el tamizaje." },
+        { "texto": "Mujer de 38 años con pirosis ocasional y padre con adenocarcinoma esofágico", "explicacion": "Tiene un solo factor adicional y síntomas ocasionales, no ERGE crónica." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "acgbe2022",
+        "seccion": "Recomendación 5 (Screening)",
+        "respaldo": "Se sugiere una sola EDA de tamizaje en ERGE crónica con 3 o más factores adicionales: sexo masculino, edad >50 años, raza blanca, tabaquismo, obesidad y familiar de primer grado con Barrett o adenocarcinoma esofágico. No se repite si la primera es negativa.",
+        "cita": "We suggest a single screening endoscopy for patients with chronic GERD symptoms and 3 or more additional risk factors",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/"
+      },
+      "puntoClave": "Tamizaje de Barrett: ERGE crónica + ≥3 factores (hombre, >50, blanco, tabaco, obesidad, familiar)."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-07",
+      "enunciado": "Hombre de 61 años con esófago de Barrett de 4 cm sin displasia, confirmado en una EDA de buena calidad con biopsias según protocolo de Seattle. Según la ACG 2022, ¿cada cuánto debe ser la EDA de vigilancia?",
+      "alternativas": [
+        { "texto": "Cada año", "explicacion": "El control anual corresponde a displasia de bajo grado en vigilancia (tras los controles a 6 y 12 meses)." },
+        { "texto": "Cada 3 años", "explicacion": "Correcta. El Barrett sin displasia ≥3 cm se vigila cada 3 años." },
+        { "texto": "Cada 5 años", "explicacion": "El intervalo de 5 años es para segmentos <3 cm." },
+        { "texto": "Cada 6 meses", "explicacion": "Ese plazo es para Barrett indefinido para displasia o el primer control de una displasia de bajo grado." },
+        { "texto": "No requiere vigilancia", "explicacion": "El Barrett es el único precursor conocido del adenocarcinoma esofágico y se vigila." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "acgbe2022",
+        "seccion": "Recomendación 11 y Tabla 5",
+        "respaldo": "La ACG recomienda considerar el largo del Barrett sin displasia: los segmentos ≥3 cm se vigilan cada 3 años y los <3 cm cada 5 años.",
+        "cita": "longer segments of BE (≥3 cm) are surveyed on a 3-year interval and shorter segments of BE (<3 cm)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/"
+      },
+      "puntoClave": "Barrett sin displasia: ≥3 cm cada 3 años; <3 cm cada 5 años."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-08",
+      "enunciado": "¿Qué umbral histológico define la esofagitis eosinofílica en un paciente con síntomas de disfunción esofágica?",
+      "alternativas": [
+        { "texto": "≥6 eosinófilos por campo de gran aumento", "explicacion": "Ese umbral no define la EoE." },
+        { "texto": "≥15 eosinófilos por campo de gran aumento", "explicacion": "Correcta. La EoE se define por síntomas de disfunción esofágica más ≥15 eosinófilos/campo de gran aumento." },
+        { "texto": "≥15 eosinófilos por campo, solo si persisten tras 8 semanas de IBP", "explicacion": "La prueba con IBP ya no forma parte del diagnóstico de EoE." },
+        { "texto": "≥30 eosinófilos por campo de gran aumento", "explicacion": "El umbral es menor: 15 eosinófilos por campo." },
+        { "texto": "Cualquier eosinófilo intraepitelial con anillos en la EDA", "explicacion": "Se exige un recuento ≥15 por campo; los hallazgos endoscópicos pueden faltar." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "caneoe2025",
+        "seccion": "Statement #5",
+        "respaldo": "La EoE se define clínicamente por síntomas de disfunción esofágica junto con biopsias esofágicas con ≥15 eosinófilos por campo de gran aumento. La prueba con IBP no se requiere para el diagnóstico.",
+        "cita": "EoE is defined clinically by symptoms of esophageal dysfunction together with esophageal biopsies showing ≥15 eosinophils/hpf.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12698229/"
+      },
+      "puntoClave": "EoE: disfunción esofágica + ≥15 eosinófilos por campo de gran aumento."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 58 años, tabáquico, con pirosis hace 10 años automedicada con antiácidos. Derivado desde consultorio por disfagia progresiva a sólidos de 2 meses y baja de 6 kg. Examen físico sin hallazgos. Hemoglobina 11,2 g/dL, VCM 76 fL. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "IBP en dosis doble por 8 semanas y control", "explicacion": "La prueba empírica con IBP es solo para síntomas típicos sin alarma; aquí hay disfagia, baja de peso y anemia." },
+        { "texto": "Esofagograma con bario", "explicacion": "El bario no reemplaza a la EDA, que permite ver la mucosa y biopsiar." },
+        { "texto": "Endoscopía digestiva alta", "explicacion": "Correcta. Ante disfagia u otros síntomas de alarma, la EDA es el primer examen." },
+        { "texto": "pH-impedanciometría de 24 horas", "explicacion": "La monitorización de reflujo no evalúa la causa de la disfagia ni descarta neoplasia." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "acg2022",
+        "seccion": "Diagnosis of GERD, recomendación 6",
+        "respaldo": "Se recomienda la endoscopía como primer examen en pacientes con disfagia u otros síntomas de alarma (baja de peso, sangrado digestivo) y en quienes tienen múltiples factores de riesgo de Barrett.",
+        "cita": "We recommend endoscopy as the first test for evaluation of patients presenting with dysphagia or other alarm symptoms",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+      },
+      "puntoClave": "Reflujo con disfagia, baja de peso, sangrado o anemia: EDA como primer examen."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 42 años derivado por cirugía digestiva para evaluar funduplicatura. Pirosis y regurgitación hace 3 años con IBP empírico y respuesta parcial; nunca se ha documentado ERGE. EDA realizada tras 2 semanas sin IBP: esofagitis Los Ángeles A, sin hernia hiatal ni Barrett; biopsias sin eosinófilos. ¿Qué examen corresponde solicitar para confirmar ERGE?",
+      "alternativas": [
+        { "texto": "pH-impedanciometría con IBP dos veces al día", "explicacion": "La prueba con IBP se usa en ERGE ya demostrada que no responde; aquí la ERGE no está demostrada." },
+        { "texto": "Manometría esofágica de alta resolución", "explicacion": "Se necesitará antes de la cirugía, pero no diagnostica ERGE." },
+        { "texto": "Monitorización ambulatoria de reflujo sin IBP", "explicacion": "Correcta. La LA A no es concluyente; sin evidencia objetiva previa, la monitorización se hace sin tratamiento antisecretor." },
+        { "texto": "Esofagograma con bario", "explicacion": "El reflujo de bario tiene baja sensibilidad y especificidad para ERGE." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "lyon2024",
+        "seccion": "Test strategy: unproven vs proven GERD",
+        "respaldo": "Cuando no hay evidencia concluyente de ERGE (ERGE no demostrada), las pruebas buscan establecer o descartar el diagnóstico, por lo que la monitorización ambulatoria de reflujo se hace sin terapia antisecretora.",
+        "cita": "hence ambulatory reflux monitoring is performed off antisecretory therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10846564/"
+      },
+      "puntoClave": "ERGE no demostrada (incluye LA A): monitorización de reflujo sin IBP antes de cualquier cirugía."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 27 años con asma y rinitis alérgica, derivado desde urgencia tras una impactación alimentaria que se resolvió espontáneamente. Refiere disfagia intermitente a sólidos hace 3 años; come lento y toma agua con cada bocado. Sin pirosis. En la EDA programada se ven anillos concéntricos y surcos lineales, sin estenosis. La conducta más adecuada durante el procedimiento es:",
+      "alternativas": [
+        { "texto": "Dilatación con balón, sin biopsias", "explicacion": "No hay estenosis, y la dilatación no trata la inflamación; además, sin biopsias no hay diagnóstico." },
+        { "texto": "Biopsias de esófago distal y proximal (≥2 por nivel)", "explicacion": "Correcta. La EoE exige biopsias de al menos 2 segmentos, con ≥2 por nivel, cualquiera sea el aspecto endoscópico." },
+        { "texto": "Biopsiar solo si persisten síntomas tras 8 semanas de IBP", "explicacion": "La prueba con IBP no es requisito diagnóstico, y el momento de biopsiar es esta EDA." },
+        { "texto": "Cepillado esofágico para cultivo de hongos", "explicacion": "Anillos y surcos en un paciente atópico con impactación orientan a EoE, que se diagnostica con histología." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "caneoe2025",
+        "seccion": "Statement #12",
+        "respaldo": "Las biopsias son necesarias para diagnosticar EoE, independiente del aspecto endoscópico: ≥2 por nivel de al menos 2 segmentos (distal, medio, proximal), en total ≥4-6.",
+        "cita": "Endoscopic biopsies are required for the diagnosis of EoE, regardless of endoscopic appearance.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12698229/"
+      },
+      "puntoClave": "Sospecha de EoE: biopsias de ≥2 niveles del esófago aunque la mucosa se vea normal."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 64 años con esófago de Barrett C3M4 en vigilancia. En la EDA con cromoendoscopía no hay lesiones visibles; las biopsias muestran displasia de alto grado plana, confirmada por un segundo patólogo experto en patología digestiva. La TC no muestra adenopatías. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Esofagectomía", "explicacion": "La ACG recomienda la terapia endoscópica frente a la esofagectomía en displasia de alto grado o cáncer intramucoso." },
+        { "texto": "EDA de control con biopsias en 6 meses", "explicacion": "La vigilancia no es la conducta ante displasia de alto grado confirmada." },
+        { "texto": "Funduplicatura e IBP en dosis doble", "explicacion": "La cirugía antirreflujo no es una medida antineoplásica en el Barrett." },
+        { "texto": "Terapia de erradicación endoscópica", "explicacion": "Correcta. La displasia de alto grado confirmada se trata con erradicación endoscópica (recomendación fuerte)." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "acgbe2022",
+        "seccion": "Recomendación 17",
+        "respaldo": "Se recomienda terapia de erradicación endoscópica en pacientes con Barrett y displasia de alto grado o cáncer intramucoso, en vez de esofagectomía.",
+        "cita": "We recommend endoscopic eradication therapy in patients with BE with HGD or IMC",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/"
+      },
+      "puntoClave": "Barrett con displasia de alto grado confirmada: erradicación endoscópica."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-e01",
+      "tipo": "vf",
+      "afirmacion": "Para controlar los síntomas de ERGE, el IBP debe tomarse 30 a 60 minutos antes de una comida y no al acostarse.",
+      "verdadero": true,
+      "explicacion": "La ACG lo recomienda con fuerza y evidencia moderada.",
+      "fuente": {
+        "ref": "acg2022",
+        "seccion": "Tabla 1: GERD management",
+        "respaldo": "Se recomienda administrar el IBP 30-60 minutos antes de una comida y no al acostarse para el control de los síntomas de ERGE.",
+        "cita": "We recommend PPI administration 30–60 min before a meal rather than at bedtime for GERD symptom control.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+      },
+      "puntoClave": "IBP 30-60 min antes de una comida."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-e02",
+      "tipo": "vf",
+      "afirmacion": "Los procinéticos se recomiendan como complemento del IBP en la ERGE, aunque no haya gastroparesia.",
+      "verdadero": false,
+      "explicacion": "La ACG recomienda no usar procinéticos en ERGE salvo evidencia objetiva de gastroparesia.",
+      "fuente": {
+        "ref": "acg2022",
+        "seccion": "Tabla 1: GERD management",
+        "respaldo": "Se recomienda no tratar la ERGE con procinéticos de ningún tipo, salvo evidencia objetiva de gastroparesia.",
+        "cita": "We recommend against treatment with a prokinetic agent of any kind for GERD therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+      },
+      "puntoClave": "Procinéticos en ERGE solo si hay gastroparesia demostrada."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-e03",
+      "tipo": "vf",
+      "afirmacion": "Para diagnosticar esofagitis eosinofílica ya no se requiere una prueba previa con IBP.",
+      "verdadero": true,
+      "explicacion": "Los consensos actuales eliminaron la prueba con IBP de los criterios diagnósticos; el IBP sigue siendo una opción de tratamiento.",
+      "fuente": {
+        "ref": "caneoe2025",
+        "seccion": "Statement #10",
+        "respaldo": "Una prueba con IBP no es necesaria para diagnosticar EoE.",
+        "cita": "A trial of proton pump inhibitors (PPIs) is not required for diagnosis of EoE.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12698229/"
+      },
+      "puntoClave": "EoE: el IBP es tratamiento, no criterio diagnóstico."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-e04",
+      "tipo": "vf",
+      "afirmacion": "En el esófago de Barrett, la funduplicatura está indicada para reducir el riesgo de adenocarcinoma.",
+      "verdadero": false,
+      "explicacion": "La ACG sugiere no usar la cirugía antirreflujo como medida antineoplásica; en Barrett se indica IBP al menos una vez al día.",
+      "fuente": {
+        "ref": "acgbe2022",
+        "seccion": "Recomendación 16",
+        "respaldo": "Se sugiere no usar la cirugía antirreflujo como medida antineoplásica en pacientes con Barrett.",
+        "cita": "We suggest against the use of antireflux surgery as an antineoplastic measure in patients with BE",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/"
+      },
+      "puntoClave": "La cirugía antirreflujo no previene el cáncer en el Barrett."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-e05",
+      "tipo": "cifra",
+      "texto": "Según Lyon 2.0, el umbral de tiempo de exposición ácida sin IBP sobre el cual se diagnostica ERGE es ___%.",
+      "correcta": "6",
+      "distractores": ["4", "2", "10"],
+      "explicacion": "Bajo 4% es fisiológico y entre 4 y 6% no es concluyente.",
+      "fuente": {
+        "ref": "lyon2024",
+        "seccion": "Statements: monitorización de reflujo",
+        "respaldo": "Un TEA total >6% sin IBP en la monitorización ambulatoria es diagnóstico de ERGE y apoya su tratamiento.",
+        "cita": "Total AET >6% off PPI on ambulatory pH monitoring is diagnostic of GERD and supports treatment for GERD.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10846564/"
+      },
+      "puntoClave": "TEA >6% confirma ERGE; <4% la excluye; 4-6% no concluyente."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-e06",
+      "tipo": "cifra",
+      "texto": "El umbral histológico mínimo para diagnosticar esofagitis eosinofílica es ___ eosinófilos por campo de gran aumento.",
+      "correcta": "15",
+      "distractores": ["6", "20", "30"],
+      "explicacion": "El mismo umbral (<15) se usa para definir la respuesta histológica al tratamiento.",
+      "fuente": {
+        "ref": "caneoe2025",
+        "seccion": "Statement #13",
+        "respaldo": "La guía adopta como estándar diagnóstico ≥15 eosinófilos en al menos un campo de gran aumento de las biopsias esofágicas.",
+        "cita": "This guideline supports a standard for diagnosis of EoE of ≥15 eosinophils in at least 1 hpf",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12698229/"
+      },
+      "puntoClave": "EoE: ≥15 eosinófilos por campo de gran aumento."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-e07",
+      "tipo": "cifra",
+      "texto": "En el Barrett sin displasia de menos de 3 cm, la EDA de vigilancia se hace cada ___ años.",
+      "correcta": "5",
+      "distractores": ["3", "1", "10"],
+      "explicacion": "Los segmentos ≥3 cm se vigilan cada 3 años porque progresan más.",
+      "fuente": {
+        "ref": "acgbe2022",
+        "seccion": "Recomendación 11",
+        "respaldo": "La ACG recomienda extender la vigilancia a 5 años en Barrett sin displasia <3 cm y hacerla cada 3 años si mide ≥3 cm.",
+        "cita": "As such, it is our recommendation that surveillance for patients with <3 cm be extended to 5 years.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/"
+      },
+      "puntoClave": "Barrett sin displasia <3 cm: EDA cada 5 años."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada hallazgo en el Barrett con la conducta de la ACG 2022.",
+      "pares": [
+        ["Sin displasia, <3 cm", "EDA cada 5 años"],
+        ["Sin displasia, ≥3 cm", "EDA cada 3 años"],
+        ["Indefinido para displasia", "IBP doble, EDA a 6 meses"],
+        ["Displasia de alto grado", "Erradicación endoscópica"]
+      ],
+      "explicacion": "El intervalo depende del grado de displasia y, sin displasia, del largo del segmento.",
+      "fuente": {
+        "ref": "acgbe2022",
+        "seccion": "Tabla 5 y recomendación 17",
+        "respaldo": "En Barrett indefinido para displasia, confirmado por un segundo patólogo, se repite la EDA dentro de 6 meses tras subir el IBP a dos veces al día, si no estaba ya en dosis alta.",
+        "cita": "Repeat EGD within 6 mo after increasing PPI to twice-daily dosing, if not already on high-dose PPI",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/"
+      },
+      "puntoClave": "Barrett: <3 cm cada 5 años, ≥3 cm cada 3 años, indefinido a 6 meses, alto grado se erradica."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada tratamiento de la esofagitis eosinofílica con su característica.",
+      "pares": [
+        ["Corticoide tópico deglutido", "Única recomendación fuerte (AGA 2020)"],
+        ["Dilatación esofágica", "No controla la inflamación"],
+        ["Dupilumab", "Anticuerpo anti IL-4/IL-13"],
+        ["Dieta de eliminación empírica", "Partir eliminando leche ± trigo"]
+      ],
+      "explicacion": "Los corticoides tópicos recibieron la única recomendación fuerte de AGA/JTF 2020; la dilatación es complementaria; dupilumab se reserva para casos refractarios o con atopia grave; la dieta empírica parte por 1 o 2 alimentos.",
+      "fuente": {
+        "ref": "agaeoe2020",
+        "seccion": "Tabla 3, recomendación 2",
+        "respaldo": "En EoE, la AGA/JTF recomienda corticoides tópicos frente a no tratar; fue la única recomendación fuerte de la guía.",
+        "cita": "In patients with EoE, the AGA/JTF recommends topical glucocorticosteroids over no treatment.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9473154/"
+      },
+      "puntoClave": "EoE: corticoide tópico (fuerte), IBP y dieta; dilatación solo complementa; dupilumab si refractaria."
+    },
+    {
+      "id": "gastro-erge-barrett-esofagitis-eosinofilica-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el estudio de la pirosis y regurgitación típicas según la ACG 2022.",
+      "pasos": [
+        "Descartar síntomas de alarma",
+        "IBP una vez al día por 8 semanas",
+        "Sin respuesta: EDA tras 2-4 semanas sin IBP",
+        "EDA sin evidencia objetiva: pH-metría sin IBP"
+      ],
+      "explicacion": "La prueba empírica va primero si no hay alarma; la EDA sin IBP aumenta el rendimiento y, si no muestra ERGE, la monitorización sin IBP define el diagnóstico.",
+      "fuente": {
+        "ref": "acg2022",
+        "seccion": "Diagnosis of GERD, recomendaciones 1, 3 y 7",
+        "respaldo": "Se recomienda EDA diagnóstica, idealmente tras suspender el IBP por 2 a 4 semanas, en pacientes cuyos síntomas clásicos no responden a la prueba empírica de 8 semanas o recaen al suspender.",
+        "cita": "We recommend diagnostic endoscopy, ideally after PPIs are stopped for 2 to 4 weeks, in patients whose classic GERD symptoms",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+      },
+      "puntoClave": "Sin alarma: IBP 8 semanas → EDA sin IBP → pH-metría sin IBP."
+    }
+  ],
+  "tarjetas": [
+    { "id": "gastro-erge-barrett-esofagitis-eosinofilica-t01", "frente": "¿Rendimiento de la prueba empírica con IBP para diagnosticar ERGE?", "reverso": "Sensibilidad 78% y especificidad 54%: responder no confirma ERGE.", "ref": "acg2022" },
+    { "id": "gastro-erge-barrett-esofagitis-eosinofilica-t02", "frente": "¿Medida de estilo de vida con recomendación fuerte en ERGE?", "reverso": "Bajar de peso si hay sobrepeso u obesidad.", "ref": "acg2022" },
+    { "id": "gastro-erge-barrett-esofagitis-eosinofilica-t03", "frente": "¿Sucralfato en ERGE?", "reverso": "No se recomienda, salvo durante el embarazo.", "ref": "acg2022" },
+    { "id": "gastro-erge-barrett-esofagitis-eosinofilica-t04", "frente": "¿Cirugía bariátrica en obeso con ERGE demostrada?", "reverso": "Bypass gástrico en Y de Roux; la manga gástrica puede empeorar el reflujo.", "ref": "aga2022" },
+    { "id": "gastro-erge-barrett-esofagitis-eosinofilica-t05", "frente": "¿Cuántas biopsias en una EDA de tamizaje con posible Barrett?", "reverso": "Al menos 8; protocolo de Seattle si el segmento mide más de 4 cm.", "ref": "acgbe2022" },
+    { "id": "gastro-erge-barrett-esofagitis-eosinofilica-t06", "frente": "¿Qué hacer ante displasia en una biopsia de Barrett?", "reverso": "Confirmarla con un segundo patólogo experto en patología digestiva.", "ref": "acgbe2022" },
+    { "id": "gastro-erge-barrett-esofagitis-eosinofilica-t07", "frente": "¿Displasia de bajo grado en Barrett que opta por vigilancia?", "reverso": "EDA a los 6 y 12 meses del diagnóstico y luego anual.", "ref": "acgbe2022" },
+    { "id": "gastro-erge-barrett-esofagitis-eosinofilica-t08", "frente": "¿Cuándo repetir EDA en EoE tras cambiar el tratamiento?", "reverso": "A las 6-12 semanas, con biopsias: los síntomas no bastan para evaluar la respuesta.", "ref": "caneoe2025" }
+  ]
+}

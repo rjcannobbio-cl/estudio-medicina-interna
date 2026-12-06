@@ -1,0 +1,570 @@
+{
+  "id": "gastro-hemorragia-digestiva",
+  "especialidad": "Gastroenterología",
+  "tema": "Hemorragia digestiva alta y baja",
+  "orden": 3,
+  "fuentes": [
+    {
+      "id": "icg2019",
+      "sociedad": "International Consensus Group",
+      "guia": "Management of Nonvariceal Upper Gastrointestinal Bleeding: Guideline Recommendations From the International Consensus Group (Barkun et al., Ann Intern Med 2019;171:805-822)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233308/"
+    },
+    {
+      "id": "acg2021",
+      "sociedad": "ACG",
+      "guia": "ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding (Laine et al., Am J Gastroenterol 2021;116:899-917). Leído: resumen con las recomendaciones",
+      "anio": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33929377/"
+    },
+    {
+      "id": "esge2021",
+      "sociedad": "ESGE",
+      "guia": "Endoscopic diagnosis and management of nonvariceal upper gastrointestinal hemorrhage (NVUGIH): ESGE Guideline – Update 2021 (Gralnek et al., Endoscopy 2021;53:300-332). Leído: resumen con las recomendaciones principales",
+      "anio": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33567467/"
+    },
+    {
+      "id": "bsg2020",
+      "sociedad": "BSG (consenso multisociedad)",
+      "guia": "BSG-led multisociety consensus care bundle for the early clinical management of acute upper gastrointestinal bleeding (Siau et al., Frontline Gastroenterol 2020;11:311-323)",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7307267/"
+    },
+    {
+      "id": "baveno7",
+      "sociedad": "Baveno VII Faculty",
+      "guia": "Baveno VII – Renewing consensus in portal hypertension (de Franchis et al., J Hepatol 2022;76:959-974)",
+      "anio": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+    },
+    {
+      "id": "acgcag2022",
+      "sociedad": "ACG-CAG",
+      "guia": "ACG-CAG Clinical Practice Guideline: Management of Anticoagulants and Antiplatelets During Acute Gastrointestinal Bleeding and the Periendoscopic Period (Abraham et al., Am J Gastroenterol 2022;117:542-558)",
+      "anio": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8966740/"
+    },
+    {
+      "id": "acg2016hdb",
+      "sociedad": "ACG",
+      "guia": "ACG Clinical Guideline: Management of Patients With Acute Lower Gastrointestinal Bleeding (Strate y Gralnek, Am J Gastroenterol 2016;111:459-474). Reemplazada en parte por la actualización 2023; se usa solo en lo que la versión 2023 no cambió",
+      "anio": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5099081/"
+    },
+    {
+      "id": "acg2023hdb",
+      "sociedad": "ACG",
+      "guia": "Management of Patients With Acute Lower Gastrointestinal Bleeding: An Updated ACG Guideline (Sengupta et al., Am J Gastroenterol 2023;118:208-231). Leído: resumen",
+      "anio": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36735555/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La hemorragia digestiva alta (HDA) sigue siendo frecuente y su mortalidad a 30 días llega al 11%. En la úlcera péptica sangrante, el riesgo de resangrado depende del estigma endoscópico: el sangrado activo y el vaso visible son de alto riesgo, mientras que la base limpia y el punto pigmentado plano son de bajo riesgo y no requieren terapia endoscópica. La hemorragia variceal se debe a la hipertensión portal, por lo que el tratamiento apunta a bajar la presión portal y no a corregir el INR o el TTPA, que no reflejan el estado hemostático del cirrótico; el plasma y la sobrecarga de volumen pueden empeorar la hipertensión portal. Las infecciones bacterianas son frecuentes en el cirrótico que sangra y se asocian a resangrado y mortalidad. La hemorragia digestiva baja (HDB) es cerca del 20% de las hemorragias digestivas; la mayoría se detiene sola, y sus causas graves más frecuentes son diverticulosis, angiodisplasia, sangrado pospolipectomía y colitis isquémica.",
+      "esquema": [
+        "Úlcera péptica con estigma de alto riesgo (sangrado activo, vaso visible) o várices por hipertensión portal",
+        "Pérdida de volumen; en el cirrótico, más presión portal con la sobrecarga e infecciones bacterianas",
+        "Resangrado, encefalopatía y mortalidad a 30 días de hasta 11% en la HDA"
+      ],
+      "fuente": ["icg2019", "baveno7", "bsg2020", "acg2016hdb"],
+      "seccion": "ICG: introducción y B4-B7; Baveno VII 6.34-6.36; BSG: antibióticos; ACG 2016: introducción y colonoscopía"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Evaluar el estado hemodinámico al ingreso y reanimar en paralelo con la evaluación inicial.",
+        "Calcular el puntaje de Glasgow-Blatchford (GBS) antes de la endoscopía: con GBS ≤1 el riesgo de resangrado, intervención o muerte es muy bajo y el paciente puede manejarse ambulatoriamente con endoscopía ambulatoria (ICG 2019, ESGE 2021, ACG 2021, BSG 2020).",
+        "No usar el AIMS65 para decidir el alta: clasifica como bajo riesgo a cerca del 20% de los pacientes de alto riesgo (ICG 2019).",
+        "Sospechar origen variceal en todo paciente con cirrosis conocida o con signos clínicos de cirrosis (BSG 2020).",
+        "La hematoquecia con inestabilidad hemodinámica puede venir de una fuente alta: hacer endoscopía digestiva alta (EDA). Un BUN/creatinina >30 también orienta a origen alto (ACG 2016).",
+        "Estigmas endoscópicos de la úlcera: alto riesgo = sangrado activo en chorro o rezumante (Forrest Ia-Ib) y vaso visible no sangrante (IIa); coágulo adherido (IIb) es intermedio; bajo riesgo = base limpia o punto pigmentado plano.",
+        "HDB: predictores de mala evolución son inestabilidad (taquicardia, hipotensión, síncope), sangrado persistente, comorbilidad, edad >60 años, antecedente de divertículos o angiodisplasias, creatinina elevada y hematocrito ≤35% (ACG 2016)."
+      ],
+      "fuente": ["icg2019", "esge2021", "bsg2020", "acg2016hdb"],
+      "seccion": "ICG A1, A2a-A2b y B4-B7; ESGE recomendación 1; BSG bundle; ACG 2016 recomendaciones 1-3"
+    },
+    "estudio": {
+      "puntos": [
+        "Endoscopía en HDA no variceal: precoz, dentro de 24 h desde el ingreso y tras la reanimación. La ESGE no recomienda la endoscopía urgente (≤12 h) porque no mejora los resultados (ESGE 2021, ICG 2019).",
+        "Sospecha de hemorragia variceal: EDA dentro de 12 h tras la reanimación, o apenas sea seguro si el paciente sigue inestable (Baveno VII).",
+        "Eritromicina 250 mg EV 30-120 min antes de la EDA para mejorar la visualización, salvo QT prolongado (Baveno VII, ACG 2021).",
+        "La sonda nasogástrica no es de rutina: la ICG la reserva para casos seleccionados, y en el cirrótico Baveno VII pide cautela por el riesgo de neumonía.",
+        "Úlcera sangrante: buscar H. pylori; un test negativo obtenido en la fase aguda debe repetirse (ICG D5-D6)."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Hemoglobina", "Umbral de transfusión; al inicio puede no reflejar la pérdida aguda"],
+          ["BUN y creatinina", "BUN/creatinina >30 orienta a origen alto"],
+          ["Plaquetas e INR", "Plaquetas ≤50.000/µL con sangrado activo: transfundir; en el cirrótico el INR no refleja la hemostasia"],
+          ["Puntaje de Glasgow-Blatchford", "≤1: manejo ambulatorio"],
+          ["EDA", "Estigma de la úlcera o várices; terapia en el mismo acto"],
+          ["TC o RM con contraste (HDA variceal)", "Trombosis venosa esplácnica, hepatocarcinoma y mapa de colaterales"],
+          ["AngioTC (HDB grave)", "Localizar el sangrado activo antes de una embolización"],
+          ["Colonoscopía con preparación", "Examen inicial de la HDB; no urgente en la mayoría"]
+        ]
+      },
+      "fuente": ["esge2021", "icg2019", "baveno7", "bsg2020", "acg2016hdb", "acg2023hdb"],
+      "seccion": "ESGE 3-4; ICG B3, A3, D5-D6; Baveno VII 6.11, 6.17, 6.19, 6.26, 6.35; BSG plaquetas; ACG 2016 recomendaciones 2, 10 y 24; ACG 2023 (resumen)"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Transfusión restrictiva en HDA no variceal: ACG 2021 y BSG 2020 transfunden con Hb <7 g/dL; el consenso ICG 2019 usa <8 g/dL. Con cardiopatía, umbral más alto. No aplica a la hemorragia exsanguinante.",
+        "Anticoagulados: no retrasar la endoscopía (ICG). Con warfarina, la ACG-CAG 2022 sugiere no usar plasma fresco congelado y preferir el complejo protrombínico si se revierte; tampoco sugiere de rutina idarucizumab, andexanet ni transfusión de plaquetas en usuarios de antiplaquetarios.",
+        "Aspirina en prevención secundaria: no suspenderla; si se suspendió, reanudarla el día en que se confirma la hemostasia (ACG-CAG 2022). Los inhibidores de P2Y12 se suspenden hasta la hemostasia, salvo stent coronario, caso en que se decide con cardiología (BSG).",
+        "Terapia endoscópica: indicada en sangrado activo y vaso visible. En úlcera con sangrado activo, adrenalina siempre combinada con un segundo método (térmico o clip); en vaso visible no sangrante sirve la monoterapia térmica, mecánica o esclerosante. En coágulo adherido, irrigar para desprenderlo; la terapia endoscópica es opcional y el IBP en dosis alta puede bastar.",
+        "IBP tras hemostasia de alto riesgo: bolo EV de 80 mg y luego 8 mg/h por 72 h (o bolos intermitentes), seguido de IBP oral cada 12 h hasta el día 14 y luego una vez al día.",
+        "No se recomiendan de rutina en úlcera sangrante los anti-H2, la somatostatina ni el octreotide, ni la segunda endoscopía programada. Si resangra: repetir la endoscopía; si fracasa, embolización por radiología intervencional y cirugía si no hay o falla.",
+        "HDA variceal: transfusión conservadora con meta de Hb 7-8 g/dL; vasoactivo (terlipresina, somatostatina u octreotide) lo antes posible por 2-5 días; profilaxis antibiótica desde el ingreso (ceftriaxona 1 g cada 24 h en cirrosis avanzada); intubar antes de la EDA si hay compromiso de conciencia o hematemesis activa; ligadura endoscópica; manejo en unidad de intermedio o UCI.",
+        "En la HDA variceal no se recomiendan plasma fresco congelado, factor VIIa recombinante ni ácido tranexámico. Lactulosa oral o en enemas para evacuar la sangre y prevenir la encefalopatía. Si se inició IBP antes de la EDA, suspenderlo después salvo indicación.",
+        "TIPS preventivo (stent cubierto) dentro de 72 h, idealmente <24 h, si Child-Pugh C <14 puntos o Child-Pugh B >7 con sangrado activo en la EDA, o GPVH >20 mmHg. Sangrado refractario: balón o prótesis metálica autoexpandible como puente a TIPS de rescate.",
+        "HDB: corregir la volemia antes de la endoscopía; colonoscopía con preparación como examen inicial, no urgente en la mayoría (ACG 2023), y angioTC en la HDB grave con sangrado activo. Hemostasia endoscópica de estigmas de alto riesgo: clips en el sangrado diverticular, argón plasma en angiodisplasias."
+      ],
+      "algoritmo": [
+        { "paso": "Reanimar, evaluar hemodinamia, Hb, plaquetas, INR y fármacos antitrombóticos; calcular Glasgow-Blatchford" },
+        { "si": "GBS ≤1", "entonces": "Manejo ambulatorio con EDA ambulatoria", "sino": "Hospitalizar; transfusión restrictiva" },
+        { "si": "Cirrosis conocida o sospechada", "entonces": "Vasoactivo + antibiótico desde el ingreso, EDA ≤12 h con ligadura; TIPS preventivo <72 h si alto riesgo", "sino": "EDA ≤24 h; terapia endoscópica si sangrado activo o vaso visible" },
+        { "paso": "Tras hemostasia de úlcera de alto riesgo: IBP 80 mg EV + 8 mg/h por 72 h, luego oral cada 12 h hasta el día 14" },
+        { "si": "Resangrado", "entonces": "Segunda endoscopía terapéutica; si falla, embolización o cirugía", "sino": "Buscar y erradicar H. pylori; revisar AINE y antitrombóticos" }
+      ],
+      "fuente": ["acg2021", "icg2019", "esge2021", "bsg2020", "acgcag2022", "baveno7", "acg2016hdb", "acg2023hdb"],
+      "seccion": "ICG A4-A6, B4-B13, C1-C4; ESGE 5-9; ACG 2021 (resumen); ACG-CAG 2022 recomendaciones 1-10; Baveno VII 6.1-6.38; ACG 2016 recomendaciones 4, 12, 16-18; ACG 2023 (resumen)"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Tras hemostasia de alto riesgo, la mayoría debe quedar hospitalizada al menos 72 h; los de bajo riesgo pueden comer dentro de 24 h (ICG D1-D2).",
+        "Al alta: IBP una vez al día por un plazo según la causa; testear H. pylori, erradicar y confirmar la erradicación (ICG C5, D5).",
+        "Úlcera previa que requiere AINE: COX-2 más IBP. Con antiplaquetarios o anticoagulantes por indicación cardiovascular: mantener IBP (ICG E2, E4, E5).",
+        "Anticoagulante: reanudarlo apenas se controle el sangrado, idealmente dentro de 7 días o poco después, según el riesgo trombótico (ESGE 2021).",
+        "Profilaxis secundaria variceal: betabloqueador no selectivo o carvedilol más ligadura; TIPS si resangra pese a ambos (Baveno VII 7.8-7.9).",
+        "Tras una HDB: evitar AINE no aspirina, sobre todo si la causa fue diverticular o angiodisplasia; mantener la aspirina de prevención secundaria y evitar la de prevención primaria (ACG 2016)."
+      ],
+      "fuente": ["icg2019", "esge2021", "baveno7", "acg2016hdb"],
+      "seccion": "ICG C5, D1-D2, D5, E2, E4-E5; ESGE 10; Baveno VII 7.8-7.9; ACG 2016 recomendaciones 25-26"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "gastro-hemorragia-digestiva-01",
+      "enunciado": "Hombre de 34 años consulta en urgencia por una deposición melénica. Está hemodinámicamente normal, sin comorbilidades, con Hb 14,8 g/dL y BUN normal. Su puntaje de Glasgow-Blatchford es 1. ¿Cuál es la conducta recomendada?",
+      "alternativas": [
+        { "texto": "Hospitalizar y hacer EDA urgente dentro de 12 h", "explicacion": "La endoscopía urgente no mejora resultados y este paciente es de muy bajo riesgo." },
+        { "texto": "Hospitalizar con IBP en infusión continua y EDA en 24 h", "explicacion": "Un GBS ≤1 identifica a pacientes que no necesitan hospitalización ni endoscopía intrahospitalaria." },
+        { "texto": "Calcular el AIMS65 para decidir el alta", "explicacion": "La ICG desaconseja el AIMS65 para identificar pacientes de muy bajo riesgo: clasifica mal a cerca del 20%." },
+        { "texto": "Manejo ambulatorio con endoscopía ambulatoria", "explicacion": "Correcta. Con GBS ≤1 el riesgo de resangrado, intervención o muerte a 30 días es muy bajo." },
+        { "texto": "Transfundir 1 unidad de glóbulos rojos y observar 24 h", "explicacion": "No hay indicación de transfusión con Hb 14,8 g/dL." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "esge2021",
+        "seccion": "Recomendación 1",
+        "respaldo": "La ESGE recomienda el puntaje de Glasgow-Blatchford para estratificar antes de la endoscopía; con GBS ≤1 el riesgo de resangrado, muerte o intervención es muy bajo y el paciente puede manejarse ambulatoriamente con endoscopía ambulatoria.",
+        "cita": "Patients with GBS ≤ 1 are at very low risk of rebleeding, mortality within 30 days",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/33567467/"
+      },
+      "puntoClave": "Glasgow-Blatchford ≤1: alta con endoscopía ambulatoria."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-02",
+      "enunciado": "Mujer de 61 años sin cardiopatía, hospitalizada por HDA no variceal, hemodinámicamente estable. Según la guía ACG 2021, ¿con qué hemoglobina se sugiere transfundir glóbulos rojos?",
+      "alternativas": [
+        { "texto": "<6 g/dL", "explicacion": "Es más bajo que el umbral sugerido por la guía." },
+        { "texto": "<7 g/dL", "explicacion": "Correcta. La ACG 2021 sugiere transfundir con un umbral de 7 g/dL (el consenso ICG 2019 usa <8 g/dL)." },
+        { "texto": "<9 g/dL", "explicacion": "Es una estrategia liberal; la ACG 2016 de HDB lo considera solo en sangrado masivo o comorbilidad cardiovascular." },
+        { "texto": "<10 g/dL", "explicacion": "La transfusión liberal no se recomienda en la HDA." },
+        { "texto": "Solo si hay shock, sin importar la Hb", "explicacion": "La guía propone un umbral de Hb para pacientes hospitalizados." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "acg2021",
+        "seccion": "Resumen de recomendaciones",
+        "respaldo": "En pacientes hospitalizados por HDA, la ACG sugiere transfundir glóbulos rojos con un umbral de hemoglobina de 7 g/dL.",
+        "cita": "For patients hospitalized with upper gastrointestinal bleeding, we suggest red blood cell transfusion at a threshold of 7 g/dL",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/33929377/"
+      },
+      "puntoClave": "HDA no variceal sin cardiopatía: transfundir con Hb <7 g/dL (ACG 2021)."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-03",
+      "enunciado": "Hombre de 70 años con hematemesis, sin cirrosis, que se estabiliza con cristaloides. Según la ESGE 2021, ¿cuándo debe hacerse la endoscopía digestiva alta?",
+      "alternativas": [
+        { "texto": "Dentro de 6 h, antes de completar la reanimación", "explicacion": "La endoscopía se hace tras la reanimación hemodinámica." },
+        { "texto": "Dentro de 12 h, porque mejora la sobrevida", "explicacion": "La ESGE no recomienda la endoscopía urgente (≤12 h): no mejora los resultados frente a la precoz." },
+        { "texto": "Entre 48 y 72 h, tras 3 días de IBP", "explicacion": "Retrasarla no está recomendado; el IBP previo no debe demorar la endoscopía." },
+        { "texto": "Solo si resangra durante la hospitalización", "explicacion": "Todo paciente hospitalizado por HDA requiere endoscopía precoz." },
+        { "texto": "Dentro de 24 h, después de la reanimación", "explicacion": "Correcta. La ESGE y la ICG recomiendan la endoscopía precoz, dentro de 24 h." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "esge2021",
+        "seccion": "Recomendaciones 3 y 4",
+        "respaldo": "Tras la reanimación hemodinámica, la ESGE recomienda la endoscopía precoz (≤24 h) y no recomienda la urgente (≤12 h), porque no mejora los resultados.",
+        "cita": "ESGE recommends that following hemodynamic resuscitation, early (≤ 24 hours) upper gastrointestinal (GI) endoscopy should be performed",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/33567467/"
+      },
+      "puntoClave": "HDA no variceal: EDA dentro de 24 h tras reanimar; ≤12 h no aporta."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-04",
+      "enunciado": "En la EDA de un paciente con melena se encuentra una úlcera duodenal con sangrado arterial en chorro (Forrest Ia). ¿Cuál es la terapia endoscópica recomendada?",
+      "alternativas": [
+        { "texto": "Adrenalina inyectada más un segundo método térmico o mecánico", "explicacion": "Correcta. En el sangrado activo, la adrenalina se combina siempre con un segundo método." },
+        { "texto": "Adrenalina inyectada como única terapia", "explicacion": "La adrenalina sola tiene eficacia subóptima y debe combinarse con otro método." },
+        { "texto": "Polvo hemostático como único tratamiento definitivo", "explicacion": "Se sugiere solo como terapia temporal o de rescate, no como estrategia única." },
+        { "texto": "Sin terapia endoscópica; solo IBP en dosis alta", "explicacion": "El sangrado activo es un estigma de alto riesgo que requiere hemostasia endoscópica." },
+        { "texto": "Embolización arterial por radiología intervencional, sin intento endoscópico", "explicacion": "La embolización se reserva para el fracaso de la hemostasia endoscópica." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "esge2021",
+        "seccion": "Recomendación 5; ICG B8",
+        "respaldo": "En úlceras con sangrado activo (FIa, FIb), la ESGE recomienda terapia combinada: inyección de adrenalina más un segundo método de contacto térmico o mecánico. La ICG señala que la adrenalina sola es subóptima.",
+        "cita": "ESGE recommends for patients with actively bleeding ulcers (FIa, FIb), combination therapy using epinephrine injection plus a second hemostasis modality",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/33567467/"
+      },
+      "puntoClave": "Forrest Ia-Ib: adrenalina nunca sola, siempre más térmico o clip."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-05",
+      "enunciado": "Tras hemostasia endoscópica exitosa de una úlcera gástrica con vaso visible, ¿cuál es el esquema de IBP recomendado por la ACG 2021?",
+      "alternativas": [
+        { "texto": "IBP oral una vez al día por 8 semanas desde el alta", "explicacion": "No cubre la fase de alto riesgo de los primeros 3 días ni las 2 semanas cada 12 h." },
+        { "texto": "Anti-H2 EV por 72 h y luego IBP oral una vez al día por 8 semanas", "explicacion": "Los anti-H2 no se recomiendan en la úlcera sangrante." },
+        { "texto": "IBP dosis alta 3 días, luego oral cada 12 h hasta el día 14", "explicacion": "Correcta. Dosis alta continua o intermitente por 3 días, luego IBP oral dos veces al día hasta el día 14." },
+        { "texto": "Bolo único de IBP y luego suspender", "explicacion": "Un bolo aislado no reduce el resangrado en estigmas de alto riesgo." },
+        { "texto": "Octreotide en infusión por 5 días", "explicacion": "La somatostatina y el octreotide no se recomiendan de rutina en la úlcera sangrante." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "acg2021",
+        "seccion": "Resumen de recomendaciones",
+        "respaldo": "Tras la hemostasia endoscópica se recomienda IBP en dosis alta, continuo o intermitente, por 3 días, seguido de IBP oral dos veces al día durante las primeras 2 semanas.",
+        "cita": "After endoscopic hemostasis, high-dose proton pump inhibitor therapy is recommended continuously or intermittently for 3 days",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/33929377/"
+      },
+      "puntoClave": "Post hemostasia: IBP dosis alta 72 h, luego oral cada 12 h hasta el día 14."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-06",
+      "enunciado": "Hombre de 56 años con cirrosis por alcohol consulta por hematemesis. Mientras se coordina la EDA, ¿qué fármaco debe iniciarse de inmediato según Baveno VII?",
+      "alternativas": [
+        { "texto": "Ácido tranexámico EV", "explicacion": "No se recomienda en la hemorragia variceal aguda." },
+        { "texto": "Propranolol oral", "explicacion": "Los betabloqueadores son para la profilaxis, no para el episodio agudo." },
+        { "texto": "Plasma fresco congelado hasta corregir el INR antes de la endoscopía", "explicacion": "No corrige la coagulopatía y puede empeorar la hipertensión portal por sobrecarga de volumen." },
+        { "texto": "Vasoactivo (terlipresina, somatostatina u octreotide) por 2-5 días", "explicacion": "Correcta. Se inicia lo antes posible ante la sospecha y se mantiene 2-5 días, junto con profilaxis antibiótica." },
+        { "texto": "Vitamina K EV como hemostático", "explicacion": "El objetivo es bajar la presión portal, no corregir pruebas de coagulación." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "baveno7",
+        "seccion": "Recomendación 6.5",
+        "respaldo": "Ante la sospecha de hemorragia variceal, los vasoactivos (terlipresina, somatostatina, octreotide) deben iniciarse lo antes posible y mantenerse 2 a 5 días.",
+        "cita": "vasoactive drugs (terlipressin, somatostatin, octreotide) should be started as soon as possible and continued for 2–5 days",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+      },
+      "puntoClave": "Sospecha de sangrado variceal: vasoactivo de inmediato por 2-5 días."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-07",
+      "enunciado": "Mujer de 59 años con cirrosis Child-Pugh B (9 puntos) ingresa por hemorragia variceal. En la EDA, a las 8 h, hay sangrado activo de várices esofágicas que se controla con ligadura. ¿Qué agrega según Baveno VII?",
+      "alternativas": [
+        { "texto": "Nueva ligadura programada en 24 h", "explicacion": "La segunda endoscopía programada no reemplaza al TIPS preventivo en pacientes de alto riesgo." },
+        { "texto": "TIPS preventivo con stent cubierto dentro de 72 h", "explicacion": "Correcta. Child-Pugh B >7 con sangrado activo en la EDA es criterio de TIPS preventivo, idealmente en <24 h." },
+        { "texto": "Balón de taponamiento por 24 h", "explicacion": "Es un puente en el sangrado refractario; aquí el sangrado se controló." },
+        { "texto": "Iniciar propranolol y dar de alta al quinto día", "explicacion": "Omite el TIPS preventivo, que mejora la evolución en este grupo de alto riesgo." },
+        { "texto": "TIPS solo si resangra pese a betabloqueador y ligadura", "explicacion": "Ese es el TIPS de profilaxis secundaria; en alto riesgo se indica de forma preventiva en el episodio agudo." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "baveno7",
+        "seccion": "Recomendación 6.27",
+        "respaldo": "El TIPS preventivo con stent cubierto dentro de 72 h (idealmente <24 h) está indicado en sangrado de várices esofágicas o gastroesofágicas tipo 1-2 con Child-Pugh C <14 puntos, o Child-Pugh B >7 con sangrado activo en la EDA, o GPVH >20 mmHg.",
+        "cita": "Pre-emptive TIPS with polytetrafluoroethylene (PTFE)-covered stents within 72 h (ideally <24 h) is indicated in patients bleeding",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+      },
+      "puntoClave": "TIPS preventivo <72 h: Child C <14, o Child B >7 con sangrado activo en la EDA."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-08",
+      "enunciado": "Hombre de 68 años usuario de clopidogrel consulta por hematoquecia abundante. PA 85/50 mmHg y FC 120 lpm que responden parcialmente a cristaloides. Según la ACG 2016, ¿qué examen corresponde primero?",
+      "alternativas": [
+        { "texto": "Colonoscopía sin preparación", "explicacion": "La colonoscopía sin preparación no se recomienda." },
+        { "texto": "Cintigrafía con glóbulos rojos marcados", "explicacion": "No es el primer paso ante sospecha de origen alto." },
+        { "texto": "Colonoscopía tras 4-6 L de polietilenglicol", "explicacion": "Antes de la colonoscopía hay que descartar un origen alto en la hematoquecia con inestabilidad." },
+        { "texto": "Cirugía exploradora", "explicacion": "La cirugía se considera tras fracasar las otras terapias y con el sitio localizado." },
+        { "texto": "Endoscopía digestiva alta", "explicacion": "Correcta. La hematoquecia con inestabilidad hemodinámica puede ser una HDA masiva." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "acg2016hdb",
+        "seccion": "Recomendación 2",
+        "respaldo": "La hematoquecia asociada a inestabilidad hemodinámica puede indicar una fuente alta y debe hacerse una endoscopía alta; la aspiración nasogástrica sirve si la sospecha de origen alto es moderada.",
+        "cita": "Hematochezia associated with hemodynamic instability may be indicative of an UGIB source, and an upper endoscopy should be performed",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5099081/"
+      },
+      "puntoClave": "Hematoquecia con inestabilidad: descartar HDA con EDA primero."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años con cirrosis por alcohol, sin controles. Lo trae el SAMU por hematemesis de 2 h. PA 92/60 mmHg, FC 112 lpm, ascitis leve, sin compromiso de conciencia. Hb 7,6 g/dL, plaquetas 78.000/µL, INR 1,9. Ya recibe cristaloides y terlipresina. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Plasma fresco congelado hasta INR <1,5 y luego EDA", "explicacion": "El plasma no corrige la coagulopatía del cirrótico y puede empeorar la hipertensión portal." },
+        { "texto": "Transfundir hasta Hb de 10 g/dL antes de la EDA", "explicacion": "La transfusión es conservadora, con meta de 7-8 g/dL; más volumen aumenta la presión portal." },
+        { "texto": "Ceftriaxona EV y EDA con ligadura dentro de 12 h", "explicacion": "Correcta. La profilaxis antibiótica es parte del tratamiento desde el ingreso y la EDA va dentro de 12 h tras reanimar." },
+        { "texto": "Ácido tranexámico EV y EDA a las 24 h", "explicacion": "El ácido tranexámico no se recomienda en la hemorragia variceal y la EDA debe ser antes de 12 h." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "baveno7",
+        "seccion": "Recomendaciones 6.2, 6.7, 6.9, 6.17, 6.36 y 6.38",
+        "respaldo": "La profilaxis antibiótica es parte integral del tratamiento del cirrótico con HDA desde el ingreso (ceftriaxona 1 g/24 h en cirrosis avanzada), con EDA dentro de 12 h tras la reanimación. No se recomiendan plasma, factor VIIa ni ácido tranexámico, y la meta de Hb es 7-8 g/dL.",
+        "cita": "Antibiotic prophylaxis is an integral part of therapy for patients with cirrhosis presenting with upper gastrointestinal bleeding",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+      },
+      "puntoClave": "Cirrótico con HDA: vasoactivo + ceftriaxona + EDA ≤12 h; sin plasma ni ácido tranexámico."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 77 años, hipertensa, con diverticulosis conocida. Consulta por 3 episodios de hematoquecia en la mañana; el último fue hace 6 h. PA 132/78 mmHg, FC 84 lpm, tacto rectal con restos oscuros sin sangre fresca. Hb 11,2 g/dL, BUN/creatinina 14. Se hospitaliza. Según la ACG 2023, ¿qué examen corresponde solicitar?",
+      "alternativas": [
+        { "texto": "Colonoscopía no urgente con preparación", "explicacion": "Correcta. En la mayoría de los hospitalizados la colonoscopía no urgente es la recomendada: la urgente (<24 h) no mejora el resangrado." },
+        { "texto": "Colonoscopía urgente dentro de 24 h", "explicacion": "La ACG 2023 cambió la recomendación de 2016: la colonoscopía urgente no mejora resultados clínicos importantes." },
+        { "texto": "AngioTC de abdomen y pelvis con contraste", "explicacion": "La angioTC se usa en la HDB grave con sangrado activo; esta paciente está estable y sin sangrado activo." },
+        { "texto": "Endoscopía digestiva alta", "explicacion": "Está estable, con sangre oscura por recto y BUN/creatinina bajo: no hay datos de origen alto." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "acg2023hdb",
+        "seccion": "Resumen",
+        "respaldo": "La ACG recomienda que la mayoría de los pacientes que requieren colonoscopía intrahospitalaria se sometan a una colonoscopía no urgente, porque hacerla dentro de 24 h no mejora desenlaces como el resangrado. La angioTC gana espacio en la HDB grave.",
+        "cita": "We recommend that most patients requiring inpatient colonoscopy undergo a nonurgent colonoscopy",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/36735555/"
+      },
+      "puntoClave": "HDB estable: colonoscopía con preparación, no urgente (ACG 2023)."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 66 años con infarto hace 4 años y stent coronario, en tratamiento con aspirina 100 mg/día como único antiplaquetario. Consulta por melena. Hb 9,8 g/dL, hemodinámicamente estable. La EDA muestra una úlcera duodenal con vaso visible, tratada con clips. Respecto de la aspirina, usted:",
+      "alternativas": [
+        { "texto": "La suspende por 4 semanas hasta controlar la úlcera", "explicacion": "Suspenderla aumenta el riesgo cardiovascular y la mortalidad; la guía sugiere no hacerlo." },
+        { "texto": "La cambia por clopidogrel", "explicacion": "No hay sustento para cambiarla; la aspirina se mantiene y se protege con IBP." },
+        { "texto": "La suspende y la reanuda al confirmar la erradicación de H. pylori", "explicacion": "La reanudación no depende de la erradicación; si se suspendió, se reanuda el día en que se confirma la hemostasia." },
+        { "texto": "La mantiene, asociada a IBP", "explicacion": "Correcta. En prevención secundaria la ACG-CAG sugiere no suspender la aspirina; la ICG sugiere IBP en estos pacientes." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "acgcag2022",
+        "seccion": "Recomendaciones 9 y 10",
+        "respaldo": "En hemorragia digestiva con aspirina por prevención cardiovascular secundaria, se sugiere no suspenderla; si se suspendió, reanudarla el día en que se confirma endoscópicamente la hemostasia.",
+        "cita": "For patients with GI bleeding on cardiac ASA for secondary cardiovascular prevention, we suggest against holding the ASA",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8966740/"
+      },
+      "puntoClave": "Aspirina de prevención secundaria: no se suspende en la hemorragia digestiva."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 79 años con fibrilación auricular en tratamiento con acenocumarol consulta por hematemesis y melena. PA 104/66 mmHg, FC 98 lpm tras 1 L de cristaloides. Hb 8,4 g/dL, INR 3,1. Glasgow-Blatchford 12. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Postergar la EDA hasta lograr INR <1,5 con vitamina K", "explicacion": "La guía sugiere no retrasar la endoscopía en anticoagulados; tampoco hay un INR de corte que obligue a corregir." },
+        { "texto": "EDA precoz sin esperar normalizar el INR", "explicacion": "Correcta. En pacientes con anticoagulantes (AVK o ACOD) la ICG sugiere no retrasar la endoscopía." },
+        { "texto": "Plasma fresco congelado hasta INR <2 y luego EDA", "explicacion": "La ACG-CAG 2022 sugiere no usar plasma; si se revierte, se prefiere el complejo protrombínico." },
+        { "texto": "Angiografía con embolización empírica", "explicacion": "La embolización se reserva para el fracaso de la terapia endoscópica." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "icg2019",
+        "seccion": "Recomendación A6",
+        "respaldo": "En pacientes con HDA que reciben antagonistas de vitamina K o anticoagulantes orales directos, se sugiere no retrasar la endoscopía, con o sin terapia hemostática; el grupo no pudo definir un INR de corte que obligue a corregir.",
+        "cita": "receiving anticoagulants (vitamin K antagonists, direct oral anticoagulants), we suggest not delaying endoscopy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233308/"
+      },
+      "puntoClave": "Anticoagulado con HDA: no retrasar la EDA por el INR."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "gastro-hemorragia-digestiva-e01",
+      "tipo": "vf",
+      "afirmacion": "En la hemorragia variceal aguda no se recomienda transfundir plasma fresco congelado para corregir la coagulopatía.",
+      "verdadero": true,
+      "explicacion": "El plasma no corrige la coagulopatía del cirrótico y puede producir sobrecarga de volumen y más hipertensión portal.",
+      "fuente": {
+        "ref": "baveno7",
+        "seccion": "Recomendación 6.36",
+        "respaldo": "Durante el episodio de hemorragia variceal no se recomienda el plasma fresco congelado, porque no corrige la coagulopatía y puede causar sobrecarga de volumen y empeorar la hipertensión portal.",
+        "cita": "transfusion of fresh frozen plasma is not recommended as it will not correct coagulopathy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+      },
+      "puntoClave": "Variceal: sin plasma; el objetivo es bajar la presión portal."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-e02",
+      "tipo": "vf",
+      "afirmacion": "En la hemorragia variceal aguda se recomienda agregar ácido tranexámico al vasoactivo.",
+      "verdadero": false,
+      "explicacion": "Baveno VII no recomienda el ácido tranexámico ni el factor VIIa recombinante en la hemorragia variceal.",
+      "fuente": {
+        "ref": "baveno7",
+        "seccion": "Recomendación 6.38",
+        "respaldo": "El factor VIIa recombinante y el ácido tranexámico no se recomiendan en la hemorragia variceal aguda.",
+        "cita": "Recombinant factor VIIa and tranexamic acid are not recommended in AVB",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+      },
+      "puntoClave": "Ni ácido tranexámico ni factor VIIa en la hemorragia variceal."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-e03",
+      "tipo": "vf",
+      "afirmacion": "Una úlcera de base limpia o con punto pigmentado plano no requiere terapia hemostática endoscópica.",
+      "verdadero": true,
+      "explicacion": "Son estigmas de bajo riesgo; la terapia endoscópica se reserva para el sangrado activo y el vaso visible.",
+      "fuente": {
+        "ref": "icg2019",
+        "seccion": "Recomendaciones B4 y B7",
+        "respaldo": "La terapia hemostática endoscópica no está indicada en estigmas de bajo riesgo (base limpia o punto pigmentado no protruyente) y sí en los de alto riesgo (sangrado activo o vaso visible).",
+        "cita": "Endoscopic hemostatic therapy is not indicated for patients with low-risk stigmata",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233308/"
+      },
+      "puntoClave": "Base limpia o punto plano: sin terapia endoscópica."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-e04",
+      "tipo": "vf",
+      "afirmacion": "En la úlcera péptica sangrante se recomienda de rutina el octreotide en infusión junto al IBP.",
+      "verdadero": false,
+      "explicacion": "La somatostatina y el octreotide no se recomiendan de rutina en la úlcera sangrante; su papel es la hemorragia variceal.",
+      "fuente": {
+        "ref": "icg2019",
+        "seccion": "Recomendación C2",
+        "respaldo": "La somatostatina y el octreotide no se recomiendan de rutina en pacientes con úlcera sangrante aguda.",
+        "cita": "Somatostatin and octreotide are not routinely recommended for patients with acute ulcer bleeding",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233308/"
+      },
+      "puntoClave": "Octreotide: hemorragia variceal, no úlcera sangrante."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-e05",
+      "tipo": "cifra",
+      "texto": "En la hemorragia variceal aguda la transfusión es conservadora, con una meta de hemoglobina entre 7 y ___ g/dL.",
+      "correcta": "8",
+      "distractores": ["9", "10", "11"],
+      "explicacion": "La meta se ajusta además por enfermedad cardiovascular, edad, hemodinamia y sangrado en curso.",
+      "fuente": {
+        "ref": "baveno7",
+        "seccion": "Recomendación 6.2",
+        "respaldo": "La transfusión de glóbulos rojos debe ser conservadora, con meta de hemoglobina de 7-8 g/dL, considerando también enfermedad cardiovascular, edad, estado hemodinámico y sangrado activo.",
+        "cita": "Packed red blood cell transfusions should be performed conservatively, with a target haemoglobin level between 7–8 g/dl",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+      },
+      "puntoClave": "Variceal: meta de Hb 7-8 g/dL."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-e06",
+      "tipo": "cifra",
+      "texto": "Antes de la EDA, si no hay QT prolongado, se considera eritromicina ___ mg EV 30 a 120 min antes del procedimiento.",
+      "correcta": "250",
+      "distractores": ["125", "500", "1000"],
+      "explicacion": "Mejora la visualización endoscópica; Baveno VII la considera en la hemorragia variceal y la ACG 2021 la sugiere en la HDA.",
+      "fuente": {
+        "ref": "baveno7",
+        "seccion": "Recomendación 6.19",
+        "respaldo": "Sin contraindicaciones (QT prolongado) debe considerarse la infusión de eritromicina 250 mg EV 30-120 min antes de la endoscopía.",
+        "cita": "pre-endoscopy infusion of erythromycin (250 mg IV 30–120 minutes before endoscopy) should be considered",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+      },
+      "puntoClave": "Eritromicina 250 mg EV antes de la EDA, salvo QT largo."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-e07",
+      "tipo": "cifra",
+      "texto": "El IBP en dosis alta tras hemostasia de una úlcera es un bolo EV de 80 mg seguido de ___ mg/h por 72 h.",
+      "correcta": "8",
+      "distractores": ["4", "16", "40"],
+      "explicacion": "Los bolos intermitentes cada 12 h son una alternativa aceptada; luego sigue IBP oral cada 12 h hasta el día 14.",
+      "fuente": {
+        "ref": "icg2019",
+        "seccion": "Recomendación C3 (evidencia)",
+        "respaldo": "La guía define el IBP en dosis alta como un bolo EV de 80 mg seguido de una infusión continua de 8 mg/h por 72 h.",
+        "cita": "defined as an 80-mg intravenous bolus followed by 72 hours of an 8-mg/h continuous intravenous infusion",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233308/"
+      },
+      "puntoClave": "IBP dosis alta: 80 mg EV + 8 mg/h por 72 h."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada hallazgo endoscópico de la úlcera con la conducta recomendada.",
+      "pares": [
+        ["Sangrado activo (Forrest Ia-Ib)", "Adrenalina más segundo método"],
+        ["Vaso visible no sangrante (IIa)", "Monoterapia térmica o mecánica aceptable"],
+        ["Coágulo adherido (IIb)", "Irrigar; IBP dosis alta"],
+        ["Base limpia", "Sin terapia endoscópica"]
+      ],
+      "explicacion": "En el coágulo adherido la terapia endoscópica es opcional y el IBP en dosis alta puede bastar.",
+      "fuente": {
+        "ref": "esge2021",
+        "seccion": "Recomendaciones 5, 6 y 9; ICG B4-B6",
+        "respaldo": "En sangrado activo, terapia combinada con adrenalina más un segundo método; en vaso visible no sangrante, terapia térmica, mecánica o esclerosante como monoterapia o combinada; IBP en dosis alta también para el coágulo adherido no tratado.",
+        "cita": "ESGE recommends for patients with an ulcer with a nonbleeding visible vessel (FIIa), contact or noncontact thermal therapy",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/33567467/"
+      },
+      "puntoClave": "Ia-Ib combinada; IIa monoterapia válida; IIb irrigar e IBP; base limpia nada."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco antitrombótico con la sugerencia de la ACG-CAG 2022 ante una hemorragia digestiva aguda.",
+      "pares": [
+        ["Warfarina", "Complejo protrombínico antes que plasma"],
+        ["Dabigatrán", "No usar idarucizumab"],
+        ["Rivaroxabán o apixabán", "No usar andexanet alfa"],
+        ["Clopidogrel u otro antiplaquetario", "No transfundir plaquetas"]
+      ],
+      "explicacion": "Son sugerencias condicionales con evidencia muy baja; la ACG-CAG no logró recomendar a favor ni en contra del complejo protrombínico frente a no darlo en usuarios de warfarina.",
+      "fuente": {
+        "ref": "acgcag2022",
+        "seccion": "Recomendaciones 1-8",
+        "respaldo": "En hemorragia digestiva aguda se sugiere no usar plasma en usuarios de warfarina y, si se revierte, preferir complejo protrombínico; no usar idarucizumab con dabigatrán, ni andexanet con rivaroxabán o apixabán, ni transfundir plaquetas en usuarios de antiplaquetarios.",
+        "cita": "For patients on antiplatelet agents who are hospitalized or under observation with acute GI bleeding, we suggest against platelet transfusions",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8966740/"
+      },
+      "puntoClave": "Antitrombóticos y hemorragia digestiva: reversión rutinaria no sugerida."
+    },
+    {
+      "id": "gastro-hemorragia-digestiva-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de la hemorragia variceal aguda de alto riesgo según Baveno VII.",
+      "pasos": [
+        "Reanimar e iniciar vasoactivo y antibiótico desde el ingreso",
+        "EDA con ligadura dentro de 12 h",
+        "TIPS preventivo dentro de 72 h si cumple criterios",
+        "Profilaxis secundaria: betabloqueador no selectivo más ligadura"
+      ],
+      "explicacion": "La reanimación (transfusión conservadora, Hb 7-8 g/dL), el vasoactivo y el antibiótico van juntos desde el ingreso. Si no cumple criterios de TIPS preventivo, se pasa directo a la profilaxis secundaria; el TIPS queda para quien resangra pese a ella.",
+      "fuente": {
+        "ref": "baveno7",
+        "seccion": "Recomendaciones 6.2, 6.5, 6.7, 6.17, 6.21, 6.27 y 7.8",
+        "respaldo": "Tras la reanimación hemodinámica, la EDA va dentro de 12 h; el vasoactivo y los antibióticos se inician al ingreso; el TIPS preventivo va dentro de 72 h en alto riesgo, y la profilaxis secundaria combina betabloqueador no selectivo o carvedilol con ligadura.",
+        "cita": "Following haemodynamic resuscitation, patients with suspected AVB should undergo upper endoscopy within 12 h of presentation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+      },
+      "puntoClave": "Variceal: reanimar, vasoactivo + antibiótico, EDA ≤12 h, TIPS preventivo si alto riesgo."
+    }
+  ],
+  "tarjetas": [
+    { "id": "gastro-hemorragia-digestiva-t01", "frente": "¿Qué puntaje pre-endoscópico permite el manejo ambulatorio?", "reverso": "Glasgow-Blatchford ≤1. No usar AIMS65 para el alta.", "ref": "icg2019" },
+    { "id": "gastro-hemorragia-digestiva-t02", "frente": "¿Umbral de transfusión en HDA no variceal sin cardiopatía?", "reverso": "Hb <7 g/dL (ACG 2021, BSG 2020); el consenso ICG 2019 usa <8 g/dL.", "ref": "acg2021" },
+    { "id": "gastro-hemorragia-digestiva-t03", "frente": "¿Plazo de la EDA según tipo de HDA?", "reverso": "No variceal: ≤24 h. Sospecha variceal: ≤12 h. Siempre tras reanimar.", "ref": "baveno7" },
+    { "id": "gastro-hemorragia-digestiva-t04", "frente": "¿Criterios de TIPS preventivo en hemorragia variceal?", "reverso": "Child-Pugh C <14, Child-Pugh B >7 con sangrado activo en la EDA, o GPVH >20 mmHg. Dentro de 72 h, ideal <24 h.", "ref": "baveno7" },
+    { "id": "gastro-hemorragia-digestiva-t05", "frente": "¿Antibiótico en el cirrótico con HDA?", "reverso": "Desde el ingreso. Ceftriaxona 1 g cada 24 h en cirrosis avanzada, según resistencia local.", "ref": "baveno7" },
+    { "id": "gastro-hemorragia-digestiva-t06", "frente": "¿Cómo prevenir la encefalopatía en la hemorragia variceal?", "reverso": "Lactulosa oral o en enemas para evacuar rápido la sangre del tubo digestivo.", "ref": "baveno7" },
+    { "id": "gastro-hemorragia-digestiva-t07", "frente": "¿Profilaxis secundaria de la hemorragia variceal?", "reverso": "Betabloqueador no selectivo o carvedilol más ligadura. TIPS si resangra pese a ambos.", "ref": "baveno7" },
+    { "id": "gastro-hemorragia-digestiva-t08", "frente": "¿Colonoscopía en la HDB estable: urgente o diferida?", "reverso": "No urgente y con preparación: hacerla en <24 h no reduce el resangrado (ACG 2023).", "ref": "acg2023hdb" }
+  ]
+}

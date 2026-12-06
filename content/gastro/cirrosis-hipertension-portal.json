@@ -1,0 +1,831 @@
+{
+ "id": "gastro-cirrosis-hipertension-portal",
+ "especialidad": "Gastroenterología",
+ "tema": "Cirrosis compensada e hipertensión portal (Baveno VII)",
+ "orden": 1,
+ "fuentes": [
+  {
+   "id": "baveno7",
+   "sociedad": "Baveno Cooperation (consorcio oficial EASL)",
+   "guia": "Baveno VII – Renewing consensus in portal hypertension (J Hepatol 2022;76(4):959-974)",
+   "anio": 2022,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+  },
+  {
+   "id": "easlnit2021",
+   "sociedad": "EASL",
+   "guia": "EASL Clinical Practice Guidelines on non-invasive tests for evaluation of liver disease severity and prognosis – 2021 update (J Hepatol 2021;75(3):659-689)",
+   "anio": 2021,
+   "url": "https://easl.eu/wp-content/uploads/2021/06/EASL-Clinical-Practice-Guidelines-on-non-invasive-tests-for-evaluation-of-liver-disease-severity-and-prognosis-%E2%80%93-2021-update.pdf"
+  },
+  {
+   "id": "aasld2017",
+   "sociedad": "AASLD",
+   "guia": "Portal hypertensive bleeding in cirrhosis: risk stratification, diagnosis, and management. 2016 practice guidance (Hepatology 2017;65(1):310-335). Se usa para fisiopatología y dosis de betabloqueadores",
+   "anio": 2017,
+   "url": "https://www.aasld.org/sites/default/files/2022-04/Garcia-Tsao_et_al-2017-Hepatology.pdf"
+  }
+ ],
+ "resumen": {
+  "fisiopatologia": {
+   "texto": "La hipertensión portal (HTP) de la cirrosis parte por un aumento de la resistencia intrahepática al flujo portal. Tiene un componente estructural (fibrosis, nódulos de regeneración, microtrombos) y uno funcional: mayor tono vascular intrahepático por disfunción endotelial con menos óxido nítrico. Después se suma vasodilatación esplácnica y sistémica, que aumenta el flujo portal, activa los sistemas neurohumorales (renina-angiotensina-aldosterona, simpático, vasopresina) y genera una circulación hiperdinámica que mantiene la HTP aunque el flujo se desvíe por colaterales. El gradiente de presión venosa hepática (GPVH: presión enclavada menos libre) mide la presión sinusoidal: es normal entre 3 y 5 mmHg, sobre 5 mmHg hay HTP sinusoidal y desde 10 mmHg es clínicamente significativa (HTPCS), umbral desde el cual aparecen várices y descompensación. Con HTP leve (GPVH 6-9 mmHg) todavía no hay circulación hiperdinámica y los betabloqueadores no selectivos (BBNS) no aportan. Los BBNS bajan el flujo portal por bloqueo β1 (menor gasto cardíaco) y β2 (vasoconstricción esplácnica); el carvedilol agrega un efecto anti-α1 que también reduce la resistencia intrahepática.",
+   "esquema": [
+    "Mayor resistencia intrahepática: componente estructural (fibrosis, nódulos) y funcional (tono vascular, menos óxido nítrico)",
+    "Vasodilatación esplácnica, aumento del flujo portal y circulación hiperdinámica",
+    "GPVH ≥10 mmHg (HTPCS): várices y riesgo de descompensación (ascitis, hemorragia variceal, encefalopatía)"
+   ],
+   "fuente": [
+    "aasld2017",
+    "baveno7"
+   ],
+   "seccion": "AASLD 2017, sección D y Fig. 2; Baveno VII, enunciados 1.9, 1.10 y 5.14"
+  },
+  "diagnostico": {
+   "puntos": [
+    "Cirrosis compensada: sin complicaciones presentes ni pasadas. Se divide en dos etapas según haya o no HTPCS; con HTPCS el riesgo de descompensación es mayor.",
+    "Enfermedad hepática crónica avanzada compensada (cACLD): definición pragmática basada en la elastografía, independiente de la histología. cACLD y cirrosis compensada son términos aceptables, pero no intercambiables.",
+    "Elastografía de transición (ET), sin otros signos clínicos o de imagen: <10 kPa descarta cACLD, 10-15 kPa la sugiere y >15 kPa la sugiere fuertemente. Con ET <10 kPa el riesgo a 3 años de descompensación o muerte hepática es ≤1%.",
+    "Regla de 5 (10-15-20-25 kPa): cada escalón marca un riesgo relativo mayor de descompensación y muerte de causa hepática, en cualquier etiología.",
+    "La ET puede dar falsos positivos: un primer valor ≥10 kPa se repite en ayunas o se complementa con un marcador sérico (FIB-4 ≥2,67, ELF ≥9,8).",
+    "HTPCS: GPVH ≥10 mmHg es el estándar de oro en cirrosis viral y alcohólica. En la práctica bastan los métodos no invasivos: ET ≤15 kPa con plaquetas ≥150.000/mm³ la descarta (sensibilidad y VPN >90%); ET ≥25 kPa la confirma en etiología viral, alcohólica o MASH sin obesidad (IMC <30) (especificidad y VPP >90%).",
+    "Zona gris (modelo ANTICIPATE): ET 20-25 kPa con plaquetas <150.000/mm³, o ET 15-20 kPa con plaquetas <110.000/mm³, implican un riesgo de HTPCS de al menos 60%.",
+    "Signos clínicos de HTP (várices, ascitis, colaterales) con GPVH <10 mmHg obligan a descartar un trastorno vascular porto-sinusoidal. En colangitis biliar primaria el GPVH puede subestimar la HTP (componente presinusoidal).",
+    "Descompensación: ascitis clínica (o derrame pleural con GASA >1,1 g/dL), encefalopatía hepática manifiesta (West Haven ≥II) o hemorragia variceal. La ascitis solo ecográfica, la encefalopatía mínima y el sangrado oculto por gastropatía no tienen datos suficientes para considerarse descompensación.",
+    "Fuera de la consulta de hepatología (EASL 2021): FIB-4 (edad, AST, ALT y plaquetas) <1,3 descarta fibrosis avanzada en MASLD y en enfermedad por alcohol; con FIB-4 ≥1,3 sigue elastografía o un test sérico patentado. En mayores de 65 años se propuso 2,0 como corte de exclusión, aún sin validación externa."
+   ],
+   "fuente": [
+    "baveno7",
+    "easlnit2021"
+   ],
+   "seccion": "Baveno VII, enunciados 1.10-1.13, 2.2-2.17 y 5.1-5.6; EASL 2021, recomendaciones de MASLD y enfermedad hepática por alcohol"
+  },
+  "estudio": {
+   "puntos": [
+    "Todo paciente con cACLD se deriva a hepatología; la biopsia y el GPVH se reservan para casos individualizados en centros de referencia.",
+    "Mínimo para estratificar: plaquetas, AST y ALT (permiten calcular FIB-4) y elastografía.",
+    "Quien no recibe BBNS y evita la endoscopía se controla con ET y plaquetas cada año; si la ET llega a ≥20 kPa o las plaquetas bajan a ≤150.000/mm³, corresponde endoscopía."
+   ],
+   "tabla": {
+    "columnas": [
+     "Examen",
+     "Qué buscar"
+    ],
+    "filas": [
+     [
+      "FIB-4",
+      "<1,3 descarta fibrosis avanzada; ≥1,3: elastografía"
+     ],
+     [
+      "Elastografía de transición",
+      "<10 kPa descarta cACLD; 10-15 kPa la sugiere; >15 kPa la sugiere fuertemente"
+     ],
+     [
+      "Elastografía + plaquetas",
+      "≤15 kPa y ≥150.000/mm³ descarta HTPCS; ≥25 kPa la confirma"
+     ],
+     [
+      "GPVH (centro de referencia)",
+      ">5 mmHg HTP sinusoidal; ≥10 mmHg HTPCS; ≥12 mmHg etapa de hemorragia variceal (AASLD 2017); ≥16 mmHg más mortalidad tras cirugía abdominal no hepática"
+     ],
+     [
+      "Endoscopía digestiva alta",
+      "Solo si no puede recibir BBNS y tiene ET ≥20 kPa o plaquetas ≤150.000/mm³"
+     ],
+     [
+      "Elastografía esplénica",
+      "En hepatitis viral: <21 kPa descarta y >50 kPa confirma HTPCS"
+     ]
+    ]
+   },
+   "fuente": [
+    "baveno7",
+    "easlnit2021",
+    "aasld2017"
+   ],
+   "seccion": "Baveno VII, enunciados 1.19, 2.6-2.7, 2.15-2.22; EASL 2021, Fig. 1; AASLD 2017, Tabla 1"
+  },
+  "tratamiento": {
+   "puntos": [
+    "Suprimir la causa (respuesta viral sostenida en VHC, supresión del VHB sin VHD, abstinencia mantenida de alcohol) baja el GPVH y reduce mucho el riesgo de descompensación. Obesidad, diabetes y alcohol siguen haciendo daño aunque la causa principal esté controlada.",
+    "HTPCS: BBNS (propranolol, nadolol o carvedilol) para prevenir la descompensación, no solo la hemorragia. El carvedilol es el preferido: baja más el GPVH, se tolera mejor y mejora la sobrevida frente a no tratar.",
+    "La decisión de usar BBNS no depende de poder medir el GPVH. Quien recibe BBNS no necesita endoscopía de tamizaje.",
+    "Sin HTPCS no hay indicación de BBNS.",
+    "Contraindicación o intolerancia a BBNS: endoscopía si ET ≥20 kPa o plaquetas ≤150.000/mm³, y ligadura si hay várices de alto riesgo.",
+    "Dosis (AASLD 2017): carvedilol 6,25 mg/día, a los 3 días 6,25 mg cada 12 h, máximo 12,5 mg/día, sin titular por frecuencia cardíaca. Propranolol 20-40 mg cada 12 h, ajustando cada 2-3 días hasta FC de reposo 55-60 lpm (máximo 320 mg/día sin ascitis y 160 mg/día con ascitis). En ambos, la PAS no debe bajar de 90 mmHg.",
+    "Con ascitis: reducir o suspender el BBNS si la PAS se mantiene <90 mmHg, la PAM <65 mmHg o hay SHR-AKI; reiniciarlo al recuperarse.",
+    "Estatinas: se alientan si hay indicación habitual (bajan la presión portal y mejoran la sobrevida). En Child-Pugh B y C, dosis menor (simvastatina máximo 20 mg/día) y vigilancia de toxicidad muscular y hepática; en Child C su uso es más restrictivo.",
+    "Aspirina y anticoagulación con indicación habitual no se desaconsejan. Los anticoagulantes orales directos son tan seguros como sin cirrosis en Child-Pugh A y B; en Child C no se recomiendan fuera de estudios."
+   ],
+   "algoritmo": [
+    {
+     "paso": "Enfermedad hepática crónica con factores de riesgo: FIB-4 y elastografía"
+    },
+    {
+     "si": "Elastografía <10 kPa",
+     "entonces": "Se descarta cACLD; tratar la causa y controlar",
+     "sino": "Elastografía ≥10 kPa (confirmada): cACLD probable, derivar a hepatología"
+    },
+    {
+     "si": "Elastografía ≤15 kPa y plaquetas ≥150.000/mm³",
+     "entonces": "HTPCS descartada: sin BBNS, repetir elastografía y plaquetas cada año",
+     "sino": "Evaluar HTPCS: ≥25 kPa la confirma; 15-25 kPa usar plaquetas (ANTICIPATE)"
+    },
+    {
+     "si": "HTPCS y sin contraindicación para BBNS",
+     "entonces": "Carvedilol, sin endoscopía de tamizaje",
+     "sino": "Endoscopía si ET ≥20 kPa o plaquetas ≤150.000/mm³; ligadura si várices de alto riesgo"
+    },
+    {
+     "paso": "En todos: tratar la causa; estatina, aspirina o anticoagulante si tienen indicación habitual"
+    }
+   ],
+   "fuente": [
+    "baveno7",
+    "aasld2017"
+   ],
+   "seccion": "Baveno VII, enunciados 2.19, 3.1-3.4, 4.1-4.12, 5.14-5.20 y 7.7; AASLD 2017, Tabla 3"
+  },
+  "seguimiento": {
+   "puntos": [
+    "En cACLD la elastografía puede repetirse cada 12 meses. Un descenso de ≥20% con valor final <20 kPa, o cualquier descenso a <10 kPa, es clínicamente significativo y se asocia a mucho menor riesgo.",
+    "ET 7-10 kPa con daño hepático activo: vigilar caso a caso por progresión a cACLD.",
+    "VHC con respuesta viral sostenida, sin cofactores, con ET <12 kPa y plaquetas >150.000/mm³: alta de la vigilancia de HTP (elastografía y endoscopía). La vigilancia de hepatocarcinoma continúa.",
+    "Paciente con BBNS sin HTPCS evidente (ET <25 kPa) tras suprimir la causa: repetir endoscopía, idealmente en 1-2 años; si no hay várices, puede suspenderse el BBNS.",
+    "Con propranolol se revisa la FC en cada control; los BBNS se mantienen en forma indefinida, sin endoscopía de control.",
+    "Recompensación (en quien ya se descompensó): exige supresión de la causa, resolución de la ascitis sin diuréticos y de la encefalopatía sin lactulosa ni rifaximina, sin nueva hemorragia variceal por al menos 12 meses, y mejoría estable de albúmina, INR y bilirrubina. El BBNS no se suspende salvo que se resuelva la HTPCS."
+   ],
+   "fuente": [
+    "baveno7",
+    "aasld2017"
+   ],
+   "seccion": "Baveno VII, enunciados 2.10, 2.12-2.13, 3.7, 3.9 y 7.22-7.25; AASLD 2017, Tabla 3"
+  }
+ },
+ "preguntas": [
+  {
+   "id": "gastro-cirrosis-hipertension-portal-01",
+   "enunciado": "Según Baveno VII, en un paciente con cirrosis de causa viral o alcohólica, ¿desde qué valor de gradiente de presión venosa hepática (GPVH) se define hipertensión portal clínicamente significativa?",
+   "alternativas": [
+    {
+     "texto": "GPVH >5 mmHg",
+     "explicacion": "Sobre 5 mmHg hay hipertensión portal sinusoidal, pero todavía no es clínicamente significativa."
+    },
+    {
+     "texto": "GPVH ≥12 mmHg",
+     "explicacion": "Un GPVH ≥12 mmHg se asocia a hemorragia variceal (AASLD 2017), pero la HTPCS se define desde 10 mmHg."
+    },
+    {
+     "texto": "GPVH ≥10 mmHg",
+     "explicacion": "Correcta. HTPCS se define por GPVH ≥10 mmHg; desde ahí aumentan las várices y la descompensación."
+    },
+    {
+     "texto": "GPVH ≥16 mmHg",
+     "explicacion": "Un GPVH ≥16 mmHg se asocia a mayor mortalidad tras cirugía abdominal no hepática, no define HTPCS."
+    },
+    {
+     "texto": "GPVH ≥20 mmHg",
+     "explicacion": "Un GPVH >20 mmHg durante una hemorragia variceal es criterio de TIPS preventivo, no la definición de HTPCS."
+    }
+   ],
+   "correcta": 2,
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 1.9 y 1.10",
+    "respaldo": "En cirrosis viral y alcohólica, la medición del GPVH es el estándar de oro para diagnosticar HTPCS, definida por un GPVH de 10 mmHg o más. Sobre 5 mmHg hay hipertensión portal sinusoidal.",
+    "cita": "determine the presence of “clinically significant portal hypertension” (CSPH), which is defined as an HVPG ≥10 mmHg",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "HTPCS = GPVH ≥10 mmHg; >5 mmHg ya es HTP sinusoidal."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-02",
+   "enunciado": "Hombre de 58 años con hepatitis C crónica sin tratar, sin alcohol, IMC 26. Elastografía de transición de 13 kPa y plaquetas de 182.000/mm³. Según Baveno VII, ¿cuál es la interpretación correcta?",
+   "alternativas": [
+    {
+     "texto": "Confirma HTPCS y debe iniciar carvedilol",
+     "explicacion": "Para confirmar HTPCS se necesita una elastografía ≥25 kPa en esta etiología."
+    },
+    {
+     "texto": "Descarta cACLD y puede seguir en atención primaria",
+     "explicacion": "Una elastografía entre 10 y 15 kPa sugiere cACLD; solo <10 kPa la descarta."
+    },
+    {
+     "texto": "Requiere endoscopía de tamizaje de várices",
+     "explicacion": "No tiene HTPCS ni criterios de endoscopía (ET <20 kPa y plaquetas >150.000/mm³)."
+    },
+    {
+     "texto": "Sugiere cACLD, pero descarta HTPCS",
+     "explicacion": "Correcta. 10-15 kPa sugiere cACLD; ET ≤15 kPa con plaquetas ≥150.000/mm³ descarta HTPCS con sensibilidad y VPN >90%."
+    },
+    {
+     "texto": "Es indeterminada y obliga a medir el GPVH",
+     "explicacion": "Los métodos no invasivos bastan en la práctica; el GPVH queda para casos individualizados."
+    }
+   ],
+   "correcta": 3,
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 2.4 y 2.15",
+    "respaldo": "Una elastografía entre 10 y 15 kPa sugiere cACLD. Una elastografía ≤15 kPa con plaquetas ≥150.000 descarta HTPCS en pacientes con cACLD, con sensibilidad y valor predictivo negativo sobre 90%.",
+    "cita": "rules out CSPH (sensitivity and negative predictive value >90%) in patients with cACLD",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "ET ≤15 kPa + plaquetas ≥150.000/mm³ descarta HTPCS; 10-15 kPa igual sugiere cACLD."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-03",
+   "enunciado": "En cirrosis compensada con hipertensión portal clínicamente significativa, ¿qué betabloqueador prefiere Baveno VII para prevenir la descompensación?",
+   "alternativas": [
+    {
+     "texto": "Carvedilol",
+     "explicacion": "Correcta. Baja más el GPVH, tiende a prevenir mejor la descompensación, se tolera mejor y mejora la sobrevida frente a no tratar."
+    },
+    {
+     "texto": "Propranolol",
+     "explicacion": "Es una alternativa válida, pero baja menos el GPVH que el carvedilol y se tolera peor."
+    },
+    {
+     "texto": "Atenolol",
+     "explicacion": "Es cardioselectivo: sin bloqueo β2 no produce vasoconstricción esplácnica, por lo que no sirve en HTP."
+    },
+    {
+     "texto": "Nadolol",
+     "explicacion": "Es un BBNS tradicional aceptado, pero no es el preferido en la cirrosis compensada."
+    },
+    {
+     "texto": "Metoprolol",
+     "explicacion": "Es cardioselectivo y no reduce el flujo portal de forma útil."
+    }
+   ],
+   "correcta": 0,
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 5.14 y 5.15",
+    "respaldo": "El carvedilol es el BBNS preferido en cirrosis compensada: reduce más el GPVH, tiende a prevenir mejor la descompensación y a tolerarse mejor que los BBNS tradicionales, y mejora la sobrevida frente a no tratar.",
+    "cita": "Carvedilol is the preferred NSBB in compensated cirrhosis, since it is more effective at reducing HVPG",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "Cirrosis compensada con HTPCS: carvedilol es el BBNS de elección."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-04",
+   "enunciado": "Hombre de 64 años con cirrosis por MASLD, Child-Pugh B (8 puntos), y cardiopatía coronaria con indicación de estatina. ¿Qué recomienda Baveno VII?",
+   "alternativas": [
+    {
+     "texto": "Estatina contraindicada por la cirrosis",
+     "explicacion": "Baveno VII alienta su uso cuando hay indicación: bajan la presión portal y mejoran la sobrevida."
+    },
+    {
+     "texto": "Simvastatina 40 mg/día, igual que sin cirrosis",
+     "explicacion": "En Child-Pugh B y C se usan dosis menores."
+    },
+    {
+     "texto": "Solo usar estatinas en Child-Pugh A",
+     "explicacion": "Se pueden usar en Child B con dosis reducida; en Child C su uso es más restrictivo."
+    },
+    {
+     "texto": "Cambiar a ezetimiba por riesgo de hepatotoxicidad",
+     "explicacion": "No es lo que recomienda la guía; la estatina tiene beneficio en cirrosis."
+    },
+    {
+     "texto": "Simvastatina máximo 20 mg/día con vigilancia de toxicidad",
+     "explicacion": "Correcta. En Child-Pugh B y C la dosis es menor (simvastatina hasta 20 mg/día) con control de toxicidad muscular y hepática."
+    }
+   ],
+   "correcta": 4,
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 4.1 y 4.2",
+    "respaldo": "Las estatinas deben alentarse en cirrosis con indicación aprobada. En Child-Pugh B y C se usan en dosis menor (simvastatina hasta 20 mg/día), vigilando de cerca la toxicidad muscular y hepática.",
+    "cita": "statins should be used at a lower dose (simvastatin at max. 20 mg/d) and patients should be followed closely",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "Child B-C: simvastatina hasta 20 mg/día y vigilar músculo e hígado."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-05",
+   "enunciado": "Mujer de 71 años con fibrilación auricular y cirrosis alcohólica Child-Pugh C (11 puntos), con indicación de anticoagulación. Según Baveno VII, respecto de los anticoagulantes orales directos:",
+   "alternativas": [
+    {
+     "texto": "No se recomiendan fuera de protocolos de estudio",
+     "explicacion": "Correcta. Son tan seguros como sin cirrosis en Child A y B, pero en Child C no se recomiendan fuera de estudios."
+    },
+    {
+     "texto": "Son de elección porque no requieren control de INR",
+     "explicacion": "En Child-Pugh C no hay datos suficientes de seguridad; no se recomiendan fuera de estudios."
+    },
+    {
+     "texto": "Pueden usarse con la mitad de la dosis habitual",
+     "explicacion": "La guía no propone ajuste de dosis para Child C; simplemente no los recomienda."
+    },
+    {
+     "texto": "Están contraindicados en cualquier cirrosis",
+     "explicacion": "En Child A y B son tan seguros y eficaces como en personas sin cirrosis."
+    },
+    {
+     "texto": "Se prefieren a la heparina de bajo peso molecular",
+     "explicacion": "No hay respaldo para preferirlos en Child-Pugh C."
+    }
+   ],
+   "correcta": 0,
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 4.11 y 4.12",
+    "respaldo": "Los anticoagulantes orales directos son tan seguros y eficaces en Child-Pugh A y B como sin cirrosis para prevenir eventos cardiovasculares; en Child-Pugh C no se recomiendan fuera de protocolos de estudio.",
+    "cita": "DOACs are not recommended in patients with Child-Pugh C cirrhosis outside study protocols",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "ACOD: sí en Child A y B; no en Child C fuera de estudios."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-06",
+   "enunciado": "Según Baveno VII, ¿cuál de los siguientes eventos define la descompensación de un paciente con cirrosis compensada?",
+   "alternativas": [
+    {
+     "texto": "Ascitis mínima detectada solo en la ecografía",
+     "explicacion": "No hay datos suficientes para considerarla descompensación; se exige ascitis clínica."
+    },
+    {
+     "texto": "Encefalopatía hepática mínima en pruebas psicométricas",
+     "explicacion": "La encefalopatía mínima no está validada como evento de descompensación."
+    },
+    {
+     "texto": "Ictericia aislada en una etiología no colestásica",
+     "explicacion": "Su significado (descompensación o daño hepático sobreagregado) requiere más estudio."
+    },
+    {
+     "texto": "Encefalopatía hepática manifiesta grado II de West Haven",
+     "explicacion": "Correcta. Ascitis clínica, encefalopatía manifiesta (West Haven ≥II) y hemorragia variceal definen la descompensación."
+    },
+    {
+     "texto": "Anemia por sangrado oculto de gastropatía hipertensiva",
+     "explicacion": "No hay datos suficientes para considerar el sangrado oculto por gastropatía como descompensación."
+    }
+   ],
+   "correcta": 3,
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 5.4, 5.6 y 5.7",
+    "respaldo": "Los eventos que definen la descompensación son la ascitis clínica (o derrame pleural con GASA >1,1 g/dL), la encefalopatía hepática manifiesta (West Haven grado II o más) y la hemorragia variceal.",
+    "cita": "overt hepatic encephalopathy (West Haven grade ≥II) and variceal bleeding",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "Descompensación: ascitis clínica, EH manifiesta (West Haven ≥II) o hemorragia variceal."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-07",
+   "enunciado": "Mujer de 55 años con diabetes tipo 2 y esteatosis en la ecografía, controlada en atención primaria. Según EASL 2021, ¿qué valor de FIB-4 permite descartar fibrosis avanzada sin más estudio?",
+   "alternativas": [
+    {
+     "texto": "FIB-4 <3,25",
+     "explicacion": "3,25 es el corte de alta especificidad (para sospechar fibrosis avanzada), no el de exclusión."
+    },
+    {
+     "texto": "FIB-4 <2,67",
+     "explicacion": "Ese valor aparece en Baveno VII como marcador que complementa una elastografía ≥10 kPa, no como corte de exclusión."
+    },
+    {
+     "texto": "FIB-4 <1,3",
+     "explicacion": "Correcta. Bajo 1,3 se descarta fibrosis avanzada; con 1,3 o más sigue elastografía o un test sérico patentado."
+    },
+    {
+     "texto": "FIB-4 <0,8",
+     "explicacion": "No es un corte propuesto por la guía."
+    },
+    {
+     "texto": "FIB-4 <2,0",
+     "explicacion": "2,0 se propuso como corte de exclusión solo en mayores de 65 años y aún requiere validación externa."
+    }
+   ],
+   "correcta": 2,
+   "fuente": {
+    "ref": "easlnit2021",
+    "seccion": "Recomendaciones en MASLD (Fig. 1)",
+    "respaldo": "En MASLD, un FIB-4 <1,3 permite descartar fibrosis avanzada; con FIB-4 sobre 1,3 se debe usar elastografía o un test sérico patentado para confirmar o descartar.",
+    "cita": "Upon referral of a patient with FIB-4 over 1.3, the use of TE and/or patented serum tests",
+    "enlace": "https://easl.eu/wp-content/uploads/2021/06/EASL-Clinical-Practice-Guidelines-on-non-invasive-tests-for-evaluation-of-liver-disease-severity-and-prognosis-%E2%80%93-2021-update.pdf#page=12"
+   },
+   "puntoClave": "FIB-4 <1,3 descarta fibrosis avanzada; ≥1,3 → elastografía."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-08",
+   "enunciado": "Hombre de 57 años con cirrosis alcohólica que se descompensó con ascitis hace 2 años. Abstinente hace 18 meses, sin ascitis ni diuréticos hace 14 meses, con albúmina, INR y bilirrubina normalizadas. Usa carvedilol 12,5 mg/día. ¿Qué corresponde con el carvedilol?",
+   "alternativas": [
+    {
+     "texto": "Suspenderlo, porque cumple criterios de recompensación",
+     "explicacion": "La recompensación no implica que la HTPCS se haya resuelto."
+    },
+    {
+     "texto": "Mantenerlo, salvo que se demuestre que la HTPCS se resolvió",
+     "explicacion": "Correcta. La HTPCS puede persistir pese a la recompensación, por lo que el BBNS no se suspende salvo que esta se resuelva."
+    },
+    {
+     "texto": "Cambiarlo a propranolol con meta de FC 55-60 lpm",
+     "explicacion": "No hay motivo para cambiar de fármaco; carvedilol es el preferido."
+    },
+    {
+     "texto": "Suspenderlo si las plaquetas superan 150.000/mm³",
+     "explicacion": "Las plaquetas solas no demuestran la resolución de la HTPCS."
+    },
+    {
+     "texto": "Reemplazarlo por ligadura endoscópica programada",
+     "explicacion": "La ligadura no previene la ascitis ni la encefalopatía; se reserva para quien no tolera BBNS."
+    }
+   ],
+   "correcta": 1,
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 7.23 y 7.24",
+    "respaldo": "La recompensación exige suprimir la causa, 12 meses sin ascitis, encefalopatía ni hemorragia sin tratamiento, y mejoría estable de la función hepática. Como la HTPCS puede persistir, los BBNS no se suspenden salvo que se resuelva.",
+    "cita": "Because CSPH may persist despite recompensation, NSBBs should not be discontinued unless CSPH resolves",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "Recompensado: mantener BBNS mientras no se demuestre resolución de la HTPCS."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-p01",
+   "estilo": "prueba",
+   "enunciado": "Hombre de 54 años, ex bebedor (abstinente hace 1 año), IMC 27. Derivado desde el consultorio por FIB-4 de 2,9. Sin antecedentes de ascitis, hemorragia ni encefalopatía. Examen: eritema palmar, sin ascitis. Plaquetas 118.000/mm³, bilirrubina 1,1 mg/dL, albúmina 3,9 g/dL. Elastografía de transición: 27 kPa. Sin contraindicaciones para betabloqueadores. La conducta más adecuada es:",
+   "alternativas": [
+    {
+     "texto": "Endoscopía de tamizaje y decidir según las várices",
+     "explicacion": "Si recibirá BBNS para prevenir la descompensación, la endoscopía no cambia el manejo."
+    },
+    {
+     "texto": "Iniciar carvedilol, sin endoscopía de tamizaje",
+     "explicacion": "Correcta. ET ≥25 kPa en etiología alcohólica confirma HTPCS; corresponde BBNS (de preferencia carvedilol) y la endoscopía no es necesaria."
+    },
+    {
+     "texto": "Medir el GPVH antes de iniciar tratamiento",
+     "explicacion": "La decisión de usar BBNS no depende de medir el GPVH."
+    },
+    {
+     "texto": "Repetir elastografía y plaquetas en 12 meses",
+     "explicacion": "Ese seguimiento corresponde a quien no tiene HTPCS; aquí está confirmada."
+    }
+   ],
+   "correcta": 1,
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 2.16, 5.15 y 5.17",
+    "respaldo": "Con ET ≥25 kPa se confirma HTPCS en cACLD viral, alcohólica o MASH sin obesidad. Los pacientes con cirrosis compensada que reciben BBNS para prevenir la descompensación no necesitan endoscopía de tamizaje.",
+    "cita": "Patients with compensated cirrhosis who are on NSBBs for the prevention of decompensation do not need a screening endoscopy",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "HTPCS confirmada sin contraindicación: carvedilol directo, sin endoscopía de tamizaje."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-p02",
+   "estilo": "prueba",
+   "enunciado": "Mujer de 61 años con hepatitis B en tratamiento con tenofovir (carga viral indetectable) y asma grave con broncoespasmo previo por betabloqueador. Derivada desde el policlínico de broncopulmonar. Sin ascitis ni encefalopatía. Plaquetas 135.000/mm³, albúmina 3,8 g/dL. Elastografía de transición: 22 kPa. ¿Qué examen corresponde solicitar?",
+   "alternativas": [
+    {
+     "texto": "Gradiente de presión venosa hepática",
+     "explicacion": "No es necesario: la indicación de tamizaje se define con elastografía y plaquetas."
+    },
+    {
+     "texto": "Repetir elastografía y plaquetas en 12 meses",
+     "explicacion": "Ese control anual es para quien no cumple criterios; ella tiene ET ≥20 kPa y plaquetas ≤150.000/mm³."
+    },
+    {
+     "texto": "Endoscopía digestiva alta",
+     "explicacion": "Correcta. Si no puede recibir BBNS y tiene ET ≥20 kPa o plaquetas ≤150.000/mm³, corresponde endoscopía de tamizaje y ligadura si hay várices de alto riesgo."
+    },
+    {
+     "texto": "Tomografía computada trifásica de abdomen",
+     "explicacion": "No se usa para decidir la prevención de la hemorragia variceal."
+    }
+   ],
+   "correcta": 2,
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 2.19 y 5.19",
+    "respaldo": "Los pacientes con cirrosis compensada que no pueden iniciar BBNS por contraindicación o intolerancia deben hacerse endoscopía de tamizaje si la ET es ≥20 kPa o las plaquetas ≤150.000; con várices de alto riesgo se indica ligadura.",
+    "cita": "who are not candidates for initiating NSBBs (contraindication/intolerance) for the prevention of decompensation should undergo an endoscopy for variceal screening",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "Sin BBNS posible: endoscopía si ET ≥20 kPa o plaquetas ≤150.000/mm³."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-p03",
+   "estilo": "prueba",
+   "enunciado": "Hombre de 47 años con hepatitis C tratada, respuesta viral sostenida hace 2 años. No bebe alcohol, IMC 24, sin diabetes. Antes del tratamiento: elastografía 16 kPa, sin várices. Su médico de atención primaria lo deriva para saber si sigue controles. Hoy: elastografía 9,5 kPa, plaquetas 190.000/mm³. La conducta más adecuada es:",
+   "alternativas": [
+    {
+     "texto": "Alta de toda vigilancia hepática",
+     "explicacion": "La vigilancia de hepatocarcinoma debe continuar en quien tuvo cACLD."
+    },
+    {
+     "texto": "Endoscopía cada 2 años de por vida",
+     "explicacion": "No tiene HTPCS y su riesgo de descompensación es despreciable."
+    },
+    {
+     "texto": "Elastografía y plaquetas anuales, con endoscopía si empeoran",
+     "explicacion": "Con ET <12 kPa y plaquetas >150.000/mm³ tras la RVS puede salir de la vigilancia de HTP."
+    },
+    {
+     "texto": "Alta de vigilancia de HTP, manteniendo la de hepatocarcinoma",
+     "explicacion": "Correcta. Con RVS, sin cofactores, ET <12 kPa y plaquetas >150.000/mm³ no tiene HTPCS; se suspende la vigilancia de HTP, pero no la de hepatocarcinoma."
+    }
+   ],
+   "correcta": 3,
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciado 3.7",
+    "respaldo": "En VHC con RVS, sin cofactores, con ET <12 kPa y plaquetas >150.000 mantenidas, los pacientes pueden salir de la vigilancia de HTP (elastografía y endoscopía) porque no tienen HTPCS; la vigilancia de hepatocarcinoma debe continuar.",
+    "cita": "can be discharged from portal hypertension surveillance (LSM and endoscopy), as they do not have CSPH",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "RVS + ET <12 kPa + plaquetas >150.000/mm³: fin de vigilancia de HTP, no de hepatocarcinoma."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-p04",
+   "estilo": "prueba",
+   "enunciado": "Hombre de 63 años con cirrosis alcohólica Child-Pugh B, ascitis controlada con diuréticos y carvedilol 12,5 mg/día. Consulta en urgencia por diarrea de 3 días. PA 84/50 mmHg (PAM 61 mmHg), FC 88 lpm. Creatinina 1,6 mg/dL (basal 0,9 mg/dL hace 1 semana). Sodio 131 mEq/L. Respecto del carvedilol, la conducta más adecuada es:",
+   "alternativas": [
+    {
+     "texto": "Reducir o suspender y reevaluar al recuperar la presión",
+     "explicacion": "Correcta. Con presión persistentemente baja o SHR-AKI se reduce o suspende; al normalizarse se puede reiniciar o retitular."
+    },
+    {
+     "texto": "Mantener la dosis, porque protege de la hemorragia variceal",
+     "explicacion": "Con PAS <90 mmHg, PAM <65 mmHg y lesión renal aguda el BBNS debe reducirse o suspenderse."
+    },
+    {
+     "texto": "Cambiar a propranolol con meta de FC 55-60 lpm",
+     "explicacion": "Cambiar de BBNS no resuelve la hipotensión; corresponde reducir o suspender."
+    },
+    {
+     "texto": "Suspender en forma definitiva y no reintroducir",
+     "explicacion": "La suspensión puede ser transitoria: se reinicia cuando la presión vuelve a su basal o se resuelve el SHR-AKI."
+    }
+   ],
+   "correcta": 0,
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciado 7.7",
+    "respaldo": "En pacientes con ascitis, los BBNS o el carvedilol se reducen o suspenden si la PAS se mantiene <90 mmHg, la PAM <65 mmHg o hay SHR-AKI; al recuperarse pueden reiniciarse o retitularse. Si sigue sin tolerarlos, se indica ligadura.",
+    "cita": "traditional NSBBs or carvedilol should be dose-reduced or discontinued in case of persistently low blood pressure",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "Ascitis + PAS <90, PAM <65 o SHR-AKI: reducir o suspender el BBNS, reiniciar al recuperarse."
+  }
+ ],
+ "ejercicios": [
+  {
+   "id": "gastro-cirrosis-hipertension-portal-e01",
+   "tipo": "vf",
+   "afirmacion": "Con elastografía de transición <10 kPa, el riesgo a 3 años de descompensación o muerte de causa hepática es de 1% o menos.",
+   "verdadero": true,
+   "explicacion": "Verdadero. Por eso un valor <10 kPa descarta cACLD si no hay otros signos clínicos o de imagen.",
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciado 2.5",
+    "respaldo": "Los pacientes con enfermedad hepática crónica y ET <10 kPa tienen un riesgo despreciable (≤1%) de descompensación y muerte hepática a 3 años.",
+    "cita": "Patients with chronic liver disease and an LSM <10 kPa by TE have a negligible 3-year risk (≤1%) of decompensation",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "ET <10 kPa: riesgo a 3 años ≤1%."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-e02",
+   "tipo": "vf",
+   "afirmacion": "En cirrosis compensada con HTP leve (GPVH 6-9 mmHg) se recomienda iniciar BBNS para prevenir la formación de várices.",
+   "verdadero": false,
+   "explicacion": "Falso. Sin HTPCS no hay indicación de BBNS: aún no hay circulación hiperdinámica y la respuesta es pobre.",
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciado 5.20",
+    "respaldo": "Por ahora no hay indicación de usar BBNS en pacientes sin HTPCS.",
+    "cita": "There is no indication at present to use NSBBs in patients without CSPH",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "Sin HTPCS no hay BBNS."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-e03",
+   "tipo": "vf",
+   "afirmacion": "En un paciente con cirrosis e indicación habitual de aspirina, Baveno VII no la desaconseja.",
+   "verdadero": true,
+   "explicacion": "Verdadero. Podría incluso reducir el riesgo de hepatocarcinoma, complicaciones hepáticas y muerte.",
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciado 4.3",
+    "respaldo": "No se debe desaconsejar la aspirina en cirrosis cuando hay una indicación aprobada, porque podría reducir hepatocarcinoma, complicaciones y muerte.",
+    "cita": "The use of aspirin should not be discouraged in patients with cirrhosis and an approved indication for aspirin",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "Aspirina con indicación: no se suspende por la cirrosis."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-e04",
+   "tipo": "vf",
+   "afirmacion": "Un primer resultado de elastografía ≥10 kPa basta para diagnosticar cACLD, sin necesidad de repetirlo ni complementarlo.",
+   "verdadero": false,
+   "explicacion": "Falso. La elastografía puede dar falsos positivos: se repite en ayunas o se complementa con un marcador sérico (FIB-4 ≥2,67, ELF ≥9,8).",
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciado 2.11",
+    "respaldo": "La elastografía puede dar falsos positivos; un valor inicial ≥10 kPa debe repetirse en ayunas o complementarse con un marcador sérico de fibrosis.",
+    "cita": "TE can lead to false positive results, therefore an index LSM ≥10 kPa should be repeated in fasting conditions",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "ET ≥10 kPa: repetir en ayunas o sumar FIB-4/ELF."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-e05",
+   "tipo": "cifra",
+   "texto": "En cACLD viral, alcohólica o por MASH sin obesidad, el punto de corte de elastografía de transición que basta para confirmar HTPCS es ≥ ___ kPa.",
+   "correcta": "25",
+   "distractores": [
+    "10",
+    "15",
+    "20"
+   ],
+   "explicacion": "Con ≥25 kPa la especificidad y el VPP para HTPCS superan 90%. Bajo 25 kPa se usa el modelo ANTICIPATE con las plaquetas.",
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciado 2.16",
+    "respaldo": "En cACLD viral, alcohólica y por MASH sin obesidad, una ET ≥25 kPa basta para confirmar HTPCS (especificidad y VPP >90%).",
+    "cita": "a LSM value by TE of ≥25 kPa is sufficient to rule in CSPH",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "ET ≥25 kPa confirma HTPCS."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-e06",
+   "tipo": "cifra",
+   "texto": "En candidatos a cirugía abdominal no hepática, el umbral de GPVH desde el cual aumenta la mortalidad a corto plazo tras la cirugía es ≥ ___ mmHg.",
+   "correcta": "16",
+   "distractores": [
+    "10",
+    "12",
+    "20"
+   ],
+   "explicacion": "El umbral de 16 mmHg es pronóstico quirúrgico; 10 mmHg define HTPCS y se asocia a descompensación tras resección por hepatocarcinoma.",
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 1.18 y 1.19",
+    "respaldo": "En candidatos a cirugía abdominal no hepática, un GPVH ≥16 mmHg se asocia a mayor mortalidad a corto plazo después de la cirugía.",
+    "cita": "a HVPG ≥16 mmHg is associated with an increased risk of short-term mortality after surgery",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "GPVH ≥16 mmHg: alto riesgo en cirugía abdominal no hepática."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-e07",
+   "tipo": "cifra",
+   "texto": "El descenso mínimo de la elastografía que se considera clínicamente significativo, con valor final <20 kPa, es ≥ ___ % (o cualquier caída a <10 kPa).",
+   "correcta": "20",
+   "distractores": [
+    "10",
+    "30",
+    "50"
+   ],
+   "explicacion": "Ese descenso se asocia a un riesgo mucho menor de descompensación y muerte de causa hepática.",
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciado 2.13",
+    "respaldo": "Un descenso clínicamente significativo de la elastografía es una caída ≥20% con valor <20 kPa, o cualquier caída a menos de 10 kPa.",
+    "cita": "can be defined as a decrease in LSM of ≥20% associated with LSM <20 kPa",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "Caída ≥20% con ET <20 kPa, o a <10 kPa: mejoría significativa."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-e08",
+   "tipo": "emparejar",
+   "instruccion": "Une cada hallazgo con su significado según Baveno VII.",
+   "pares": [
+    [
+     "Elastografía hepática <10 kPa",
+     "Descarta cACLD"
+    ],
+    [
+     "Elastografía esplénica >50 kPa",
+     "Confirma HTPCS en hepatitis viral"
+    ],
+    [
+     "GPVH ≥16 mmHg",
+     "Alto riesgo quirúrgico extrahepático"
+    ],
+    [
+     "Gradiente portal post-TIPS <12 mmHg",
+     "Meta hemodinámica del TIPS"
+    ]
+   ],
+   "explicacion": "La elastografía esplénica se validó en hepatitis viral (<21 kPa descarta y >50 kPa confirma HTPCS). Tras un TIPS por hemorragia, un gradiente <12 mmHg protege casi por completo del resangrado.",
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 1.19, 1.23, 2.4 y 2.21",
+    "respaldo": "La elastografía esplénica en cACLD viral descarta HTPCS bajo 21 kPa y la confirma sobre 50 kPa.",
+    "cita": "to rule out and rule in CSPH (SSM <21 kPa and SSM >50 kPa, respectively)",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "Bazo >50 kPa confirma HTPCS (viral); post-TIPS meta <12 mmHg."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-e09",
+   "tipo": "emparejar",
+   "instruccion": "Une cada situación con la recomendación de Baveno VII.",
+   "pares": [
+    [
+     "Estatina en Child-Pugh B",
+     "Dosis reducida y vigilancia"
+    ],
+    [
+     "Anticoagulante directo en Child-Pugh C",
+     "No recomendado fuera de estudios"
+    ],
+    [
+     "Aspirina con indicación habitual",
+     "No desaconsejar"
+    ],
+    [
+     "BBNS sin HTPCS",
+     "Sin indicación"
+    ]
+   ],
+   "explicacion": "Estatinas en Child B y C a dosis menor (simvastatina hasta 20 mg/día); en Child C su beneficio no está probado y el uso es más restrictivo.",
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 4.2, 4.3, 4.12 y 5.20",
+    "respaldo": "En Child-Pugh C el beneficio de las estatinas no está probado y su uso debe ser más restrictivo.",
+    "cita": "In Child-Pugh C cirrhosis the benefit of statins has not been proven yet and their use should be more restrictive",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "Child C: estatinas restringidas y sin anticoagulantes directos."
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-e10",
+   "tipo": "ordenar",
+   "instruccion": "Ordena la evaluación de un paciente con enfermedad hepática crónica y riesgo metabólico.",
+   "pasos": [
+    "Calcular FIB-4 en atención primaria",
+    "Elastografía si FIB-4 es 1,3 o más",
+    "Derivar a hepatología si elastografía ≥10 kPa",
+    "Evaluar HTPCS con elastografía y plaquetas",
+    "Iniciar carvedilol si hay HTPCS"
+   ],
+   "explicacion": "FIB-4 filtra en atención primaria; la elastografía define cACLD, que se deriva; con elastografía y plaquetas se estima la HTPCS, que indica BBNS.",
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 2.4, 2.6, 2.15-2.16 y 5.14",
+    "respaldo": "Los pacientes con cACLD deben derivarse a un especialista en hígado para completar el estudio.",
+    "cita": "Patients with cACLD should be referred to a liver disease specialist for further work-up",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "FIB-4 → elastografía → derivar → HTPCS → carvedilol."
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "gastro-cirrosis-hipertension-portal-t01",
+   "frente": "¿Qué mide el GPVH y cuál es su valor normal?",
+   "reverso": "Presión sinusoidal (enclavada menos libre); normal 3-5 mmHg.",
+   "ref": "aasld2017"
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-t02",
+   "frente": "¿Qué es la regla de 5 de la elastografía?",
+   "reverso": "10-15-20-25 kPa: riesgo creciente de descompensación y muerte hepática, en cualquier etiología.",
+   "ref": "baveno7"
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-t03",
+   "frente": "¿Cómo se dosifica el carvedilol en hipertensión portal?",
+   "reverso": "6,25 mg/día; a los 3 días 6,25 mg cada 12 h; máximo 12,5 mg/día; no se titula por FC.",
+   "ref": "aasld2017"
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-t04",
+   "frente": "¿Meta y dosis máxima del propranolol?",
+   "reverso": "FC de reposo 55-60 lpm con PAS ≥90 mmHg; máximo 320 mg/día sin ascitis y 160 mg/día con ascitis.",
+   "ref": "aasld2017"
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-t05",
+   "frente": "¿Cuándo endoscopía de tamizaje si no puede usar BBNS?",
+   "reverso": "Elastografía ≥20 kPa o plaquetas ≤150.000/mm³.",
+   "ref": "baveno7"
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-t06",
+   "frente": "¿Qué combinaciones dan riesgo de HTPCS ≥60% (ANTICIPATE)?",
+   "reverso": "ET 20-25 kPa con plaquetas <150.000/mm³, o ET 15-20 kPa con plaquetas <110.000/mm³.",
+   "ref": "baveno7"
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-t07",
+   "frente": "¿Qué exige la recompensación de la cirrosis?",
+   "reverso": "Causa suprimida; 12 meses sin ascitis, encefalopatía ni hemorragia sin tratamiento; mejoría estable de albúmina, INR y bilirrubina.",
+   "ref": "baveno7"
+  },
+  {
+   "id": "gastro-cirrosis-hipertension-portal-t08",
+   "frente": "Signos de HTP con GPVH <10 mmHg: ¿qué descartar?",
+   "reverso": "Trastorno vascular porto-sinusoidal.",
+   "ref": "baveno7"
+  }
+ ]
+}

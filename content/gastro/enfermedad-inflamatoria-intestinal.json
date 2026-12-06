@@ -1,0 +1,549 @@
+{
+  "id": "gastro-enfermedad-inflamatoria-intestinal",
+  "especialidad": "Gastroenterología",
+  "tema": "Enfermedad inflamatoria intestinal",
+  "orden": 11,
+  "fuentes": [
+    {
+      "id": "acguc2025",
+      "sociedad": "ACG",
+      "guia": "ACG Clinical Guideline Update: Ulcerative Colitis in Adults (Rubin DT et al., Am J Gastroenterol 2025;120(6):1187-1224)",
+      "anio": 2025,
+      "url": "https://doi.org/10.14309/ajg.0000000000003463"
+    },
+    {
+      "id": "acgcd2025",
+      "sociedad": "ACG",
+      "guia": "ACG Clinical Guideline: Management of Crohn's Disease in Adults (Lichtenstein GR et al., Am J Gastroenterol 2025;120(6):1225-1264)",
+      "anio": 2025,
+      "url": "https://doi.org/10.14309/ajg.0000000000003465"
+    },
+    {
+      "id": "bsg2019",
+      "sociedad": "BSG",
+      "guia": "British Society of Gastroenterology consensus guidelines on the management of inflammatory bowel disease in adults (Lamb CA et al., Gut 2019;68(Suppl 3):s1-s106)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6872448/"
+    },
+    {
+      "id": "bsg2025",
+      "sociedad": "BSG",
+      "guia": "Guías BSG 2025 de EII en adultos (Moran GW et al., Gut 2025;74(Suppl 2):s1-s101), según sus reseñas oficiales en Frontline Gastroenterology 2025: parte 1 Crohn y parte 2 colitis ulcerosa",
+      "anio": 2025,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7619136/"
+    },
+    {
+      "id": "lrs",
+      "sociedad": "Superintendencia de Salud / MINSAL (Chile)",
+      "guia": "Ley Ricarte Soto (Ley 20.850): fichas de cobertura de colitis ulcerosa moderada o grave refractaria y de enfermedad de Crohn grave refractaria",
+      "anio": 2025,
+      "url": "https://www.superdesalud.gob.cl/orientacion-en-salud/tratamiento-colitis-ulcerosa-moderada-o-grave-refractaria-al-tratamiento-de-primera-linea/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La enfermedad inflamatoria intestinal (EII) es una inflamación crónica e inmunomediada del intestino con dos formas principales. En la colitis ulcerosa (CU) la inflamación es continua, parte en el recto y se extiende hacia proximal; según Montreal es proctitis (E1), colitis izquierda hasta el ángulo esplénico (E2) o colitis extensa (E3). En la enfermedad de Crohn (EC) la inflamación es focal, asimétrica, transmural y granulomatosa, puede afectar cualquier segmento del tubo digestivo (sobre todo íleon terminal y colon) y deja zonas sanas entre lesiones. La transmuralidad explica las estenosis, fístulas, abscesos y la enfermedad perianal. El tabaco agrava la EC y acelera su recurrencia; en la CU, el cese reciente del tabaco, los AINE y las infecciones entéricas pueden precipitar una crisis. La EC suele ser progresiva: solo 20-30% tiene un curso no progresivo.",
+      "esquema": [
+        "Predisposición más gatillos ambientales: tabaco (EC), cese del tabaco (CU), AINE, infecciones entéricas",
+        "CU: inflamación mucosa continua desde el recto; EC: inflamación transmural, en parches, en cualquier segmento",
+        "CU: diarrea con sangre, urgencia y colitis grave aguda; EC: dolor, diarrea, baja de peso, estenosis, fístulas y abscesos"
+      ],
+      "fuente": ["acgcd2025", "acguc2025"],
+      "seccion": "ACG CD 2025: Diagnosis y Natural history; ACG UC 2025: Diagnosis, assessment"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Sospechar CU ante hematoquecia, más deposiciones, urgencia, tenesmo o mucus. Sospechar EC ante dolor abdominal, diarrea, fatiga y baja de peso; también fiebre, anemia, fístulas recurrentes o manifestaciones extraintestinales.",
+        "Excluir infección al diagnóstico y en cada crisis, incluido Clostridioides difficile (recomendación fuerte ACG).",
+        "La ileocolonoscopía con intubación del íleon y biopsias de zonas afectadas y sanas confirma el diagnóstico. En colitis grave basta una rectosigmoidoscopía con biopsias por el riesgo de perforación.",
+        "Favorecen EC sobre CU: compromiso discontinuo, recto respetado, úlceras profundas o lineales, estenosis, fístulas e inflamación granulomatosa. Los granulomas aparecen en hasta 33% de las EC: ayudan, pero no son necesarios.",
+        "La serología (pANCA, ASCA) no sirve para confirmar ni descartar CU, ni la genética para diagnosticar EC.",
+        "Colitis grave aguda (Truelove-Witts modificado, BSG): más de 6 deposiciones con sangre al día y al menos uno de T >37,8 °C, FC >90/min, Hb <10,5 g/dL o PCR >30 mg/L. Requiere hospitalización.",
+        "EC con alto riesgo de progresión: diagnóstico a edad joven, compromiso extenso, ileal o ileocolónico, perianal o rectal grave, manifestaciones extraintestinales al diagnóstico y fenotipo penetrante o estenosante."
+      ],
+      "fuente": ["acguc2025", "acgcd2025", "bsg2019"],
+      "seccion": "ACG UC 2025: Diagnosis, assessment, monitoring; ACG CD 2025: Key concepts 1-7; BSG 2019: Statement 15"
+    },
+    "estudio": {
+      "puntos": [
+        "Laboratorio inicial: inflamación, anemia, deshidratación y desnutrición. La albúmina baja se asocia a más hospitalizaciones, más cirugía y menor respuesta al tratamiento.",
+        "Calprotectina fecal (BSG 2019): el valor normal es <50 µg/g y tiene alto valor predictivo negativo; el corte para pedir colonoscopía suele estar entre 100 y 250 µg/g según el laboratorio. La ACG 2025 usa >50-100 µg/g para separar inflamación de causas no inflamatorias. No distingue EII de gastroenteritis aguda ni descarta cáncer.",
+        "EC: estudiar el intestino delgado en todos los casos. Preferir enteroRM en menores de 35 años o si se necesitarán controles seriados; la enteroTC es comparable. La endoscopía alta se pide solo con síntomas altos. Ante síntomas obstructivos, evaluar permeabilidad antes de una cápsula.",
+        "Sospecha de absceso: imagen de abdomen y pelvis. Enfermedad perianal: RM de pelvis o endosonografía.",
+        "Antes de biológicos: buscar TBC latente y activa (IGRA preferido si hay vacuna BCG) y VHB (HBsAg, anti-HBc, anti-HBs). La BSG suma VHC, VIH e IgG para varicela. Medir TPMT antes de usar tiopurinas."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Estudio de deposiciones y C. difficile", "Excluir infección al diagnóstico y en toda crisis"],
+          ["Calprotectina fecal", "<50 µg/g normal; sobre 100-250 µg/g, colonoscopía"],
+          ["PCR, hemograma y albúmina", "Gravedad y pronóstico; albúmina baja predice peor respuesta"],
+          ["Ileocolonoscopía con biopsias", "Diagnóstico, extensión (Montreal) y gravedad endoscópica (Mayo)"],
+          ["EnteroRM o enteroTC", "Compromiso de intestino delgado en EC"],
+          ["Rectosigmoidoscopía en colitis grave", "Gravedad y biopsias para CMV, idealmente en 24 h (máximo 72 h)"],
+          ["IGRA o PPD, HBsAg, anti-HBc, anti-HBs", "Tamizaje antes de anti-TNF y otros biológicos"]
+        ]
+      },
+      "fuente": ["acguc2025", "acgcd2025", "bsg2019"],
+      "seccion": "ACG UC 2025: Diagnosis; ACG CD 2025: Laboratory, imaging y Preventive care; BSG 2019: Statement 111 y sección 9"
+    },
+    "tratamiento": {
+      "puntos": [
+        "CU, proctitis leve-moderada: mesalazina rectal 1 g/día para inducir y mantener.",
+        "CU izquierda leve-moderada: enemas de mesalazina ≥1 g/día más mesalazina oral ≥2 g/día. La mesalazina rectal se prefiere al corticoide rectal.",
+        "CU extensa leve-moderada: mesalazina oral ≥2 g/día. Sin respuesta: agregar budesonida MMX 9 mg/día o usar corticoide sistémico oral. Mantener con mesalazina oral ≥1,5 g/día. Los corticoides (sistémicos, budesonida o tópicos) nunca se usan para mantener.",
+        "CU moderada-grave: corticoide oral para inducir; tiopurina para mantener la remisión lograda con corticoides. No usar tiopurinas ni metotrexato solos para inducir. Terapias avanzadas: infliximab (anti-TNF preferido, combinado con tiopurina), adalimumab, golimumab, vedolizumab, ustekinumab, anti-IL-23, tofacitinib, upadacitinib, ozanimod y etrasimod. Se mantiene con el mismo fármaco que indujo.",
+        "Colitis grave aguda: hospitalizar, descartar C. difficile, rectosigmoidoscopía con biopsias para CMV, tromboprofilaxis farmacológica y metilprednisolona 60 mg/día o hidrocortisona 100 mg 3-4 veces al día EV. No usar antibióticos de amplio espectro de rutina ni nutrición parenteral como reposo intestinal. Evitar AINE, opioides y anticolinérgicos. Evaluar megacolon tóxico.",
+        "Sin respuesta al día 3 de corticoide EV (Oxford: >8 deposiciones, o 3-8 con PCR >45 mg/L): rescate con infliximab o ciclosporina e interconsulta a cirugía. Con albúmina <2,5 g/dL, considerar intensificar el infliximab. Sin respuesta a los 7 días del rescate, o con megacolon tóxico, perforación o hemorragia grave: colectomía subtotal con ileostomía.",
+        "EC: la mesalazina oral no se recomienda ni para inducir ni para mantener. EC ileocecal leve-moderada: budesonida de liberación ileal 9 mg/día para inducir, no para mantener.",
+        "EC moderada-grave: corticoide oral solo como inducción breve. Tiopurinas no sirven para inducir; se pueden usar para mantener tras corticoides, al igual que metotrexato hasta 25 mg semanal IM o SC. Anti-TNF (infliximab, adalimumab) para inducir y mantener; infliximab combinado con tiopurina. Otras: ustekinumab, risankizumab, mirikizumab, guselkumab, vedolizumab y upadacitinib (tras anti-TNF). La ACG no exige fracasar con terapia convencional antes de una avanzada, y la BSG 2025 apoya infliximab precoz con inmunomodulador.",
+        "EC perianal fistulizante: infliximab (recomendación fuerte); drenar abscesos y dejar setón antes de la terapia avanzada; asociar antibióticos. Absceso intraabdominal >2 cm: antibióticos y drenaje, suspendiendo la inmunosupresión hasta drenarlo. Indicar dejar de fumar.",
+        "Chile, Ley Ricarte Soto (solo cubre el fármaco; postula el gastroenterólogo o coloproctólogo y valida un comité de expertos): en CU grave hospitalizada con crisis corticorrefractaria, infliximab con inicio en 3 días; en CU moderada inmunorrefractaria del adulto, adalimumab o golimumab en 30 días. En EC grave con fracaso a corticoides e inmunosupresores, o con fístulas perianales complejas, infliximab o adalimumab (7 días si está hospitalizado, 30 días si no)."
+      ],
+      "algoritmo": [
+        { "paso": "Colitis grave aguda (Truelove-Witts): hospitalizar, descartar C. difficile, rectosigmoidoscopía con biopsias (CMV) y tromboprofilaxis" },
+        { "paso": "Metilprednisolona 60 mg/día o hidrocortisona 100 mg 3-4 veces al día EV" },
+        { "si": "Al día 3: >8 deposiciones, o 3-8 con PCR >45 mg/L", "entonces": "Rescate con infliximab o ciclosporina e interconsulta a cirugía", "sino": "Pasar a corticoide oral y planificar la mantención" },
+        { "si": "Sin respuesta a los 7 días del rescate, o megacolon tóxico, perforación o hemorragia grave", "entonces": "Colectomía subtotal con ileostomía", "sino": "Mantener con infliximab si respondió a él; tras ciclosporina, tiopurina o vedolizumab" }
+      ],
+      "fuente": ["acguc2025", "acgcd2025", "bsg2019", "bsg2025", "lrs"],
+      "seccion": "ACG UC 2025: recomendaciones 6-45 y Hospitalized patient with ASUC; ACG CD 2025: recomendaciones 3-35; BSG 2019: Statements 15-20; Superintendencia de Salud: fichas Ley Ricarte Soto"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Meta en CU: mejoría endoscópica (Mayo endoscópico 0-1) para lograr remisión sostenida sin corticoides y evitar hospitalizaciones y cirugía.",
+        "En EC los síntomas no reflejan bien la inflamación: evaluar periódicamente con endoscopía o imágenes para no sub- ni sobretratar.",
+        "Calprotectina fecal para evaluar la respuesta, la sospecha de recaída y durante la mantención (ACG, recomendación fuerte). Según la BSG 2025, <100 µg/g puede corresponder a remisión endoscópica y >200 µg/g justifica considerar una nueva colonoscopía.",
+        "CU leve-moderada: reevaluar la respuesta a la inducción dentro de 8 semanas.",
+        "Pérdida de respuesta a anti-TNF: medir niveles valle y anticuerpos antifármaco para decidir entre optimizar o cambiar de mecanismo.",
+        "EC operada: colonoscopía a los 6-12 meses. Tras resección de intestino delgado se sugiere metronidazol 1-2 g/día. En alto riesgo de recurrencia (tabaquismo, enfermedad penetrante, más de una resección), anti-TNF profiláctico (recomendación fuerte) o vedolizumab.",
+        "Vigilancia endoscópica de cáncer colorrectal en colitis de Crohn; el riesgo aumenta con la duración, la extensión, la colangitis esclerosante primaria, los antecedentes familiares y la inflamación persistente.",
+        "Tamizar ansiedad y depresión en controles."
+      ],
+      "fuente": ["acguc2025", "acgcd2025", "bsg2025"],
+      "seccion": "ACG UC 2025: recomendaciones 4-5 y key concepts 17-19; ACG CD 2025: key concepts 9 y 17, recomendaciones 2, 30-34; BSG 2025 (reseña colitis ulcerosa)"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-01",
+      "enunciado": "En un paciente con inflamación limitada al colon, ¿cuál de los siguientes hallazgos orienta más a enfermedad de Crohn que a colitis ulcerosa?",
+      "alternativas": [
+        { "texto": "Inflamación continua desde el recto hasta el ángulo esplénico", "explicacion": "Es el patrón típico de la colitis ulcerosa izquierda." },
+        { "texto": "pANCA positivo con ASCA negativo", "explicacion": "La serología no se usa para establecer ni descartar el diagnóstico de CU." },
+        { "texto": "Friabilidad mucosa y pérdida del patrón vascular", "explicacion": "Son signos endoscópicos de inflamación propios de la CU." },
+        { "texto": "Recto respetado con zonas sanas entre úlceras profundas", "explicacion": "Correcta. Las áreas salteadas, el recto respetado y las úlceras profundas o lineales orientan a EC." },
+        { "texto": "Elevación de la PCR y de la calprotectina fecal", "explicacion": "Indican inflamación, pero no distinguen entre CU y EC." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "acgcd2025",
+        "seccion": "Diagnosis",
+        "respaldo": "Distinguir EC de CU cuando la inflamación se limita al colon puede ser difícil; orientan a EC el compromiso discontinuo con áreas salteadas, el recto respetado, las úlceras profundas, lineales o serpiginosas, las estenosis, las fístulas y la inflamación granulomatosa.",
+        "cita": "clues to the diagnosis include discontinuous involvement with skip areas, sparing of the rectum, deep/linear/serpiginous ulcers of the colon",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003465~acg-clinical-guideline-management-of-crohns-disease-in"
+      },
+      "puntoClave": "Recto respetado, lesiones salteadas, úlceras profundas, fístulas o granulomas: pensar en Crohn."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-02",
+      "enunciado": "Según los criterios de Truelove-Witts modificados de la BSG, ¿cuál de estos pacientes con colitis ulcerosa tiene una colitis grave aguda?",
+      "alternativas": [
+        { "texto": "5 deposiciones con sangre, FC 110/min y PCR 60 mg/L", "explicacion": "Tiene toxicidad sistémica, pero no supera las 6 deposiciones con sangre al día." },
+        { "texto": "8 deposiciones con sangre, T 37,2 °C, FC 84/min, Hb 12,8 g/dL y PCR 12 mg/L", "explicacion": "Supera las 6 deposiciones, pero no tiene ningún signo de toxicidad sistémica." },
+        { "texto": "8 deposiciones con sangre y Hb 9,9 g/dL, con temperatura y FC normales", "explicacion": "Correcta. Más de 6 deposiciones con sangre más un criterio sistémico (Hb <10,5 g/dL) definen colitis grave aguda." },
+        { "texto": "10 deposiciones sin sangre, FC 95/min y PCR 40 mg/L", "explicacion": "El criterio exige deposiciones con sangre; esta presentación obliga a buscar otras causas." },
+        { "texto": "4 deposiciones con sangre, T 38,2 °C y PCR 50 mg/L", "explicacion": "Hay fiebre y PCR alta, pero el número de deposiciones no alcanza el umbral." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "bsg2019",
+        "seccion": "Statement 15",
+        "respaldo": "La colitis ulcerosa grave aguda se define por más de 6 deposiciones con sangre al día y toxicidad sistémica con al menos uno de: temperatura >37,8 °C, pulso >90/min, hemoglobina <105 g/L o PCR >30 mg/L, y requiere hospitalización.",
+        "cita": "defined by the modified Truelove and Witts criteria as >6 bloody stools per day and systemic toxicity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6872448/"
+      },
+      "puntoClave": "Colitis grave aguda: >6 deposiciones con sangre más T >37,8, FC >90, Hb <10,5 o PCR >30 mg/L."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-03",
+      "enunciado": "En un paciente hospitalizado por colitis ulcerosa grave aguda, ¿cuál es el tratamiento de inducción inicial que recomienda la ACG 2025?",
+      "alternativas": [
+        { "texto": "Prednisona 20 mg/día oral", "explicacion": "Dosis y vía insuficientes para una colitis grave hospitalizada." },
+        { "texto": "Budesonida MMX 9 mg/día oral", "explicacion": "La budesonida MMX es para CU leve a moderada, no para la colitis grave aguda." },
+        { "texto": "Mesalazina oral 4,8 g/día más enemas de mesalazina 1 g/día", "explicacion": "La mesalazina no es tratamiento de la colitis grave aguda." },
+        { "texto": "Metilprednisolona 1 g/día EV en pulsos por 3 días", "explicacion": "Los pulsos no son el esquema recomendado; la dosis total recomendada es 60 mg/día." },
+        { "texto": "Metilprednisolona 60 mg/día EV", "explicacion": "Correcta. Es el esquema de corticoide EV recomendado para inducir remisión en la colitis grave aguda; la alternativa equivalente es hidrocortisona 100 mg EV 3 a 4 veces al día." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "acguc2025",
+        "seccion": "Management of the hospitalized patient with acute severe UC",
+        "respaldo": "En la colitis ulcerosa grave aguda se recomienda un total de 60 mg/día de metilprednisolona o hidrocortisona 100 mg 3 o 4 veces al día para inducir remisión.",
+        "cita": "we recommend a total of 60 mg/d of methylprednisolone or hydrocortisone 100 mg 3 or 4 times per day",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003463~acg-clinical-guideline-update-ulcerative-colitis-in-adults"
+      },
+      "puntoClave": "Colitis grave aguda: metilprednisolona 60 mg/día o hidrocortisona 100 mg c/6-8 h EV."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-04",
+      "enunciado": "Hombre de 30 años con enfermedad de Crohn de colon leve a moderada. Según la ACG 2025, ¿qué lugar tiene la mesalazina oral?",
+      "alternativas": [
+        { "texto": "No se recomienda ni para inducir ni para mantener la remisión", "explicacion": "Correcta. La ACG recomienda en contra de la mesalazina oral en EC leve a moderada." },
+        { "texto": "Es de primera línea solo en la EC de colon", "explicacion": "Error frecuente: la recomendación en contra no distingue localización." },
+        { "texto": "Sirve para inducir, pero no para mantener", "explicacion": "No fue más eficaz que placebo para inducir remisión ni curar la mucosa." },
+        { "texto": "Sirve para mantener la remisión inducida por corticoides", "explicacion": "Los metaanálisis muestran beneficio menor de 10% en mantención; no se recomienda." },
+        { "texto": "Se usa combinada con budesonida en la EC ileocecal", "explicacion": "En EC ileocecal leve a moderada se usa budesonida de liberación ileal sola." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "acgcd2025",
+        "seccion": "Recomendación 4",
+        "respaldo": "La ACG recomienda en contra del uso de mesalazina oral para inducir o mantener la remisión en EC leve a moderadamente activa.",
+        "cita": "We recommend against the use of oral mesalamine for induction or maintenance in patients with mildly to moderately active CD",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003465~acg-clinical-guideline-management-of-crohns-disease-in"
+      },
+      "puntoClave": "Mesalazina oral: útil en CU, no en Crohn."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-05",
+      "enunciado": "Según la BSG 2019, en un adulto joven con diarrea crónica en atención primaria en que se sospecha EII o síndrome de intestino irritable, ¿cómo se usa la calprotectina fecal?",
+      "alternativas": [
+        { "texto": "Un valor <50 µg/g confirma síndrome de intestino irritable sin más estudio", "explicacion": "Un valor normal hace muy improbable la EII, pero el SII se diagnostica en forma positiva con criterios clínicos." },
+        { "texto": "Cualquier valor sobre 50 µg/g obliga a colonoscopía", "explicacion": "El valor predictivo positivo sobre el límite normal es bajo; se usa un umbral mayor para indicar colonoscopía." },
+        { "texto": "El corte para colonoscopía es local, en general 100-250 µg/g", "explicacion": "Correcta. Un umbral mayor que el normal mejora el valor predictivo positivo sin perder mucho valor predictivo negativo." },
+        { "texto": "Reemplaza a la colonoscopía si el paciente tiene rectorragia", "explicacion": "Con diarrea con sangre se requiere rectosigmoidoscopía independiente de la calprotectina." },
+        { "texto": "Sirve para descartar cáncer colorrectal en mayores de 50 años", "explicacion": "No es suficientemente sensible para excluir adenomas avanzados ni cáncer." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "bsg2019",
+        "seccion": "Statement 111 (calprotectina fecal en atención primaria)",
+        "respaldo": "El valor normal de calprotectina es <50 µg/g con alto valor predictivo negativo. Como el valor predictivo positivo sobre ese nivel es bajo, se usa un umbral mayor para indicar colonoscopía, que se define localmente y suele estar entre 100 y 250 µg/g.",
+        "cita": "the exact cut-off prompting colonoscopy should be determined locally, but it is generally between 100 and 250 µg/g stool",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6872448/"
+      },
+      "puntoClave": "Calprotectina <50 µg/g: EII muy improbable; colonoscopía sobre un corte local de 100-250 µg/g."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-06",
+      "enunciado": "Mujer de 41 años con enfermedad de Crohn que iniciará anti-TNF. El tamizaje muestra HBsAg positivo. Según la ACG 2025, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "Iniciar el biológico y medir ADN viral cada 3 meses", "explicacion": "Con HBsAg positivo no basta monitorizar: hay riesgo de reactivación y falla hepática." },
+        { "texto": "Vacunar contra VHB antes del biológico", "explicacion": "La vacuna se indica en pacientes seronegativos, no en portadores de HBsAg." },
+        { "texto": "Iniciar antiviral antes de comenzar el biológico", "explicacion": "Correcta. En portadores de HBsAg se indica profilaxis antiviral antes de la terapia biológica." },
+        { "texto": "Contraindicar en forma definitiva todo biológico", "explicacion": "El biológico puede usarse una vez iniciada la profilaxis antiviral." },
+        { "texto": "Cambiar a corticoides en dosis altas mantenidas", "explicacion": "Los corticoides prolongados son dañinos y también inmunosuprimen." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "acgcd2025",
+        "seccion": "Preventive care: hepatitis B",
+        "respaldo": "Antes de la mayoría de las terapias avanzadas se debe tamizar VHB con HBsAg, anti-HBc y anti-HBs. Si el HBsAg es positivo, se inicia profilaxis antiviral antes de comenzar el biológico para evitar la reactivación.",
+        "cita": "antiviral prophylaxis should be initiated before starting the biologic therapy",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003465~acg-clinical-guideline-management-of-crohns-disease-in"
+      },
+      "puntoClave": "HBsAg positivo antes de un biológico: antiviral profiláctico antes de iniciarlo."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-07",
+      "enunciado": "Hombre de 26 años con enfermedad de Crohn y fístula perianal compleja, con un absceso perianal ya drenado y setón. ¿Qué fármaco tiene la recomendación más fuerte de la ACG 2025 para inducir remisión?",
+      "alternativas": [
+        { "texto": "Mesalazina oral", "explicacion": "No se recomienda en EC y no cierra fístulas." },
+        { "texto": "Budesonida de liberación ileal", "explicacion": "Es para EC ileocecal luminal leve a moderada." },
+        { "texto": "Vedolizumab", "explicacion": "Es una sugerencia con evidencia de muy baja calidad en EC perianal." },
+        { "texto": "Azatioprina en monoterapia", "explicacion": "Las tiopurinas no sirven para inducir remisión." },
+        { "texto": "Infliximab", "explicacion": "Correcta. Tiene recomendación fuerte, con ensayos aleatorizados de cierre de fístulas." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "acgcd2025",
+        "seccion": "Recomendación 24",
+        "respaldo": "Se recomienda infliximab para inducir remisión de la EC perianal fistulizante. Antes de la terapia avanzada se deben drenar los abscesos y dejar setones.",
+        "cita": "We recommend infliximab for induction of remission of perianal fistulizing CD",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003465~acg-clinical-guideline-management-of-crohns-disease-in"
+      },
+      "puntoClave": "Crohn perianal fistulizante: drenar y setón, luego infliximab."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-08",
+      "enunciado": "Según la Ley Ricarte Soto, ¿qué fármacos están cubiertos para un adulto con colitis ulcerosa moderada inmunorrefractaria?",
+      "alternativas": [
+        { "texto": "Solo infliximab", "explicacion": "El infliximab se garantiza en adultos con CU grave hospitalizada y crisis corticorrefractaria." },
+        { "texto": "Adalimumab o golimumab", "explicacion": "Correcta. Es la cobertura para el adulto con CU moderada inmunorrefractaria, con inicio dentro de 30 días." },
+        { "texto": "Vedolizumab o ustekinumab", "explicacion": "No forman parte de las prestaciones garantizadas para CU." },
+        { "texto": "Tofacitinib", "explicacion": "No está entre las prestaciones garantizadas para CU." },
+        { "texto": "Ciclosporina EV", "explicacion": "No es una prestación de alto costo de la ley." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "lrs",
+        "seccion": "Ficha Tratamiento Colitis Ulcerosa moderada o grave, refractaria al tratamiento de primera línea",
+        "respaldo": "La ley garantiza golimumab, adalimumab o infliximab. Infliximab se inicia en 3 días en CU grave hospitalizada con crisis corticorrefractaria; golimumab o adalimumab en 30 días en adultos con CU moderada inmunorrefractaria.",
+        "cita": "para administración de Golimumab o Adalimumab, en personas adultas con Colitis Ulcerosa Moderada inmunorefractaria",
+        "enlace": "https://www.superdesalud.gob.cl/orientacion-en-salud/tratamiento-colitis-ulcerosa-moderada-o-grave-refractaria-al-tratamiento-de-primera-linea/"
+      },
+      "puntoClave": "Ricarte Soto CU: infliximab en grave corticorrefractaria; adalimumab o golimumab en moderada inmunorrefractaria."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 27 años con colitis ulcerosa extensa en mesalazina oral. Consulta en urgencia por 5 días con 9 deposiciones diarias con sangre. FC 106/min, T 38,1 °C, PA 112/70 mmHg, abdomen sensible sin signos peritoneales. Hb 10,1 g/dL, PCR 92 mg/L, albúmina 3,1 g/dL. Radiografía de abdomen sin dilatación colónica. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Prednisona oral ambulatoria y control en 1 semana", "explicacion": "Cumple criterios de colitis grave aguda: requiere hospitalización y corticoide EV." },
+        { "texto": "Hospitalizar, descartar C. difficile, tromboprofilaxis y corticoide EV", "explicacion": "Correcta. Es el manejo inicial de la colitis grave aguda; la tromboprofilaxis farmacológica se indica pese a la rectorragia." },
+        { "texto": "Hospitalizar, antibióticos de amplio espectro y nutrición parenteral", "explicacion": "La ACG recomienda en contra de los antibióticos de rutina y de la nutrición parenteral como reposo intestinal." },
+        { "texto": "Colonoscopía total urgente antes de iniciar tratamiento", "explicacion": "En colitis grave basta una rectosigmoidoscopía con biopsias, por riesgo de perforación." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "acguc2025",
+        "seccion": "Management of the hospitalized patient with acute severe UC",
+        "respaldo": "En la colitis grave aguda se recomienda estudiar C. difficile, indicar profilaxis farmacológica de trombosis venosa, corticoide EV, y no usar antibióticos de amplio espectro de rutina ni nutrición parenteral como reposo intestinal.",
+        "cita": "In patients with ASUC, we recommend pharmacologic DVT prophylaxis as compared with no prophylaxis to prevent VTE",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003463~acg-clinical-guideline-update-ulcerative-colitis-in-adults"
+      },
+      "puntoClave": "Colitis grave aguda: hospitalizar, C. difficile, tromboprofilaxis y corticoide EV; sin antibióticos de rutina."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 33 años hospitalizada por colitis ulcerosa grave aguda. C. difficile negativo y biopsias sin CMV. Recibe metilprednisolona 60 mg/día EV. Al tercer día presenta 6 deposiciones con sangre, FC 92/min y afebril. PCR 58 mg/L (ingreso 110 mg/L), albúmina 2,9 g/dL. Radiografía de abdomen: colon transverso de 4,5 cm. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Mantener el corticoide EV y reevaluar la respuesta al día 7", "explicacion": "Con 3-8 deposiciones y PCR >45 mg/L al día 3, el riesgo de colectomía es alto; esperar retrasa el rescate." },
+        { "texto": "Colectomía subtotal de urgencia con ileostomía terminal", "explicacion": "No tiene megacolon, perforación ni hemorragia masiva; corresponde rescate médico primero." },
+        { "texto": "Agregar azatioprina y pasar a prednisona oral en dosis plena", "explicacion": "La azatioprina tarda meses en actuar y no rescata una crisis refractaria." },
+        { "texto": "Rescate con infliximab o ciclosporina e interconsulta a cirugía", "explicacion": "Correcta. Cumple el índice de Oxford de falla al día 3, por lo que corresponde terapia de rescate con evaluación quirúrgica." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "acguc2025",
+        "seccion": "Hospitalized patient with ASUC: summary of evidence",
+        "respaldo": "El índice de Oxford define falla al día 3 de corticoide EV como más de 8 deposiciones, o 3 a 8 deposiciones con PCR >45 mg/L, lo que predijo colectomía en 85% de los casos. Sin respuesta al día 3 se recomienda rescate con infliximab o ciclosporina.",
+        "cita": "or 3 to 8 bowel movements along with a CRP > 45 mg/L predicted colectomy in 85% of patients",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003463~acg-clinical-guideline-update-ulcerative-colitis-in-adults"
+      },
+      "puntoClave": "Día 3: >8 deposiciones, o 3-8 con PCR >45 mg/L, indica rescate con infliximab o ciclosporina."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 22 años derivado desde el consultorio por 5 meses de diarrea sin sangre, dolor en fosa ilíaca derecha y baja de 6 kg. Sin síntomas obstructivos. Calprotectina fecal 520 µg/g. Ileocolonoscopía: úlceras lineales en íleon terminal con colon y recto normales; biopsias con inflamación crónica y granulomas no caseificantes. ¿Qué examen solicita para evaluar la extensión?",
+      "alternativas": [
+        { "texto": "Enterorresonancia magnética", "explicacion": "Correcta. Se debe estudiar el intestino delgado, y en menores de 35 años se prefiere la RM por no irradiar." },
+        { "texto": "Tránsito intestinal con bario", "explicacion": "Tiene baja sensibilidad y especificidad; fue reemplazado por la enterografía." },
+        { "texto": "Anticuerpos ASCA y pANCA", "explicacion": "La serología no se usa para el diagnóstico ni para evaluar extensión." },
+        { "texto": "Endoscopía digestiva alta", "explicacion": "Se reserva para pacientes con síntomas digestivos altos." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "acgcd2025",
+        "seccion": "Key concepts 26, 29-31",
+        "respaldo": "La imagen de intestino delgado forma parte del estudio inicial de la EC. La enteroTC y la enteroRM son comparables, pero la RM se prefiere en menores de 35 años y en quienes necesitarán exámenes seriados.",
+        "cita": "magnetic resonance enterography should be used preferentially in young patients (younger than 35 years)",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003465~acg-clinical-guideline-management-of-crohns-disease-in"
+      },
+      "puntoClave": "Crohn: estudiar intestino delgado; enteroRM de preferencia en menores de 35 años."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 35 años con enfermedad de Crohn ileocolónica, corticodependiente pese a azatioprina en dosis plena. El gastroenterólogo indica infliximab. Vive en zona rural y recibió BCG al nacer. Radiografía de tórax normal hace 2 años. Antes de iniciar el anti-TNF, ¿qué examen corresponde solicitar?",
+      "alternativas": [
+        { "texto": "Actividad de TPMT", "explicacion": "Se mide antes de iniciar tiopurinas; ya usa azatioprina en dosis plena." },
+        { "texto": "Anticuerpos ASCA", "explicacion": "La serología no tiene rol diagnóstico ni pronóstico para decidir el biológico." },
+        { "texto": "IGRA y serología de virus hepatitis B", "explicacion": "Correcta. Antes de un anti-TNF hay que buscar TBC latente y activa (IGRA preferido si recibió BCG) y VHB." },
+        { "texto": "Colonoscopía de vigilancia de displasia", "explicacion": "La vigilancia no es requisito para iniciar el biológico." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "acgcd2025",
+        "seccion": "Preventive care: tuberculosis and hepatitis B screening",
+        "respaldo": "Antes de iniciar terapias avanzadas se debe estudiar TBC latente y activa y los factores de riesgo de exposición; el IGRA se prefiere en vacunados con BCG. También se tamiza VHB con HBsAg, anti-HBc y anti-HBs.",
+        "cita": "Testing for latent and active tuberculosis should be undertaken as well as assessment of patient risk factors for exposure",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003465~acg-clinical-guideline-management-of-crohns-disease-in"
+      },
+      "puntoClave": "Antes de anti-TNF: TBC (IGRA si hubo BCG) y VHB (HBsAg, anti-HBc, anti-HBs)."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-e01",
+      "tipo": "vf",
+      "afirmacion": "En la colitis ulcerosa grave aguda se recomiendan antibióticos de amplio espectro de rutina.",
+      "verdadero": false,
+      "explicacion": "Falso: la ACG recomienda en contra de su uso rutinario. Se usan solo si hay una infección demostrada o sospecha de toxicidad o perforación.",
+      "fuente": {
+        "ref": "acguc2025",
+        "seccion": "Management of the hospitalized patient with acute severe UC",
+        "respaldo": "La guía recomienda en contra del uso rutinario de antibióticos de amplio espectro en la colitis grave aguda.",
+        "cita": "We recommend against routine use of broad-spectrum antibiotics in the management of ASUC",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003463~acg-clinical-guideline-update-ulcerative-colitis-in-adults"
+      },
+      "puntoClave": "Colitis grave aguda: sin antibióticos de amplio espectro de rutina."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-e02",
+      "tipo": "vf",
+      "afirmacion": "El tabaquismo empeora la actividad de la enfermedad de Crohn y acelera su recurrencia.",
+      "verdadero": true,
+      "explicacion": "Verdadero: fumar aumenta la cirugía, las hospitalizaciones y el fenotipo penetrante; se debe aconsejar dejarlo.",
+      "fuente": {
+        "ref": "acgcd2025",
+        "seccion": "Key concept 36",
+        "respaldo": "Fumar exacerba la actividad de la EC y acelera la recurrencia; a los fumadores activos se les debe aconsejar dejar de fumar.",
+        "cita": "Cigarette smoking exacerbates disease activity and accelerates disease recurrence.",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003465~acg-clinical-guideline-management-of-crohns-disease-in"
+      },
+      "puntoClave": "El tabaco agrava la enfermedad de Crohn: indicar dejar de fumar."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-e03",
+      "tipo": "vf",
+      "afirmacion": "La budesonida MMX en dosis baja es una opción para mantener la remisión de la colitis ulcerosa.",
+      "verdadero": false,
+      "explicacion": "Falso: ningún corticoide (sistémico, budesonida MMX ni tópico) se recomienda para mantener la remisión en CU.",
+      "fuente": {
+        "ref": "acguc2025",
+        "seccion": "Recomendación 20",
+        "respaldo": "La ACG recomienda en contra de los corticoides sistémicos, la budesonida MMX y los corticoides tópicos para mantener la remisión en CU.",
+        "cita": "We recommend against systemic, budesonide MMX, or topical corticosteroids for maintenance of remission in patients with UC",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003463~acg-clinical-guideline-update-ulcerative-colitis-in-adults"
+      },
+      "puntoClave": "Corticoides: solo para inducir, nunca para mantener en CU."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-e04",
+      "tipo": "vf",
+      "afirmacion": "Antes de iniciar azatioprina o 6-mercaptopurina se recomienda medir la TPMT.",
+      "verdadero": true,
+      "explicacion": "Verdadero: la actividad de TPMT identifica a quienes tienen riesgo de toxicidad medular por tiopurinas.",
+      "fuente": {
+        "ref": "acgcd2025",
+        "seccion": "Recomendación 10",
+        "respaldo": "Se recomienda medir TPMT antes de usar por primera vez azatioprina o 6-mercaptopurina en EC.",
+        "cita": "We recommend TPMT testing before initial use of azathioprine or 6-mercaptopurine to treat patients with CD",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003465~acg-clinical-guideline-management-of-crohns-disease-in"
+      },
+      "puntoClave": "TPMT antes de la primera dosis de tiopurina."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-e05",
+      "tipo": "cifra",
+      "texto": "En la enfermedad de Crohn ileocecal leve a moderada, la budesonida de liberación ileal se indica en dosis de ___ mg/día para inducir remisión.",
+      "correcta": "9",
+      "distractores": ["3", "6", "12"],
+      "explicacion": "La ACG recomienda 9 mg/día de budesonida de liberación ileal para inducir; no se usa para mantener.",
+      "fuente": {
+        "ref": "acgcd2025",
+        "seccion": "Recomendaciones 5 y 6",
+        "respaldo": "Se recomienda budesonida de liberación ileal controlada 9 mg/día para inducir remisión sintomática en EC ileocecal leve a moderada, y no se recomienda para mantener.",
+        "cita": "We recommend controlled ileal release budesonide at a dose of 9 mg daily for induction of symptomatic remission",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003465~acg-clinical-guideline-management-of-crohns-disease-in"
+      },
+      "puntoClave": "Crohn ileocecal leve-moderado: budesonida 9 mg/día solo para inducir."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-e06",
+      "tipo": "cifra",
+      "texto": "En la colitis grave aguda que inicia infliximab, la ACG fija en ___ g/dL el umbral de albúmina bajo el cual se considera intensificar la dosis.",
+      "correcta": "2,5",
+      "distractores": ["3,5", "2,0", "3,0"],
+      "explicacion": "Con albúmina baja hay mayor pérdida del fármaco por el colon inflamado; la ACG sugiere considerar dosis intensificada bajo 2,5 g/dL.",
+      "fuente": {
+        "ref": "acguc2025",
+        "seccion": "Key concept 57",
+        "respaldo": "En la colitis grave aguda que inicia infliximab, se debe considerar intensificar la dosis en pacientes con albúmina sérica baja (<2,5 g/dL).",
+        "cita": "In patients with ASUC initiating infliximab, dose intensification should be considered for those patients with low serum albumin (<2.5 g/dL).",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003463~acg-clinical-guideline-update-ulcerative-colitis-in-adults"
+      },
+      "puntoClave": "Albúmina <2,5 g/dL en colitis grave: considerar intensificar infliximab."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-e07",
+      "tipo": "cifra",
+      "texto": "En la enfermedad de Crohn, la ACG fija en ___ cm el tamaño sobre el cual un absceso intraabdominal se trata con antibióticos más drenaje.",
+      "correcta": "2",
+      "distractores": ["1", "4", "6"],
+      "explicacion": "La ACG sugiere antibióticos más drenaje percutáneo o quirúrgico para abscesos mayores de 2 cm, con la inmunosupresión suspendida hasta lograr el drenaje.",
+      "fuente": {
+        "ref": "acgcd2025",
+        "seccion": "Recomendación 35",
+        "respaldo": "Se sugiere tratar el absceso intraabdominal mayor de 2 cm con antibióticos y un procedimiento de drenaje, suspendiendo la inmunosupresión hasta lograr el drenaje radiológico o quirúrgico.",
+        "cita": "We suggest that an intra-abdominal abscess (>2 cm) be treated with antibiotics and a drainage procedure",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003465~acg-clinical-guideline-management-of-crohns-disease-in"
+      },
+      "puntoClave": "Absceso >2 cm en Crohn: antibióticos y drenaje antes de inmunosuprimir."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con su cobertura en la Ley Ricarte Soto.",
+      "pares": [
+        ["CU grave hospitalizada corticorrefractaria", "Infliximab, inicio en 3 días"],
+        ["CU moderada inmunorrefractaria del adulto", "Adalimumab o golimumab, 30 días"],
+        ["EC grave hospitalizada", "Infliximab o adalimumab, 7 días"],
+        ["EC con fístulas perianales complejas", "Infliximab o adalimumab, 30 días"]
+      ],
+      "explicacion": "En CU, el infliximab se reserva para la crisis grave corticorrefractaria hospitalizada y adalimumab o golimumab para la forma moderada inmunorrefractaria. En EC, infliximab o adalimumab: 7 días si está hospitalizado y 30 días si no está hospitalizado o tiene fístulas complejas.",
+      "fuente": {
+        "ref": "lrs",
+        "seccion": "Fichas de CU y EC, máximo tiempo de espera",
+        "respaldo": "Infliximab en 3 días para CU grave hospitalizada con crisis corticorrefractaria; golimumab o adalimumab en 30 días para CU moderada inmunorrefractaria del adulto. En EC grave hospitalizada, 7 días desde la indicación; no hospitalizada o con fístulas perianales complejas, 30 días.",
+        "cita": "Desde la indicación en pacientes con Enfermedad de Crohn grave hospitalizados",
+        "enlace": "https://www.superdesalud.gob.cl/orientacion-en-salud/enfermedad-de-crohn-grave-refractaria-a-tratamiento-habitual/"
+      },
+      "puntoClave": "Ricarte Soto: CU con infliximab, adalimumab o golimumab; EC con infliximab o adalimumab."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco con su indicación en la enfermedad de Crohn según la ACG 2025.",
+      "pares": [
+        ["Mesalazina oral", "No recomendada"],
+        ["Budesonida de liberación ileal", "Inducción en ileocecal leve-moderada"],
+        ["Infliximab", "Fístula perianal"],
+        ["Metotrexato", "Mantención tras corticoides"]
+      ],
+      "explicacion": "La mesalazina oral no se recomienda en EC; la budesonida ileal induce en la forma ileocecal leve a moderada; el infliximab tiene la recomendación fuerte en EC perianal fistulizante, y el metotrexato (hasta 25 mg semanal IM o SC) se sugiere para mantener la remisión inducida con corticoides.",
+      "fuente": {
+        "ref": "acgcd2025",
+        "seccion": "Recomendaciones 4, 5, 11 y 24",
+        "respaldo": "Se sugiere metotrexato hasta 25 mg una vez a la semana IM o SC para mantener la remisión de EC moderada a grave inducida con corticoides.",
+        "cita": "We suggest methotrexate (up to 25 mg once weekly intramuscular or subcutaneous) for maintenance of remission",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000003465~acg-clinical-guideline-management-of-crohns-disease-in"
+      },
+      "puntoClave": "Metotrexato en Crohn: hasta 25 mg semanal IM o SC para mantener."
+    },
+    {
+      "id": "gastro-enfermedad-inflamatoria-intestinal-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de la colitis ulcerosa grave aguda según la BSG.",
+      "pasos": [
+        "Corticoide EV (metilprednisolona o hidrocortisona)",
+        "Evaluar la respuesta al día 3",
+        "Rescate con infliximab o ciclosporina si no responde",
+        "Colectomía subtotal si no responde a los 7 días"
+      ],
+      "explicacion": "Primero corticoide EV; al día 3 se evalúa con un puntaje (Oxford); sin respuesta se rescata con infliximab o ciclosporina, y si no hay respuesta en 7 días del rescate (o hay complicaciones) se indica colectomía subtotal con ileostomía.",
+      "fuente": {
+        "ref": "bsg2019",
+        "seccion": "Statements 18 y 20",
+        "respaldo": "Sin respuesta al día 3 se indica rescate con infliximab o ciclosporina. Si no hay respuesta dentro de 7 días del rescate, o hay deterioro o complicaciones, se requiere colectomía subtotal con ileostomía preservando el recto.",
+        "cita": "patients with ASUC who have not responded within 7 days of rescue therapy with infliximab or ciclosporin",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6872448/"
+      },
+      "puntoClave": "Colitis grave: corticoide EV, evaluar al día 3, rescate, y colectomía si falla en 7 días."
+    }
+  ],
+  "tarjetas": [
+    { "id": "gastro-enfermedad-inflamatoria-intestinal-t01", "frente": "¿Criterios de colitis ulcerosa grave aguda (Truelove-Witts modificado)?", "reverso": ">6 deposiciones con sangre/día más T >37,8 °C, FC >90, Hb <10,5 g/dL o PCR >30 mg/L.", "ref": "bsg2019" },
+    { "id": "gastro-enfermedad-inflamatoria-intestinal-t02", "frente": "¿Índice de Oxford al día 3 de corticoide EV?", "reverso": ">8 deposiciones, o 3-8 con PCR >45 mg/L: alto riesgo de colectomía, indica rescate.", "ref": "acguc2025" },
+    { "id": "gastro-enfermedad-inflamatoria-intestinal-t03", "frente": "¿Qué evitar en la colitis grave aguda?", "reverso": "AINE, opioides y anticolinérgicos; antibióticos de amplio espectro de rutina; nutrición parenteral como reposo intestinal.", "ref": "acguc2025" },
+    { "id": "gastro-enfermedad-inflamatoria-intestinal-t04", "frente": "¿Qué biopsias pedir en la rectosigmoidoscopía de la colitis grave?", "reverso": "Biopsias para CMV (inmunohistoquímica o PCR en tejido), dentro de 72 h y mejor en 24 h.", "ref": "acguc2025" },
+    { "id": "gastro-enfermedad-inflamatoria-intestinal-t05", "frente": "¿Mesalazina oral en la enfermedad de Crohn?", "reverso": "No: la ACG 2025 recomienda en contra para inducir y para mantener.", "ref": "acgcd2025" },
+    { "id": "gastro-enfermedad-inflamatoria-intestinal-t06", "frente": "¿Rasgos de alto riesgo de progresión en Crohn?", "reverso": "Edad joven, compromiso extenso, ileal o ileocolónico, perianal o rectal grave, extraintestinal al diagnóstico, penetrante o estenosante.", "ref": "acgcd2025" },
+    { "id": "gastro-enfermedad-inflamatoria-intestinal-t07", "frente": "¿Qué tamizar antes de un anti-TNF?", "reverso": "TBC latente y activa (IGRA si hubo BCG) y VHB (HBsAg, anti-HBc, anti-HBs); la BSG agrega VHC y VIH.", "ref": "acgcd2025" },
+    { "id": "gastro-enfermedad-inflamatoria-intestinal-t08", "frente": "¿Qué cubre la Ley Ricarte Soto en Crohn?", "reverso": "Infliximab o adalimumab en EC grave con fracaso a corticoides e inmunosupresores, o con fístulas perianales complejas.", "ref": "lrs" }
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "id": "gastro-hepatitis-b-c",
+  "especialidad": "Gastroenterología",
+  "tema": "Hepatitis B y C",
+  "orden": 6,
+  "fuentes": [
+    {
+      "id": "easl_vhb2025",
+      "sociedad": "EASL",
+      "guia": "EASL Clinical Practice Guidelines on the management of hepatitis B virus infection (J Hepatol 2025;83:502-583); texto completo abierto en Journal of Hepatology",
+      "anio": 2025,
+      "url": "https://www.journal-of-hepatology.eu/article/S0168-8278(25)00174-6/fulltext"
+    },
+    {
+      "id": "minsal_vhb2023",
+      "sociedad": "MINSAL (Chile)",
+      "guia": "Guía de Práctica Clínica GES Manejo y Tratamiento de la Infección por Virus de la Hepatitis B (Res. Exenta N°1796, 2023; recomendaciones GRADE 2022)",
+      "anio": 2023,
+      "url": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/manejo-y-tratamiento-de-la-infeccion-por-virus-de-la-hepatitis-b-vhb/recomendaciones/"
+    },
+    {
+      "id": "aasld_idsa_vhc",
+      "sociedad": "AASLD-IDSA",
+      "guia": "HCV Guidance: Recommendations for Testing, Managing, and Treating Hepatitis C (versión web de actualización continua, 2025)",
+      "anio": 2025,
+      "url": "https://www.hcvguidelines.org/"
+    },
+    {
+      "id": "minsal_vhc2019",
+      "sociedad": "MINSAL (Chile)",
+      "guia": "Guía de Práctica Clínica GES Manejo y Tratamiento de la Infección Crónica por Virus de la Hepatitis C (recomendaciones GRADE 2019 y vigentes de la guía 2015)",
+      "anio": 2019,
+      "url": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/manejo-y-tratamiento-de-la-infeccion-cronica-por-virus-de-la-hepatitis-c-vhc/recomendaciones-grade/"
+    },
+    {
+      "id": "minsal_prot_vhc2019",
+      "sociedad": "MINSAL (Chile)",
+      "guia": "Protocolo de manejo simplificado para pacientes con hepatitis C crónica",
+      "anio": 2019,
+      "url": "https://diprece.minsal.cl/wp-content/uploads/2019/12/PROTOCOLO-MANEJO-SIMPLIFICADO-PACIENTES-HEPATITIS-C.-MINSAL.-2019.pdf"
+    },
+    {
+      "id": "ges_supersalud",
+      "sociedad": "Superintendencia de Salud (Chile)",
+      "guia": "GES: Problema de salud 68 (Hepatitis crónica por virus hepatitis B) y 69 (Hepatitis crónica por virus hepatitis C), garantías de acceso, oportunidad y protección financiera",
+      "anio": 2025,
+      "url": "https://www.superdesalud.gob.cl/orientacion-en-salud/hepatitis-cronica-por-virus-hepatitis-b/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El VHB es un virus ADN que, al infectar el hepatocito, deja en su núcleo un ADN circular covalentemente cerrado (cccDNA) que sirve de molde persistente para producir nuevos virus; esto explica la cronicidad y que la infección pueda reactivarse con inmunosupresión incluso cuando parecía resuelta (HBsAg negativo con anti-HBc positivo). La cronificación depende de la edad de adquisición: es frecuente en la transmisión de madre a hijo o en la infancia y rara en el adulto inmunocompetente. El daño hepático depende de la replicación (ADN VHB) y de la inflamación (ALT) y, con los años, lleva a fibrosis, cirrosis y hepatocarcinoma. El VHC es un virus ARN: solo un 15-45% elimina la infección de forma espontánea dentro de 6 meses y el 55-85% restante se cronifica, con fibrosis progresiva (cirrosis en 15-30% a los 20 años) y manifestaciones extrahepáticas como la crioglobulinemia. A diferencia del VHB, el VHC se cura: la respuesta viral sostenida con antivirales de acción directa equivale a curación.",
+      "esquema": [
+        "VHB (ADN, cccDNA nuclear): cronifica sobre todo si se adquiere al nacer o en la infancia",
+        "Replicación (ADN VHB) e inflamación (ALT): fibrosis, cirrosis y hepatocarcinoma",
+        "VHC (ARN): 55-85% cronifica, con fibrosis progresiva y manifestaciones extrahepáticas",
+        "VHC se cura con antivirales de acción directa; VHB se suprime con análogos y puede reactivarse"
+      ],
+      "fuente": ["minsal_vhb2023", "easl_vhb2025", "minsal_prot_vhc2019"],
+      "seccion": "MINSAL VHB 2023: Descripción y epidemiología; EASL 2025: Natural history; Protocolo VHC 2019: sección 5"
+    },
+    "diagnostico": {
+      "puntos": [
+        "VHB, tamizaje inicial: HBsAg y anti-HBc (EASL). Indicado con enzimas hepáticas elevadas, cirrosis, hepatocarcinoma, hemodiálisis, VIH, VHC, antes de inmunosupresión o quimioterapia, en trasplante y en grupos con riesgo de exposición.",
+        "MINSAL 2023: no tamizar con HBsAg a la población general mayor de 18 años sin riesgo; sí a embarazadas en el primer trimestre y, antes de terapia inmunosupresora, con HBsAg más anti-HBc total.",
+        "Interpretación: HBsAg con IgM anti-HBc = hepatitis B aguda; HBsAg que persiste más de 6 meses = infección crónica; HBsAg negativo con anti-HBc positivo = infección pasada (resuelta u oculta), con riesgo de reactivación; anti-HBs como único marcador = vacunación.",
+        "En HBsAg positivo (EASL): ADN VHB cuantitativo (marcador pronóstico principal y base de la indicación de tratamiento), HBsAg cuantitativo, HBeAg y anti-HBe para definir la fase, y anti-VHD, anti-VHC y VIH.",
+        "Fases (EASL): infección HBeAg positiva (ADN muy alto, ALT normal), hepatitis HBeAg positiva (ALT elevada), infección HBeAg negativa (ADN <2.000 UI/mL, HBsAg <1.000 UI/mL, ALT normal; antes portador inactivo) y hepatitis HBeAg negativa (ADN >2.000 UI/mL, ALT elevada).",
+        "VHC, tamizaje con anti-VHC (Chile): toda persona mayor de 45 años una vez en la vida y grupos de riesgo (transfusión o trasplante antes de 1996, drogas intravenosas, hemofilia, diálisis, transaminasas persistentemente elevadas, cirrosis, VIH, hijos de madre con VHC, exposición laboral, parejas sexuales de infectados). MINSAL sugiere no tamizar de rutina a embarazadas sin riesgo; AASLD-IDSA, en cambio, recomienda tamizaje universal desde los 18 años y en cada embarazo.",
+        "Todo anti-VHC positivo se confirma con ARN viral. En Chile la muestra va al ISP, cuyo informe incluye ARN cualitativo, por lo que no hace falta repetir PCR local. Anti-VHC positivo con ARN negativo = sin infección activa y sin protección frente a reinfección.",
+        "Genotipos en Chile: 1b (~80%) y 3 (~18%). Con esquemas pangenotípicos no es necesario genotipificar a la mayoría."
+      ],
+      "fuente": ["easl_vhb2025", "minsal_vhb2023", "minsal_prot_vhc2019", "aasld_idsa_vhc"],
+      "seccion": "EASL 2025: Diagnostics (Tables 4 y 5); MINSAL VHB 2023: recomendaciones de prevención; Protocolo VHC 2019: secciones 5 y 6; AASLD-IDSA: Testing and Linkage to Care"
+    },
+    "estudio": {
+      "puntos": [
+        "VHB: ecografía abdominal al diagnóstico en todo HBsAg positivo y evaluación no invasiva de fibrosis. Umbrales EASL por elastografía: >7 kPa fibrosis significativa, >8 kPa avanzada, >11 kPa cirrosis. MINSAL sugiere usar elastografía para estadificar la enfermedad.",
+        "VHC antes de tratar: fibrosis (APRI o FIB-4 más elastografía; MINSAL prefiere elastografía sobre APRI), creatinina, interacciones (amiodarona, inhibidores de bomba de protones), HBsAg, anti-HBc y anti-HBs, IgG anti-VHA, VIH y prueba de embarazo. La biopsia no es necesaria de rutina.",
+        "Cirrosis por VHC: ecografía y alfafetoproteína cada 6 meses, endoscopía para várices, vacunas (neumococo, influenza, hepatitis A y B según serología). Derivar a evaluación de trasplante si <70 años con Child-Pugh B-C o MELD >15."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["HBsAg", "Infección actual; crónica si persiste más de 6 meses"],
+          ["Anti-HBc total", "Contacto previo o actual; con HBsAg negativo indica riesgo de reactivación"],
+          ["IgM anti-HBc", "Hepatitis B aguda"],
+          ["Anti-HBs", "Inmunidad por vacuna (o seroconversión tras pérdida de HBsAg)"],
+          ["ADN VHB cuantitativo", "Indicación y control del tratamiento; corte habitual 2.000 UI/mL"],
+          ["HBeAg y anti-HBe", "Fase de la infección crónica"],
+          ["Anti-VHC", "Tamizaje de hepatitis C"],
+          ["ARN VHC", "Confirma infección activa; respuesta viral sostenida a las 12 semanas"]
+        ]
+      },
+      "fuente": ["easl_vhb2025", "minsal_vhb2023", "minsal_prot_vhc2019", "minsal_vhc2019"],
+      "seccion": "EASL 2025: Table 5 y Table 6; MINSAL VHB 2023: recomendaciones de diagnóstico; Protocolo VHC 2019: sección 7; GPC VHC 2019: elastografía"
+    },
+    "tratamiento": {
+      "puntos": [
+        "VHB (EASL 2025): tratar la hepatitis crónica HBeAg positiva o negativa con ADN ≥2.000 UI/mL y ALT >LSN y/o fibrosis significativa; tratar toda cirrosis con ADN detectable, cualquiera sea la carga viral y la ALT; puede tratarse la fibrosis avanzada (≥F3 o >8 kPa) con ADN detectable.",
+        "VHB (MINSAL 2023): en adultos sugiere tratar con carga viral >2.000 UI/mL aunque la transaminasa sea normal, y en cirrosis con carga <2.000 UI/mL. Sugiere tenofovir alafenamida (TAF) por sobre tenofovir disoproxil (TDF).",
+        "Fármacos de primera línea: entecavir, TDF o TAF (alta barrera genética). Lamivudina, adefovir y telbivudina son de baja barrera y ya no son de primera línea. Cirrosis descompensada o falla hepática aguda sobre crónica: entecavir o tenofovir sea cual sea el ADN; no usar interferón pegilado.",
+        "Hepatitis B aguda grave (INR >1,5): antiviral precoz además del soporte (MINSAL, recomendación fuerte); EASL: análogos y manejo coordinado con un centro de trasplante.",
+        "Embarazo: tenofovir si ADN ≥200.000 UI/mL para prevenir la transmisión vertical, idealmente antes del último trimestre (EASL); MINSAL sugiere tenofovir entre las 24 y 32 semanas con carga >200.000 UI/mL.",
+        "Reactivación: HBsAg y anti-HBc antes de inmunosuprimir. HBsAg positivo: profilaxis con análogo si el riesgo es alto o moderado; con riesgo bajo basta ADN cada 3 meses (EASL). MINSAL sugiere profilaxis también en el portador inactivo. HBsAg negativo con anti-HBc positivo: medir ADN; si es negativo, profilaxis con entecavir o tenofovir ante terapias de alto riesgo (anti-CD20 como rituximab, trasplante de precursores) y monitoreo de HBsAg o ADN cada 3 meses si el riesgo es moderado o bajo (EASL). MINSAL sugiere profilaxis en todo anti-HBc positivo que recibirá inmunosupresión (biológicos, corticoides >20 mg/día por 4 semanas, quimioterapia o trasplante de médula). Mantener 6-12 meses tras terminar y al menos 18 meses con terapias que eliminan linfocitos B.",
+        "VHC: tratar a toda persona con infección aguda o crónica salvo expectativa de vida corta no modificable (AASLD-IDSA). Protocolo MINSAL 2019: toda persona infectada mayor de 12 años con expectativa de vida >6 meses, independiente del grado de fibrosis.",
+        "Esquema GES: sofosbuvir/velpatasvir 400/100 mg, un comprimido diario por 12 semanas, pangenotípico, con o sin comidas. AASLD-IDSA acepta también glecaprevir/pibrentasvir por 8 semanas en adultos sin cirrosis.",
+        "Cirrosis descompensada (Child-Pugh B-C) o descompensación previa: agregar ribavirina (partir con 600 mg/día) y no usar inhibidores de proteasa (glecaprevir, grazoprevir, voxilaprevir).",
+        "Interacciones: amiodarona contraindicada con sofosbuvir por bradiarritmia grave (AASLD-IDSA aconseja suspenderla al menos 6 meses antes). Omeprazol solo una vez al día, 4 h después del sofosbuvir/velpatasvir, y no en dosis altas.",
+        "Enfermedad renal: el protocolo MINSAL 2019 evita sofosbuvir con depuración <30 mL/min y usa elbasvir/grazoprevir (genotipos 1 y 4); la guía AASLD-IDSA actual no requiere ajuste de dosis de los esquemas recomendados en ninguna etapa de ERC, incluida la diálisis.",
+        "Falla a antivirales de acción directa: rescate con sofosbuvir/velpatasvir/voxilaprevir; si no está disponible, sofosbuvir/velpatasvir por 24 semanas (MINSAL).",
+        "Garantías GES. VHB (problema 68): evaluación inicial dentro de 30 días desde la confirmación diagnóstica y tratamiento dentro de 30 días desde la indicación médica. VHC (problema 69): diagnóstico dentro de 45 días desde la sospecha, evaluación pretratamiento dentro de 30 días desde la confirmación diagnóstica y tratamiento farmacológico dentro de 30 días desde la indicación médica. Copago 0% en FONASA A-D y 20% en Isapre."
+      ],
+      "algoritmo": [
+        { "paso": "Tamizaje según indicación: HBsAg más anti-HBc (VHB) y anti-VHC (VHC)" },
+        { "si": "Anti-VHC positivo", "entonces": "Confirmar con ARN (ISP); si es positivo, evaluar fibrosis, función renal e interacciones y tratar con sofosbuvir/velpatasvir 12 semanas", "sino": "Sin infección; ARN o nuevo anticuerpo solo si hubo exposición en los últimos 6 meses" },
+        { "si": "HBsAg positivo", "entonces": "ADN VHB, HBeAg, ALT, ecografía y elastografía; entecavir o tenofovir si cumple criterios", "sino": "Si anti-HBc positivo y habrá inmunosupresión: ADN VHB y profilaxis según riesgo" },
+        { "paso": "VHC: carga viral 12 semanas después de terminar (respuesta viral sostenida). VHB: ALT y ADN periódicos y vigilancia de hepatocarcinoma si corresponde" }
+      ],
+      "fuente": ["easl_vhb2025", "minsal_vhb2023", "aasld_idsa_vhc", "minsal_prot_vhc2019", "minsal_vhc2019", "ges_supersalud"],
+      "seccion": "EASL 2025: indicaciones de tratamiento, NA therapy, Prophylaxis of HBV reactivation (Table 14), embarazo, cirrosis descompensada; MINSAL VHB 2023: recomendaciones de tratamiento; AASLD-IDSA: When and in Whom, Simplified Treatment, Decompensated Cirrhosis, Renal Impairment, Monitoring; Protocolo VHC 2019: secciones 7-10; Superintendencia de Salud: PS 68 y 69"
+    },
+    "seguimiento": {
+      "puntos": [
+        "VHB sin tratamiento: ALT y ADN cada 3-6 meses el primer año y luego cada 6-12 meses según la fase; HBsAg anual (EASL). MINSAL sugiere ALT y carga viral cada 6-12 meses.",
+        "VHB en tratamiento con análogos: ADN y ALT cada 3-6 meses hasta lograr respuesta virológica y luego cada 6-12 meses; HBsAg anual. Suspender tras pérdida confirmada de HBsAg (EASL); MINSAL sugiere suspender en no cirróticos con HBsAg negativo y carga indetectable tras un período de consolidación.",
+        "Vigilancia de hepatocarcinoma con ecografía cada 6 meses en grupos de riesgo, que se mantiene pese al tratamiento efectivo o la pérdida de HBsAg (EASL). MINSAL sugiere no hacer tamizaje ecográfico en VHB tratada sin fibrosis o con fibrosis leve.",
+        "VHC: respuesta viral sostenida = ARN indetectable 12 semanas después de terminar, equivale a curación. Sin cirrosis y sin otros factores de riesgo, MINSAL sugiere no hacer ecografía de rutina; con F3-F4, ecografía y alfafetoproteína cada 6 meses de por vida, aunque la elastografía muestre regresión.",
+        "Reinfección por VHC: ARN anual si persiste el riesgo (drogas intravenosas, hombres que tienen sexo con hombres)."
+      ],
+      "fuente": ["easl_vhb2025", "minsal_vhb2023", "minsal_prot_vhc2019", "minsal_vhc2019"],
+      "seccion": "EASL 2025: monitoring y HCC surveillance; MINSAL VHB 2023: seguimiento; Protocolo VHC 2019: sección 11; GPC VHC 2019: seguimiento de respondedores"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "gastro-hepatitis-b-c-01",
+      "enunciado": "Mujer de 28 años, técnica en enfermería, con la siguiente serología: HBsAg negativo, anti-HBc total negativo y anti-HBs 140 UI/L. ¿Cuál es la interpretación?",
+      "alternativas": [
+        { "texto": "Infección por VHB resuelta", "explicacion": "La infección resuelta tiene anti-HBc positivo; aquí es negativo." },
+        { "texto": "Infección oculta por VHB", "explicacion": "La infección oculta suele tener anti-HBc positivo y ADN detectable." },
+        { "texto": "Periodo de ventana de una hepatitis B aguda", "explicacion": "En la ventana el anti-HBc (IgM) es positivo y el anti-HBs aún no aparece." },
+        { "texto": "Inmunidad por vacunación", "explicacion": "Correcta. Anti-HBs positivo con HBsAg y anti-HBc negativos indica inmunización." },
+        { "texto": "Portadora crónica inactiva", "explicacion": "Requiere HBsAg positivo por más de 6 meses." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "easl_vhb2025",
+        "seccion": "Table 5 (diagnósticos serológicos)",
+        "respaldo": "El anti-HBs no es necesario para diagnosticar infección, pero sirve para definir el estado de inmunización cuando el HBsAg es negativo. El anti-HBc indica infección pasada o actual.",
+        "cita": "anti-HBs is useful to determine immunisation status if HBsAg is negative",
+        "enlace": "https://www.journal-of-hepatology.eu/article/S0168-8278(25)00174-6/fulltext"
+      },
+      "puntoClave": "Anti-HBs aislado (HBsAg y anti-HBc negativos) = vacunación."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-02",
+      "enunciado": "Hombre de 66 años con linfoma B difuso que iniciará R-CHOP (con rituximab). Serología: HBsAg negativo, anti-HBc total positivo, ADN VHB indetectable. Según EASL 2025, ¿cuál es la conducta?",
+      "alternativas": [
+        { "texto": "Profilaxis con entecavir o tenofovir por al menos 18 meses tras terminar", "explicacion": "Correcta. Rituximab es de alto riesgo de reactivación: profilaxis con análogo de alta barrera y duración prolongada." },
+        { "texto": "Monitoreo con HBsAg y ADN cada 3 meses, sin profilaxis antiviral", "explicacion": "Esa estrategia es para regímenes de riesgo moderado o bajo, no para terapias anti-CD20." },
+        { "texto": "Profilaxis con lamivudina por 6 meses", "explicacion": "La lamivudina es de baja barrera genética y se han descrito fallas; se prefieren entecavir o tenofovir." },
+        { "texto": "Vacunar contra hepatitis B antes de la quimioterapia", "explicacion": "Ya tuvo contacto con el virus (anti-HBc positivo); la vacuna no previene la reactivación." },
+        { "texto": "Ninguna medida, porque el ADN es indetectable", "explicacion": "El ADN indetectable no elimina el riesgo de reactivación con inmunosupresión intensa." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "easl_vhb2025",
+        "seccion": "Prophylaxis of HBV reactivation; Table 14",
+        "respaldo": "Las personas HBsAg negativo, anti-HBc positivo y ADN negativo deben recibir profilaxis con análogos si se planifica una inmunosupresión de alto riesgo (por ejemplo, terapias que eliminan linfocitos B); se prefieren entecavir o tenofovir y se mantiene al menos 18 meses tras terminar.",
+        "cita": "HBsAg-negative, anti-HBc-positive, HBV DNA-negative individuals should receive prophylactic NA therapy if immunosuppressive therapy",
+        "enlace": "https://www.journal-of-hepatology.eu/article/S0168-8278(25)00174-6/fulltext"
+      },
+      "puntoClave": "Anti-HBc positivo con rituximab: profilaxis con entecavir o tenofovir hasta ≥18 meses después."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-03",
+      "enunciado": "Según la guía EASL 2025, ¿cuál de estos pacientes con hepatitis B tiene indicación fuerte de tratamiento antiviral?",
+      "alternativas": [
+        { "texto": "HBeAg negativo, ADN 900 UI/mL, ALT normal, elastografía 5 kPa", "explicacion": "Corresponde a infección HBeAg negativa (antes portador inactivo): seguimiento, no tratamiento." },
+        { "texto": "HBeAg positivo, 25 años, ADN 10⁸ UI/mL, ALT normal, sin fibrosis ni otros factores", "explicacion": "Infección HBeAg positiva: se trata solo con riesgo de hepatocarcinoma, manifestaciones extrahepáticas, inmunosupresión o para evitar transmisión." },
+        { "texto": "Cirrosis compensada, ADN 350 UI/mL, ALT normal", "explicacion": "Correcta. Toda cirrosis con ADN detectable se trata, sin importar la carga ni la ALT." },
+        { "texto": "HBeAg negativo, ADN 1.500 UI/mL, ALT 1,2 veces el LSN, elastografía 5 kPa", "explicacion": "Con ADN persistentemente <2.000 y ALT alta se puede tratar (recomendación débil), considerando otras causas de ALT elevada." },
+        { "texto": "HBsAg negativo, anti-HBc positivo, sin inmunosupresión planificada", "explicacion": "Infección pasada: no requiere tratamiento si no habrá inmunosupresión." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "easl_vhb2025",
+        "seccion": "Treatment indications (recomendaciones)",
+        "respaldo": "Se debe tratar la hepatitis crónica con ADN ≥2.000 UI/mL y ALT elevada y/o fibrosis significativa, y toda cirrosis con ADN detectable, independientemente del nivel de viremia y de la ALT.",
+        "cita": "Patients with cirrhosis should be treated if HBV DNA is detectable, regardless of the level of viraemia and serum ALT",
+        "enlace": "https://www.journal-of-hepatology.eu/article/S0168-8278(25)00174-6/fulltext"
+      },
+      "puntoClave": "VHB con cirrosis: tratar si el ADN es detectable, sin importar carga ni ALT."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-04",
+      "enunciado": "Hombre de 58 años con cirrosis por VHB, ascitis y bilirrubina 3,5 mg/dL. HBsAg positivo, ADN VHB 150 UI/mL. Según EASL 2025, ¿cuál es el tratamiento antiviral adecuado?",
+      "alternativas": [
+        { "texto": "Interferón pegilado por 48 semanas", "explicacion": "Está contraindicado en la cirrosis descompensada." },
+        { "texto": "No tratar porque el ADN es menor de 2.000 UI/mL", "explicacion": "En cirrosis, más aún descompensada, se trata con cualquier ADN detectable." },
+        { "texto": "Lamivudina por su menor costo", "explicacion": "Es de baja barrera genética y ya no es de primera línea." },
+        { "texto": "Tenofovir más interferón pegilado", "explicacion": "El interferón no se usa en cirrosis descompensada y la combinación de inicio no se recomienda." },
+        { "texto": "Entecavir o tenofovir, independientemente del nivel de ADN", "explicacion": "Correcta. Es la recomendación para cirrosis descompensada o falla hepática aguda sobre crónica." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "easl_vhb2025",
+        "seccion": "Decompensated cirrhosis and ACLF (recomendación)",
+        "respaldo": "Los pacientes HBsAg positivo con cirrosis descompensada o falla hepática aguda sobre crónica deben tratarse con entecavir o tenofovir (TDF o TAF) sin importar el ADN; el interferón pegilado no debe usarse.",
+        "cita": "should be treated with ETV or tenofovir (TDF, TAF), irrespective of HBV DNA levels",
+        "enlace": "https://www.journal-of-hepatology.eu/article/S0168-8278(25)00174-6/fulltext"
+      },
+      "puntoClave": "VHB con cirrosis descompensada: entecavir o tenofovir con cualquier ADN; nunca interferón."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-05",
+      "enunciado": "Mujer de 50 años con anti-VHC positivo y ARN VHC no detectable. ¿Cuál es la interpretación correcta?",
+      "alternativas": [
+        { "texto": "Hepatitis C crónica con baja carga viral, que igual debe tratarse", "explicacion": "Sin ARN detectable no hay infección activa que tratar." },
+        { "texto": "No hay infección activa y puede reinfectarse si se expone", "explicacion": "Correcta. Corresponde a infección pasada (o un falso positivo); el anticuerpo no protege." },
+        { "texto": "Hepatitis C oculta; repetir ARN cada 3 meses", "explicacion": "La guía no recomienda controles seriados de ARN en este escenario sin nueva exposición." },
+        { "texto": "Falso positivo seguro del anticuerpo", "explicacion": "Puede ser infección resuelta o falso positivo; no se puede afirmar que sea falso positivo." },
+        { "texto": "Inmunidad protectora frente al VHC", "explicacion": "El anti-VHC no confiere protección frente a una nueva infección." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "aasld_idsa_vhc",
+        "seccion": "Testing and Linkage to Care",
+        "respaldo": "Las personas con anticuerpo positivo y ARN negativo deben ser informadas de que no tienen evidencia de infección activa, pero que no están protegidas frente a la reinfección.",
+        "cita": "should be informed that they do not have evidence of current (active) HCV infection",
+        "enlace": "https://www.hcvguidelines.org/evaluate/testing-and-linkage"
+      },
+      "puntoClave": "Anti-VHC positivo con ARN negativo: sin infección activa, sin inmunidad."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-06",
+      "enunciado": "Hombre de 47 años con hepatitis C crónica confirmada, sin cirrosis ni tratamiento previo, con depuración de creatinina de 85 mL/min. Según el protocolo MINSAL, ¿cuál es el esquema garantizado por el GES?",
+      "alternativas": [
+        { "texto": "Sofosbuvir/velpatasvir por 12 semanas", "explicacion": "Correcta. Esquema pangenotípico privilegiado por el protocolo e incluido en el GES." },
+        { "texto": "Sofosbuvir/velpatasvir más ribavirina por 12 semanas", "explicacion": "La ribavirina se agrega en cirrosis descompensada o con descompensación previa." },
+        { "texto": "Peginterferón más ribavirina por 48 semanas", "explicacion": "Los antivirales de acción directa se prefieren sobre el peginterferón." },
+        { "texto": "Elbasvir/grazoprevir por 12 semanas, previo genotipo", "explicacion": "El protocolo 2019 lo reserva para depuración <30 mL/min con genotipo 1 o 4." },
+        { "texto": "Sofosbuvir/velpatasvir/voxilaprevir por 12 semanas", "explicacion": "Es el esquema de rescate tras falla a antivirales de acción directa." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "minsal_prot_vhc2019",
+        "seccion": "8. Algoritmo de terapia",
+        "respaldo": "Para simplificar el tratamiento se privilegia un esquema pangenotípico y panfibrótico: sofosbuvir/velpatasvir por 12 semanas, incluido en el GES, un comprimido diario.",
+        "cita": "se ha privilegiado el esquema de terapia con sofosbuvir/velpatasvir (SOF/VEL) por 12 semanas",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2019/12/PROTOCOLO-MANEJO-SIMPLIFICADO-PACIENTES-HEPATITIS-C.-MINSAL.-2019.pdf#page=8"
+      },
+      "puntoClave": "GES VHC: sofosbuvir/velpatasvir 12 semanas, pangenotípico."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-07",
+      "enunciado": "Mujer de 71 años con hepatitis C crónica y fibrilación auricular tratada con amiodarona. Se planifica sofosbuvir/velpatasvir. ¿Cuál es la conducta respecto del antiarrítmico?",
+      "alternativas": [
+        { "texto": "Mantener amiodarona y controlar ECG semanal", "explicacion": "La combinación puede causar bradiarritmias potencialmente fatales; no se recomienda." },
+        { "texto": "Reducir la dosis de amiodarona a la mitad", "explicacion": "La reducción de dosis no elimina el riesgo de arritmia grave." },
+        { "texto": "Cambiar el antiarrítmico antes de iniciar sofosbuvir", "explicacion": "Correcta. Por su vida media larga, se aconseja suspender la amiodarona al menos 6 meses antes de iniciar sofosbuvir." },
+        { "texto": "Agregar omeprazol para disminuir la absorción del antiviral", "explicacion": "El omeprazol también interactúa con sofosbuvir/velpatasvir (el protocolo lo limita a una dosis diaria 4 h después) y no resuelve el riesgo de arritmia." },
+        { "texto": "Acortar sofosbuvir/velpatasvir a 8 semanas para reducir la exposición", "explicacion": "El riesgo de arritmia no depende de la duración del tratamiento." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "aasld_idsa_vhc",
+        "seccion": "Monitoring: Recommended Assessments Prior to Starting DAA Therapy",
+        "respaldo": "Las personas en tratamiento con amiodarona no deben recibir esquemas con sofosbuvir por riesgo de arritmias potencialmente fatales; por su larga vida media se aconseja suspenderla al menos 6 meses antes.",
+        "cita": "People being treated with amiodarone should not receive sofosbuvir-based regimens due to risk of life-threatening arrhythmias",
+        "enlace": "https://www.hcvguidelines.org/evaluate/monitoring"
+      },
+      "puntoClave": "Amiodarona contraindica sofosbuvir (bradiarritmia grave)."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-08",
+      "enunciado": "Hombre de 60 años con cirrosis compensada (F4) por VHC logra respuesta viral sostenida; la elastografía de control muestra 9 kPa. Según el protocolo MINSAL, ¿cuál es el seguimiento?",
+      "alternativas": [
+        { "texto": "Alta del control hepático, porque la curación elimina el riesgo de hepatocarcinoma", "explicacion": "El riesgo disminuye pero persiste en F3-F4." },
+        { "texto": "Suspender la vigilancia porque la fibrosis regresó", "explicacion": "La regresión por elastografía no permite suspender la vigilancia de hepatocarcinoma." },
+        { "texto": "Carga viral anual de por vida", "explicacion": "La respuesta viral sostenida es durable; el ARN anual se reserva para quienes mantienen riesgo de reinfección." },
+        { "texto": "Ecografía abdominal y alfafetoproteína cada 6 meses de por vida", "explicacion": "Correcta. Es la vigilancia indicada en fibrosis F3-F4 tras la curación." },
+        { "texto": "TC de abdomen con contraste una vez al año", "explicacion": "La vigilancia se hace con ecografía; la TC se reserva si la ecografía no es adecuada." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "minsal_prot_vhc2019",
+        "seccion": "11. Seguimiento post-tratamiento",
+        "respaldo": "En fibrosis avanzada F3-F4 se recomienda vigilancia de hepatocarcinoma de por vida cada 6 meses con ecografía y alfafetoproteína; la regresión de la fibrosis por elastografía no permite suspenderla.",
+        "cita": "Vigilancia de carcinoma hepatocelular de por vida cada 6 meses con ecografía abdominal y AFP.",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2019/12/PROTOCOLO-MANEJO-SIMPLIFICADO-PACIENTES-HEPATITIS-C.-MINSAL.-2019.pdf#page=10"
+      },
+      "puntoClave": "VHC curado con F3-F4: ecografía y AFP cada 6 meses de por vida."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 52 años, sin antecedentes, derivada desde el CESFAM porque en el tamizaje por edad resultó anti-VHC reactivo. Asintomática, examen físico normal. ALT 48 U/L (VN <40), plaquetas 210.000/mm³ y ecografía abdominal normal. ¿Qué examen corresponde solicitar?",
+      "alternativas": [
+        { "texto": "Genotipo del VHC", "explicacion": "Con terapia pangenotípica no es necesario en la mayoría; además, primero hay que confirmar infección activa." },
+        { "texto": "Biopsia hepática", "explicacion": "No se requiere para el diagnóstico ni para iniciar tratamiento." },
+        { "texto": "ARN del VHC", "explicacion": "Correcta. Todo anti-VHC positivo se confirma con ARN viral; en Chile la muestra se envía al ISP." },
+        { "texto": "Anti-VHC repetido en 6 meses", "explicacion": "Repetir el anticuerpo no distingue infección activa de resuelta." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "minsal_prot_vhc2019",
+        "seccion": "6. Diagnóstico y tamizaje",
+        "respaldo": "Todos los anti-VHC positivos deben confirmarse con detección de ARN viral en sangre; por norma, los positivos locales se envían al ISP, cuyo informe incluye ARN cualitativo.",
+        "cita": "Todos los resultados positivos de anti-VHC deben confirmarse mediante la detección de RNA viral en sangre",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2019/12/PROTOCOLO-MANEJO-SIMPLIFICADO-PACIENTES-HEPATITIS-C.-MINSAL.-2019.pdf#page=5"
+      },
+      "puntoClave": "Anti-VHC positivo: confirmar con ARN viral (ISP) antes de cualquier otra cosa."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 63 años con hepatitis C crónica (ARN positivo, genotipo 1b) y cirrosis, con un episodio de ascitis hace 6 meses. Hoy Child-Pugh B8, MELD 14, depuración de creatinina 70 mL/min. Sin tratamiento previo. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Sofosbuvir/velpatasvir por 12 semanas", "explicacion": "Con descompensación previa el protocolo indica agregar ribavirina." },
+        { "texto": "Sofosbuvir/velpatasvir con ribavirina por 12 semanas", "explicacion": "Correcta. En cirrosis descompensada o con descompensación previa se agrega ribavirina y se evitan los inhibidores de proteasa." },
+        { "texto": "Glecaprevir/pibrentasvir por 8 semanas", "explicacion": "Los inhibidores de proteasa no se usan en cirrosis descompensada." },
+        { "texto": "Diferir el tratamiento antiviral hasta después del trasplante", "explicacion": "El protocolo trata con ribavirina y, en paralelo, evalúa trasplante (<70 años con Child-Pugh B); no indica diferir el antiviral." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "minsal_prot_vhc2019",
+        "seccion": "8. Algoritmo de terapia",
+        "respaldo": "En cirrosis descompensada o con antecedente de descompensación se agrega ribavirina (iniciar con 600 mg/día y subir según tolerancia) y no se usan inhibidores de proteasa; seguimiento cada 2-4 semanas, idealmente con hepatólogo.",
+        "cita": "En pacientes con cirrosis descompensada o antecedente de descompensación se debe agregar ribavirina",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2019/12/PROTOCOLO-MANEJO-SIMPLIFICADO-PACIENTES-HEPATITIS-C.-MINSAL.-2019.pdf#page=8"
+      },
+      "puntoClave": "VHC con cirrosis descompensada: sofosbuvir/velpatasvir + ribavirina 12 semanas."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 40 años, beneficiario de FONASA tramo B, derivado al especialista por HBsAg positivo en un control. El especialista confirma hepatitis B crónica. Según las garantías GES, la evaluación inicial debe realizarse dentro de:",
+      "alternativas": [
+        { "texto": "30 días desde la confirmación diagnóstica", "explicacion": "Correcta. Es la garantía de oportunidad de la evaluación inicial del problema de salud 68." },
+        { "texto": "45 días desde la sospecha", "explicacion": "Es el plazo del diagnóstico en hepatitis C (problema 69)." },
+        { "texto": "30 días desde la indicación médica", "explicacion": "Es el plazo para iniciar el tratamiento, no la evaluación inicial." },
+        { "texto": "60 días desde la confirmación diagnóstica", "explicacion": "El plazo garantizado es de 30 días." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ges_supersalud",
+        "seccion": "Problema de salud 68: tiempo máximo de espera",
+        "respaldo": "Acceden personas de cualquier edad con diagnóstico confirmado de hepatitis crónica por VHB. La evaluación inicial se garantiza dentro de 30 días desde la confirmación diagnóstica y el tratamiento dentro de 30 días desde la indicación médica; copago 0% en FONASA A-D y 20% en Isapre.",
+        "cita": "Personas de cualquier edad con diagnóstico de enfermedad hepática crónica causada por el virus hepatitis B.",
+        "enlace": "https://www.superdesalud.gob.cl/orientacion-en-salud/hepatitis-cronica-por-virus-hepatitis-b/"
+      },
+      "puntoClave": "GES VHB: evaluación inicial 30 días desde la confirmación; tratamiento 30 días desde la indicación."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 38 años, derivado desde el consultorio por HBsAg positivo en un examen preocupacional. Asintomático. HBeAg negativo, ADN VHB 8.500 UI/mL, ALT 32 U/L (VN <40) en dos controles, elastografía 6,1 kPa, ecografía normal; anti-VHD, anti-VHC y VIH negativos. Según la guía MINSAL 2023, la conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Control con ALT y carga viral cada 6 a 12 meses", "explicacion": "Es el seguimiento sugerido cuando no hay indicación de tratamiento; MINSAL sugiere tratar con carga >2.000 UI/mL aun con ALT normal. Con EASL 2025, en cambio, sin ALT alta ni fibrosis significativa no habría indicación fuerte." },
+        { "texto": "Biopsia hepática para decidir", "explicacion": "La estadificación se hace con métodos no invasivos; la biopsia se reserva para resultados discordantes o duda diagnóstica." },
+        { "texto": "Ecografía cada 6 meses sin tratamiento", "explicacion": "La vigilancia ecográfica no reemplaza la indicación antiviral, y no hay cirrosis." },
+        { "texto": "Iniciar tenofovir alafenamida", "explicacion": "Correcta. MINSAL sugiere tratar con carga >2.000 UI/mL y transaminasa normal, y prefiere TAF sobre TDF." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "minsal_vhb2023",
+        "seccion": "Recomendaciones de tratamiento",
+        "respaldo": "En adultos con hepatitis B crónica, carga viral >2.000 UI/mL y transaminasa normal, el Ministerio de Salud sugiere usar tratamiento antiviral; además sugiere tenofovir alafenamida por sobre tenofovir disoproxil.",
+        "cita": "con carga viral > 2000 UI/mL y transaminasa normal el Ministerio de Salud sugiere usar tratamiento antiviral",
+        "enlace": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/manejo-y-tratamiento-de-la-infeccion-por-virus-de-la-hepatitis-b-vhb/recomendaciones/"
+      },
+      "puntoClave": "MINSAL: VHB crónica con ADN >2.000 UI/mL se trata aunque la ALT sea normal (EASL exige ALT alta o fibrosis)."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "gastro-hepatitis-b-c-e01",
+      "tipo": "vf",
+      "afirmacion": "En la hepatitis B aguda grave (INR >1,5), MINSAL recomienda iniciar antiviral precozmente, además del tratamiento de soporte.",
+      "verdadero": true,
+      "explicacion": "Es una recomendación fuerte de la guía chilena; EASL también indica análogos y manejo coordinado con un centro de trasplante.",
+      "fuente": {
+        "ref": "minsal_vhb2023",
+        "seccion": "Recomendaciones de tratamiento",
+        "respaldo": "En hepatitis B aguda grave con INR >1,5 se recomienda iniciar tratamiento antiviral precoz junto con el tratamiento de soporte.",
+        "cita": "el Ministerio de Salud recomienda iniciar tratamiento antiviral precoz en adición al tratamiento de soporte",
+        "enlace": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/manejo-y-tratamiento-de-la-infeccion-por-virus-de-la-hepatitis-b-vhb/recomendaciones/"
+      },
+      "puntoClave": "Hepatitis B aguda grave (INR >1,5): antiviral precoz."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-e02",
+      "tipo": "vf",
+      "afirmacion": "En Chile, el tamizaje con anti-VHC se indica solo a personas con factores de riesgo.",
+      "verdadero": false,
+      "explicacion": "También se indica a toda persona mayor de 45 años, una vez en la vida, porque hasta el 43% de los infectados no tiene un factor de riesgo identificado.",
+      "fuente": {
+        "ref": "minsal_prot_vhc2019",
+        "seccion": "6. Diagnóstico y tamizaje",
+        "respaldo": "Se recomienda anti-VHC en todas las personas mayores de 45 años una vez en la vida, además de los grupos de riesgo.",
+        "cita": "Todas las personas mayores de 45 años una vez en la vida.",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2019/12/PROTOCOLO-MANEJO-SIMPLIFICADO-PACIENTES-HEPATITIS-C.-MINSAL.-2019.pdf#page=5"
+      },
+      "puntoClave": "Tamizaje VHC en Chile: >45 años una vez en la vida y grupos de riesgo."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-e03",
+      "tipo": "vf",
+      "afirmacion": "Tras curar la hepatitis C, en una persona con fibrosis F2 o menor y sin otros factores de riesgo, MINSAL sugiere no hacer ecografía abdominal semestral de rutina.",
+      "verdadero": true,
+      "explicacion": "La ecografía semestral se mantiene en F3-F4 o si hay diabetes, síndrome metabólico, obesidad o consumo de alcohol.",
+      "fuente": {
+        "ref": "minsal_vhc2019",
+        "seccion": "Seguimiento en personas respondedoras a la terapia (curadas)",
+        "respaldo": "En curados con fibrosis ≤F2 que no tuvieron un valor mayor antes de la terapia, se sugiere no realizar ecografía cada 6 meses de rutina; con F3-F4 o factores de riesgo sí se beneficiarían.",
+        "cita": "el Ministerio de Salud SUGIERE NO realizar ecografía abdominal cada 6 meses en forma rutinaria.",
+        "enlace": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/manejo-y-tratamiento-de-la-infeccion-cronica-por-virus-de-la-hepatitis-c-vhc/recomendaciones-grade/"
+      },
+      "puntoClave": "VHC curado con F≤2 sin otros riesgos: sin ecografía semestral de rutina."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-e04",
+      "tipo": "vf",
+      "afirmacion": "La lamivudina sigue siendo un análogo de primera línea en la hepatitis B crónica por su bajo costo.",
+      "verdadero": false,
+      "explicacion": "Es de baja barrera genética, con alta tasa de resistencia; la primera línea es entecavir, TDF o TAF.",
+      "fuente": {
+        "ref": "easl_vhb2025",
+        "seccion": "Nucleos(t)ide analogues",
+        "respaldo": "Los análogos se dividen en baja barrera (lamivudina, adefovir, telbivudina) y alta barrera (entecavir, TDF, TAF); solo estos últimos se recomiendan como primera línea.",
+        "cita": "into low-barrier NAs (lamivudine, adefovir dipivoxil, telbivudine) and high-barrier NAs (ETV, TDF, TAF)",
+        "enlace": "https://www.journal-of-hepatology.eu/article/S0168-8278(25)00174-6/fulltext"
+      },
+      "puntoClave": "VHB: primera línea entecavir, TDF o TAF; no lamivudina."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-e05",
+      "tipo": "cifra",
+      "texto": "Según EASL 2025, la embarazada con VHB debe recibir tenofovir si su ADN VHB es igual o mayor a ___ UI/mL, para prevenir la transmisión vertical.",
+      "correcta": "200.000",
+      "distractores": ["2.000", "20.000", "2.000.000"],
+      "explicacion": "Idealmente se inicia antes del último trimestre; el recién nacido recibe vacuna e inmunoglobulina dentro de las primeras 12 horas.",
+      "fuente": {
+        "ref": "easl_vhb2025",
+        "seccion": "Treatment indications: prevention of mother-to-child transmission",
+        "respaldo": "Para prevenir la transmisión vertical, el ADN al parto debería ser <200.000 UI/mL con inmunización activa-pasiva del recién nacido; las embarazadas con ADN ≥200.000 UI/mL deben recibir tenofovir.",
+        "cita": "To prevent MTCT, HBV DNA levels at birth should ideally be <200,000 IU/ml",
+        "enlace": "https://www.journal-of-hepatology.eu/article/S0168-8278(25)00174-6/fulltext"
+      },
+      "puntoClave": "Embarazo con ADN VHB ≥200.000 UI/mL: tenofovir antes del último trimestre."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-e06",
+      "tipo": "cifra",
+      "texto": "En el GES de hepatitis C, el diagnóstico debe realizarse dentro de ___ días desde la sospecha.",
+      "correcta": "45",
+      "distractores": ["30", "60", "15"],
+      "explicacion": "Luego, la evaluación pretratamiento dentro de 30 días desde la confirmación y el tratamiento dentro de 30 días desde la indicación médica.",
+      "fuente": {
+        "ref": "ges_supersalud",
+        "seccion": "Problema de salud 69: tiempo máximo de espera",
+        "respaldo": "La garantía de oportunidad del problema de salud 69 fija el diagnóstico dentro de 45 días desde la sospecha; quienes tienen factores de riesgo acceden a la sospecha mediante un examen de VHC.",
+        "cita": "En caso de factores de riesgo tendrá acceso a la sospecha a través de un examen de VHC.",
+        "enlace": "https://www.superdesalud.gob.cl/orientacion-en-salud/hepatitis-cronica-por-virus-hepatitis-c/"
+      },
+      "puntoClave": "GES VHC: diagnóstico en 45 días desde la sospecha."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-e07",
+      "tipo": "cifra",
+      "texto": "La respuesta viral sostenida se documenta con ARN VHC indetectable ___ semanas o más después de terminar el tratamiento.",
+      "correcta": "12",
+      "distractores": ["4", "24", "48"],
+      "explicacion": "Equivale a curación y es durable en más del 99% de los casos.",
+      "fuente": {
+        "ref": "aasld_idsa_vhc",
+        "seccion": "Monitoring: posttreatment",
+        "respaldo": "Se recomienda medir ARN VHC cuantitativo 12 o más semanas después de completar la terapia para documentar la respuesta viral sostenida, compatible con curación.",
+        "cita": "is recommended 12 or more weeks after completion of therapy to document sustained virologic response (SVR)",
+        "enlace": "https://www.hcvguidelines.org/evaluate/monitoring"
+      },
+      "puntoClave": "Respuesta viral sostenida: ARN indetectable a las 12 semanas post tratamiento."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada perfil serológico con su interpretación.",
+      "pares": [
+        ["HBsAg e IgM anti-HBc positivos", "Hepatitis B aguda"],
+        ["HBsAg positivo más de 6 meses", "Infección crónica"],
+        ["HBsAg negativo, anti-HBc y anti-HBs positivos", "Infección pasada resuelta"],
+        ["Solo anti-HBs positivo", "Vacunación"]
+      ],
+      "explicacion": "El anti-HBc total positivo con HBsAg negativo no distingue por sí solo infección resuelta de oculta, y conlleva riesgo de reactivación con inmunosupresión.",
+      "fuente": {
+        "ref": "easl_vhb2025",
+        "seccion": "Diagnostics; Table 5",
+        "respaldo": "Si se sospecha hepatitis B aguda se puede medir IgM anti-HBc; el anti-HBc indica infección pasada o actual y el anti-HBs sirve para definir inmunización cuando el HBsAg es negativo.",
+        "cita": "If acute hepatitis B is suspected, anti-HBc IgM can be tested (ideally quantitative)",
+        "enlace": "https://www.journal-of-hepatology.eu/article/S0168-8278(25)00174-6/fulltext"
+      },
+      "puntoClave": "IgM anti-HBc = aguda; HBsAg >6 meses = crónica; anti-HBs aislado = vacuna."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación especial de hepatitis C con la conducta del protocolo MINSAL 2019.",
+      "pares": [
+        ["Cirrosis descompensada", "Agregar ribavirina"],
+        ["Depuración de creatinina <30 mL/min", "Elbasvir/grazoprevir en genotipos 1 y 4"],
+        ["Falla previa a antivirales directos", "Sofosbuvir/velpatasvir/voxilaprevir"],
+        ["Uso de omeprazol", "Una dosis diaria, 4 h después"]
+      ],
+      "explicacion": "La guía AASLD-IDSA actual permite usar los esquemas recomendados, incluidos los con sofosbuvir, en cualquier etapa de ERC sin ajuste de dosis.",
+      "fuente": {
+        "ref": "minsal_prot_vhc2019",
+        "seccion": "8. Algoritmo de terapia; 9. Insuficiencia renal; 10. Falla a terapia previa",
+        "respaldo": "Con omeprazol, una sola dosis diaria 4 h después del sofosbuvir/velpatasvir. Con depuración <30 mL/min el protocolo evita sofosbuvir y usa elbasvir/grazoprevir (genotipos 1 y 4); en descompensación agrega ribavirina; tras falla a antivirales directos, sofosbuvir/velpatasvir/voxilaprevir.",
+        "cita": "Si se utilizara omeprazol o similares, deben administrarse una vez al día 4 horas después de la dosis de sofosbuvir/velpatasvir.",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2019/12/PROTOCOLO-MANEJO-SIMPLIFICADO-PACIENTES-HEPATITIS-C.-MINSAL.-2019.pdf#page=8"
+      },
+      "puntoClave": "VHC: ribavirina si descompensado, rescate con voxilaprevir, omeprazol 4 h después."
+    },
+    {
+      "id": "gastro-hepatitis-b-c-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo simplificado de la hepatitis C según el protocolo MINSAL.",
+      "pasos": [
+        "Anti-VHC reactivo en el tamizaje",
+        "Confirmación con ARN viral en el ISP",
+        "Evaluar fibrosis, función renal e interacciones",
+        "Sofosbuvir/velpatasvir por 12 semanas",
+        "Carga viral 12 semanas después de terminar"
+      ],
+      "explicacion": "Si hay cirrosis se agregan vigilancia de hepatocarcinoma, endoscopía y vacunas; si hay descompensación, ribavirina.",
+      "fuente": {
+        "ref": "minsal_prot_vhc2019",
+        "seccion": "Figura 1: esquema de tratamiento simplificado",
+        "respaldo": "El anti-VHC positivo se confirma con ARN (el informe del ISP incluye ARN cualitativo), luego se evalúa fibrosis, creatinina e interacciones, se trata con sofosbuvir/velpatasvir 12 semanas y se mide carga viral 12 semanas después del fin del tratamiento.",
+        "cita": "en el informe del ISP se cuenta con el resultado del examen con la determinación de RNA cualitativo",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2019/12/PROTOCOLO-MANEJO-SIMPLIFICADO-PACIENTES-HEPATITIS-C.-MINSAL.-2019.pdf#page=6"
+      },
+      "puntoClave": "VHC: anticuerpo, ARN (ISP), evaluación, sofosbuvir/velpatasvir 12 semanas, carga viral a las 12 semanas."
+    }
+  ],
+  "tarjetas": [
+    { "id": "gastro-hepatitis-b-c-t01", "frente": "¿Marcadores para el tamizaje inicial de VHB?", "reverso": "HBsAg y anti-HBc (EASL 2025).", "ref": "easl_vhb2025" },
+    { "id": "gastro-hepatitis-b-c-t02", "frente": "¿Análogos de primera línea en VHB?", "reverso": "Entecavir, tenofovir disoproxil o tenofovir alafenamida (alta barrera genética).", "ref": "easl_vhb2025" },
+    { "id": "gastro-hepatitis-b-c-t03", "frente": "¿Cuándo dura más la profilaxis de reactivación VHB?", "reverso": "Con terapias anti-linfocito B (rituximab): al menos 18 meses tras terminar; en el resto, 6-12 meses.", "ref": "easl_vhb2025" },
+    { "id": "gastro-hepatitis-b-c-t04", "frente": "¿Qué análogo prefiere MINSAL 2023 en VHB crónica?", "reverso": "Tenofovir alafenamida (TAF) por sobre tenofovir disoproxil (TDF).", "ref": "minsal_vhb2023" },
+    { "id": "gastro-hepatitis-b-c-t05", "frente": "¿Cómo se confirma un anti-VHC positivo en Chile?", "reverso": "Con ARN viral; la muestra se envía al ISP, que informa ARN cualitativo.", "ref": "minsal_prot_vhc2019" },
+    { "id": "gastro-hepatitis-b-c-t06", "frente": "¿Genotipos de VHC más frecuentes en Chile?", "reverso": "1b (~80%) y 3 (~18%).", "ref": "minsal_prot_vhc2019" },
+    { "id": "gastro-hepatitis-b-c-t07", "frente": "¿Plazos GES de hepatitis C?", "reverso": "Diagnóstico 45 días desde la sospecha; evaluación pretratamiento 30 días desde la confirmación; tratamiento 30 días desde la indicación.", "ref": "ges_supersalud" },
+    { "id": "gastro-hepatitis-b-c-t08", "frente": "¿Cronificación del VHC tras la infección aguda?", "reverso": "55-85%; solo 15-45% elimina el virus espontáneamente en 6 meses.", "ref": "minsal_prot_vhc2019" }
+  ]
+}

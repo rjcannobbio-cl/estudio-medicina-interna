@@ -1,0 +1,544 @@
+{
+  "id": "gastro-masld-enfermedad-hepatica-alcohol",
+  "especialidad": "Gastroenterología",
+  "tema": "MASLD y enfermedad hepática por alcohol",
+  "orden": 7,
+  "fuentes": [
+    {
+      "id": "easl2024",
+      "sociedad": "EASL-EASD-EASO",
+      "guia": "Clinical Practice Guidelines on the management of metabolic dysfunction-associated steatotic liver disease (MASLD) (Obes Facts 2024;17(4):374-444; publicada también en J Hepatol 2024;81:492-542)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/"
+    },
+    {
+      "id": "aasld2023",
+      "sociedad": "AASLD",
+      "guia": "AASLD Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver disease (Hepatology 2023;77(5):1797-1835)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10735173/"
+    },
+    {
+      "id": "delphi2023",
+      "sociedad": "AASLD-EASL-ALEH (consenso Delphi multisociedad)",
+      "guia": "A multisociety Delphi consensus statement on new fatty liver disease nomenclature (Hepatology 2023;78(6):1966-1986)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10653297/"
+    },
+    {
+      "id": "acg2024",
+      "sociedad": "ACG",
+      "guia": "ACG Clinical Guideline: Alcohol-Associated Liver Disease (Am J Gastroenterol 2024;119(1):30-54)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La enfermedad hepática esteatósica (SLD) es el término paraguas para la acumulación de grasa en el hígado; sus causas más frecuentes son MASLD, la enfermedad hepática por alcohol (ALD) y la superposición de ambas (MetALD). El eje de MASLD es la resistencia a la insulina, ligada a la nutrición hipercalórica, la disbiosis intestinal y sobre todo a la disfunción del tejido adiposo, que redistribuye ácidos grasos no esterificados hacia el hígado y favorece el depósito de lípidos y la resistencia hepática a la insulina. El alcohol y los factores metabólicos actúan de forma independiente y pueden potenciarse. El pronóstico hepático lo define el estadio de fibrosis, no la esteatosis por sí sola; la principal causa de muerte en esta población es cardiovascular y por cánceres no hepáticos. En personas con consumo intenso, la hepatitis alcohólica se presenta como ictericia de inicio o empeoramiento rápido, con alta mortalidad a corto plazo.",
+      "esquema": [
+        "Resistencia a la insulina y disfunción del tejido adiposo, con o sin alcohol como cofactor",
+        "Llegada de ácidos grasos al hígado: esteatosis y, en algunos, esteatohepatitis (MASH)",
+        "Fibrosis progresiva: cirrosis, hepatocarcinoma y eventos hepáticos",
+        "Consumo intenso de alcohol: hepatitis alcohólica con alta mortalidad a corto plazo"
+      ],
+      "fuente": ["easl2024", "aasld2023", "acg2024"],
+      "seccion": "EASL 2024: Definition, Prevalence and Natural Course; Comorbidities (insulin resistance). AASLD 2023: Natural history. ACG 2024: AH"
+    },
+    "diagnostico": {
+      "puntos": [
+        "MASLD: esteatosis hepática (imagen o histología) más al menos un factor de riesgo cardiometabólico y sin otra causa evidente. MASH reemplaza a NASH.",
+        "Factores cardiometabólicos: IMC ≥25 kg/m² o cintura aumentada (≥94 cm hombres y ≥80 cm mujeres europeos); prediabetes (HbA1c 5,7-6,4% o glicemia de ayuno 100-125 mg/dL) o diabetes tipo 2; triglicéridos >150 mg/dL o tratamiento; HDL ≤39 mg/dL en hombres o ≤50 mg/dL en mujeres o tratamiento; PA ≥130/85 mmHg o tratamiento antihipertensivo.",
+        "Según el alcohol: MetALD = MASLD con 20-50 g/día en mujeres y 30-60 g/día en hombres (140-350 y 210-420 g/semana); ALD = más de 50 g/día en mujeres y más de 60 g/día en hombres.",
+        "Un trago estándar contiene unos 14 g de etanol puro (definición estadounidense que usa ACG).",
+        "En toda SLD se documenta cantidad, patrón e historia del consumo de alcohol; el consumo actual puede no reflejar el previo.",
+        "Esteatosis sin factores cardiometabólicos ni otra causa: SLD criptogénica o \"MASLD posible\" (estudiar resistencia a la insulina). Considerar otras causas: VHC genotipo 3, fármacos (corticoides, tamoxifeno, amiodarona, metotrexato, valproato), hipobetalipoproteinemia, lipodistrofia, déficit de lipasa ácida lisosomal.",
+        "No se recomienda tamizaje poblacional general. Buscar MASLD con fibrosis en personas con diabetes tipo 2, obesidad abdominal más otro factor metabólico, o enzimas hepáticas alteradas.",
+        "Hepatitis alcohólica probable (criterios NIAAA, tabla ACG): ictericia que aparece dentro de 60 días de consumo intenso (más de 50 g/día) mantenido al menos 6 meses, bilirrubina >3 mg/dL, AST entre 50 y 400 U/L, AST/ALT >1,5 y sin otra causa de hepatitis aguda. Con criterios completos y sin factores confundentes no se necesita biopsia.",
+        "Gravedad de la hepatitis alcohólica: MELD >20 = grave (mortalidad ~20% a 90 días); MELD ≤20 = moderada. El índice de Maddrey ≥32 es el índice histórico (mortalidad 20-50% a 30 días); ACG prefiere MELD."
+      ],
+      "fuente": ["easl2024", "delphi2023", "acg2024"],
+      "seccion": "EASL 2024: Tablas 3 y 4, Fig. 1; Delphi 2023: Fig. 2; ACG 2024: Tablas 3 y 5, sección AH"
+    },
+    "estudio": {
+      "puntos": [
+        "Fibrosis en MASLD en pasos: primero FIB-4 (edad, AST, ALT y plaquetas); luego elastografía (o ELF) si el FIB-4 no es bajo o el riesgo es alto. FIB-4 rinde mal en menores de 35 años y en pacientes agudamente enfermos.",
+        "FIB-4 <1,3: bajo riesgo de fibrosis avanzada (en mayores de 65 años el corte de bajo riesgo es 2,0). FIB-4 ≥1,3: elastografía transitoria (o ELF), o derivar si se atiende fuera de gastroenterología. FIB-4 >2,67: considerar derivación directa a gastroenterología/hepatología.",
+        "EASL ofrece, en FIB-4 de 1,3-2,67, una alternativa: un año de intervención de estilo de vida y control cardiometabólico, y elastografía si el FIB-4 sigue alto. En diabetes tipo 2, ADA 2026 no contempla esa espera: FIB-4 ≥1,3 pasa a elastografía transitoria (o ELF) y FIB-4 >2,67 a derivación al especialista.",
+        "La biopsia no es necesaria para el manejo en la mayoría; se reserva para incertidumbre diagnóstica o sospecha de otra causa. Es el único método que confirma esteatohepatitis.",
+        "En alcohol: tamizar el consumo con herramientas breves (AUDIT-C); los biomarcadores de alcohol son complemento. FIB-4 y elastografía transitoria son las mejores pruebas no invasivas de fibrosis en ALD.",
+        "En hepatitis alcohólica: buscar infección al ingreso (presente en 12-49%), descartar otras causas (virus, obstrucción, Budd-Chiari) y calcular MELD."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["FIB-4", "<1,3 bajo riesgo (<2,0 si >65 años); 1,3-2,67 indeterminado; >2,67 alto riesgo"],
+          ["Elastografía transitoria (VCTE)", "<8 kPa descarta fibrosis avanzada (F3); ≥12 kPa la sugiere"],
+          ["ELF", "Alternativa a la elastografía para fibrosis avanzada"],
+          ["Perfil cardiometabólico", "Glicemia o HbA1c, lípidos, PA, cintura, función renal"],
+          ["Bilirrubina, INR, creatinina (MELD)", "MELD >20: hepatitis alcohólica grave"],
+          ["Puntaje de Lille (día 4 o 7)", ">0,45: no respuesta a corticoides"]
+        ]
+      },
+      "fuente": ["easl2024", "aasld2023", "acg2024"],
+      "seccion": "EASL 2024: Recommended strategy, Fig. 2 y Tabla 6; AASLD 2023: Fig. 2; ACG 2024: ALD disease spectrum, AH"
+    },
+    "tratamiento": {
+      "puntos": [
+        "MASLD: baja de peso con dieta y terapia conductual; meta ≥5% para reducir grasa hepática, 7-10% para la inflamación y ≥10% para la fibrosis. Dieta de calidad tipo mediterránea, limitar ultraprocesados y evitar bebidas azucaradas. Actividad física >150 min/semana moderada o 75 min/semana vigorosa.",
+        "En MASLD se desaconseja el alcohol, sobre todo con consumo moderado o alto; con fibrosis avanzada o cirrosis, abstinencia completa y permanente.",
+        "Fármacos (EASL 2024): resmetirom, si está aprobado localmente, para MASH no cirrótica con fibrosis ≥F2. Ningún fármaco dirigido a MASH en cirrosis. Vitamina E no recomendada como terapia de MASH.",
+        "Agonistas GLP-1: seguros en MASH (incluida cirrosis compensada) y se usan por su indicación (diabetes tipo 2, obesidad); EASL 2024 no los recomienda como terapia dirigida a MASH. Pioglitazona segura en MASH no cirrótica; metformina e iSGLT2 por sus propias indicaciones.",
+        "Estatinas: usar según riesgo cardiovascular, también en cirrosis compensada. Metformina contraindicada en cirrosis descompensada; evitar sulfonilureas en descompensación. Cirugía bariátrica en MASLD no cirrótica con indicación aprobada.",
+        "Trastorno por uso de alcohol en ALD: intervención motivacional breve y atención integrada hepatología-adicciones. Baclofeno con recomendación fuerte en ALD compensada; acamprosato, naltrexona, gabapentina o topiramato como opciones condicionales; disulfiram contraindicado. Abstinencia grave: benzodiazepinas con cautela.",
+        "Hepatitis alcohólica grave (MELD >20): hospitalizar; prednisolona 40 mg/día por 28 días si no hay contraindicaciones (metilprednisolona 32 mg/día EV si no hay vía oral). Máximo beneficio con MELD 25-39; cautela con MELD >50.",
+        "Contraindicaciones de corticoides: infección activa (incluida VHB no tratada), diabetes descompensada, hemorragia digestiva y falla renal grave; pueden iniciarse al controlar la infección, la falla renal o el sangrado.",
+        "ACG recomienda N-acetilcisteína EV como adyuvante de los corticoides (otras sociedades no lo incluyen). No usar pentoxifilina. No dar antibióticos profilácticos de rutina. Nutrición: 35 kcal/kg/día y 1,2-1,5 g/kg/día de proteínas; suplementar tiamina, B12 y zinc.",
+        "Lille >0,45 al día 4 o 7: suspender corticoides. Sin respuesta y con alto riesgo de muerte: trasplante precoz en pacientes muy seleccionados."
+      ],
+      "algoritmo": [
+        { "paso": "Ictericia reciente en consumidor intenso: aplicar criterios NIAAA y descartar infección y otras causas" },
+        { "si": "Criterios NIAAA completos, sin factores confundentes", "entonces": "Hepatitis alcohólica probable: no se necesita biopsia", "sino": "Considerar biopsia hepática" },
+        { "si": "MELD >20 y sin contraindicaciones", "entonces": "Hospitalizar; prednisolona 40 mg/día (más NAC EV según ACG)", "sino": "MELD ≤20: abstinencia, nutrición y vigilancia" },
+        { "si": "Lille >0,45 al día 4 o 7", "entonces": "Suspender corticoides; evaluar trasplante precoz en centro de referencia", "sino": "Completar 28 días de prednisolona" },
+        { "paso": "Tratar el trastorno por uso de alcohol en un modelo integrado; la abstinencia sostenida mejora la sobrevida" }
+      ],
+      "fuente": ["easl2024", "acg2024"],
+      "seccion": "EASL 2024: Treatment (lifestyle, pharmacotherapy, bariatric surgery, cirrhosis); ACG 2024: Tablas 1 y 2, Corticosteroids, NAC"
+    },
+    "seguimiento": {
+      "puntos": [
+        "FIB-4 bajo: reevaluar cada 1-3 años (EASL); AASLD sugiere cada 1-2 años si hay prediabetes/diabetes o 2 o más factores metabólicos, y cada 2-3 años en los demás.",
+        "Evaluar comorbilidades (diabetes, dislipidemia, HTA, ERC, apnea del sueño, SOP) y riesgo cardiovascular al diagnóstico y en controles; promover tamizaje de cánceres extrahepáticos según guías.",
+        "Hepatocarcinoma: vigilar en cirrosis por MASLD o por alcohol (ecografía con o sin AFP cada 6 meses). En F3 sin cirrosis, según riesgo individual. En MASLD con fibrosis <F3, no se recomienda.",
+        "Cirrosis por MASLD: elastografía ≤15 kPa con plaquetas ≥150.000/mm³ descarta hipertensión portal clínicamente significativa; con ≥20 kPa o plaquetas <150.000/mm³, endoscopía para várices si no cumple criterios de betabloqueo.",
+        "La biopsia no sirve para monitorizar la respuesta en la práctica habitual; las pruebas no invasivas pueden repetirse de forma individualizada.",
+        "ALD: la abstinencia sostenida se asocia a sobrevida a largo plazo tras la hepatitis alcohólica. Vacunar (VHA, VHB, influenza, neumococo, herpes zóster, dTpa, SARS-CoV-2). Derivar a trasplante con cirrosis descompensada o hepatitis alcohólica grave."
+      ],
+      "fuente": ["easl2024", "aasld2023", "acg2024"],
+      "seccion": "EASL 2024: HCC surveillance, comorbidities, monitoring, cirrhosis; AASLD 2023: Fig. 2; ACG 2024: Management of ALD"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-01",
+      "enunciado": "Mujer de 52 años con diabetes tipo 2 e IMC 31 kg/m². Ecografía con esteatosis difusa. Bebe 4 tragos estándar al día (unos 56 g de alcohol) desde hace 10 años. Serologías virales negativas. Según la nomenclatura vigente, ¿cómo se clasifica su enfermedad esteatósica?",
+      "alternativas": [
+        { "texto": "MASLD (esteatosis metabólica)", "explicacion": "Tiene un factor cardiometabólico, pero su consumo supera el límite de MASLD; el alcohol es una causa adicional relevante." },
+        { "texto": "Enfermedad hepática por alcohol (ALD)", "explicacion": "Correcta. En mujeres, más de 50 g/día de alcohol define ALD aunque coexistan factores metabólicos." },
+        { "texto": "MetALD (MASLD con alcohol)", "explicacion": "MetALD en mujeres corresponde a 20-50 g/día; con 56 g/día ya se clasifica como ALD." },
+        { "texto": "Esteatosis criptogénica", "explicacion": "Hay dos causas evidentes (diabetes y alcohol), así que no es criptogénica." },
+        { "texto": "MASLD posible", "explicacion": "\"MASLD posible\" se usa cuando no hay factores cardiometabólicos manifiestos ni otra causa; aquí hay ambos." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "easl2024",
+        "seccion": "Definition, Prevalence and Natural Course",
+        "respaldo": "La guía define ALD como consumo de más de 50 g/día en mujeres y más de 60 g/día en hombres, y MetALD como MASLD con 20-50 g/día en mujeres y 30-60 g/día en hombres que no alcanza los criterios de ALD.",
+        "cita": "MASLD and ALD (alcohol intake >50 g/day for females and >60 g/day for males) comprise the most common causes",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/"
+      },
+      "puntoClave": "ALD: más de 50 g/día en mujeres y más de 60 g/día en hombres, aunque haya factores metabólicos."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-02",
+      "enunciado": "Hombre de 44 años con esteatosis en ecografía, sin consumo de alcohol, IMC 23 kg/m² y sin fármacos. ¿Cuál de estos hallazgos basta como criterio cardiometabólico para diagnosticar MASLD?",
+      "alternativas": [
+        { "texto": "HDL de 45 mg/dL", "explicacion": "En hombres el criterio es HDL ≤39 mg/dL (o tratamiento hipolipemiante)." },
+        { "texto": "Glicemia de ayuno de 96 mg/dL", "explicacion": "La prediabetes parte en 100 mg/dL de glicemia de ayuno." },
+        { "texto": "PA de 126/82 mmHg sin tratamiento", "explicacion": "El criterio es PA ≥130/85 mmHg o tratamiento antihipertensivo." },
+        { "texto": "Triglicéridos de 168 mg/dL", "explicacion": "Correcta. Triglicéridos sobre 150 mg/dL (o tratamiento hipolipemiante) son uno de los cinco criterios cardiometabólicos." },
+        { "texto": "GGT de 90 U/L", "explicacion": "Las enzimas hepáticas no son un criterio cardiometabólico de la definición." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "easl2024",
+        "seccion": "Tabla 3 (Cardiometabolic risk factors in the definition of MASLD)",
+        "respaldo": "MASLD es esteatosis con al menos un factor cardiometabólico y sin otra causa. La tabla 3 incluye triglicéridos >150 mg/dL o tratamiento, HDL ≤39 mg/dL en hombres, PA ≥130/85 mmHg y glicemia de ayuno 100-125 mg/dL.",
+        "cita": "hepatic steatosis in conjunction with at least one cardiometabolic risk factor (Table 3) and no other discernible cause",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/"
+      },
+      "puntoClave": "MASLD = esteatosis + 1 de 5 criterios cardiometabólicos (peso/cintura, glicemia, TG, HDL, PA)."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-03",
+      "enunciado": "Mujer de 71 años con HTA y obesidad abdominal, sin diabetes. Ecografía con esteatosis. Sin consumo de alcohol. FIB-4: 1,7. Según EASL-EASD-EASO 2024, ¿cuál es la interpretación y conducta?",
+      "alternativas": [
+        { "texto": "Bajo riesgo de fibrosis avanzada: reevaluar en 1-3 años", "explicacion": "Correcta. Sobre 65 años el corte de bajo riesgo sube a 2,0; con 1,7 se considera bajo riesgo y se reevalúa periódicamente." },
+        { "texto": "Riesgo indeterminado: elastografía transitoria", "explicacion": "Sería la conducta con FIB-4 ≥1,3 en menores de 65 años; en mayores de 65 el corte es 2,0." },
+        { "texto": "Alto riesgo: derivar a hepatología", "explicacion": "El alto riesgo corresponde a FIB-4 >2,67." },
+        { "texto": "Biopsia hepática para etapificar", "explicacion": "La biopsia no es necesaria para el manejo de la mayoría de los pacientes con MASLD." },
+        { "texto": "Elastografía por resonancia magnética", "explicacion": "Es un examen de segunda o tercera línea en centros especializados, no para un FIB-4 de bajo riesgo." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "easl2024",
+        "seccion": "Recommended Strategy in Adults with Suspected MASLD",
+        "respaldo": "Con FIB-4 bajo 1,3 el riesgo de fibrosis avanzada es bajo y se reevalúa cada 1-3 años. En mayores de 65 años se usa un corte de 2,0.",
+        "cita": "If FIB-4 is >1.3 (or >2.0 in individuals aged >65), the risk for advanced fibrosis is increased",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/"
+      },
+      "puntoClave": "FIB-4 en mayores de 65 años: el corte de bajo riesgo sube de 1,3 a 2,0."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-04",
+      "enunciado": "Hombre de 50 años con MASLD, IMC 32 kg/m² y fibrosis F2 por métodos no invasivos. Según EASL-EASD-EASO 2024, ¿qué baja de peso sostenida debe ser la meta para mejorar la fibrosis?",
+      "alternativas": [
+        { "texto": "Al menos 3%", "explicacion": "Es insuficiente; ≥5% es lo mínimo y solo reduce la grasa hepática." },
+        { "texto": "Al menos 5%", "explicacion": "Reduce la grasa hepática, pero no basta para mejorar la fibrosis." },
+        { "texto": "Entre 7% y 10%", "explicacion": "Mejora la inflamación hepática; para la fibrosis se necesita ≥10%." },
+        { "texto": "Al menos 15% obligatoriamente con cirugía", "explicacion": "La meta es ≥10% y puede lograrse con dieta y terapia conductual; la cirugía bariátrica es una opción si hay indicación." },
+        { "texto": "Al menos 10%", "explicacion": "Correcta. La guía fija ≥10% de baja de peso sostenida para mejorar la fibrosis." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "easl2024",
+        "seccion": "Treatment: lifestyle (weight loss)",
+        "respaldo": "En adultos con MASLD y sobrepeso, la baja de peso debe apuntar a ≥5% para reducir la grasa hepática, 7-10% para la inflamación y ≥10% para la fibrosis.",
+        "cita": "7-10% to improve liver inflammation, and ≥10% to improve fibrosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/"
+      },
+      "puntoClave": "Baja de peso en MASLD: ≥5% grasa, 7-10% inflamación, ≥10% fibrosis."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-05",
+      "enunciado": "Mujer de 58 años con MASLD, diabetes tipo 2 (HbA1c 8,1%) y obesidad, con cirrosis compensada Child-Pugh A. Según EASL-EASD-EASO 2024, ¿cuál afirmación sobre su tratamiento es correcta?",
+      "alternativas": [
+        { "texto": "Resmetirom está indicado por su cirrosis", "explicacion": "No hay fármaco dirigido a MASH recomendado en etapa cirrótica; resmetirom se considera en MASH no cirrótica con F≥2." },
+        { "texto": "Vitamina E es la terapia dirigida a MASH de elección", "explicacion": "La guía no recomienda vitamina E como terapia dirigida a MASH." },
+        { "texto": "Un agonista GLP-1 es seguro y se usa por su diabetes y obesidad", "explicacion": "Correcta. Los agonistas GLP-1 son seguros en MASH, incluida la cirrosis compensada, y se indican por diabetes u obesidad." },
+        { "texto": "Las estatinas están contraindicadas por la cirrosis", "explicacion": "Las estatinas pueden usarse en cirrosis compensada según el riesgo cardiovascular." },
+        { "texto": "La metformina debe suspenderse por la cirrosis", "explicacion": "La metformina puede usarse en cirrosis compensada con función renal preservada; se evita en la descompensada." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "easl2024",
+        "seccion": "Pharmacological treatment: incretin-based therapies",
+        "respaldo": "Los agonistas GLP-1 son seguros en MASH, incluida la cirrosis compensada, y deben usarse por sus indicaciones (diabetes tipo 2 y obesidad) porque mejoran los desenlaces cardiometabólicos. Ningún fármaco dirigido a MASH se recomienda en cirrosis.",
+        "cita": "GLP1RAs are safe to use in MASH (including compensated cirrhosis) and should be used for their respective indications",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/"
+      },
+      "puntoClave": "Agonistas GLP-1: seguros en MASH con cirrosis compensada; indicarlos por diabetes u obesidad."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-06",
+      "enunciado": "Hombre de 46 años con consumo de 100 g/día de alcohol por 15 años, que dejó de beber hace 4 meses. Consulta por ictericia de 1 semana. Bilirrubina 6 mg/dL, AST 180 U/L, ALT 70 U/L. ¿Qué criterio NIAAA de hepatitis alcohólica probable NO cumple?",
+      "alternativas": [
+        { "texto": "Bilirrubina mayor de 3 mg/dL", "explicacion": "La cumple: tiene 6 mg/dL." },
+        { "texto": "Ictericia a ≤60 días del consumo intenso", "explicacion": "Correcta. Lleva 4 meses de abstinencia; NIAAA exige que la ictericia aparezca dentro de 60 días del último consumo intenso." },
+        { "texto": "AST entre 50 y 400 U/L", "explicacion": "La cumple: AST 180 U/L." },
+        { "texto": "Relación AST/ALT mayor de 1,5", "explicacion": "La cumple: 180/70 es 2,6." },
+        { "texto": "Consumo intenso por al menos 6 meses", "explicacion": "La cumple: 15 años de consumo sobre 50 g/día." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Tabla 5 (NIAAA and grading criteria of AH)",
+        "respaldo": "Hepatitis alcohólica probable: ictericia dentro de 60 días de consumo intenso (más de 50 g/día) mantenido al menos 6 meses, bilirrubina >3 mg/dL, AST 50-400 U/L, AST/ALT >1,5 y sin otra causa de hepatitis aguda.",
+        "cita": "Onset of jaundice within 60 d of heavy alcohol use (more than 50 g/d) for a minimum of 6 mo",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      },
+      "puntoClave": "NIAAA: ictericia dentro de 60 días del consumo intenso, bilirrubina >3, AST 50-400, AST/ALT >1,5."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-07",
+      "enunciado": "Mujer de 39 años hospitalizada por hepatitis alcohólica con MELD 27. Tiene ascitis leve, bilirrubina 16 mg/dL y encefalopatía grado 1. ¿Cuál de estos hallazgos contraindica iniciar prednisolona hoy?",
+      "alternativas": [
+        { "texto": "MELD de 27", "explicacion": "Al contrario: MELD >20 define la hepatitis alcohólica grave que se trata con corticoides; 25-39 es el rango de mayor beneficio." },
+        { "texto": "Bilirrubina de 16 mg/dL", "explicacion": "La hiperbilirrubinemia es parte de la gravedad, no una contraindicación." },
+        { "texto": "Ascitis leve", "explicacion": "No es contraindicación; puede coexistir con la hepatitis alcohólica." },
+        { "texto": "Hemorragia digestiva activa", "explicacion": "Correcta. El sangrado digestivo, la infección activa, la diabetes descompensada y la falla renal grave contraindican los corticoides hasta controlarlos." },
+        { "texto": "Encefalopatía grado 1", "explicacion": "No figura como contraindicación de los corticoides en la guía." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Corticosteroids",
+        "respaldo": "Se consideran contraindicaciones la infección activa (incluida VHB no tratada), la diabetes descompensada, la hemorragia digestiva y la falla renal grave. Los corticoides pueden iniciarse tras controlar la infección, la falla renal o el sangrado.",
+        "cita": "Active infection including untreated HBV infection, uncontrolled diabetes mellitus, gastrointestinal bleeding, and severe renal failure is considered contraindications",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      },
+      "puntoClave": "Contraindican corticoides en HA: infección activa, HDA, diabetes descompensada y falla renal grave."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-08",
+      "enunciado": "Según la guía ACG 2024, ¿qué terapia se recomienda agregar a los corticoides en la hepatitis alcohólica grave?",
+      "alternativas": [
+        { "texto": "N-acetilcisteína endovenosa", "explicacion": "Correcta. ACG la recomienda como adyuvante de los corticoides (recomendación fuerte, evidencia moderada); otras sociedades no la incluyen." },
+        { "texto": "Pentoxifilina oral", "explicacion": "ACG recomienda no usarla: no mejora la sobrevida ni como adyuvante ni como rescate." },
+        { "texto": "Antibiótico profiláctico a todos", "explicacion": "ACG recomienda no dar profilaxis antibiótica universal en hepatitis alcohólica grave hospitalizada." },
+        { "texto": "Factor estimulante de colonias de granulocitos", "explicacion": "Los datos son insuficientes para definir su papel." },
+        { "texto": "Infliximab", "explicacion": "Los ensayos con anti-TNF se suspendieron por más muertes, la mayoría por infecciones." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Recomendación 20 y sección N-acetyl cysteine",
+        "respaldo": "ACG recomienda N-acetilcisteína EV como adyuvante de los corticoides en hepatitis alcohólica grave, basada en un metaanálisis en red que mostró mejor sobrevida a 28 días con prednisolona más 5 días de NAC. Recomienda no usar pentoxifilina.",
+        "cita": "We recommend use of IV N-acetylcysteine as an adjuvant to corticosteroids in patients with severe AH",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      },
+      "puntoClave": "ACG 2024: NAC EV como adyuvante de prednisolona; pentoxifilina no."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 58 años, hipertenso, sin diabetes, derivado desde el consultorio por esteatosis en una ecografía pedida por dolor abdominal. IMC 33 kg/m², cintura 108 cm. Consume 1 cerveza a la semana. Serología para virus B y C negativa. AST 62 U/L, ALT 48 U/L, plaquetas 150.000/mm³. FIB-4 calculado: 3,5. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Repetir FIB-4 en 1 año tras cambios de estilo de vida", "explicacion": "Esa alternativa se ofrece solo con FIB-4 entre 1,3 y 2,67; con 3,5 el riesgo de fibrosis significativa es alto." },
+        { "texto": "Tranquilizar y control con FIB-4 en 3 años", "explicacion": "Corresponde a FIB-4 <1,3, no a un valor de alto riesgo." },
+        { "texto": "Derivar a gastroenterología o hepatología", "explicacion": "Correcta. Con FIB-4 >2,67 AASLD aconseja considerar la derivación directa por el mayor riesgo de fibrosis clínicamente significativa." },
+        { "texto": "Biopsia hepática percutánea en atención primaria", "explicacion": "La biopsia se decide en el nivel especializado si las pruebas no invasivas son indeterminadas o hay dudas diagnósticas." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "aasld2023",
+        "seccion": "Fig. 2 (algoritmo de evaluación)",
+        "respaldo": "En pacientes con FIB-4 ≥1,3 se hace una evaluación secundaria (elastografía o ELF) o se deriva; la derivación directa a gastroenterología/hepatología debe considerarse con FIB-4 >2,67 o transaminasas persistentemente elevadas.",
+        "cita": "or when FIB4 > 2.67 due to the increased risk of clinically significant fibrosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10735173/"
+      },
+      "puntoClave": "FIB-4 >2,67: alto riesgo de fibrosis avanzada; derivar a hepatología."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 44 años, consumo de 6 a 8 tragos diarios por 10 años, último consumo hace 1 semana. Consulta por ictericia de 3 semanas. T° 37,6 °C, ascitis leve, sin sangrado. Bilirrubina 14 mg/dL, AST 210 U/L, ALT 85 U/L, INR 2,1, creatinina 0,9 mg/dL, glicemia 110 mg/dL; MELD 25. Hemocultivos y urocultivo negativos, PMN en líquido ascítico 80/mm³, serologías virales negativas, ecografía sin dilatación biliar. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Prednisolona 40 mg/día por 28 días", "explicacion": "Correcta. Hepatitis alcohólica grave (MELD >20) sin contraindicaciones: corticoides; ACG agrega NAC EV como adyuvante." },
+        { "texto": "Pentoxifilina 400 mg cada 8 horas por 28 días", "explicacion": "ACG recomienda no usar pentoxifilina en hepatitis alcohólica grave." },
+        { "texto": "Biopsia hepática transyugular antes de tratar", "explicacion": "Cumple criterios NIAAA sin factores confundentes; la biopsia no es necesaria." },
+        { "texto": "Antibiótico profiláctico y reevaluar en 1 semana", "explicacion": "No se recomienda profilaxis antibiótica universal y la infección ya fue descartada." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Corticosteroids; recomendación 17",
+        "respaldo": "En hepatitis alcohólica grave (MELD >20) sin contraindicaciones se recomiendan corticoides: prednisolona o prednisona 40 mg/día por 4 semanas; metilprednisolona 32 mg/día EV si no hay vía oral.",
+        "cita": "Prednisolone and prednisone are dosed 40 mg per day for a total duration of 4 weeks",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      },
+      "puntoClave": "HA grave (MELD >20) sin contraindicaciones: prednisolona 40 mg/día por 4 semanas."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 50 años hospitalizado por hepatitis alcohólica grave (MELD 29), sin infección ni sangrado, que inició prednisolona 40 mg/día más N-acetilcisteína EV. Al día 7, bilirrubina 21 mg/dL (ingreso 19 mg/dL) y puntaje de Lille 0,62. Sigue en abstinencia. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Completar 28 días de prednisolona", "explicacion": "Con Lille >0,45 es no respondedor y la guía indica suspender los corticoides." },
+        { "texto": "Subir prednisolona a 60 mg/día", "explicacion": "No hay respaldo para escalar la dosis; la falta de respuesta obliga a suspender." },
+        { "texto": "Agregar pentoxifilina y seguir el corticoide", "explicacion": "La pentoxifilina no sirve como rescate en no respondedores." },
+        { "texto": "Suspender prednisolona y evaluar trasplante precoz", "explicacion": "Correcta. Lille >0,45 indica no respuesta: se suspenden los corticoides y, en pacientes muy seleccionados, se evalúa trasplante precoz." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Key concept 27; recomendación 21",
+        "respaldo": "La respuesta se evalúa con el puntaje de Lille al día 4 o 7; en no respondedores (Lille >0,45) se suspenden los corticoides. En hepatitis alcohólica grave sin respuesta y con alto riesgo de muerte se considera trasplante precoz en pacientes muy seleccionados.",
+        "cita": "Among nonresponders (Lille score >0.45), corticosteroids should be discontinued",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      },
+      "puntoClave": "Lille >0,45 al día 4 o 7: suspender corticoides y evaluar trasplante precoz."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 55 años, hipertenso, IMC 31 kg/m², derivado por GGT elevada. Bebe 4 tragos estándar diarios (unos 56 g) desde hace 15 años. Ecografía con esteatosis difusa sin nódulos. AST 48 U/L, ALT 50 U/L, GGT 140 U/L, bilirrubina 0,8 mg/dL. Serología viral negativa, ferritina normal. El diagnóstico más probable es:",
+      "alternativas": [
+        { "texto": "MASLD", "explicacion": "Tiene factores cardiometabólicos, pero su consumo (unos 392 g/semana) excede el límite de MASLD." },
+        { "texto": "MetALD", "explicacion": "Correcta. En hombres, MASLD con 210-420 g/semana (30-60 g/día) de alcohol se clasifica como MetALD." },
+        { "texto": "Enfermedad hepática por alcohol (ALD)", "explicacion": "En hombres ALD exige más de 60 g/día; 56 g/día queda en el rango de MetALD." },
+        { "texto": "Hepatitis alcohólica", "explicacion": "No tiene ictericia (bilirrubina 0,8) ni AST/ALT >1,5." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "delphi2023",
+        "seccion": "Results: nomenclature (MetALD)",
+        "respaldo": "El consenso definió MetALD como el grupo de pacientes con MASLD que consume 140-350 g/semana (mujeres) o 210-420 g/semana (hombres) de alcohol.",
+        "cita": "a separate group of patients with MASLD that consumes 140–350 g/wk for females and 210–420 g/wk for males",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10653297/"
+      },
+      "puntoClave": "MetALD: MASLD con 140-350 g/semana (mujer) o 210-420 g/semana (hombre) de alcohol."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-e01",
+      "tipo": "vf",
+      "afirmacion": "En toda persona con enfermedad hepática esteatósica se debe registrar la cantidad, el patrón y la historia del consumo de alcohol.",
+      "verdadero": true,
+      "explicacion": "Es una recomendación fuerte; además, el consumo actual puede no reflejar el previo.",
+      "fuente": {
+        "ref": "easl2024",
+        "seccion": "Alcohol: recomendaciones",
+        "respaldo": "La guía recomienda documentar cantidad, patrón e historia del consumo de alcohol en todas las personas con SLD.",
+        "cita": "The amount, pattern and history of alcohol intake should be documented in all individuals with SLD",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/"
+      },
+      "puntoClave": "En toda esteatosis: cuantificar alcohol (cantidad, patrón e historia)."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-e02",
+      "tipo": "vf",
+      "afirmacion": "Se recomienda tamizar con ecografía a la población general para detectar enfermedad hepática esteatósica.",
+      "verdadero": false,
+      "explicacion": "El tamizaje poblacional general no se aconseja; se busca MASLD con fibrosis en grupos de riesgo (diabetes tipo 2, obesidad abdominal con otro factor, enzimas alteradas).",
+      "fuente": {
+        "ref": "easl2024",
+        "seccion": "Definition, Prevalence and Natural Course: recomendaciones",
+        "respaldo": "La guía no aconseja el tamizaje poblacional general de SLD; recomienda buscar MASLD con fibrosis en personas con diabetes tipo 2, obesidad abdominal más otro factor metabólico o pruebas hepáticas alteradas.",
+        "cita": "General population-based screening for SLD is not advised",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/"
+      },
+      "puntoClave": "No tamizar SLD en la población general; sí buscar fibrosis en grupos de riesgo."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-e03",
+      "tipo": "vf",
+      "afirmacion": "Si se cumplen los criterios NIAAA y no hay factores confundentes, la biopsia hepática no es necesaria para diagnosticar hepatitis alcohólica.",
+      "verdadero": true,
+      "explicacion": "Los criterios NIAAA permiten un diagnóstico probable y ahorran el riesgo de la biopsia; esta se considera si el diagnóstico es incierto.",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Key concept 19",
+        "respaldo": "Los criterios NIAAA son una guía útil para el diagnóstico probable de hepatitis alcohólica; sin factores confundentes no se requiere biopsia.",
+        "cita": "A liver biopsy is not required to make a diagnosis of AH in the absence of confounding factors",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      },
+      "puntoClave": "HA con criterios NIAAA completos: sin biopsia."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-e04",
+      "tipo": "vf",
+      "afirmacion": "En un paciente con cirrosis alcohólica compensada, el disulfiram es una opción para tratar el trastorno por uso de alcohol.",
+      "verdadero": false,
+      "explicacion": "El disulfiram no debe usarse en ningún estadio de ALD por hepatotoxicidad. En ALD compensada, el baclofeno tiene recomendación fuerte.",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Recomendaciones 9 y 12",
+        "respaldo": "ACG desaconseja el disulfiram en todo el espectro de ALD, porque se metaboliza por completo en el hígado y es hepatotóxico. Recomienda baclofeno en ALD compensada.",
+        "cita": "Disulfiram should not be used in the treatment of AUD along any spectrum of ALD",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      },
+      "puntoClave": "ALD: disulfiram nunca; baclofeno de elección en ALD compensada."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-e05",
+      "tipo": "cifra",
+      "texto": "Un trago estándar contiene aproximadamente ___ g de alcohol puro.",
+      "correcta": "14",
+      "distractores": ["10", "12", "20"],
+      "explicacion": "Es la definición que usa ACG (12 onzas de cerveza al 5%, 5 onzas de vino al 12% o 1,5 onzas de destilado al 40%).",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Tabla 3 (Definitions of alcohol drink)",
+        "respaldo": "Un trago estándar contiene unos 14 g de etanol puro.",
+        "cita": "A beverage containing approximately 14 g (0.6 fluid ounces) of pure ethanol",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      },
+      "puntoClave": "Trago estándar = 14 g de alcohol."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-e06",
+      "tipo": "cifra",
+      "texto": "En hepatitis alcohólica, la meta calórica es ___ kcal/kg/día con 1,2-1,5 g/kg/día de proteínas.",
+      "correcta": "35",
+      "distractores": ["20", "25", "45"],
+      "explicacion": "Una ingesta menor de 21 kcal/kg/día se asocia a mayor mortalidad y obliga a soporte nutricional oral o enteral.",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Key concept 24",
+        "respaldo": "La meta es 35 kcal/kg/día con 1,2-1,5 g/kg/día de proteínas; con menos de 21 kcal/kg/día se da soporte nutricional, de preferencia oral o enteral.",
+        "cita": "A caloric intake goal of 35 kcal/kg/d with 1.2–1.5 g/kg/d of protein is recommended for patients with AH",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11040545/"
+      },
+      "puntoClave": "HA: 35 kcal/kg/día y 1,2-1,5 g/kg/día de proteínas."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-e07",
+      "tipo": "cifra",
+      "texto": "En MASLD, EASL recomienda de preferencia actividad física moderada sobre un umbral de ___ minutos a la semana (o 75 minutos vigorosa).",
+      "correcta": "150",
+      "distractores": ["60", "90", "300"],
+      "explicacion": "La actividad física reduce la esteatosis y se adapta a la preferencia y capacidad de cada persona.",
+      "fuente": {
+        "ref": "easl2024",
+        "seccion": "Treatment: physical activity",
+        "respaldo": "Se recomienda actividad física y ejercicio para reducir la esteatosis, de preferencia más de 150 min/semana moderada o 75 min/semana vigorosa.",
+        "cita": "preferably >150 min/week of moderate or 75 min/week of vigorous-intensity physical activity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/"
+      },
+      "puntoClave": "Ejercicio en MASLD: >150 min/semana moderado o 75 min/semana vigoroso."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada categoría con el consumo diario de alcohol que la define.",
+      "pares": [
+        ["MetALD en mujeres", "20-50 g/día"],
+        ["MetALD en hombres", "30-60 g/día"],
+        ["ALD en mujeres", "Más de 50 g/día"],
+        ["ALD en hombres", "Más de 60 g/día"]
+      ],
+      "explicacion": "MetALD es MASLD con consumo mayor que no alcanza el umbral de ALD; sus recomendaciones no se extrapolan desde MASLD.",
+      "fuente": {
+        "ref": "easl2024",
+        "seccion": "Definition, Prevalence and Natural Course",
+        "respaldo": "ALD: más de 50 g/día en mujeres y más de 60 g/día en hombres. MetALD: MASLD con 20-50 g/día en mujeres y 30-60 g/día en hombres.",
+        "cita": "describes those with MASLD who consume greater amounts of alcohol (20-50 g/day for females and 30-60 g/day for males",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/"
+      },
+      "puntoClave": "MetALD: 20-50 g/día (mujer) y 30-60 g/día (hombre); sobre eso, ALD."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco con su posición en MASLD según EASL-EASD-EASO 2024.",
+      "pares": [
+        ["Resmetirom", "MASH no cirrótica con F≥2"],
+        ["Agonistas GLP-1", "Por diabetes u obesidad"],
+        ["Estatinas", "Según riesgo cardiovascular"],
+        ["Sulfonilureas", "Evitar en descompensación hepática"]
+      ],
+      "explicacion": "Resmetirom es la única terapia dirigida a MASH que la guía recomienda (si está aprobada localmente); las demás se usan por sus indicaciones o se evitan por riesgo.",
+      "fuente": {
+        "ref": "easl2024",
+        "seccion": "Pharmacological treatment; MASLD cirrhosis",
+        "respaldo": "Resmetirom se considera en MASH no cirrótica con fibrosis ≥F2. Los agonistas GLP-1 se usan por diabetes u obesidad. Las estatinas pueden usarse en enfermedad hepática crónica, incluida la cirrosis compensada, según el riesgo cardiovascular. Las sulfonilureas se evitan en descompensación por hipoglicemia.",
+        "cita": "Statins can be used in adults with chronic liver disease, including those with compensated cirrhosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/"
+      },
+      "puntoClave": "Estatinas seguras en MASLD, incluso con cirrosis compensada."
+    },
+    {
+      "id": "gastro-masld-enfermedad-hepatica-alcohol-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos para buscar fibrosis avanzada en MASLD según EASL-EASD-EASO 2024.",
+      "pasos": [
+        "Identificar riesgo: diabetes, obesidad abdominal o enzimas alteradas",
+        "Calcular FIB-4",
+        "Si FIB-4 no es bajo: elastografía transitoria o ELF",
+        "Fibrosis avanzada probable: manejo con hepatología"
+      ],
+      "explicacion": "Es un enfoque secuencial: un puntaje sanguíneo barato primero y la elastografía después, para derivar solo a quien lo necesita.",
+      "fuente": {
+        "ref": "easl2024",
+        "seccion": "Fibrosis assessment: recomendaciones; Fig. 2",
+        "respaldo": "La guía recomienda un enfoque en varios pasos: primero un puntaje sanguíneo no patentado como FIB-4 y luego técnicas de imagen como la elastografía para aclarar el estadio de fibrosis; así se estratifica a las personas en vías de atención (atención primaria, diabetología, hepatología).",
+        "cita": "First, an established non-patented blood-based score, such as FIB-4, should be used",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/"
+      },
+      "puntoClave": "Fibrosis en MASLD: población de riesgo, FIB-4, elastografía y luego hepatología."
+    }
+  ],
+  "tarjetas": [
+    { "id": "gastro-masld-enfermedad-hepatica-alcohol-t01", "frente": "¿Qué rigidez hepática descarta o sugiere F3 en MASLD?", "reverso": "Elastografía transitoria <8 kPa la descarta; ≥12 kPa la sugiere (EASL 2024, tabla 6).", "ref": "easl2024" },
+    { "id": "gastro-masld-enfermedad-hepatica-alcohol-t02", "frente": "¿Qué significa un índice de Maddrey ≥32?", "reverso": "Hepatitis alcohólica grave con mortalidad de 20-50% a 30 días; hoy se prefiere MELD >20.", "ref": "acg2024" },
+    { "id": "gastro-masld-enfermedad-hepatica-alcohol-t03", "frente": "¿Corticoide alternativo si no hay vía oral en HA grave?", "reverso": "Metilprednisolona 32 mg/día EV.", "ref": "acg2024" },
+    { "id": "gastro-masld-enfermedad-hepatica-alcohol-t04", "frente": "¿Fármaco con recomendación fuerte para TUA en ALD compensada?", "reverso": "Baclofeno; acamprosato, naltrexona, gabapentina o topiramato son opciones condicionales.", "ref": "acg2024" },
+    { "id": "gastro-masld-enfermedad-hepatica-alcohol-t05", "frente": "¿Profilaxis antibiótica en HA grave hospitalizada?", "reverso": "No de rutina: ACG recomienda no administrarla de forma universal.", "ref": "acg2024" },
+    { "id": "gastro-masld-enfermedad-hepatica-alcohol-t06", "frente": "¿Vigilancia de hepatocarcinoma en MASLD sin cirrosis?", "reverso": "No si la fibrosis es <F3; en F3, según riesgo individual; en cirrosis, siempre.", "ref": "easl2024" },
+    { "id": "gastro-masld-enfermedad-hepatica-alcohol-t07", "frente": "¿Qué vitaminas y minerales suplementar en hepatitis alcohólica?", "reverso": "Tiamina, vitamina B12 y zinc, cuyo déficit es frecuente.", "ref": "acg2024" },
+    { "id": "gastro-masld-enfermedad-hepatica-alcohol-t08", "frente": "¿Alcohol permitido en MASLD con fibrosis avanzada o cirrosis?", "reverso": "Ninguno: suspensión completa y permanente.", "ref": "easl2024" }
+  ]
+}

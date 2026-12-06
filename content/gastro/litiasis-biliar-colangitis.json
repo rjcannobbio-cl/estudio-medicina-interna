@@ -1,0 +1,594 @@
+{
+  "id": "gastro-litiasis-biliar-colangitis",
+  "especialidad": "Gastroenterología",
+  "tema": "Litiasis biliar, colecistitis y colangitis",
+  "orden": 14,
+  "fuentes": [
+    {
+      "id": "tg18colangitis",
+      "sociedad": "Tokyo Guidelines (JSHBPS)",
+      "guia": "Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholangitis (J Hepatobiliary Pancreat Sci 2018;25(1):17-30). Leída en su resumen: adopta sin cambios los criterios TG13",
+      "anio": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29032610/"
+    },
+    {
+      "id": "tg18colecistitis",
+      "sociedad": "Tokyo Guidelines (JSHBPS)",
+      "guia": "Tokyo Guidelines 2018: diagnostic criteria and severity grading of acute cholecystitis (J Hepatobiliary Pancreat Sci 2018;25(1):41-54). Leída en su resumen: adopta sin cambios los criterios TG13",
+      "anio": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29032636/"
+    },
+    {
+      "id": "tg18manejo",
+      "sociedad": "Tokyo Guidelines (JSHBPS)",
+      "guia": "Tokyo Guidelines 2018: initial management of acute biliary infection and flowchart for acute cholangitis (J Hepatobiliary Pancreat Sci 2018;25(1):31-40). Leída en su resumen",
+      "anio": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28941329/"
+    },
+    {
+      "id": "tg18flujo",
+      "sociedad": "Tokyo Guidelines (JSHBPS)",
+      "guia": "Tokyo Guidelines 2018: flowchart for the management of acute cholecystitis (J Hepatobiliary Pancreat Sci 2018;25(1):55-72). Leída en su resumen",
+      "anio": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29045062/"
+    },
+    {
+      "id": "tg18antimicrobianos",
+      "sociedad": "Tokyo Guidelines (JSHBPS)",
+      "guia": "Tokyo Guidelines 2018: antimicrobial therapy for acute cholangitis and cholecystitis (J Hepatobiliary Pancreat Sci 2018;25(1):3-16). Leída en su resumen",
+      "anio": 2018,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29090866/"
+    },
+    {
+      "id": "tg13colangitis",
+      "sociedad": "Tokyo Guidelines (JSHBPS)",
+      "guia": "New diagnostic criteria and severity assessment of acute cholangitis in revised Tokyo guidelines (TG13; J Hepatobiliary Pancreat Sci 2012;19(5):548-556), criterios vigentes en TG18",
+      "anio": 2012,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3429782/"
+    },
+    {
+      "id": "tg13colecistitis",
+      "sociedad": "Tokyo Guidelines (JSHBPS)",
+      "guia": "New diagnostic criteria and severity assessment of acute cholecystitis in revised Tokyo guidelines (TG13; J Hepatobiliary Pancreat Sci 2012;19(5):578-585), criterios vigentes en TG18",
+      "anio": 2012,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3429769/"
+    },
+    {
+      "id": "tg13flujo",
+      "sociedad": "Tokyo Guidelines (JSHBPS)",
+      "guia": "TG13 flowchart for the management of acute cholangitis and cholecystitis (J Hepatobiliary Pancreat Sci 2013;20(1):47-54)",
+      "anio": 2013,
+      "url": "https://link.springer.com/article/10.1007/s00534-012-0563-1"
+    },
+    {
+      "id": "asge2019",
+      "sociedad": "ASGE",
+      "guia": "ASGE guideline on the role of endoscopy in the evaluation and management of choledocholithiasis (Gastrointest Endosc 2019;89(6):1075-1105)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8594622/"
+    },
+    {
+      "id": "ges26",
+      "sociedad": "Superintendencia de Salud (GES, Chile)",
+      "guia": "Problema de salud GES 26: Colecistectomía preventiva del cáncer de vesícula en personas de 35 a 49 años",
+      "anio": 2025,
+      "url": "https://www.superdesalud.gob.cl/orientacion-en-salud/colecistectomia-preventiva-del-cancer-de-vesicula-en-personas-de-35-a-49-anos/"
+    },
+    {
+      "id": "minsal2014",
+      "sociedad": "MINSAL (Chile)",
+      "guia": "Guía Clínica AUGE Colecistectomía preventiva en adultos de 35 a 49 años, 2ª actualización (PDF oficial en diprece.minsal.cl)",
+      "anio": 2014,
+      "url": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2016/03/Colesistectomia-preventiva-adultos.pdf"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Los cálculos vesiculares se forman por sobresaturación de colesterol en la bilis, sales biliares insuficientes y menor contractilidad, por efecto de dieta, hormonas y genética. En Chile la colelitiasis afecta a 13,1% de los hombres y 36,7% de las mujeres de 20 años o más, y es el principal factor de riesgo del cáncer de vesícula (presente en 79-100% de los casos). Si un cálculo se enclava en el conducto cístico, la vesícula se inflama (colecistitis aguda), con riesgo de gangrena, absceso, peritonitis biliar o colecistitis enfisematosa. Si migra al colédoco (10-20% de las colelitiasis sintomáticas), obstruye la vía biliar y puede causar ictericia, pancreatitis o colangitis. La colangitis es la infección de una vía biliar obstruida: la tríada de Charcot (dolor, ictericia, fiebre) aparece en 50-70%, y la péntada de Reynolds (con shock y compromiso de conciencia) en menos de 30%. Con frecuencia se acompaña de sepsis y falla orgánica, por lo que el drenaje biliar es el eje del tratamiento.",
+      "esquema": [
+        "Colelitiasis (bilis sobresaturada de colesterol, vesícula hipocontráctil)",
+        "Cálculo en el cístico: colecistitis aguda; cálculo en el colédoco: obstrucción biliar",
+        "Obstrucción con infección: colangitis, sepsis y falla orgánica; litiasis crónica: riesgo de cáncer de vesícula"
+      ],
+      "fuente": ["asge2019", "tg13flujo", "minsal2014"],
+      "seccion": "ASGE: Background; TG13 flowchart: diagnosis of acute cholangitis; MINSAL 2014: 3.1 Tamizaje"
+    },
+    "diagnostico": {
+      "puntos": [
+        "TG18 mantiene sin cambios los criterios diagnósticos y de severidad de TG13 para colecistitis y colangitis.",
+        "Colecistitis: A, signos locales (Murphy, masa, dolor o sensibilidad en hipocondrio derecho); B, signos sistémicos (fiebre, PCR elevada, leucocitosis); C, imagen característica. Sospecha: A + B. Definitivo: A + B + C. Excluir hepatitis aguda, otras causas de abdomen agudo y colecistitis crónica.",
+        "Colecistitis grado III (severa): disfunción de cualquier órgano: hipotensión que requiere dopamina ≥5 µg/kg/min o cualquier dosis de noradrenalina, compromiso de conciencia, PaO2/FiO2 <300, oliguria o creatinina >2 mg/dL, INR >1,5, plaquetas <100.000/mm³.",
+        "Colecistitis grado II (moderada), uno de: leucocitos >18.000/mm³, masa sensible palpable en hipocondrio derecho, síntomas >72 h, inflamación local marcada (gangrenosa, absceso pericolecístico o hepático, peritonitis biliar, enfisematosa). Grado I: ninguno de los anteriores.",
+        "Colangitis: A, inflamación sistémica (fiebre >38 °C y/o calofríos; leucocitos <4.000 o >10.000/mm³ o PCR ≥1 mg/dL); B, colestasia (bilirrubina total ≥2 mg/dL; FA, GGT, AST o ALT >1,5 veces el límite normal); C, imagen (dilatación biliar o causa visible: estenosis, cálculo, stent). Sospecha: A + B o C. Definitivo: A + B + C.",
+        "Colangitis grado III: disfunción de un órgano (mismos criterios que en la colecistitis). Grado II, dos de: leucocitos >12.000 o <4.000/mm³, fiebre ≥39 °C, edad ≥75 años, bilirrubina total ≥5 mg/dL, albúmina <0,7 veces el límite inferior. Grado I: ninguno.",
+        "La tríada de Charcot tiene sensibilidad de 26,4% y especificidad de 95,6%; por eso no basta para descartar colangitis."
+      ],
+      "fuente": ["tg18colangitis", "tg18colecistitis", "tg13colecistitis", "tg13colangitis"],
+      "seccion": "TG13 colecistitis: Tablas 4 y 6; TG13 colangitis: Tablas 4 y 7"
+    },
+    "estudio": {
+      "puntos": [
+        "Ecografía abdominal en todo paciente con sospecha de infección biliar. Colecistitis: pared ≥5 mm, líquido pericolecístico, Murphy ecográfico (sensibilidad y especificidad cercanas a 90%), vesícula distendida y cálculo enclavado.",
+        "La ecografía detecta cálculos vesiculares de más de 5 mm con sensibilidad y especificidad >95%, pero tiene sensibilidad <40% para cálculos en la vía biliar principal.",
+        "Riesgo de coledocolitiasis (ASGE 2019). Alto: cálculo en el colédoco en ecografía o TC, colangitis clínica, o bilirrubina total >4 mg/dL con colédoco dilatado (>6 mm con vesícula in situ, >8 mm si está colecistectomizado). Intermedio: pruebas hepáticas alteradas, edad >55 años o colédoco dilatado. Bajo: sin predictores.",
+        "La pancreatitis biliar dejó de ser criterio de riesgo intermedio en 2019, y la bilirrubina >4 mg/dL sola ya no basta para ir a CPRE.",
+        "Diagnóstico diferencial de colangitis: colecistitis aguda, absceso hepático, úlcera péptica, pancreatitis aguda, hepatitis aguda y sepsis de otro origen."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Hemograma y PCR", "Respuesta inflamatoria; leucocitos para el grado de severidad"],
+          ["Bilirrubina, FA, GGT, AST, ALT", "Colestasia (>1,5 veces el límite normal); bilirrubina ≥5 mg/dL en colangitis grado II"],
+          ["Plaquetas, creatinina, INR, albúmina, gases", "Disfunción orgánica (grado III) y albúmina (grado II de colangitis)"],
+          ["Amilasa o lipasa", "Pancreatitis biliar asociada"],
+          ["Hemocultivos", "Ayudan a elegir el antibiótico"],
+          ["Ecografía abdominal", "Cálculos, signos de colecistitis, dilatación de la vía biliar"],
+          ["TC con contraste", "Complementa a la ecografía: dilatación biliar, neumobilia, complicaciones"],
+          ["ColangioRM o endosonografía", "Riesgo intermedio de coledocolitiasis"]
+        ]
+      },
+      "fuente": ["tg13flujo", "tg13colecistitis", "asge2019", "minsal2014"],
+      "seccion": "TG13 flowchart; ASGE 2019 Tabla 15; MINSAL 2014 sección 3.1"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Manejo inicial de toda infección biliar: régimen cero, hidratación EV, antibióticos, analgesia y monitoreo de PA, pulso y diuresis, junto con la evaluación de severidad. Si la situación es urgente, se inicia sin esperar el diagnóstico definitivo.",
+        "Cólico biliar: un AINE como el diclofenaco alivia el dolor y previene la progresión a colecistitis.",
+        "Colangitis grado I: el tratamiento médico con antibióticos suele bastar; drenaje biliar si no responde. La esfinterotomía con extracción del cálculo puede hacerse en el mismo acto.",
+        "Colangitis grado II: drenaje biliar precoz endoscópico o percutáneo junto con antibióticos; el tratamiento definitivo de la causa se hace cuando mejora el estado general.",
+        "Colangitis grado III: soporte ventilatorio y circulatorio; drenaje biliar urgente apenas se estabilice el paciente.",
+        "Colecistitis grado I (TG18): colecistectomía laparoscópica precoz si el índice de Charlson (CCI) es ≤5 y el ASA-PS ≤2.",
+        "Colecistitis grado II: con CCI ≤5 y ASA-PS ≤2, colecistectomía laparoscópica precoz por cirujanos con experiencia; si no, tratamiento médico y/o drenaje vesicular, y luego colecistectomía.",
+        "Colecistitis grado III: colecistectomía laparoscópica solo en centros avanzados y con criterios estrictos (falla orgánica favorable, sin factores predictivos negativos, CCI ≤3 y ASA-PS ≤2). Si no es candidato: drenaje vesicular precoz o urgente y colecistectomía diferida.",
+        "Coledocolitiasis de alto riesgo: CPRE. En pacientes que irán a colecistectomía, CPRE antes o después de la cirugía, o exploración laparoscópica, según la experiencia local. Cálculos grandes: esfinterotomía seguida de dilatación con balón grande.",
+        "Pancreatitis biliar leve: colecistectomía en la misma hospitalización, aunque se haya hecho esfinterotomía. Síndrome de Mirizzi: la vesícula debe resecarse siempre.",
+        "Antibióticos (TG18): desescalar o suspender precozmente según cultivos; la profilaxis antibiótica en la CPRE electiva ya no se recomienda.",
+        "Chile (GES 26): personas de 35 a 49 años con cálculos en la vesícula o vías biliares acceden a colecistectomía preventiva. Se privilegia la vía laparoscópica; si se sospecha cáncer de vesícula, se convierte a cirugía abierta."
+      ],
+      "algoritmo": [
+        { "paso": "Signos vitales, laboratorio y ecografía; aplicar criterios de Tokio e iniciar tratamiento médico" },
+        { "si": "Colangitis", "entonces": "Grado I: antibióticos y drenaje si no responde; grado II: drenaje precoz; grado III: soporte y drenaje urgente", "sino": "Evaluar colecistitis" },
+        { "si": "Colecistitis grado I o II con CCI ≤5 y ASA-PS ≤2", "entonces": "Colecistectomía laparoscópica precoz", "sino": "Tratamiento médico y/o drenaje vesicular, luego colecistectomía" },
+        { "si": "Colecistitis grado III con criterios estrictos en centro avanzado", "entonces": "Colecistectomía laparoscópica", "sino": "Drenaje vesicular urgente y colecistectomía diferida" },
+        { "paso": "Sospecha de coledocolitiasis: alto riesgo, CPRE; intermedio, colangioRM, endosonografía o colangiografía intraoperatoria; bajo, colecistectomía" }
+      ],
+      "fuente": ["tg18manejo", "tg18flujo", "tg18antimicrobianos", "tg13flujo", "asge2019", "ges26", "minsal2014"],
+      "seccion": "Resúmenes TG18; TG13 flowchart; ASGE recomendaciones 3, 5-8; GES 26; MINSAL 2014 sección 3.3.3"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Reevaluar con frecuencia: el grado de severidad puede cambiar según la respuesta al tratamiento inicial.",
+        "Después del drenaje vesicular, la colecistectomía previene la recurrencia. En la colecistitis alitiásica no siempre es necesaria, porque la recurrencia tras el drenaje es rara.",
+        "Tras una CPRE con esfinterotomía por pancreatitis biliar, igual corresponde colecistectomía: en el ensayo PONCHO se reinternó 17% sin colecistectomía frente a 3% con colecistectomía precoz.",
+        "Chile: toda pieza de colecistectomía va a anatomía patológica y el resultado queda en la ficha; si hay cáncer, decide el comité oncológico.",
+        "Tamizaje (MINSAL): investigar factores de riesgo en mujeres asintomáticas cerca de los 40 años en el examen de medicina preventiva: multiparidad, IMC >25, escolaridad <8 años y ascendencia mapuche. No se recomienda la ecografía de rutina para detectar cáncer de vesícula.",
+        "Garantía GES: diagnóstico dentro de 30 días desde la sospecha y cirugía dentro de 90 días desde la confirmación diagnóstica."
+      ],
+      "fuente": ["tg13flujo", "asge2019", "minsal2014", "ges26"],
+      "seccion": "TG13 flowchart; ASGE comprehensive review (cholecystectomy); MINSAL 2014 recomendaciones; GES 26"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "gastro-litiasis-biliar-colangitis-01",
+      "enunciado": "Según los criterios de Tokio (TG13, mantenidos en TG18), ¿qué se requiere para el diagnóstico DEFINITIVO de colecistitis aguda?",
+      "alternativas": [
+        { "texto": "Signo de Murphy y fiebre", "explicacion": "Un signo local y uno sistémico dan diagnóstico de sospecha, no definitivo." },
+        { "texto": "Fiebre, leucocitosis y PCR elevada", "explicacion": "Son todos signos sistémicos (categoría B); faltan el signo local y la imagen." },
+        { "texto": "Un signo local, uno sistémico y una imagen característica", "explicacion": "Correcta. El diagnóstico definitivo exige A + B + C." },
+        { "texto": "Una imagen característica, aunque no haya otros hallazgos", "explicacion": "La imagen sola no basta; se requieren además un signo local y uno sistémico." },
+        { "texto": "Dolor en hipocondrio derecho y leucocitos >18.000/mm³", "explicacion": "Leucocitos >18.000/mm³ es un criterio de severidad (grado II), no de diagnóstico definitivo." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "tg13colecistitis",
+        "seccion": "Tabla 4 (criterios diagnósticos TG13)",
+        "respaldo": "La sospecha requiere un signo local de inflamación y un signo sistémico; el diagnóstico definitivo agrega una imagen característica de colecistitis.",
+        "cita": "A “definite” diagnosis is achieved when imaging findings characteristic of acute cholecystitis (Item C) are also present",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3429769/"
+      },
+      "puntoClave": "Colecistitis definitiva = signo local + signo sistémico + imagen."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-02",
+      "enunciado": "Mujer de 52 años con dolor en hipocondrio derecho de 4 días de evolución. Murphy positivo, temperatura 38,1 °C, leucocitos 14.500/mm³, PCR 9 mg/dL. Ecografía: vesícula distendida, pared de 6 mm, líquido pericolecístico y cálculo en el bacinete. Sin disfunción orgánica. Según TG18, la severidad es:",
+      "alternativas": [
+        { "texto": "Grado I, porque los leucocitos son <18.000/mm³", "explicacion": "Basta un criterio de grado II; la duración >72 h lo cumple aunque los leucocitos no superen 18.000." },
+        { "texto": "Grado II, por síntomas de más de 72 horas", "explicacion": "Correcta. La duración >72 h es uno de los cuatro criterios de colecistitis moderada." },
+        { "texto": "Grado II, porque los leucocitos superan 12.000/mm³", "explicacion": "12.000/mm³ es el corte de la colangitis grado II; en la colecistitis el corte es 18.000/mm³." },
+        { "texto": "Grado III, por el líquido pericolecístico", "explicacion": "El grado III exige disfunción orgánica, que esta paciente no tiene." },
+        { "texto": "No se puede clasificar sin una TC", "explicacion": "La clasificación usa datos clínicos, de laboratorio y de ecografía; no requiere TC." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "tg13colecistitis",
+        "seccion": "Tabla 6 (severidad TG13, adoptada por TG18)",
+        "respaldo": "La colecistitis grado II tiene uno de: leucocitos >18.000/mm³, masa sensible palpable en hipocondrio derecho, síntomas >72 h o inflamación local marcada.",
+        "cita": "“Grade II” (moderate) acute cholecystitis is associated with any one of the following conditions",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3429769/"
+      },
+      "puntoClave": "Colecistitis grado II: leucocitos >18.000, masa palpable, >72 h o inflamación local marcada."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-03",
+      "enunciado": "Según los criterios de Tokio para colangitis aguda, ¿qué combinación permite un diagnóstico de SOSPECHA?",
+      "alternativas": [
+        { "texto": "Ictericia y FA sobre 2 veces el límite", "explicacion": "Ambos son de la categoría B (colestasia); falta un criterio de inflamación sistémica (A), que es obligatorio." },
+        { "texto": "Ictericia y dilatación de la vía biliar", "explicacion": "Falta un criterio de inflamación sistémica (A), que es obligatorio." },
+        { "texto": "Dolor en hipocondrio derecho y antecedente de cálculos", "explicacion": "El dolor y el antecedente biliar se eliminaron de los criterios por baja especificidad." },
+        { "texto": "Fiebre y leucocitosis", "explicacion": "Ambos son de la categoría A; se necesita además uno de colestasia o de imagen." },
+        { "texto": "Fiebre con ictericia o con colédoco dilatado", "explicacion": "Correcta. Sospecha = A + (B o C); definitivo = A + B + C." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "tg13colangitis",
+        "seccion": "Revision of TG07 diagnostic criteria; Tabla 4",
+        "respaldo": "El diagnóstico definitivo exige un ítem de cada categoría (A, B y C). La sospecha se establece con un ítem de A más uno de B o de C, para drenar sin esperar el diagnóstico definitivo.",
+        "cita": "when there is one item present from the A list and one item from either the B or C list",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3429782/"
+      },
+      "puntoClave": "Colangitis: sospecha = A + (B o C); definitivo = A + B + C."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-04",
+      "enunciado": "¿Cuál de los siguientes es uno de los cinco criterios de colangitis aguda moderada (grado II) según TG13/TG18?",
+      "alternativas": [
+        { "texto": "Edad de 75 años o más", "explicacion": "Correcta. Los otros son leucocitos alterados, fiebre ≥39 °C, bilirrubina ≥5 mg/dL e hipoalbuminemia." },
+        { "texto": "Síntomas de más de 72 horas", "explicacion": "Es criterio de colecistitis grado II, no de colangitis." },
+        { "texto": "Bilirrubina total ≥2 mg/dL", "explicacion": "Es criterio diagnóstico (ictericia); para severidad el corte es ≥5 mg/dL." },
+        { "texto": "PCR ≥1 mg/dL", "explicacion": "Es criterio diagnóstico de inflamación sistémica, no de severidad." },
+        { "texto": "Masa palpable en hipocondrio derecho", "explicacion": "Es criterio de colecistitis grado II." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "tg13colangitis",
+        "seccion": "Tabla 7 (severidad TG13)",
+        "respaldo": "Los criterios de severidad moderada son leucocitosis o leucopenia, fiebre alta, edad avanzada, hiperbilirrubinemia e hipoalbuminemia; dos de ellos definen el grado II.",
+        "cita": "The criteria selected for moderate severity were leukocytosis high fever, age >75 years, hyperbilirubinemia, and hypoalbuminemia",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3429782/"
+      },
+      "puntoClave": "Colangitis grado II = 2 de 5: leucocitos, fiebre ≥39, edad ≥75, bilirrubina ≥5, albúmina baja."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-05",
+      "enunciado": "Según la guía ASGE 2019, ¿cuál de los siguientes hallazgos en un paciente con colelitiasis sintomática es criterio de ALTO riesgo de coledocolitiasis y justifica ir directo a CPRE?",
+      "alternativas": [
+        { "texto": "Edad mayor de 55 años", "explicacion": "Es criterio de riesgo intermedio: se estudia con endosonografía o colangioRM." },
+        { "texto": "Antecedente de pancreatitis biliar", "explicacion": "La pancreatitis biliar se eliminó como criterio en 2019 por falta de correlación." },
+        { "texto": "Colédoco dilatado en la ecografía, con bilirrubina normal", "explicacion": "El colédoco dilatado aislado es criterio de riesgo intermedio." },
+        { "texto": "Bilirrubina total >4 mg/dL con colédoco dilatado", "explicacion": "Correcta. Junto con colangitis o cálculo visible en imagen, es criterio de alto riesgo." },
+        { "texto": "Pruebas hepáticas alteradas", "explicacion": "Es criterio de riesgo intermedio." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "asge2019",
+        "seccion": "Comprehensive review: predictors of choledocholithiasis; Tabla 15",
+        "respaldo": "Los criterios de alto riesgo son colangitis, cálculo en la imagen y la combinación de bilirrubina total >4 mg/dL con dilatación del colédoco; los de riesgo intermedio son pruebas hepáticas alteradas, edad >55 años o colédoco dilatado.",
+        "cita": "high-risk criteria: cholangitis, stone on imaging, and the combination of total bilirubin >4 mg/dL and bile duct dilation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8594622/"
+      },
+      "puntoClave": "Alto riesgo ASGE 2019: colangitis, cálculo en imagen o bilirrubina >4 con colédoco dilatado."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-06",
+      "enunciado": "Hombre de 66 años con pancreatitis biliar leve, a quien se le hizo CPRE con esfinterotomía y extracción de un cálculo coledociano. Evoluciona bien y tiene bajo riesgo quirúrgico. Según ASGE 2019, ¿cuál es la conducta con la vesícula?",
+      "alternativas": [
+        { "texto": "No operar: la esfinterotomía previene nuevos eventos biliares", "explicacion": "En el ensayo PONCHO la esfinterotomía no redujo el beneficio de la colecistectomía precoz." },
+        { "texto": "Colecistectomía solo si presenta un nuevo cólico", "explicacion": "Sin colecistectomía aumentan el dolor biliar recurrente, la colangitis y la mortalidad." },
+        { "texto": "Colecistectomía en la misma hospitalización", "explicacion": "Correcta. Se recomienda en la pancreatitis biliar leve aunque se haya hecho esfinterotomía." },
+        { "texto": "Ácido ursodesoxicólico y ecografía anual", "explicacion": "No es lo que recomienda la guía, que indica colecistectomía en la misma hospitalización." },
+        { "texto": "Colecistectomía electiva a los 3 meses", "explicacion": "Al diferirla, 17% tuvo eventos biliares con reingreso frente a 5% con colecistectomía precoz." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "asge2019",
+        "seccion": "Comprehensive review: same admission cholecystectomy",
+        "respaldo": "Se recomienda colecistectomía en la misma hospitalización en la pancreatitis biliar leve. En el ensayo PONCHO, la esfinterotomía no atenuó el efecto protector de la colecistectomía precoz (17% de reingresos sin cirugía frente a 3% con ella).",
+        "cita": "in the PONCHO trial, the protective effect of same admission cholecystectomy was not attenuated by ES",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8594622/"
+      },
+      "puntoClave": "La esfinterotomía no reemplaza a la colecistectomía tras una pancreatitis biliar."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-07",
+      "enunciado": "En Chile, ¿quiénes son beneficiarios de la garantía GES de colecistectomía preventiva del cáncer de vesícula?",
+      "alternativas": [
+        { "texto": "Personas de 35 a 49 años con cálculos biliares", "explicacion": "Correcta. La garantía cubre a ambos sexos en ese rango de edad, tengan o no síntomas." },
+        { "texto": "Mujeres de 35 a 49 años con colelitiasis sintomática", "explicacion": "No se limita a mujeres ni exige síntomas." },
+        { "texto": "Personas de 40 a 60 años con colelitiasis", "explicacion": "El rango de edad del GES es de 35 a 49 años." },
+        { "texto": "Toda persona mayor de 35 años con colelitiasis", "explicacion": "El GES tiene límite superior: 49 años." },
+        { "texto": "Personas de ascendencia mapuche con colelitiasis, a cualquier edad", "explicacion": "La ascendencia mapuche es un factor de riesgo a investigar, pero no define la garantía." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ges26",
+        "seccion": "¿Quiénes pueden acceder?",
+        "respaldo": "Acceden personas de 35 a 49 años con cálculos en la vesícula y vías biliares, desde la sospecha hecha por un médico.",
+        "cita": "Personas de 35 a 49 años que presenten cálculos a la vesícula y vías biliares.",
+        "enlace": "https://www.superdesalud.gob.cl/orientacion-en-salud/colecistectomia-preventiva-del-cancer-de-vesicula-en-personas-de-35-a-49-anos/"
+      },
+      "puntoClave": "GES 26: colecistectomía preventiva para personas de 35 a 49 años con cálculos."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-08",
+      "enunciado": "Mujer de 39 años consulta en urgencia por cólico biliar de 2 horas, sin fiebre ni signos de colecistitis. Según TG13, ¿qué analgésico, además de aliviar el dolor, previene la progresión a colecistitis aguda?",
+      "alternativas": [
+        { "texto": "Butilbromuro de hioscina intramuscular", "explicacion": "Fue el comparador en uno de los ensayos; el efecto preventivo se demostró con el AINE." },
+        { "texto": "Morfina endovenosa", "explicacion": "La guía no le atribuye efecto sobre la progresión a colecistitis." },
+        { "texto": "Paracetamol endovenoso", "explicacion": "La guía no le atribuye efecto sobre la progresión a colecistitis." },
+        { "texto": "Diclofenaco intramuscular", "explicacion": "Correcta. En ensayos controlados, el diclofenaco 75 mg IM previno la progresión a colecistitis y redujo el dolor." },
+        { "texto": "Tramadol endovenoso", "explicacion": "La guía no le atribuye efecto sobre la progresión a colecistitis." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "tg13flujo",
+        "seccion": "Initial treatment of acute cholecystitis",
+        "respaldo": "Los AINE en el cólico biliar previenen la colecistitis aguda; en ensayos aleatorizados, el diclofenaco 75 mg IM frente a placebo o hioscina previno la progresión y redujo el dolor.",
+        "cita": "NSAIDs prevented progression of the disease to acute cholecystitis and also reduced pain",
+        "enlace": "https://link.springer.com/article/10.1007/s00534-012-0563-1"
+      },
+      "puntoClave": "Cólico biliar: AINE (diclofenaco), que además previene la colecistitis."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 78 años, hipertenso, derivado desde el CESFAM por fiebre con calofríos e ictericia de 2 días. Temperatura 38,4 °C, PA 132/80 mmHg, lúcido. Leucocitos 13.800/mm³, PCR 12 mg/dL, bilirrubina total 4,1 mg/dL, FA 3 veces el límite normal, plaquetas 210.000/mm³, creatinina 0,9 mg/dL, INR 1,1. Ecografía: colédoco de 11 mm con cálculo distal. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Antibióticos y drenaje biliar solo si no responde", "explicacion": "Es la conducta del grado I; este paciente es grado II (leucocitos >12.000 y edad ≥75)." },
+        { "texto": "Antibióticos y drenaje biliar endoscópico precoz", "explicacion": "Correcta. Colangitis definitiva grado II: drenaje biliar precoz junto con antibióticos." },
+        { "texto": "ColangioRM antes de decidir el drenaje", "explicacion": "El diagnóstico ya es definitivo (A + B + C) y el cálculo es visible; no hay que retrasar el drenaje." },
+        { "texto": "Colecistectomía con exploración urgente de la vía biliar", "explicacion": "El tratamiento definitivo de la causa se hace después de drenar y estabilizar." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "tg18manejo",
+        "seccion": "Resumen (flowchart for acute cholangitis)",
+        "respaldo": "En la colangitis leve el tratamiento inicial con antibióticos suele bastar; en la moderada está indicado el drenaje biliar precoz endoscópico o percutáneo; en la severa, drenaje apenas mejore el estado general con soporte.",
+        "cita": "For moderate acute cholangitis, early endoscopic or percutaneous transhepatic biliary drainage is indicated",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/28941329/"
+      },
+      "puntoClave": "Colangitis grado II: drenaje biliar precoz más antibióticos."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 58 años, derivada desde el consultorio por cólicos biliares a repetición para evaluación preoperatoria. Hoy asintomática, afebril y anictérica. AST 85 U/L (VN <40), FA 190 U/L (VN <120), bilirrubina total 1,1 mg/dL. Ecografía: colelitiasis múltiple, colédoco de 5 mm sin cálculos visibles. Antes de la colecistectomía, ¿el examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "CPRE", "explicacion": "No tiene criterios de alto riesgo (colangitis, cálculo visible o bilirrubina >4 con colédoco dilatado)." },
+        { "texto": "TC de abdomen con contraste", "explicacion": "No es el examen recomendado para confirmar coledocolitiasis en riesgo intermedio." },
+        { "texto": "Ninguno: colecistectomía sin colangiografía", "explicacion": "Eso corresponde al riesgo bajo; ella tiene pruebas hepáticas alteradas y más de 55 años." },
+        { "texto": "ColangioRM o endosonografía", "explicacion": "Correcta. Riesgo intermedio (pruebas hepáticas alteradas, edad >55): endosonografía o colangioRM." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "asge2019",
+        "seccion": "Recomendación 1 y Tabla 15",
+        "respaldo": "Con riesgo intermedio de coledocolitiasis (pruebas hepáticas alteradas, edad >55 años o colédoco dilatado) se sugiere endosonografía o colangioRM; también son opciones la colangiografía o la ecografía intraoperatorias.",
+        "cita": "In patients with intermediate risk of choledocholithiasis we suggest either EUS or MRCP given high specificity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8594622/"
+      },
+      "puntoClave": "Riesgo intermedio de coledocolitiasis: colangioRM o endosonografía antes de la CPRE."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 44 años, multípara de 4, IMC 29, asintomática. En el examen de medicina preventiva se solicitó una ecografía abdominal que muestra colelitiasis múltiple, vesícula de pared fina y colédoco de 4 mm. Pruebas hepáticas normales. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Control ecográfico anual por ser asintomática", "explicacion": "En Chile, entre 35 y 49 años la colelitiasis tiene indicación de colecistectomía preventiva aunque no haya síntomas." },
+        { "texto": "Ácido ursodesoxicólico por 6 meses", "explicacion": "No es la conducta de la guía chilena, que indica derivar a cirugía." },
+        { "texto": "Derivar a cirujano para colecistectomía (GES)", "explicacion": "Correcta. La colelitiasis en este grupo de edad se deriva a cirugía como prevención del cáncer de vesícula." },
+        { "texto": "Solicitar CA 19-9 y TC de abdomen", "explicacion": "No hay hallazgos sugerentes de cáncer; no se indica estudio tumoral." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "minsal2014",
+        "seccion": "3.1.3 Recomendaciones sobre el tamizaje",
+        "respaldo": "La guía MINSAL indica derivar a cirujano, para evaluación y tratamiento quirúrgico, a los pacientes con colelitiasis o hallazgos sugerentes de cáncer de vesícula. El GES cubre la colecistectomía en personas de 35 a 49 años con cálculos.",
+        "cita": "Los pacientes con colelitiasis o hallazgos sugerentes de CaV deben ser urgentemente derivados a cirujano para evaluación y tratamiento quirúrgico",
+        "enlace": "https://diprece.minsal.cl/wrdprss_minsal/wp-content/uploads/2016/03/Colesistectomia-preventiva-adultos.pdf#page=17"
+      },
+      "puntoClave": "Chile, 35-49 años: colelitiasis aun asintomática se deriva a colecistectomía (GES)."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 81 años con diabetes e insuficiencia cardíaca con FE de 30%, derivado desde urgencia por colecistitis aguda de 2 días. PA 82/50 mmHg pese a volumen, requiere noradrenalina; creatinina 2,6 mg/dL. Ecografía: vesícula distendida, pared de 7 mm, cálculo enclavado en el bacinete. Índice de Charlson 7, ASA-PS IV. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Soporte, antibióticos y drenaje vesicular urgente", "explicacion": "Correcta. Grado III sin criterios para cirugía precoz: drenaje vesicular urgente y colecistectomía diferida." },
+        { "texto": "Colecistectomía laparoscópica de urgencia", "explicacion": "En el grado III exige CCI ≤3, ASA-PS ≤2 y falla orgánica favorable en un centro avanzado; no los cumple." },
+        { "texto": "Antibióticos y colecistectomía electiva en 6 semanas", "explicacion": "En el grado III con falla orgánica hay que drenar la vesícula de urgencia, no solo dar antibióticos." },
+        { "texto": "CPRE con esfinterotomía de urgencia", "explicacion": "No hay colangitis ni coledocolitiasis; el foco es la vesícula." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "tg18flujo",
+        "seccion": "Resumen (flowchart for acute cholecystitis)",
+        "respaldo": "En el grado III, la colecistectomía laparoscópica solo se indica con criterios estrictos (falla orgánica favorable, CCI ≤3, ASA-PS ≤2, centro avanzado). Si el paciente no es apto para cirugía precoz, se recomienda drenaje precoz o urgente y colecistectomía diferida al mejorar.",
+        "cita": "If the patient is not considered suitable for early surgery, TG18 recommends early/urgent biliary drainage followed by delayed Lap-C",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/29045062/"
+      },
+      "puntoClave": "Colecistitis grado III no operable: drenaje vesicular urgente y colecistectomía diferida."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "gastro-litiasis-biliar-colangitis-e01",
+      "tipo": "vf",
+      "afirmacion": "La tríada de Charcot es poco sensible pero muy específica para colangitis aguda.",
+      "verdadero": true,
+      "explicacion": "En la serie de TG13 su sensibilidad fue de 26,4% y su especificidad de 95,6%; por eso se reemplazó por los criterios A, B y C.",
+      "fuente": {
+        "ref": "tg13colangitis",
+        "seccion": "Resumen",
+        "respaldo": "La tríada de Charcot tuvo sensibilidad de 26,4% y especificidad de 95,6%.",
+        "cita": "The sensitivity of Charcot’s triad was only 26.4 % but the specificity was 95.6 %",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3429782/"
+      },
+      "puntoClave": "Charcot: específica (95,6%) pero poco sensible (26,4%)."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-e02",
+      "tipo": "vf",
+      "afirmacion": "Según ASGE 2019, el antecedente de pancreatitis biliar es criterio de riesgo intermedio de coledocolitiasis.",
+      "verdadero": false,
+      "explicacion": "La guía de 2019 lo eliminó por falta de correlación; los criterios intermedios son pruebas hepáticas alteradas, edad >55 años y colédoco dilatado.",
+      "fuente": {
+        "ref": "asge2019",
+        "seccion": "Comprehensive review: predictors of choledocholithiasis",
+        "respaldo": "El panel eliminó la pancreatitis biliar como criterio por falta de correlación con la presencia de cálculos coledocianos.",
+        "cita": "Given a lack of correlation, gallstone pancreatitis was removed as a criterion",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8594622/"
+      },
+      "puntoClave": "ASGE 2019: la pancreatitis biliar ya no es criterio de riesgo de coledocolitiasis."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-e03",
+      "tipo": "vf",
+      "afirmacion": "TG18 adoptó sin modificaciones los criterios diagnósticos y de severidad de colecistitis aguda de TG13.",
+      "verdadero": true,
+      "explicacion": "No apareció evidencia nueva entre 2013 y 2017 que justificara cambiarlos, y su severidad se asoció a mortalidad, estadía y conversión.",
+      "fuente": {
+        "ref": "tg18colecistitis",
+        "seccion": "Resumen",
+        "respaldo": "Los criterios diagnósticos y de severidad de TG13 se juzgaron útiles en numerosos estudios de validación y se adoptaron en TG18 sin modificaciones.",
+        "cita": "adopted as TG18/TG13 diagnostic criteria and severity grading of acute cholecystitis without any modification",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/29032636/"
+      },
+      "puntoClave": "Criterios de colecistitis TG18 = TG13."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-e04",
+      "tipo": "vf",
+      "afirmacion": "TG18 recomienda profilaxis antibiótica antes de toda CPRE electiva.",
+      "verdadero": false,
+      "explicacion": "TG18 eliminó esa sección: la profilaxis antibiótica en la CPRE electiva ya no se recomienda.",
+      "fuente": {
+        "ref": "tg18antimicrobianos",
+        "seccion": "Resumen",
+        "respaldo": "El uso profiláctico de antimicrobianos en la CPRE electiva ya no se recomienda y la sección se eliminó de TG18.",
+        "cita": "Prophylactic antimicrobial usage for elective endoscopic retrograde cholangiopancreatography is no longer recommended",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/29090866/"
+      },
+      "puntoClave": "TG18: sin profilaxis antibiótica en la CPRE electiva."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-e05",
+      "tipo": "cifra",
+      "texto": "En los criterios de Tokio para colangitis, el umbral para considerar alteradas FA, GGT, AST y ALT es ___ veces el límite superior normal del laboratorio.",
+      "correcta": "1,5",
+      "distractores": ["2", "3", "1,2"],
+      "explicacion": "Se eligió un umbral algo más alto que el límite normal porque alteraciones leves son frecuentes en la colecistitis.",
+      "fuente": {
+        "ref": "tg13colangitis",
+        "seccion": "Revision of TG07 diagnostic criteria; Tabla 4",
+        "respaldo": "Como el rango normal varía entre centros, el umbral de las pruebas hepáticas se fijó en 1,5 veces el límite superior normal de cada laboratorio.",
+        "cita": "the threshold was set at 1.5 times the upper limit of normal in a facility",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3429782/"
+      },
+      "puntoClave": "Colestasia en Tokio: pruebas hepáticas >1,5 veces el límite normal."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-e06",
+      "tipo": "cifra",
+      "texto": "Según ASGE 2019, una bilirrubina total mayor de ___ mg/dL, junto con colédoco dilatado, es criterio de alto riesgo de coledocolitiasis.",
+      "correcta": "4",
+      "distractores": ["2", "3", "1,8"],
+      "explicacion": "En la guía de 2010 bastaba la bilirrubina >4 sola o 1,8-4 con colédoco dilatado; en 2019 se exige la combinación.",
+      "fuente": {
+        "ref": "asge2019",
+        "seccion": "Comprehensive review: predictors of choledocholithiasis",
+        "respaldo": "Tres estudios mostraron mayor especificidad con la combinación de bilirrubina total >4 mg/dL y dilatación del colédoco, por lo que se incluyó como criterio de alto riesgo.",
+        "cita": "Because 3 studies have shown improved specificity with a combination of total bilirubin >4 mg/dL and bile duct dilation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8594622/"
+      },
+      "puntoClave": "Alto riesgo: bilirrubina >4 mg/dL más colédoco dilatado."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-e07",
+      "tipo": "cifra",
+      "texto": "Según ASGE 2019, con la vesícula in situ el umbral de colédoco dilatado es ___ mm.",
+      "correcta": "6",
+      "distractores": ["8", "10", "4"],
+      "explicacion": "En el paciente ya colecistectomizado el corte es 8 mm.",
+      "fuente": {
+        "ref": "asge2019",
+        "seccion": "Comprehensive review: predictors of choledocholithiasis",
+        "respaldo": "La dilatación del colédoco se definió como >6 mm en adultos no colecistectomizados y 8 mm en los colecistectomizados.",
+        "cita": "defined as >6 mm in adults who have not undergone and 8 mm in those who have undergone cholecystectomy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8594622/"
+      },
+      "puntoClave": "Colédoco dilatado: >6 mm con vesícula; 8 mm sin ella."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada criterio de severidad grado II con su umbral según TG13/TG18.",
+      "pares": [
+        ["Leucocitos en colecistitis", ">18.000/mm³"],
+        ["Leucocitos en colangitis", ">12.000 o <4.000/mm³"],
+        ["Fiebre en colangitis", "≥39 °C"],
+        ["Bilirrubina en colangitis", "≥5 mg/dL"]
+      ],
+      "explicacion": "La colecistitis grado II requiere un criterio; la colangitis grado II, dos de cinco.",
+      "fuente": {
+        "ref": "tg13colangitis",
+        "seccion": "Tabla 7 (severidad de colangitis); TG13 colecistitis Tabla 6",
+        "respaldo": "La colangitis grado II se define por dos de: leucocitos >12.000 o <4.000/mm³, fiebre ≥39 °C, edad ≥75 años, bilirrubina ≥5 mg/dL e hipoalbuminemia. En la colecistitis grado II el corte de leucocitos es >18.000/mm³.",
+        "cita": "‘Grade II’ acute cholangitis is associated with any two of the following conditions",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3429782/"
+      },
+      "puntoClave": "Leucocitos: >18.000 en colecistitis grado II; >12.000 o <4.000 en colangitis grado II."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada escenario de colecistitis aguda con la conducta del flujograma TG18.",
+      "pares": [
+        ["Grado I, CCI ≤5, ASA-PS ≤2", "Colecistectomía laparoscópica precoz"],
+        ["Grado II, CCI >5", "Manejo médico o drenaje, luego colecistectomía"],
+        ["Grado III, CCI ≤3, ASA-PS ≤2", "Colecistectomía en centro avanzado"],
+        ["Grado III no apto para cirugía", "Drenaje urgente, colecistectomía diferida"]
+      ],
+      "explicacion": "El grado III operable además exige falla orgánica favorable y ausencia de factores predictivos negativos.",
+      "fuente": {
+        "ref": "tg18flujo",
+        "seccion": "Resumen",
+        "respaldo": "Grado I con CCI ≤5 y ASA-PS ≤2: colecistectomía laparoscópica precoz. Grado II sin esos criterios: tratamiento médico y/o drenaje y luego cirugía. Grado III: colecistectomía en centro avanzado con CCI ≤3 y ASA-PS ≤2; si no es apto, drenaje y colecistectomía diferida.",
+        "cita": "For Grade I, TG18 recommends early Lap-C if the patients meet the criteria of Charlson comorbidity index (CCI) ≤5",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/29045062/"
+      },
+      "puntoClave": "TG18 decide la cirugía por grado más CCI y ASA-PS."
+    },
+    {
+      "id": "gastro-litiasis-biliar-colangitis-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo inicial de una sospecha de infección biliar aguda según TG18.",
+      "pasos": [
+        "Medir signos vitales para evaluar urgencia",
+        "Anamnesis, examen abdominal, exámenes e imágenes",
+        "Diagnosticar con los criterios de Tokio",
+        "Iniciar tratamiento médico y graduar la severidad",
+        "Drenaje biliar según el grado"
+      ],
+      "explicacion": "Si el caso es urgente, el tratamiento médico y el soporte se inician de inmediato, sin esperar el diagnóstico definitivo.",
+      "fuente": {
+        "ref": "tg18manejo",
+        "seccion": "Resumen",
+        "respaldo": "El manejo parte con los signos vitales para evaluar urgencia; luego anamnesis, examen, laboratorio e imágenes, diagnóstico con los criterios, inicio del tratamiento, graduación de la severidad y drenaje según el grado.",
+        "cita": "The initial management of patients with suspected acute biliary infection starts with the measurement of vital signs",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/28941329/"
+      },
+      "puntoClave": "Infección biliar: signos vitales, estudio, criterios, tratamiento y severidad, drenaje."
+    }
+  ],
+  "tarjetas": [
+    { "id": "gastro-litiasis-biliar-colangitis-t01", "frente": "¿Factores de riesgo a investigar en mujeres de ~40 años (MINSAL)?", "reverso": "Multiparidad, IMC >25, escolaridad <8 años y ascendencia mapuche.", "ref": "minsal2014" },
+    { "id": "gastro-litiasis-biliar-colangitis-t02", "frente": "¿Plazos de la garantía GES 26?", "reverso": "Diagnóstico en 30 días desde la sospecha; cirugía en 90 días desde la confirmación.", "ref": "ges26" },
+    { "id": "gastro-litiasis-biliar-colangitis-t03", "frente": "¿Qué define colangitis o colecistitis grado III?", "reverso": "Disfunción de un órgano: vasoactivos, compromiso de conciencia, PaO2/FiO2 <300, creatinina >2, INR >1,5 o plaquetas <100.000.", "ref": "tg13colangitis" },
+    { "id": "gastro-litiasis-biliar-colangitis-t04", "frente": "¿Signos ecográficos de colecistitis aguda?", "reverso": "Pared ≥5 mm, líquido pericolecístico, Murphy ecográfico, vesícula distendida y cálculo enclavado.", "ref": "tg13colecistitis" },
+    { "id": "gastro-litiasis-biliar-colangitis-t05", "frente": "¿Péntada de Reynolds y su frecuencia?", "reverso": "Tríada de Charcot más shock y compromiso de conciencia; menos del 30% de las colangitis.", "ref": "tg13flujo" },
+    { "id": "gastro-litiasis-biliar-colangitis-t06", "frente": "¿Rendimiento de la ecografía en la litiasis?", "reverso": ">95% para cálculos vesiculares de más de 5 mm; <40% para cálculos en la vía biliar principal.", "ref": "minsal2014" },
+    { "id": "gastro-litiasis-biliar-colangitis-t07", "frente": "¿Técnica para cálculos coledocianos grandes en la CPRE?", "reverso": "Esfinterotomía seguida de dilatación papilar con balón grande (ASGE 2019).", "ref": "asge2019" },
+    { "id": "gastro-litiasis-biliar-colangitis-t08", "frente": "¿Colecistectomía tras drenaje en colecistitis alitiásica?", "reverso": "No siempre: la recurrencia después del drenaje vesicular es rara.", "ref": "tg13flujo" }
+  ]
+}

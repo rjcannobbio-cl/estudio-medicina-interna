@@ -1,0 +1,875 @@
+{
+ "id": "gastro-cirrosis-descompensada",
+ "especialidad": "Gastroenterología",
+ "tema": "Cirrosis descompensada: ascitis, PBE, síndrome hepatorrenal y encefalopatía",
+ "orden": 2,
+ "fuentes": [
+  {
+   "id": "easl2018",
+   "sociedad": "EASL",
+   "guia": "EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis (J Hepatol 2018;69(2):406-460)",
+   "anio": 2018,
+   "url": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf"
+  },
+  {
+   "id": "adqi2024",
+   "sociedad": "ADQI e International Club of Ascites (ICA)",
+   "guia": "Acute kidney injury in patients with cirrhosis: ADQI and ICA joint multidisciplinary consensus meeting (J Hepatol 2024;81(1):163-183)",
+   "anio": 2024,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193657/"
+  },
+  {
+   "id": "aasldeasl2014",
+   "sociedad": "AASLD y EASL",
+   "guia": "Hepatic encephalopathy in chronic liver disease: 2014 practice guideline by AASLD and EASL (Hepatology 2014;60(2):715-735)",
+   "anio": 2014,
+   "url": "https://www.aasld.org/sites/default/files/2022-07/Hepatic%20Encephalopathy%20in%20Chronic%20Liver%20Disease%202014.pdf"
+  },
+  {
+   "id": "easlaclf2023",
+   "sociedad": "EASL",
+   "guia": "EASL Clinical Practice Guidelines on acute-on-chronic liver failure (J Hepatol 2023;79(2):461-491)",
+   "anio": 2023,
+   "url": "https://easlcampus.eu/sites/default/files/2023-06/EASL%20Clinical%20Practice%20Guidelines%20on%20acute-on-chronic%20liver%20failure.pdf"
+  },
+  {
+   "id": "baveno7",
+   "sociedad": "Baveno Cooperation (consorcio oficial EASL)",
+   "guia": "Baveno VII – Renewing consensus in portal hypertension (J Hepatol 2022;76(4):959-974)",
+   "anio": 2022,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+  },
+  {
+   "id": "minsal2025",
+   "sociedad": "MINSAL (Chile)",
+   "guia": "Decreto GES 2025-2028: problema de salud N° 88, tratamiento farmacológico tras alta hospitalaria por cirrosis hepática (anuncio oficial del Ministerio de Salud)",
+   "anio": 2025,
+   "url": "https://www.minsal.cl/chile-garantiza-90-problemas-de-salud-con-inversion-record-de-100-mil-millones-anuales/"
+  }
+ ],
+ "resumen": {
+  "fisiopatologia": {
+   "texto": "La cirrosis pasa de compensada a descompensada a una tasa de 5-7% al año, y la sobrevida mediana cae de más de 12 años a cerca de 2 años. La hipertensión portal produce vasodilatación arterial, sobre todo esplácnica (óxido nítrico, monóxido de carbono, prostaciclina, endocannabinoides), que reduce la volemia efectiva. Eso activa el sistema renina-angiotensina-aldosterona, el simpático y la vasopresina: el riñón retiene sodio y agua (ascitis), aparece hiponatremia dilucional y la vasoconstricción renal lleva al síndrome hepatorrenal (SHR). En la cirrosis avanzada hay además inflamación sistémica por translocación bacteriana (PAMPs) y por moléculas liberadas por el hígado dañado (DAMPs), que agrava la disfunción circulatoria y favorece la falla de órganos. La cardiomiopatía cirrótica impide que el gasto cardíaco suba lo necesario. La encefalopatía hepática (EH) es una disfunción cerebral por insuficiencia hepática y/o shunts portosistémicos. La insuficiencia hepática aguda sobre crónica (ACLF) es la forma extrema: descompensación aguda con falla de órganos e inflamación sistémica excesiva, gatillada por precipitantes como infección o hepatitis alcohólica.",
+   "esquema": [
+    "Hipertensión portal con vasodilatación esplácnica e inflamación sistémica (translocación bacteriana)",
+    "Volemia efectiva baja: activación de renina-angiotensina-aldosterona, simpático y vasopresina",
+    "Retención de sodio y agua (ascitis), hiponatremia, vasoconstricción renal (SHR-AKI) y falla de órganos (ACLF)"
+   ],
+   "fuente": [
+    "easl2018",
+    "aasldeasl2014",
+    "easlaclf2023"
+   ],
+   "seccion": "EASL 2018, Fisiopatología de la cirrosis descompensada; AASLD/EASL 2014, Definición; EASL 2023, Resumen"
+  },
+  "diagnostico": {
+   "puntos": [
+    "Eventos de descompensación: ascitis clínica, hemorragia variceal, EH manifiesta e ictericia. La hemorragia variceal se trata en el tema de hemorragia digestiva.",
+    "Grados de ascitis: 1, solo ecográfica; 2, distensión abdominal moderada y simétrica; 3, distensión abdominal marcada.",
+    "Paracentesis diagnóstica en toda ascitis grado 2-3 de inicio reciente, en todo cirrótico con ascitis al hospitalizarse (sin demora) y ante hemorragia digestiva, shock, fiebre o inflamación sistémica, síntomas digestivos, deterioro hepático o renal y EH. Con INR >1,5 y plaquetas <50.000/mm³ el sangrado es raro y no hay datos que apoyen transfundir plasma o plaquetas antes.",
+    "Peritonitis bacteriana espontánea (PBE): neutrófilos en líquido ascítico >250/mm³; el cultivo positivo no es requisito. Bacterascitis: neutrófilos <250/mm³ con cultivo positivo.",
+    "Sospechar peritonitis bacteriana secundaria si el cultivo es polimicrobiano, los neutrófilos son muy altos, las proteínas del líquido son altas o la respuesta al antibiótico es mala: TC precoz y evaluación quirúrgica.",
+    "Lesión renal aguda (AKI, ICA-ADQI 2024): alza de creatinina ≥0,3 mg/dL en 48 h o ≥50% sobre el basal en los 7 días previos, y/o diuresis ≤0,5 mL/kg/h por ≥6 h. Recuperación completa: creatinina dentro de 0,3 mg/dL del basal.",
+    "SHR-AKI (ICA-ADQI 2024): cirrosis con ascitis, criterios de AKI, sin mejoría de creatinina o diuresis 24 h después de una reposición de volumen adecuada (si estaba indicada) y sin una causa alternativa evidente (shock séptico con vasopresores, nefrotóxicos, obstrucción, daño glomerular). Ya no se exigen 48 h de albúmina para el diagnóstico (EASL 2018 sí las pedía: 1 g/kg/día por 2 días). Los términos SHR-AKI, SHR-AKD y SHR-CKD reemplazan a SHR tipo 1 y 2.",
+    "EH: diagnóstico clínico y de exclusión de otras causas de disfunción cerebral. Se clasifica por enfermedad de base (A, falla hepática aguda; B, shunt portosistémico; C, cirrosis), gravedad (West Haven y Glasgow), curso (episódica, recurrente si los episodios ocurren con ≤6 meses de intervalo, persistente) y precipitante. La amonemia elevada aislada no aporta al diagnóstico ni al pronóstico; si es normal, obliga a reevaluar el diagnóstico.",
+    "West Haven: grado II con letargia, desorientación temporal, cambios de personalidad y asterixis; grado III con desorientación también espacial, somnolencia o estupor; grado IV, coma.",
+    "Hiponatremia <130 mEq/L: marca mal pronóstico y obliga a evaluar trasplante.",
+    "ACLF (EASL-CLIF): descompensación aguda con falla de uno o más de seis sistemas (hígado, riñón, cerebro, coagulación, circulación y respiración), con mortalidad a 28 días ≥20% (≤5% sin ACLF). Incluye a pacientes con y sin descompensación previa. Grado 1: falla renal aislada (creatinina ≥2 mg/dL), o falla no renal aislada con creatinina 1,5-1,9 mg/dL y/o EH grado 1-2; grado 2: dos fallas; grado 3: tres o más."
+   ],
+   "fuente": [
+    "easl2018",
+    "adqi2024",
+    "aasldeasl2014",
+    "easlaclf2023"
+   ],
+   "seccion": "EASL 2018, Ascitis, Infecciones bacterianas, AKI y ACLF (Tabla 9); ICA-ADQI 2024, Box 1; AASLD/EASL 2014, recomendaciones 1-9 y Tabla 2; EASL 2023, Introducción"
+  },
+  "estudio": {
+   "puntos": [
+    "Todo cirrótico hospitalizado por descompensación: descartar infección con paracentesis diagnóstica, radiografía de tórax, hemocultivos, cultivo de ascitis, urocultivo y examen de la piel.",
+    "El cultivo de ascitis se siembra al lado de la cama en frascos de hemocultivo (10 mL en cada uno).",
+    "En AKI: buscar la causa (prerrenal, SHR, necrosis tubular aguda, posrenal); sedimento urinario y marcadores de daño ayudan a separar SHR de necrosis tubular."
+   ],
+   "tabla": {
+    "columnas": [
+     "Examen",
+     "Qué buscar"
+    ],
+    "filas": [
+     [
+      "Neutrófilos en líquido ascítico",
+      ">250/mm³: PBE"
+     ],
+     [
+      "Cultivo de ascitis (frascos de hemocultivo)",
+      "Germen para ajustar antibiótico; polimicrobiano sugiere peritonitis secundaria"
+     ],
+     [
+      "Proteínas totales del líquido",
+      "<15 g/L: alto riesgo de PBE (evaluar profilaxis primaria)"
+     ],
+     [
+      "GASA",
+      "≥1,1 g/dL: ascitis por hipertensión portal (exactitud ~97%); si la causa no es evidente"
+     ],
+     [
+      "Citología",
+      "Ascitis maligna"
+     ],
+     [
+      "Hemocultivos",
+      "En toda sospecha de PBE, antes del antibiótico"
+     ],
+     [
+      "Creatinina seriada y diuresis",
+      "AKI y respuesta a la reposición de volumen a las 24 h"
+     ],
+     [
+      "Sodio plasmático",
+      "<130 mEq/L: mal pronóstico; <125 mEq/L: suspender diuréticos"
+     ]
+    ]
+   },
+   "fuente": [
+    "easl2018",
+    "baveno7",
+    "adqi2024"
+   ],
+   "seccion": "EASL 2018, recomendaciones de ascitis y PBE; Baveno VII, enunciado 7.17; ICA-ADQI 2024, biomarcadores"
+  },
+  "tratamiento": {
+   "puntos": [
+    "Ascitis, medidas generales: restricción moderada de sodio, 80-120 mmol/día (4,6-6,9 g de sal), en la práctica sin sal agregada ni comidas preparadas. Evitar dietas <40 mmol/día. Evitar AINE, IECA, ARA II y bloqueadores α1; aminoglucósidos solo si no hay alternativa.",
+    "Ascitis grado 2, primer episodio: espironolactona sola 100 mg/día, subiendo 100 mg cada 72 h hasta 400 mg/día. Si baja <2 kg/semana o aparece hiperkalemia, agregar furosemida desde 40 mg/día hasta 160 mg/día (de 40 en 40). Ascitis recurrente o de larga data: ambos desde el inicio.",
+    "Pérdida de peso máxima con diuréticos: 0,5 kg/día sin edema y 1 kg/día con edema. Suspender diuréticos si sodio <125 mEq/L, AKI, EH que empeora o calambres incapacitantes; furosemida si potasio <3 mEq/L; espironolactona si potasio >6 mEq/L.",
+    "Ascitis grado 3: paracentesis evacuadora total en una sesión. Si se extraen >5 L, albúmina 8 g por litro extraído (ICA-ADQI: 6-8 g/L); con <5 L también se recomienda albúmina.",
+    "Ascitis refractaria (sin respuesta a espironolactona 400 mg + furosemida 160 mg por ≥1 semana con sal <90 mmol/día, o complicaciones de los diuréticos): paracentesis repetidas con albúmina, suspender diuréticos si el sodio urinario es <30 mmol/día, evitar dosis altas de BBNS y evaluar trasplante. TIPS si hay ascitis recurrente (≥3 paracentesis evacuadoras en 1 año).",
+    "PBE: antibiótico EV empírico inmediato. Comunitaria con baja resistencia: cefalosporina de 3.ª generación. Nosocomial o asociada a la atención de salud: piperacilina-tazobactam, o carbapenémico si hay alta prevalencia de BLEE. Albúmina 1,5 g/kg al diagnóstico y 1 g/kg al día 3. Duración ≥5-7 días.",
+    "Profilaxis de PBE: secundaria con norfloxacino 400 mg/día tras cualquier episodio. Primaria con norfloxacino si las proteínas del líquido son <15 g/L y además hay Child-Pugh ≥9 con bilirrubina ≥3 mg/dL, disfunción renal o hiponatremia. La rifaximina no sirve como profilaxis de PBE. Restringir los IBP a indicaciones claras.",
+    "AKI: suspender diuréticos, betabloqueadores, vasodilatadores, AINE y nefrotóxicos; buscar y tratar infección; reponer volumen según la causa (sangre si hay hemorragia, cristaloides balanceados si hay depleción, albúmina 20-25% en PBE o SHR-AKI).",
+    "SHR-AKI: terlipresina (primera línea) más albúmina 20-25% (20-40 g/día, ajustada a la volemia) desde el diagnóstico. Terlipresina de preferencia en infusión continua desde 2 mg/día; si la creatinina no baja 25%, subir la dosis cada 24 h (ICA-ADQI) hasta 12 mg/día. La noradrenalina es la alternativa (requiere vía central y, a menudo, UCI). ECG antes de iniciar por riesgo isquémico. Suspender si la creatinina vuelve a ≤0,3 mg/dL del basal, si hay efecto adverso grave, si no mejora tras 48 h a dosis máxima, si requiere diálisis o a los 14 días. El tratamiento definitivo es el trasplante.",
+    "EH manifiesta, cuatro pilares: cuidado del paciente con compromiso de conciencia, búsqueda de otras causas, corrección de precipitantes (infección, hemorragia digestiva, exceso de diuréticos, trastornos electrolíticos, constipación; ~90% responde solo con esto) y tratamiento empírico. Lactulosa de primera elección: 25 mL cada 1-2 h hasta lograr al menos 2 deposiciones blandas, luego titular a 2-3 deposiciones al día.",
+    "Prevención de EH: lactulosa tras el primer episodio; agregar rifaximina tras el segundo episodio. AASLD/EASL 2014 no recomienda profilaxis de rutina antes de un TIPS; Baveno VII sugiere considerar rifaximina si hubo EH manifiesta previa y el TIPS es electivo. Nutrición: 35-40 kcal/kg/día y proteínas 1,2-1,5 g/kg/día, en comidas pequeñas con colación nocturna.",
+    "Hiponatremia hipervolémica: restricción de líquidos a 1.000 mL/día. Solución hipertónica solo ante complicaciones con riesgo vital o trasplante inminente, corrigiendo ≤8 mEq/L al día.",
+    "ACLF: manejo en intermedio o UCI, tratar precipitantes (sobre todo infecciones), entecavir o tenofovir si es por VHB, y derivación precoz a un centro de trasplante. Várices en el descompensado: BBNS tradicional o carvedilol preferidos sobre la ligadura en várices de alto riesgo (Baveno VII); en ascitis refractaria, EASL 2018 pide evitar dosis altas (propranolol >80 mg/día) y no recomienda carvedilol."
+   ],
+   "algoritmo": [
+    {
+     "paso": "Cirrótico con ascitis hospitalizado: paracentesis diagnóstica, hemocultivos, urocultivo y radiografía de tórax"
+    },
+    {
+     "si": "Neutrófilos en ascitis >250/mm³",
+     "entonces": "PBE: cefalosporina de 3.ª generación EV + albúmina 1,5 g/kg (día 1) y 1 g/kg (día 3); paracentesis de control a las 48 h",
+     "sino": "Cultivo positivo con <250/mm³: tratar si hay inflamación sistémica; si no, repetir paracentesis"
+    },
+    {
+     "si": "Creatinina sube ≥0,3 mg/dL en 48 h o ≥50% en 7 días",
+     "entonces": "Suspender diuréticos, betabloqueadores y nefrotóxicos; tratar infección; reponer volumen según la causa",
+     "sino": "Ascitis grado 2: espironolactona ± furosemida; grado 3: paracentesis evacuadora + albúmina"
+    },
+    {
+     "si": "Sin mejoría a las 24 h y sin otra causa de AKI",
+     "entonces": "SHR-AKI: terlipresina + albúmina",
+     "sino": "Tratar la causa específica (prerrenal, nefrotóxicos, necrosis tubular)"
+    },
+    {
+     "paso": "Al alta: profilaxis secundaria (norfloxacino tras PBE, lactulosa tras EH), BBNS si corresponde y evaluación para trasplante"
+    }
+   ],
+   "fuente": [
+    "easl2018",
+    "adqi2024",
+    "aasldeasl2014",
+    "easlaclf2023",
+    "baveno7"
+   ],
+   "seccion": "EASL 2018, recomendaciones de ascitis, PBE, AKI-SHR, hiponatremia y ACLF; ICA-ADQI 2024, Tabla 2; AASLD/EASL 2014, recomendaciones 14-33; Baveno VII, enunciados 4.9, 4.10, 7.4 y 7.6"
+  },
+  "seguimiento": {
+   "puntos": [
+    "Todo paciente con cirrosis descompensada debe considerarse para trasplante hepático. Después de una PBE la sobrevida es de 30-50% al año.",
+    "Diuréticos: control clínico y de laboratorio frecuente en las primeras semanas; al resolverse la ascitis, bajar a la menor dosis eficaz.",
+    "Norfloxacino profiláctico: se puede suspender si hay mejoría clínica prolongada y desaparece la ascitis.",
+    "Profilaxis de EH: puede suspenderse si los precipitantes se controlaron o mejoró la función hepática o la nutrición. La EH recurrente e intratable con insuficiencia hepática es indicación de trasplante.",
+    "Evaluar fragilidad, desnutrición y sarcopenia con herramientas estandarizadas; todo descompensado recibe consejería nutricional y de ejercicio.",
+    "ACLF: el pronóstico se define tras 3-7 días de soporte completo. Con ≥4 fallas de órganos o CLIF-C ACLF >70 y sin opción de trasplante, considerar retiro del soporte y cuidados paliativos.",
+    "Chile: desde el 1 de diciembre de 2025 el GES (problema de salud N° 88) garantiza el tratamiento farmacológico tras el alta hospitalaria por cirrosis, con inicio dentro de 30 días desde la indicación médica."
+   ],
+   "fuente": [
+    "baveno7",
+    "easl2018",
+    "aasldeasl2014",
+    "easlaclf2023",
+    "minsal2025"
+   ],
+   "seccion": "Baveno VII, enunciados 7.2 y 7.19-7.20; EASL 2018; AASLD/EASL 2014, recomendaciones 13 y 28; EASL 2023, pronóstico; MINSAL, Decreto GES 2025-2028"
+  }
+ },
+ "preguntas": [
+  {
+   "id": "gastro-cirrosis-descompensada-01",
+   "enunciado": "Hombre de 52 años con cirrosis alcohólica y ascitis, hospitalizado por ictericia. La paracentesis diagnóstica muestra 320 neutrófilos/mm³; el cultivo está pendiente. Está afebril y sin dolor abdominal. ¿Cuál es la interpretación correcta según EASL 2018?",
+   "alternativas": [
+    {
+     "texto": "Bacterascitis: repetir la paracentesis en 48 h",
+     "explicacion": "La bacterascitis requiere neutrófilos <250/mm³ con cultivo positivo."
+    },
+    {
+     "texto": "PBE: iniciar antibiótico EV empírico de inmediato",
+     "explicacion": "Correcta. El diagnóstico de PBE se basa en neutrófilos >250/mm³; el cultivo positivo no es requisito y el antibiótico no se retrasa."
+    },
+    {
+     "texto": "No es PBE mientras el cultivo no sea positivo",
+     "explicacion": "El cultivo orienta el antibiótico, pero no es requisito diagnóstico."
+    },
+    {
+     "texto": "No es PBE porque no tiene fiebre ni dolor",
+     "explicacion": "La PBE puede ser asintomática; el diagnóstico es por el recuento de neutrófilos."
+    },
+    {
+     "texto": "Es inespecífico: medir proteínas antes de decidir",
+     "explicacion": "Las proteínas del líquido estratifican el riesgo de PBE, pero no se usan para diagnosticarla."
+    }
+   ],
+   "correcta": 1,
+   "fuente": {
+    "ref": "easl2018",
+    "seccion": "Recomendaciones de PBE: diagnóstico",
+    "respaldo": "El diagnóstico de PBE se basa en un recuento de neutrófilos en el líquido ascítico >250/mm³; el cultivo no es requisito pero debe hacerse para guiar el antibiótico.",
+    "cita": "The diagnosis of SBP is based on neutrophil count in ascitic fluid",
+    "enlace": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf#page=19"
+   },
+   "puntoClave": "PBE = neutrófilos >250/mm³ en ascitis, con o sin cultivo positivo."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-02",
+   "enunciado": "Mujer de 60 años, 70 kg, con cirrosis por VHC y PBE recién diagnosticada; creatinina 1,3 mg/dL y bilirrubina 4,5 mg/dL. Además de ceftriaxona, ¿qué esquema de albúmina recomienda EASL 2018?",
+   "alternativas": [
+    {
+     "texto": "1 g/kg/día por 2 días",
+     "explicacion": "Es el esquema de expansión en AKI estadio >1A, no el de la PBE."
+    },
+    {
+     "texto": "8 g por litro de ascitis extraído",
+     "explicacion": "Es la dosis tras paracentesis evacuadora >5 L."
+    },
+    {
+     "texto": "1,5 g/kg al diagnóstico y 1 g/kg al día 3",
+     "explicacion": "Correcta. Este esquema reduce la lesión renal y la mortalidad en la PBE."
+    },
+    {
+     "texto": "20-40 g/día hasta normalizar la creatinina",
+     "explicacion": "Es la dosis que acompaña a la terlipresina en el SHR-AKI."
+    },
+    {
+     "texto": "No usar albúmina, solo antibiótico",
+     "explicacion": "En la PBE la albúmina está recomendada para prevenir la AKI."
+    }
+   ],
+   "correcta": 2,
+   "fuente": {
+    "ref": "easl2018",
+    "seccion": "Recomendaciones de PBE: tratamiento",
+    "respaldo": "En la PBE se recomienda albúmina 1,5 g/kg al diagnóstico y 1 g/kg al día 3, además del antibiótico.",
+    "cita": "The administration of albumin (1.5 g/kg at diagnosis and 1 g/kg on day 3) is recommended in patients with SBP",
+    "enlace": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf#page=22"
+   },
+   "puntoClave": "PBE: albúmina 1,5 g/kg día 1 y 1 g/kg día 3."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-03",
+   "enunciado": "Hombre de 59 años con cirrosis por MASLD presenta su primer episodio de ascitis grado 2. Creatinina 0,8 mg/dL, sodio 136 mEq/L, potasio 4,2 mEq/L. Según EASL 2018, el tratamiento diurético inicial es:",
+   "alternativas": [
+    {
+     "texto": "Espironolactona 100 mg/día, sola",
+     "explicacion": "Correcta. En el primer episodio de ascitis grado 2 se usa antimineralocorticoide solo, subiendo 100 mg cada 72 h hasta 400 mg/día."
+    },
+    {
+     "texto": "Furosemida 40 mg/día, sola",
+     "explicacion": "La furosemida sola no es de elección; se agrega si no hay respuesta o hay hiperkalemia."
+    },
+    {
+     "texto": "Espironolactona 400 mg/día con furosemida 160 mg/día",
+     "explicacion": "Son las dosis máximas; no son el punto de partida."
+    },
+    {
+     "texto": "Paracentesis evacuadora con albúmina",
+     "explicacion": "La paracentesis evacuadora es la primera línea en la ascitis grado 3."
+    },
+    {
+     "texto": "Hidroclorotiazida 25 mg/día",
+     "explicacion": "No forma parte del esquema recomendado."
+    }
+   ],
+   "correcta": 0,
+   "fuente": {
+    "ref": "easl2018",
+    "seccion": "Recomendaciones de ascitis no complicada",
+    "respaldo": "En el primer episodio de ascitis grado 2 se indica un antimineralocorticoide solo, desde 100 mg/día, con aumentos de 100 mg cada 72 h hasta 400 mg/día si no hay respuesta.",
+    "cita": "should receive an anti-mineralocorticoid drug alone, starting at 100 mg/day with stepwise increases every 72 h",
+    "enlace": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf#page=6"
+   },
+   "puntoClave": "Primer episodio grado 2: espironolactona sola desde 100 mg/día."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-04",
+   "enunciado": "A un paciente con cirrosis y ascitis grado 3 se le extraen 8 L por paracentesis evacuadora. Según EASL 2018, ¿cuánta albúmina corresponde?",
+   "alternativas": [
+    {
+     "texto": "Ninguna, porque no tiene lesión renal",
+     "explicacion": "Sobre 5 L, la albúmina previene la disfunción circulatoria posparacentesis."
+    },
+    {
+     "texto": "20 g en total, independiente del volumen",
+     "explicacion": "La dosis se calcula por litro extraído."
+    },
+    {
+     "texto": "1,5 g/kg",
+     "explicacion": "Es la dosis del día 1 en la PBE."
+    },
+    {
+     "texto": "64 g (8 g por litro extraído)",
+     "explicacion": "Correcta. Con más de 5 L se reponen 8 g de albúmina por litro de ascitis extraído."
+    },
+    {
+     "texto": "Solución de almidón de 500 mL",
+     "explicacion": "Otros expansores plasmáticos no se recomiendan en esta situación."
+    }
+   ],
+   "correcta": 3,
+   "fuente": {
+    "ref": "easl2018",
+    "seccion": "Recomendaciones de paracentesis evacuadora",
+    "respaldo": "Con paracentesis evacuadora de más de 5 L, la expansión de volumen se hace con albúmina, 8 g por litro de ascitis extraído; otros expansores no se recomiendan.",
+    "cita": "plasma volume expansion should be performed by infusing albumin (8 g/L of ascites removed)",
+    "enlace": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf#page=7"
+   },
+   "puntoClave": "Paracentesis >5 L: albúmina 8 g por litro extraído."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-05",
+   "enunciado": "Según el consenso ICA-ADQI 2024, ¿cuál de las siguientes afirmaciones sobre el diagnóstico del síndrome hepatorrenal con lesión renal aguda (SHR-AKI) es correcta?",
+   "alternativas": [
+    {
+     "texto": "Requiere creatinina ≥2,5 mg/dL",
+     "explicacion": "El umbral fijo de creatinina se abandonó; se usan los criterios KDIGO de AKI."
+    },
+    {
+     "texto": "Exige 48 h de albúmina 1 g/kg/día sin respuesta",
+     "explicacion": "Era el requisito de EASL 2018; ICA-ADQI 2024 recomienda no exigirlo."
+    },
+    {
+     "texto": "No se exige administrar albúmina por 48 h para diagnosticarlo",
+     "explicacion": "Correcta. Basta la falta de mejoría 24 h después de una reposición de volumen adecuada, si estaba indicada."
+    },
+    {
+     "texto": "Se descarta si el paciente tiene enfermedad renal crónica",
+     "explicacion": "La ERC previa no excluye un SHR-AKI sobreagregado."
+    },
+    {
+     "texto": "Solo se diagnostica en ausencia de ascitis",
+     "explicacion": "La ascitis es condición obligatoria del SHR."
+    }
+   ],
+   "correcta": 2,
+   "fuente": {
+    "ref": "adqi2024",
+    "seccion": "Recomendaciones sobre criterios diagnósticos de SHR-AKI",
+    "respaldo": "El consenso recomienda no exigir la administración sistemática de albúmina por 48 h como requisito para diagnosticar SHR-AKI; basta la falta de mejoría a las 24 h tras reposición adecuada.",
+    "cita": "We recommend against systematic administration of albumin for 48 h as a requisite for the diagnosis of HRS-AKI",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193657/"
+   },
+   "puntoClave": "SHR-AKI 2024: sin mejoría a 24 h tras volumen; ya no se exigen 48 h de albúmina."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-06",
+   "enunciado": "Paciente con SHR-AKI en tratamiento con terlipresina en infusión continua de 2 mg/día y albúmina. A las 24 h la creatinina no ha bajado. Según ICA-ADQI 2024, la conducta es:",
+   "alternativas": [
+    {
+     "texto": "Suspender la terlipresina por falta de respuesta",
+     "explicacion": "Se suspende si no hay mejoría tras 48 h a la dosis máxima tolerada, no a las 24 h de la dosis inicial."
+    },
+    {
+     "texto": "Iniciar hemodiálisis",
+     "explicacion": "La terapia de reemplazo se decide por criterios clásicos, no por la falta de respuesta precoz."
+    },
+    {
+     "texto": "Agregar noradrenalina a la terlipresina",
+     "explicacion": "La noradrenalina es una alternativa a la terlipresina, no un complemento."
+    },
+    {
+     "texto": "Duplicar la dosis de albúmina",
+     "explicacion": "La albúmina se ajusta según la volemia, con riesgo de edema pulmonar."
+    },
+    {
+     "texto": "Aumentar la dosis de terlipresina",
+     "explicacion": "Correcta. Si la creatinina no baja 25% respecto del basal, la dosis se aumenta cada 24 h (hasta 12 mg/día)."
+    }
+   ],
+   "correcta": 4,
+   "fuente": {
+    "ref": "adqi2024",
+    "seccion": "Manejo específico del SHR-AKI",
+    "respaldo": "Se recomienda aumentar la dosis de terlipresina cada 24 h si la creatinina no ha bajado 25% respecto del basal.",
+    "cita": "We recommend increasing the dose of terlipressin every 24 h if SCr has not decreased by 25% from baseline",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193657/"
+   },
+   "puntoClave": "Terlipresina: subir cada 24 h si la creatinina no baja 25%."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-07",
+   "enunciado": "Hombre de 66 años con cirrosis llega con desorientación de 2 días. Sin asterixis. La amonemia es normal. ¿Qué dice la guía AASLD/EASL 2014 sobre este hallazgo?",
+   "alternativas": [
+    {
+     "texto": "Una amonemia normal obliga a reevaluar el diagnóstico de EH",
+     "explicacion": "Correcta. La amonemia elevada aislada no aporta al diagnóstico, pero un valor normal obliga a reconsiderar la EH."
+    },
+    {
+     "texto": "Una amonemia normal descarta EH de forma definitiva",
+     "explicacion": "La guía no le da ese valor; pide reevaluar el diagnóstico."
+    },
+    {
+     "texto": "La amonemia sirve para graduar la EH",
+     "explicacion": "No aporta valor diagnóstico, de etapificación ni pronóstico en la hepatopatía crónica."
+    },
+    {
+     "texto": "Debe repetirse cada 6 h para guiar la lactulosa",
+     "explicacion": "La lactulosa se titula por número de deposiciones, no por amonemia."
+    },
+    {
+     "texto": "Indica iniciar rifaximina sola",
+     "explicacion": "La lactulosa es de primera elección; la rifaximina se agrega para prevenir recurrencia."
+    }
+   ],
+   "correcta": 0,
+   "fuente": {
+    "ref": "aasldeasl2014",
+    "seccion": "Recomendación 9",
+    "respaldo": "La amonemia elevada sola no agrega valor diagnóstico, de etapificación ni pronóstico en la EH de la hepatopatía crónica; un valor normal obliga a reevaluar el diagnóstico.",
+    "cita": "Increased blood ammonia alone does not add any diagnostic, staging, or prognostic value for HE",
+    "enlace": "https://www.aasld.org/sites/default/files/2022-07/Hepatic%20Encephalopathy%20in%20Chronic%20Liver%20Disease%202014.pdf#page=3"
+   },
+   "puntoClave": "Amonemia: no diagnostica ni gradúa la EH; normal → reevaluar el diagnóstico."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-08",
+   "enunciado": "Hombre de 49 años con ACLF grado 3 (riñón, circulación y coagulación) por hepatitis alcohólica, no candidato a trasplante. Tras 5 días de soporte completo en UCI, el puntaje CLIF-C ACLF es 74. ¿Qué plantea la guía EASL 2023?",
+   "alternativas": [
+    {
+     "texto": "Decidir el pronóstico con el puntaje del ingreso",
+     "explicacion": "El pronóstico se evalúa tras 3-7 días de soporte completo, no al ingreso."
+    },
+    {
+     "texto": "Mantener soporte completo al menos 28 días",
+     "explicacion": "La guía propone reevaluar a los 3-7 días."
+    },
+    {
+     "texto": "Considerar retiro del soporte y cuidados paliativos",
+     "explicacion": "Correcta. Con ≥4 fallas o CLIF-C ACLF >70 tras 3-7 días y sin opción de trasplante, se considera retirar el soporte."
+    },
+    {
+     "texto": "Agregar factor estimulante de colonias de granulocitos",
+     "explicacion": "No se recomienda en ACLF."
+    },
+    {
+     "texto": "Iniciar terlipresina para revertir la falla renal",
+     "explicacion": "No cambia el pronóstico global con este puntaje y sin opción de trasplante."
+    }
+   ],
+   "correcta": 2,
+   "fuente": {
+    "ref": "easlaclf2023",
+    "seccion": "Recomendaciones sobre futilidad",
+    "respaldo": "Con 4 o más fallas de órganos o un CLIF-C ACLF >70 tras 3-7 días de soporte completo, en pacientes sin opción de trasplante de rescate, se debe considerar el retiro del soporte y cuidados paliativos.",
+    "cita": "a CLIF-C ACLF score >70 points in individuals with no option for salvage liver transplantation",
+    "enlace": "https://easlcampus.eu/sites/default/files/2023-06/EASL%20Clinical%20Practice%20Guidelines%20on%20acute-on-chronic%20liver%20failure.pdf#page=10"
+   },
+   "puntoClave": "ACLF sin trasplante posible: ≥4 fallas o CLIF-C ACLF >70 a los 3-7 días → considerar paliación."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-p01",
+   "estilo": "prueba",
+   "enunciado": "Hombre de 59 años con cirrosis alcohólica y ascitis conocida. Derivado desde urgencia por somnolencia y desorientación temporal de 1 día, sin fiebre ni dolor abdominal. Examen: asterixis, ascitis moderada. INR 2,1, plaquetas 48.000/mm³, creatinina 1,0 mg/dL, sodio 133 mEq/L. ¿Qué examen corresponde solicitar primero?",
+   "alternativas": [
+    {
+     "texto": "Amonemia en sangre venosa",
+     "explicacion": "No aporta al diagnóstico ni al manejo de la EH en la hepatopatía crónica."
+    },
+    {
+     "texto": "TC de cerebro sin contraste",
+     "explicacion": "Se considera si hay focalidad o dudas diagnósticas; lo prioritario es buscar el precipitante más frecuente, la infección."
+    },
+    {
+     "texto": "Electroencefalograma de superficie",
+     "explicacion": "El diagnóstico de la EH manifiesta es clínico; el EEG no es el primer examen y no busca el precipitante."
+    },
+    {
+     "texto": "Paracentesis diagnóstica",
+     "explicacion": "Correcta. Todo cirrótico con ascitis que se hospitaliza, y más aún con EH, requiere paracentesis diagnóstica (recuento celular y cultivo) sin demora para descartar PBE. El INR alto y las plaquetas bajas no la contraindican ni obligan a transfundir antes."
+    }
+   ],
+   "correcta": 3,
+   "fuente": {
+    "ref": "easl2018",
+    "seccion": "Recomendaciones de infecciones bacterianas: diagnóstico de PBE",
+    "respaldo": "La paracentesis diagnóstica debe hacerse sin demora al ingreso en todo cirrótico con ascitis, y también ante EH, hemorragia digestiva, shock, fiebre o deterioro hepático o renal.",
+    "cita": "should be carried out in all patients with cirrhosis and ascites without delay at hospital admission",
+    "enlace": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf#page=19"
+   },
+   "puntoClave": "Cirrótico con ascitis que ingresa (más aún con EH): paracentesis diagnóstica sin demora."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-p02",
+   "estilo": "prueba",
+   "enunciado": "Mujer de 66 años con cirrosis por VHC Child-Pugh C. Ingresa con PBE adquirida en la comunidad (neutrófilos 900/mm³) y recibe ceftriaxona y albúmina. A las 48 h persiste con fiebre y dolor abdominal; la paracentesis de control muestra 820 neutrófilos/mm³ y el cultivo informa dos bacilos gramnegativos y un anaerobio. La conducta más adecuada es:",
+   "alternativas": [
+    {
+     "texto": "Mantener ceftriaxona hasta completar 7 días",
+     "explicacion": "No hubo descenso de al menos 25% de los neutrófilos: es falla del tratamiento."
+    },
+    {
+     "texto": "Ampliar el antibiótico y solicitar TC de abdomen",
+     "explicacion": "Correcta. Falla del tratamiento con cultivo polimicrobiano: sospechar peritonitis secundaria, TC precoz, evaluación quirúrgica y ampliar el espectro."
+    },
+    {
+     "texto": "Repetir albúmina 1,5 g/kg y nueva paracentesis en 48 h",
+     "explicacion": "La albúmina no trata la falla antibiótica ni la posible peritonitis secundaria."
+    },
+    {
+     "texto": "Suspender el antibiótico y repetir el cultivo",
+     "explicacion": "Suspender el antibiótico en una peritonitis activa no tiene respaldo."
+    }
+   ],
+   "correcta": 1,
+   "fuente": {
+    "ref": "easl2018",
+    "seccion": "Recomendaciones de PBE: tratamiento y peritonitis secundaria",
+    "respaldo": "Se sospecha falla del antibiótico si empeoran los síntomas o los neutrófilos no bajan al menos 25% a las 48 h. Un cultivo polimicrobiano o una mala respuesta sugieren peritonitis secundaria y obligan a TC precoz y evaluación quirúrgica.",
+    "cita": "Failure of first-line antibiotic therapy should be suspected if there is worsening of clinical signs and symptoms",
+    "enlace": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf#page=21"
+   },
+   "puntoClave": "PBE sin caída ≥25% de neutrófilos a 48 h o polimicrobiana: falla o peritonitis secundaria → ampliar y TC."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-p03",
+   "estilo": "prueba",
+   "enunciado": "Hombre de 55 años con cirrosis alcohólica y ascitis grado 3. Creatinina basal 0,9 mg/dL; hoy 1,9 mg/dL. Se suspendieron furosemida, espironolactona y propranolol, y se repuso volumen con albúmina. A las 24 h: creatinina 2,1 mg/dL, PAM 72 mmHg, sin shock ni nefrotóxicos, sedimento urinario normal, sin proteinuria, ecografía renal normal. El tratamiento de elección es:",
+   "alternativas": [
+    {
+     "texto": "Terlipresina más albúmina",
+     "explicacion": "Correcta. Cumple criterios de SHR-AKI; terlipresina es el vasoconstrictor de primera línea, siempre con albúmina."
+    },
+    {
+     "texto": "Midodrina más octreotide",
+     "explicacion": "Solo se usa si no hay terlipresina ni noradrenalina disponibles; su eficacia es mucho menor."
+    },
+    {
+     "texto": "Hemodiálisis de urgencia",
+     "explicacion": "No hay criterios de urgencia dialítica; el SHR-AKI se trata primero con vasoconstrictor."
+    },
+    {
+     "texto": "Furosemida en infusión continua",
+     "explicacion": "Los diuréticos se suspenden en toda AKI del cirrótico."
+    }
+   ],
+   "correcta": 0,
+   "fuente": {
+    "ref": "adqi2024",
+    "seccion": "Manejo específico del SHR-AKI",
+    "respaldo": "Se recomienda iniciar un vasoconstrictor, con terlipresina como primera línea, junto con albúmina al 20-25%, apenas se diagnostica el SHR-AKI.",
+    "cita": "We recommend initiating vasoconstrictor therapy (terlipressin as first-line agent), in combination with 20–25% albumin",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193657/"
+   },
+   "puntoClave": "SHR-AKI: terlipresina + albúmina desde el diagnóstico."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-p04",
+   "estilo": "prueba",
+   "enunciado": "Hombre de 61 años con cirrosis alcohólica, abstinente hace 2 años, Child-Pugh B (8 puntos). Ha requerido 4 paracentesis evacuadoras en 10 meses pese a espironolactona 400 mg/día, furosemida 160 mg/día y dieta sin sal agregada. Bilirrubina 1,8 mg/dL, plaquetas 110.000/mm³, creatinina 1,1 mg/dL, sin encefalopatía. Ecocardiograma normal. La conducta más adecuada es:",
+   "alternativas": [
+    {
+     "texto": "Subir la espironolactona a 600 mg/día",
+     "explicacion": "400 mg/día es la dosis máxima; ya cumple criterios de ascitis refractaria."
+    },
+    {
+     "texto": "Restringir el sodio a menos de 40 mmol/día",
+     "explicacion": "Las dietas muy bajas en sodio se evitan: favorecen complicaciones de los diuréticos y desnutrición."
+    },
+    {
+     "texto": "Agregar midodrina a los diuréticos",
+     "explicacion": "EASL 2018 no recomienda agregar midodrina ni clonidina a los diuréticos."
+    },
+    {
+     "texto": "TIPS con prótesis recubierta",
+     "explicacion": "Correcta. Con ascitis recurrente (≥3 paracentesis en 1 año) y sin contraindicaciones (bilirrubina <3 mg/dL, sin EH, corazón normal), se debe considerar TIPS."
+    }
+   ],
+   "correcta": 3,
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciado 7.4",
+    "respaldo": "El TIPS debe considerarse en la ascitis recurrente, definida como necesidad de 3 o más paracentesis evacuadoras en 1 año, haya o no várices o hemorragia previa.",
+    "cita": "TIPS should be considered in patients with recurrent ascites (requirement of ≥3 large-volume paracenteses within 1 year)",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "Ascitis recurrente (≥3 paracentesis/año) sin contraindicaciones: TIPS recubierto."
+  }
+ ],
+ "ejercicios": [
+  {
+   "id": "gastro-cirrosis-descompensada-e01",
+   "tipo": "vf",
+   "afirmacion": "En la ascitis no complicada se recomienda una restricción moderada de sodio, equivalente en la práctica a no agregar sal y evitar comidas preparadas.",
+   "verdadero": true,
+   "explicacion": "Verdadero. Son 80-120 mmol/día de sodio (4,6-6,9 g de sal); las dietas <40 mmol/día se evitan.",
+   "fuente": {
+    "ref": "easl2018",
+    "seccion": "Recomendaciones de ascitis no complicada",
+    "respaldo": "Se recomienda una restricción moderada de sodio (80-120 mmol/día), que equivale a no agregar sal y evitar comidas preparadas.",
+    "cita": "This is generally equivalent to a no added salt diet with avoidance of pre-prepared meals",
+    "enlace": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf#page=5"
+   },
+   "puntoClave": "Sodio 80-120 mmol/día: sin sal agregada ni comidas preparadas."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-e02",
+   "tipo": "vf",
+   "afirmacion": "Como en la PBE, en las demás infecciones bacterianas del cirrótico se recomienda albúmina de rutina para prevenir la lesión renal.",
+   "verdadero": false,
+   "explicacion": "Falso. La albúmina de rutina se reserva para la PBE; en otras infecciones no se recomienda.",
+   "fuente": {
+    "ref": "easl2018",
+    "seccion": "Recomendaciones de infecciones distintas de la PBE",
+    "respaldo": "No se recomienda el uso rutinario de albúmina en infecciones distintas de la PBE.",
+    "cita": "Routine use of albumin is not recommended in infections other than SBP",
+    "enlace": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf#page=24"
+   },
+   "puntoClave": "Albúmina de rutina: sí en PBE, no en otras infecciones."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-e03",
+   "tipo": "vf",
+   "afirmacion": "La rifaximina no está indicada para la profilaxis primaria ni secundaria de la PBE.",
+   "verdadero": true,
+   "explicacion": "Verdadero. Su indicación es la prevención secundaria de la EH; para la PBE se usa norfloxacino.",
+   "fuente": {
+    "ref": "baveno7",
+    "seccion": "Enunciados 4.8 y 4.10",
+    "respaldo": "La rifaximina está indicada en la prevención secundaria de la EH, pero no fuera de esas indicaciones, incluida la profilaxis de la PBE.",
+    "cita": "Rifaximin is not indicated beyond these indications, including primary or secondary prophylaxis of SBP",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+   },
+   "puntoClave": "Rifaximina: EH sí, profilaxis de PBE no."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-e04",
+   "tipo": "vf",
+   "afirmacion": "En la EH manifiesta, la lactulosa se titula hasta lograr 4 a 5 deposiciones al día.",
+   "verdadero": false,
+   "explicacion": "Falso. La meta es 2 a 3 deposiciones blandas al día; el exceso de lactulosa causa deshidratación, hipernatremia y aspiración.",
+   "fuente": {
+    "ref": "aasldeasl2014",
+    "seccion": "Tratamiento de la EH manifiesta",
+    "respaldo": "La lactulosa se inicia con 25 mL cada 1-2 h hasta al menos 2 deposiciones blandas y luego se titula para mantener 2 a 3 deposiciones al día.",
+    "cita": "Subsequently, the dosing is titrated to maintain two to three bowel movements per day",
+    "enlace": "https://www.aasld.org/sites/default/files/2022-07/Hepatic%20Encephalopathy%20in%20Chronic%20Liver%20Disease%202014.pdf#page=25"
+   },
+   "puntoClave": "Lactulosa: meta 2-3 deposiciones blandas al día."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-e05",
+   "tipo": "cifra",
+   "texto": "El umbral de sodio plasmático bajo el cual se suspenden los diuréticos (hiponatremia grave) es ___ mEq/L.",
+   "correcta": "125",
+   "distractores": [
+    "130",
+    "120",
+    "135"
+   ],
+   "explicacion": "También se suspenden ante AKI, EH que empeora o calambres incapacitantes. Bajo 130 mEq/L la hiponatremia ya marca mal pronóstico.",
+   "fuente": {
+    "ref": "easl2018",
+    "seccion": "Recomendaciones de ascitis no complicada",
+    "respaldo": "Los diuréticos deben suspenderse ante hiponatremia grave (<125 mmol/L), AKI, EH que empeora o calambres incapacitantes.",
+    "cita": "Diuretics should be discontinued if severe hyponatraemia (serum sodium concentration <125 mmol/L), AKI, worsening hepatic encephalopathy",
+    "enlace": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf#page=6"
+   },
+   "puntoClave": "Suspender diuréticos con sodio <125 mEq/L, AKI o EH que empeora."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-e06",
+   "tipo": "cifra",
+   "texto": "La dosis máxima de terlipresina en el SHR-AKI es de ___ mg/día.",
+   "correcta": "12",
+   "distractores": [
+    "4",
+    "6",
+    "24"
+   ],
+   "explicacion": "Se parte con 2 mg/día en infusión continua (o 1 mg cada 4-6 h en bolo) y se sube si la creatinina no baja 25%.",
+   "fuente": {
+    "ref": "easl2018",
+    "seccion": "Recomendaciones de tratamiento del SHR-AKI",
+    "respaldo": "Sin respuesta, la dosis de terlipresina se aumenta en forma escalonada hasta un máximo de 12 mg/día.",
+    "cita": "the dose of terlipressin should be increased in a stepwise manner to a maximum of 12 mg/day",
+    "enlace": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf#page=28"
+   },
+   "puntoClave": "Terlipresina: inicio 2 mg/día en infusión, máximo 12 mg/día."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-e07",
+   "tipo": "cifra",
+   "texto": "La profilaxis primaria de PBE con norfloxacino exige proteínas en el líquido ascítico menores de ___ g/L, más criterios de gravedad.",
+   "correcta": "15",
+   "distractores": [
+    "10",
+    "25",
+    "30"
+   ],
+   "explicacion": "Además se requiere Child-Pugh ≥9 con bilirrubina ≥3 mg/dL, disfunción renal o hiponatremia.",
+   "fuente": {
+    "ref": "easl2018",
+    "seccion": "Recomendaciones de profilaxis de PBE",
+    "respaldo": "Se recomienda profilaxis primaria con norfloxacino 400 mg/día con proteínas del líquido <15 g/L y enfermedad avanzada, disfunción renal o hiponatremia.",
+    "cita": "and ascitic fluid protein lower than 15 g/L is recommended",
+    "enlace": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf#page=22"
+   },
+   "puntoClave": "Profilaxis primaria de PBE: proteínas <15 g/L + gravedad."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-e08",
+   "tipo": "emparejar",
+   "instruccion": "Une cada hallazgo del líquido ascítico con su interpretación.",
+   "pares": [
+    [
+     "Neutrófilos >250/mm³",
+     "PBE"
+    ],
+    [
+     "Neutrófilos <250/mm³ con cultivo positivo",
+     "Bacterascitis"
+    ],
+    [
+     "GASA ≥1,1 g/dL",
+     "Ascitis por hipertensión portal"
+    ],
+    [
+     "Cultivo polimicrobiano",
+     "Sospecha de peritonitis secundaria"
+    ]
+   ],
+   "explicacion": "La bacterascitis se trata si hay inflamación sistémica; si no, se repite la paracentesis y se trata si el cultivo vuelve a ser positivo.",
+   "fuente": {
+    "ref": "easl2018",
+    "seccion": "Recomendaciones de PBE: diagnóstico",
+    "respaldo": "La bacterascitis es un recuento de neutrófilos menor de 250/mm³ con cultivo positivo; se trata si hay signos de inflamación sistémica.",
+    "cita": "Patients with bacterascites (neutrophil count less than 250/mm3 but positive bacterial culture)",
+    "enlace": "https://easl.eu/wp-content/uploads/2018/10/decompensated-cirrhosis-English-report.pdf#page=19"
+   },
+   "puntoClave": "Bacterascitis: <250 neutrófilos con cultivo positivo."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-e09",
+   "tipo": "emparejar",
+   "instruccion": "Une cada situación con su tratamiento.",
+   "pares": [
+    [
+     "PBE adquirida en la comunidad",
+     "Cefalosporina de 3.ª generación"
+    ],
+    [
+     "Prevención tras un episodio de PBE",
+     "Norfloxacino 400 mg/día"
+    ],
+    [
+     "EH manifiesta episódica",
+     "Lactulosa"
+    ],
+    [
+     "EH recurrente pese a lactulosa",
+     "Agregar rifaximina"
+    ]
+   ],
+   "explicacion": "La rifaximina se agrega a la lactulosa para prevenir recurrencias tras el segundo episodio de EH.",
+   "fuente": {
+    "ref": "aasldeasl2014",
+    "seccion": "Recomendaciones 19, 20 y 26",
+    "respaldo": "La lactulosa es la primera elección en la EH episódica y la rifaximina es un complemento eficaz para prevenir su recurrencia.",
+    "cita": "Rifaximin is an effective add-on therapy to lactulose for prevention of overt HE recurrence",
+    "enlace": "https://www.aasld.org/sites/default/files/2022-07/Hepatic%20Encephalopathy%20in%20Chronic%20Liver%20Disease%202014.pdf#page=4"
+   },
+   "puntoClave": "EH: lactulosa primero; rifaximina se suma para prevenir recurrencia."
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-e10",
+   "tipo": "ordenar",
+   "instruccion": "Ordena el manejo de una lesión renal aguda en un cirrótico con ascitis.",
+   "pasos": [
+    "Suspender diuréticos, betabloqueadores y nefrotóxicos",
+    "Buscar infección y reponer volumen según la causa",
+    "Reevaluar creatinina y diuresis a las 24 h",
+    "Sin mejoría ni otra causa: diagnosticar SHR-AKI",
+    "Iniciar terlipresina con albúmina"
+   ],
+   "explicacion": "El SHR-AKI exige falta de mejoría 24 h después de una reposición de volumen adecuada y ausencia de otra causa; recién entonces se inicia el vasoconstrictor.",
+   "fuente": {
+    "ref": "adqi2024",
+    "seccion": "Box 1 y recomendaciones de manejo",
+    "respaldo": "Para el SHR-AKI se exige ausencia de mejoría de creatinina o diuresis dentro de 24 h tras una reposición de volumen adecuada.",
+    "cita": "absence of improvement in SCr and/or UO within 24 h following adequate volume resuscitation",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193657/"
+   },
+   "puntoClave": "AKI: retirar fármacos → volumen → 24 h → SHR-AKI → terlipresina."
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "gastro-cirrosis-descompensada-t01",
+   "frente": "¿Cuáles son los grados de ascitis?",
+   "reverso": "1: solo ecográfica; 2: distensión moderada y simétrica; 3: distensión abdominal marcada.",
+   "ref": "easl2018"
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-t02",
+   "frente": "¿Cuándo la ascitis es resistente a diuréticos?",
+   "reverso": "Sin respuesta a espironolactona 400 + furosemida 160 mg/día por ≥1 semana con sal <90 mmol/día (baja <0,8 kg en 4 días).",
+   "ref": "easl2018"
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-t03",
+   "frente": "¿Cuándo no se recomienda un TIPS electivo?",
+   "reverso": "Bilirrubina >3 mg/dL con plaquetas <75.000, EH grado 2 o crónica, infección activa, falla renal progresiva, disfunción cardíaca grave o hipertensión pulmonar.",
+   "ref": "easl2018"
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-t04",
+   "frente": "¿Qué es un ACLF grado 1?",
+   "reverso": "Falla renal aislada, o falla no renal aislada con creatinina 1,5-1,9 mg/dL y/o EH grado 1-2.",
+   "ref": "easl2018"
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-t05",
+   "frente": "¿Aporte nutricional en la EH?",
+   "reverso": "35-40 kcal/kg/día y proteínas 1,2-1,5 g/kg/día, en comidas pequeñas con colación nocturna.",
+   "ref": "aasldeasl2014"
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-t06",
+   "frente": "¿Manejo de la hiponatremia hipervolémica del cirrótico?",
+   "reverso": "Restricción de líquidos a 1.000 mL/día; hipertónica solo con riesgo vital, corrigiendo ≤8 mEq/L al día.",
+   "ref": "easl2018"
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-t07",
+   "frente": "¿Cuándo se suspende la terlipresina en el SHR-AKI?",
+   "reverso": "Creatinina ≤0,3 mg/dL del basal, efecto adverso grave, sin respuesta tras 48 h a dosis máxima, diálisis o 14 días.",
+   "ref": "adqi2024"
+  },
+  {
+   "id": "gastro-cirrosis-descompensada-t08",
+   "frente": "¿Qué garantiza el GES 88 en Chile?",
+   "reverso": "Tratamiento farmacológico tras el alta por cirrosis, con inicio dentro de 30 días desde la indicación médica.",
+   "ref": "minsal2025"
+  }
+ ]
+}

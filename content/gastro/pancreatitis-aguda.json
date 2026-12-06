@@ -1,0 +1,538 @@
+{
+  "id": "gastro-pancreatitis-aguda",
+  "especialidad": "Gastroenterología",
+  "tema": "Pancreatitis aguda",
+  "orden": 13,
+  "fuentes": [
+    {
+      "id": "acg2024",
+      "sociedad": "ACG",
+      "guia": "American College of Gastroenterology Guidelines: Management of Acute Pancreatitis (Am J Gastroenterol 2024;119(3):419-437)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+    },
+    {
+      "id": "atlanta2013",
+      "sociedad": "Acute Pancreatitis Classification Working Group",
+      "guia": "Classification of acute pancreatitis 2012: revision of the Atlanta classification and definitions by international consensus (Gut 2013;62(1):102-111). Leída solo en su resumen",
+      "anio": 2013,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23100216/"
+    },
+    {
+      "id": "asge2019",
+      "sociedad": "ASGE",
+      "guia": "ASGE guideline on the role of endoscopy in the evaluation and management of choledocholithiasis (Gastrointest Endosc 2019;89(6):1075-1105)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8594622/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La pancreatitis aguda es la inflamación aguda del páncreas. En la forma biliar, un cálculo que pasa del colédoco al canal común obstruye el conducto pancreático; el alcohol y los triglicéridos sobre 1.000 mg/dL son las otras causas relevantes. La activación prematura del tripsinógeno desencadena inflamación con daño endotelial difuso y aumento de la permeabilidad vascular, con paso de líquido al intersticio y al peritoneo (en promedio 2-4 L en las primeras 48 h). A esto se suman vómitos, menor ingesta y pérdidas respiratorias. La hipovolemia reduce la perfusión del páncreas, lo que favorece la necrosis, y la inflamación sistémica (SIRS) lleva a la falla orgánica. En la primera semana la muerte se debe a falla orgánica persistente y progresiva; más tarde, a la infección de la necrosis. Por eso la hidratación precoz busca cortar ese ciclo antes de que suban el BUN y el hematocrito.",
+      "esquema": [
+        "Gatillante: cálculo que obstruye el conducto pancreático, alcohol o triglicéridos >1.000 mg/dL",
+        "Activación de tripsinógeno, daño endotelial y fuga de líquido al tercer espacio (2-4 L en 48 h)",
+        "Hipovolemia e hipoperfusión pancreática: necrosis, SIRS y falla orgánica"
+      ],
+      "fuente": "acg2024",
+      "seccion": "Initial management (Summary of evidence) y ERCP in AP"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Diagnóstico con 2 de 3 criterios: dolor compatible (epigástrico o en hipocondrio izquierdo, constante, irradiado al dorso), amilasa y/o lipasa >3 veces el límite superior normal, e imagen característica.",
+        "Se prefiere la lipasa: la amilasa sola no es confiable, se normaliza en 3-5 días, puede estar normal al ingreso en hasta un quinto de los casos y suele ser normal en la pancreatitis alcohólica y por hipertrigliceridemia.",
+        "Dolor sordo, cólico o en hemiabdomen inferior no es compatible y obliga a buscar otra causa. Elevaciones de enzimas sin dolor compatible no predicen pancreatitis.",
+        "Clasificación de Atlanta revisada: leve (sin falla orgánica ni complicaciones locales o sistémicas), moderadamente severa (falla orgánica transitoria <48 h, complicaciones locales o exacerbación de una comorbilidad) y severa (falla orgánica persistente >48 h).",
+        "Falla orgánica: Marshall modificado ≥2 en el sistema respiratorio, cardiovascular o renal; en términos clínicos, PAS <90 mmHg, PaO2 <60 mmHg o creatinina >2 mg/dL tras hidratar.",
+        "Morfología: intersticial edematosa (habitualmente leve) o necrotizante. Necrosis = parénquima no viable >3 cm o >30% del páncreas; puede ser estéril o infectada.",
+        "Complicaciones locales: colecciones peripancreáticas agudas, colecciones necróticas agudas, pseudoquiste y necrosis encapsulada."
+      ],
+      "fuente": ["acg2024", "atlanta2013"],
+      "seccion": "Diagnosis; Definition of severe AP; resumen de Atlanta 2012"
+    },
+    "estudio": {
+      "puntos": [
+        "La TC con contraste no se hace de rutina al ingreso para estimar severidad: la necrosis suele aparecer después de 24-48 h. Se reserva para diagnóstico dudoso o falta de mejoría a las 48-72 h. La RM sirve si hay alergia al contraste o insuficiencia renal y detecta mejor cálculos coledocianos.",
+        "Ningún puntaje (Ranson, Imrie, APACHE, BISAP) ni imagen predice con exactitud la forma moderadamente severa o severa; sí identifican bien la forma leve. El SIRS al ingreso tiene alta sensibilidad para falla orgánica pero baja especificidad.",
+        "Factores de riesgo de curso severo: edad >55 años, IMC >30 kg/m², compromiso de conciencia, comorbilidad, SIRS, BUN >20 mg/dL o en alza, hematocrito >44% o en alza, creatinina elevada, derrame pleural, infiltrados pulmonares y colecciones extrapancreáticas múltiples.",
+        "Pancreatitis idiopática: sin causa tras laboratorio (incluidos lípidos y calcio) e imágenes (ecografía y colangioRM cuando corresponde)."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Lipasa (o amilasa)", ">3 veces el límite normal; no seguirla en el tiempo"],
+          ["Ecografía abdominal", "Colelitiasis en todos; repetir si no es concluyente"],
+          ["Triglicéridos", "Sin cálculos ni alcohol: causa si >1.000 mg/dL"],
+          ["BUN, hematocrito y creatinina", "Riesgo de severidad y respuesta a la hidratación"],
+          ["TC con contraste o RM", "Diagnóstico dudoso o sin mejoría a las 48-72 h: necrosis"],
+          ["ColangioRM o endosonografía", "Sospecha de cálculo coledociano sin colangitis; causa no aclarada"],
+          ["TC de cortes finos o RM/colangioRM", ">40 años sin causa: descartar tumor pancreático"]
+        ]
+      },
+      "fuente": "acg2024",
+      "seccion": "Key concepts 1-9, Etiology of AP, Table 4"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Hidratación moderadamente agresiva con cristaloide isotónico; Ringer lactato de preferencia sobre suero fisiológico (el fisiológico, de pH 5,5, produce acidosis hiperclorémica en grandes volúmenes).",
+        "Sin hipovolemia: no más de 1,5 mL/kg/h al inicio. Con hipovolemia: bolo de 10 mL/kg. La mayoría se beneficia de 3-4 L en las primeras 24 h según el IMC.",
+        "Reevaluar el volumen a intervalos frecuentes dentro de las primeras 6 h y durante 24-48 h, con meta de bajar el BUN. La hidratación agresiva después de 24 h o con enfermedad ya severa puede dañar; precaución en cardiópatas y nefrópatas.",
+        "SIRS o falla orgánica: cama monitorizada; UCI si hay falla orgánica.",
+        "Forma leve: alimentación oral precoz (24-48 h) según tolerancia, con dieta sólida baja en grasa desde el inicio, sin pasar por líquidos claros.",
+        "Forma moderadamente severa o severa: nutrición enteral (previene infecciones); sonda nasogástrica preferida sobre nasoyeyunal. Nutrición parenteral solo si la vía enteral no es posible, no se tolera o no cubre los requerimientos. Iniciar la enteral en las primeras 24 h no redujo infecciones.",
+        "No usar antibióticos profilácticos, ni siquiera en la forma severa o en la necrosis estéril. Si se sospecha infección, iniciarlos mientras se busca el foco y suspenderlos si los cultivos son negativos. No se requieren antifúngicos de rutina.",
+        "Necrosis infectada: antibióticos que penetren la necrosis (carbapenémicos, quinolonas, cefalosporinas, metronidazol), para diferir el drenaje más allá de 4 semanas. ACG sugiere no hacer punción con aguja fina.",
+        "CPRE: en colangitis, dentro de las primeras 24 h. Sin colangitis, manejo médico en vez de CPRE precoz (ACG: no en las primeras 72 h; ASGE: no urgente en <48 h). Sin colangitis ni ictericia y con sospecha de cálculo coledociano: colangioRM o endosonografía; evitar la CPRE diagnóstica.",
+        "Pancreatitis biliar leve: colecistectomía precoz, idealmente antes del alta. Con necrosis, se difiere. Si el paciente no es candidato quirúrgico, la esfinterotomía previene la recurrencia.",
+        "Prevención de pancreatitis post-CPRE en alto riesgo: indometacina rectal 100 mg (recomendación fuerte), stent pancreático e hidratación con Ringer lactato periprocedimiento."
+      ],
+      "algoritmo": [
+        { "paso": "Confirmar diagnóstico (2 de 3 criterios), ecografía abdominal y evaluar riesgo (SIRS, BUN, hematocrito)" },
+        { "si": "SIRS o falla orgánica", "entonces": "Cama monitorizada o UCI", "sino": "Sala, vigilando las primeras 48 h" },
+        { "paso": "Ringer lactato: 1,5 mL/kg/h sin hipovolemia o bolo de 10 mL/kg con hipovolemia; reevaluar antes de 6 h" },
+        { "si": "Colangitis", "entonces": "CPRE dentro de 24 h", "sino": "Manejo médico; colangioRM o endosonografía si se sospecha cálculo coledociano" },
+        { "si": "Forma leve", "entonces": "Vía oral en 24-48 h con dieta sólida baja en grasa", "sino": "Nutrición enteral por sonda nasogástrica si no tolera" },
+        { "si": "Sin mejoría a las 48-72 h", "entonces": "TC con contraste o RM para buscar necrosis", "sino": "Completar el manejo" },
+        { "paso": "Pancreatitis biliar leve: colecistectomía antes del alta" }
+      ],
+      "fuente": ["acg2024", "asge2019"],
+      "seccion": "Recomendaciones 3-11 y conceptos clave 10-23 (ACG); Recomendación 2 (ASGE)"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Aun en la forma leve, vigilar la aparición de falla orgánica durante las primeras 48 h desde el ingreso.",
+        "No controlar amilasa ni lipasa: no se relacionan con severidad, pronóstico ni con la decisión de realimentar o dar el alta.",
+        "Hipertrigliceridemia sospechada: repetir triglicéridos en ayunas 1 mes después del alta (el suero lechoso aparece en hasta 20% de las pancreatitis).",
+        "Sin causa evidente: ecografía y triglicéridos ambulatorios; luego endosonografía y/o RM. No hacer CPRE diagnóstica de rutina. Mayores de 40 años: descartar tumor pancreático.",
+        "La pancreatitis recurre en 20-29%; tratar la causa (alcohol, cálculos). Tras un segundo episodio sin causa, en pacientes aptos, se sugiere colecistectomía.",
+        "Necrosis en paciente estable: diferir cualquier intervención idealmente 4 semanas para que se forme la pared; preferir técnicas mínimamente invasivas (enfoque escalonado, drenaje endoscópico o percutáneo). Muchas necrosis estériles no requieren intervención.",
+        "Los pacientes con esfinterotomía biliar igual deben ir a colecistectomía según edad y comorbilidad."
+      ],
+      "fuente": "acg2024",
+      "seccion": "Etiology of AP; Key concepts 8, 22 y 23; The role of surgery in AP"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "gastro-pancreatitis-aguda-01",
+      "enunciado": "Hombre de 45 años consulta por dolor epigástrico constante, irradiado al dorso, de 8 horas de evolución. Lipasa sérica 4 veces el límite superior normal. Sensibilidad epigástrica sin signos peritoneales. ¿Qué se requiere para establecer el diagnóstico de pancreatitis aguda?",
+      "alternativas": [
+        { "texto": "TC de abdomen con contraste que muestre inflamación pancreática", "explicacion": "Con dolor típico y lipasa >3 veces el límite ya cumple 2 de 3 criterios; la TC se reserva para diagnóstico dudoso." },
+        { "texto": "Nada más: cumple dos de los tres criterios", "explicacion": "Correcta. Dolor compatible y lipasa >3 veces el límite normal bastan para el diagnóstico." },
+        { "texto": "Amilasa sérica también mayor de 3 veces el límite normal", "explicacion": "Basta una de las dos enzimas; la lipasa es preferible a la amilasa." },
+        { "texto": "Ecografía que muestre un páncreas aumentado de tamaño", "explicacion": "La ecografía se pide para buscar cálculos (etiología), no para confirmar el diagnóstico." },
+        { "texto": "Lipasa mayor de 5 veces el límite normal", "explicacion": "El umbral diagnóstico habitual es >3 veces el límite superior normal." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Diagnosis (Summary of evidence)",
+        "respaldo": "El diagnóstico se establece con 2 de 3 criterios: dolor abdominal compatible, amilasa y/o lipasa mayor de 3 veces el límite superior normal, e imagen característica. La lipasa es preferible.",
+        "cita": "The diagnosis of AP most often is established by identification of 2 of the 3 following criteria",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Pancreatitis aguda = 2 de 3: dolor compatible, lipasa o amilasa >3 veces el límite e imagen característica."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-02",
+      "enunciado": "Mujer de 60 años con pancreatitis aguda alcohólica. Al ingreso tiene creatinina de 2,4 mg/dL, que se normaliza a las 30 horas con hidratación. La TC al quinto día muestra una colección peripancreática aguda, sin necrosis. Según la clasificación de Atlanta revisada, la pancreatitis es:",
+      "alternativas": [
+        { "texto": "Leve, porque la falla renal se resolvió", "explicacion": "La leve no tiene falla orgánica ni complicaciones locales; aquí hubo ambas." },
+        { "texto": "Severa, porque hubo falla orgánica", "explicacion": "La severa exige falla orgánica persistente, más de 48 h; esta duró 30 h." },
+        { "texto": "Leve, porque no hay necrosis", "explicacion": "La colección peripancreática aguda es una complicación local aunque no haya necrosis." },
+        { "texto": "Moderadamente severa", "explicacion": "Correcta. Falla orgánica transitoria (<48 h) y una complicación local definen la forma moderadamente severa." },
+        { "texto": "Severa, por la colección peripancreática", "explicacion": "Las complicaciones locales definen la forma moderadamente severa; la severa depende de la falla orgánica persistente." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "atlanta2013",
+        "seccion": "Resumen (Results)",
+        "respaldo": "La forma moderadamente severa se define por falla orgánica transitoria, complicaciones locales o exacerbación de una comorbilidad; la severa, por falla orgánica persistente (>48 h).",
+        "cita": "Moderately severe acute pancreatitis is defined by the presence of transient organ failure, local complications or exacerbation of co-morbid disease",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/23100216/"
+      },
+      "puntoClave": "Atlanta: falla orgánica <48 h o complicación local = moderadamente severa; falla >48 h = severa."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-03",
+      "enunciado": "Mujer de 38 años, 65 kg, con pancreatitis aguda biliar de 6 horas de evolución. PA 124/78 mmHg, FC 84 lpm, mucosas húmedas, hematocrito 39%, BUN 14 mg/dL. Según la guía ACG 2024, ¿cuál es la hidratación inicial más adecuada?",
+      "alternativas": [
+        { "texto": "Ringer lactato, sin superar 1,5 mL/kg/h al inicio", "explicacion": "Correcta. Sin hipovolemia, la ACG indica una velocidad inicial de no más de 1,5 mL/kg/h con Ringer lactato." },
+        { "texto": "Suero fisiológico 0,9% a 1,5 mL/kg/h", "explicacion": "La ACG sugiere Ringer lactato sobre suero fisiológico, que en grandes volúmenes causa acidosis hiperclorémica." },
+        { "texto": "Ringer lactato en bolo de 20 mL/kg y luego 3 mL/kg/h por 48 h", "explicacion": "Es hidratación agresiva: produce más sobrecarga de volumen sin mayor beneficio, y más allá de 24 h puede dañar." },
+        { "texto": "Suero glucosado al 5% a 100 mL/h", "explicacion": "No es un cristaloide isotónico adecuado para reanimar." },
+        { "texto": "Bolo de Ringer lactato de 10 mL/kg y luego 1,5 mL/kg/h", "explicacion": "El bolo de 10 mL/kg se reserva para pacientes con hipovolemia; esta paciente no la tiene." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Initial management, recomendaciones 3 y 4",
+        "respaldo": "Se sugiere hidratación moderadamente agresiva con Ringer lactato. Sin evidencia de hipovolemia, la velocidad inicial no debe superar 1,5 mL/kg/h; con hipovolemia se da un bolo de 10 mL/kg.",
+        "cita": "an initial resuscitation rate of no more than 1.5 mL/kg of body weight per hour should be administered",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Sin hipovolemia: Ringer lactato a ≤1,5 mL/kg/h; con hipovolemia, bolo de 10 mL/kg."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-04",
+      "enunciado": "Hombre de 52 años en el cuarto día de una pancreatitis aguda severa, con necrosis del 40% de la glándula en la TC. Está febril (38,3 °C) y taquicárdico; hemocultivos, urocultivo y radiografía de tórax negativos, sin foco infeccioso evidente. ¿Cuál es la conducta más adecuada respecto a los antibióticos?",
+      "alternativas": [
+        { "texto": "Imipenem profiláctico por 14 días por la extensión de la necrosis", "explicacion": "La ACG sugiere no usar antibióticos profilácticos en la pancreatitis severa, aunque la necrosis sea extensa." },
+        { "texto": "Punción con aguja fina guiada por TC de la necrosis", "explicacion": "La ACG sugiere no hacer punción con aguja fina ante sospecha de necrosis infectada." },
+        { "texto": "Meropenem asociado a fluconazol", "explicacion": "No hay indicación de antibióticos, y los antifúngicos de rutina tampoco se requieren." },
+        { "texto": "Necrosectomía precoz por vía mínimamente invasiva", "explicacion": "En el paciente estable la intervención sobre la necrosis se difiere idealmente 4 semanas." },
+        { "texto": "Sin antibióticos: la fiebre precoz puede ser solo SIRS", "explicacion": "Correcta. El SIRS precoz se confunde con sepsis; sin infección demostrada no se dan antibióticos profilácticos." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "The role of antibiotics in AP, recomendación 8 y conceptos clave 15 y 17",
+        "respaldo": "Se sugiere no usar antibióticos profilácticos en la pancreatitis severa ni en la necrosis estéril. El SIRS precoz puede ser indistinguible de una sepsis; si los cultivos son negativos y no hay foco, los antibióticos se suspenden.",
+        "cita": "We suggest against prophylactic antibiotics in patients with severe AP",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Ni la pancreatitis severa ni la necrosis estéril son indicación de antibiótico profiláctico."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-05",
+      "enunciado": "Mujer de 47 años con pancreatitis aguda severa y necrosis, en UCI al quinto día. Persiste con dolor y náuseas y no tolera la vía oral. Ruidos intestinales presentes, sin íleo. ¿Qué soporte nutricional corresponde según la ACG?",
+      "alternativas": [
+        { "texto": "Nutrición parenteral total por vía central", "explicacion": "La parenteral se evita salvo que la vía enteral no sea posible, no se tolere o no cubra los requerimientos." },
+        { "texto": "Régimen cero hasta que se normalice la lipasa", "explicacion": "La lipasa no se sigue ni guía la realimentación, y el ayuno prolongado favorece la translocación bacteriana." },
+        { "texto": "Nutrición enteral por sonda nasogástrica", "explicacion": "Correcta. La enteral previene complicaciones infecciosas y la vía nasogástrica es tan segura y eficaz como la nasoyeyunal." },
+        { "texto": "Nutrición enteral obligatoria por sonda nasoyeyunal endoscópica", "explicacion": "Se prefiere la nasogástrica, más fácil de instalar y con seguridad y eficacia comparables." },
+        { "texto": "Nutrición parenteral asociada a enteral trófica", "explicacion": "La parenteral solo se agrega si la enteral no cubre los requerimientos; no es la primera opción." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Nutrition in AP, conceptos clave 18-20",
+        "respaldo": "La nutrición enteral parece prevenir infecciones en la forma moderadamente severa o severa; la parenteral se evita salvo que la enteral no sea posible o suficiente, y se prefiere la sonda nasogástrica a la nasoyeyunal.",
+        "cita": "Using a nasogastric rather than nasojejunal route for delivery of enteral feeding is preferred because of comparable safety and efficacy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Pancreatitis severa sin vía oral: enteral por sonda nasogástrica; parenteral solo si la enteral falla."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-06",
+      "enunciado": "Hombre de 63 años, sin consumo de alcohol, cursa su primer episodio de pancreatitis aguda leve. Dos ecografías abdominales no muestran cálculos; triglicéridos 160 mg/dL y calcio 9,2 mg/dL. Según la guía ACG, ¿qué causa debe considerarse especialmente?",
+      "alternativas": [
+        { "texto": "Páncreas divisum, que requiere esfinterotomía de la papila menor", "explicacion": "No está claro que cause pancreatitis, y su tratamiento endoscópico tiene alto riesgo de pancreatitis." },
+        { "texto": "Tumor pancreático, estudiado con TC de cortes finos o colangioRM", "explicacion": "Correcta. Sobre los 40 años sin causa establecida debe considerarse un tumor pancreático." },
+        { "texto": "Disfunción del esfínter de Oddi, que requiere manometría", "explicacion": "El ensayo EPISOD descartó el rol de la esfinterotomía en la disfunción tipo 2 y 3; no es la prioridad." },
+        { "texto": "Pancreatitis hereditaria, que requiere estudio genético", "explicacion": "El estudio genético se plantea cuando hay más de un familiar con enfermedad pancreática." },
+        { "texto": "Microlitiasis, que requiere CPRE diagnóstica", "explicacion": "La CPRE diagnóstica no se hace de rutina por su riesgo de pancreatitis; se prefieren endosonografía o RM." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Etiology of AP, concepto clave 3",
+        "respaldo": "En mayores de 40 años sin causa establecida debe considerarse un tumor pancreático; se requiere TC con contraste de cortes finos o RM/colangioRM.",
+        "cita": "In patients older than 40 years in whom an etiology is not established, a pancreatic tumor should be considered",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Pancreatitis sin causa en mayor de 40 años: descartar tumor pancreático."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-07",
+      "enunciado": "Según la guía ACG 2024, ¿cuándo está indicada la TC con contraste en un paciente con pancreatitis aguda?",
+      "alternativas": [
+        { "texto": "Al ingreso en todos los pacientes, para estimar la severidad", "explicacion": "No se recomienda la TC precoz de rutina para estimar severidad." },
+        { "texto": "A las 24 horas en todos los que tengan SIRS", "explicacion": "La necrosis suele aparecer después de 24-48 h; la TC precoz no define bien la severidad." },
+        { "texto": "Al ingreso si el BUN es mayor de 20 mg/dL", "explicacion": "El BUN elevado es un factor de riesgo, pero no indica TC precoz." },
+        { "texto": "Antes del alta, para descartar un pseudoquiste", "explicacion": "No es una indicación de TC según la guía." },
+        { "texto": "Si el diagnóstico es dudoso o no mejora a las 48-72 horas", "explicacion": "Correcta. La TC se reserva para diagnóstico incierto o falta de mejoría clínica en 48-72 h." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Diagnosis, concepto clave 1",
+        "respaldo": "No se sugiere la TC de rutina al ingreso para determinar severidad; se reserva para pacientes con diagnóstico poco claro o que no mejoran en las primeras 48-72 h de hospitalización e hidratación.",
+        "cita": "should be reserved for patients in whom the diagnosis is unclear or who fail to improve clinically",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "TC en pancreatitis: solo si el diagnóstico es dudoso o no hay mejoría a las 48-72 h."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-08",
+      "enunciado": "Mujer de 36 años con coledocolitiasis confirmada por endosonografía, bilirrubina normal y colédoco de 5 mm, irá a CPRE terapéutica y se considera de alto riesgo de pancreatitis post-CPRE. ¿Qué medida farmacológica tiene recomendación fuerte para prevenirla?",
+      "alternativas": [
+        { "texto": "Indometacina rectal 100 mg en torno a la CPRE", "explicacion": "Correcta. Es la única medida con recomendación fuerte y evidencia moderada en pacientes de alto riesgo." },
+        { "texto": "Antibiótico profiláctico antes de la CPRE", "explicacion": "No es una medida para prevenir la pancreatitis post-CPRE." },
+        { "texto": "Octreotide endovenoso durante el procedimiento", "explicacion": "No figura entre las medidas que la ACG recomienda para prevenir la pancreatitis post-CPRE." },
+        { "texto": "Ibuprofeno oral 400 mg el día previo", "explicacion": "La evidencia respalda la indometacina por vía rectal, en dosis única de 100 mg, alrededor del procedimiento." },
+        { "texto": "Suero fisiológico 3 L en las horas posteriores a la CPRE", "explicacion": "La hidratación que la guía respalda es con Ringer lactato durante y después de la CPRE, no con suero fisiológico, y no es una medida farmacológica con recomendación fuerte." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Preventing post-ERCP pancreatitis, recomendaciones 6 y 7",
+        "respaldo": "Se recomienda indometacina rectal para prevenir la pancreatitis post-CPRE en pacientes de alto riesgo (recomendación fuerte): una dosis de 100 mg antes o inmediatamente después del procedimiento. Se sugiere además stent pancreático en alto riesgo.",
+        "cita": "a single dose of 100 mg of rectal indomethacin before or immediately after ERCP will prevent PEP",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Prevención de pancreatitis post-CPRE en alto riesgo: indometacina rectal 100 mg (más stent pancreático)."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 58 años, derivada desde el servicio de urgencia con diagnóstico de pancreatitis aguda biliar de 20 horas de evolución. Temperatura 38,9 °C, PA 108/66 mmHg, ictérica. Lipasa 9 veces el límite normal, bilirrubina total 6,2 mg/dL, leucocitos 16.800/mm³. Ecografía: colelitiasis y colédoco de 11 mm con imagen de cálculo distal. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Hidratación, antibióticos y CPRE si no mejora en 72 horas", "explicacion": "Esperar 72 h es la conducta en la pancreatitis biliar sin colangitis; esta paciente tiene colangitis." },
+        { "texto": "ColangioRM para confirmar la coledocolitiasis", "explicacion": "La colangioRM se usa cuando no hay colangitis ni ictericia; aquí la indicación de CPRE ya es clara." },
+        { "texto": "Antibióticos y CPRE dentro de las primeras 24 horas", "explicacion": "Correcta. Fiebre, ictericia y cálculo coledociano indican colangitis: la CPRE precoz reduce morbilidad y mortalidad." },
+        { "texto": "Colecistectomía laparoscópica con colangiografía intraoperatoria", "explicacion": "La colecistectomía va después; primero hay que drenar la vía biliar infectada." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "ERCP in AP, concepto clave 13",
+        "respaldo": "En la pancreatitis complicada con colangitis, la CPRE precoz dentro de las primeras 24 h disminuye morbilidad y mortalidad. Sin colangitis se sugiere manejo médico en vez de CPRE precoz.",
+        "cita": "In patients with AP complicated by cholangitis, early ERCP within the first 24 hours has been shown to decrease morbidity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Pancreatitis biliar con colangitis: CPRE en las primeras 24 h."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 41 años, derivada desde medicina interna para definir conducta tras una pancreatitis aguda biliar leve. Al tercer día está sin dolor y tolera régimen blando. Bilirrubina total 0,8 mg/dL y GGT en descenso. Ecografía: colelitiasis múltiple, colédoco de 5 mm sin cálculos. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Colecistectomía laparoscópica antes del alta", "explicacion": "Correcta. En la pancreatitis biliar leve la colecistectomía se hace precozmente, idealmente en la misma hospitalización." },
+        { "texto": "Alta y colecistectomía electiva en 6 a 8 semanas", "explicacion": "Al diferirla, 18% de los pacientes se reinternó por eventos biliares, incluida pancreatitis recurrente." },
+        { "texto": "CPRE con esfinterotomía antes del alta", "explicacion": "Con bilirrubina normal no hay sospecha de cálculo persistente; la CPRE de rutina no corresponde." },
+        { "texto": "Alta con colangioRM ambulatoria", "explicacion": "La colangioRM de rutina es innecesaria y no reemplaza a la colecistectomía." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "The role of surgery in AP, concepto clave 21",
+        "respaldo": "Los pacientes con pancreatitis biliar leve deben ir a colecistectomía precoz, idealmente antes del alta. Entre quienes fueron dados de alta sin operarse, 18% se reinternó por eventos biliares.",
+        "cita": "Patients with mild acute biliary pancreatitis should undergo cholecystectomy early, preferably before discharge",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Pancreatitis biliar leve: colecistectomía en la misma hospitalización."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 60 años, derivado desde el consultorio, cursa el segundo día de una pancreatitis aguda leve de origen biliar. Afebril, anictérico, hemodinámicamente estable. Bilirrubina total 1,4 mg/dL, FA 210 U/L (VN <120), GGT 180 U/L (VN <50). Ecografía: colelitiasis y colédoco de 7 mm sin cálculos visibles. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "CPRE diagnóstica y eventualmente terapéutica", "explicacion": "Sin colangitis ni ictericia la CPRE diagnóstica se evita por su riesgo de pancreatitis." },
+        { "texto": "TC de abdomen con contraste", "explicacion": "No es el examen para buscar cálculos coledocianos y no se indica precozmente en la pancreatitis leve." },
+        { "texto": "Lipasa de control a las 24 horas", "explicacion": "La lipasa no se sigue en el tiempo: no informa severidad ni conducta." },
+        { "texto": "ColangioRM o endosonografía", "explicacion": "Correcta. Sin colangitis ni ictericia y con sospecha de cálculo coledociano, se estudia con colangioRM o endosonografía antes de la CPRE." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "ERCP in AP, concepto clave 14",
+        "respaldo": "Sin colangitis ni ictericia, si se sospecha un cálculo coledociano se usa colangioRM o endosonografía antes de la CPRE, y se evita la CPRE diagnóstica.",
+        "cita": "if a CBD stone is suspected, MRCP or EUS should be used to screen for the presence of CBD stones",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Sospecha de cálculo coledociano sin colangitis ni ictericia: colangioRM o endosonografía, no CPRE diagnóstica."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 50 años con pancreatitis aguda necrotizante, hospitalizado hace 18 días. Hemodinámicamente estable, sin falla orgánica, con fiebre de 38,5 °C y leucocitosis en ascenso. TC: colección necrótica peripancreática con burbujas de gas, sin pared bien definida. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Necrosectomía quirúrgica abierta de urgencia", "explicacion": "La cirugía urgente ya no se considera obligatoria en la necrosis infectada; la cirugía abierta tiene mayor mortalidad." },
+        { "texto": "Carbapenémico y diferir el drenaje hasta que se encapsule", "explicacion": "Correcta. El gas indica infección: antibióticos que penetren la necrosis y drenaje diferido idealmente más de 4 semanas." },
+        { "texto": "Punción guiada por TC antes de iniciar antibióticos", "explicacion": "La ACG sugiere no hacer punción con aguja fina; con gas en la necrosis la infección ya está demostrada." },
+        { "texto": "Drenaje endoscópico transgástrico inmediato", "explicacion": "Sin pared madura el drenaje se difiere; en el paciente estable se espera idealmente 4 semanas." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "The role of antibiotics in AP, concepto clave 16; The role of surgery in AP",
+        "respaldo": "En la necrosis infectada se usan antibióticos que penetren la necrosis (carbapenémicos, quinolonas, cefalosporinas, metronidazol) para diferir el drenaje más allá de 4 semanas; algunos pacientes evitan el drenaje. El gas en la necrosis demuestra infección.",
+        "cita": "antibiotics known to penetrate pancreatic necrosis should be used largely to delay surgical, endoscopic, and radiologic drainage",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Necrosis infectada estable: antibiótico que penetre la necrosis y drenaje diferido hasta que se encapsule."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "gastro-pancreatitis-aguda-e01",
+      "tipo": "vf",
+      "afirmacion": "En la pancreatitis aguda leve se sugiere iniciar la alimentación oral dentro de las primeras 24-48 horas, según tolerancia.",
+      "verdadero": true,
+      "explicacion": "Es preferible al régimen cero tradicional; no hay que esperar que bajen el dolor o las enzimas.",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Nutrition in AP, recomendación 10",
+        "respaldo": "En la pancreatitis leve se sugiere alimentación oral precoz (24-48 h) según tolerancia, en vez del régimen cero.",
+        "cita": "we suggest early oral feeding (within 24–48 hours) as tolerated by the patient",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Pancreatitis leve: vía oral en 24-48 h."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-e02",
+      "tipo": "vf",
+      "afirmacion": "Una vez hecho el diagnóstico, conviene medir la lipasa a diario para decidir cuándo realimentar.",
+      "verdadero": false,
+      "explicacion": "No hay razón para seguir amilasa ni lipasa: no se relacionan con severidad, pronóstico ni con la decisión de realimentar o dar el alta.",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Diagnosis (Summary of evidence)",
+        "respaldo": "Establecido el diagnóstico, no se justifica seguir la amilasa o la lipasa porque no se relacionan con severidad, pronóstico ni con la decisión de realimentar o dar el alta.",
+        "cita": "there is no reason to follow the serum amylase or lipase because there is no relationship to severity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Las enzimas sirven para diagnosticar, no para seguir la evolución."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-e03",
+      "tipo": "vf",
+      "afirmacion": "En la pancreatitis leve se puede partir con dieta sólida baja en grasa, sin pasar primero por líquidos claros.",
+      "verdadero": true,
+      "explicacion": "La dieta sólida baja en grasa es segura, aporta más calorías y acorta la estadía.",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Nutrition in AP, recomendación 11",
+        "respaldo": "Se sugiere iniciar con dieta sólida baja en grasa en vez de avanzar escalonadamente de líquidos a sólidos.",
+        "cita": "we suggest initial oral feeding with low-fat solid diet rather than a stepwise liquid to solid approach",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Realimentación: dieta sólida baja en grasa desde el inicio."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-e04",
+      "tipo": "vf",
+      "afirmacion": "En la pancreatitis severa predicha, iniciar la nutrición enteral por sonda en las primeras 24 horas reduce las infecciones.",
+      "verdadero": false,
+      "explicacion": "En el ensayo de Bakker la alimentación por sonda en las primeras 24 h no redujo infecciones (25% vs 26%) frente a la alimentación a demanda.",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Nutrition in those with moderately severe and severe AP",
+        "respaldo": "Estudios recientes sugieren que iniciar la alimentación enteral en las primeras 24 h no es beneficioso: no redujo infecciones ni mortalidad frente a alimentación a demanda.",
+        "cita": "early enteral tube feeding within 24 hours did not reduce the rate of infection",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Enteral sí en la forma severa, pero sin beneficio demostrado de iniciarla en las primeras 24 h."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-e05",
+      "tipo": "cifra",
+      "texto": "El umbral de triglicéridos para atribuirles una pancreatitis aguda es de ___ mg/dL.",
+      "correcta": "1.000",
+      "distractores": ["500", "200", "2.000"],
+      "explicacion": "Se piden triglicéridos cuando no hay cálculos ni consumo importante de alcohol; si se sospecha, se repiten en ayunas 1 mes después del alta.",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Etiology of AP, concepto clave 2",
+        "respaldo": "Los triglicéridos deben superar 1.000 mg/dL para considerarse la causa de la pancreatitis.",
+        "cita": "Serum TG should rise above 1,000 mg/dL to be considered the cause of AP",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Pancreatitis por hipertrigliceridemia: triglicéridos >1.000 mg/dL."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-e06",
+      "tipo": "cifra",
+      "texto": "En la pancreatitis aguda con hipovolemia, la ACG indica un bolo inicial de ___ mL/kg.",
+      "correcta": "10",
+      "distractores": ["20", "30", "5"],
+      "explicacion": "Sin hipovolemia no se da bolo y la velocidad inicial no supera 1,5 mL/kg/h.",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Initial management (Summary of evidence)",
+        "respaldo": "En pacientes con hipovolemia se administra un bolo de 10 mL/kg; sin hipovolemia, no más de 1,5 mL/kg/h al inicio.",
+        "cita": "in patients with hypovolemia, clinicians should administer a bolus of 10 mL/kg",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Hipovolemia: bolo de 10 mL/kg de Ringer lactato."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-e07",
+      "tipo": "cifra",
+      "texto": "El umbral de duración de la falla orgánica que separa la pancreatitis severa de la moderadamente severa es de ___ horas.",
+      "correcta": "48",
+      "distractores": ["24", "72", "96"],
+      "explicacion": "Si la falla orgánica se resuelve antes de 48 h es transitoria, y la pancreatitis es moderadamente severa.",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Initial assessment and risk stratification: Definition of severe AP",
+        "respaldo": "La pancreatitis severa se define por falla orgánica persistente, que no se resuelve en 48 h, y/o muerte.",
+        "cita": "Severe AP is defined by the presence of persistent organ failure (fails to resolve within 48 hours)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Severa = falla orgánica >48 h."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada definición de la guía ACG con su umbral.",
+      "pares": [
+        ["Shock", "PAS <90 mmHg"],
+        ["Insuficiencia pulmonar", "PaO2 <60 mmHg"],
+        ["Falla renal", "Creatinina >2 mg/dL tras hidratar"],
+        ["Necrosis pancreática", ">3 cm o >30% del páncreas"]
+      ],
+      "explicacion": "Las tres primeras definen falla orgánica en términos clínicos (equivalen a Marshall modificado ≥2); la necrosis es parénquima no viable de ese tamaño.",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Definition of severe AP",
+        "respaldo": "La falla orgánica se define como shock (PAS <90 mmHg), insuficiencia pulmonar (PaO2 <60 mmHg) o falla renal (creatinina >2 mg/dL tras rehidratar). La necrosis es parénquima no viable >3 cm o >30% del páncreas.",
+        "cita": "Organ failure is defined in simple clinical terms as shock (systolic blood pressure less than 90 mm Hg)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Falla orgánica: PAS <90, PaO2 <60 o creatinina >2 tras hidratar."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada factor de riesgo de pancreatitis severa con el umbral de la tabla 4 de la ACG.",
+      "pares": [
+        ["Edad", ">55 años"],
+        ["Índice de masa corporal", ">30 kg/m²"],
+        ["BUN", ">20 mg/dL"],
+        ["Hematocrito", ">44%"]
+      ],
+      "explicacion": "El BUN y el hematocrito en alza también son factores de riesgo; reflejan hemoconcentración e hipovolemia.",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Concepto clave 9 y Tabla 4",
+        "respaldo": "Los factores de riesgo de enfermedad severa incluyen BUN y hematocrito elevados, obesidad, comorbilidad y SIRS; la tabla 4 fija edad >55, IMC >30, BUN >20 y hematocrito >44.",
+        "cita": "Risk factors of the development of severe disease (Table 4) include elevated blood urea nitrogen (BUN), hematocrit (HCT)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Riesgo de severidad: edad >55, IMC >30, BUN >20, hematocrito >44 y SIRS."
+    },
+    {
+      "id": "gastro-pancreatitis-aguda-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el estudio etiológico de una pancreatitis aguda según la guía ACG.",
+      "pasos": [
+        "Ecografía abdominal en busca de colelitiasis",
+        "Sin cálculos ni alcohol: medir triglicéridos",
+        "Sin causa: repetir ecografía y triglicéridos ambulatorios",
+        "Endosonografía y/o RM",
+        "Segundo episodio sin causa: colecistectomía si es apto"
+      ],
+      "explicacion": "En mayores de 40 años sin causa se busca además un tumor pancreático; la CPRE diagnóstica no se hace de rutina.",
+      "fuente": {
+        "ref": "acg2024",
+        "seccion": "Etiology of AP, recomendaciones 1-2 y conceptos clave 2-4",
+        "respaldo": "Se sugiere ecografía en todos; triglicéridos si no hay cálculos ni alcohol; en la pancreatitis idiopática, repetir ecografía y triglicéridos y luego endosonografía o RM; tras un segundo episodio sin causa, colecistectomía en pacientes aptos.",
+        "cita": "Following a second episode of AP with no identifiable cause, in patients fit for surgery, we suggest performing a cholecystectomy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
+      },
+      "puntoClave": "Etiología: ecografía, triglicéridos, repetir, endosonografía/RM y colecistectomía tras recurrencia idiopática."
+    }
+  ],
+  "tarjetas": [
+    { "id": "gastro-pancreatitis-aguda-t01", "frente": "¿Causas más frecuentes de pancreatitis aguda?", "reverso": "Cálculos biliares (40-70%) y alcohol (25-35%).", "ref": "acg2024" },
+    { "id": "gastro-pancreatitis-aguda-t02", "frente": "¿Cuándo se llama necrosis pancreática?", "reverso": "Parénquima no viable de más de 3 cm o más del 30% del páncreas.", "ref": "acg2024" },
+    { "id": "gastro-pancreatitis-aguda-t03", "frente": "¿Cuánto volumen suele necesitarse en las primeras 24 horas?", "reverso": "3-4 L según IMC, más si hay hipovolemia, reevaluando con frecuencia.", "ref": "acg2024" },
+    { "id": "gastro-pancreatitis-aguda-t04", "frente": "¿CPRE en pancreatitis biliar sin colangitis?", "reverso": "No precoz: manejo médico (ACG, no en las primeras 72 h; ASGE, no urgente en <48 h).", "ref": "asge2019" },
+    { "id": "gastro-pancreatitis-aguda-t05", "frente": "¿Antibióticos que penetran la necrosis pancreática?", "reverso": "Carbapenémicos, quinolonas, cefalosporinas y metronidazol.", "ref": "acg2024" },
+    { "id": "gastro-pancreatitis-aguda-t06", "frente": "¿Cuánto esperar para intervenir una necrosis en paciente estable?", "reverso": "Idealmente 4 semanas, hasta que se forme la pared; preferir técnicas mínimamente invasivas.", "ref": "acg2024" },
+    { "id": "gastro-pancreatitis-aguda-t07", "frente": "¿Por qué Ringer lactato y no suero fisiológico?", "reverso": "El fisiológico (pH 5,5) causa acidosis hiperclorémica en grandes volúmenes; el Ringer redujo SIRS en ensayos.", "ref": "acg2024" },
+    { "id": "gastro-pancreatitis-aguda-t08", "frente": "¿Cuándo se reevalúa la hidratación inicial?", "reverso": "A intervalos frecuentes dentro de las primeras 6 h y durante 24-48 h, buscando que baje el BUN.", "ref": "acg2024" }
+  ]
+}

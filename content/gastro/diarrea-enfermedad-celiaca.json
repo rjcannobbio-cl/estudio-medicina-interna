@@ -1,0 +1,874 @@
+{
+  "id": "gastro-diarrea-enfermedad-celiaca",
+  "especialidad": "Gastroenterología",
+  "tema": "Diarrea aguda y crónica, y enfermedad celíaca",
+  "orden": 12,
+  "fuentes": [
+    {
+      "id": "acg2016",
+      "sociedad": "ACG",
+      "guia": "ACG Clinical Guideline: Diagnosis, Treatment, and Prevention of Acute Diarrheal Infections in Adults (Riddle MS et al., Am J Gastroenterol 2016;111(5):602-622)",
+      "anio": 2016,
+      "url": "https://doi.org/10.1038/ajg.2016.126"
+    },
+    {
+      "id": "idsa2017",
+      "sociedad": "IDSA",
+      "guia": "2017 IDSA Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea (Shane AL et al., Clin Infect Dis 2017;65(12):e45-e80)",
+      "anio": 2017,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850553/"
+    },
+    {
+      "id": "bsg2018",
+      "sociedad": "BSG",
+      "guia": "Guidelines for the investigation of chronic diarrhoea in adults: British Society of Gastroenterology, 3rd edition (Arasaradnam RP et al., Gut 2018;67(8):1380-1399)",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6204957/"
+    },
+    {
+      "id": "ueg2021",
+      "sociedad": "UEG / EMCG",
+      "guia": "European guidelines on microscopic colitis: UEG and European Microscopic Colitis Group statements and recommendations (Miehlke S et al., United European Gastroenterol J 2021;9(1):13-37)",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8259259/"
+    },
+    {
+      "id": "acg2023",
+      "sociedad": "ACG",
+      "guia": "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease (Rubio-Tapia A et al., Am J Gastroenterol 2023;118(1):59-76)",
+      "anio": 2023,
+      "url": "https://doi.org/10.14309/ajg.0000000000002075"
+    },
+    {
+      "id": "esscd2019",
+      "sociedad": "ESsCD",
+      "guia": "European Society for the Study of Coeliac Disease (ESsCD) guideline for coeliac disease and other gluten-related disorders (Al-Toma A et al., United European Gastroenterol J 2019;7(5):583-613)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6545713/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Por duración, la diarrea es aguda si dura menos de 14 días, persistente entre 14 y 30 días y crónica si supera las 4 semanas. La aguda del adulto inmunocompetente suele ser viral (norovirus, rotavirus, adenovirus) y autolimitada; las bacterias invasoras (Shigella, Campylobacter, Salmonella, E. coli productora de toxina Shiga o STEC) producen fiebre, dolor y disentería. La crónica tiene causas inflamatorias (EII, colitis microscópica), malabsortivas (enfermedad celíaca, insuficiencia pancreática, sobrecrecimiento bacteriano, malabsorción de lactosa), diarrea por ácidos biliares, síndrome de intestino irritable y cáncer colorrectal. La enfermedad celíaca es una enteropatía inmunomediada por el gluten en portadores de HLA-DQ2 (90-95%) o DQ8: el HLA es necesario pero no suficiente. Produce linfocitosis intraepitelial y atrofia vellositaria duodenal, con malabsorción de hierro, folato y calcio. La infección por Clostridioides difficile se revisa en Infectología.",
+      "esquema": [
+        "Gatillo: virus (la mayoría de las agudas), bacteria invasora, gluten en portadores de HLA-DQ2/DQ8, ácidos biliares o fármacos",
+        "Mecanismo: secreción, inflamación de la mucosa o malabsorción por atrofia vellositaria",
+        "Consecuencia: deshidratación, disentería, ferropenia, déficit de folato y vitamina D, baja masa ósea"
+      ],
+      "fuente": [
+        "acg2016",
+        "bsg2018",
+        "esscd2019"
+      ],
+      "seccion": "ACG 2016: Definitions y Epidemiology; BSG 2018: Definition; ESsCD 2019: Genetics"
+    },
+    "diagnostico": {
+      "puntos": [
+        "La mayoría de las diarreas agudas del inmunocompetente son breves y no requieren estudio.",
+        "Estudiar las deposiciones (Salmonella, Shigella, Campylobacter, Yersinia, C. difficile y STEC) si hay fiebre, sangre o mucus, dolor abdominal intenso o signos de sepsis (IDSA). La ACG agrega la disentería, el cuadro moderado a grave y la duración mayor de 7 días.",
+        "Los leucocitos fecales y la lactoferrina no sirven para establecer la causa de una diarrea infecciosa aguda.",
+        "Diarrea tras antibióticos o asociada a la atención de salud: considerar C. difficile (se desarrolla en Infectología).",
+        "Diarrea persistente (14-30 días) con estudio de deposiciones negativo: la ACG no recomienda serologías ni endoscopía de rutina. La IDSA pide considerar EII, síndrome de intestino irritable postinfeccioso e intolerancia a la lactosa.",
+        "Celíaca: buscarla ante malabsorción (diarrea crónica con baja de peso, esteatorrea, distensión), ferropenia inexplicada, alza inexplicada de transaminasas, diabetes tipo 1 y en familiares de primer grado (ESsCD; en el adulto con diabetes tipo 1, la ADA la busca solo ante sospecha clínica). Se recomienda búsqueda de casos, no tamizaje poblacional.",
+        "El diagnóstico de celíaca combina clínica, serología positiva y biopsia duodenal con atrofia vellositaria. La linfocitosis intraepitelial sin atrofia (Marsh 1, ≥25 linfocitos por 100 enterocitos) no es específica.",
+        "Colitis microscópica: diarrea acuosa crónica sin sangre, con urgencia y deposiciones nocturnas. Es más frecuente en mujeres y fumadores, y se asocia a IBP, AINE e ISRS. Se diagnostica por histología."
+      ],
+      "fuente": [
+        "idsa2017",
+        "acg2016",
+        "esscd2019",
+        "acg2023",
+        "ueg2021"
+      ],
+      "seccion": "IDSA 2017: recomendaciones de diagnóstico; ACG 2016: recomendaciones 2, 11 y 12; ESsCD 2019: indicaciones de estudio e histología; ACG 2023: recomendaciones 7A-7B; UEG 2021: Statements 1.4-3.1"
+    },
+    "estudio": {
+      "puntos": [
+        "Serología celíaca: anti-transglutaminasa IgA (anti-tTG IgA) más IgA total, siempre con dieta con gluten. Si hay déficit de IgA, usar pruebas IgG (anti-péptido de gliadina deaminada IgG o anti-tTG IgG). Los anticuerpos contra gliadina nativa no se recomiendan.",
+        "Endoscopía alta con biopsias duodenales aunque la mucosa se vea normal: ACG 2023, al menos 4 de duodeno distal y 1-2 del bulbo. Si la sospecha es alta, biopsiar aun con serología negativa.",
+        "HLA-DQ2/DQ8: un resultado negativo prácticamente excluye la celíaca. Útil si el paciente ya está sin gluten, si serología e histología no concuerdan o si hay Marsh 1 con serología negativa. Si es positivo en quien ya dejó el gluten, se ofrece prueba de provocación con gluten.",
+        "Diarrea crónica (BSG 2018): hemograma, serología celíaca y calprotectina fecal para excluir inflamación en menores de 40 años con sospecha de síndrome de intestino irritable. Colonoscopía con biopsias de colon derecho e izquierdo (no del recto) para buscar colitis microscópica.",
+        "Otras pruebas según sospecha: SeHCAT o 7α-hidroxi-4-colesten-3-ona para diarrea por ácidos biliares; elastasa fecal si se sospecha malabsorción de grasas; enteroRM o cápsula para el intestino delgado. En colitis microscópica se busca además la celíaca; la calprotectina no sirve para descartarla."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Indicación o hallazgo"
+        ],
+        "filas": [
+          [
+            "Estudio de deposiciones (incluye STEC y C. difficile)",
+            "Diarrea aguda con fiebre, sangre o mucus, dolor intenso o sepsis"
+          ],
+          [
+            "Hemocultivos",
+            "Sepsis, sospecha de fiebre entérica, inmunocomprometidos"
+          ],
+          [
+            "Leucocitos fecales o lactoferrina",
+            "No sirven para establecer la causa"
+          ],
+          [
+            "Anti-tTG IgA más IgA total",
+            "Tamizaje de celíaca, con dieta con gluten"
+          ],
+          [
+            "Anti-DGP IgG o anti-tTG IgG",
+            "Celíaca con déficit selectivo de IgA"
+          ],
+          [
+            "Endoscopía alta con biopsias duodenales y del bulbo",
+            "Atrofia vellositaria; biopsiar aunque la mucosa se vea normal"
+          ],
+          [
+            "HLA-DQ2/DQ8",
+            "Negativo excluye celíaca"
+          ],
+          [
+            "Colonoscopía con biopsias de colon derecho e izquierdo",
+            "Colitis microscópica"
+          ],
+          [
+            "SeHCAT o 7α-hidroxi-4-colesten-3-ona",
+            "Diarrea por ácidos biliares"
+          ],
+          [
+            "Elastasa fecal",
+            "Malabsorción de grasas"
+          ]
+        ]
+      },
+      "fuente": [
+        "esscd2019",
+        "acg2023",
+        "bsg2018",
+        "idsa2017",
+        "ueg2021"
+      ],
+      "seccion": "ESsCD 2019: serología, histología y HLA; ACG 2023: recomendación 1A; BSG 2018: resumen de recomendaciones; IDSA 2017: hemocultivos; UEG 2021: Recommendations 4.5-4.8"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Diarrea aguda: hidratación. La mayoría se repone con líquidos y sal por vía oral; en adultos mayores con diarrea grave se prefiere la solución de rehidratación oral balanceada.",
+        "Loperamida (ACG 2016): 4 mg al inicio y luego 2 mg tras cada deposición líquida, sin superar 8 mg/día. Según la IDSA se considera solo con el paciente hidratado y no en menores de 18 años. En diarreas bacterianas muy inflamatorias se ha asociado, rara vez, a dilatación tóxica del colon.",
+        "Antibiótico empírico: no en la mayoría de las diarreas acuosas sin viaje reciente, porque casi todas son virales. En inmunocompetentes con diarrea con sangre no se recomienda mientras se esperan los resultados, salvo en lactantes <3 meses, en pacientes con fiebre documentada, dolor y disentería sugerente de Shigella, y en viajeros con T ≥38,5 °C o sepsis. Considerarlo en inmunocomprometidos graves con diarrea con sangre.",
+        "Si se trata Campylobacter, se prefiere azitromicina por la resistencia a fluoroquinolonas.",
+        "STEC O157 u otra cepa productora de toxina Shiga 2: evitar los antibióticos.",
+        "Probióticos: la ACG 2016 no los recomienda en adultos, salvo en la diarrea asociada a antibióticos; la IDSA 2017 permite ofrecerlos (recomendación débil).",
+        "Celíaca: dieta sin gluten de por vida, con nutricionista experto. La avena sin gluten la tolera la mayoría, con vigilancia. Corregir los déficits (hierro, ácido fólico, vitamina D, B12). Vacuna antineumocócica si hay hipoesplenismo.",
+        "Colitis microscópica: suspender fármacos con relación temporal con la diarrea; budesonida oral para inducir y mantener. No usar mesalazina, prednisona ni probióticos.",
+        "Sospecha de sobrecrecimiento bacteriano: la BSG 2018 recomienda una prueba empírica con antibióticos, sin test de aire espirado de rutina."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Diarrea <14 días: hidratar y buscar sangre, fiebre, gravedad, inmunosupresión y viaje"
+        },
+        {
+          "si": "Fiebre, sangre o mucus, dolor intenso, sepsis, inmunosupresión o más de 7 días",
+          "entonces": "Estudio de deposiciones (incluye STEC y C. difficile)",
+          "sino": "Sin estudio: hidratación y loperamida si no hay disentería"
+        },
+        {
+          "si": "Disentería febril sugerente de Shigella, viajero con T ≥38,5 °C o sepsis, o inmunocomprometido grave",
+          "entonces": "Antibiótico empírico (azitromicina)",
+          "sino": "Sin antibiótico empírico; evitarlo si se confirma STEC"
+        },
+        {
+          "paso": "Más de 14 días sin causa: considerar EII, intestino irritable postinfeccioso e intolerancia a lactosa; más de 4 semanas: estudio de diarrea crónica"
+        }
+      ],
+      "fuente": [
+        "acg2016",
+        "idsa2017",
+        "esscd2019",
+        "ueg2021",
+        "bsg2018"
+      ],
+      "seccion": "ACG 2016: recomendaciones 5-10; IDSA 2017: recomendaciones 30 y siguientes; ESsCD 2019: tratamiento; UEG 2021: Recommendations 1.8, 5.1-5.11; BSG 2018: SIBO"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Celíaca: control regular de síntomas, adherencia y complicaciones. La adherencia se evalúa con anamnesis y serología, idealmente con nutricionista.",
+        "Una serología aún positiva tras 12 meses de dieta sin gluten sugiere ingesta continua de gluten.",
+        "Biopsia duodenal de control si no hay respuesta clínica o hay recaída pese a la dieta. La ACG 2023 permite considerarla en adultos asintomáticos tras 2 años de dieta.",
+        "Respuesta lenta: la causa más común es la ingesta de gluten (35-50%). Revisar el diagnóstico inicial, la serología, la dieta y repetir la biopsia.",
+        "Celíaca refractaria: síntomas de malabsorción con atrofia vellositaria pese a dieta estricta por más de 12 meses, sin otra causa ni linfoma. Distinguir tipo I y II con citometría de flujo de linfocitos T. La tipo II se maneja en centros de referencia con hematología; descartar linfoma T asociado a enteropatía.",
+        "Densitometría: al diagnóstico si hay malabsorción o alto riesgo de osteoporosis; en el resto, a más tardar a los 30-35 años y luego cada 5 años (cada 2-3 años si hay baja densidad, atrofia persistente o mala adherencia).",
+        "Verificar que se normalicen las alteraciones iniciales de laboratorio; la hipertransaminasemia por gluten se normaliza en más del 95% con dieta.",
+        "Colitis microscópica: no requiere control histológico ni vigilancia colonoscópica especial, porque no aumenta el riesgo de cáncer colorrectal."
+      ],
+      "fuente": [
+        "esscd2019",
+        "acg2023",
+        "ueg2021"
+      ],
+      "seccion": "ESsCD 2019: seguimiento y celíaca refractaria; ACG 2023: recomendación 2 y celíaca no respondedora; UEG 2021: Recommendations 1.9 y 4.6"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-01",
+      "enunciado": "Según la ACG 2016, ¿cómo se clasifica una diarrea de 3 semanas de evolución?",
+      "alternativas": [
+        {
+          "texto": "Aguda, porque dura menos de 30 días",
+          "explicacion": "La aguda dura menos de 14 días."
+        },
+        {
+          "texto": "Crónica, porque supera las 2 semanas",
+          "explicacion": "La crónica es la que dura más de un mes."
+        },
+        {
+          "texto": "Subaguda, entre 7 y 21 días",
+          "explicacion": "No es una categoría de la guía."
+        },
+        {
+          "texto": "Persistente, entre 14 y 30 días",
+          "explicacion": "Correcta. La persistente dura entre 14 y 30 días; la crónica, más de un mes."
+        },
+        {
+          "texto": "Recurrente, por superar los 14 días",
+          "explicacion": "No es una categoría de la guía."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "acg2016",
+        "seccion": "Definitions",
+        "respaldo": "La diarrea aguda dura menos de 14 días; la persistente, entre 14 y 30 días; y la crónica, más de un mes.",
+        "cita": "Persistent diarrhea is typically defined as diarrhea lasting between 14 and 30 days",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.1038/ajg.2016.126~acg-clinical-guideline-diagnosis-treatment-and-prevention-of"
+      },
+      "puntoClave": "Aguda <14 días, persistente 14-30 días, crónica más de 4 semanas."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-02",
+      "enunciado": "En un adulto con diarrea infecciosa aguda, ¿qué rol tienen los leucocitos fecales y la lactoferrina según la IDSA 2017?",
+      "alternativas": [
+        {
+          "texto": "No deben usarse para establecer la causa",
+          "explicacion": "Correcta. La IDSA recomienda no usarlos para establecer la etiología."
+        },
+        {
+          "texto": "Si son positivos, indican antibiótico empírico",
+          "explicacion": "La decisión de antibiótico depende de la clínica, no de estos exámenes."
+        },
+        {
+          "texto": "Reemplazan al coprocultivo en la disentería",
+          "explicacion": "En la disentería se buscan patógenos específicos, incluida STEC."
+        },
+        {
+          "texto": "Son necesarios antes de pedir un panel molecular",
+          "explicacion": "No son un paso previo del estudio."
+        },
+        {
+          "texto": "Distinguen la infección viral de la bacteriana",
+          "explicacion": "Rinden mal, son intermitentes y se degradan en el transporte."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Diagnosis: fecal leukocytes and lactoferrin",
+        "respaldo": "No se deben usar el examen de leucocitos fecales ni la lactoferrina fecal para establecer la causa de una diarrea infecciosa aguda.",
+        "cita": "Fecal leukocyte examination and stool lactoferrin detection should not be used to establish the cause of acute infectious diarrhea",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850553/"
+      },
+      "puntoClave": "Leucocitos fecales y lactoferrina: no sirven para buscar la causa."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-03",
+      "enunciado": "Según la ACG 2016, ¿cuál es la dosis de loperamida para un adulto con diarrea aguda sin disentería?",
+      "alternativas": [
+        {
+          "texto": "2 mg al inicio y 4 mg por deposición, máximo 16 mg/día",
+          "explicacion": "Las dosis están invertidas y el máximo de la ACG es 8 mg/día."
+        },
+        {
+          "texto": "4 mg cada 6 horas en horario fijo por 5 días",
+          "explicacion": "Se dosifica según las deposiciones, no en horario fijo, y no se usa más de 48 h."
+        },
+        {
+          "texto": "8 mg al inicio y 4 mg por deposición, máximo 16 mg/día",
+          "explicacion": "La dosis inicial es la mitad y el máximo de la ACG es 8 mg/día."
+        },
+        {
+          "texto": "2 mg cada 8 horas en horario fijo, máximo 6 mg/día",
+          "explicacion": "No corresponde al esquema de la guía."
+        },
+        {
+          "texto": "4 mg al inicio y 2 mg por deposición líquida, máximo 8 mg/día",
+          "explicacion": "Correcta. Es la dosis que indica la ACG 2016 para adultos."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "acg2016",
+        "seccion": "Antimotility agents",
+        "respaldo": "La dosis recomendada en adultos es 4 mg al inicio, luego 2 mg tras cada deposición acuosa, sin superar 8 mg al día.",
+        "cita": "The recommended dose of loperamide for therapy for adults with diarrhea is 4 mg initially followed by 2 mg",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.1038/ajg.2016.126~acg-clinical-guideline-diagnosis-treatment-and-prevention-of"
+      },
+      "puntoClave": "Loperamida: 4 mg y luego 2 mg por deposición líquida (ACG: máximo 8 mg/día)."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-04",
+      "enunciado": "Un paciente con disentería tiene coprocultivo positivo para Campylobacter y se decide tratarlo. ¿Qué antibiótico recomienda la ACG 2016?",
+      "alternativas": [
+        {
+          "texto": "Ciprofloxacino",
+          "explicacion": "La mayoría de los Campylobacter son resistentes a fluoroquinolonas."
+        },
+        {
+          "texto": "Cotrimoxazol",
+          "explicacion": "No es el tratamiento de elección para Campylobacter."
+        },
+        {
+          "texto": "Azitromicina",
+          "explicacion": "Correcta. Por la resistencia a fluoroquinolonas se recomiendan macrólidos como la azitromicina."
+        },
+        {
+          "texto": "Metronidazol",
+          "explicacion": "No tiene actividad útil contra Campylobacter."
+        },
+        {
+          "texto": "Amoxicilina",
+          "explicacion": "No es el tratamiento recomendado."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "acg2016",
+        "seccion": "Antibiotic therapy",
+        "respaldo": "La mayoría de los Campylobacter son resistentes a fluoroquinolonas, por lo que se recomienda tratar con macrólidos como la azitromicina.",
+        "cita": "most Campylobacter are fluoroquinolone resistant and the use of macrolides such as azithromycin for treatment is recommended",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.1038/ajg.2016.126~acg-clinical-guideline-diagnosis-treatment-and-prevention-of"
+      },
+      "puntoClave": "Campylobacter: azitromicina, por resistencia a fluoroquinolonas."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-05",
+      "enunciado": "Mujer de 29 años con diarrea con sangre y coprocultivo con E. coli O157 productora de toxina Shiga 2. ¿Qué indica la IDSA 2017 respecto de los antibióticos?",
+      "alternativas": [
+        {
+          "texto": "Azitromicina por 3 días",
+          "explicacion": "Los antibióticos se deben evitar en STEC productora de toxina Shiga 2."
+        },
+        {
+          "texto": "Ciprofloxacino por 5 días",
+          "explicacion": "Los antibióticos se deben evitar en STEC productora de toxina Shiga 2."
+        },
+        {
+          "texto": "Evitar los antibióticos",
+          "explicacion": "Correcta. La IDSA recomienda evitar los antibióticos en STEC O157 y otras productoras de toxina Shiga 2."
+        },
+        {
+          "texto": "Antibiótico solo si tiene fiebre",
+          "explicacion": "La recomendación de evitarlos no depende de la fiebre."
+        },
+        {
+          "texto": "Antibiótico más loperamida",
+          "explicacion": "Ambos están desaconsejados en una diarrea inflamatoria por STEC."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Treatment: STEC",
+        "respaldo": "Se debe evitar el tratamiento antimicrobiano en infecciones por STEC O157 y otras STEC que producen toxina Shiga 2, o cuando el genotipo de la toxina es desconocido.",
+        "cita": "Antimicrobial therapy for people with infections attributed to STEC O157 and other STEC that produce Shiga toxin 2",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850553/"
+      },
+      "puntoClave": "STEC productora de toxina Shiga 2: no dar antibióticos."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-06",
+      "enunciado": "Al solicitar anti-transglutaminasa IgA para estudiar enfermedad celíaca, ¿qué examen se debe pedir junto con ella según la ESsCD 2019?",
+      "alternativas": [
+        {
+          "texto": "Anticuerpos antigliadina nativa",
+          "explicacion": "No se recomiendan para la detección primaria."
+        },
+        {
+          "texto": "HLA-DQ2/DQ8",
+          "explicacion": "No es parte del tamizaje inicial; se usa en situaciones específicas."
+        },
+        {
+          "texto": "Calprotectina fecal",
+          "explicacion": "Mide inflamación colónica, no sirve para la celíaca."
+        },
+        {
+          "texto": "IgA total",
+          "explicacion": "Correcta. Se mide junto con la serología para saber si la IgA es suficiente para interpretarla."
+        },
+        {
+          "texto": "Anticuerpos antiendomisio IgG",
+          "explicacion": "No es el examen que acompaña al tamizaje inicial."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "esscd2019",
+        "seccion": "Serology, recomendación 2",
+        "respaldo": "Se debe medir la IgA total junto con la serología para determinar si los niveles de IgA son suficientes.",
+        "cita": "Total IgA level needs to be measured concurrently with serology testing to determine whether IgA levels are sufficient",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6545713/"
+      },
+      "puntoClave": "Anti-tTG IgA siempre con IgA total."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-07",
+      "enunciado": "Según la ACG 2023, ¿qué biopsias se deben tomar en la endoscopía de un adulto con serología celíaca positiva?",
+      "alternativas": [
+        {
+          "texto": "Dos biopsias de duodeno distal",
+          "explicacion": "El rendimiento aumenta con 4 o más muestras."
+        },
+        {
+          "texto": "Solo biopsias de zonas con mucosa alterada",
+          "explicacion": "Se biopsia aunque la mucosa se vea normal, porque las lesiones son parcheadas."
+        },
+        {
+          "texto": "Biopsias gástricas y del bulbo",
+          "explicacion": "Las gástricas no confirman celíaca."
+        },
+        {
+          "texto": "Una biopsia del bulbo",
+          "explicacion": "Es insuficiente; se necesitan además biopsias de duodeno distal."
+        },
+        {
+          "texto": "1 o 2 del bulbo y al menos 4 de duodeno distal",
+          "explicacion": "Correcta. Es la recomendación de la ACG para aumentar el rendimiento diagnóstico."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "acg2023",
+        "seccion": "Recomendación 1A",
+        "respaldo": "Se recomiendan múltiples biopsias de duodeno, incluidas 1 o 2 del bulbo y al menos 4 del duodeno posbulbar.",
+        "cita": "We recommend multiple biopsies of the duodenum including 1 or 2 specimens from the bulb",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000002075~american-college-of-gastroenterology-guidelines-update"
+      },
+      "puntoClave": "Celíaca: 1-2 biopsias del bulbo y ≥4 de duodeno distal."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-08",
+      "enunciado": "Paciente con enfermedad celíaca confirmada que sigue con síntomas tras 6 meses de dieta sin gluten. Según la ESsCD 2019, ¿cuál es la causa más frecuente?",
+      "alternativas": [
+        {
+          "texto": "Celíaca refractaria tipo II",
+          "explicacion": "Es rara y exige más de 12 meses de dieta estricta."
+        },
+        {
+          "texto": "Ingesta de gluten persistente",
+          "explicacion": "Correcta. La ingesta de gluten, voluntaria o inadvertida, explica 35-50% de las respuestas lentas."
+        },
+        {
+          "texto": "Linfoma T asociado a enteropatía",
+          "explicacion": "Es una complicación grave pero poco frecuente."
+        },
+        {
+          "texto": "Colitis microscópica asociada",
+          "explicacion": "Es una causa posible, pero menos frecuente que la ingesta de gluten."
+        },
+        {
+          "texto": "Insuficiencia pancreática exocrina",
+          "explicacion": "Es una causa posible, pero menos frecuente que la ingesta de gluten."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "esscd2019",
+        "seccion": "Slow responders and refractory CD",
+        "respaldo": "En la celíaca confirmada, la ingesta de gluten voluntaria o inadvertida es la causa más común de respuesta lenta, presente en 35-50% de los casos.",
+        "cita": "the ingestion of gluten, either purposeful or inadvertent, is the most common cause of slow-response",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6545713/"
+      },
+      "puntoClave": "Celíaca que no responde: primero buscar ingesta de gluten."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 38 años derivada desde el consultorio por anemia ferropénica sin sangrado evidente y distensión abdominal de un año. Come pan y fideos a diario. Hb 10,2 g/dL, ferritina 6 ng/mL. Anti-transglutaminasa IgA negativa; IgA total <7 mg/dL (VN: 70-400). ¿Qué examen solicita?",
+      "alternativas": [
+        {
+          "texto": "Antiendomisio IgA",
+          "explicacion": "Con déficit de IgA, cualquier prueba IgA será falsamente negativa."
+        },
+        {
+          "texto": "Anti-tTG IgG o anti-DGP IgG",
+          "explicacion": "Correcta. En el déficit selectivo de IgA se usan pruebas basadas en IgG: anti-transglutaminasa IgG o anti-péptido de gliadina deaminada (DGP) IgG."
+        },
+        {
+          "texto": "Repetir anti-tTG IgA en 6 meses",
+          "explicacion": "Seguirá negativa por el déficit de IgA."
+        },
+        {
+          "texto": "Anticuerpos antigliadina nativa IgG",
+          "explicacion": "Los anticuerpos contra gliadina nativa no se recomiendan para detectar celíaca."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "esscd2019",
+        "seccion": "Serology, recomendación 3",
+        "respaldo": "En pacientes con déficit selectivo de IgA total se deben usar pruebas basadas en IgG (anti-DGP IgG o anti-TG2 IgG) al diagnóstico y en el seguimiento.",
+        "cita": "In patients with selective total IgA-deficiency, IgG-based testing (IgG-DGPs or IgG-TG2) should be performed at diagnosis and follow-up.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6545713/"
+      },
+      "puntoClave": "Déficit de IgA: serología celíaca basada en IgG."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 45 años consulta por distensión y deposiciones blandas. Hace 4 meses dejó el gluten por su cuenta y mejoró. No se estudió antes de iniciar la dieta. Hoy anti-tTG IgA negativa con IgA total normal. Hermana con celíaca confirmada por biopsia. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Diagnosticar celíaca por la respuesta clínica a la dieta",
+          "explicacion": "La mejoría con la dieta tiene muy bajo valor predictivo y no sirve para diagnosticar."
+        },
+        {
+          "texto": "Descartar celíaca por la serología negativa",
+          "explicacion": "Sin gluten, la serología puede negativizarse; no la descarta."
+        },
+        {
+          "texto": "Solicitar HLA-DQ2/DQ8 y, si es positivo, provocación con gluten",
+          "explicacion": "Correcta. En quien ya inició la dieta, el HLA negativo excluye y el positivo permite ofrecer provocación con gluten."
+        },
+        {
+          "texto": "Endoscopía con biopsias duodenales manteniendo la dieta",
+          "explicacion": "Sin gluten la histología puede normalizarse y dar un falso negativo."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "acg2023",
+        "seccion": "HLA testing and gluten challenge",
+        "respaldo": "El estudio de HLA es central en quienes iniciaron la dieta sin gluten antes de ser evaluados; si tienen un haplotipo compatible, se puede ofrecer una provocación con gluten.",
+        "cita": "testing is also central to the approach to CD testing for individuals who have already started a GFD",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.14309/ajg.0000000000002075~american-college-of-gastroenterology-guidelines-update"
+      },
+      "puntoClave": "Ya sin gluten: HLA-DQ2/DQ8; si es positivo, provocación con gluten antes de serología y biopsia."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 34 años, sano, sin viajes ni antibióticos recientes. Consulta por 2 días de 5 deposiciones diarias con estrías de sangre y dolor cólico leve. T 37,3 °C, FC 84/min, PA 124/78 mmHg, mucosas húmedas, abdomen blando. Hemograma normal. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Coprocultivo y ciprofloxacino empírico por 3 días",
+          "explicacion": "No cumple criterios de antibiótico empírico, y Campylobacter suele ser resistente a fluoroquinolonas."
+        },
+        {
+          "texto": "Azitromicina empírica y loperamida por 2 días",
+          "explicacion": "No cumple criterios de antibiótico empírico, y la loperamida no se usa en una diarrea con sangre por posible STEC."
+        },
+        {
+          "texto": "Colonoscopía precoz para descartar colitis por EII",
+          "explicacion": "Con 2 días de evolución corresponde primero el estudio infeccioso."
+        },
+        {
+          "texto": "Estudio de deposiciones con STEC, sin antibiótico",
+          "explicacion": "Correcta. La sangre obliga a buscar patógenos, pero sin fiebre, disentería ni sepsis no se indica antibiótico mientras se esperan los resultados."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Recomendación 30",
+        "respaldo": "En niños y adultos inmunocompetentes no se recomienda terapia antimicrobiana empírica para la diarrea con sangre mientras se esperan los resultados, salvo lactantes menores de 3 meses, pacientes con fiebre documentada y disentería sugerente de Shigella, o viajeros con fiebre ≥38,5 °C o sepsis.",
+        "cita": "In immunocompetent children and adults, empiric antimicrobial therapy for bloody diarrhea while waiting for results of investigations is not recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850553/"
+      },
+      "puntoClave": "Diarrea con sangre sin fiebre ni sepsis: estudiar (incluye STEC) sin antibiótico empírico."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 66 años con 4 meses de diarrea acuosa sin sangre, 6-8 veces al día y también de noche. La diarrea comenzó al iniciar lansoprazol y sertralina. Anti-tTG IgA negativa con IgA total normal, TSH normal y coprocultivo negativo. Se programa colonoscopía. ¿Qué solicita durante el examen?",
+      "alternativas": [
+        {
+          "texto": "Biopsias solo si la mucosa se ve alterada",
+          "explicacion": "En la colitis microscópica la mucosa suele verse normal; el diagnóstico es histológico."
+        },
+        {
+          "texto": "Biopsias rectales exclusivamente",
+          "explicacion": "La BSG recomienda biopsias de colon derecho e izquierdo, no rectales."
+        },
+        {
+          "texto": "Biopsias de colon derecho e izquierdo aunque la mucosa sea normal",
+          "explicacion": "Correcta. Es la forma de diagnosticar colitis microscópica, que es lo más probable en este caso."
+        },
+        {
+          "texto": "Biopsias de íleon terminal para buscar sobrecrecimiento bacteriano",
+          "explicacion": "El sobrecrecimiento bacteriano no se diagnostica con biopsias."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "bsg2018",
+        "seccion": "Summary of all recommendations: common disorders",
+        "respaldo": "Se recomienda colonoscopía con biopsias de colon derecho e izquierdo (no rectales) para excluir colitis microscópica.",
+        "cita": "We recommend colonoscopy with biopsies of right and left colon (not rectal) to exclude microscopic colitis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6204957/"
+      },
+      "puntoClave": "Colitis microscópica: biopsias de colon derecho e izquierdo aunque la mucosa sea normal."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-e01",
+      "tipo": "vf",
+      "afirmacion": "Un HLA-DQ2/DQ8 negativo ayuda a excluir la enfermedad celíaca.",
+      "verdadero": true,
+      "explicacion": "Verdadero: el HLA es necesario para la enfermedad, por lo que su ausencia prácticamente la excluye; un HLA positivo, en cambio, no la confirma.",
+      "fuente": {
+        "ref": "esscd2019",
+        "seccion": "Genetic testing",
+        "respaldo": "Un HLA negativo ayuda a excluir la posibilidad de enfermedad celíaca.",
+        "cita": "A negative HLA test is helpful to exclude the possibility of CD.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6545713/"
+      },
+      "puntoClave": "HLA-DQ2/DQ8: su valor está en el resultado negativo."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-e02",
+      "tipo": "vf",
+      "afirmacion": "En la diarrea acuosa aguda sin viaje internacional reciente se recomienda antibiótico empírico.",
+      "verdadero": false,
+      "explicacion": "Falso: en la mayoría de estos pacientes no se recomienda terapia empírica, porque la causa suele ser viral y autolimitada.",
+      "fuente": {
+        "ref": "idsa2017",
+        "seccion": "Treatment",
+        "respaldo": "En la mayoría de las personas con diarrea acuosa aguda y sin viaje internacional reciente no se recomienda terapia antimicrobiana empírica.",
+        "cita": "In most people with acute watery diarrhea and without recent international travel, empiric antimicrobial therapy is not recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5850553/"
+      },
+      "puntoClave": "Diarrea acuosa aguda sin viaje: sin antibiótico empírico."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-e03",
+      "tipo": "vf",
+      "afirmacion": "La mesalazina es una opción recomendada para inducir remisión en la colitis microscópica.",
+      "verdadero": false,
+      "explicacion": "Falso: la guía europea recomienda en contra de la mesalazina; el tratamiento de elección es la budesonida oral.",
+      "fuente": {
+        "ref": "ueg2021",
+        "seccion": "Recommendation 5.4",
+        "respaldo": "Se recomienda en contra de la mesalazina para inducir remisión en colitis microscópica; no hay estudios para mantención.",
+        "cita": "We recommend against treatment with mesalazine in patients with MC for induction of remission.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8259259/"
+      },
+      "puntoClave": "Colitis microscópica: budesonida sí, mesalazina no."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-e04",
+      "tipo": "vf",
+      "afirmacion": "Si la sospecha de celíaca es alta, se debe hacer biopsia duodenal aunque la serología sea negativa.",
+      "verdadero": true,
+      "explicacion": "Verdadero: existe la celíaca seronegativa, y con sospecha alta la biopsia sigue indicada.",
+      "fuente": {
+        "ref": "esscd2019",
+        "seccion": "Histology, recomendación 7",
+        "respaldo": "Si la sospecha de celíaca es alta, se debe realizar biopsia duodenal aunque la serología sea negativa.",
+        "cita": "If CD is highly suspected, duodenal biopsy should be done even if serology is negative.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6545713/"
+      },
+      "puntoClave": "Sospecha alta de celíaca: biopsiar aun con serología negativa."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-e05",
+      "tipo": "cifra",
+      "texto": "El umbral de duración con que la BSG define la diarrea crónica es de ___ semanas.",
+      "correcta": "4",
+      "distractores": [
+        "2",
+        "6",
+        "8"
+      ],
+      "explicacion": "La BSG la define como deposiciones Bristol 5 a 7 con mayor frecuencia por más de 4 semanas.",
+      "fuente": {
+        "ref": "bsg2018",
+        "seccion": "Definition",
+        "respaldo": "La diarrea crónica es la alteración persistente de la consistencia (Bristol 5 a 7) con mayor frecuencia por más de 4 semanas.",
+        "cita": "stool consistency between types 5 and 7 on the Bristol stool chart and increased frequency greater than 4 weeks' duration",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6204957/"
+      },
+      "puntoClave": "Diarrea crónica: más de 4 semanas."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-e06",
+      "tipo": "cifra",
+      "texto": "El umbral de dieta estricta sin gluten, con malabsorción y atrofia vellositaria persistentes, para hablar de celíaca refractaria es de ___ meses.",
+      "correcta": "12",
+      "distractores": [
+        "3",
+        "6",
+        "24"
+      ],
+      "explicacion": "Además deben haberse descartado otras causas, incluido un linfoma evidente.",
+      "fuente": {
+        "ref": "esscd2019",
+        "seccion": "Refractory coeliac disease",
+        "respaldo": "La celíaca refractaria se define por síntomas y signos persistentes o recurrentes de malabsorción con atrofia vellositaria pese a dieta estricta sin gluten por más de 12 meses, sin otros trastornos ni linfoma evidente.",
+        "cita": "persistent or recurrent symptoms and signs of malabsorption with VA despite a strict GFD for more than 12 months",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6545713/"
+      },
+      "puntoClave": "Celíaca refractaria: atrofia pese a más de 12 meses de dieta estricta."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-e07",
+      "tipo": "cifra",
+      "texto": "Según la ACG 2016, el umbral de duración a partir del cual se puede estudiar una diarrea aguda con exámenes de deposiciones es de ___ días.",
+      "correcta": "7",
+      "distractores": [
+        "3",
+        "5",
+        "10"
+      ],
+      "explicacion": "También en la disentería y en los cuadros moderados a graves, para orientar un tratamiento dirigido.",
+      "fuente": {
+        "ref": "acg2016",
+        "seccion": "Recomendación 2",
+        "respaldo": "Los exámenes de deposiciones pueden usarse en la disentería, en la enfermedad moderada a grave y cuando los síntomas duran más de 7 días.",
+        "cita": "Stool diagnostic studies may be used if available in cases of dysentery, moderate-to-severe disease, and symptoms lasting >7 days",
+        "enlace": "https://www.ovid.com/jnls/ajg/fulltext/10.1038/ajg.2016.126~acg-clinical-guideline-diagnosis-treatment-and-prevention-of"
+      },
+      "puntoClave": "Estudiar la diarrea aguda si hay disentería, gravedad o más de 7 días."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con el examen o medida que corresponde en la enfermedad celíaca.",
+      "pares": [
+        [
+          "IgA total normal",
+          "Anti-transglutaminasa IgA"
+        ],
+        [
+          "Déficit selectivo de IgA",
+          "Serología IgG"
+        ],
+        [
+          "Ya en dieta sin gluten",
+          "HLA-DQ2/DQ8"
+        ],
+        [
+          "Hipoesplenismo",
+          "Vacuna antineumocócica"
+        ]
+      ],
+      "explicacion": "La anti-TG2 IgA es la prueba única preferida; con déficit de IgA se usan pruebas IgG; en quien ya dejó el gluten se parte por el HLA; el hipoesplenismo indica vacuna antineumocócica.",
+      "fuente": {
+        "ref": "esscd2019",
+        "seccion": "Serology, recomendación 1",
+        "respaldo": "El anticuerpo anti-TG2 IgA es la prueba única preferida para detectar celíaca a cualquier edad.",
+        "cita": "IgA-TG2 antibody is the preferred single test for detection of CD at any age.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6545713/"
+      },
+      "puntoClave": "Anti-tTG IgA es la prueba de elección si la IgA total es normal."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada sospecha de diarrea crónica con el estudio que recomienda la BSG 2018.",
+      "pares": [
+        [
+          "Colitis microscópica",
+          "Biopsias de colon derecho e izquierdo"
+        ],
+        [
+          "Diarrea por ácidos biliares",
+          "SeHCAT"
+        ],
+        [
+          "Malabsorción de grasas",
+          "Elastasa fecal"
+        ],
+        [
+          "Sobrecrecimiento bacteriano",
+          "Prueba empírica de antibióticos"
+        ]
+      ],
+      "explicacion": "La BSG recomienda biopsias escalonadas de colon para la colitis microscópica, SeHCAT o 7α-C4 para ácidos biliares, elastasa fecal si se sospecha malabsorción de grasas y una prueba empírica de antibióticos ante sospecha de sobrecrecimiento bacteriano.",
+      "fuente": {
+        "ref": "bsg2018",
+        "seccion": "Summary of all recommendations: malabsorption",
+        "respaldo": "Se recomienda elastasa fecal cuando se sospecha malabsorción de grasas, y no la prueba de PABA.",
+        "cita": "We recommend faecal elastase testing when fat malabsorption is suspected.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6204957/"
+      },
+      "puntoClave": "Malabsorción de grasas: elastasa fecal."
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el estudio y manejo de un adulto con sospecha de enfermedad celíaca.",
+      "pasos": [
+        "Anti-tTG IgA más IgA total, comiendo gluten",
+        "Endoscopía con biopsias duodenales y del bulbo",
+        "Dieta sin gluten de por vida",
+        "Control de adherencia con anamnesis y serología"
+      ],
+      "explicacion": "La serología y la biopsia se hacen con dieta con gluten; la dieta se inicia solo tras confirmar el diagnóstico, y la adherencia se controla con anamnesis y serología.",
+      "fuente": {
+        "ref": "esscd2019",
+        "seccion": "Serology, recomendación 4",
+        "respaldo": "Toda la serología diagnóstica se debe hacer mientras el paciente consume gluten.",
+        "cita": "All diagnostic serologic testing should be done while patients on a gluten-containing diet.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6545713/"
+      },
+      "puntoClave": "Serología y biopsia antes de retirar el gluten."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-t01",
+      "frente": "¿Cuándo estudiar una diarrea aguda con exámenes de deposiciones?",
+      "reverso": "IDSA: fiebre, sangre o mucus, dolor intenso o sepsis. La ACG suma cuadro moderado-grave y más de 7 días.",
+      "ref": "idsa2017"
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-t02",
+      "frente": "¿Excepciones al no uso de antibiótico empírico en diarrea con sangre?",
+      "reverso": "Lactantes <3 meses, fiebre con disentería sugerente de Shigella, viajeros con T ≥38,5 °C o sepsis, inmunocomprometidos graves.",
+      "ref": "idsa2017"
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-t03",
+      "frente": "¿Probióticos en diarrea aguda del adulto?",
+      "reverso": "ACG 2016: no, salvo diarrea asociada a antibióticos. IDSA 2017: se pueden ofrecer (débil).",
+      "ref": "acg2016"
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-t04",
+      "frente": "¿Qué tiene de específico la linfocitosis intraepitelial sin atrofia?",
+      "reverso": "Nada: Marsh 1 no es específico de celíaca; buscar otras causas, como H. pylori.",
+      "ref": "esscd2019"
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-t05",
+      "frente": "¿Qué sugiere una serología celíaca positiva tras 12 meses de dieta?",
+      "reverso": "Ingesta persistente de gluten, voluntaria o inadvertida.",
+      "ref": "acg2023"
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-t06",
+      "frente": "¿Cómo se distingue la celíaca refractaria tipo I de la II?",
+      "reverso": "Citometría de flujo de linfocitos T intraepiteliales; la tipo II se maneja con hematología y obliga a descartar linfoma.",
+      "ref": "esscd2019"
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-t07",
+      "frente": "¿Densitometría en la celíaca?",
+      "reverso": "Al diagnóstico si hay malabsorción o alto riesgo; si no, a más tardar a los 30-35 años y luego cada 5 años.",
+      "ref": "esscd2019"
+    },
+    {
+      "id": "gastro-diarrea-enfermedad-celiaca-t08",
+      "frente": "¿Perfil típico de la colitis microscópica?",
+      "reverso": "Mujer mayor, fumadora o usuaria de IBP, AINE o ISRS, con diarrea acuosa nocturna y colonoscopía normal.",
+      "ref": "ueg2021"
+    }
+  ]
+}
