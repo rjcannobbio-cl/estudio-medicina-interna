@@ -1,0 +1,564 @@
+{
+  "id": "nefro-hta-resistente-secundaria",
+  "especialidad": "Nefrología",
+  "tema": "HTA resistente y secundaria",
+  "orden": 11,
+  "fuentes": [
+    {
+      "id": "aha2018",
+      "sociedad": "AHA",
+      "guia": "Resistant Hypertension: Detection, Evaluation, and Management. A Scientific Statement From the American Heart Association (Hypertension 2018;72:e53-e90)",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+    },
+    {
+      "id": "aha2022",
+      "sociedad": "AHA",
+      "guia": "Revascularization for Renovascular Disease: A Scientific Statement From the American Heart Association (Hypertension 2022;79:e128-e143)",
+      "anio": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11731842/"
+    },
+    {
+      "id": "fmd2019",
+      "sociedad": "ESH/SVM",
+      "guia": "First International Consensus on the diagnosis and management of fibromuscular dysplasia (J Hypertens 2019;37:229-252)",
+      "anio": 2019,
+      "url": "https://www.eshonline.org/esh-content/uploads/2019/07/1.-First-international-consensus-on-the-diagnosis-and-management-of-FMD-.pdf"
+    },
+    {
+      "id": "kdigo2021",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2021 Clinical Practice Guideline for the Management of Blood Pressure in Chronic Kidney Disease (Kidney Int 2021;99(3S):S1-S87)",
+      "anio": 2021,
+      "url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2021-Blood-Pressure-in-CKD-Guideline.pdf"
+    },
+    {
+      "id": "minsal2018",
+      "sociedad": "MINSAL (Chile)",
+      "guia": "Guía de Práctica Clínica GES Hipertensión arterial primaria o esencial en personas de 15 años y más: recomendaciones GRADE (actualización 2018 de la guía 2010)",
+      "anio": 2018,
+      "url": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/hipertension-arterial-primaria-o-esencial-en-personas-de-15-anos-y-mas/recomendaciones/"
+    },
+    {
+      "id": "pathway2",
+      "sociedad": "British Hypertension Society (ensayo PATHWAY-2)",
+      "guia": "Spironolactone versus placebo, bisoprolol, and doxazosin to determine the optimal treatment for drug-resistant hypertension (PATHWAY-2) (Lancet 2015;386:2059-2068). Ensayo clínico de referencia, no guía",
+      "anio": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26414968/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La HTA resistente (HTAR) es la presión arterial (PA) sobre la meta pese al uso simultáneo de 3 antihipertensivos de distinta clase, habitualmente un bloqueador de calcio de acción larga, un IECA o ARA II y un diurético, en dosis máximas toleradas; también incluye a quien llega a la meta usando 4 o más fármacos (HTAR controlada). Su base suele ser multifactorial: exceso de volumen y sensibilidad a la sal (dieta, ERC), obesidad visceral, activación simpática y del sistema renina-angiotensina-aldosterona (SRAA) y exceso de aldosterona. En la ERC, la menor excreción de sal y agua expande el volumen y resta eficacia a los fármacos sin efecto natriurético. En la enfermedad renovascular, el flujo y la presión de perfusión caen recién con oclusiones >70%; se activa el SRAA y luego otras vías presoras (retención de sodio, simpático, endotelina), por eso la revascularización tardía rinde menos. En el SAHOS, la retención de líquido y su desplazamiento nocturno hacia el cuello edematizan la vía aérea, y las apneas activan el simpático y el SRAA.",
+      "esquema": [
+        "Sal y volumen (dieta, ERC, aldosterona), obesidad, activación simpática y del SRAA",
+        "Estenosis renal >70%: hipoperfusión, SRAA y retención de sodio; ERC: menor excreción de sal; SAHOS: edema de vía aérea y descarga simpática",
+        "PA sobre meta pese a 3 fármacos: más eventos CV y renales y más probabilidad de causa secundaria"
+      ],
+      "fuente": ["aha2018", "aha2022"],
+      "seccion": "AHA 2018: Definitions of RH, Renal Parenchymal Disease, Obstructive Sleep Apnea. AHA 2022: Figure 2 y Sequelae and Mechanisms"
+    },
+    "diagnostico": {
+      "puntos": [
+        "HTAR (AHA 2018): PA sobre la meta con 3 fármacos de distinta clase (habitualmente bloqueador de calcio de acción larga, IECA o ARA II y diurético) en dosis máximas toleradas. Si la meta se logra con 4 o más fármacos, también es HTAR (controlada).",
+        "Antes de rotularla, descartar pseudorresistencia: técnica de medición incorrecta (promedio de al menos 2 lecturas en al menos 2 ocasiones, manguito adecuado), efecto de delantal blanco y falta de adherencia.",
+        "Efecto de delantal blanco: PA de consulta sobre la meta con PA fuera de consulta (MAPA o, si no hay, automonitoreo) bajo la meta. Está presente en 28-39% de las HTAR aparentes y no se incluye en la definición. Con meta de consulta <130/80, el control por MAPA de 24 h es <125/75 mmHg.",
+        "Adherencia: conversación franca y sin juicio, revisión del retiro de recetas y conteo de comprimidos; medición de fármacos en orina o plasma si está disponible.",
+        "Fármacos y sustancias que suben la PA: AINE, anticonceptivos orales, simpaticomiméticos (descongestionantes), ciclosporina y tacrolimus, eritropoyetina, inhibidores del VEGF, glucocorticoides y mineralocorticoides, antidepresivos, alcohol, cocaína y anfetaminas.",
+        "Factores contribuyentes: obesidad (IMC ≥30 duplica aproximadamente el riesgo), alta ingesta de sal, alcohol >30-50 g/día, sedentarismo.",
+        "Causas secundarias más relevantes en HTAR: hiperaldosteronismo primario (~20% de las HTAR confirmadas según AHA 2018; la Endocrine Society 2025 sugiere tamizar a todo hipertenso, ver Endocrinología), SAHOS (70-90%), ERC y estenosis de arteria renal (24% de los mayores con HTAR). Feocromocitoma, Cushing y coartación son raros.",
+        "Pistas de enfermedad renovascular: HTA o deterioro renal progresivos e inexplicados, edema pulmonar súbito (flash), soplo abdominal, y alza inaceptable de creatinina con IECA o ARA II (10-20% de los pacientes con estenosis, sobre todo con depleción de volumen).",
+        "Pistas de displasia fibromuscular (DFM): mujer, HTA antes de los 30 años, HTA acelerada, maligna o grado 3, HTA resistente, riñón pequeño unilateral sin causa urológica, soplo abdominal sin aterosclerosis y DFM en otro territorio.",
+        "Coartación: medir PA en ambos brazos y en el muslo en menores de 30 años; si la PAS del muslo es >10 mmHg menor que la del brazo en decúbito, pedir imagen."
+      ],
+      "fuente": ["aha2018", "fmd2019"],
+      "seccion": "AHA 2018: Definitions of RH, White-Coat Effect, Drug-Related RH (Tabla 2), Secondary Hypertension, Physical Examination. FMD 2019: Tabla 1"
+    },
+    "estudio": {
+      "puntos": [
+        "Laboratorio base en HTAR: perfil bioquímico (Na, K, Cl, bicarbonato, glicemia, BUN y creatinina), orina completa y aldosterona y renina plasmáticas pareadas en la mañana para tamizar hiperaldosteronismo primario (a todo paciente con HTAR).",
+        "Metanefrinas plasmáticas o urinarias de 24 h solo si se sospecha feocromocitoma o paraganglioma.",
+        "Imagen renovascular solo con alta probabilidad: jóvenes (posible DFM) y mayores fumadores o con enfermedad vascular. En la estenosis aterosclerótica, el Doppler de arterias renales (velocidad sistólica pico) es el examen inicial y se prefiere a la angioTC o angioRM, sobre todo con VFG <60; se confirma con angioTC o angioRM antes de estudios invasivos. No hacer arteriografía sin una imagen no invasiva sugerente.",
+        "Sospecha de DFM (consenso ESH/SVM 2019): angioTC como examen inicial; angioRM con contraste si la angioTC está contraindicada; el Doppler como primer examen solo en centros con gran experiencia. Confirmada la DFM, estudiar con imagen desde el cerebro a la pelvis al menos una vez (aneurismas, disecciones).",
+        "La DFM multifocal muestra áreas alternadas de estenosis y dilatación (collar de perlas) en los segmentos medio y distal de la arteria; la focal puede estar en cualquier segmento.",
+        "SAHOS: la polisomnografía no está indicada de rutina en toda HTAR, pero se debe buscar activamente ronquido, despertares nocturnos, apneas presenciadas y somnolencia diurna, con umbral bajo para derivar.",
+        "TC o RM de suprarrenales solo si hay evidencia bioquímica de tumor funcionante."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Cuándo y qué buscar"],
+        "filas": [
+          ["MAPA de 24 h (o automonitoreo)", "Confirmar HTAR verdadera y descartar delantal blanco; control <125/75 mmHg en MAPA"],
+          ["Perfil bioquímico y orina completa", "K, bicarbonato, creatinina, proteinuria y hematuria (ERC, pistas de HAP)"],
+          ["Aldosterona y renina matinales", "A todo paciente con HTAR (tamizaje de hiperaldosteronismo primario)"],
+          ["Doppler de arterias renales", "Primer examen ante sospecha de estenosis aterosclerótica, preferido con VFG <60"],
+          ["AngioTC de arterias renales", "Primer examen ante sospecha de DFM; confirma estenosis aterosclerótica"],
+          ["Polisomnografía", "Si hay síntomas de SAHOS (no de rutina en toda HTAR)"],
+          ["Metanefrinas plasmáticas o urinarias", "Solo si hay sospecha clínica de feocromocitoma"]
+        ]
+      },
+      "fuente": ["aha2018", "fmd2019", "aha2022"],
+      "seccion": "AHA 2018: Biochemical Evaluation, Noninvasive Imaging, Obstructive Sleep Apnea. FMD 2019: Diagnostic approach to renal FMD y Classification. AHA 2022: Fibromuscular Dysplasia"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Estilo de vida: bajar de peso (meta >5-10% en sobrepeso u obesidad), sodio <2,3 g/día (100 mmol) y considerar <1,5 g/día caso a caso; en ERC, KDIGO sugiere <2 g de sodio al día (<5 g de NaCl). Dieta tipo DASH (precaución con potasio en ERC 4-5), alcohol <10 g/día en mujeres y <20 g/día en hombres, ejercicio aeróbico ≥150 min/semana.",
+        "Paso 1: asegurar 3 fármacos complementarios en dosis máximas (por ejemplo amlodipino 10 mg, clortalidona 25 mg y IECA o ARA II en dosis máxima).",
+        "Paso 2: diurético. Clortalidona e indapamida tienen la mejor evidencia en eventos CV; cambiar de hidroclorotiazida a la misma dosis de clortalidona baja 7-8 mmHg adicionales la PAS. La hidroclorotiazida pierde natriuresis predecible bajo VFG 45 y la clortalidona mantiene efecto hasta VFG 30 (AHA 2018); bajo VFG 25-30 o con hipoalbuminemia, la AHA sugiere un diurético de asa de acción larga (torasemida). KDIGO 2021 y el ensayo CLICK muestran que la clortalidona sigue siendo eficaz con VFG <30 (ver Diuréticos).",
+        "Paso 3 (cuarto fármaco): antagonista mineralocorticoide. Espironolactona desde 12,5-25 mg/día; en PATHWAY-2 fue superior a placebo, bisoprolol y doxazosina. Precaución con VFG <45 o K basal >4,5 mEq/L. Si aparece ginecomastia o disfunción eréctil, cambiar a eplerenona (dos veces al día).",
+        "Paso 4 (quinto fármaco), según tono simpático: betabloqueador si la FC es alta (>80 lpm se asocia a mayor mortalidad), o agonista α2 central transdérmico; evitar clonidina en comprimidos por el rebote.",
+        "Pasos 5 y 6: hidralazina (<150 mg/día, con diurético y betabloqueador) y, si falla, minoxidil (con diurético de asa y betabloqueador). Derivar a especialista si el control no progresa.",
+        "ERC: casi siempre se necesita un diurético, escalando a tiazídico en dosis mayor o a diurético de asa a medida que cae la función renal. KDIGO 2021 sugiere PAS <120 mmHg si se tolera, medida de forma estandarizada.",
+        "Estenosis aterosclerótica: tratamiento médico (IECA o ARA II con control de creatinina y potasio, bloqueador de calcio, estatina y antiagregante). Los ensayos (STAR, ASTRAL, CORAL) no mostraron beneficio de la revascularización sobre el tratamiento médico óptimo en la mayoría.",
+        "Considerar revascularización (stent) si: falla del tratamiento médico, estenosis bilateral o de riñón único con pérdida de función, edema pulmonar o IC recurrente. Predicen beneficio la HTA de inicio o agravamiento reciente (<1 año) y la ausencia de proteinuria.",
+        "DFM renal con indicación de revascularizar: angioplastia con balón sin stent (el stent queda para complicaciones como disección o rotura), guiada por gradiente de presión; aspirina 75-100 mg/día.",
+        "SAHOS: CPAP baja la PA de 24 h en forma modesta (~3 mmHg; más con uso ≥4 h por noche) y no previno eventos CV en SAHOS con enfermedad CV establecida; se mantiene el tratamiento farmacológico y la baja de peso.",
+        "Chile (MINSAL 2018): seguimiento con PA domiciliaria por sobre la de consulta (recomendación fuerte) y MAPA en delantal blanco, HTA enmascarada y alto riesgo CV."
+      ],
+      "algoritmo": [
+        { "paso": "PA sobre meta con 3 fármacos: verificar técnica, adherencia y MAPA o automonitoreo" },
+        { "si": "PA fuera de consulta en meta", "entonces": "Efecto de delantal blanco: no es HTAR; ajustar según PA fuera de consulta", "sino": "HTAR verdadera: suspender fármacos que suben la PA, reforzar sal y peso y buscar causas secundarias" },
+        { "paso": "Aldosterona/renina a todos; Doppler o angioTC renal si hay pistas renovasculares; preguntar por síntomas de SAHOS" },
+        { "paso": "Optimizar 3 fármacos en dosis máximas y cambiar a clortalidona (o asa si VFG <30)" },
+        { "si": "VFG ≥45 y K ≤4,5 mEq/L", "entonces": "Agregar espironolactona 12,5-25 mg", "sino": "Usar con precaución y control estrecho de K, o elegir otra opción" },
+        { "paso": "Quinto fármaco: betabloqueador (o α2 transdérmico); luego hidralazina y minoxidil; derivar a especialista" }
+      ],
+      "fuente": ["aha2018", "aha2022", "fmd2019", "kdigo2021", "pathway2", "minsal2018"],
+      "seccion": "AHA 2018: Lifestyle Interventions, Pharmacological Treatment of RH, Figura 3, Renal Artery Stenosis. AHA 2022: Randomized Clinical Trials, Patient Populations. FMD 2019: Angioplasty. KDIGO 2021: Rec. 2.1.1 y 3.1.1. MINSAL 2018: T8 y T9"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Tras iniciar o subir IECA o ARA II (ERC, estenosis renal): controlar PA, creatinina y potasio en 2-4 semanas; mantenerlo salvo que la creatinina suba más de 30% en 4 semanas (KDIGO 2021).",
+        "El alza de creatinina con bloqueo del SRAA en estenosis renal o ERC suele ser transitoria; quienes la presentan habitualmente toleran reiniciarlo después de revascularizar.",
+        "Con antagonista mineralocorticoide: vigilar potasio y función renal, sobre todo con VFG baja.",
+        "Confirmar el logro de metas con PA fuera de consulta (MAPA o automonitoreo). Meta de la AHA 2018 alineada con ACC/AHA 2017: <130/80 mmHg; en ERC, KDIGO sugiere PAS <120 mmHg. MINSAL 2018 (Chile), en mayores de 70 años: PAS <140 mmHg y PAD <85 mmHg, sin bajar la PAD de 70 mmHg.",
+        "Estenosis aterosclerótica en tratamiento médico: estar atento a HTA que empeora, caída de la función renal o edema pulmonar, que obligan a reconsiderar la revascularización. Tras el stent, la reestenosis ocurre en 15-24%.",
+        "DFM: control al menos anual con función renal e imagen; tras angioplastia, Doppler renal al mes, cada 6 meses por 24 meses y luego anual; aspirina indefinida."
+      ],
+      "fuente": ["kdigo2021", "aha2018", "fmd2019", "minsal2018"],
+      "seccion": "KDIGO 2021: Practice Points 3.2.3 y 3.2.5, Rec. 3.1.1. AHA 2018: Renal Artery Stenosis, Out-of-Office BP Monitoring. FMD 2019: Follow-up. MINSAL 2018: T1-T3"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "nefro-hta-resistente-secundaria-01",
+      "enunciado": "Según la declaración de la AHA 2018, ¿cuál de los siguientes pacientes cumple la definición de HTA resistente?",
+      "alternativas": [
+        { "texto": "PA de consulta 148/92 con amlodipino 10 mg y losartán 100 mg, MAPA 24 h 139/86", "explicacion": "Usa solo 2 fármacos y ninguno es diurético; la definición exige 3 clases, habitualmente incluido un diurético." },
+        { "texto": "PA 150/94 con amlodipino 5 mg, enalapril 5 mg e hidroclorotiazida 12,5 mg, MAPA 24 h 138/85", "explicacion": "Las dosis no son máximas ni las máximas toleradas: es tratamiento subóptimo, no resistencia." },
+        { "texto": "PA de consulta 152/90 con 3 fármacos en dosis máximas y MAPA 24 h 118/72", "explicacion": "El MAPA está bajo la meta: es efecto de delantal blanco, excluido de la definición de HTAR." },
+        { "texto": "PA 128/78 con amlodipino, losartán, clortalidona y espironolactona en dosis máximas, MAPA 24 h 121/74", "explicacion": "Correcta. Lograr la meta usando 4 o más fármacos también es HTAR, en su forma controlada." },
+        { "texto": "PA 146/92 sin fármacos en dos visitas y MAPA 24 h 140/88", "explicacion": "Es HTA no tratada; la resistencia solo puede definirse con tratamiento." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Definitions of RH",
+        "respaldo": "La HTAR es la PA sobre la meta pese a 3 antihipertensivos de distinta clase (habitualmente bloqueador de calcio de acción larga, IECA o ARA II y diurético) en dosis máximas o máximas toleradas. También incluye a los pacientes que logran la meta con 4 o más fármacos (HTAR controlada).",
+        "cita": "RH also includes patients whose BP achieves target values on ≥4 antihypertensive medications",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "HTAR: sobre meta con 3 fármacos (incluido diurético) en dosis máximas, o en meta con ≥4 fármacos."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-02",
+      "enunciado": "Mujer de 54 años con HTA no controlada pese a 3 fármacos en dosis máximas. Usa además otros medicamentos. ¿Cuál de ellos puede contribuir a la resistencia?",
+      "alternativas": [
+        { "texto": "Metformina", "explicacion": "No figura entre los fármacos que suben la PA." },
+        { "texto": "Atorvastatina", "explicacion": "No figura entre los fármacos que suben la PA." },
+        { "texto": "Naproxeno", "explicacion": "Correcta. Los AINE están entre los fármacos que pueden inducir o agravar la HTA." },
+        { "texto": "Omeprazol", "explicacion": "No figura entre los fármacos que suben la PA." },
+        { "texto": "Ácido fólico", "explicacion": "No tiene efecto conocido sobre la PA." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Drug-Related RH, Tabla 2",
+        "respaldo": "Varios grupos de fármacos pueden subir la PA y contribuir a la HTAR inducida por fármacos: AINE, anticonceptivos orales, simpaticomiméticos, ciclosporina, tacrolimus, eritropoyetina, inhibidores del VEGF, antidepresivos, glucocorticoides, alcohol, cocaína y anfetaminas. El efecto es muy variable entre personas.",
+        "cita": "Several classes of pharmacologic agents can increase BP and contribute to drug-induced RH",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "Revisar AINE, anticonceptivos, descongestionantes, corticoides, calcineurínicos y eritropoyetina en toda HTAR."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-03",
+      "enunciado": "Hombre de 63 años con HTA resistente verdadera (MAPA 24 h 141/88) pese a amlodipino 10 mg, valsartán 320 mg, clortalidona 25 mg y espironolactona 50 mg. FC en reposo 92 lpm, sin asma. Según la AHA 2018, ¿qué fármaco corresponde agregar?",
+      "alternativas": [
+        { "texto": "Minoxidil", "explicacion": "Es el último escalón, después de la hidralazina, y requiere diurético de asa y betabloqueador." },
+        { "texto": "Clonidina en comprimidos", "explicacion": "La AHA aconseja evitar los comprimidos por la dosificación frecuente y el riesgo de HTA de rebote." },
+        { "texto": "Enalapril, manteniendo valsartán", "explicacion": "El doble bloqueo del SRAA no es un escalón del algoritmo y KDIGO recomienda evitarlo en ERC." },
+        { "texto": "Hidralazina", "explicacion": "Viene después del betabloqueador y debe usarse con diurético y betabloqueador de base." },
+        { "texto": "Betabloqueador", "explicacion": "Correcta. El quinto fármaco se elige según el tono simpático, evaluado en parte por la FC; con FC >80 lpm se prefiere un betabloqueador." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Pharmacological Treatment of RH, Figura 3 (paso 4)",
+        "respaldo": "La elección del quinto fármaco depende del tono simpático, evaluado en parte por la FC; con FC >80 lpm se considera un betabloqueador o, si está contraindicado, un agonista α2 central transdérmico. Luego vienen la hidralazina y el minoxidil.",
+        "cita": "The choice of a fifth drug (to add) depends on sympathetic drive as assessed in part by heart rate",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "Quinto fármaco en HTAR: betabloqueador si la FC es alta; después hidralazina y al final minoxidil."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-04",
+      "enunciado": "Hombre de 58 años con HTA resistente, VFG 72 mL/min/1,73 m², en tratamiento con amlodipino 10 mg, losartán 100 mg e hidroclorotiazida 25 mg. Según la AHA 2018, ¿cuál es el ajuste del diurético con mejor fundamento?",
+      "alternativas": [
+        { "texto": "Cambiar hidroclorotiazida por clortalidona en igual dosis", "explicacion": "Correcta. Cambiar a clortalidona en la misma dosis diaria agrega 7-8 mmHg de descenso de la PAS, y los tiazídicos tipo tiazida tienen la mejor evidencia en eventos CV." },
+        { "texto": "Cambiar hidroclorotiazida por furosemida 40 mg/día", "explicacion": "Con VFG conservada no se prefiere un diurético de asa de acción corta; se reserva para VFG baja." },
+        { "texto": "Suspender el diurético y agregar doxazosina", "explicacion": "El diurético es parte de la base del tratamiento de la HTAR; la doxazosina fue inferior a espironolactona." },
+        { "texto": "Agregar acetazolamida", "explicacion": "No es un antihipertensivo del algoritmo de HTAR." },
+        { "texto": "Duplicar hidroclorotiazida a 50 mg", "explicacion": "La guía propone cambiar a clortalidona o indapamida por su mayor evidencia y potencia." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Pharmacological Treatment of RH, Specific Therapeutic Regimens",
+        "respaldo": "Los diuréticos con mejor evidencia en reducción de eventos CV son clortalidona e indapamida. Los estudios comparativos muestran 7-8 mmHg adicionales de descenso de la PAS al cambiar de hidroclorotiazida a la misma dosis de clortalidona.",
+        "cita": "Comparative studies show an additional SBP reduction of 7 to 8 mm Hg simply by switching from hydrochlorothiazide",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "En HTAR, preferir clortalidona o indapamida sobre hidroclorotiazida."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-05",
+      "enunciado": "Hombre de 52 años, IMC 34, con HTA resistente confirmada por MAPA, ronquido intenso y apneas presenciadas. La polisomnografía muestra SAHOS severo. ¿Qué se espera del tratamiento con CPAP sobre su PA?",
+      "alternativas": [
+        { "texto": "Normalización de la PA que permite suspender los fármacos", "explicacion": "El efecto es modesto; los fármacos siguen siendo necesarios." },
+        { "texto": "Ningún efecto sobre la PA", "explicacion": "La CPAP sí baja la PA, en forma significativa aunque modesta." },
+        { "texto": "Descenso de la PA de 24 h cercano a 20 mmHg", "explicacion": "La magnitud reportada es mucho menor, alrededor de 3 mmHg." },
+        { "texto": "Descenso de unos 3 mmHg en la PA de 24 h", "explicacion": "Correcta. En HTAR con SAHOS moderado a severo, la CPAP bajó 3,1/3,2 mmHg la PA de 24 h, y más con uso ≥4 h por noche." },
+        { "texto": "Alza transitoria de la PA nocturna", "explicacion": "No es lo descrito; la CPAP reduce también la PA nocturna." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Obstructive Sleep Apnea",
+        "respaldo": "El SAHOS está presente en 70-90% de las HTAR. La CPAP produce descensos significativos pero modestos de la PA (3,1/3,2 mmHg en 24 h), mayores con uso de al menos 4 h por noche.",
+        "cita": "Treatment of patients with OSA and RH with CPAP induces significant but generally modest reductions in BP.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "SAHOS en 70-90% de las HTAR; la CPAP baja la PA solo unos pocos mmHg."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-06",
+      "enunciado": "Hombre de 70 años con estenosis aterosclerótica unilateral de arteria renal de 75%, PA controlada con 3 fármacos, creatinina estable y sin episodios de edema pulmonar. ¿Cuál es la conducta según la declaración de la AHA 2022?",
+      "alternativas": [
+        { "texto": "Angioplastia con stent para prevenir la progresión", "explicacion": "En los ensayos aleatorizados, la revascularización no agregó beneficio al tratamiento médico óptimo en la mayoría." },
+        { "texto": "Cirugía de revascularización aortorrenal", "explicacion": "La cirugía se reserva para anatomía compleja o fracaso endovascular." },
+        { "texto": "Tratamiento médico óptimo con bloqueo del SRAA, estatina y antiagregante", "explicacion": "Correcta. La mayoría de los pacientes con enfermedad aterosclerótica no se benefician de intervenir si reciben tratamiento médico óptimo." },
+        { "texto": "Suspender el IECA o ARA II por riesgo de falla renal", "explicacion": "El bloqueo del SRAA es la base del tratamiento médico y se asocia a beneficio en mortalidad; la mayoría lo tolera." },
+        { "texto": "Angioplastia con balón sin stent", "explicacion": "Es la técnica de la DFM; en la lesión aterosclerótica, si se interviene, se usa stent." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "aha2022",
+        "seccion": "Randomized Clinical Trials for Renal Artery Atherosclerosis",
+        "respaldo": "En conjunto, los ensayos (DRASTIC, STAR, ASTRAL, CORAL) indican que la mayoría de los pacientes con enfermedad aterosclerótica no se benefician de la intervención vascular cuando reciben tratamiento médico óptimo.",
+        "cita": "most patients with atherosclerotic disease do not benefit from vascular intervention when treated with optimal medical therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11731842/"
+      },
+      "puntoClave": "Estenosis aterosclerótica estable: tratamiento médico; CORAL y ASTRAL no mostraron beneficio del stent."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-07",
+      "enunciado": "En un paciente con estenosis aterosclerótica de arteria renal, ¿cuál de las siguientes situaciones se considera indicación de revascularización con stent?",
+      "alternativas": [
+        { "texto": "Estenosis de 60% hallada en una angioTC por otro motivo", "explicacion": "Un hallazgo incidental moderado se maneja con tratamiento médico." },
+        { "texto": "Proteinuria de 3 g/día con VFG estable", "explicacion": "La proteinuria predice menor beneficio de la revascularización." },
+        { "texto": "HTA de 15 años controlada con 2 fármacos", "explicacion": "Una HTA antigua y controlada no es indicación; predice beneficio la HTA de inicio reciente." },
+        { "texto": "Alza de creatinina de 15% al iniciar losartán", "explicacion": "Un alza menor de 30% es esperable y no obliga a suspender ni a revascularizar." },
+        { "texto": "Insuficiencia cardíaca y edema pulmonar recurrentes", "explicacion": "Correcta. Por opinión experta y datos observacionales, el edema pulmonar y la IC recurrentes se consideran indicación de stent." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "aha2022",
+        "seccion": "Congestive Heart Failure; Tabla 2",
+        "respaldo": "Basado en opinión experta y datos observacionales, la insuficiencia cardíaca congestiva y el edema pulmonar recurrentes se consideran indicaciones de stent en la enfermedad renovascular aterosclerótica. También se consideran la estenosis bilateral con pérdida de función y la de riñón único.",
+        "cita": "recurrent congestive heart failure and pulmonary edema are considered indications for stenting ARVD",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11731842/"
+      },
+      "puntoClave": "Revascularizar la estenosis aterosclerótica si hay edema pulmonar o IC recurrente, estenosis bilateral o riñón único con pérdida de función."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-08",
+      "enunciado": "Mujer de 31 años con displasia fibromuscular multifocal de la arteria renal derecha y HTA no controlada. La arteriografía demuestra un gradiente de presión significativo. Según el consenso internacional ESH/SVM 2019, ¿cuál es el procedimiento de elección?",
+      "alternativas": [
+        { "texto": "Angioplastia con stent farmacoactivo", "explicacion": "El stent se reserva para complicaciones del procedimiento (disección limitante, rotura), por riesgo de acodamiento y fractura." },
+        { "texto": "Angioplastia con balón, sin stent", "explicacion": "Correcta. La angioplastia sola es la técnica de revascularización de elección en la DFM renal." },
+        { "texto": "Bypass aortorrenal como primera opción", "explicacion": "La cirugía queda para lesiones complejas de bifurcación o ramas, aneurismas complejos o fracaso de la angioplastia." },
+        { "texto": "Nefrectomía derecha", "explicacion": "No es una opción terapéutica de primera línea en DFM." },
+        { "texto": "Solo antiagregación, sin revascularizar nunca", "explicacion": "La aspirina se indica en DFM, pero con estenosis hemodinámicamente significativa e HTA puede revascularizarse." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "fmd2019",
+        "seccion": "Renal FMD: angioplasty",
+        "respaldo": "Por los reportes de acodamiento y fractura del stent y sin valor agregado demostrado, la angioplastia sola es la técnica de elección en la DFM renal; el stent queda para complicaciones como disección limitante del flujo o rotura arterial.",
+        "cita": "angioplasty alone is the revascularization approach of choice for renal artery FMD",
+        "enlace": "https://www.eshonline.org/esh-content/uploads/2019/07/1.-First-international-consensus-on-the-diagnosis-and-management-of-FMD-.pdf#page=16"
+      },
+      "puntoClave": "DFM renal: angioplastia con balón sin stent; aterosclerosis: stent si se interviene."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 62 años, hipertenso hace 3 años, derivado desde el consultorio por HTA resistente. Usa amlodipino 10 mg, losartán 100 mg y clortalidona 25 mg; el químico farmacéutico confirma retiro regular de recetas. PA en consulta 154/94 mmHg en dos visitas. Trae registros domiciliarios con promedio de 126/78 mmHg. Fondo de ojo normal, sin HVI en ECG, creatinina 0,9 mg/dL, K 4,1 mEq/L, orina completa normal. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "Monitoreo ambulatorio de PA de 24 h", "explicacion": "Correcta. La sospecha de delantal blanco (automonitoreo normal, sin daño de órgano) debe confirmarse fuera de consulta antes de rotular HTAR; el MAPA es el método más objetivo." },
+        { "texto": "Aldosterona y renina plasmáticas", "explicacion": "Se piden a toda HTAR verdadera, pero primero hay que confirmar que la resistencia es real." },
+        { "texto": "Ecografía Doppler de arterias renales", "explicacion": "No hay pistas renovasculares y la resistencia aún no está confirmada." },
+        { "texto": "Polisomnografía", "explicacion": "No es de rutina en HTAR y no hay síntomas de SAHOS." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Definitions of RH; White-Coat Effect; Out-of-Office BP Monitoring",
+        "respaldo": "El efecto de delantal blanco (PA de consulta sobre meta con PA fuera de consulta bajo meta) se excluye de la definición de HTAR. Para diagnosticar HTAR verdadera se requiere en general monitoreo fuera de consulta; el MAPA es el método más objetivo.",
+        "cita": "Out-of-office BP monitoring is generally required to make the diagnosis of true RH.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "Antes de estudiar causas secundarias, confirmar la HTAR con MAPA (o automonitoreo)."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 69 años, fumador de 40 paquetes-año, con claudicación intermitente, derivado por HTA que se descompensó en el último año. MAPA 24 h 148/86 mmHg pese a amlodipino 10 mg, telmisartán 80 mg y clortalidona 25 mg con buena adherencia. Soplo abdominal paraumbilical. Creatinina 1,5 mg/dL (VFG 47 mL/min/1,73 m²), K 4,0 mEq/L, aldosterona/renina normal. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "Arteriografía renal selectiva", "explicacion": "La AHA desaconseja la arteriografía directa sin una imagen no invasiva sugerente." },
+        { "texto": "AngioRM de arterias renales con gadolinio", "explicacion": "Sirve para confirmar, pero como tamizaje se prefiere el Doppler, especialmente con VFG <60." },
+        { "texto": "Ecografía Doppler de arterias renales", "explicacion": "Correcta. Con alta probabilidad de estenosis aterosclerótica, el Doppler es el examen inicial y se prefiere a la angioTC y angioRM, sobre todo en ERC." },
+        { "texto": "Cintigrama renal con captopril", "explicacion": "No es el examen inicial propuesto por la guía." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Noninvasive Imaging",
+        "respaldo": "La imagen renovascular se reserva para alta probabilidad (jóvenes con posible DFM; mayores fumadores o con enfermedad vascular). El Doppler de arterias renales es el examen inicial habitual y se prefiere a la angioTC y angioRM como tamizaje, especialmente con VFG <60. No se recomienda arteriografía sin imagen sugerente.",
+        "cita": "is the usual initial test and is preferred over computerized tomography and magnetic resonance angiography as a screening tool",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "Sospecha de estenosis aterosclerótica (sobre todo con VFG <60): Doppler renal primero."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 27 años, sin antecedentes, derivada por matrona tras detectar PA 182/112 mmHg en control de anticoncepción; se suspende el anticonceptivo oral y persiste igual. IMC 22, soplo abdominal epigástrico. Creatinina 0,7 mg/dL, K 4,2 mEq/L, aldosterona/renina normal, metanefrinas plasmáticas normales. Ecografía renal: riñón derecho de menor tamaño, sin litiasis ni hidronefrosis. Según el consenso ESH/SVM 2019, ¿el examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "Ecografía Doppler de arterias renales", "explicacion": "Como primer examen para DFM solo se acepta en centros con gran experiencia en Doppler." },
+        { "texto": "AngioTC de arterias renales", "explicacion": "Correcta. Ante sospecha de DFM renal, la angioTC es el examen inicial de elección." },
+        { "texto": "Arteriografía renal con medición de gradiente", "explicacion": "Se indica después, si la imagen no invasiva confirma la DFM y el resultado cambiará el manejo." },
+        { "texto": "Cintigrama renal DMSA", "explicacion": "No confirma ni descarta lesiones arteriales." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "fmd2019",
+        "seccion": "Diagnostic approach to renal FMD (consensus point)",
+        "respaldo": "Ante sospecha de DFM renal, la angioTC es el examen inicial de elección por su mejor resolución espacial; la angioRM con contraste es la alternativa si la angioTC está contraindicada. El Doppler como primer examen solo se considera en centros especializados.",
+        "cita": "For patients with suspected renal artery FMD, CTA is the initial imaging modality of choice.",
+        "enlace": "https://www.eshonline.org/esh-content/uploads/2019/07/1.-First-international-consensus-on-the-diagnosis-and-management-of-FMD-.pdf#page=9"
+      },
+      "puntoClave": "Sospecha de DFM (mujer joven, HTA grado 3, riñón pequeño, soplo): angioTC renal."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 59 años, diabética, derivada por HTA resistente. MAPA 24 h 142/84 mmHg con amlodipino 10 mg, losartán 100 mg y clortalidona 25 mg, adherencia verificada. Aldosterona/renina negativa, sin síntomas de SAHOS, Doppler renal normal. Creatinina 0,9 mg/dL (VFG 70 mL/min/1,73 m²), K 4,0 mEq/L, FC 68 lpm. ¿La conducta más adecuada es?",
+      "alternativas": [
+        { "texto": "Agregar bisoprolol 5 mg", "explicacion": "En PATHWAY-2 fue inferior a espironolactona; el betabloqueador es el quinto escalón, útil con FC alta." },
+        { "texto": "Agregar doxazosina 4 mg", "explicacion": "En PATHWAY-2 fue inferior a espironolactona." },
+        { "texto": "Derivar a denervación renal", "explicacion": "No corresponde antes de optimizar el tratamiento farmacológico con un antagonista mineralocorticoide." },
+        { "texto": "Agregar espironolactona 25 mg", "explicacion": "Correcta. Es el cuarto fármaco de elección; con VFG 70 y K 4,0 no hay limitación para usarla." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "pathway2",
+        "seccion": "Interpretation (resumen)",
+        "respaldo": "En PATHWAY-2, en HTA resistente con 3 fármacos en dosis máximas toleradas, la espironolactona 25-50 mg bajó más la PAS domiciliaria que placebo, doxazosina y bisoprolol, y fue el fármaco agregado más eficaz.",
+        "cita": "Spironolactone was the most effective add-on drug for the treatment of resistant hypertension.",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/26414968/"
+      },
+      "puntoClave": "Cuarto fármaco en HTAR: espironolactona si la VFG y el K lo permiten (PATHWAY-2)."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "nefro-hta-resistente-secundaria-e01",
+      "tipo": "vf",
+      "afirmacion": "Todo paciente con HTA resistente debe tamizarse para hiperaldosteronismo primario.",
+      "verdadero": true,
+      "explicacion": "El hiperaldosteronismo primario está presente en cerca de 20% de las HTAR confirmadas, por lo que la AHA indica tamizar a todos con aldosterona y renina.",
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Primary Aldosteronism",
+        "respaldo": "Dada la alta prevalencia de hiperaldosteronismo primario en la HTAR (~20%), todos estos pacientes deben tamizarse.",
+        "cita": "Given the relatively high prevalence of primary aldosteronism in patients with RH, all such patients should be screened.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "HTAR: aldosterona y renina a todos (hiperaldosteronismo en ~20%)."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-e02",
+      "tipo": "vf",
+      "afirmacion": "La polisomnografía está indicada de rutina en todo paciente con HTA resistente.",
+      "verdadero": false,
+      "explicacion": "No es de rutina: se buscan activamente síntomas de SAHOS (ronquido, apneas presenciadas, despertares, somnolencia) y se deriva con umbral bajo.",
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Obstructive Sleep Apnea",
+        "respaldo": "La evaluación rutinaria con polisomnografía no está indicada en toda HTAR, pero dada la alta prevalencia de SAHOS se deben buscar sus síntomas y derivar con umbral bajo.",
+        "cita": "Routine evaluation by polysomnography is not indicated for all patients with RH.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "SAHOS en HTAR: buscar síntomas y derivar; polisomnografía no rutinaria."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-e03",
+      "tipo": "vf",
+      "afirmacion": "En la HTA resistente con ERC, el control suele requerir un diurético, avanzando a tiazídicos en dosis mayores o a diuréticos de asa a medida que cae la función renal.",
+      "verdadero": true,
+      "explicacion": "La resistencia en ERC se debe en gran parte a retención de sodio y expansión de volumen, que limitan a los fármacos sin efecto natriurético.",
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Renal Parenchymal Disease",
+        "respaldo": "En la ERC con HTAR, el control efectivo en general requiere un diurético, avanzando a tiazídicos en dosis mayores o a diuréticos de asa según cae la función renal, además de restricción de sodio.",
+        "cita": "Effective control generally requires a diuretic in the regimen with evolution to more potent agents",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "ERC con HTAR: restricción de sal y diurético escalado según la VFG."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-e04",
+      "tipo": "vf",
+      "afirmacion": "En pacientes con SAHOS moderado a severo y enfermedad cardiovascular establecida, la CPAP sumada al manejo habitual previene eventos cardiovasculares.",
+      "verdadero": false,
+      "explicacion": "Un ensayo aleatorizado mostró que la CPAP más manejo habitual no previno eventos CV frente al manejo habitual solo. Su efecto sobre la PA es modesto.",
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Obstructive Sleep Apnea",
+        "respaldo": "Un ensayo bien conducido demostró que la CPAP más el cuidado habitual no previno eventos CV, comparado con el cuidado habitual solo, en SAHOS moderado a severo con enfermedad CV establecida.",
+        "cita": "CPAP plus usual care, compared with usual care alone, did not prevent CVD events",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "CPAP: baja poco la PA y no previno eventos CV en SAHOS con enfermedad CV."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-e05",
+      "tipo": "cifra",
+      "texto": "KDIGO 2021 sugiere tratar a los adultos con HTA y ERC (sin diálisis) con una meta de PAS menor de ___ mmHg, si se tolera, medida en forma estandarizada.",
+      "correcta": "120",
+      "distractores": ["130", "140", "110"],
+      "explicacion": "La meta de PAS <120 mmHg se basa principalmente en SPRINT y solo es válida con medición estandarizada de consulta.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Recomendación 3.1.1",
+        "respaldo": "Se sugiere tratar a los adultos con PA alta y ERC con meta de PAS <120 mmHg, cuando se tolere, usando medición estandarizada en consulta (2B).",
+        "cita": "be treated with a target systolic blood pressure (SBP) of <120 mm Hg",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2021-Blood-Pressure-in-CKD-Guideline.pdf#page=42"
+      },
+      "puntoClave": "ERC con HTA (KDIGO 2021): PAS <120 mmHg si se tolera, con medición estandarizada."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-e06",
+      "tipo": "cifra",
+      "texto": "La meta general de sodio que recomienda la AHA 2018 en HTA resistente es menos de ___ g/día; restricciones mayores se consideran caso a caso.",
+      "correcta": "2,3",
+      "distractores": ["3,5", "5,0", "1,0"],
+      "explicacion": "Equivale a <100 mmol/día de sodio; se puede considerar <1,5 g/día (65 mmol) en casos seleccionados.",
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Dietary Salt Restriction",
+        "respaldo": "Se mantiene la recomendación de reducir el sodio diario a <100 mmol (2,3 g) y considerar restricciones más estrictas, <65 mmol (1,5 g), caso a caso.",
+        "cita": "reduce daily sodium intake to <100 mmol/d (2.3 g/d) and to consider more stringent restrictions",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "Sodio en HTAR: <2,3 g/día (AHA); en ERC, <2 g/día (KDIGO)."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-e07",
+      "tipo": "cifra",
+      "texto": "Según la AHA 2018, el umbral para pedir imagen por coartación aórtica es una PAS del muslo más de ___ mmHg menor que la del brazo, en decúbito.",
+      "correcta": "10",
+      "distractores": ["5", "20", "30"],
+      "explicacion": "La AHA sugiere medir la PA en ambos brazos y en el muslo en menores de 30 años si se sospecha coartación u obstrucción aórtica.",
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Physical Examination",
+        "respaldo": "Si la PAS del muslo es más de 10 mmHg menor que la del brazo en decúbito, se deben realizar estudios de imagen para coartación.",
+        "cita": "If the thigh SBP is >10 mm Hg lower than the arm SBP while the patient is supine",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "PAS del muslo >10 mmHg menor que la del brazo: buscar coartación."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada problema asociado a la resistencia con el ajuste que propone la AHA 2018.",
+      "pares": [
+        ["Exceso de volumen o edema", "Tiazida, clortalidona o asa"],
+        ["Frecuencia cardíaca alta", "Betabloqueador o verapamilo"],
+        ["Renina baja, aldosterona normal-alta", "Antagonista mineralocorticoide"],
+        ["Renina y aldosterona bajas", "Dieta hiposódica y amilorida"]
+      ],
+      "explicacion": "Como la mayoría de las HTAR se deben a exceso de volumen o a tono simpático alto, identificar el mecanismo orienta el cuarto y quinto fármaco.",
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Specific Therapeutic Regimens, Tabla 4",
+        "respaldo": "La mayoría de las HTAR se asocian a exceso de volumen (sobre todo en ERC) o a tono simpático alto. Control de volumen: tiazida, clortalidona o asa; FC no controlada: betabloqueador o verapamilo/diltiazem; renina baja con aldosterona normal-alta: antagonista mineralocorticoide; renina y aldosterona bajas: dieta hiposódica y amilorida.",
+        "cita": "Because most cases of RH are linked to either volume excess, especially in CKD, or high sympathetic tone",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "Elegir el fármaco según el mecanismo: volumen, simpático o perfil renina-aldosterona."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada examen con la situación en que corresponde pedirlo en un paciente con HTA resistente.",
+      "pares": [
+        ["Aldosterona y renina", "Todo paciente con HTA resistente"],
+        ["Doppler de arterias renales", "Sospecha de estenosis aterosclerótica"],
+        ["AngioTC de arterias renales", "Sospecha de displasia fibromuscular"],
+        ["Metanefrinas plasmáticas", "Sospecha de feocromocitoma"]
+      ],
+      "explicacion": "Las metanefrinas se piden solo con sospecha clínica; la imagen renovascular solo con alta probabilidad; el tamizaje de hiperaldosteronismo, a todos.",
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Biochemical Evaluation; Noninvasive Imaging (y FMD 2019 para la angioTC)",
+        "respaldo": "El laboratorio de la HTAR incluye aldosterona y renina pareadas. Las metanefrinas plasmáticas o urinarias son un tamizaje eficaz cuando se sospecha feocromocitoma. El Doppler es el examen inicial para estenosis aterosclerótica y la angioTC lo es para la DFM.",
+        "cita": "Measurement of plasma metanephrines or 24-hour urinary metanephrines is an effective screening test",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "Aldosterona/renina a todos; Doppler, angioTC y metanefrinas solo con sospecha específica."
+    },
+    {
+      "id": "nefro-hta-resistente-secundaria-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos del tratamiento farmacológico de la HTA resistente según la AHA 2018.",
+      "pasos": [
+        "Optimizar bloqueador SRAA, bloqueador de calcio y diurético",
+        "Cambiar a diurético tipo tiazida de acción larga",
+        "Agregar antagonista mineralocorticoide",
+        "Agregar betabloqueador o agonista α2 transdérmico",
+        "Agregar hidralazina y, si falla, minoxidil"
+      ],
+      "explicacion": "La hidralazina y el minoxidil exigen diurético y betabloqueador de base por la retención de sodio y la taquicardia refleja que provocan.",
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Pharmacological Treatment of RH, Figura 3 (pasos 1 a 6)",
+        "respaldo": "Paso 1: 3 fármacos (bloqueador del SRAA, bloqueador de calcio, diurético) en dosis máximas; paso 2: optimizar el diurético (clortalidona o indapamida); paso 3: antagonista mineralocorticoide; paso 4: betabloqueador o α2 central; paso 5: hidralazina; paso 6: minoxidil.",
+        "cita": "Lastly, minoxidil may be tried if hydralazine fails",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "Secuencia en HTAR: 3 fármacos, clortalidona, espironolactona, betabloqueador, hidralazina, minoxidil."
+    }
+  ],
+  "tarjetas": [
+    { "id": "nefro-hta-resistente-secundaria-t01", "frente": "¿Qué tres situaciones descartar antes de rotular HTA resistente?", "reverso": "Mala técnica de medición, efecto de delantal blanco (MAPA o automonitoreo) y falta de adherencia.", "ref": "aha2018" },
+    { "id": "nefro-hta-resistente-secundaria-t02", "frente": "¿Meta de control de PA en MAPA de 24 h (AHA 2018)?", "reverso": "<125/75 mmHg, equivalente a <130/80 en consulta.", "ref": "aha2018" },
+    { "id": "nefro-hta-resistente-secundaria-t03", "frente": "¿Prevalencia de SAHOS e hiperaldosteronismo en HTA resistente?", "reverso": "SAHOS 70-90%; hiperaldosteronismo primario cerca de 20% de las HTAR confirmadas.", "ref": "aha2018" },
+    { "id": "nefro-hta-resistente-secundaria-t04", "frente": "¿Cuándo limita la hiperkalemia el uso de espironolactona en HTA resistente?", "reverso": "VFG <45 mL/min/1,73 m² o potasio basal >4,5 mEq/L.", "ref": "aha2018" },
+    { "id": "nefro-hta-resistente-secundaria-t05", "frente": "¿Umbrales de VFG para hidroclorotiazida y clortalidona (AHA 2018)?", "reverso": "Hidroclorotiazida: natriuresis impredecible bajo 45. Clortalidona: efectiva hasta 30 (AHA 2018).", "ref": "aha2018" },
+    { "id": "nefro-hta-resistente-secundaria-t06", "frente": "¿Qué predice beneficio de revascularizar una estenosis de arteria renal?", "reverso": "HTA de inicio o agravamiento reciente (<1 año), ausencia de proteinuria y activación de renina.", "ref": "aha2022" },
+    { "id": "nefro-hta-resistente-secundaria-t07", "frente": "¿Imagen angiográfica de la DFM multifocal y su ubicación?", "reverso": "Estenosis y dilataciones alternadas (collar de perlas) en segmentos medio y distal de la arteria renal.", "ref": "fmd2019" },
+    { "id": "nefro-hta-resistente-secundaria-t08", "frente": "¿Qué alza de creatinina tolera KDIGO al iniciar IECA o ARA II?", "reverso": "Hasta 30% en 4 semanas; si la supera, reevaluar el IECA o ARA II.", "ref": "kdigo2021" }
+  ]
+}

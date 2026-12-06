@@ -1,0 +1,551 @@
+{
+  "id": "hema-transfusiones",
+  "especialidad": "Hematología",
+  "tema": "Transfusiones y reacciones transfusionales",
+  "orden": 7,
+  "fuentes": [
+    {
+      "id": "nice-ng24",
+      "sociedad": "NICE",
+      "guia": "Blood transfusion (NG24). Recomendaciones de transfusión de glóbulos rojos, plaquetas, plasma, crioprecipitado y complejo protrombínico de 2015, vigentes en la versión actualizada en 2026",
+      "anio": 2015,
+      "url": "https://www.nice.org.uk/guidance/ng24"
+    },
+    {
+      "id": "cbs-reacciones",
+      "sociedad": "Canadian Blood Services",
+      "guia": "Clinical Guide to Transfusion, capítulo 10: Transfusion reactions (Laureano, Khandelwal y Yan)",
+      "anio": 2022,
+      "url": "https://profedu.blood.ca/en/transfusion/clinical-guide/transfusion-reactions"
+    },
+    {
+      "id": "cbs-componentes",
+      "sociedad": "Canadian Blood Services",
+      "guia": "Clinical Guide to Transfusion, capítulo 2: Blood components (indicaciones, dosis y contraindicaciones)",
+      "anio": 2025,
+      "url": "https://profedu.blood.ca/en/transfusion/clinical-guide/blood-components"
+    },
+    {
+      "id": "cbs-irradiados",
+      "sociedad": "Canadian Blood Services",
+      "guia": "Clinical Guide to Transfusion, capítulo 15: Irradiated, washed and CMV-tested blood components (incluye recomendaciones del NAC 2023)",
+      "anio": 2026,
+      "url": "https://profedu.blood.ca/en/transfusion/clinical-guide/irradiated-washed-and-cmv-tested-blood-components"
+    },
+    {
+      "id": "cbs-administracion",
+      "sociedad": "Canadian Blood Services",
+      "guia": "Clinical Guide to Transfusion, capítulo 9: Blood administration",
+      "anio": 2020,
+      "url": "https://profedu.blood.ca/en/transfusion/clinical-guide/blood-administration"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La transfusión de glóbulos rojos busca aumentar la capacidad de transporte de oxígeno; cuánto tolera un paciente la anemia depende de su reserva cardiopulmonar y de la velocidad de instalación, por lo que no existe una cifra única de Hb que obligue a transfundir. Las reacciones se explican por pocos mecanismos. Los anticuerpos del receptor contra antígenos del donante causan la hemólisis aguda (sobre todo incompatibilidad ABO por error de identificación) y la hemólisis tardía (aloanticuerpos que reaparecen días después). Las citoquinas o anticuerpos contra leucocitos del donante causan la reacción febril no hemolítica, y las proteínas plasmáticas, las reacciones alérgicas. En el TRALI, una condición previa del paciente (primer golpe) se suma a anticuerpos anti-HLA o modificadores biológicos de la unidad (segundo golpe) y produce edema pulmonar no cardiogénico; en el TACO, el mecanismo es la sobrecarga hidrostática. En la EICH asociada a transfusión, linfocitos T viables del donante se injertan y atacan al receptor cuando este no los reconoce como extraños (similitud HLA o inmunodepresión celular); se previene irradiando los componentes celulares.",
+      "esquema": [
+        "Causa: incompatibilidad inmune (ABO, aloanticuerpos), componentes del donante (leucocitos, proteínas, anticuerpos, linfocitos T), volumen o bacterias",
+        "Mecanismo: hemólisis intra o extravascular, liberación de citoquinas, edema pulmonar hidrostático (TACO) o por daño capilar (TRALI), injerto de linfocitos del donante",
+        "Consecuencia: fiebre, urticaria o anafilaxia, hipotensión, hemoglobinuria, falla respiratoria, ictericia tardía o pancitopenia"
+      ],
+      "fuente": ["cbs-componentes", "cbs-reacciones", "cbs-irradiados"],
+      "seccion": "Red blood cells: indications; Transfusion reactions; Irradiated blood components: clinical significance"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Fiebre transfusional: alza de temperatura mayor de 1 °C y/o temperatura sobre 38 °C durante la transfusión o hasta 4 h después. Diferencial: reacción febril no hemolítica (RFNH), hemolítica aguda, TRALI, contaminación bacteriana o causa ajena a la transfusión.",
+        "RFNH: de las más frecuentes (4,6% con plaquetas y 0,33% con GR); puede dar calofríos. Manejo sintomático con paracetamol. La premedicación con paracetamol y difenhidramina no la previene.",
+        "Hemolítica aguda: fiebre, calofríos, hemoglobinuria, dolor, disnea, hipotensión y oliguria. Causa principal: incompatibilidad ABO, muchas veces por error administrativo. Puede llevar a falla renal aguda y CID.",
+        "Contaminación bacteriana (más con plaquetas): fiebre, taquicardia e hipotensión. Detener, cultivar al paciente y la unidad, antibióticos empíricos y avisar al banco.",
+        "TACO: disnea con signos de sobrecarga de volumen durante o hasta 12 h después; la PA puede subir, responde a diuréticos y el BNP sube (>1,5 veces el valor pretransfusional apoya). Riesgo en insuficiencia cardíaca, enfermedad coronaria, falla renal y edades extremas.",
+        "TRALI: edema pulmonar no cardiogénico con hipoxemia (PaO2/FiO2 ≤300 o SatO2 <90% ambiental) e infiltrados bilaterales, durante o dentro de 6 h; la PA puede bajar y puede haber fiebre; respuesta a diuréticos inconsistente.",
+        "Alérgica menor: urticaria, prurito, rubor; más frecuente con plaquetas y plasma. Anafilaxia: rara (~1 en 50.000 unidades de GR).",
+        "Hemolítica tardía: más de 24 h después, mediana 1-2 semanas; ictericia, fiebre baja, marcadores de hemólisis y Coombs directo positivo, por aloanticuerpos (anti-E, Jka, c, Fya, K).",
+        "Púrpura postransfusional: trombocitopenia grave dentro de 2 semanas por aloanticuerpos anti-HPA; mortalidad 10-20%.",
+        "EICH asociada a transfusión: fiebre, exantema, alza de transaminasas y pancitopenia a los 8-14 días (mediana 11); mortalidad >90%."
+      ],
+      "fuente": "cbs-reacciones",
+      "seccion": "Fever; Dyspnea (Tablas 3, 4 y 5); Allergic reactions; Delayed cytopenias"
+    },
+    "estudio": {
+      "puntos": [
+        "Ante sospecha de hemólisis aguda: demostrar incompatibilidad serológica (Coombs directo, repetir la prueba cruzada) y hemólisis (LDH, bilirrubina, haptoglobina, hemoglobinemia); buscar falla renal aguda y CID.",
+        "Ante fiebre con hipotensión o taquicardia: hemocultivos del paciente y cultivo de la unidad.",
+        "Ante disnea: distinguir TACO de TRALI por PA, balance hídrico, respuesta a diurético y BNP.",
+        "Rendimiento esperado: 1 unidad de GR sube la Hb ~1 g/dL en un adulto de 70 kg sin sangrado; 1 dosis adulto de plaquetas sube el recuento 15.000-25.000/µL a la hora. Un rendimiento menor obliga a pensar en sangrado, hemólisis o consumo."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Coombs directo y nueva prueba cruzada", "Incompatibilidad serológica en hemólisis aguda; Coombs positivo también en la tardía"],
+          ["LDH, bilirrubina, haptoglobina, hemoglobina libre", "Confirmar hemólisis"],
+          ["Creatinina, TP, TTPA y fibrinógeno", "Falla renal aguda y CID en la hemolítica aguda"],
+          ["Hemocultivos del paciente y cultivo de la unidad", "Contaminación bacteriana"],
+          ["BNP o NT-proBNP", ">1,5 veces el valor pretransfusional apoya TACO"],
+          ["Radiografía de tórax y oximetría", "Edema pulmonar bilateral e hipoxemia (TACO o TRALI)"],
+          ["Recuento de plaquetas y anticuerpos anti-HPA", "Púrpura postransfusional (tomar antes de la IGIV)"]
+        ]
+      },
+      "fuente": ["cbs-reacciones", "cbs-componentes"],
+      "seccion": "Acute hemolytic transfusion reaction; Table 3; Post-transfusion purpura; Dose and administration"
+    },
+    "tratamiento": {
+      "puntos": [
+        "GR (NICE): umbral restrictivo de Hb 7 g/dL con meta 7-9 g/dL, salvo hemorragia mayor, síndrome coronario agudo o transfusión crónica. En síndrome coronario agudo: umbral 8 g/dL y meta 8-10 g/dL.",
+        "GR (Canadian Blood Services): considerar bajo 7 g/dL en hospitalizados (incluye UCI y oncológicos), bajo 7,5 g/dL en cirugía cardíaca y bajo 8 g/dL en isquemia cardíaca o cirugía ortopédica. No usar GR para reponer volumen.",
+        "Sin sangrado activo: transfundir una unidad de GR por vez y reevaluar clínica y Hb antes de la siguiente.",
+        "Plaquetas profilácticas (NICE): bajo 10.000/µL sin sangrado ni procedimiento. Procedimiento invasivo: subir sobre 50.000/µL (50.000-75.000 si alto riesgo de sangrado). Cirugía del SNC o polo posterior del ojo: sobre 100.000/µL.",
+        "Plaquetas terapéuticas (NICE): sangrado clínicamente significativo (OMS grado 2) con recuento bajo 30.000/µL; en sangrado grave o en sitio crítico, umbral hasta 100.000/µL. Una sola dosis por transfusión, salvo sangrado crítico con trombocitopenia grave.",
+        "NICE: sin plaquetas profilácticas de rutina en falla medular crónica, PTI, TIH y PTT, ni para procedimientos de bajo riesgo (CVC en adultos, mielograma y biopsia). Canadian Blood Services no las recomienda en PTI, TIH ni PTT por riesgo de empeorarlas o de trombosis.",
+        "Plasma: solo con sangrado clínicamente significativo y TP o TTPA >1,5 veces el control, o antes de procedimientos con riesgo de sangrado. No para corregir pruebas sin sangrado, no para revertir warfarina (usar complejo protrombínico) ni anticoagulantes orales directos. Dosis 10-15 mL/kg (3-4 unidades en un adulto).",
+        "Crioprecipitado (NICE): sangrado clínicamente significativo con fibrinógeno <150 mg/dL; profiláctico antes de procedimiento con fibrinógeno <100 mg/dL. Dosis adulto: 2 pools (NICE) o 1 unidad por 10 kg (Canadian Blood Services, que usa fibrinógeno <100 mg/dL con sangrado como base objetiva).",
+        "Complejo protrombínico inmediato para revertir warfarina en sangrado grave o TEC con sospecha de hemorragia intracraneana.",
+        "Ante cualquier reacción: detener la transfusión de inmediato, mantener el acceso venoso con suero fisiológico y avisar al banco de sangre. Específico: TACO con diurético y oxígeno; RFNH con paracetamol; alérgica menor con antihistamínico (puede reiniciarse más lento); anafilaxia con adrenalina; sospecha bacteriana con cultivos y antibióticos; púrpura postransfusional con IGIV.",
+        "Componentes irradiados según las recomendaciones canadienses (NAC 2023), que previenen la EICH asociada a transfusión: donación de familiares de primer o segundo grado, plaquetas HLA compatibles, granulocitos, linfoma de Hodgkin, aplasia tratada con globulina antitimocítica, trasplante de progenitores alogénico o autólogo, terapia CAR-T, inmunodeficiencia T congénita y análogos de purina (fludarabina, cladribina, pentostatina), bendamustina o alemtuzumab. La leucorreducción sola no basta; el plasma congelado y el crioprecipitado no necesitan irradiarse."
+      ],
+      "algoritmo": [
+        { "paso": "Signo nuevo durante o después de la transfusión (fiebre, calofríos, disnea, hipotensión, urticaria): detener la transfusión, mantener la vía con suero fisiológico y avisar al banco" },
+        { "si": "Solo urticaria o prurito, sin compromiso respiratorio ni hemodinámico", "entonces": "Antihistamínico; se puede reiniciar a menor velocidad", "sino": "No reiniciar; estudiar según el síntoma dominante" },
+        { "si": "Fiebre con hipotensión, hemoglobinuria o dolor", "entonces": "Hemolítica aguda o contaminación bacteriana: Coombs directo, nueva prueba cruzada, marcadores de hemólisis, cultivos del paciente y de la unidad", "sino": "Fiebre aislada: probable RFNH, paracetamol" },
+        { "si": "Disnea con edema pulmonar e hipertensión, balance positivo o BNP alto", "entonces": "TACO: diurético y oxígeno", "sino": "Hipoxemia con infiltrados sin sobrecarga, PA normal o baja: TRALI, soporte respiratorio" }
+      ],
+      "fuente": ["nice-ng24", "cbs-componentes", "cbs-reacciones", "cbs-administracion", "cbs-irradiados"],
+      "seccion": "NICE 1.5-1.12; CBS cap. 2 (indicaciones, contraindicaciones y dosis), cap. 9 (patient monitoring), cap. 10 y cap. 15 (Tabla 2)"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Controlar condición y signos vitales antes, durante y después de cada transfusión, en un lugar con personal capaz de manejar reacciones agudas (NICE).",
+        "Observar al paciente los primeros 5-15 min de cada unidad y repetir signos vitales a los 15 min antes de aumentar la velocidad.",
+        "Después de cada componente: reevaluar clínica y Hb (GR), recuento plaquetario (plaquetas), pruebas de coagulación (plasma) y fibrinógeno (crioprecipitado), y decidir nuevas dosis.",
+        "Prevención de la hemólisis tardía: transfundir solo cuando es necesario, repetir la búsqueda de anticuerpos, mantener el registro de anticuerpos del paciente y compartirlo entre bancos.",
+        "Sobrecarga de hierro en politransfundidos: cada unidad de GR aporta 200-250 mg de hierro y el riesgo de depósito aumenta tras 10-20 unidades; diagnóstico con RM hepática, seguimiento con ferritina y saturación de transferrina, y quelación si las transfusiones continúan.",
+        "Duración de la irradiación: en linfoma de Hodgkin, al menos 6 meses después de la remisión; con análogos de purina, durante el tratamiento y al menos 6 meses después de suspenderlo.",
+        "Notificar toda reacción al banco de sangre (hemovigilancia)."
+      ],
+      "fuente": ["nice-ng24", "cbs-administracion", "cbs-reacciones", "cbs-irradiados"],
+      "seccion": "NICE 1.6.2, 1.8.3, 1.10.1, 1.12.2 y 1.13; CBS cap. 9 (patient monitoring), cap. 10 (delayed hemolytic transfusion reaction, iron overload) y cap. 15 (Tabla 2)"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "hema-transfusiones-01",
+      "enunciado": "Hombre de 66 años hospitalizado por un síndrome coronario agudo sin elevación del ST. No tiene sangrado activo. Según NICE, ¿qué umbral y meta de Hb corresponden para transfundir glóbulos rojos?",
+      "alternativas": [
+        { "texto": "Umbral 7 g/dL y meta 7-9 g/dL", "explicacion": "Es el esquema restrictivo, que NICE excluye explícitamente en el síndrome coronario agudo." },
+        { "texto": "Umbral 9 g/dL y meta 10-12 g/dL", "explicacion": "Es más liberal de lo que sugiere la guía." },
+        { "texto": "Umbral 8 g/dL y meta 8-10 g/dL", "explicacion": "Correcta. En síndrome coronario agudo NICE sugiere un umbral de 8 g/dL y una meta de 8-10 g/dL después de transfundir." },
+        { "texto": "Umbral 6 g/dL y meta 6-8 g/dL", "explicacion": "No es un umbral de la guía y es inseguro en isquemia miocárdica." },
+        { "texto": "Transfundir hasta Hb mayor de 10 g/dL", "explicacion": "La guía no plantea normalizar la Hb; el límite superior de la meta es 10 g/dL." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "nice-ng24",
+        "seccion": "Recomendación 1.5.3",
+        "respaldo": "NICE sugiere considerar un umbral de transfusión de glóbulos rojos de 80 g/L y una meta de Hb de 80-100 g/L después de transfundir en personas con síndrome coronario agudo.",
+        "cita": "Consider a red blood cell transfusion threshold of 80 g/litre and a haemoglobin concentration target of 80 to 100 g/litre",
+        "enlace": "https://www.nice.org.uk/guidance/ng24/chapter/Red-blood-cell-transfusion"
+      },
+      "puntoClave": "Síndrome coronario agudo: transfundir bajo 8 g/dL con meta de 8-10 g/dL (NICE)."
+    },
+    {
+      "id": "hema-transfusiones-02",
+      "enunciado": "Según Canadian Blood Services, ¿en cuál de estos pacientes la transfusión de plaquetas no se recomienda porque puede empeorar la enfermedad o aumentar el riesgo de trombosis?",
+      "alternativas": [
+        { "texto": "Leucemia mieloide aguda en inducción con 7.000/µL plaquetas", "explicacion": "Es la indicación clásica de profilaxis bajo 10.000/µL." },
+        { "texto": "Trombocitopenia inducida por heparina sin sangrado", "explicacion": "Correcta. La guía no recomienda plaquetas en PTI, TIH ni PTT." },
+        { "texto": "Hemorragia digestiva con 25.000/µL plaquetas", "explicacion": "El sangrado clínicamente significativo con recuento bajo 30.000/µL es indicación de transfundir." },
+        { "texto": "Neurocirugía programada con 80.000/µL plaquetas", "explicacion": "En cirugía del SNC se busca un recuento sobre 100.000/µL." },
+        { "texto": "Disfunción plaquetaria con sangrado tras cirugía", "explicacion": "El sangrado por plaquetas disfuncionantes es indicación de transfusión." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "cbs-componentes",
+        "seccion": "Platelets: contraindications",
+        "respaldo": "Canadian Blood Services no recomienda transfundir plaquetas en PTI, TIH o PTT, porque pueden empeorar estas condiciones o aumentar el riesgo de trombosis.",
+        "cita": "Platelet transfusions are not recommended for patients with immune thrombocytopenic purpura (ITP), heparin-induced thrombocytopenia (HIT) or thrombotic thrombocytopenic purpura (TTP)",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/blood-components"
+      },
+      "puntoClave": "PTI, TIH y PTT: no transfundir plaquetas de rutina."
+    },
+    {
+      "id": "hema-transfusiones-03",
+      "enunciado": "Mujer de 59 años con mielodisplasia y plaquetas de 32.000/µL, sin sangrado, que requiere la instalación de un catéter venoso central. Según NICE, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "Transfundir plaquetas hasta superar 50.000/µL", "explicacion": "Ese umbral es para procedimientos invasivos en general; el CVC en adultos está catalogado como de bajo riesgo." },
+        { "texto": "Transfundir plaquetas hasta superar 100.000/µL", "explicacion": "Es el umbral para cirugía del SNC o del polo posterior del ojo." },
+        { "texto": "Transfundir plasma fresco congelado previo al procedimiento", "explicacion": "El plasma no corrige la trombocitopenia y no está indicado sin coagulopatía." },
+        { "texto": "Instalar el catéter sin transfusión profiláctica de plaquetas", "explicacion": "Correcta. NICE no recomienda plaquetas profilácticas para procedimientos de bajo riesgo como el CVC en adultos." },
+        { "texto": "Transfundir una dosis de plaquetas y luego dos más", "explicacion": "Además de no estar indicada, NICE recomienda una sola dosis por transfusión." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "nice-ng24",
+        "seccion": "Recomendación 1.7.8",
+        "respaldo": "NICE recomienda no transfundir plaquetas profilácticas en procedimientos de bajo riesgo de sangrado, como la instalación de un catéter venoso central en adultos o el mielograma con biopsia.",
+        "cita": "Do not offer prophylactic platelet transfusions to people having procedures with a low risk of bleeding",
+        "enlace": "https://www.nice.org.uk/guidance/ng24/chapter/Platelet-transfusion"
+      },
+      "puntoClave": "CVC en adultos y mielograma: sin plaquetas profilácticas."
+    },
+    {
+      "id": "hema-transfusiones-04",
+      "enunciado": "Paciente con hemorragia clínicamente significativa en tratamiento con warfarina, sin hemorragia masiva. Según NICE, ¿qué hemocomponente o fármaco NO se debe usar para revertir la anticoagulación?",
+      "alternativas": [
+        { "texto": "Complejo protrombínico", "explicacion": "Es el indicado para la reversión urgente de warfarina en sangrado grave." },
+        { "texto": "Vitamina K", "explicacion": "Se usa junto al complejo protrombínico; no es lo que la guía desaconseja." },
+        { "texto": "Complejo protrombínico adicional según el INR", "explicacion": "NICE indica controlar el INR y considerar más complejo protrombínico si la reversión es insuficiente." },
+        { "texto": "Plasma fresco congelado", "explicacion": "Correcta. NICE indica no usar plasma para corregir la coagulación cuando se necesita revertir un antagonista de vitamina K." },
+        { "texto": "Glóbulos rojos si hay anemia sintomática", "explicacion": "Pueden indicarse por la anemia; no revierten la anticoagulación y no están contraindicados." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "nice-ng24",
+        "seccion": "Recomendación 1.9.2",
+        "respaldo": "NICE recomienda no transfundir plasma fresco congelado para corregir la coagulación en personas que necesitan revertir un antagonista de vitamina K; para eso se usa el complejo protrombínico.",
+        "cita": "Do not offer fresh frozen plasma transfusions to correct abnormal coagulation in people who:",
+        "enlace": "https://www.nice.org.uk/guidance/ng24/chapter/Fresh-frozen-plasma-transfusion"
+      },
+      "puntoClave": "Warfarina con sangrado grave: complejo protrombínico, no plasma."
+    },
+    {
+      "id": "hema-transfusiones-05",
+      "enunciado": "Paciente con antecedente de dos reacciones febriles no hemolíticas. El equipo propone premedicar con paracetamol y difenhidramina antes de cada transfusión. Según Canadian Blood Services, ¿qué es correcto?",
+      "alternativas": [
+        { "texto": "La premedicación reduce a la mitad la incidencia de reacción febril", "explicacion": "La evidencia no muestra ese efecto." },
+        { "texto": "La premedicación con paracetamol y difenhidramina no previene la reacción febril", "explicacion": "Correcta. Su uso profiláctico es ineficaz; se evalúa caso a caso en quien tuvo reacciones previas." },
+        { "texto": "Debe premedicarse con corticoides en todos los pacientes", "explicacion": "La guía no recomienda premedicación universal." },
+        { "texto": "Debe usarse sangre irradiada para evitar nuevas reacciones febriles", "explicacion": "La irradiación previene la EICH asociada a transfusión, no la reacción febril." },
+        { "texto": "La reacción febril contraindica nuevas transfusiones", "explicacion": "Es una reacción benigna y frecuente que no contraindica transfundir." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "cbs-reacciones",
+        "seccion": "Febrile non-hemolytic transfusion reaction",
+        "respaldo": "La reacción febril no hemolítica es de las más frecuentes; su manejo es de soporte con paracetamol, y el uso profiláctico de paracetamol con difenhidramina no disminuye su aparición.",
+        "cita": "Prophylactic use of acetaminophen and diphenhydramine is ineffective in decreasing occurrence of FNHTR",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/transfusion-reactions"
+      },
+      "puntoClave": "Premedicar con paracetamol y difenhidramina no previene la reacción febril."
+    },
+    {
+      "id": "hema-transfusiones-06",
+      "enunciado": "¿Cuál de estas características define al TRALI?",
+      "alternativas": [
+        { "texto": "Hipertensión arterial que mejora con diurético", "explicacion": "Orienta a TACO, que cursa con sobrecarga de volumen y responde a diuréticos." },
+        { "texto": "Ictericia y Coombs directo positivo a la semana", "explicacion": "Corresponde a la reacción hemolítica tardía." },
+        { "texto": "Edema pulmonar no cardiogénico dentro de 6 h", "explicacion": "Correcta. El TRALI es edema pulmonar no cardiogénico con falla respiratoria, durante o dentro de 6 h de la transfusión." },
+        { "texto": "Urticaria y prurito sin hipoxemia", "explicacion": "Es una reacción alérgica menor." },
+        { "texto": "Trombocitopenia grave a las dos semanas", "explicacion": "Corresponde a la púrpura postransfusional." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "cbs-reacciones",
+        "seccion": "Transfusion-related acute lung injury; Tabla 4",
+        "respaldo": "El TRALI se caracteriza por edema pulmonar no cardiogénico y falla respiratoria, con hipoxemia e infiltrados bilaterales que aparecen durante o dentro de 6 h de la transfusión, sin hipertensión auricular izquierda como causa principal.",
+        "cita": "TRALI is a condition that is characterized by non-cardiogenic pulmonary edema and respiratory failure.",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/transfusion-reactions"
+      },
+      "puntoClave": "TRALI: edema pulmonar no cardiogénico en las primeras 6 h."
+    },
+    {
+      "id": "hema-transfusiones-07",
+      "enunciado": "Mujer de 41 años, multípara, transfundida con 2 unidades de GR por una hemorragia posparto hace 9 días. Consulta por ictericia y fiebre baja. Hb 7,9 g/dL (era 9,8 g/dL al alta), LDH elevada, haptoglobina indetectable y Coombs directo positivo. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        { "texto": "Reacción hemolítica aguda por incompatibilidad ABO", "explicacion": "Ocurre durante la transfusión o en minutos a horas, no al noveno día." },
+        { "texto": "Púrpura postransfusional", "explicacion": "Produce trombocitopenia grave, no hemólisis con Coombs positivo." },
+        { "texto": "EICH asociada a transfusión", "explicacion": "Da fiebre, exantema, transaminasas altas y pancitopenia, no hemólisis con Coombs positivo." },
+        { "texto": "Contaminación bacteriana de la unidad", "explicacion": "Se manifiesta durante la transfusión con fiebre, taquicardia e hipotensión." },
+        { "texto": "Reacción hemolítica tardía por aloanticuerpos", "explicacion": "Correcta. Aparece más de 24 h después (mediana 1-2 semanas) con ictericia, fiebre baja, hemólisis y Coombs directo positivo." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "cbs-reacciones",
+        "seccion": "Delayed hemolytic transfusion reaction",
+        "respaldo": "La reacción hemolítica tardía ocurre después de 24 h, típicamente a la semana o dos, con ictericia, fiebre baja y laboratorio de hemólisis con Coombs directo positivo, por aloanticuerpos contra antígenos eritrocitarios.",
+        "cita": "The median time of presentation is 1–2 weeks after the transfusion.",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/transfusion-reactions"
+      },
+      "puntoClave": "Hemólisis con Coombs positivo 1-2 semanas después: reacción hemolítica tardía."
+    },
+    {
+      "id": "hema-transfusiones-08",
+      "enunciado": "¿Cuál de estos pacientes requiere componentes celulares irradiados según las recomendaciones canadienses (NAC 2023)?",
+      "alternativas": [
+        { "texto": "Mujer con PTI que recibe plasma por coagulopatía", "explicacion": "El plasma congelado no contiene leucocitos viables y no requiere irradiación; la PTI no es indicación." },
+        { "texto": "Hombre con LLC tratado con fludarabina", "explicacion": "Correcta. Los análogos de purina (fludarabina, cladribina, pentostatina) son indicación de irradiar durante y al menos 6 meses después del tratamiento." },
+        { "texto": "Paciente con hemorragia digestiva y anemia ferropénica", "explicacion": "No tiene inmunodepresión celular ni otro factor de riesgo de EICH asociada a transfusión." },
+        { "texto": "Paciente con insuficiencia renal crónica en hemodiálisis", "explicacion": "La insuficiencia renal no está entre las indicaciones de irradiación." },
+        { "texto": "Paciente que recibe crioprecipitado por hipofibrinogenemia", "explicacion": "El crioprecipitado es un derivado congelado del plasma y no requiere irradiación." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "cbs-irradiados",
+        "seccion": "Clinical indications; Tabla 2",
+        "respaldo": "Se recomienda irradiar los componentes celulares en pacientes con mayor riesgo de EICH asociada a transfusión; la tabla del NAC incluye a quienes reciben análogos de purina como la fludarabina, durante el tratamiento y al menos 6 meses después.",
+        "cita": "Use of irradiated cellular blood components is recommended for patients with an increased risk of TA-GvHD",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/irradiated-washed-and-cmv-tested-blood-components"
+      },
+      "puntoClave": "Fludarabina y otros análogos de purina: componentes celulares irradiados."
+    },
+    {
+      "id": "hema-transfusiones-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 78 años con insuficiencia cardíaca (FEVI 35%) y ERC etapa 4, hospitalizado por anemia de 6,5 g/dL. Recibe 2 unidades de GR en 3 horas. Al terminar la segunda presenta disnea, PA 172/96 mmHg, FC 108 lpm, SatO2 87% ambiental, yugulares ingurgitadas y crepitaciones bilaterales. Afebril. Radiografía con edema pulmonar bilateral y cardiomegalia. NT-proBNP 3 veces el valor previo. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Furosemida EV y oxígeno", "explicacion": "Correcta. Es un TACO: sobrecarga de volumen con hipertensión y BNP alto; se detiene la transfusión y se dan diuréticos y oxígeno." },
+        { "texto": "Hidrocortisona y clorfenamina EV", "explicacion": "Es el manejo de una reacción alérgica; no hay urticaria ni broncoespasmo." },
+        { "texto": "Suero fisiológico en bolo de 1 L", "explicacion": "Agravaría la sobrecarga; el volumen se usa si hay hipotensión, no en este cuadro hipertensivo." },
+        { "texto": "Completar una tercera unidad más lento", "explicacion": "Ante sospecha de reacción la transfusión se detiene; además, más volumen empeora el TACO." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "cbs-reacciones",
+        "seccion": "Transfusion-associated circulatory overload; Tablas 3 y 5",
+        "respaldo": "El TACO cursa con disnea y sobrecarga de volumen, con PA que puede subir, respuesta a diuréticos y BNP elevado. Ante la sospecha se detiene la transfusión y se dan diuréticos y oxígeno. Son factores de riesgo la insuficiencia cardíaca, la enfermedad coronaria, la falla renal y las edades extremas.",
+        "cita": "If TACO is suspected, the transfusion must be stopped and diuretics given to address the pulmonary edema.",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/transfusion-reactions"
+      },
+      "puntoClave": "TACO: detener la transfusión, diurético y oxígeno; prevenir con una unidad por vez y goteo lento."
+    },
+    {
+      "id": "hema-transfusiones-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 47 años hospitalizada por hemorragia digestiva. A los 10 minutos de iniciar la primera unidad de GR presenta calofríos, temperatura 39,1 °C, dolor lumbar, PA 82/50 mmHg y orina de color oscuro. Se detuvo la transfusión y se mantiene la vía con suero fisiológico. Se descubre que la unidad estaba rotulada para otro paciente. ¿Qué examen corresponde solicitar para confirmar el mecanismo?",
+      "alternativas": [
+        { "texto": "NT-proBNP comparado con el previo", "explicacion": "Sirve para apoyar TACO, cuadro con hipertensión y sobrecarga, no con hipotensión y hemoglobinuria." },
+        { "texto": "Anticuerpos anti-HPA en el suero", "explicacion": "Se piden ante sospecha de púrpura postransfusional, que da trombocitopenia a los días." },
+        { "texto": "Coombs directo y nueva prueba cruzada", "explicacion": "Correcta. En la hemolítica aguda (error ABO) el laboratorio demuestra incompatibilidad serológica: Coombs directo positivo e incompatibilidad al repetir la prueba cruzada." },
+        { "texto": "Niveles de IgA y anticuerpos anti-IgA", "explicacion": "Se estudian en anafilaxia; aquí no hay urticaria, broncoespasmo ni angioedema." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "cbs-reacciones",
+        "seccion": "Acute hemolytic transfusion reaction",
+        "respaldo": "En la reacción hemolítica aguda (fiebre, calofríos, hemoglobinuria, dolor, hipotensión) el laboratorio muestra incompatibilidad serológica (Coombs directo positivo e incompatibilidad al repetir la prueba cruzada) y hemólisis; los errores administrativos son una causa importante de transfusión ABO incompatible.",
+        "cita": "Laboratory investigations can demonstrate serologic incompatibility (a positive direct antiglobulin test [DAT], incompatibility with repeat crossmatch)",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/transfusion-reactions"
+      },
+      "puntoClave": "Sospecha de hemólisis aguda: Coombs directo y repetir la prueba cruzada."
+    },
+    {
+      "id": "hema-transfusiones-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 62 años con leucemia mieloide aguda en el día 12 de la inducción. Afebril, sin sangrado, sin procedimientos programados. Hb 8,2 g/dL, plaquetas 6.000/µL. Según NICE, la conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Observar hasta que presente sangrado", "explicacion": "Esa conducta corresponde a la falla medular crónica; en quimioterapia se indica profilaxis bajo 10.000/µL." },
+        { "texto": "Transfundir una dosis de plaquetas", "explicacion": "Correcta. Está bajo 10.000/µL sin sangrado ni procedimiento, y NICE recomienda no transfundir más de una dosis de rutina." },
+        { "texto": "Transfundir dos dosis de plaquetas", "explicacion": "Más de una dosis solo se considera con trombocitopenia grave y sangrado en sitio crítico." },
+        { "texto": "Transfundir plaquetas y una unidad de GR", "explicacion": "La Hb de 8,2 g/dL está sobre el umbral restrictivo de 7 g/dL." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "nice-ng24",
+        "seccion": "Recomendaciones 1.7.3 y 1.8.1",
+        "respaldo": "NICE recomienda plaquetas profilácticas con recuento bajo 10.000/µL en personas sin sangrado ni procedimientos, salvo falla medular crónica, PTI, TIH o PTT, y no transfundir de rutina más de una dosis por vez.",
+        "cita": "Do not routinely transfuse more than a single dose of platelets.",
+        "enlace": "https://www.nice.org.uk/guidance/ng24/chapter/Platelet-transfusion"
+      },
+      "puntoClave": "Quimioterapia sin sangrado: una dosis de plaquetas si el recuento es menor de 10.000/µL."
+    },
+    {
+      "id": "hema-transfusiones-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 70 años, sin cardiopatía conocida, hospitalizada por neumonía adquirida en la comunidad. Hemodinámicamente estable, sin sangrado ni síntomas atribuibles a anemia. Hb 7,4 g/dL, VCM 88 fL, ferritina y vitamina B12 normales. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Transfundir una unidad de GR", "explicacion": "La Hb está sobre el umbral de 7 g/dL y no hay cardiopatía isquémica ni síntomas." },
+        { "texto": "Transfundir dos unidades de GR", "explicacion": "Además de no estar indicada, sin sangrado activo se transfunde de a una unidad." },
+        { "texto": "No transfundir y controlar Hb", "explicacion": "Correcta. En hospitalizados se considera transfundir bajo 7 g/dL; con 7,4 g/dL, estable y sin isquemia, se observa." },
+        { "texto": "Transfundir hasta Hb de 10 g/dL", "explicacion": "Es una estrategia liberal que las guías no recomiendan." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "cbs-componentes",
+        "seccion": "Red blood cells: indications",
+        "respaldo": "En general, se puede considerar transfundir cuando la Hb cae bajo 70 g/L (7 g/dL) en hospitalizados, incluidos pacientes de UCI y oncológicos; bajo 7,5 g/dL en cirugía cardíaca y bajo 8 g/dL en isquemia cardíaca o cirugía ortopédica.",
+        "cita": "Generally, transfusion may be considered when the hemoglobin falls below 70 g/L among hospitalized patients (including ICU and oncology patients)",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/blood-components"
+      },
+      "puntoClave": "Hospitalizado estable sin isquemia: transfundir solo bajo 7 g/dL."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "hema-transfusiones-e01",
+      "tipo": "vf",
+      "afirmacion": "El plasma no debe usarse para revertir anticoagulantes orales directos.",
+      "verdadero": true,
+      "explicacion": "Canadian Blood Services lo contraindica expresamente; la reversión de estos fármacos usa otras estrategias.",
+      "fuente": {
+        "ref": "cbs-componentes",
+        "seccion": "Plasma: contraindications",
+        "respaldo": "La guía indica que el plasma no debe usarse para revertir anticoagulantes orales directos ni como simple reposición de volumen.",
+        "cita": "Plasma should not be used in the reversal of direct oral anticoagulants (DOACs).",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/blood-components"
+      },
+      "puntoClave": "Anticoagulantes orales directos: el plasma no sirve para revertirlos."
+    },
+    {
+      "id": "hema-transfusiones-e02",
+      "tipo": "vf",
+      "afirmacion": "En pacientes con riesgo de EICH asociada a transfusión, basta con usar componentes leucorreducidos.",
+      "verdadero": false,
+      "explicacion": "Falsa. La leucorreducción sola es una prevención insuficiente; los componentes celulares deben irradiarse (o tratarse con reducción de patógenos).",
+      "fuente": {
+        "ref": "cbs-irradiados",
+        "seccion": "Component processing",
+        "respaldo": "Aunque la EICH asociada a transfusión es rara con componentes leucorreducidos, la leucorreducción sola no basta porque se desconoce la dosis mínima de linfocitos capaz de causarla.",
+        "cita": "leukoreduction (a pre-storage filtration process) alone is an insufficient prevention strategy",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/irradiated-washed-and-cmv-tested-blood-components"
+      },
+      "puntoClave": "Prevenir EICH asociada a transfusión: irradiar; leucorreducir no basta."
+    },
+    {
+      "id": "hema-transfusiones-e03",
+      "tipo": "vf",
+      "afirmacion": "El plasma fresco congelado y el crioprecipitado no requieren irradiación.",
+      "verdadero": true,
+      "explicacion": "No contienen leucocitos viables y no se han asociado a EICH asociada a transfusión; se irradian solo los componentes celulares.",
+      "fuente": {
+        "ref": "cbs-irradiados",
+        "seccion": "Components not requiring irradiation",
+        "respaldo": "El plasma congelado, el crioprecipitado y los productos plasmáticos fraccionados no se han asociado a EICH asociada a transfusión porque no tienen leucocitos viables, por lo que no se irradian.",
+        "cita": "have not been associated with TA-GvHD as they do not contain viable white blood cells",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/irradiated-washed-and-cmv-tested-blood-components"
+      },
+      "puntoClave": "Se irradian GR, plaquetas y granulocitos; plasma y crioprecipitado no."
+    },
+    {
+      "id": "hema-transfusiones-e04",
+      "tipo": "vf",
+      "afirmacion": "Ante una reacción alérgica menor (urticaria aislada), la transfusión debe suspenderse en forma definitiva.",
+      "verdadero": false,
+      "explicacion": "Falsa. La reacción alérgica menor suele ser autolimitada; con antihistamínico, la transfusión a menudo puede reiniciarse a menor velocidad si no hay signos de reacción grave.",
+      "fuente": {
+        "ref": "cbs-reacciones",
+        "seccion": "Minor allergic reaction",
+        "respaldo": "Las reacciones alérgicas menores (urticaria, prurito, rubor) suelen ser autolimitadas; la transfusión puede reiniciarse más lento si no hay evidencia de reacción alérgica grave, y se tratan con antihistamínicos.",
+        "cita": "transfusions can often be restarted at a slower rate if there is no evidence of a severe allergic reaction",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/transfusion-reactions"
+      },
+      "puntoClave": "Urticaria aislada: antihistamínico y reiniciar más lento."
+    },
+    {
+      "id": "hema-transfusiones-e05",
+      "tipo": "cifra",
+      "texto": "Según NICE, antes de un procedimiento invasivo con riesgo de sangrado se considera crioprecipitado profiláctico con un fibrinógeno bajo el umbral de ___ mg/dL.",
+      "correcta": "100",
+      "distractores": ["150", "50", "200"],
+      "explicacion": "NICE usa 1,0 g/L (100 mg/dL) para la profilaxis antes de procedimientos y 1,5 g/L (150 mg/dL) cuando hay sangrado clínicamente significativo.",
+      "fuente": {
+        "ref": "nice-ng24",
+        "seccion": "Recomendaciones 1.11.1 y 1.11.3",
+        "respaldo": "NICE sugiere crioprecipitado profiláctico con fibrinógeno bajo 1,0 g/L en procedimientos o cirugía con riesgo de sangrado significativo, y crioprecipitado con fibrinógeno bajo 1,5 g/L si hay sangrado clínicamente significativo sin hemorragia mayor.",
+        "cita": "Consider prophylactic cryoprecipitate transfusions for people with a fibrinogen level below 1.0 g/litre",
+        "enlace": "https://www.nice.org.uk/guidance/ng24/chapter/Cryoprecipitate-transfusion"
+      },
+      "puntoClave": "Crioprecipitado: fibrinógeno <100 mg/dL antes de procedimiento; <150 mg/dL si sangra (NICE)."
+    },
+    {
+      "id": "hema-transfusiones-e06",
+      "tipo": "cifra",
+      "texto": "Una unidad de glóbulos rojos sube la Hb en aproximadamente ___ g/dL en un adulto de 70 kg sin sangrado.",
+      "correcta": "1",
+      "distractores": ["0,5", "2", "3"],
+      "explicacion": "El aumento esperado es ~10 g/L, es decir ~1 g/dL; un rendimiento menor sugiere sangrado o hemólisis.",
+      "fuente": {
+        "ref": "cbs-componentes",
+        "seccion": "Red blood cells: dose and administration",
+        "respaldo": "Una unidad de GR suele aumentar la Hb en alrededor de 10 g/L en un adulto de 70 kg que no está sangrando.",
+        "cita": "One unit of red blood cells usually increases hemoglobin by approximately 10 g/L in a 70 kg non-bleeding adult.",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/blood-components"
+      },
+      "puntoClave": "1 unidad de GR ≈ +1 g/dL de Hb."
+    },
+    {
+      "id": "hema-transfusiones-e07",
+      "tipo": "cifra",
+      "texto": "La dosis de plasma para lograr al menos 30% de los factores de coagulación es de ___ mL/kg.",
+      "correcta": "10-15",
+      "distractores": ["5-8", "20-30", "30-40"],
+      "explicacion": "Equivale a 3-4 unidades en un adulto; la dosis se ajusta con pruebas de coagulación seriadas.",
+      "fuente": {
+        "ref": "cbs-componentes",
+        "seccion": "Plasma: dose and administration",
+        "respaldo": "La dosis de plasma que logra al menos 30% de la concentración de factores es 10-15 mL/kg, alrededor de 3-4 unidades en un adulto.",
+        "cita": "is attained with administration of 10–15 mL/kg of body weight, approximately 3–4 units in an adult",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/blood-components"
+      },
+      "puntoClave": "Plasma: 10-15 mL/kg (3-4 unidades en un adulto)."
+    },
+    {
+      "id": "hema-transfusiones-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada reacción con su ventana típica de aparición.",
+      "pares": [
+        ["Fiebre transfusional", "Durante o hasta 4 h"],
+        ["TRALI", "Durante o hasta 6 h"],
+        ["TACO", "Durante o hasta 12 h"],
+        ["Hemolítica tardía", "Mediana de 1-2 semanas"]
+      ],
+      "explicacion": "La fiebre se considera transfusional hasta 4 h después; el TRALI aparece dentro de 6 h y el TACO hasta 12 h; la hemolítica tardía, después de 24 h y con mediana de 1-2 semanas.",
+      "fuente": {
+        "ref": "cbs-reacciones",
+        "seccion": "Fever; Tablas 3 y 5; Delayed hemolytic transfusion reaction",
+        "respaldo": "La guía define fiebre transfusional como alza mayor de 1 °C y/o temperatura sobre 38 °C durante o hasta 4 h después; el TRALI ocurre dentro de 6 h, el TACO hasta 12 h y la hemolítica tardía tiene una mediana de presentación de 1-2 semanas.",
+        "cita": "the temperature is greater than 38°C during or up to 4 hours post-infusion",
+        "enlace": "https://profedu.blood.ca/en/transfusion/clinical-guide/transfusion-reactions"
+      },
+      "puntoClave": "Ventanas: fiebre 4 h, TRALI 6 h, TACO 12 h, hemolítica tardía 1-2 semanas."
+    },
+    {
+      "id": "hema-transfusiones-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con el umbral de plaquetas que propone NICE.",
+      "pares": [
+        ["Profilaxis sin sangrado ni procedimiento", "Recuento menor de 10.000/µL"],
+        ["Sangrado clínicamente significativo", "Recuento menor de 30.000/µL"],
+        ["Procedimiento invasivo", "Subir sobre 50.000/µL"],
+        ["Cirugía del SNC", "Subir sobre 100.000/µL"]
+      ],
+      "explicacion": "NICE usa 10.000/µL para profilaxis, 30.000/µL con sangrado de grado 2 de la OMS, más de 50.000/µL para procedimientos invasivos y más de 100.000/µL para cirugía del SNC o del polo posterior del ojo.",
+      "fuente": {
+        "ref": "nice-ng24",
+        "seccion": "Recomendaciones 1.7.1-1.7.6",
+        "respaldo": "NICE ofrece plaquetas con sangrado clínicamente significativo y recuento bajo 30.000/µL, profilaxis bajo 10.000/µL sin sangrado ni procedimientos, y sugiere subir sobre 50.000/µL para procedimientos invasivos y sobre 100.000/µL en cirugía de sitios críticos como el SNC.",
+        "cita": "Offer platelet transfusions to people with thrombocytopenia who have clinically significant bleeding",
+        "enlace": "https://www.nice.org.uk/guidance/ng24/chapter/Platelet-transfusion"
+      },
+      "puntoClave": "Plaquetas: 10.000 profilaxis, 30.000 si sangra, 50.000 procedimiento, 100.000 SNC."
+    },
+    {
+      "id": "hema-transfusiones-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos para transfundir GR a un adulto estable sin sangrado activo, según NICE.",
+      "pasos": [
+        "Confirmar Hb bajo el umbral restrictivo",
+        "Transfundir una sola unidad de GR",
+        "Reevaluar clínicamente y medir Hb",
+        "Decidir otra unidad según resultado"
+      ],
+      "explicacion": "NICE sugiere transfusiones de una unidad en adultos sin sangrado activo y reevaluar clínica y Hb después de cada una antes de indicar más.",
+      "fuente": {
+        "ref": "nice-ng24",
+        "seccion": "Recomendaciones 1.6.1 y 1.6.2",
+        "respaldo": "En adultos sin sangrado activo, NICE sugiere transfundir de a una unidad y, después de cada una, reevaluar clínicamente y medir la Hb, dando más unidades solo si se necesitan.",
+        "cita": "clinically reassess and check haemoglobin levels, and give further transfusions if needed",
+        "enlace": "https://www.nice.org.uk/guidance/ng24/chapter/Red-blood-cell-transfusion"
+      },
+      "puntoClave": "Sin sangrado: una unidad, reevaluar y recién entonces decidir la siguiente."
+    }
+  ],
+  "tarjetas": [
+    { "id": "hema-transfusiones-t01", "frente": "¿Umbral y meta de Hb con estrategia restrictiva (NICE)?", "reverso": "Transfundir bajo 7 g/dL, con meta de 7-9 g/dL después de transfundir.", "ref": "nice-ng24" },
+    { "id": "hema-transfusiones-t02", "frente": "¿Umbral de Hb en cirugía cardíaca y en isquemia cardíaca?", "reverso": "Bajo 7,5 g/dL en cirugía cardíaca; bajo 8 g/dL en isquemia cardíaca o cirugía ortopédica (Canadian Blood Services).", "ref": "cbs-componentes" },
+    { "id": "hema-transfusiones-t03", "frente": "¿Primeros pasos ante cualquier sospecha de reacción transfusional?", "reverso": "Detener la transfusión, mantener la vía con suero fisiológico, avisar al banco y estudiar según síntomas.", "ref": "cbs-administracion" },
+    { "id": "hema-transfusiones-t04", "frente": "¿Cómo diferenciar TACO de TRALI?", "reverso": "TACO: PA alta, sobrecarga, BNP alto, responde a diurético. TRALI: no cardiogénico, PA normal o baja, ≤6 h.", "ref": "cbs-reacciones" },
+    { "id": "hema-transfusiones-t05", "frente": "¿Quiénes reciben componentes celulares irradiados?", "reverso": "Donante familiar, plaquetas HLA compatibles, Hodgkin, trasplante de progenitores, CAR-T, análogos de purina, aplasia con globulina antitimocítica.", "ref": "cbs-irradiados" },
+    { "id": "hema-transfusiones-t06", "frente": "¿Plasma: cuándo sí y cuándo no?", "reverso": "Sí: sangrado significativo con TP o TTPA >1,5 veces el control. No: sin sangrado, para warfarina ni para anticoagulantes orales directos.", "ref": "nice-ng24" },
+    { "id": "hema-transfusiones-t07", "frente": "¿Rendimiento esperado de una dosis adulto de plaquetas?", "reverso": "Sube 15.000-25.000/µL a la hora en un adulto de 70 kg; menos con fiebre, sepsis, aloinmunización, PTI o CID.", "ref": "cbs-componentes" },
+    { "id": "hema-transfusiones-t08", "frente": "¿Clínica de la púrpura postransfusional y su tratamiento?", "reverso": "Trombocitopenia grave dentro de 2 semanas por anti-HPA; IGIV de primera línea, tomando antes muestra para anti-HPA.", "ref": "cbs-reacciones" }
+  ]
+}

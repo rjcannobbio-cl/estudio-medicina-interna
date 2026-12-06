@@ -1,0 +1,866 @@
+{
+  "id": "nefro-erc-anemia-mineral-dialisis",
+  "especialidad": "Nefrología",
+  "tema": "ERC avanzada: anemia, metabolismo mineral y diálisis",
+  "orden": 2,
+  "fuentes": [
+    {
+      "id": "kdigo2026an",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2026 Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease (Kidney Int 2026;109(1S):S1-S99)",
+      "anio": 2026,
+      "url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf"
+    },
+    {
+      "id": "kdigo2017mbd",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2017 Clinical Practice Guideline Update for the Diagnosis, Evaluation, Prevention, and Treatment of CKD-Mineral and Bone Disorder (Kidney Int Suppl 2017;7(1):1-59)",
+      "anio": 2017,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6340919/"
+    },
+    {
+      "id": "ispd2022",
+      "sociedad": "ISPD",
+      "guia": "ISPD peritonitis guideline recommendations: 2022 update on prevention and treatment (Perit Dial Int 2022;42(2):110-153), traducción oficial al español publicada por la ISPD",
+      "anio": 2022,
+      "url": "https://ispd.org/wp-content/uploads/2025/11/Recomendaciones-de-la-guia-sobre-peritonitis-de-la-ISPD-2022-actualizacion-sobre-prevencion-y-tratamiento.pdf"
+    },
+    {
+      "id": "kdigo2024",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (Kidney Int 2024;105(4S):S117-S314), sección 5.4 inicio de diálisis",
+      "anio": 2024,
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+    },
+    {
+      "id": "minsalhd2018",
+      "sociedad": "MINSAL (Chile)",
+      "guia": "Guía de Práctica Clínica GES Hemodiálisis (problema de salud AUGE N° 1)",
+      "anio": 2018,
+      "url": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/hemodialisis/recomendaciones-grade/"
+    },
+    {
+      "id": "minsal2018",
+      "sociedad": "MINSAL (Chile)",
+      "guia": "Guía de Práctica Clínica GES Prevención de la progresión de la enfermedad renal crónica (problema de salud AUGE N° 64)",
+      "anio": 2018,
+      "url": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/prevencion-de-la-progresion-de-la-enfermedad-renal-cronica/recomendaciones/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La anemia de la ERC es multifactorial: déficit relativo de eritropoyetina, menor sobrevida de los glóbulos rojos, déficit de hierro, folato o B12, pérdidas en hemodiálisis, inhibición medular por toxinas urémicas e inflamación. La hepcidina, hormona hepática que regula el hierro, está elevada en la ERC: degrada la ferroportina y bloquea la salida de hierro desde macrófagos, hepatocitos y enterocitos, lo que restringe la eritropoyesis aunque haya depósitos. Su prevalencia aumenta al bajar la VFG y supera el 50% en G4-G5. En el metabolismo mineral, la retención de fosfato, la hipocalcemia y el déficit de vitamina D estimulan la PTH; el FGF23 elevado reduce aún más el calcitriol, cae la absorción intestinal de calcio y las paratiroides proliferan (hiperparatiroidismo secundario), con alteraciones del recambio óseo y calcificación vascular. En la falla renal, la uremia, la sobrecarga de volumen y las alteraciones ácido-base y electrolíticas resistentes al tratamiento definen la necesidad de diálisis.",
+      "esquema": [
+        "ERC avanzada: menos eritropoyetina, hepcidina alta, retención de fosfato, FGF23 alto y menos calcitriol",
+        "Eritropoyesis restringida por hierro; hipocalcemia e hiperparatiroidismo secundario",
+        "Anemia, enfermedad ósea, calcificación vascular y, en falla renal, síntomas urémicos que indican diálisis"
+      ],
+      "fuente": [
+        "kdigo2026an",
+        "kdigo2017mbd"
+      ],
+      "seccion": "KDIGO 2026 anemia, Capítulo 1 (fisiopatología); KDIGO 2017 CKD-MBD, Capítulo 4.2 (fundamento)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Anemia en adultos (OMS): Hb <13 g/dL en hombres y <12 g/dL en mujeres.",
+        "Buscar anemia al derivar, ante síntomas y en forma periódica, como mínimo: anual en G3, dos veces al año en G4 y cada 3 meses en G5 o en diálisis (más seguido si usa AEE o HIF-PHI, si la Hb está bajo la meta o si la ERC progresa rápido).",
+        "La anemia renal es un diagnóstico de exclusión: si el estudio inicial no muestra la causa, ampliar a frotis, haptoglobina, LDH, PCR, B12, folato, pruebas hepáticas, electroforesis con inmunofijación y cadenas livianas libres, TSH, PTH y sangre oculta en deposiciones.",
+        "Ferritina <45 ng/mL (o, si no hay ferritina medida, anemia microcítica con VCM <80 fL sin causa genética conocida) con origen de la ferropenia incierto: estudiar pérdidas sanguíneas (gastroenterología, ginecología, urología).",
+        "Ferropenia que justifica hierro: en hemodiálisis, ferritina ≤500 ng/mL y TSAT ≤30%; sin diálisis o en DP, ferritina <100 ng/mL con TSAT <40%, o ferritina 100-300 ng/mL con TSAT <25%.",
+        "CKD-MBD: medir calcio, fósforo, PTH y fosfatasa alcalina desde G3a; 25-OH vitamina D puede medirse. Decidir por tendencias, no por un valor aislado, y usar calcio y fósforo por separado, no el producto calcio-fósforo.",
+        "Peritonitis en DP: al menos 2 de 3: dolor abdominal o efluente turbio; leucocitos en el efluente >100/µL (permanencia ≥2 h) con >50% de polimorfonucleares; cultivo positivo del efluente."
+      ],
+      "fuente": [
+        "kdigo2026an",
+        "kdigo2017mbd",
+        "ispd2022"
+      ],
+      "seccion": "KDIGO 2026: definición, Practice Points 1.2.1-1.2.3, Recomendaciones 2.1 y 2.3; KDIGO 2017: 3.1.1-3.1.5; ISPD 2022: definiciones"
+    },
+    "estudio": {
+      "puntos": [
+        "Panel inicial de anemia: hemograma, reticulocitos (índice de producción reticulocitaria), ferritina y saturación de transferrina.",
+        "Antes de AEE o HIF-PHI corregir las causas tratables: ferropenia, déficit de B12 o folato, infección o inflamación, sangrado digestivo, pérdidas en hemodiálisis, diálisis inadecuada, hipotiroidismo, hiperparatiroidismo, desnutrición, hemólisis, disfunción medular y cáncer.",
+        "Calcificación vascular: la radiografía lateral de abdomen detecta calcificación vascular y la ecocardiografía la valvular, como alternativas razonables a la TC. Quien la tiene se considera de máximo riesgo cardiovascular.",
+        "Densitometría si hay CKD-MBD o factores de riesgo de osteoporosis y el resultado cambiará el tratamiento. PTH o fosfatasa alcalina ósea muy altas o muy bajas predicen el recambio óseo; la biopsia ósea es razonable si el tipo de osteodistrofia cambia la conducta.",
+        "Ante sospecha de peritonitis: recuento celular, diferencial, Gram y cultivo del efluente; tratar como peritonitis el efluente turbio hasta confirmar o descartar."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Hemograma y reticulocitos",
+            "Hb <13 (hombre) o <12 g/dL (mujer); anemia hipoproliferativa, VCM"
+          ],
+          [
+            "Ferritina y saturación de transferrina",
+            "Ferropenia absoluta o funcional según umbrales por modalidad de diálisis"
+          ],
+          [
+            "Calcio, fósforo, PTH y fosfatasa alcalina",
+            "Hiperfosfemia, hipocalcemia, PTH en alza persistente; desde G3a"
+          ],
+          [
+            "25-OH vitamina D",
+            "Déficit o insuficiencia, que se corrige como en la población general"
+          ],
+          [
+            "Radiografía lateral de abdomen o ecocardiografía",
+            "Calcificación vascular o valvular (máximo riesgo cardiovascular)"
+          ],
+          [
+            "Efluente peritoneal: recuento, Gram y cultivo",
+            ">100 leucocitos/µL con >50% PMN; germen y sensibilidad"
+          ]
+        ]
+      },
+      "fuente": [
+        "kdigo2026an",
+        "kdigo2017mbd",
+        "ispd2022"
+      ],
+      "seccion": "KDIGO 2026: Practice Points 1.2.1 y 3.1.2, Figura 8; KDIGO 2017: 3.1.3, 3.2.1-3.2.3, 3.3.1-3.3.2; ISPD 2022: diagnóstico"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Hierro: en hemodiálisis, si ferritina ≤500 ng/mL y TSAT ≤30%, hierro EV de preferencia y con esquema proactivo. Sin diálisis o en DP, hierro oral o EV según preferencias, severidad, tolerancia, disponibilidad y costo. Pasar de oral a EV si a los 1-3 meses no hay respuesta o hay mala tolerancia. Suspender el hierro de rutina si ferritina >700 ng/mL o TSAT ≥40%, y considerar suspenderlo durante una infección sistémica.",
+        "AEE antes que HIF-PHI como primera línea, una vez corregidas las causas tratables y por decisión compartida (beneficio sintomático y evitar transfusiones frente a riesgo de ACV, eventos cardiovasculares y cáncer).",
+        "Inicio de AEE: en diálisis, con Hb ≤9,0-10,0 g/dL; sin diálisis, individualizar según síntomas, beneficios y riesgos. Meta: Hb bajo 11,5 g/dL (1D).",
+        "Dosis de AEE: no ajustar más de una vez cada 4 semanas; si la Hb sube >1 g/dL en 2-4 semanas tras iniciar, reducir 25-50%. Vía subcutánea sin diálisis, en DP y en trasplantados; en hemodiálisis, EV o subcutánea. Suspender en hospitalización por ACV agudo, trombosis del acceso vascular o eventos tromboembólicos. No combinar AEE con HIF-PHI.",
+        "HIF-PHI: evitar en cáncer activo o reciente, poliquistosis, retinopatía proliferativa, hipertensión pulmonar, embarazo, eventos cardiovasculares o trombóticos previos; suspender si a los 3-4 meses no hay respuesta.",
+        "Transfusión: decidir por síntomas y no por un umbral de Hb; evitarla cuando sea posible en candidatos a trasplante (alosensibilización).",
+        "MINSAL (difiere de KDIGO 2026): la guía de prevención 2018 plantea una Hb objetivo de 10-13 g/dL, con ferritina >100 y TSAT >30% antes de la eritropoyetina; la guía de hemodiálisis 2018 sugiere mantener una dosis quincenal de eritropoyetina, en vez de suspenderla, cuando la Hb supera 12 g/dL.",
+        "Fósforo: bajar el fósforo elevado hacia el rango normal; decidir por fósforo persistente o progresivamente alto. Limitar el fósforo de la dieta (considerar su origen: animal, vegetal, aditivos), restringir la dosis de quelantes cálcicos, evitar quelantes con aluminio a largo plazo y, en diálisis, aumentar la remoción dialítica si persiste.",
+        "Calcio: evitar la hipercalcemia en adultos; baño de diálisis con calcio de 2,5-3,0 mEq/L.",
+        "PTH sin diálisis: la meta óptima se desconoce; si sube en forma progresiva o persiste sobre el límite normal, corregir factores modificables (hiperfosfemia, hipocalcemia, alta ingesta de fósforo, déficit de vitamina D). Calcitriol y análogos no de rutina: reservarlos para G4-G5 con hiperparatiroidismo severo y progresivo.",
+        "PTH en diálisis: mantener PTH intacta en ~2 a 9 veces el límite superior normal. Si requiere bajarla: calcimiméticos, calcitriol o análogos, o una combinación. Paratiroidectomía en hiperparatiroidismo severo que no responde al tratamiento médico.",
+        "Diálisis: iniciarla por evaluación integral de síntomas, signos, calidad de vida, preferencias, VFG y laboratorio. Indicaciones: síntomas o signos de falla renal (neurológicos urémicos, pericarditis, serositis, anorexia, prurito intratable, alteraciones ácido-base o electrolíticas refractarias), imposibilidad de controlar la volemia o la PA, y deterioro nutricional progresivo refractario o deterioro cognitivo. Suele ocurrir con VFG de 5-10 mL/min/1,73 m².",
+        "MINSAL hemodiálisis 2018 (concordante): iniciar con clearance de creatinina de 5-9 mL/min antes que con 10-14; diálisis incremental (1-2 veces por semana) al inicio; fístula arteriovenosa antes que catéter permanente (planificarla con VFG <20). KDIGO 2024: el manejo conservador integral es una opción para quien decide no recibir TRR.",
+        "Peritonitis en DP: antibióticos empíricos lo antes posible tras tomar muestras, específicos de cada centro y que cubran grampositivos (cefalosporina de primera generación o vancomicina) y gramnegativos (cefalosporina de tercera generación o aminoglucósido); vía intraperitoneal salvo sepsis. Profilaxis antifúngica siempre que un paciente en DP reciba antibióticos.",
+        "Duración según germen: estafilococo coagulasa negativo, estreptococo y Corynebacterium 2 semanas; S. aureus, Enterococcus y Pseudomonas 3 semanas (Pseudomonas con 2 antibióticos de distinto mecanismo); gramnegativos entéricos al menos 3 semanas.",
+        "Retirar el catéter de DP: peritonitis refractaria (efluente sin aclarar tras 5 días de antibióticos adecuados), hongos en el efluente (retiro inmediato y antifúngico ≥2 semanas), micobacterias no tuberculosas, y considerarlo en episodios recidivantes, recurrentes o repetidos. La peritonitis tuberculosa se trata con antituberculosos sin retiro obligado del catéter."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Anemia en ERC: hemograma, reticulocitos, ferritina y TSAT; buscar y corregir causas tratables"
+        },
+        {
+          "si": "Ferropenia según umbral de la modalidad",
+          "entonces": "Hierro (EV en hemodiálisis; oral o EV sin diálisis o en DP)",
+          "sino": "Evaluar AEE por decisión compartida"
+        },
+        {
+          "si": "Persiste anemia sintomática (en diálisis, Hb ≤9-10 g/dL)",
+          "entonces": "AEE como primera línea, meta Hb bajo 11,5 g/dL",
+          "sino": "Controlar Hb según etapa"
+        },
+        {
+          "paso": "CKD-MBD: bajar fósforo elevado (dieta, quelantes no cálcicos de preferencia), evitar hipercalcemia, corregir factores de la PTH; en diálisis PTH 2-9 veces el límite"
+        },
+        {
+          "si": "Síntomas urémicos, volemia o PA incontrolables, alteraciones refractarias o desnutrición progresiva",
+          "entonces": "Iniciar diálisis (suele ser con VFG 5-10)",
+          "sino": "Planificar acceso o trasplante con VFG <15-20 o riesgo >40% a 2 años, y seguir controlando"
+        }
+      ],
+      "fuente": [
+        "kdigo2026an",
+        "kdigo2017mbd",
+        "kdigo2024",
+        "minsalhd2018",
+        "minsal2018",
+        "ispd2022"
+      ],
+      "seccion": "KDIGO 2026: Capítulos 2-4; KDIGO 2017: 4.1.2-4.2.5; KDIGO 2024: Practice Points 5.4.1-5.4.3, 5.5.2 y Tabla 41; MINSAL hemodiálisis y prevención 2018; ISPD 2022: tratamiento"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Tras iniciar AEE o cambiar la dosis: Hb cada 2-4 semanas, evitando alzas >1 g/dL en ese intervalo; en mantención, Hb al menos cada 3 meses. Para evitar caídas bruscas, reducir la dosis en vez de suspender, mientras la Hb no supere 11,5 g/dL.",
+        "Con hierro: Hb, ferritina y TSAT cada 3 meses sin diálisis o en DP, y cada 1-3 meses en hemodiálisis; más seguido al iniciar o subir AEE, tras sangrados u hospitalización.",
+        "Hiporrespuesta a AEE: buscar y tratar las causas reversibles; si persiste y la anemia es sintomática, considerar una prueba de HIF-PHI por 3-4 meses o transfundir.",
+        "HIF-PHI: Hb a las 2-4 semanas de iniciar o ajustar, y luego cada 4 semanas; con roxadustat, función tiroidea los primeros 3 meses.",
+        "Calcio, fósforo y PTH: frecuencia según la magnitud de las alteraciones y la velocidad de progresión de la ERC.",
+        "Planificar trasplante anticipado o acceso para diálisis cuando la VFG es <15-20 mL/min/1,73 m² o el riesgo de TRR a 2 años supera 40%.",
+        "Peritonitis: la mejoría clínica suele verse dentro de 72 h; un efluente sin aclarar al día 5 de antibióticos adecuados define la peritonitis refractaria."
+      ],
+      "fuente": [
+        "kdigo2026an",
+        "kdigo2017mbd",
+        "kdigo2024",
+        "ispd2022"
+      ],
+      "seccion": "KDIGO 2026: Practice Points 2.5-2.6, 3.4.3.2-3.4.3.3, 3.6.1-3.6.2, 3.7.1-3.7.4; KDIGO 2017: 3.1.2; KDIGO 2024: Practice Point 5.4.3; ISPD 2022: peritonitis refractaria"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-01",
+      "enunciado": "Hombre de 62 años en hemodiálisis trisemanal, sin infección activa. Hb 9,4 g/dL, ferritina 320 ng/mL y saturación de transferrina 22%. No recibe hierro ni AEE. Según KDIGO 2026, ¿cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Hierro oral (sulfato ferroso)",
+          "explicacion": "En hemodiálisis se sugiere hierro EV en vez de oral al iniciar la terapia con hierro."
+        },
+        {
+          "texto": "Iniciar AEE sin hierro",
+          "explicacion": "La ferropenia es una causa corregible que se trata antes de iniciar AEE."
+        },
+        {
+          "texto": "Hierro endovenoso",
+          "explicacion": "Ferritina ≤500 ng/mL con TSAT ≤30% en hemodiálisis indica hierro, de preferencia EV."
+        },
+        {
+          "texto": "Esperar que la ferritina baje de 100 ng/mL",
+          "explicacion": "El umbral de 100 ng/mL aplica a ERC sin diálisis o en DP; en hemodiálisis es ≤500 ng/mL."
+        },
+        {
+          "texto": "Transfusión de glóbulos rojos",
+          "explicacion": "La transfusión se decide por síntomas y se evita en candidatos a trasplante; hay una causa tratable."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigo2026an",
+        "seccion": "Recomendaciones 2.1 y 2.2",
+        "respaldo": "En hemodiálisis con anemia se sugiere iniciar hierro si la ferritina es ≤500 ng/mL y la TSAT ≤30%, y usar hierro EV en vez de oral.",
+        "cita": "we suggest using intravenous (i.v.) iron rather than oral iron",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=20"
+      },
+      "puntoClave": "Hemodiálisis: hierro EV si ferritina ≤500 ng/mL y TSAT ≤30%."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-02",
+      "enunciado": "Mujer de 59 años en hemodiálisis, tratada con eritropoyetina. Hb actual 11,9 g/dL (previa 11,2), asintomática. Según KDIGO 2026, ¿cuál es la conducta respecto de la dosis?",
+      "alternativas": [
+        {
+          "texto": "Reducir la dosis de AEE",
+          "explicacion": "La Hb supera la meta de KDIGO 2026 (bajo 11,5 g/dL); se reduce la dosis de AEE para volver a la meta."
+        },
+        {
+          "texto": "Aumentar la dosis hasta llegar a 13 g/dL",
+          "explicacion": "Apuntar a Hb altas con AEE no se recomienda por el riesgo de ACV y eventos cardiovasculares."
+        },
+        {
+          "texto": "Mantener la dosis, porque la meta es 10-13 g/dL",
+          "explicacion": "El rango 10-13 g/dL viene de la guía MINSAL 2018 de prevención (ERC etapa 3-4, sin diálisis); KDIGO 2026 recomienda mantenerla bajo 11,5 g/dL."
+        },
+        {
+          "texto": "Agregar un HIF-PHI y bajar el AEE a la mitad",
+          "explicacion": "No se deben combinar AEE e HIF-PHI."
+        },
+        {
+          "texto": "Pasar el AEE a vía subcutánea sin cambiar la dosis",
+          "explicacion": "La vía en hemodiálisis se elige por preferencia, práctica local y costo; no resuelve el exceso de Hb."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2026an",
+        "seccion": "Recomendación 3.3.1 y Practice Point 3.4.3.2",
+        "respaldo": "En adultos con anemia y ERC tratados con AEE se recomienda apuntar a una Hb bajo 11,5 g/dL (1D). Tras cada cambio de dosis la Hb se controla cada 2-4 semanas y la dosis se ajusta según ella.",
+        "cita": "we recommend targeting the Hb level to below 11.5 g/dl (115 g/l)",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=24"
+      },
+      "puntoClave": "Meta de Hb con AEE (KDIGO 2026): bajo 11,5 g/dL."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-03",
+      "enunciado": "Hombre de 70 años con ERC G4 sin diálisis y fatiga. Hb 8,9 g/dL, ferritina 260 ng/mL, saturación de transferrina 31%, B12 y folato normales, sin sangrado ni inflamación. Se decide tratar la anemia. Según KDIGO 2026, ¿cuál es la primera línea?",
+      "alternativas": [
+        {
+          "texto": "Roxadustat (HIF-PHI)",
+          "explicacion": "Se sugiere un AEE antes que un HIF-PHI como primera línea."
+        },
+        {
+          "texto": "Transfusión de 2 unidades de glóbulos rojos",
+          "explicacion": "En anemia crónica sin inestabilidad, la transfusión no es la primera línea."
+        },
+        {
+          "texto": "Hierro endovenoso",
+          "explicacion": "Con ferritina 100-300 ng/mL el hierro se indica si la TSAT es <25%; aquí es 31%."
+        },
+        {
+          "texto": "AEE combinado con HIF-PHI",
+          "explicacion": "La guía indica no combinar AEE con HIF-PHI."
+        },
+        {
+          "texto": "AEE subcutáneo",
+          "explicacion": "Corregidas las causas tratables, el AEE es la primera línea; sin diálisis se administra por vía subcutánea."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "kdigo2026an",
+        "seccion": "Recomendación 3.1.1 y Practice Point 3.4.2.2",
+        "respaldo": "Una vez abordadas las causas corregibles de anemia, se sugiere un AEE en vez de un HIF-PHI como primera línea; sin diálisis, en DP y en trasplantados se administra por vía subcutánea.",
+        "cita": "we suggest using an ESA rather than a HIF-PHI as first-line treatment of anemia",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=23"
+      },
+      "puntoClave": "Primera línea de la anemia renal: AEE, no HIF-PHI; subcutáneo si no está en hemodiálisis."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-04",
+      "enunciado": "Mujer de 66 años con ERC G3b sin diálisis. Ca 9,2 mg/dL, P 4,3 mg/dL, 25-OH vitamina D normal y PTH 110 pg/mL (VN: 15-65), estable en tres controles. Según KDIGO 2017, ¿cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Iniciar calcitriol en dosis bajas",
+          "explicacion": "En ERC sin diálisis el calcitriol no se usa de rutina; se reserva para G4-G5 con hiperparatiroidismo severo y progresivo."
+        },
+        {
+          "texto": "Corregir factores modificables",
+          "explicacion": "Ante una PTH persistentemente alta se buscan hiperfosfemia, hipocalcemia, alta ingesta de fósforo y déficit de vitamina D."
+        },
+        {
+          "texto": "Iniciar cinacalcet",
+          "explicacion": "Los calcimiméticos se plantean en ERC en diálisis que requiere bajar la PTH."
+        },
+        {
+          "texto": "Derivar a paratiroidectomía",
+          "explicacion": "Se reserva para hiperparatiroidismo severo que no responde al tratamiento médico."
+        },
+        {
+          "texto": "Iniciar carbonato de calcio como quelante",
+          "explicacion": "El fósforo es normal y se sugiere restringir los quelantes cálcicos."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2017mbd",
+        "seccion": "Recomendaciones 4.2.1 y 4.2.2",
+        "respaldo": "En ERC G3a-G5 sin diálisis la PTH óptima se desconoce; si sube o persiste alta se evalúan factores modificables. En adultos se sugiere no usar de rutina calcitriol ni análogos de vitamina D, y reservarlos para G4-G5 con hiperparatiroidismo severo y progresivo.",
+        "cita": "we suggest that calcitriol and vitamin D analogs not be routinely used",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6340919/"
+      },
+      "puntoClave": "PTH alta sin diálisis: corregir fósforo, calcio, ingesta y vitamina D; calcitriol solo en G4-G5 severo y progresivo."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-05",
+      "enunciado": "En un paciente en hemodiálisis crónica, ¿qué rango de PTH intacta sugiere mantener KDIGO 2017?",
+      "alternativas": [
+        {
+          "texto": "Dentro del rango normal del ensayo",
+          "explicacion": "En diálisis la guía sugiere un rango sobre lo normal, de 2 a 9 veces el límite superior."
+        },
+        {
+          "texto": "Menos de 2 veces el límite superior normal",
+          "explicacion": "Es el límite inferior del rango sugerido, no el rango completo."
+        },
+        {
+          "texto": "Entre 2 y 4 veces el límite superior normal",
+          "explicacion": "El rango sugerido llega hasta 9 veces el límite superior."
+        },
+        {
+          "texto": "Entre 2 y 9 veces el límite superior",
+          "explicacion": "Es el rango sugerido para ERC G5D."
+        },
+        {
+          "texto": "Más de 9 veces el límite superior normal",
+          "explicacion": "Supera el rango sugerido; corresponde evaluar tratamiento para bajarla."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2017mbd",
+        "seccion": "Recomendación 4.2.3",
+        "respaldo": "En ERC G5D se sugiere mantener la PTH intacta en aproximadamente 2 a 9 veces el límite superior normal del ensayo.",
+        "cita": "maintaining iPTH levels in the range of approximately 2 to 9 times the upper normal limit for the assay",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6340919/"
+      },
+      "puntoClave": "PTH en diálisis: 2 a 9 veces el límite superior normal."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-06",
+      "enunciado": "Hombre de 57 años en hemodiálisis con fósforo persistente de 6,8 mg/dL pese a dieta, calcio 10,1 mg/dL y PTH 6 veces el límite superior. Usa carbonato de calcio 1 g con cada comida. Según KDIGO 2017, ¿cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Cambiar a quelante no cálcico",
+          "explicacion": "En adultos con tratamiento hipofosfemiante se sugiere restringir la dosis de quelantes cálcicos, más aún con calcio en el límite alto."
+        },
+        {
+          "texto": "Aumentar el carbonato de calcio a 2 g con cada comida",
+          "explicacion": "Aumentaría la carga de calcio y el riesgo de hipercalcemia."
+        },
+        {
+          "texto": "Agregar hidróxido de aluminio en forma permanente",
+          "explicacion": "Se recomienda evitar el uso prolongado de quelantes con aluminio por intoxicación alumínica."
+        },
+        {
+          "texto": "Agregar calcitriol",
+          "explicacion": "Puede subir el fósforo y el calcio; no es el paso para tratar la hiperfosfemia."
+        },
+        {
+          "texto": "Usar baño de diálisis con calcio de 3,5 mEq/L",
+          "explicacion": "Se sugiere un calcio en el baño de 2,5 a 3,0 mEq/L."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2017mbd",
+        "seccion": "Recomendaciones 4.1.2-4.1.9",
+        "respaldo": "Se sugiere bajar el fósforo elevado hacia el rango normal, evitar la hipercalcemia, restringir la dosis de quelantes cálcicos, evitar los quelantes con aluminio a largo plazo y usar un baño con calcio de 1,25-1,50 mmol/L.",
+        "cita": "receiving phosphate-lowering treatment, we suggest restricting the dose of calcium-based phosphate binders",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6340919/"
+      },
+      "puntoClave": "Hiperfosfemia: dieta, restringir quelantes cálcicos, sin aluminio crónico; en diálisis más remoción dialítica."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-07",
+      "enunciado": "Mujer de 52 años en diálisis peritoneal con peritonitis por Staphylococcus aureus sensible a meticilina, sin infección del orificio de salida ni del túnel y con buena respuesta clínica. Según ISPD 2022, ¿cuánto dura el tratamiento antibiótico?",
+      "alternativas": [
+        {
+          "texto": "7 días",
+          "explicacion": "Ninguna peritonitis por germen específico se trata 7 días en la guía; S. aureus requiere 3 semanas."
+        },
+        {
+          "texto": "10 días",
+          "explicacion": "Ninguna peritonitis por germen específico se trata solo 10 días en la guía."
+        },
+        {
+          "texto": "3 semanas",
+          "explicacion": "La peritonitis por S. aureus se trata 3 semanas con antibióticos eficaces."
+        },
+        {
+          "texto": "2 semanas",
+          "explicacion": "Es la duración para estafilococo coagulasa negativo, estreptococo y Corynebacterium."
+        },
+        {
+          "texto": "6 semanas",
+          "explicacion": "Excede lo sugerido y aumenta el riesgo de peritonitis fúngica secundaria."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ispd2022",
+        "seccion": "Peritonitis por Staphylococcus aureus",
+        "respaldo": "Se sugiere tratar la peritonitis por S. aureus con antibióticos eficaces durante 3 semanas; los estafilococos coagulasa negativos, durante 2 semanas.",
+        "cita": "Sugerimos que la peritonitis por S. aureus se trate con antibióticos eficaces durante 3 semanas",
+        "enlace": "https://ispd.org/wp-content/uploads/2025/11/Recomendaciones-de-la-guia-sobre-peritonitis-de-la-ISPD-2022-actualizacion-sobre-prevencion-y-tratamiento.pdf#page=51"
+      },
+      "puntoClave": "Peritonitis en DP: S. aureus, Enterococcus y Pseudomonas 3 semanas; coagulasa negativo y estreptococo 2."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-08",
+      "enunciado": "Según KDIGO 2024, ¿cuál de los siguientes pacientes con ERC avanzada tiene indicación de iniciar diálisis?",
+      "alternativas": [
+        {
+          "texto": "eGFR 9 mL/min/1,73 m², asintomático, K 5,0 mEq/L, bicarbonato 21 mEq/L y PA controlada",
+          "explicacion": "La VFG sola no indica diálisis; la decisión es integral y este paciente no tiene síntomas ni alteraciones refractarias."
+        },
+        {
+          "texto": "eGFR 14 mL/min/1,73 m² con Hb 9,8 g/dL",
+          "explicacion": "La anemia se trata con hierro y AEE; no es indicación de diálisis."
+        },
+        {
+          "texto": "eGFR 11 mL/min/1,73 m² con PTH 5 veces el límite superior",
+          "explicacion": "El hiperparatiroidismo secundario se maneja con medidas para el fósforo, calcitriol o calcimiméticos."
+        },
+        {
+          "texto": "eGFR 12 mL/min/1,73 m² con dolor torácico y frote pericárdico",
+          "explicacion": "La pericarditis urémica es un signo de falla renal que indica iniciar diálisis."
+        },
+        {
+          "texto": "eGFR 16 mL/min/1,73 m² con prurito leve que cede con emolientes",
+          "explicacion": "Solo el prurito intratable se considera indicación."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Practice Points 5.4.1-5.4.2 y Tabla 41",
+        "respaldo": "Se inicia diálisis ante síntomas o signos atribuibles a la falla renal (neurológicos urémicos, pericarditis, anorexia, prurito intratable, serositis, alteraciones ácido-base o electrolíticas refractarias), volemia o PA incontrolables, o deterioro nutricional refractario o cognitivo.",
+        "cita": "Symptoms or signs attributable to kidney failure (e.g., neurological signs and symptoms attributable to uremia, pericarditis",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=53"
+      },
+      "puntoClave": "Diálisis por clínica (uremia, pericarditis, volemia, alteraciones refractarias, desnutrición), no solo por la VFG."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 58 años con ERC G4 (eGFR 22 mL/min/1,73 m²) por nefropatía diabética, derivada desde el consultorio por Hb de 9,2 g/dL en un control de rutina. Refiere cansancio leve. VCM 88 fL, leucocitos y plaquetas normales, sin sangrado evidente. No ha recibido hierro ni AEE. El examen que corresponde solicitar es:",
+      "alternativas": [
+        {
+          "texto": "Eritropoyetina plasmática basal",
+          "explicacion": "No forma parte del estudio recomendado; la anemia renal se diagnostica por exclusión."
+        },
+        {
+          "texto": "Reticulocitos, ferritina y TSAT",
+          "explicacion": "Correcta. Es el panel inicial junto al hemograma: define la respuesta medular y si hay ferropenia que tratar."
+        },
+        {
+          "texto": "Mielograma",
+          "explicacion": "Se reserva para sospecha de causa no renal, tras el estudio inicial y ampliado."
+        },
+        {
+          "texto": "Hepcidina y haptoglobina séricas",
+          "explicacion": "No es parte del estudio clínico habitual."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2026an",
+        "seccion": "Practice Point 1.2.1",
+        "respaldo": "En ERC se busca anemia al derivar y en forma periódica, con hemograma, reticulocitos, ferritina y saturación de transferrina.",
+        "cita": "Test for anemia with the following set: complete blood count, reticulocytes (reticulocyte production index), ferritin, and transferrin saturation (TSAT)",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=18"
+      },
+      "puntoClave": "Anemia en ERC: hemograma, reticulocitos, ferritina y TSAT antes de cualquier tratamiento."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 71 años con ERC G4 sin diálisis, derivado desde el consultorio por anemia. Asintomático. Hb 9,6 g/dL, VCM 84 fL, reticulocitos bajos, ferritina 85 ng/mL, saturación de transferrina 18%, B12 y folato normales y sangre oculta en deposiciones negativa. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Iniciar eritropoyetina subcutánea",
+          "explicacion": "Primero se corrige la ferropenia; el AEE se considera si la anemia persiste."
+        },
+        {
+          "texto": "Iniciar roxadustat oral",
+          "explicacion": "El HIF-PHI no es primera línea y tampoco se inicia sin corregir antes la ferropenia."
+        },
+        {
+          "texto": "Transfundir 1 unidad de glóbulos rojos",
+          "explicacion": "La transfusión se decide por síntomas; este paciente está asintomático."
+        },
+        {
+          "texto": "Iniciar hierro oral o endovenoso",
+          "explicacion": "Correcta. Sin diálisis, ferritina <100 ng/mL con TSAT <40% indica hierro, oral o EV, antes de un AEE."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2026an",
+        "seccion": "Practice Point 3.1.2 y Recomendaciones 2.3-2.4",
+        "respaldo": "Antes de iniciar un AEE o HIF-PHI se corrigen todas las causas tratables de anemia, incluida la ferropenia. Sin diálisis se sugiere hierro si la ferritina es <100 ng/mL con TSAT <40%, por vía oral o EV.",
+        "cita": "address all correctable causes of anemia, including iron deficiency, prior to the initiation of treatment with an ESA",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=23"
+      },
+      "puntoClave": "Ferropenia en ERC: hierro antes de AEE; sin diálisis, oral o EV."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 49 años en diálisis peritoneal hace 2 años, consulta por dolor abdominal difuso y efluente turbio de 12 horas. Temperatura 37,8 °C, PA 128/80 mmHg, FC 92/min. Recuento de leucocitos en el efluente 850/µL con 85% de polimorfonucleares; Gram sin bacterias. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Cefazolina y ceftazidima IP, más antifúngico profiláctico",
+          "explicacion": "Correcta. Cumple 2 criterios de peritonitis; el esquema empírico cubre ambos grupos (por ejemplo, cefalosporina de primera generación más una de tercera) y se agrega profilaxis antifúngica."
+        },
+        {
+          "texto": "Esperar el cultivo del efluente antes de iniciar antibióticos",
+          "explicacion": "Los antibióticos empíricos se inician lo antes posible, una vez tomadas las muestras."
+        },
+        {
+          "texto": "Vancomicina IP como monoterapia",
+          "explicacion": "No cubre gramnegativos; el esquema empírico debe cubrir ambos grupos."
+        },
+        {
+          "texto": "Retirar el catéter de DP e iniciar hemodiálisis transitoria",
+          "explicacion": "El retiro se indica en peritonitis refractaria, fúngica o ciertas recidivas, no al inicio de una peritonitis bacteriana."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ispd2022",
+        "seccion": "Tratamiento empírico de la peritonitis y prevención secundaria",
+        "respaldo": "Los esquemas empíricos deben ser específicos de cada centro y cubrir grampositivos (cefalosporina de primera generación o vancomicina) y gramnegativos (cefalosporina de tercera generación o aminoglucósido), de preferencia IP. Se recomienda profilaxis antifúngica siempre que un paciente en DP reciba antibióticos.",
+        "cita": "Recomendamos que los regímenes antibióticos empíricos sean específicos para cada centro y cubran tanto los organismos grampositivos como los gramnegativos",
+        "enlace": "https://ispd.org/wp-content/uploads/2025/11/Recomendaciones-de-la-guia-sobre-peritonitis-de-la-ISPD-2022-actualizacion-sobre-prevencion-y-tratamiento.pdf#page=32"
+      },
+      "puntoClave": "Peritonitis en DP: antibióticos IP empíricos contra grampositivos y gramnegativos, más profilaxis antifúngica."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 63 años en diálisis peritoneal, tratada hace 10 días por peritonitis por E. coli con ceftazidima IP. Reconsulta por dolor abdominal y efluente nuevamente turbio. Recuento de 1.200 leucocitos/µL con 70% de polimorfonucleares; el cultivo del efluente informa Candida albicans. Hemodinámicamente estable. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Fluconazol oral manteniendo el catéter",
+          "explicacion": "En la peritonitis fúngica el antifúngico solo, sin retiro del catéter, tiene alta tasa de fracaso y mortalidad."
+        },
+        {
+          "texto": "Anfotericina B IP sin retirar el catéter",
+          "explicacion": "Además de mantener el catéter, la anfotericina IP no es la vía adecuada."
+        },
+        {
+          "texto": "Retirar el catéter y dar antifúngico",
+          "explicacion": "Correcta. Se recomienda retirar el catéter apenas se identifican hongos y seguir el antifúngico al menos 2 semanas tras el retiro."
+        },
+        {
+          "texto": "Cambiar la ceftazidima por meropenem IP por 3 semanas",
+          "explicacion": "El germen es un hongo; ampliar el espectro antibacteriano no lo trata."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ispd2022",
+        "seccion": "Peritonitis fúngica",
+        "respaldo": "Se recomienda retirar de inmediato el catéter cuando se identifican hongos en el efluente y continuar un antifúngico adecuado al menos 2 semanas después del retiro.",
+        "cita": "Recomendamos la retirada inmediata del catéter cuando se identifiquen hongos en el efluente de DP",
+        "enlace": "https://ispd.org/wp-content/uploads/2025/11/Recomendaciones-de-la-guia-sobre-peritonitis-de-la-ISPD-2022-actualizacion-sobre-prevencion-y-tratamiento.pdf#page=62"
+      },
+      "puntoClave": "Peritonitis fúngica en DP: retiro inmediato del catéter y antifúngico ≥2 semanas."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-e01",
+      "tipo": "vf",
+      "afirmacion": "En ERC tratada con hierro es razonable suspender el hierro de rutina si la ferritina supera 700 ng/mL o la saturación de transferrina es ≥40%.",
+      "verdadero": true,
+      "explicacion": "Son los umbrales en que KDIGO 2026 sugiere retener el hierro, para evitar sobrecarga.",
+      "fuente": {
+        "ref": "kdigo2026an",
+        "seccion": "Practice Point 2.2",
+        "respaldo": "En personas con ERC tratadas con hierro es razonable suspender el hierro de rutina si la ferritina es >700 ng/mL o la TSAT ≥40%.",
+        "cita": "it is reasonable to withhold routine iron if ferritin >700 ng/ml",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=20"
+      },
+      "puntoClave": "Suspender hierro si ferritina >700 ng/mL o TSAT ≥40%."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-e02",
+      "tipo": "vf",
+      "afirmacion": "En la hiporrespuesta a AEE se puede combinar el AEE con un HIF-PHI para mejorar la respuesta.",
+      "verdadero": false,
+      "explicacion": "La guía indica no combinarlos, ni siquiera en hiporrespuesta. Se tratan las causas reversibles y, si persiste, se puede probar un HIF-PHI por 3-4 meses en lugar del AEE.",
+      "fuente": {
+        "ref": "kdigo2026an",
+        "seccion": "Practice Points 3.5.1 y 3.7.2",
+        "respaldo": "En anemia por ERC, incluida la hiporrespuesta a AEE, no se deben usar AEE y HIF-PHI en combinación.",
+        "cita": "In people with anemia and CKD, including those with ESA hyporesponsiveness, do not use ESAs and HIF-PHIs in combination",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=25"
+      },
+      "puntoClave": "AEE y HIF-PHI nunca juntos."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-e03",
+      "tipo": "vf",
+      "afirmacion": "En ERC G3a-G5D se sugiere guiar la conducta con los valores de calcio y fósforo evaluados en conjunto, en vez del producto calcio-fósforo.",
+      "verdadero": true,
+      "explicacion": "KDIGO 2017 sugiere usar los valores individuales y no el producto Ca × P, y decidir según tendencias más que por un valor aislado.",
+      "fuente": {
+        "ref": "kdigo2017mbd",
+        "seccion": "Recomendación 3.1.5",
+        "respaldo": "Se sugiere usar los valores individuales de calcio y fósforo, evaluados juntos, para guiar la práctica, en lugar del producto calcio-fósforo.",
+        "cita": "individual values of serum calcium and phosphate, evaluated together, be used to guide clinical practice rather than the mathematical construct",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6340919/"
+      },
+      "puntoClave": "CKD-MBD: calcio y fósforo por separado y por tendencias, no el producto Ca × P."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-e04",
+      "tipo": "vf",
+      "afirmacion": "La peritonitis por Mycobacterium tuberculosis en DP obliga a retirar el catéter como tratamiento primario.",
+      "verdadero": false,
+      "explicacion": "La ISPD 2022 sugiere terapia antituberculosa como tratamiento primario, sin retiro obligado del catéter. Sí se retira en la peritonitis por micobacterias no tuberculosas y en la fúngica.",
+      "fuente": {
+        "ref": "ispd2022",
+        "seccion": "Peritonitis tuberculosa",
+        "respaldo": "Se sugiere la terapia antituberculosa, en lugar de la retirada del catéter, como tratamiento primario de la peritonitis por M. tuberculosis (2C).",
+        "cita": "Sugerimos la terapia antituberculosa, en lugar de la retirada del catéter de DP, como tratamiento primario",
+        "enlace": "https://ispd.org/wp-content/uploads/2025/11/Recomendaciones-de-la-guia-sobre-peritonitis-de-la-ISPD-2022-actualizacion-sobre-prevencion-y-tratamiento.pdf#page=65"
+      },
+      "puntoClave": "Peritonitis tuberculosa: antituberculosos sin retiro obligado; micobacteria no tuberculosa u hongos: retirar."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-e05",
+      "tipo": "cifra",
+      "texto": "Uno de los criterios de peritonitis en DP es un recuento de leucocitos en el efluente mayor de ___ por µL, con más de 50% de polimorfonucleares.",
+      "correcta": "100",
+      "distractores": [
+        "50",
+        "250",
+        "500"
+      ],
+      "explicacion": "Se mide tras una permanencia de al menos 2 h. El diagnóstico exige 2 de 3 criterios: clínica compatible, recuento celular y cultivo positivo.",
+      "fuente": {
+        "ref": "ispd2022",
+        "seccion": "Definiciones: peritonitis",
+        "respaldo": "La peritonitis se diagnostica con al menos 2 de: dolor abdominal o efluente turbio; leucocitos en el efluente >100/µL con >50% de PMN tras ≥2 h de permanencia; cultivo positivo.",
+        "cita": "Recuento de leucocitos en el efluente de diálisis > 100/µL",
+        "enlace": "https://ispd.org/wp-content/uploads/2025/11/Recomendaciones-de-la-guia-sobre-peritonitis-de-la-ISPD-2022-actualizacion-sobre-prevencion-y-tratamiento.pdf#page=7"
+      },
+      "puntoClave": "Peritonitis en DP: 2 de 3 (clínica, >100 leucocitos/µL con >50% PMN, cultivo)."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-e06",
+      "tipo": "cifra",
+      "texto": "La peritonitis refractaria se define por un efluente que no se aclara tras ___ días de antibióticos apropiados, y obliga a retirar el catéter.",
+      "correcta": "5",
+      "distractores": [
+        "3",
+        "7",
+        "10"
+      ],
+      "explicacion": "La mejoría clínica suele verse en 72 h. Si el recuento va bajando hacia lo normal, se puede mantener el catéter algo más allá del día 5.",
+      "fuente": {
+        "ref": "ispd2022",
+        "seccion": "Peritonitis refractaria",
+        "respaldo": "Se recomienda retirar el catéter en la peritonitis refractaria, definida como ausencia de aclaramiento del efluente tras 5 días de antibióticos apropiados.",
+        "cita": "definido como la ausencia del aclaramiento del efluente de DP tras 5 días de antibióticos apropiados",
+        "enlace": "https://ispd.org/wp-content/uploads/2025/11/Recomendaciones-de-la-guia-sobre-peritonitis-de-la-ISPD-2022-actualizacion-sobre-prevencion-y-tratamiento.pdf#page=48"
+      },
+      "puntoClave": "Peritonitis refractaria = efluente turbio tras 5 días de antibióticos: retirar el catéter."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-e07",
+      "tipo": "cifra",
+      "texto": "En ERC sin diálisis o en DP, KDIGO 2026 sugiere hierro si la ferritina es <100 ng/mL y la saturación de transferrina es menor de ___ %.",
+      "correcta": "40",
+      "distractores": [
+        "20",
+        "30",
+        "25"
+      ],
+      "explicacion": "Con ferritina de 100 a 300 ng/mL el umbral de TSAT baja a <25%. En hemodiálisis los umbrales son ferritina ≤500 ng/mL y TSAT ≤30%.",
+      "fuente": {
+        "ref": "kdigo2026an",
+        "seccion": "Recomendación 2.3",
+        "respaldo": "Sin diálisis o en DP se sugiere iniciar hierro si la ferritina es <100 ng/mL con TSAT <40%, o si la ferritina es 100-300 ng/mL con TSAT <25%.",
+        "cita": "not receiving dialysis or CKD G5 receiving peritoneal dialysis (CKD G5PD), we suggest initiating iron",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=20"
+      },
+      "puntoClave": "Hierro sin diálisis o en DP: ferritina <100 con TSAT <40%, o ferritina 100-300 con TSAT <25%."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada causa de peritonitis en DP con su manejo según ISPD 2022.",
+      "pares": [
+        [
+          "Estafilococo coagulasa negativo",
+          "Cefalosporina o vancomicina IP, 2 semanas"
+        ],
+        [
+          "Pseudomonas",
+          "Dos antibióticos, 3 semanas"
+        ],
+        [
+          "Hongos",
+          "Retiro inmediato del catéter"
+        ],
+        [
+          "Mycobacterium tuberculosis",
+          "Antituberculosos sin retiro obligado"
+        ]
+      ],
+      "explicacion": "En Pseudomonas, si no hay respuesta a los 5 días o hay infección del túnel, se retira el catéter. En hongos, el antifúngico sigue al menos 2 semanas tras el retiro.",
+      "fuente": {
+        "ref": "ispd2022",
+        "seccion": "Tratamiento según germen",
+        "respaldo": "Coagulasa negativos: cefalosporinas o vancomicina IP por 2 semanas. Pseudomonas: 2 antibióticos de distinto mecanismo por 3 semanas. Hongos: retiro inmediato del catéter. Tuberculosis: terapia antituberculosa en vez de retirar el catéter.",
+        "cita": "Sugerimos que la peritonitis por Pseudomonas se trate con 2 antibióticos con mecanismos de acción diferentes",
+        "enlace": "https://ispd.org/wp-content/uploads/2025/11/Recomendaciones-de-la-guia-sobre-peritonitis-de-la-ISPD-2022-actualizacion-sobre-prevencion-y-tratamiento.pdf#page=56"
+      },
+      "puntoClave": "Coagulasa negativo 2 semanas; Pseudomonas doble por 3 semanas; hongos, retirar catéter."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con la frecuencia mínima de control de Hb según KDIGO 2026.",
+      "pares": [
+        [
+          "ERC G3",
+          "Una vez al año"
+        ],
+        [
+          "ERC G4",
+          "Dos veces al año"
+        ],
+        [
+          "ERC G5 o en diálisis",
+          "Cada 3 meses"
+        ],
+        [
+          "Inicio o ajuste de AEE",
+          "Cada 2 a 4 semanas"
+        ]
+      ],
+      "explicacion": "Son frecuencias mínimas: se controla más seguido con AEE o HIF-PHI, con Hb bajo la meta o con progresión rápida.",
+      "fuente": {
+        "ref": "kdigo2026an",
+        "seccion": "Practice Point 1.2.1 (Figura 5) y Practice Point 3.4.3.2",
+        "respaldo": "La frecuencia mínima de búsqueda de anemia es anual en G3, dos veces al año en G4 y cada 3 meses en G5 o G5D. Tras iniciar o cambiar la dosis de AEE, la Hb se controla cada 2-4 semanas.",
+        "cita": "monitor Hb every 2–4 weeks and adjust the dose accordingly to avoid a rapid rise",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=25"
+      },
+      "puntoClave": "Hb: anual en G3, semestral en G4, trimestral en G5 o diálisis; cada 2-4 semanas al ajustar AEE."
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de la anemia en ERC según KDIGO 2026.",
+      "pasos": [
+        "Hemograma, reticulocitos, ferritina y saturación de transferrina",
+        "Corregir causas tratables, incluida la ferropenia",
+        "Iniciar AEE por decisión compartida",
+        "Controlar Hb cada 2-4 semanas y ajustar dosis",
+        "Mantener la Hb bajo 11,5 g/dL"
+      ],
+      "explicacion": "El HIF-PHI queda como alternativa, sin combinarlo con AEE; la transfusión se reserva según síntomas.",
+      "fuente": {
+        "ref": "kdigo2026an",
+        "seccion": "Practice Points 1.2.1, 3.1.1-3.1.2, 3.4.3.2 y Recomendaciones 3.1.1 y 3.3.1",
+        "respaldo": "Se estudia la anemia con hemograma, reticulocitos, ferritina y TSAT; se corrigen las causas tratables; luego se sugiere un AEE como primera línea, con control de Hb cada 2-4 semanas y meta bajo 11,5 g/dL.",
+        "cita": "In people with anemia and CKD in whom correctable causes of anemia have been addressed, we suggest using an ESA",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf#page=23"
+      },
+      "puntoClave": "Anemia renal: estudiar, corregir hierro y otras causas, AEE, titular y no pasar de 11,5 g/dL."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-t01",
+      "frente": "¿Definición de anemia en adultos con ERC?",
+      "reverso": "Hb <13 g/dL en hombres y <12 g/dL en mujeres (umbrales OMS).",
+      "ref": "kdigo2026an"
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-t02",
+      "frente": "¿Cuándo pasar de hierro oral a endovenoso?",
+      "reverso": "Si un esquema oral óptimo no funciona en 1-3 meses o hay mala tolerancia.",
+      "ref": "kdigo2026an"
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-t03",
+      "frente": "¿Cuándo suspender transitoriamente el AEE?",
+      "reverso": "Hospitalización por ACV agudo, trombosis del acceso vascular o eventos tromboembólicos; reiniciar según el caso.",
+      "ref": "kdigo2026an"
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-t04",
+      "frente": "¿Por qué evitar transfusiones en candidatos a trasplante renal?",
+      "reverso": "Por el riesgo de alosensibilización, que dificulta y retrasa el trasplante.",
+      "ref": "kdigo2026an"
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-t05",
+      "frente": "¿Desde qué etapa medir calcio, fósforo, PTH y fosfatasa alcalina?",
+      "reverso": "Desde ERC G3a en adultos; la frecuencia depende de las alteraciones y de la progresión.",
+      "ref": "kdigo2017mbd"
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-t06",
+      "frente": "¿Indicación de paratiroidectomía en ERC?",
+      "reverso": "Hiperparatiroidismo severo que no responde al tratamiento médico o farmacológico.",
+      "ref": "kdigo2017mbd"
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-t07",
+      "frente": "¿Cuándo planificar acceso para diálisis o trasplante anticipado?",
+      "reverso": "Con VFG <15-20 mL/min/1,73 m² o riesgo de terapia de reemplazo renal >40% a 2 años.",
+      "ref": "kdigo2024"
+    },
+    {
+      "id": "nefro-erc-anemia-mineral-dialisis-t08",
+      "frente": "¿Acceso vascular preferido al iniciar hemodiálisis crónica (MINSAL)?",
+      "reverso": "Fístula arteriovenosa antes que catéter permanente; planificarla con VFG <20. En mayores de 80 años o IC avanzada puede preferirse el catéter.",
+      "ref": "minsalhd2018"
+    }
+  ]
+}

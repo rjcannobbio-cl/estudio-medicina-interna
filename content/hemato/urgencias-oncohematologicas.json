@@ -1,0 +1,896 @@
+{
+ "id": "hema-urgencias-oncohematologicas",
+ "especialidad": "Hematología",
+ "tema": "Urgencias oncohematológicas y neutropenia febril",
+ "orden": 12,
+ "fuentes": [
+  {
+   "id": "nicecg151",
+   "sociedad": "NICE",
+   "guia": "Neutropenic sepsis: prevention and management in people with cancer (CG151)",
+   "anio": 2012,
+   "url": "https://www.nice.org.uk/guidance/cg151/chapter/Recommendations"
+  },
+  {
+   "id": "ecil4",
+   "sociedad": "ECIL-4",
+   "guia": "European guidelines for empirical antibacterial therapy for febrile neutropenic patients in the era of growing resistance: summary of the 2011 4th European Conference on Infections in Leukemia (Haematologica 2013;98(12):1826-1835)",
+   "anio": 2013,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3856957/"
+  },
+  {
+   "id": "lothianfn",
+   "sociedad": "NHS Lothian",
+   "guia": "Febrile neutropenia management pathway: important notes and management (Acute Oncology Guidelines, Edinburgh Cancer Centre; para pacientes oncológicos no hematológicos; revisada en 2025)",
+   "anio": 2025,
+   "url": "https://rightdecisions.scot.nhs.uk/acute-oncology-guidelines/systemic-anticancer-treatment-toxicity/step-2-find-the-symptoms/febrile-neutropenia-guideline/febrile-neutropenia-management-pathway-important-notes-and-management/"
+  },
+  {
+   "id": "lothiantls",
+   "sociedad": "NHS Lothian",
+   "guia": "Tumour lysis syndrome: prevention and treatment (Acute Oncology Guidelines v4.0, aprobada por Haematology Management Team; revisada en 2025)",
+   "anio": 2025,
+   "url": "https://rightdecisions.scot.nhs.uk/acute-oncology-guidelines/oncological-emergencies/tumour-lysis-syndrome-prevention-and-treatment/"
+  },
+  {
+   "id": "howard2011",
+   "sociedad": "Revisión NEJM (no es guía)",
+   "guia": "The Tumor Lysis Syndrome (Howard, Jones, Pui. N Engl J Med 2011;364(19):1844-1854)",
+   "anio": 2011,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/"
+  },
+  {
+   "id": "nicng234",
+   "sociedad": "NICE",
+   "guia": "Spinal metastases and metastatic spinal cord compression (NG234)",
+   "anio": 2023,
+   "url": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations"
+  },
+  {
+   "id": "scotsvco",
+   "sociedad": "NHS Scotland",
+   "guia": "Scottish Palliative Care Guidelines: Superior vena cava obstruction (versión en línea vigente, sin fecha de revisión publicada; consultada en 2026)",
+   "anio": 2026,
+   "url": "https://rightdecisions.scot.nhs.uk/scottish-palliative-care-guidelines/palliative-emergencies/superior-vena-cava-obstruction/"
+  },
+  {
+   "id": "eln2017",
+   "sociedad": "ELN",
+   "guia": "Diagnosis and management of AML in adults: 2017 ELN recommendations from an international expert panel (Blood 2017;129(4):424-447)",
+   "anio": 2017,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5291965/"
+  },
+  {
+   "id": "gertz2018",
+   "sociedad": "Revisión Blood (no es guía)",
+   "guia": "Acute hyperviscosity: syndromes and management (Gertz. Blood 2018;132(13):1379-1385)",
+   "anio": 2018,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6161773/"
+  },
+  {
+   "id": "iwwm7",
+   "sociedad": "IWWM-7",
+   "guia": "Treatment recommendations for patients with Waldenström macroglobulinemia (WM) and related disorders: IWWM-7 consensus (Blood 2014;124(9):1404-1411)",
+   "anio": 2014,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4148763/"
+  }
+ ],
+ "resumen": {
+  "fisiopatologia": {
+   "texto": "Los pacientes hematológicos con mielosupresión intensa tienen alto riesgo de infecciones bacterianas graves; en los trasplantados de progenitores, la bacteriemia afecta a 13-60% y su mortalidad es de 12-42%, y la resistencia creciente hace que una terapia inicial que no cubre al germen empeore el pronóstico. En la lisis tumoral, la destrucción de células neoplásicas libera potasio, fósforo y ácidos nucleicos que se metabolizan a ácido úrico; la hiperfosfemia causa hipocalcemia secundaria, y el ácido úrico y el fosfato de calcio precipitan en los túbulos y producen lesión renal aguda. La hiperviscosidad sérica se debe sobre todo a la IgM, molécula grande que eleva mucho la viscosidad, y sangra en vénulas sin soporte (nariz, encías, retina); los leucocitos son rígidos y, en la hiperleucocitosis, aumentan la viscosidad y obstruyen la microcirculación. La obstrucción de la vena cava superior (compresión externa, trombosis o invasión) produce hipertensión venosa de cabeza, cuello y extremidades superiores.",
+   "esquema": [
+    "Neutropenia profunda y daño de mucosas: bacteriemia; la resistencia antibiótica empeora el pronóstico",
+    "Lisis celular: K, P y ácido úrico altos, Ca bajo; cristales en túbulos, arritmias y convulsiones",
+    "IgM alta o leucocitos ≥100.000/µL: hiperviscosidad y oclusión microvascular",
+    "Masa mediastínica o metástasis vertebral: compresión de la vena cava o de la médula"
+   ],
+   "fuente": [
+    "ecil4",
+    "howard2011",
+    "gertz2018",
+    "scotsvco"
+   ],
+   "seccion": "ECIL-4: Introduction; Howard: Pathophysiology; Gertz: Clinical manifestations; Scottish Palliative Care Guidelines: Introduction"
+  },
+  "diagnostico": {
+   "puntos": [
+    "Sepsis neutropénica (NICE): paciente en tratamiento oncológico con neutrófilos ≤500/µL y temperatura >38 °C u otros signos de sepsis clínicamente significativa. Se sospecha en todo paciente con quimioterapia que se siente mal y se trata antes de tener el recuento.",
+    "Lisis tumoral de laboratorio (Cairo-Bishop): ≥2 alteraciones en las mismas 24 h, entre 3 días antes y 7 días después de iniciar el tratamiento: ácido úrico >8 mg/dL, potasio >6 mEq/L, fósforo >4,5 mg/dL y calcio corregido <7 mg/dL (o calcio iónico <1,12 mmol/L). NHS Lothian acepta además un cambio de 25% respecto del basal; Howard propone no usar ese criterio.",
+    "Lisis tumoral clínica: lisis de laboratorio más alza de creatinina (≥0,3 mg/dL, o >1,5 veces el límite superior sin basal, u oliguria <0,5 mL/kg/h por 6 h), arritmia o muerte súbita, o convulsión.",
+    "Compresión medular (NICE): en cáncer conocido o sospechado, dolor dorsal intenso, progresivo, mecánico, nocturno o que aumenta al pujar o toser, más debilidad de extremidades, alteración de la marcha, parestesias o pérdida sensitiva, dolor radicular o disfunción vesical o intestinal. Es una urgencia oncológica.",
+    "Síndrome de vena cava superior: disnea, cefalea que empeora al agacharse, alteraciones visuales, edema de cara, cuello y brazos, yugulares ingurgitadas no pulsátiles, circulación colateral en brazos y tórax, estridor y cianosis. Causas: cáncer pulmonar 65-80%, linfoma 2-10%.",
+    "Hiperviscosidad: tríada de sangrado mucoso (epistaxis bilateral, gingivorragia), alteraciones visuales (hemorragias o trombosis retinianas, papiledema) y neurológicas (somnolencia, ataxia, convulsiones, coma). Se ve en Waldenström y en mieloma (IgA con menos proteína que IgG). Si la sospecha es alta, no se necesita medir la viscosidad para tratar.",
+    "Hiperleucocitosis: leucocitos ≥100.000/µL; la leucostasis compromete sobre todo pulmón y SNC y es un riesgo importante en la LMA."
+   ],
+   "fuente": [
+    "nicecg151",
+    "howard2011",
+    "lothiantls",
+    "nicng234",
+    "scotsvco",
+    "gertz2018",
+    "eln2017"
+   ],
+   "seccion": "NICE CG151: 1.3 y 1.4.4; Howard: Table 1; NHS Lothian: Definitions; NICE NG234: Box 1; Scottish Palliative Care Guidelines: Assessment; Gertz: Table 2; ELN 2017: Hyperleukocytosis"
+  },
+  "estudio": {
+   "puntos": [
+    "Sepsis neutropénica: anamnesis, examen, hemograma, función renal y hepática (con albúmina), PCR, lactato y hemocultivos; con catéter venoso central, un hemocultivo periférico adicional. NICE no pide radiografía de tórax salvo indicación clínica.",
+    "Lisis tumoral: potasio, fósforo, calcio, creatinina, ácido úrico y LDH. Con rasburicasa, la muestra de ácido úrico va en hielo para evitar valores falsamente bajos. LDH >2 veces el límite superior y ácido úrico alto al ingreso elevan el riesgo.",
+    "Compresión medular: RM de columna completa (sagital T1 o STIR y T2, con cortes axiales en las lesiones) lo antes posible y siempre dentro de 24 h; TC si la RM está contraindicada.",
+    "Vena cava superior: el diagnóstico suele ser clínico; la radiografía y la TC de tórax lo confirman y orientan el tratamiento.",
+    "Hiperviscosidad: fondo de ojo ante epistaxis o gingivorragia (puede haber hemorragias retinianas sin síntomas visuales); enviar viscosidad sérica para confirmar, sin retrasar la plasmaféresis."
+   ],
+   "tabla": {
+    "columnas": [
+     "Urgencia",
+     "Examen clave"
+    ],
+    "filas": [
+     [
+      "Sepsis neutropénica",
+      "Hemocultivos, hemograma, lactato y PCR"
+     ],
+     [
+      "Lisis tumoral",
+      "K, P, Ca, creatinina y ácido úrico (en hielo)"
+     ],
+     [
+      "Compresión medular",
+      "RM de columna completa en <24 h"
+     ],
+     [
+      "Vena cava superior",
+      "Radiografía y TC de tórax"
+     ],
+     [
+      "Hiperviscosidad",
+      "Fondo de ojo y viscosidad sérica"
+     ]
+    ]
+   },
+   "fuente": [
+    "nicecg151",
+    "howard2011",
+    "nicng234",
+    "scotsvco",
+    "gertz2018"
+   ],
+   "seccion": "NICE CG151: 1.4.1-1.4.2; Howard: Management y Risk assessment; NICE NG234: 1.5; Scottish Palliative Care Guidelines: Management; Gertz: Clinical manifestations"
+  },
+  "tratamiento": {
+   "puntos": [
+    "Sepsis neutropénica (NICE): urgencia médica con antibiótico empírico inmediato. Betalactámico en monoterapia con piperacilina-tazobactam, salvo contraindicaciones del paciente o de la microbiología local. No agregar aminoglicósido ni glicopéptido de rutina (aunque haya catéter central), ni retirar el catéter como parte del manejo inicial.",
+    "ECIL-4 (pacientes hematológicos): el escalamiento es la estrategia estándar sin presentación grave (monoterapia con ceftazidima, cefepime o piperacilina-tazobactam, ampliando si empeora o aparece un germen resistente). El desescalamiento (carbapenémico, o combinación con aminoglicósido, colistín o un anti-grampositivo) se reserva para la presentación grave, como el shock séptico, la colonización o infección previa por bacterias resistentes, o los centros donde estas son prevalentes al inicio de la neutropenia febril. Evitar carbapenémicos sin factores de riesgo de resistencia.",
+    "Riesgo de complicaciones con una escala validada (como MASCC) dentro de 24 h. En NHS Lothian (pacientes oncológicos no hematológicos), MASCC <21 obliga a hospitalizar; el bajo riesgo puede manejarse ambulatoriamente con antibiótico oral.",
+    "Lisis tumoral: hidratación EV en todo paciente en riesgo (2.500-3.000 mL/m²/día en el riesgo más alto), meta de diuresis ≥2 mL/kg/h y furosemida si la diuresis sigue baja tras hidratar. Restringir potasio y fósforo exógenos.",
+    "Rasburicasa como primera línea en alto riesgo de lisis clínica (NHS Lothian: profilaxis 3 mg EV; si la lisis ocurre pese a la profilaxis, dosis de tratamiento 0,2 mg/kg, máximo 15 mg); contraindicada en déficit de G6PD (pesquisarlo en grupos de riesgo); con rasburicasa no se agrega alopurinol. Alopurinol en riesgo bajo o moderado (300 mg/día; 100 mg si la VFG es <20 mL/min), que tarda días en bajar el ácido úrico.",
+    "Alto riesgo de lisis (NHS Lothian): LLA o LMA con leucocitos ≥100.000/µL, linfoma de Burkitt, linfoma linfoblástico, LNH III-IV con LDH ≥2 veces el normal o masa ≥8 cm, y LLC con alta carga tumoral que inicia venetoclax.",
+    "No alcalinizar la orina (reduce la solubilidad del fosfato de calcio). Hipocalcemia asintomática: no tratar; sintomática: calcio en la menor dosis que alivie. Hiperkalemia: monitoreo cardíaco y diálisis si es necesario; en la lisis el umbral para diálisis es más bajo que en otras lesiones renales.",
+    "Compresión medular con síntomas neurológicos: dexametasona 16 mg VO (o equivalente parenteral) lo antes posible y 16 mg diarios hasta la cirugía o la radioterapia; luego bajar hasta suspender. En neoplasia hematológica confirmada con metástasis vertebrales, 16 mg aun sin síntomas neurológicos; ante sospecha radiológica de linfoma o mieloma sin síntomas neurológicos, pedir consejo hematológico antes del corticoide.",
+    "Radioterapia urgente (dentro de 24 h) si no es candidato a cirugía, en fracción única de 8 Gy; en neoplasias hematológicas puede afectar la recolección de progenitores, por lo que se discute con hematología.",
+    "Vena cava superior: soltar la ropa ajustada y apoyar los brazos; derivación urgente; considerar stent endovascular, trombectomía, trombolisis o anticoagulación. Dexametasona 16 mg y luego 8 mg cada 12 h puede ayudar pese a la falta de evidencia; suspender si no hay beneficio.",
+    "Hiperviscosidad con sangrado o síntomas neurológicos: plasmaféresis, que baja la viscosidad 30-50% por sesión. Sin síntomas, quimioterapia de acción rápida (esquemas con bortezomib). En paciente estable, diferir la transfusión de glóbulos rojos hasta normalizar la viscosidad.",
+    "Hiperleucocitosis en LMA (ELN 2017): urgencia médica; tras el estudio diagnóstico inmediato, citorreducción sin demora, idealmente con la inducción planificada. Ni la leucoaféresis ni la hidroxiurea redujeron la mortalidad precoz. Diferir las transfusiones de glóbulos rojos hasta bajar los leucocitos (Gertz 2018).",
+    "La hipercalcemia maligna, incluida la mediada por calcitriol de los linfomas, está en el tema de Endocrinología \"Hiperparatiroidismo e hipercalcemia\"."
+   ],
+   "algoritmo": [
+    {
+     "paso": "Paciente con quimioterapia que se siente mal o tiene fiebre: sospechar sepsis neutropénica"
+    },
+    {
+     "paso": "Evaluación inicial y hemocultivos; antibiótico empírico de inmediato, sin esperar el recuento"
+    },
+    {
+     "si": "Shock séptico o colonización previa por bacterias resistentes",
+     "entonces": "Desescalamiento: carbapenémico o combinación amplia, ajustada a los cultivos",
+     "sino": "Escalamiento: piperacilina-tazobactam en monoterapia"
+    },
+    {
+     "si": "Bajo riesgo por escala validada (MASCC ≥21) y buen contexto social",
+     "entonces": "Considerar manejo ambulatorio o paso a vía oral a las 48 h",
+     "sino": "Hospitalizar y reevaluar a diario"
+    },
+    {
+     "paso": "Reevaluar a las 72-96 h; suspender tras ≥72 h EV si está estable y afebril ≥48 h, aunque siga neutropénico"
+    }
+   ],
+   "fuente": [
+    "nicecg151",
+    "ecil4",
+    "lothianfn",
+    "howard2011",
+    "lothiantls",
+    "nicng234",
+    "scotsvco",
+    "gertz2018",
+    "eln2017"
+   ],
+   "seccion": "NICE CG151: 1.4.3 y 1.5; ECIL-4: escalation and de-escalation; NHS Lothian FN y TLS; Howard: Management; NICE NG234: 1.8 y 1.10; Scottish Palliative Care Guidelines: Management; Gertz: Treatment of HVS; ELN 2017: Hyperleukocytosis"
+  },
+  "seguimiento": {
+   "puntos": [
+    "Sepsis neutropénica de alto riesgo: revisión clínica y reevaluación diaria del riesgo. No cambiar el antibiótico inicial por fiebre persistente salvo deterioro clínico o indicación microbiológica; seguir buscando el foco (cultivos repetidos, galactomanano o β-D-glucano, imágenes).",
+    "Pasar de antibiótico EV a oral a las 48 h, y dar el alta, solo si el riesgo se reclasifica como bajo con una escala validada.",
+    "Suspensión (ECIL-4): tras ≥72 h EV si está hemodinámicamente estable desde el ingreso y afebril ≥48 h, aunque siga neutropénico; observar 24-48 h más hospitalizado y reiniciar de inmediato si vuelve la fiebre. NICE: suspender cuando respondió, sin importar el recuento.",
+    "Prevención (NICE): fluoroquinolona en adultos con leucemia aguda, trasplante de progenitores o tumores sólidos cuando se espera neutropenia ≤500/µL, solo durante ese período; no usar G-CSF de rutina para prevenir la sepsis neutropénica salvo que sea parte del esquema.",
+    "Lisis tumoral: diuresis y balance hídrico frecuentes; electrolitos, creatinina y ácido úrico cada 4-6 h en alto riesgo, cada 8-12 h en riesgo intermedio y diario en bajo riesgo, durante todo el período de riesgo.",
+    "Compresión medular: tras la cirugía o al iniciar la radioterapia, bajar la dexametasona hasta suspender; vigilar el dolor y los síntomas neurológicos al movilizar."
+   ],
+   "fuente": [
+    "nicecg151",
+    "ecil4",
+    "howard2011",
+    "nicng234"
+   ],
+   "seccion": "NICE CG151: 1.2 y 1.5; ECIL-4: Duration of antibacterial treatment; Howard: Monitoring; NICE NG234: 1.6 y 1.8"
+  }
+ },
+ "preguntas": [
+  {
+   "id": "hema-urgencias-oncohematologicas-01",
+   "enunciado": "Según NICE, ¿qué define la sepsis neutropénica en un paciente que recibe tratamiento oncológico?",
+   "alternativas": [
+    {
+     "texto": "Neutrófilos <1.500/µL y temperatura ≥38,3 °C",
+     "explicacion": "No es la definición de NICE: el corte de neutrófilos es ≤500/µL."
+    },
+    {
+     "texto": "Neutrófilos <1.000/µL y temperatura ≥38 °C por una hora",
+     "explicacion": "NICE no usa ese corte de neutrófilos ni exige fiebre sostenida."
+    },
+    {
+     "texto": "Neutrófilos ≤500/µL y temperatura ≥37,5 °C en dos tomas",
+     "explicacion": "NICE usa temperatura >38 °C u otros signos de sepsis."
+    },
+    {
+     "texto": "Neutrófilos ≤500/µL y temperatura >38 °C u otros signos de sepsis",
+     "explicacion": "Correcta. Basta la fiebre o los signos clínicos de sepsis significativa."
+    },
+    {
+     "texto": "Neutrófilos ≤100/µL, independientemente de la temperatura",
+     "explicacion": "La neutropenia profunda sin fiebre ni signos de sepsis no la define."
+    }
+   ],
+   "correcta": 3,
+   "fuente": {
+    "ref": "nicecg151",
+    "seccion": "Recomendación 1.4.4.1",
+    "respaldo": "Se diagnostica sepsis neutropénica en pacientes en tratamiento oncológico con neutrófilos ≤0,5 × 10⁹/L y temperatura >38 °C u otros signos o síntomas de sepsis clínicamente significativa.",
+    "cita": "Diagnose neutropenic sepsis in patients having anticancer treatment whose neutrophil count is",
+    "enlace": "https://www.nice.org.uk/guidance/cg151/chapter/Recommendations"
+   },
+   "puntoClave": "Sepsis neutropénica (NICE): neutrófilos ≤500/µL más fiebre >38 °C o signos de sepsis."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-02",
+   "enunciado": "Mujer de 48 años con linfoma difuso de células grandes B, al día 9 de R-CHOP, consulta por fiebre de 38,6 °C. Hemodinámicamente estable, sin foco, sin alergias ni colonización conocida por bacterias resistentes. Según NICE, ¿cuál es el antibiótico empírico inicial?",
+   "alternativas": [
+    {
+     "texto": "Ceftazidima más amikacina",
+     "explicacion": "NICE no recomienda aminoglicósidos en el esquema inicial salvo indicaciones específicas."
+    },
+    {
+     "texto": "Piperacilina-tazobactam en monoterapia",
+     "explicacion": "Correcta. Es el betalactámico en monoterapia que recomienda NICE."
+    },
+    {
+     "texto": "Meropenem más vancomicina",
+     "explicacion": "Corresponde a un desescalamiento para presentaciones graves o colonización por resistentes."
+    },
+    {
+     "texto": "Ceftriaxona más metronidazol",
+     "explicacion": "No cubre Pseudomonas, que debe cubrirse en la neutropenia febril."
+    },
+    {
+     "texto": "Ciprofloxacino oral y control en 48 horas",
+     "explicacion": "La vía oral ambulatoria se considera solo tras clasificar el riesgo como bajo."
+    }
+   ],
+   "correcta": 1,
+   "fuente": {
+    "ref": "nicecg151",
+    "seccion": "Recomendaciones 1.4.3.1-1.4.3.2",
+    "respaldo": "NICE recomienda piperacilina-tazobactam en monoterapia como antibiótico empírico inicial en quien necesita tratamiento EV, y desaconseja los aminoglicósidos salvo indicaciones del paciente o de la microbiología local.",
+    "cita": "Offer beta lactam monotherapy with piperacillin with tazobactam as initial empiric antibiotic therapy",
+    "enlace": "https://www.nice.org.uk/guidance/cg151/chapter/Recommendations"
+   },
+   "puntoClave": "Empírico inicial (NICE): piperacilina-tazobactam en monoterapia, sin aminoglicósido."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-03",
+   "enunciado": "Hombre de 61 años con LMA en inducción, portador de catéter venoso central, presenta neutropenia febril. Está estable y el sitio de inserción se ve sano. Según NICE, ¿qué corresponde respecto del catéter y de la vancomicina?",
+   "alternativas": [
+    {
+     "texto": "Retirar el catéter y agregar vancomicina",
+     "explicacion": "NICE no recomienda ni retirar el catéter ni dar glicopéptido de rutina."
+    },
+    {
+     "texto": "Mantener el catéter y agregar vancomicina empírica",
+     "explicacion": "El catéter por sí solo no es indicación de glicopéptido."
+    },
+    {
+     "texto": "Retirar el catéter sin agregar vancomicina",
+     "explicacion": "El retiro no forma parte del manejo empírico inicial."
+    },
+    {
+     "texto": "Recambiar el catéter sobre guía y agregar linezolid",
+     "explicacion": "No hay indicación de recambio ni de cobertura antigrampositiva empírica."
+    },
+    {
+     "texto": "Mantener el catéter y no agregar glicopéptido de rutina",
+     "explicacion": "Correcta. Se agrega solo con indicaciones del paciente o de la microbiología local."
+    }
+   ],
+   "correcta": 4,
+   "fuente": {
+    "ref": "nicecg151",
+    "seccion": "Recomendaciones 1.4.3.3-1.4.3.4",
+    "respaldo": "No se debe dar glicopéptido empírico a pacientes con sospecha de sepsis neutropénica que tienen catéter venoso central, salvo indicaciones específicas, ni retirar el catéter como parte del manejo empírico inicial.",
+    "cita": "Do not offer empiric glycopeptide antibiotics to patients with suspected neutropenic sepsis who have central venous access devices",
+    "enlace": "https://www.nice.org.uk/guidance/cg151/chapter/Recommendations"
+   },
+   "puntoClave": "Catéter central: no es por sí solo indicación de vancomicina ni de retirarlo."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-04",
+   "enunciado": "Paciente con LMA y neutropenia febril tratado con piperacilina-tazobactam (escalamiento). Al cuarto día sigue con fiebre, pero está hemodinámicamente estable, sin foco y con hemocultivos negativos. Según ECIL-4, ¿cuál es la conducta?",
+   "alternativas": [
+    {
+     "texto": "Mantener el esquema y seguir buscando el foco",
+     "explicacion": "Correcta. La fiebre persistente en un paciente estable no es criterio para escalar; se sigue buscando el foco (cultivos, galactomanano, imágenes)."
+    },
+    {
+     "texto": "Cambiar a meropenem por la fiebre persistente",
+     "explicacion": "Ampliar el espectro se recomienda solo si el paciente se deteriora o se aísla un germen resistente."
+    },
+    {
+     "texto": "Agregar vancomicina y amikacina",
+     "explicacion": "No hay deterioro ni documentación microbiológica que lo justifique."
+    },
+    {
+     "texto": "Suspender los antibióticos porque los cultivos son negativos",
+     "explicacion": "Sigue febril: no cumple los criterios de suspensión (afebril ≥48 h)."
+    },
+    {
+     "texto": "Agregar colistín en forma empírica",
+     "explicacion": "El colistín se reserva para desescalamiento por resistencia conocida o presentación grave."
+    }
+   ],
+   "correcta": 0,
+   "fuente": {
+    "ref": "ecil4",
+    "seccion": "Escalation approach, no bacteria documented",
+    "respaldo": "En el escalamiento sin documentación bacteriana, ampliar el esquema se recomienda solo si el paciente se deteriora; la fiebre persistente en un paciente estable no es criterio para escalar, pero debe seguir la búsqueda diagnóstica.",
+    "cita": "continuing fever in a stable patient is not a criterion to escalate antibiotics",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3856957/"
+   },
+   "puntoClave": "Fiebre persistente con paciente estable: no escalar, seguir buscando el foco."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-05",
+   "enunciado": "Según ECIL-4, ¿cuándo pueden suspenderse los antibióticos empíricos en un paciente con neutropenia febril sin foco documentado?",
+   "alternativas": [
+    {
+     "texto": "Solo cuando los neutrófilos superen 500/µL",
+     "explicacion": "ECIL-4 permite suspender aunque persista la neutropenia."
+    },
+    {
+     "texto": "Tras 7 días de tratamiento, aunque siga con fiebre",
+     "explicacion": "La suspensión exige estar afebril al menos 48 h."
+    },
+    {
+     "texto": "Tras ≥72 h EV si está estable y afebril ≥48 h",
+     "explicacion": "Correcta. Exige estabilidad hemodinámica desde el ingreso y vale aunque siga neutropénico; en ese caso se observa hospitalizado 24-48 h más."
+    },
+    {
+     "texto": "A las 24 h de afebrilidad, con control ambulatorio",
+     "explicacion": "Se requieren ≥48 h afebril y observación hospitalaria si sigue neutropénico."
+    },
+    {
+     "texto": "Al tener hemocultivos negativos a las 48 h",
+     "explicacion": "Los cultivos negativos por sí solos no permiten suspender."
+    }
+   ],
+   "correcta": 2,
+   "fuente": {
+    "ref": "ecil4",
+    "seccion": "Duration of antibacterial treatment",
+    "respaldo": "Los antibióticos empíricos pueden suspenderse tras ≥72 h EV en pacientes hemodinámicamente estables desde el ingreso y afebriles ≥48 h, sin importar el recuento de neutrófilos; si siguen neutropénicos, observar 24-48 h más hospitalizados.",
+    "cita": "Empirical antibiotics can be discontinued after 72 h or more of intravenous administration in patients who have been hemodynamically stable",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3856957/"
+   },
+   "puntoClave": "Suspender tras ≥72 h EV si está estable y afebril ≥48 h, sin esperar neutrófilos."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-06",
+   "enunciado": "Hombre de 30 años con linfoma de Burkitt, al día 2 de quimioterapia: ácido úrico 9,4 mg/dL, potasio 5,1 mEq/L, fósforo 5,2 mg/dL, calcio corregido 8,6 mg/dL y creatinina sin cambios respecto del basal. Según Cairo-Bishop, ¿cómo se clasifica?",
+   "alternativas": [
+    {
+     "texto": "No cumple criterios porque el potasio es normal",
+     "explicacion": "Basta con dos alteraciones cualesquiera; no se requiere hiperkalemia."
+    },
+    {
+     "texto": "Lisis tumoral de laboratorio",
+     "explicacion": "Correcta. Tiene ácido úrico >8 y fósforo >4,5 mg/dL dentro de la ventana de tiempo, sin criterios clínicos."
+    },
+    {
+     "texto": "Lisis tumoral clínica",
+     "explicacion": "Requiere además alza de creatinina, arritmia, muerte súbita o convulsión."
+    },
+    {
+     "texto": "Hiperuricemia aislada",
+     "explicacion": "También tiene hiperfosfemia: son dos alteraciones."
+    },
+    {
+     "texto": "No es evaluable porque ocurrió después de iniciar la quimioterapia",
+     "explicacion": "La ventana va de 3 días antes a 7 días después del inicio."
+    }
+   ],
+   "correcta": 1,
+   "fuente": {
+    "ref": "howard2011",
+    "seccion": "Definition of the tumor lysis syndrome y Table 1",
+    "respaldo": "La lisis de laboratorio requiere dos o más alteraciones metabólicas (hiperuricemia, hiperkalemia, hiperfosfemia, hipocalcemia) entre 3 días antes y 7 días después de iniciar la terapia; es clínica si se agrega alza de creatinina, convulsiones, arritmia o muerte.",
+    "cita": "Laboratory tumor lysis syndrome requires that two or more of the following metabolic abnormalities occur within 3 days before",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/"
+   },
+   "puntoClave": "Lisis de laboratorio: ≥2 alteraciones entre 3 días antes y 7 después; clínica si suma creatinina, arritmia o convulsión."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-07",
+   "enunciado": "Antes de indicar rasburicasa a un hombre de 35 años con LLA hiperleucocitaria y alto riesgo de lisis tumoral, ¿qué condición la contraindica?",
+   "alternativas": [
+    {
+     "texto": "Ácido úrico mayor de 10 mg/dL",
+     "explicacion": "La hiperuricemia previa es justamente una razón para usar rasburicasa."
+    },
+    {
+     "texto": "Alergia al alopurinol",
+     "explicacion": "NHS Lothian la considera indicación de rasburicasa, no contraindicación."
+    },
+    {
+     "texto": "VFG menor de 60 mL/min",
+     "explicacion": "La falla renal también es una indicación de rasburicasa."
+    },
+    {
+     "texto": "Déficit de G6PD",
+     "explicacion": "Correcta. El déficit de glucosa-6-fosfato deshidrogenasa la contraindica: puede producir metahemoglobinemia y hemólisis."
+    },
+    {
+     "texto": "Hidratación EV en curso",
+     "explicacion": "La hidratación EV es parte del manejo y se combina con la rasburicasa."
+    }
+   ],
+   "correcta": 3,
+   "fuente": {
+    "ref": "lothiantls",
+    "seccion": "Therapies: rasburicase",
+    "respaldo": "La rasburicasa está contraindicada en el déficit de G6PD, más frecuente en personas de origen africano, mediterráneo o asiático; se debe pesquisar en los grupos de riesgo y no usarla si hay déficit.",
+    "cita": "Ensure at risk patients are screened for this condition and rasburicase withheld if they are G6PD deficient.",
+    "enlace": "https://rightdecisions.scot.nhs.uk/acute-oncology-guidelines/oncological-emergencies/tumour-lysis-syndrome-prevention-and-treatment/"
+   },
+   "puntoClave": "Rasburicasa: contraindicada en déficit de G6PD; pesquisarlo en grupos de riesgo."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-08",
+   "enunciado": "Según NICE NG234, ¿qué dosis inicial de dexametasona corresponde en la compresión medular metastásica con síntomas neurológicos?",
+   "alternativas": [
+    {
+     "texto": "4 mg EV cada 6 horas",
+     "explicacion": "No es la pauta de NICE."
+    },
+    {
+     "texto": "100 mg EV en bolo",
+     "explicacion": "NICE no recomienda dosis altas en bolo."
+    },
+    {
+     "texto": "8 mg VO al día",
+     "explicacion": "Es la mitad de la dosis recomendada."
+    },
+    {
+     "texto": "Ninguna hasta confirmar con RM",
+     "explicacion": "Se da lo antes posible; si luego la RM descarta la compresión, se suspende."
+    },
+    {
+     "texto": "16 mg VO lo antes posible",
+     "explicacion": "Correcta. Por vía oral o su equivalente parenteral; luego 16 mg diarios hasta la cirugía o la radioterapia."
+    }
+   ],
+   "correcta": 4,
+   "fuente": {
+    "ref": "nicng234",
+    "seccion": "Recomendaciones 1.8.1-1.8.2",
+    "respaldo": "Con síntomas o signos neurológicos de compresión medular se ofrecen 16 mg de dexametasona oral (o equivalente parenteral) lo antes posible y 16 mg diarios hasta la cirugía o la radioterapia; si se dio antes de la imagen y esta la descarta, se suspende.",
+    "cita": "Offer 16 mg of oral dexamethasone (or equivalent parenteral dose) as soon as possible.",
+    "enlace": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations"
+   },
+   "puntoClave": "Compresión medular con déficit: dexametasona 16 mg lo antes posible y 16 mg/día hasta cirugía o radioterapia."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-p01",
+   "estilo": "prueba",
+   "enunciado": "Mujer de 67 años con mieloma múltiple, derivada desde el servicio de urgencia por dolor dorsal progresivo de 3 semanas que la despierta en la noche y aumenta al toser. Desde ayer refiere debilidad de ambas piernas y dificultad para orinar. Examen: paraparesia 4/5 e hipoestesia bajo T10. Radiografía de columna sin fracturas evidentes. ¿El examen que corresponde solicitar es?",
+   "alternativas": [
+    {
+     "texto": "Cintigrama óseo de cuerpo entero",
+     "explicacion": "No evalúa la compresión de la médula ni el canal raquídeo."
+    },
+    {
+     "texto": "TC de columna dorsal en las próximas 72 horas",
+     "explicacion": "La TC se usa solo si la RM está contraindicada, y el plazo es dentro de 24 h."
+    },
+    {
+     "texto": "RM de columna completa dentro de 24 horas",
+     "explicacion": "Correcta. Ante sospecha de compresión medular, RM lo antes posible y siempre en <24 h."
+    },
+    {
+     "texto": "Radiografía dinámica de columna en flexión y extensión",
+     "explicacion": "No muestra la médula y retrasa el diagnóstico."
+    }
+   ],
+   "correcta": 2,
+   "fuente": {
+    "ref": "nicng234",
+    "seccion": "Recomendación 1.5.2",
+    "respaldo": "Ante sospecha de compresión medular metastásica se ofrece RM lo antes posible y siempre dentro de 24 h, en el hospital local si es posible; la RM debe incluir secuencias sagitales de toda la columna.",
+    "cita": "as soon as possible (and always within 24 hours)",
+    "enlace": "https://www.nice.org.uk/guidance/ng234/chapter/Recommendations"
+   },
+   "puntoClave": "Sospecha de compresión medular con síntomas: RM de columna completa en <24 h."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-p02",
+   "estilo": "prueba",
+   "enunciado": "Hombre de 24 años derivado desde el consultorio por masa abdominal de crecimiento rápido. Biopsia: linfoma de Burkitt. TC: masa mesentérica de 11 cm. Laboratorio antes de la quimioterapia: LDH 2.400 U/L (VN <250), ácido úrico 8,9 mg/dL, potasio 4,6 mEq/L, fósforo 4,1 mg/dL, creatinina 1,0 mg/dL. Actividad de G6PD normal. ¿La conducta más adecuada antes de iniciar la quimioterapia es?",
+   "alternativas": [
+    {
+     "texto": "Hidratación EV y rasburicasa",
+     "explicacion": "Correcta. Burkitt con masa voluminosa y LDH alta es alto riesgo: la rasburicasa es de primera línea."
+    },
+    {
+     "texto": "Hidratación EV, alopurinol y bicarbonato para alcalinizar la orina",
+     "explicacion": "La alcalinización debe evitarse porque favorece la precipitación de fosfato de calcio."
+    },
+    {
+     "texto": "Postergar la quimioterapia hasta normalizar el ácido úrico con alopurinol",
+     "explicacion": "El alopurinol tarda días y no elimina el ácido úrico ya formado; no se posterga el tratamiento."
+    },
+    {
+     "texto": "Alopurinol oral y control de electrolitos en una semana",
+     "explicacion": "Es insuficiente para el alto riesgo, que requiere controles cada 4-6 h."
+    }
+   ],
+   "correcta": 0,
+   "fuente": {
+    "ref": "howard2011",
+    "seccion": "Prevention of acute kidney injury",
+    "respaldo": "Todo paciente en riesgo debe recibir hidratación EV; la rasburicasa es más eficaz que el alopurinol y se recomienda como primera línea en alto riesgo de lisis clínica; la alcalinización urinaria debe evitarse.",
+    "cita": "Rasburicase is recommended as first-line treatment for patients who are at high risk for clinical tumor lysis syndrome.",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/"
+   },
+   "puntoClave": "Alto riesgo de lisis (Burkitt, masa voluminosa, LDH alta): hidratación EV y rasburicasa, sin alcalinizar."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-p03",
+   "estilo": "prueba",
+   "enunciado": "Mujer de 58 años con linfoma difuso de células grandes B, en su tercer ciclo de R-CHOP, portadora de catéter con reservorio. Consulta en urgencia por calofríos y temperatura de 38,5 °C. PA 112/70 mmHg, FC 104 lpm, sin foco evidente; sitio del reservorio sin eritema. El hemograma está en proceso. ¿La conducta más adecuada es?",
+   "alternativas": [
+    {
+     "texto": "Esperar el recuento de neutrófilos antes de decidir antibióticos",
+     "explicacion": "La sospecha de sepsis neutropénica se trata de inmediato, sin esperar el hemograma."
+    },
+    {
+     "texto": "Hemocultivos y ceftazidima más amikacina EV",
+     "explicacion": "NICE desaconseja el aminoglicósido en el esquema inicial."
+    },
+    {
+     "texto": "Hemocultivos y piperacilina-tazobactam más vancomicina EV",
+     "explicacion": "El reservorio sin signos locales no es indicación de glicopéptido."
+    },
+    {
+     "texto": "Hemocultivos y piperacilina-tazobactam EV de inmediato",
+     "explicacion": "Correcta. Antibiótico empírico inmediato en monoterapia; por el catéter, se agrega un hemocultivo periférico."
+    }
+   ],
+   "correcta": 3,
+   "fuente": {
+    "ref": "nicecg151",
+    "seccion": "Recomendaciones 1.4.1.1 y 1.4.2.1",
+    "respaldo": "La sospecha de sepsis neutropénica es una urgencia médica: se ofrece antibiótico empírico de inmediato. Con catéter venoso central se toma además un hemocultivo periférico.",
+    "cita": "Treat suspected neutropenic sepsis as an acute medical emergency and offer empiric antibiotic therapy immediately.",
+    "enlace": "https://www.nice.org.uk/guidance/cg151/chapter/Recommendations"
+   },
+   "puntoClave": "Sospecha de sepsis neutropénica: antibiótico de inmediato, sin esperar el hemograma."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-p04",
+   "estilo": "prueba",
+   "enunciado": "Hombre de 74 años con macroglobulinemia de Waldenström sin tratamiento, derivado desde otorrinolaringología por epistaxis bilateral recurrente que no cede con cauterización. Refiere visión borrosa y somnolencia de una semana. Fondo de ojo: hemorragias retinianas y venas tortuosas. Hb 8,9 g/dL, plaquetas 145.000/µL, IgM 6,8 g/dL. ¿La conducta más adecuada es?",
+   "alternativas": [
+    {
+     "texto": "Transfundir glóbulos rojos y luego iniciar rituximab",
+     "explicacion": "La transfusión puede empeorar la viscosidad y el rituximab puede producir un flare de IgM."
+    },
+    {
+     "texto": "Plasmaféresis urgente",
+     "explicacion": "Correcta. Con manifestaciones hemorrágicas o neurológicas, el recambio plasmático es el tratamiento de elección."
+    },
+    {
+     "texto": "Rituximab en monoterapia de inmediato",
+     "explicacion": "Actúa en meses y puede elevar transitoriamente la IgM."
+    },
+    {
+     "texto": "Medir la viscosidad sérica y decidir según el resultado",
+     "explicacion": "Con cuadro típico no se espera la viscosidad para tratar, aunque se envía la muestra."
+    }
+   ],
+   "correcta": 1,
+   "fuente": {
+    "ref": "gertz2018",
+    "seccion": "Abstract y Treatment of HVS",
+    "respaldo": "En la hiperviscosidad con manifestaciones hemorrágicas o del SNC, el recambio plasmático es el tratamiento de elección; no se requiere medir la viscosidad para iniciarlo si la sospecha es alta.",
+    "cita": "For patients with hemorrhagic or central nervous system manifestations, plasma exchange is the therapy of choice",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6161773/"
+   },
+   "puntoClave": "Hiperviscosidad con sangrado o síntomas neurológicos: plasmaféresis urgente."
+  }
+ ],
+ "ejercicios": [
+  {
+   "id": "hema-urgencias-oncohematologicas-e01",
+   "tipo": "vf",
+   "afirmacion": "En la lisis tumoral, la hipocalcemia sin signos ni síntomas no requiere tratamiento.",
+   "verdadero": true,
+   "explicacion": "El calcio aumenta el producto calcio-fósforo y la precipitación de fosfato de calcio; solo se trata la hipocalcemia sintomática, con la menor dosis eficaz.",
+   "fuente": {
+    "ref": "howard2011",
+    "seccion": "Prevention of cardiac dysrhythmias and neuromuscular irritability",
+    "respaldo": "La hipocalcemia sintomática se trata con la menor dosis de calcio que alivie los síntomas; la hipocalcemia sin signos ni síntomas no requiere tratamiento.",
+    "cita": "Hypocalcemia not accompanied by signs or symptoms does not require treatment.",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/"
+   },
+   "puntoClave": "Lisis tumoral: no tratar la hipocalcemia asintomática."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-e02",
+   "tipo": "vf",
+   "afirmacion": "La alcalinización urinaria con bicarbonato está indicada de rutina en la prevención de la lisis tumoral, sobre todo si se usa rasburicasa.",
+   "verdadero": false,
+   "explicacion": "Falso. Aumenta la solubilidad del ácido úrico, pero reduce la del fosfato de calcio; debe evitarse, en especial cuando hay rasburicasa.",
+   "fuente": {
+    "ref": "howard2011",
+    "seccion": "Prevention of acute kidney injury",
+    "respaldo": "La alcalinización urinaria disminuye la solubilidad del fosfato de calcio y debe evitarse en la lisis tumoral, especialmente si se dispone de rasburicasa.",
+    "cita": "urinary alkalinization should be avoided in patients with the tumor lysis syndrome, especially when rasburicase is available",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/"
+   },
+   "puntoClave": "No alcalinizar la orina en la lisis tumoral."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-e03",
+   "tipo": "vf",
+   "afirmacion": "En la LMA con hiperleucocitosis, la ELN 2017 recomienda iniciar la citorreducción sin demora, idealmente con la inducción planificada.",
+   "verdadero": true,
+   "explicacion": "La hiperleucocitosis es una urgencia médica; ni la leucoaféresis ni la hidroxiurea redujeron la mortalidad precoz en una revisión sistemática.",
+   "fuente": {
+    "ref": "eln2017",
+    "seccion": "Hyperleukocytosis",
+    "respaldo": "Con leucocitos ≥100 × 10⁹/L, ni la leucoaféresis ni la hidroxiurea modificaron la mortalidad precoz; tras el estudio diagnóstico inmediato, la citorreducción debe iniciarse sin demora, de preferencia con la inducción planificada.",
+    "cita": "patients should begin cytoreductive treatment without delay preferably with the planned induction regimen",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5291965/"
+   },
+   "puntoClave": "Hiperleucocitosis en LMA: inducción sin demora."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-e04",
+   "tipo": "vf",
+   "afirmacion": "El linfoma es la causa más frecuente del síndrome de vena cava superior.",
+   "verdadero": false,
+   "explicacion": "Falso. La causa más frecuente es el cáncer pulmonar (65-80%); el linfoma explica 2-10%.",
+   "fuente": {
+    "ref": "scotsvco",
+    "seccion": "Introduction",
+    "respaldo": "La causa más frecuente de obstrucción de la vena cava superior es el carcinoma pulmonar (65-80%), seguido del linfoma (2-10%) y otros cánceres; las causas benignas son raras.",
+    "cita": "The most common cause will be carcinoma of the lung (65 to 80%), lymphoma (2 to 10%)",
+    "enlace": "https://rightdecisions.scot.nhs.uk/scottish-palliative-care-guidelines/palliative-emergencies/superior-vena-cava-obstruction/"
+   },
+   "puntoClave": "Vena cava superior: cáncer pulmonar 65-80%, linfoma 2-10%."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-e05",
+   "tipo": "cifra",
+   "texto": "Dosis de tratamiento de la rasburicasa en la lisis tumoral establecida (NHS Lothian): ___ mg/kg.",
+   "correcta": "0,2",
+   "distractores": [
+    "0,02",
+    "2",
+    "0,5"
+   ],
+   "explicacion": "Se usa si aparece lisis de laboratorio o clínica pese a la profilaxis, o si los marcadores suben rápido; máximo 15 mg.",
+   "fuente": {
+    "ref": "lothiantls",
+    "seccion": "Treatment",
+    "respaldo": "Si la lisis ocurre pese a la profilaxis, se administra rasburicasa en dosis de tratamiento de 0,2 mg/kg, con un máximo de 15 mg.",
+    "cita": "If TLS occurs despite prophylaxis, administer rasburicase at treatment dose of 0.2mg/kg, in the following situations:",
+    "enlace": "https://rightdecisions.scot.nhs.uk/acute-oncology-guidelines/oncological-emergencies/tumour-lysis-syndrome-prevention-and-treatment/"
+   },
+   "puntoClave": "Rasburicasa de tratamiento: 0,2 mg/kg."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-e06",
+   "tipo": "cifra",
+   "texto": "En la prevención de la lisis tumoral, si la diuresis sigue baja tras hidratar, se agrega furosemida con meta de diuresis ≥ ___ mL/kg/h.",
+   "correcta": "2",
+   "distractores": [
+    "0,5",
+    "1",
+    "4"
+   ],
+   "explicacion": "La hidratación es el método preferido para aumentar la diuresis; el diurético de asa se agrega si no se logra la meta.",
+   "fuente": {
+    "ref": "howard2011",
+    "seccion": "Prevention of acute kidney injury",
+    "respaldo": "Si la diuresis sigue baja tras una hidratación óptima, se recomienda un diurético de asa con meta de diuresis de al menos 2 mL/kg/h.",
+    "cita": "with a target urine output of at least 2 ml per kilogram per hour",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/"
+   },
+   "puntoClave": "Meta de diuresis en lisis tumoral: ≥2 mL/kg/h."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-e07",
+   "tipo": "cifra",
+   "texto": "En la guía de NHS Lothian, el umbral de MASCC bajo el cual el paciente con neutropenia febril debe quedar hospitalizado es ___ puntos.",
+   "correcta": "21",
+   "distractores": [
+    "15",
+    "18",
+    "26"
+   ],
+   "explicacion": "MASCC ≥21 identifica bajo riesgo, candidato a manejo ambulatorio si las condiciones sociales lo permiten.",
+   "fuente": {
+    "ref": "lothianfn",
+    "seccion": "Further management",
+    "respaldo": "Con neutrófilos bajos se calcula el MASCC; si es <21, si el CISNE es >3 o si hay otra preocupación clínica, el paciente se mantiene hospitalizado.",
+    "cita": "If MASCC score <21, or CISN score >3, or other clinical concern, patient to remain inpatient.",
+    "enlace": "https://rightdecisions.scot.nhs.uk/acute-oncology-guidelines/systemic-anticancer-treatment-toxicity/step-2-find-the-symptoms/febrile-neutropenia-guideline/febrile-neutropenia-management-pathway-important-notes-and-management/"
+   },
+   "puntoClave": "MASCC <21: hospitalizar."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-e08",
+   "tipo": "emparejar",
+   "instruccion": "Une cada urgencia con su manejo inicial.",
+   "pares": [
+    [
+     "Hiperviscosidad con epistaxis",
+     "Plasmaféresis urgente"
+    ],
+    [
+     "Compresión medular con paraparesia",
+     "Dexametasona 16 mg y RM urgente"
+    ],
+    [
+     "LMA con leucocitos de 180.000/µL",
+     "Inducción citorreductora sin demora"
+    ],
+    [
+     "Burkitt antes de la quimioterapia",
+     "Hidratación EV y rasburicasa"
+    ]
+   ],
+   "explicacion": "Cada urgencia tiene una primera medida que no espera: plasmaféresis, corticoide e imagen, inducción y prevención de la lisis con hidratación y uricolítico.",
+   "fuente": {
+    "ref": "howard2011",
+    "seccion": "Prevention of acute kidney injury",
+    "respaldo": "Todos los pacientes en riesgo de lisis tumoral deben recibir hidratación EV para mejorar la perfusión y filtración renal y reducir la acidosis y la oliguria.",
+    "cita": "All patients who are at risk for the tumor lysis syndrome should receive intravenous hydration",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/"
+   },
+   "puntoClave": "Urgencias oncohematológicas: la primera medida no espera la confirmación completa."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-e09",
+   "tipo": "emparejar",
+   "instruccion": "Une cada parámetro con su umbral de lisis tumoral de laboratorio en adultos (Cairo-Bishop).",
+   "pares": [
+    [
+     "Ácido úrico",
+     ">8 mg/dL"
+    ],
+    [
+     "Potasio",
+     ">6 mEq/L"
+    ],
+    [
+     "Fósforo",
+     ">4,5 mg/dL"
+    ],
+    [
+     "Calcio corregido",
+     "<7 mg/dL"
+    ]
+   ],
+   "explicacion": "Se necesitan dos o más en las mismas 24 h, entre 3 días antes y 7 días después del inicio del tratamiento.",
+   "fuente": {
+    "ref": "howard2011",
+    "seccion": "Table 1",
+    "respaldo": "Los umbrales de laboratorio en adultos son ácido úrico >8 mg/dL, fósforo >4,5 mg/dL, potasio >6 mmol/L y calcio corregido <7 mg/dL.",
+    "cita": "Phosphorus >4.5 mg/dl (1.5 mmol/liter) in adults or >6.5 mg/dl (2.1 mmol/liter) in children",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3437249/"
+   },
+   "puntoClave": "Cairo-Bishop: úrico >8, K >6, P >4,5, Ca corregido <7."
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-e10",
+   "tipo": "ordenar",
+   "instruccion": "Ordena el manejo de la sepsis neutropénica según NICE.",
+   "pasos": [
+    "Sospechar sepsis neutropénica y derivar de inmediato",
+    "Iniciar antibiótico empírico sin esperar exámenes",
+    "Confirmar neutrófilos ≤500/µL con fiebre o sepsis",
+    "Evaluar el riesgo con escala validada en 24 h",
+    "Suspender el antibiótico al responder, sin esperar neutrófilos"
+   ],
+   "explicacion": "NICE trata la sospecha como urgencia, confirma el diagnóstico con el recuento, estratifica el riesgo dentro de 24 h y suspende cuando hubo respuesta.",
+   "fuente": {
+    "ref": "nicecg151",
+    "seccion": "Recomendación 1.5.1.1",
+    "respaldo": "Un profesional con competencia en complicaciones del tratamiento oncológico debe evaluar el riesgo de complicaciones sépticas dentro de 24 h de la presentación, con una escala de riesgo validada.",
+    "cita": "should assess the patient's risk of septic complications within 24 hours of presentation to secondary or tertiary care",
+    "enlace": "https://www.nice.org.uk/guidance/cg151/chapter/Recommendations"
+   },
+   "puntoClave": "Antibiótico primero, confirmación y estratificación del riesgo después."
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "hema-urgencias-oncohematologicas-t01",
+   "frente": "¿Desde qué recuento hay hiperleucocitosis en la LMA?",
+   "reverso": "Leucocitos ≥100.000/µL: urgencia médica, citorreducción sin demora (ELN 2017).",
+   "ref": "eln2017"
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-t02",
+   "frente": "¿Transfundir glóbulos rojos en hiperleucocitosis?",
+   "reverso": "Diferir la transfusión hasta bajar los leucocitos.",
+   "ref": "gertz2018"
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-t03",
+   "frente": "¿Tríada clínica de la hiperviscosidad?",
+   "reverso": "Sangrado mucoso, alteraciones visuales y neurológicas; siempre fondo de ojo.",
+   "ref": "gertz2018"
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-t04",
+   "frente": "¿Radioterapia en compresión medular no quirúrgica (NICE)?",
+   "reverso": "Dentro de 24 h, en fracción única de 8 Gy salvo alto riesgo de efectos adversos.",
+   "ref": "nicng234"
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-t05",
+   "frente": "¿Corticoides en el síndrome de vena cava superior?",
+   "reverso": "Dexametasona 16 mg y luego 8 mg cada 12 h; poca evidencia, suspender si no hay beneficio.",
+   "ref": "scotsvco"
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-t06",
+   "frente": "¿Opciones invasivas en vena cava superior grave?",
+   "reverso": "Stent endovascular, trombectomía, trombolisis o anticoagulación, si la condición lo permite.",
+   "ref": "scotsvco"
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-t07",
+   "frente": "¿Por qué el ácido úrico va en hielo con rasburicasa?",
+   "reverso": "Evita su degradación fuera del cuerpo, que da valores falsamente bajos.",
+   "ref": "howard2011"
+  },
+  {
+   "id": "hema-urgencias-oncohematologicas-t08",
+   "frente": "¿Profilaxis antibiótica si se espera neutropenia ≤500/µL?",
+   "reverso": "Fluoroquinolona solo durante el período esperado de neutropenia (leucemia aguda, trasplante, tumores sólidos).",
+   "ref": "nicecg151"
+  }
+ ]
+}

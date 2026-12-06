@@ -1,0 +1,567 @@
+{
+  "id": "hema-pancitopenia-falla-medular",
+  "especialidad": "Hematología",
+  "tema": "Pancitopenia y falla medular",
+  "orden": 3,
+  "fuentes": [
+    {
+      "id": "ash2026aa",
+      "sociedad": "ASH",
+      "guia": "2026 guidelines for the diagnosis and management of severe and very severe acquired aplastic anemia (Blood Adv 2026;10(17):5962-5990)",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13546908/"
+    },
+    {
+      "id": "delphi2024aa",
+      "sociedad": "Panel de expertos en aplasia (Delphi modificado RAND/UCLA)",
+      "guia": "Modified Delphi panel consensus recommendations for management of severe aplastic anemia (Blood Adv 2024;8(15):3946-3960)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331724/"
+    },
+    {
+      "id": "who2022",
+      "sociedad": "OMS (WHO-HAEM5)",
+      "guia": "The 5th edition of the WHO Classification of Haematolymphoid Tumours: Myeloid and Histiocytic/Dendritic Neoplasms (Leukemia 2022;36(7):1703-1719)",
+      "anio": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9252913/"
+    },
+    {
+      "id": "eln2013mds",
+      "sociedad": "European LeukemiaNet (base de las guías europeas MDS-RIGHT, avaladas por la EHA en 2021)",
+      "guia": "Diagnosis and treatment of primary myelodysplastic syndromes in adults: recommendations from the European LeukemiaNet (Blood 2013;122(17):2943-2964)",
+      "anio": 2013,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3811170/"
+    },
+    {
+      "id": "abhh2021pnh",
+      "sociedad": "Asociación Brasileña de Hematología (ABHH)",
+      "guia": "Consensus statement for diagnosis and treatment of paroxysmal nocturnal haemoglobinuria (Hematol Transfus Cell Ther 2021;43(3):341-348)",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8446255/"
+    },
+    {
+      "id": "eular2023hlh",
+      "sociedad": "EULAR/ACR",
+      "guia": "2022 EULAR/ACR points to consider at the early stages of diagnosis and management of suspected HLH/MAS (Ann Rheum Dis 2023;82(10):1271-1285)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11017727/"
+    },
+    {
+      "id": "hlh2024",
+      "sociedad": "Histiocyte Society (criterios HLH-2004 revisados)",
+      "guia": "Diagnostic guidelines for familial hemophagocytic lymphohistiocytosis revisited (Blood 2024;144(22):2308-2318)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11619794/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La pancitopenia puede ser central, por falla o infiltración de la médula ósea, o periférica, por destrucción o secuestro de células. En la aplasia medular adquirida, un ataque inmune destruye las células madre hematopoyéticas y deja una médula hipocelular; la mayoría de las veces no se identifica el gatillante, aunque se asocian tóxicos como el benceno, fármacos e infecciones. En los síndromes mielodisplásicos (SMD), un clon de células madre produce hematopoyesis ineficaz, displasia y citopenias, con riesgo de evolución a leucemia mieloide aguda (LMA). La hemoglobinuria paroxística nocturna (HPN) nace de una mutación adquirida de PIG-A que deja a las células sin proteínas ancladas a GPI, como CD55 y CD59: el complemento las lisa y aparecen hemólisis intravascular, trombosis y falla medular. Los clones HPN son frecuentes en la aplasia porque resisten mejor el ataque inmune. En el síndrome hemofagocítico (HLH), una hiperinflamación sistémica gatillada por causas genéticas, infecciosas, neoplásicas o reumatológicas produce fiebre, hiperferritinemia, citopenias y coagulopatía, con riesgo de falla multiorgánica.",
+      "esquema": [
+        "Central: aplasia (ataque inmune a la célula madre), SMD (clon displásico), infiltración; periférica: destrucción o secuestro",
+        "Aplasia: médula hipocelular; SMD: displasia con blastos <20%; HPN: déficit de GPI (CD55/CD59) y lisis por complemento; HLH: hiperinflamación",
+        "Infecciones y sangrado por citopenias; trombosis en HPN; evolución a LMA en SMD; falla multiorgánica en HLH"
+      ],
+      "fuente": ["ash2026aa", "delphi2024aa", "abhh2021pnh", "eular2023hlh"],
+      "seccion": "ASH 2026 (Descripción del problema y PNH clone testing); Delphi 2024 (Introducción); ABHH (Introducción); EULAR/ACR (Introducción)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Definición armonizada de citopenia (OMS 2022, para SMD y condiciones afines): Hb <13 g/dL en hombres y <12 g/dL en mujeres, neutrófilos <1.800/µL y plaquetas <150.000/µL.",
+        "SMD: antes del diagnóstico hay que excluir causas no malignas de citopenia (quimioterapia o radiación previa, benceno, fármacos, alcohol, déficit de B12 o folato, VIH, parvovirus B19, hemólisis, enfermedad tiroidea).",
+        "SMD: displasia significativa es ≥10% de las células de la línea afectada (la OMS 2022 fija 10% para todas las líneas) y los blastos son <20% en sangre y médula; con ≥20% se trata de LMA (la OMS 2022 ya no exige 20% en la mayoría de las LMA con alteración genética definitoria).",
+        "Aplasia medular: pancitopenia con médula hipocelular; es un diagnóstico de exclusión frente a SMD hipocelular, leucemia hipocelular, enfermedades infiltrativas o fibróticas y fallas medulares hereditarias.",
+        "Aplasia grave (criterios de Camitta modificados): celularidad <25% (o 25-50% con <30% de células hematopoyéticas residuales) más 2 de: neutrófilos <500/µL, plaquetas <20.000/µL, reticulocitos <60.000/µL. Muy grave: lo mismo con neutrófilos <200/µL.",
+        "SMD hipoplásico: cerca del 10% de los SMD tiene médula hipocelular; es un tipo propio en la OMS 2022 y comparte rasgos con la aplasia y la HPN.",
+        "HPN: hemólisis intravascular con Coombs directo negativo (LDH, bilirrubina y reticulocitos altos, haptoglobina baja, hemoglobinuria), trombosis en sitios atípicos (venas intraabdominales, síndrome de Budd-Chiari) y falla medular. Se clasifica en clásica, asociada a otra falla medular (aplasia, SMD) y subclínica.",
+        "HLH, criterios HLH-2004 (5 de 8): fiebre; esplenomegalia; citopenia de ≥2 líneas (Hb <9 g/dL, plaquetas <100.000/µL, neutrófilos <1.000/µL); triglicéridos en ayunas ≥265 mg/dL (3,0 mmol/L) y/o fibrinógeno ≤150 mg/dL; hemofagocitosis; actividad NK baja o ausente; ferritina ≥500 ng/mL; CD25 soluble ≥2.400 U/mL.",
+        "EULAR/ACR: ningún set de criterios (HLH-2004, HScore, MAS-2016) basta para diagnosticar HLH en todos los contextos; los hallazgos se interpretan en conjunto y a lo largo del tiempo."
+      ],
+      "fuente": ["who2022", "eln2013mds", "ash2026aa", "delphi2024aa", "abhh2021pnh", "hlh2024", "eular2023hlh"],
+      "seccion": "OMS 2022 (CCUS y MDS); ELN 2013 (Diagnóstico); ASH 2026 (Good practice statement 2); Delphi 2024 (Introducción); ABHH (Tabla 1 y Trombosis); Bergsten 2024 (Tabla 1); EULAR/ACR (PTC 2)"
+    },
+    "estudio": {
+      "puntos": [
+        "Pancitopenia persistente no explicada: historia detallada de exposiciones, fármacos, infecciones y antecedentes familiares, y mielograma con biopsia de médula ósea (declaraciones de buena práctica ASH 2026).",
+        "Aplasia grave o muy grave: citometría de flujo para clon HPN, panel de mutaciones somáticas y largo telomérico (sugerencias condicionales) y tipificación HLA lo antes posible si es candidato a trasplante.",
+        "Sospecha de SMD: citogenética de médula en todos (al menos 20 metafases); FISH si el cariotipo convencional falla.",
+        "HPN: citometría de flujo en sangre periférica es el examen de referencia; muestra ausencia de proteínas ancladas a GPI en ≥2 líneas (de preferencia granulocitos y monocitos) con CD59, CD55 y FLAER.",
+        "Indicaciones de buscar HPN: hemólisis intravascular crónica Coombs negativa (LDH ≥1,5 veces el límite superior), trombosis no explicada en sitios inhabituales y falla medular (aplasia, SMD).",
+        "HLH: ferritina en todo paciente con hiperinflamación sospechosa (seriada si es normal y la sospecha persiste), más hemograma, perfil hepático, fibrinógeno, dímero D, LDH y PCR; luego biomarcadores especializados (CD25 soluble) si están disponibles."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Hemograma, frotis y reticulocitos", "Profundidad de las citopenias, displasia, blastos; reticulocitos bajos en falla medular"],
+          ["B12, folato, ferritina, TSH, VIH, VHB, VHC, parvovirus B19", "Causas no malignas de citopenia, antes de diagnosticar SMD"],
+          ["Mielograma y biopsia de médula", "Celularidad (<25% en aplasia grave), displasia ≥10%, blastos, fibrosis"],
+          ["Citogenética de médula", "Clonalidad en SMD: del(5q), monosomía 7 o del(7q), trisomía 8, del(20q)"],
+          ["Citometría de flujo (CD59, FLAER)", "Clon HPN; en aplasia se asocia a mejor respuesta a inmunosupresión"],
+          ["LDH, haptoglobina, bilirrubina, Coombs directo", "Hemólisis intravascular Coombs negativa (HPN)"],
+          ["Ferritina, triglicéridos, fibrinógeno", "HLH: ferritina ≥500 ng/mL, triglicéridos ≥265 mg/dL, fibrinógeno ≤150 mg/dL"]
+        ]
+      },
+      "fuente": ["ash2026aa", "eln2013mds", "abhh2021pnh", "eular2023hlh"],
+      "seccion": "ASH 2026 (Good practice statements 1-4, recomendaciones 1-12); ELN 2013 (Tabla 1 y Citogenética); ABHH (Tabla 3); EULAR/ACR (PTC 1.1-1.5)"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Aplasia grave o muy grave con hermano HLA idéntico (ASH 2026): trasplante alogénico sobre inmunosupresión hasta los 40 años; sobre 40 años, inmunosupresión sobre trasplante.",
+        "Sin hermano compatible: hasta 40 años, trasplante de donante no emparentado compatible o inmunosupresión; sobre 40 años, inmunosupresión. Frente al trasplante haploidéntico se prefiere la inmunosupresión en todas las edades.",
+        "Inmunosupresión de primera línea: globulina antitimocito (ATG) de caballo más ciclosporina; ASH 2026 sugiere agregar eltrombopag en adultos y en niños.",
+        "Aplasia sin respuesta a la primera inmunosupresión: hasta los 60 años, trasplante sobre un segundo ciclo con ATG; sobre 60, cualquiera de los dos. La segunda línea se inicia a más tardar 6 meses después del ATG.",
+        "Soporte en aplasia grave (Delphi 2024): glóbulos rojos y plaquetas leucorreducidos e irradiados; plaquetas profilácticas bajo 10.000/µL (bajo 50.000/µL si sangra o habrá un procedimiento). Con neutrófilos <500/µL, profilaxis antifúngica activa contra hongos filamentosos y antibiótica.",
+        "SMD de bajo riesgo (IPSS bajo o intermedio-1) con citopenia asintomática: observación. Con Hb <10 g/dL, EPO sérica <500 mU/mL y/o requerimiento <2 unidades de glóbulos rojos al mes: epoetina 30.000-60.000 UI/semana, agregando G-CSF si no responde en 8 semanas.",
+        "SMD de bajo riesgo con del(5q) aislada y dependencia transfusional que no responde o no es candidato a factores de crecimiento: lenalidomida. Menor de 60 años, blastos <5%, cariotipo normal y dependiente de transfusiones: ATG más ciclosporina, sobre todo si la médula es hipoplásica.",
+        "SMD de alto riesgo (IPSS intermedio-2 o alto): trasplante alogénico en pacientes aptos; si no es candidato a trasplante ni a quimioterapia intensiva, azacitidina.",
+        "SMD: transfundir glóbulos rojos con Hb <8 g/dL o anemia sintomática; quelar hierro en bajo riesgo dependiente de transfusiones con ferritina >1.000 ng/mL tras unas 25 unidades.",
+        "HPN: inhibidor del complemento C5 (eculizumab) si hay hemólisis sintomática con LDH ≥1,5 veces el límite superior y anemia importante, trombosis, daño renal o hipertensión pulmonar, entre otros. Tras una trombosis por HPN, la prevención secundaria es el eculizumab. Sin eculizumab y con clon >50%, profilaxis anticoagulante primaria si las plaquetas son >100.000/µL. Vacuna antimeningocócica al menos 2 semanas antes de la primera dosis.",
+        "HLH probable con inflamación o daño de órganos progresivo: iniciar inmunomodulación sin esperar el estudio completo (glucocorticoides en dosis altas, anakinra y/o IGIV), más tratamiento del gatillante y antimicrobianos. El etopósido salva vidas en HLH primario y en HLH grave por VEB; su utilidad en HLH asociado a neoplasia es incierta."
+      ],
+      "algoritmo": [
+        { "paso": "Pancitopenia no explicada: historia de exposiciones, frotis, reticulocitos, B12, folato y serologías; luego mielograma y biopsia" },
+        { "si": "Médula hipocelular sin displasia significativa ni exceso de blastos", "entonces": "Aplasia: clasificar gravedad (Camitta), citometría para HPN y HLA precoz", "sino": "Displasia ≥10% con blastos <20%: SMD; citogenética y estratificación de riesgo" },
+        { "si": "Aplasia grave, ≤40 años y hermano HLA idéntico", "entonces": "Trasplante alogénico", "sino": "ATG de caballo + ciclosporina + eltrombopag" },
+        { "si": "Sin respuesta a los 6 meses del ATG", "entonces": "Segunda línea: trasplante (≤60 años) o trasplante o segundo ATG (>60 años)", "sino": "Seguimiento y vigilancia de evolución clonal" },
+        { "paso": "Soporte: hemocomponentes leucorreducidos e irradiados; profilaxis antibiótica y antifúngica con neutrófilos <500/µL" }
+      ],
+      "fuente": ["ash2026aa", "delphi2024aa", "eln2013mds", "abhh2021pnh", "eular2023hlh"],
+      "seccion": "ASH 2026 (recomendaciones 13-33); Delphi 2024 (Supportive care e Initial management); ELN 2013 (Tratamiento); ABHH (Treatment y Eculizumab); EULAR/ACR (PTC 5.1-5.4)"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Tras la inmunosupresión en aplasia, cerca del 10-15% evoluciona a SMD o LMA; las mutaciones somáticas al diagnóstico se asocian a mayor riesgo de evolución clonal y de mortalidad.",
+        "En aplasia muy grave sin respuesta, la gravedad puede justificar decidir la segunda línea antes de los 6 meses.",
+        "SMD: controles periódicos con hemograma; si el paciente es candidato a tratamiento o trasplante, mielogramas seriados con citogenética.",
+        "SMD de bajo riesgo transfundido: vigilar sobrecarga de hierro; aparece tras 20-25 transfusiones.",
+        "HPN con eculizumab: puede persistir hemólisis extravascular con Coombs directo positivo para C3d. Ante sospecha de infección meningocócica: ciprofloxacino empírico y consulta urgente.",
+        "HLH: evaluar marcadores de daño de órganos al menos a diario y de inflamación (ferritina) al menos dos veces por semana; si empeoran o no mejoran, reevaluar diagnóstico y tratamiento."
+      ],
+      "fuente": ["ash2026aa", "eln2013mds", "abhh2021pnh", "eular2023hlh"],
+      "seccion": "ASH 2026 (Somatic mutations testing y recomendación 31); ELN 2013 (Seguimiento y quelación); ABHH (Risks and problems with eculizumab); EULAR/ACR (PTC 6)"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "hema-pancitopenia-falla-medular-01",
+      "enunciado": "Hombre de 31 años con pancitopenia. Biopsia de médula: celularidad 15%, sin displasia ni blastos. Neutrófilos 350/µL, plaquetas 12.000/µL, reticulocitos 25.000/µL. ¿Cómo se clasifica su aplasia según los criterios de Camitta modificados?",
+      "alternativas": [
+        { "texto": "Aplasia no grave (moderada)", "explicacion": "Cumple celularidad <25% y más de 2 criterios de sangre periférica, lo que ya la define como grave." },
+        { "texto": "Aplasia grave", "explicacion": "Correcta. Celularidad <25% más al menos 2 de: neutrófilos <500/µL, plaquetas <20.000/µL y reticulocitos <60.000/µL; los neutrófilos no bajan de 200/µL." },
+        { "texto": "Aplasia muy grave", "explicacion": "La muy grave exige neutrófilos <200/µL; este paciente tiene 350/µL." },
+        { "texto": "SMD hipoplásico", "explicacion": "El SMD hipoplásico requiere displasia significativa o alteración clonal; aquí no hay displasia." },
+        { "texto": "No clasificable sin citometría HPN", "explicacion": "La gravedad se define con celularidad y recuentos; la citometría HPN informa pronóstico, no gravedad." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "delphi2024aa",
+        "seccion": "Introducción (criterios de Camitta modificados)",
+        "respaldo": "La aplasia grave se define por celularidad medular <25% (o 25-50% con <30% de células hematopoyéticas residuales) más 2 de: neutrófilos <0,5 × 10⁹/L, plaquetas <20 × 10⁹/L y reticulocitos <60 × 10⁹/L; la muy grave exige neutrófilos <0,2 × 10⁹/L.",
+        "cita": "SAA is defined by marrow cellularity <25% (or 25%-50% with <30% residual hematopoietic cells)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331724/"
+      },
+      "puntoClave": "Aplasia grave: celularidad <25% + 2 de neutrófilos <500, plaquetas <20.000, reticulocitos <60.000/µL; muy grave si neutrófilos <200/µL."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-02",
+      "enunciado": "Mujer de 26 años con aplasia medular muy grave recién diagnosticada. Tiene un hermano HLA idéntico y buen estado general. Según ASH 2026, ¿cuál es el tratamiento de primera línea sugerido?",
+      "alternativas": [
+        { "texto": "Eltrombopag en monoterapia", "explicacion": "El eltrombopag se suma a la inmunosupresión; no es la primera línea aislada." },
+        { "texto": "ATG de caballo más ciclosporina y eltrombopag", "explicacion": "Es la opción para quien no es candidato a trasplante de hermano o tiene más de 40 años." },
+        { "texto": "Trasplante haploidéntico", "explicacion": "Frente al haploidéntico, ASH prefiere inmunosupresión en todas las edades; además, tiene hermano compatible." },
+        { "texto": "Trasplante alogénico de su hermano HLA idéntico", "explicacion": "Correcta. Hasta los 40 años con hermano compatible, ASH sugiere trasplante sobre inmunosupresión." },
+        { "texto": "Ciclosporina sola y soporte transfusional", "explicacion": "La ciclosporina sola no es la primera línea de una aplasia muy grave en una paciente joven con donante." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ash2026aa",
+        "seccion": "Recomendaciones 13-14 y Conclusiones del resumen",
+        "respaldo": "En menores de 20 y entre 20 y 40 años con aplasia grave o muy grave y hermano compatible, el panel sugiere trasplante sobre inmunosupresión; las recomendaciones priorizan el trasplante en jóvenes con donante compatible.",
+        "cita": "Recommendations emphasize prioritizing hematopoietic cell transplantation for younger individuals with an available matched sibling or unrelated donor",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13546908/"
+      },
+      "puntoClave": "Aplasia grave en ≤40 años con hermano HLA idéntico: trasplante alogénico."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-03",
+      "enunciado": "Hombre de 55 años con aplasia grave. Tiene una hermana HLA idéntica. Según ASH 2026, ¿qué primera línea se sugiere?",
+      "alternativas": [
+        { "texto": "ATG, ciclosporina y eltrombopag", "explicacion": "Correcta. Sobre 40 años con hermano compatible, ASH sugiere inmunosupresión sobre trasplante, y agregar eltrombopag en adultos." },
+        { "texto": "Trasplante alogénico de la hermana", "explicacion": "Es lo sugerido hasta los 40 años; sobre esa edad se prefiere la inmunosupresión." },
+        { "texto": "Azacitidina", "explicacion": "La azacitidina es para SMD de alto riesgo, no para aplasia." },
+        { "texto": "Observación y transfusiones", "explicacion": "La aplasia grave tiene alto riesgo de muerte por infección o hemorragia sin tratamiento efectivo." },
+        { "texto": "Eculizumab", "explicacion": "El eculizumab trata la hemólisis o la trombosis de la HPN; no trata la falla medular." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ash2026aa",
+        "seccion": "Recomendaciones 15 y 22",
+        "respaldo": "En mayores de 40 años con aplasia grave o muy grave y hermano compatible, el panel sugiere inmunosupresión sobre trasplante; en adultos que reciben inmunosupresión sugiere agregar eltrombopag.",
+        "cita": "who have a matched sibling donor available, the ASH guideline panel suggests IST over HCT",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13546908/"
+      },
+      "puntoClave": "Aplasia grave sobre 40 años: inmunosupresión (ATG + ciclosporina + eltrombopag) aunque haya hermano compatible."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-04",
+      "enunciado": "Mujer de 72 años con SMD de bajo riesgo (IPSS bajo), Hb 8,9 g/dL sintomática, EPO sérica 180 mU/mL y requerimiento de 1 unidad de glóbulos rojos al mes. Según el ELN, ¿qué tratamiento corresponde?",
+      "alternativas": [
+        { "texto": "Azacitidina", "explicacion": "Se reserva para SMD de riesgo intermedio-2 o alto no candidatos a quimioterapia intensiva ni trasplante." },
+        { "texto": "Trasplante alogénico", "explicacion": "No es la indicación en un SMD de bajo riesgo de una paciente de 72 años." },
+        { "texto": "Lenalidomida", "explicacion": "Se indica en del(5q) aislada con dependencia transfusional, tras fallar o no ser candidata a factores de crecimiento." },
+        { "texto": "Observación sin tratamiento", "explicacion": "La observación se reserva para citopenia asintomática; ella tiene anemia sintomática con Hb <10 g/dL." },
+        { "texto": "Epoetina 30.000-60.000 UI/semana", "explicacion": "Correcta. Bajo riesgo, Hb <10 g/dL, EPO <500 mU/mL y menos de 2 unidades al mes predicen respuesta a epoetina." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "eln2013mds",
+        "seccion": "Tratamiento: factores de crecimiento hematopoyético",
+        "respaldo": "Pacientes con IPSS bajo o intermedio-1, anemia moderada a grave (Hb <10 g/dL), EPO sérica <500 mU/mL y/o requerimiento menor de 2 unidades al mes deben considerarse para epoetina 30.000-60.000 UI/semana; si no responden en 8 semanas, agregar G-CSF.",
+        "cita": "serum erythropoietin level below 500 mU/mL, and/or red cell transfusion requirement lower than 2 RBC units per month",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3811170/"
+      },
+      "puntoClave": "SMD bajo riesgo con anemia: epoetina si EPO <500 mU/mL y requerimiento <2 U/mes."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-05",
+      "enunciado": "Hombre de 79 años con SMD de riesgo IPSS alto (blastos medulares 14%, cariotipo complejo), con insuficiencia cardíaca y fragilidad que contraindican trasplante y quimioterapia intensiva. ¿Qué tratamiento recomienda el ELN?",
+      "alternativas": [
+        { "texto": "Epoetina más G-CSF", "explicacion": "Los factores de crecimiento son para SMD de bajo riesgo." },
+        { "texto": "Inducción tipo LMA", "explicacion": "Está descartada por fragilidad y comorbilidad." },
+        { "texto": "Azacitidina", "explicacion": "Correcta. En IPSS intermedio-2 o alto no candidato a quimioterapia intensiva ni trasplante, la recomendación es azacitidina." },
+        { "texto": "Citarabina en dosis bajas", "explicacion": "El ELN no la recomienda de rutina y la desaconseja con citogenética de mal pronóstico." },
+        { "texto": "ATG más ciclosporina", "explicacion": "La inmunosupresión se reserva para SMD de bajo riesgo en menores de 60 años." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "eln2013mds",
+        "seccion": "Tratamiento: agentes hipometilantes (recomendación nivel A)",
+        "respaldo": "Los pacientes con IPSS intermedio-2 o alto que no son elegibles para quimioterapia tipo LMA ni trasplante alogénico deben tratarse con azacitidina, por su beneficio en sobrevida.",
+        "cita": "who are not eligible for AML-like chemotherapy and/or allogeneic STC should be treated with azacitidine",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3811170/"
+      },
+      "puntoClave": "SMD de alto riesgo no trasplantable: azacitidina."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-06",
+      "enunciado": "En la hemoglobinuria paroxística nocturna sin inhibición del complemento, ¿cuál es la principal causa de muerte?",
+      "alternativas": [
+        { "texto": "Insuficiencia renal por hemoglobinuria", "explicacion": "El daño renal es una complicación, pero no la causa principal de muerte." },
+        { "texto": "Evolución a leucemia mieloide aguda", "explicacion": "Es poco frecuente y no explica la mayoría de las muertes." },
+        { "texto": "Anemia hemolítica grave", "explicacion": "La anemia se maneja con soporte; no es la causa principal de muerte." },
+        { "texto": "Trombosis", "explicacion": "Correcta. Explica 40-67% de las muertes; la primera trombosis aumenta el riesgo de muerte 5 a 10 veces." },
+        { "texto": "Infección meningocócica", "explicacion": "Es un riesgo del tratamiento con eculizumab, no de la enfermedad sin tratar." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "abhh2021pnh",
+        "seccion": "Trombosis",
+        "respaldo": "La trombosis explica entre el 40 y el 67% de las muertes en HPN; el primer evento trombótico puede ser fatal y aumenta el riesgo de muerte de 5 a 10 veces.",
+        "cita": "Thrombosis accounts for 40–67% of deaths in patients with PNH.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8446255/"
+      },
+      "puntoClave": "HPN: la trombosis (sobre todo venosa intraabdominal) es la principal causa de muerte."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-07",
+      "enunciado": "Hombre de 47 años con linfoma en estudio: fiebre persistente, esplenomegalia, Hb 8,1 g/dL, plaquetas 62.000/µL, neutrófilos 1.800/µL, ferritina 8.400 ng/mL, triglicéridos en ayunas 310 mg/dL y fibrinógeno 210 mg/dL. No se ha hecho mielograma. Según los criterios HLH-2004, ¿cuál es la interpretación correcta?",
+      "alternativas": [
+        { "texto": "Cumple 5 de 8 criterios: diagnóstico de HLH", "explicacion": "Correcta. Fiebre, esplenomegalia, citopenia de 2 líneas (Hb <9 g/dL y plaquetas <100.000/µL), triglicéridos ≥265 mg/dL y ferritina ≥500 ng/mL suman 5." },
+        { "texto": "Cumple 4 criterios: falta demostrar hemofagocitosis", "explicacion": "La hemofagocitosis es solo 1 de los 8 criterios; no es obligatoria si se cumplen otros 5." },
+        { "texto": "No cumple: la citopenia debe afectar las 3 líneas", "explicacion": "Basta con 2 de 3 líneas bajo los cortes definidos." },
+        { "texto": "No cumple: la ferritina debe superar 10.000 ng/mL", "explicacion": "El criterio HLH-2004 es ferritina ≥500 ng/mL." },
+        { "texto": "Cumple 6 criterios, contando el fibrinógeno", "explicacion": "El fibrinógeno de 210 mg/dL no es ≤150 mg/dL; además comparte criterio con los triglicéridos." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "hlh2024",
+        "seccion": "Tabla 1 (criterios HLH-2004)",
+        "respaldo": "Se requieren 5 de 8 criterios: fiebre, esplenomegalia, citopenia de ≥2 líneas, hipertrigliceridemia y/o hipofibrinogenemia, hemofagocitosis, actividad NK baja, ferritina ≥500 µg/L y CD25 soluble ≥2.400 U/mL; o un diagnóstico molecular.",
+        "cita": "Altogether 5 of 8 diagnostic criteria, an affected sibling, or biallelic variants in genes associated with FHL2-5",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11619794/"
+      },
+      "puntoClave": "HLH-2004: 5 de 8 criterios; la hemofagocitosis no es obligatoria."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-08",
+      "enunciado": "Mujer de 38 años con fiebre, ferritina en ascenso, citopenias, transaminasas elevadas y fibrinógeno en descenso; se sospecha HLH y el estudio de la causa está en curso. Empeora en 24 horas. Según EULAR/ACR, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "Esperar el mielograma antes de cualquier tratamiento", "explicacion": "Con inflamación o daño de órganos progresivo, el tratamiento no debe esperar el estudio." },
+        { "texto": "Etopósido de inmediato", "explicacion": "El etopósido tiene su lugar en HLH primario y en HLH grave por VEB; no es la terapia empírica inicial general." },
+        { "texto": "Glucocorticoides en dosis altas, anakinra y/o IGIV", "explicacion": "Correcta. Es la inmunomodulación empírica inicial sugerida, sumada al tratamiento del gatillante." },
+        { "texto": "Solo antibióticos de amplio espectro", "explicacion": "Los antimicrobianos se agregan, pero no reemplazan la inmunomodulación." },
+        { "texto": "Esperar la RM cerebral y la punción lumbar", "explicacion": "El estudio del SNC no debe retrasar la terapia sistémica." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "eular2023hlh",
+        "seccion": "PTC 5.1-5.3",
+        "respaldo": "Con HLH probable y empeoramiento, se debe considerar inmunomodulación mientras sigue el estudio; la terapia empírica inicial puede incluir glucocorticoides en dosis altas, anakinra y/o IGIV según disponibilidad.",
+        "cita": "Initial empiric immunomodulatory therapy in patients with rapidly progressive HLH/MAS could include high-dose glucocorticoids, anakinra and/or IVIg",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11017727/"
+      },
+      "puntoClave": "HLH progresivo: inmunomodulación inmediata (corticoide, anakinra, IGIV) sin esperar el estudio completo."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años, derivada desde consultorio por anemia. Hace 1 año tuvo trombosis de venas suprahepáticas (Budd-Chiari). Refiere orina oscura matinal. Hb 8,2 g/dL, reticulocitos 7%, plaquetas 118.000/µL, LDH 1.450 U/L, haptoglobina indetectable, Coombs directo negativo, frotis sin esquistocitos. El examen que corresponde solicitar es:",
+      "alternativas": [
+        { "texto": "Mielograma con biopsia de médula", "explicacion": "No confirma HPN; la falla medular se estudia después si hay citopenias relevantes." },
+        { "texto": "Actividad de ADAMTS13", "explicacion": "Se pide en sospecha de PTT; aquí no hay esquistocitos ni trombocitopenia grave." },
+        { "texto": "Citometría de flujo (CD59, FLAER)", "explicacion": "Correcta. Hemólisis intravascular Coombs negativa con trombosis atípica obliga a buscar un clon HPN por citometría." },
+        { "texto": "Electroforesis de hemoglobina", "explicacion": "Las hemoglobinopatías no explican la trombosis atípica ni la hemoglobinuria." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "abhh2021pnh",
+        "seccion": "Resumen y Tabla 3 (indicaciones de estudio de HPN)",
+        "respaldo": "La citometría de flujo en sangre periférica es el examen de referencia para confirmar la HPN; se indica ante hemólisis intravascular Coombs negativa y trombosis no explicada en sitios inhabituales.",
+        "cita": "using flow cytometry performed on peripheral blood, the gold standard test to confirm the diagnosis of paroxysmal nocturnal hemoglobinuria",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8446255/"
+      },
+      "puntoClave": "Hemólisis Coombs negativa + trombosis atípica: citometría de flujo para HPN."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 74 años, derivado por anemia de 1 año. Hb 9,4 g/dL, VCM 104 fL, neutrófilos 1.300/µL, plaquetas 95.000/µL. B12, folato y TSH normales; VIH negativo. Frotis con neutrófilos hipogranulares y pseudo-Pelger. Médula normocelular con displasia granulocítica en 25% de las células, blastos 3%; cariotipo con del(20q). El diagnóstico más probable es:",
+      "alternativas": [
+        { "texto": "Síndrome mielodisplásico", "explicacion": "Correcta. Citopenias, displasia ≥10% en una línea, blastos <20% y alteración citogenética clonal, con causas no malignas descartadas." },
+        { "texto": "Anemia megaloblástica", "explicacion": "La B12 y el folato son normales; además hay una alteración citogenética clonal." },
+        { "texto": "Aplasia medular", "explicacion": "La médula es normocelular y displásica; la aplasia cursa con médula hipocelular sin displasia." },
+        { "texto": "Leucemia mieloide aguda", "explicacion": "Requiere en general ≥20% de blastos; tiene 3%." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "eln2013mds",
+        "seccion": "Diagnóstico: morfología",
+        "respaldo": "Para que la displasia sea significativa, debe afectar al menos al 10% de las células nucleadas de la línea evaluada; la OMS 2022 mantiene 10% para todas las líneas y blastos <20%.",
+        "cita": "the recommended requisite percentage of bone marrow dysplastic cells is ≥10% of the nucleated cells in the lineage under consideration",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3811170/"
+      },
+      "puntoClave": "SMD: citopenia + displasia ≥10% en una línea + blastos <20%, tras excluir causas no malignas."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años con aplasia grave tratado hace 6 meses con ATG de caballo, ciclosporina y eltrombopag. Sigue dependiente de transfusiones: neutrófilos 300/µL, plaquetas 9.000/µL. Buen estado funcional; se identificó un donante no emparentado compatible. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Segundo ciclo de ATG con ciclosporina", "explicacion": "Entre 40 y 60 años sin respuesta, ASH sugiere trasplante sobre un segundo ATG." },
+        { "texto": "Mantener el esquema 6 meses más", "explicacion": "La segunda línea debe iniciarse a más tardar 6 meses después del ATG." },
+        { "texto": "Agregar G-CSF y observar", "explicacion": "No es una segunda línea de la aplasia refractaria." },
+        { "texto": "Trasplante alogénico", "explicacion": "Correcta. Entre 40 y 60 años sin respuesta a la primera inmunosupresión, ASH sugiere trasplante sobre un segundo ATG." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ash2026aa",
+        "seccion": "Recomendaciones 24-25 y 30",
+        "respaldo": "En pacientes menores de 40 y de 40 a 60 años sin respuesta a la primera inmunosupresión, el panel sugiere trasplante sobre un segundo esquema con ATG, iniciando la segunda línea a más tardar 6 meses tras el ATG.",
+        "cita": "the ASH guideline panel suggests HCT over second ATG-based therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13546908/"
+      },
+      "puntoClave": "Aplasia refractaria a inmunosupresión hasta los 60 años: trasplante; decidir antes de 6 meses."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 29 años con HPN clásica: clon de 72% en granulocitos, LDH 4 veces el límite superior, Hb 7,8 g/dL. Hace 2 semanas tuvo una trombosis de la vena porta, hoy anticoagulado. Plaquetas 140.000/µL. El tratamiento de elección es:",
+      "alternativas": [
+        { "texto": "Prednisona en dosis altas", "explicacion": "Los corticoides son empíricos y solo se usan días en crisis hemolíticas; no previenen trombosis." },
+        { "texto": "Eculizumab previa vacunación antimeningocócica", "explicacion": "Correcta. Tras una trombosis por HPN, la prevención secundaria es el inhibidor de C5, con vacuna al menos 2 semanas antes o antibióticos si es urgente." },
+        { "texto": "Warfarina indefinida como única terapia", "explicacion": "La anticoagulación sin bloqueo del complemento no es la prevención secundaria recomendada." },
+        { "texto": "ATG de caballo más ciclosporina", "explicacion": "La inmunosupresión se considera en HPN asociada a aplasia, no en hemólisis activa." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "abhh2021pnh",
+        "seccion": "Treatment: supportive care y Eculizumab",
+        "respaldo": "La prevención secundaria con eculizumab es apropiada en quienes ya tuvieron un evento trombótico relacionado con HPN; la vacuna antimeningocócica se administra al menos 2 semanas antes de la primera dosis.",
+        "cita": "Secondary prevention with eculizumab is appropriate in patients who have already had a thromboembolic event related to PNH.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8446255/"
+      },
+      "puntoClave": "HPN con trombosis: eculizumab (anti-C5), con vacuna antimeningocócica previa."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "hema-pancitopenia-falla-medular-e01",
+      "tipo": "vf",
+      "afirmacion": "En la aplasia medular, la presencia de un clon HPN se asocia a mejor respuesta a la inmunosupresión.",
+      "verdadero": true,
+      "explicacion": "Los metaanálisis y la revisión de ASH muestran mejor respuesta a la inmunosupresión cuando hay clon HPN; por eso se sugiere buscarlo al diagnóstico.",
+      "fuente": {
+        "ref": "ash2026aa",
+        "seccion": "PNH clone testing (recomendaciones 1-4)",
+        "respaldo": "Los pacientes con aplasia y clon HPN detectable responden mejor a la inmunosupresión que los que no lo tienen; el panel sugiere buscar el clon al diagnóstico.",
+        "cita": "patients with AA who have detectable PNH clones respond more favorably to IST than those without",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13546908/"
+      },
+      "puntoClave": "Clon HPN en aplasia: marcador de buena respuesta a inmunosupresión."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-e02",
+      "tipo": "vf",
+      "afirmacion": "Según la OMS 2022, para la serie megacariocítica se exige al menos 30% de células displásicas para diagnosticar SMD.",
+      "verdadero": false,
+      "explicacion": "La OMS 2022 fija el umbral de displasia en 10% para todas las líneas.",
+      "fuente": {
+        "ref": "who2022",
+        "seccion": "Myelodysplastic neoplasms",
+        "respaldo": "La clasificación recomienda un umbral de displasia de 10% para todas las líneas.",
+        "cita": "the recommended threshold for dysplasia is set at 10% for all lineages",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9252913/"
+      },
+      "puntoClave": "Displasia significativa en SMD: ≥10% en cualquier línea."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-e03",
+      "tipo": "vf",
+      "afirmacion": "En HLH probable, el estudio de compromiso del SNC (RM y punción lumbar) no debe retrasar la terapia inmunomoduladora sistémica.",
+      "verdadero": true,
+      "explicacion": "Hay que evaluar el SNC cuando sea seguro, pero sin postergar el tratamiento.",
+      "fuente": {
+        "ref": "eular2023hlh",
+        "seccion": "PTC 4.4",
+        "respaldo": "En HLH probable, la evaluación del compromiso del SNC no debe retrasar el inicio de la terapia inmunomoduladora sistémica.",
+        "cita": "In patients with probable HLH/MAS, assessment for CNS involvement should not delay initiation of systemic immunomodulatory therapy.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11017727/"
+      },
+      "puntoClave": "HLH: tratar primero; el estudio del SNC no retrasa la terapia."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-e04",
+      "tipo": "vf",
+      "afirmacion": "Un SMD de riesgo IPSS bajo con citopenia asintomática debe iniciar azacitidina al diagnóstico.",
+      "verdadero": false,
+      "explicacion": "En bajo riesgo con citopenia asintomática no se trata: se observa con controles regulares. La azacitidina es para riesgo intermedio-2 o alto.",
+      "fuente": {
+        "ref": "eln2013mds",
+        "seccion": "Tratamiento de SMD de bajo riesgo",
+        "respaldo": "Los pacientes con SMD primario, IPSS bajo y citopenia asintomática no necesitan tratamiento y deben seguirse regularmente.",
+        "cita": "low IPSS risk, and asymptomatic cytopenia do not need any treatment and should be followed regularly",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3811170/"
+      },
+      "puntoClave": "SMD de bajo riesgo asintomático: observación."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-e05",
+      "tipo": "cifra",
+      "texto": "El corte de neutrófilos que separa la aplasia muy grave de la grave es ___ /µL.",
+      "correcta": "200",
+      "distractores": ["500", "1.000", "100"],
+      "explicacion": "Grave: neutrófilos <500/µL (entre otros criterios); muy grave: neutrófilos <200/µL.",
+      "fuente": {
+        "ref": "delphi2024aa",
+        "seccion": "Introducción (criterios de Camitta modificados)",
+        "respaldo": "La aplasia muy grave cumple los mismos criterios que la grave, pero con neutrófilos <0,2 × 10⁹/L.",
+        "cita": "Very SAA fulfills the same criteria as SAA, except neutrophils are <0.2 × 109/L",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331724/"
+      },
+      "puntoClave": "Aplasia muy grave: neutrófilos <200/µL."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-e06",
+      "tipo": "cifra",
+      "texto": "En SMD de bajo riesgo, el umbral de EPO sérica bajo el cual se predice respuesta a epoetina es ___ mU/mL.",
+      "correcta": "500",
+      "distractores": ["100", "200", "1.000"],
+      "explicacion": "El modelo predictivo usa EPO <500 o ≥500 mU/mL y requerimiento transfusional <2 o ≥2 unidades al mes.",
+      "fuente": {
+        "ref": "eln2013mds",
+        "seccion": "Tratamiento: factores de crecimiento hematopoyético",
+        "respaldo": "Se considera epoetina en bajo riesgo con Hb <10 g/dL, EPO sérica <500 mU/mL y/o requerimiento <2 unidades de glóbulos rojos al mes.",
+        "cita": "serum erythropoietin level below 500 mU/mL, and/or red cell transfusion requirement lower than 2 RBC units per month",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3811170/"
+      },
+      "puntoClave": "Epoetina en SMD bajo riesgo: EPO <500 mU/mL y <2 U/mes."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-e07",
+      "tipo": "cifra",
+      "texto": "En los criterios HLH-2004, el umbral de ferritina que cuenta como criterio es ___ ng/mL.",
+      "correcta": "500",
+      "distractores": ["1.000", "300", "10.000"],
+      "explicacion": "HLH-2004 agregó ferritina ≥500 µg/L (equivale a ng/mL), actividad NK baja y CD25 soluble ≥2.400 U/mL. En adultos se describen cortes más altos, pero el criterio formal es 500.",
+      "fuente": {
+        "ref": "hlh2024",
+        "seccion": "Introducción y Tabla 1",
+        "respaldo": "En el estudio HLH-2004 se agregaron 3 criterios: ferritina ≥500 µg/L, actividad NK baja o ausente y CD25 soluble ≥2.400 U/mL.",
+        "cita": "3 new diagnostic criteria were added; ferritin ≥500 μg/L, low/absent natural killer (NK)–cell activity, and soluble CD25",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11619794/"
+      },
+      "puntoClave": "HLH-2004: ferritina ≥500 ng/mL es criterio."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada entidad con su hallazgo característico.",
+      "pares": [
+        ["Aplasia medular", "Médula hipocelular sin displasia"],
+        ["Síndrome mielodisplásico", "Displasia ≥10% y blastos <20%"],
+        ["HPN", "Células sin GPI por citometría"],
+        ["Síndrome hemofagocítico", "Ferritina alta e hipofibrinogenemia"]
+      ],
+      "explicacion": "El mielograma con biopsia separa aplasia, SMD, leucemias hipocelulares e infiltración; la HPN se confirma por citometría y el HLH por un patrón clínico y de laboratorio.",
+      "fuente": {
+        "ref": "ash2026aa",
+        "seccion": "Good practice statement 2",
+        "respaldo": "La biopsia y el aspirado permiten evaluar celularidad, morfología y citogenética, elementos clave para diferenciar aplasia, SMD, leucemias hipocelulares y enfermedades infiltrativas o fibróticas.",
+        "cita": "key elements for differentiating among conditions such as AA, myelodysplastic syndromes, hypocellular leukemias, and other infiltrative or fibrotic disorders",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13546908/"
+      },
+      "puntoClave": "Pancitopenia: la médula define aplasia o SMD; la citometría, la HPN; la ferritina orienta a HLH."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada escenario de SMD con el tratamiento recomendado por el ELN.",
+      "pares": [
+        ["Bajo riesgo, EPO <500 mU/mL", "Epoetina"],
+        ["del(5q) aislada, sin respuesta a epoetina", "Lenalidomida"],
+        ["Alto riesgo, no trasplantable", "Azacitidina"],
+        ["Bajo riesgo, <60 años, médula hipoplásica", "ATG más ciclosporina"]
+      ],
+      "explicacion": "El tratamiento se elige por riesgo IPSS, citogenética, edad y celularidad medular.",
+      "fuente": {
+        "ref": "eln2013mds",
+        "seccion": "Tratamiento: fármacos inmunomoduladores",
+        "respaldo": "Con del(5q) sin otras alteraciones ni exceso de blastos, riesgo bajo o intermedio-1 y anemia dependiente de transfusiones, que no son candidatos o fallaron a factores de crecimiento, se ofrece lenalidomida.",
+        "cita": "or have failed a therapeutic trial with hematopoietic growth factors, should be offered lenalidomide",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3811170/"
+      },
+      "puntoClave": "SMD: epoetina, lenalidomida (5q-), ATG (hipoplásico joven) en bajo riesgo; azacitidina en alto riesgo."
+    },
+    {
+      "id": "hema-pancitopenia-falla-medular-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el estudio y manejo inicial de una pancitopenia por aplasia según ASH 2026.",
+      "pasos": [
+        "Historia de exposiciones, fármacos, infecciones y familia",
+        "Mielograma y biopsia de médula ósea",
+        "Clasificar gravedad y buscar clon HPN",
+        "Tipificación HLA e inicio de primera línea",
+        "Evaluar respuesta y decidir segunda línea antes de 6 meses"
+      ],
+      "explicacion": "La historia orienta a causas reversibles; la médula confirma la aplasia; la gravedad y el HLA definen la primera línea; la falta de respuesta a los 6 meses obliga a segunda línea.",
+      "fuente": {
+        "ref": "ash2026aa",
+        "seccion": "Good practice statements 1-4 y recomendaciones 30-31",
+        "respaldo": "Ante una pancitopenia persistente no explicada se obtiene información detallada de exposiciones, antecedentes familiares, fármacos e infecciones; luego mielograma y biopsia, HLA precoz y segunda línea a más tardar 6 meses tras el ATG.",
+        "cita": "Clinicians should obtain detailed information of exposures, family history, medications, infections, and other potential acquired causes of AA",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13546908/"
+      },
+      "puntoClave": "Aplasia: historia → médula → gravedad y HPN → HLA y tratamiento → reevaluar a los 6 meses."
+    }
+  ],
+  "tarjetas": [
+    { "id": "hema-pancitopenia-falla-medular-t01", "frente": "¿Criterios de aplasia grave (Camitta modificado)?", "reverso": "Celularidad <25% más 2 de: neutrófilos <500/µL, plaquetas <20.000/µL, reticulocitos <60.000/µL.", "ref": "delphi2024aa" },
+    { "id": "hema-pancitopenia-falla-medular-t02", "frente": "¿Primera línea de aplasia grave sin trasplante?", "reverso": "ATG de caballo + ciclosporina; ASH 2026 sugiere agregar eltrombopag.", "ref": "ash2026aa" },
+    { "id": "hema-pancitopenia-falla-medular-t03", "frente": "¿Profilaxis en aplasia grave con neutrófilos <500/µL?", "reverso": "Antifúngica activa contra hongos filamentosos y antibiótica (sugerencias ASH 2026).", "ref": "ash2026aa" },
+    { "id": "hema-pancitopenia-falla-medular-t04", "frente": "¿Porcentaje de blastos que separa SMD de LMA?", "reverso": "SMD: <20% en sangre y médula; ≥20% define LMA (OMS 2022), salvo la mayoría de las LMA con alteración genética definitoria.", "ref": "who2022" },
+    { "id": "hema-pancitopenia-falla-medular-t05", "frente": "¿Alteraciones citogenéticas más frecuentes en SMD?", "reverso": "del(5q), monosomía 7 o del(7q), trisomía 8 y del(20q).", "ref": "eln2013mds" },
+    { "id": "hema-pancitopenia-falla-medular-t06", "frente": "¿Cómo se confirma la HPN?", "reverso": "Citometría de flujo en sangre periférica: déficit de proteínas GPI (CD59, CD55, FLAER) en ≥2 líneas.", "ref": "abhh2021pnh" },
+    { "id": "hema-pancitopenia-falla-medular-t07", "frente": "¿Qué exige el eculizumab antes de iniciarse?", "reverso": "Vacuna antimeningocócica (ACWY y B) al menos 2 semanas antes, o antibiótico profiláctico si es urgente.", "ref": "abhh2021pnh" },
+    { "id": "hema-pancitopenia-falla-medular-t08", "frente": "¿Exámenes iniciales ante sospecha de HLH?", "reverso": "Ferritina (seriada), hemograma, perfil hepático, fibrinógeno, dímero D, LDH y PCR.", "ref": "eular2023hlh" }
+  ]
+}

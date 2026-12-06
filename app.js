@@ -77,6 +77,9 @@ async function cargarTema(id) {
 async function cargarTodos() { await Promise.all(todosLosTemas().map(t => cargarTema(t.id))); }
 function todosLosTemas() { return indice.especialidades.flatMap(e => e.temas); }
 function metaTema(id) { return todosLosTemas().find(t => t.id === id); }
+function espDeTema(id) { return indice.especialidades.find(e => e.temas.some(t => t.id === id)); }
+function espPorId(id) { return indice.especialidades.find(e => e.id === id); }
+async function cargarEsp(espId) { const e = espPorId(espId); await Promise.all(e.temas.map(t => cargarTema(t.id))); return e.temas.map(t => temas[t.id]); }
 function totalItems(meta) { return meta.nPreguntas + (meta.nEjercicios || 0); }
 
 /* =========================================================
@@ -397,9 +400,13 @@ async function empezar(modo, temaId, extra) {
   } else if (modo === 'dificil') {
     items = mezclar(dificiles(await cargarTema(temaId)));
     titulo = 'Repaso difícil';
+  } else if (modo === 'especialidad') {
+    const ts = await cargarEsp(extra);
+    items = elegirItems(ts.flatMap(t => t.items), PREGUNTAS_POR_RONDA);
+    titulo = espPorId(extra).nombre;
   } else if (modo === 'prueba') {
-    await cargarTodos();
-    items = elegirItems(Object.values(temas).flatMap(t => t.items).filter(it => it.estilo === 'prueba'), PREGUNTAS_POR_RONDA);
+    const ts = extra ? await cargarEsp(extra) : (await cargarTodos(), Object.values(temas));
+    items = elegirItems(ts.flatMap(t => t.items).filter(it => it.estilo === 'prueba'), PREGUNTAS_POR_RONDA);
     titulo = 'Estilo prueba';
   } else if (modo === 'repetir') {
     await cargarTodos();
@@ -883,8 +890,28 @@ function vistaInicio() {
 function barraNivel(nivel) {
   return `<span class="nivel" aria-label="Nivel ${nivel} de 5">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= nivel ? 'on' : ''}"></i>`).join('')}</span>`;
 }
-function listaTemas(destino) {
+function listaEspecialidades(destino) {
   const esps = indice.especialidades;
+  if (esps.length === 1) return listaTemas(destino, esps[0].id);
+  const raiz = destino === 'tema' ? 'temas' : 'resumenes';
+  const items = esps.map(e => {
+    let detalle = `${plural(e.temas.length, 'tema', 'temas')}`;
+    if (destino === 'tema') {
+      const niveles = e.temas.map(t => nivelTema(t.id).nivel);
+      const prom = niveles.reduce((a, b) => a + b, 0) / niveles.length;
+      detalle = `${barraNivel(Math.floor(prom))} ${detalle}`;
+    }
+    return `<li><button data-ir="#/${raiz}/${esc(e.id)}">
+      <span class="nombre">${esc(e.nombre)}<span class="estado">${detalle}</span></span>
+      <span class="flecha" aria-hidden="true">›</span>
+    </button></li>`;
+  }).join('');
+  app.innerHTML = `<h1>${destino === 'tema' ? 'Temas' : 'Resúmenes'}</h1><ul class="lista">${items}</ul>`;
+}
+function listaTemas(destino, espId) {
+  const esps = indice.especialidades.filter(e => e.id === espId);
+  if (!esps.length) return ir(destino === 'tema' ? '#/temas' : '#/resumenes');
+  const varias = indice.especialidades.length > 1;
   const conNivel = destino === 'tema';
   const bloques = esps.map(e => {
     const items = e.temas.map(t => {
@@ -899,19 +926,23 @@ function listaTemas(destino) {
         <span class="flecha" aria-hidden="true">›</span>
       </button></li>`;
     }).join('');
-    return `${esps.length > 1 ? `<h2 style="margin-top:28px">${esc(e.nombre)}</h2>` : ''}<ul class="lista">${items}</ul>`;
+    return `<ul class="lista">${items}</ul>`;
   }).join('');
-  const sub = esps.length === 1 ? `<p class="tenue" style="margin-top:6px">${esc(esps[0].nombre)}</p>` : '';
-  const nPrueba = todosLosTemas().reduce((n, t) => n + (t.nPrueba || 0), 0);
-  const accesoPrueba = destino === 'tema' && nPrueba
-    ? `<button class="btn secundario acceso-prueba" data-accion="prueba">Preguntas estilo prueba<small>${Math.min(PREGUNTAS_POR_RONDA, nPrueba)} casos clínicos de todos los temas, con 4 alternativas</small></button>`
-    : '';
-  app.innerHTML = `<h1>${destino === 'tema' ? 'Temas' : 'Resúmenes'}</h1>${sub}${accesoPrueba}${bloques}`;
+  const e = esps[0];
+  const nPrueba = e.temas.reduce((n, t) => n + (t.nPrueba || 0), 0);
+  const nItems = e.temas.reduce((n, t) => n + totalItems(t), 0);
+  const acciones = destino === 'tema' ? `<div class="acciones-esp">
+      <button class="btn primario" data-accion="especialidad" data-esp="${esc(e.id)}">Practicar ${esc(e.nombre)}<small>${Math.min(PREGUNTAS_POR_RONDA, nItems)} preguntas mezcladas de sus temas</small></button>
+      ${nPrueba ? `<button class="btn secundario acceso-prueba" data-accion="prueba" data-esp="${esc(e.id)}">Preguntas estilo prueba<small>Casos clínicos con 4 alternativas</small></button>` : ''}
+    </div>` : '';
+  const volver = varias ? `<button class="volver" data-ir="#/${destino === 'tema' ? 'temas' : 'resumenes'}">‹ ${destino === 'tema' ? 'Temas' : 'Resúmenes'}</button>` : '';
+  app.innerHTML = `${volver}<h1>${esc(e.nombre)}</h1>${acciones}${bloques}`;
 }
 
 async function vistaTema(id) {
   const meta = metaTema(id);
   if (!meta) return ir('#/temas');
+  const espT = espDeTema(id);
   const t = await cargarTema(id);
   const lecciones = leccionesDe(t);
   const hechas = leccionesHechas(id);
@@ -933,7 +964,7 @@ async function vistaTema(id) {
     nivel >= 3 ? `<button data-accion="dificil" data-tema="${esc(id)}">Repaso difícil</button>` : ''
   ].filter(Boolean).join('');
   app.innerHTML = `
-    <button class="volver" data-ir="#/temas">‹ Temas</button>
+    <button class="volver" data-ir="#/temas/${esc(espT.id)}">‹ ${esc(espT.nombre)}</button>
     <div class="tema-pagina">
       <h1>${esc(meta.tema)}</h1>
       <p class="estado-tema">${barraNivel(nivel)} Nivel ${nivel} de 5</p>
@@ -985,7 +1016,7 @@ async function vistaResumen(id) {
   const t = await cargarTema(id);
   app.innerHTML = `
     <article class="resumen">
-      <button class="volver" data-accion="atras" data-respaldo="#/resumenes">‹ Volver</button>
+      <button class="volver" data-accion="atras" data-respaldo="#/resumenes/${esc(espDeTema(id).id)}">‹ Volver</button>
       <h1>${esc(t.tema)}</h1>
       ${htmlResumen(t)}
       <div class="fin-botones">
@@ -1134,7 +1165,8 @@ app.addEventListener('click', e => {
     case 'practicar': return empezar('practica', a.dataset.tema || null);
     case 'leccion': return empezar('leccion', a.dataset.tema, Number(a.dataset.leccion));
     case 'errores': return empezar('errores');
-    case 'prueba': return empezar('prueba');
+    case 'prueba': return empezar('prueba', null, a.dataset.esp || null);
+    case 'especialidad': return empezar('especialidad', null, a.dataset.esp);
     case 'repetir': return empezar('repetir', null, ronda.items.filter(x => x.r && !x.r.ok).map(x => x.it.id));
     case 'saltar': return empezar('saltar', a.dataset.tema);
     case 'dificil': return empezar('dificil', a.dataset.tema);
@@ -1176,8 +1208,8 @@ async function render() {
   document.body.classList.toggle('en-sesion', EN_SESION.includes(ruta));
   pestanas.querySelectorAll('a').forEach(a => a.classList.toggle('activa', a.dataset.pestana === pestana));
   try {
-    if (ruta === 'temas') listaTemas('tema');
-    else if (ruta === 'resumenes') listaTemas('resumen');
+    if (ruta === 'temas') param ? listaTemas('tema', decodeURIComponent(param)) : listaEspecialidades('tema');
+    else if (ruta === 'resumenes') param ? listaTemas('resumen', decodeURIComponent(param)) : listaEspecialidades('resumen');
     else if (ruta === 'tema') await vistaTema(decodeURIComponent(param));
     else if (ruta === 'resumen') await vistaResumen(decodeURIComponent(param));
     else if (ruta === 'ronda') vistaRonda();

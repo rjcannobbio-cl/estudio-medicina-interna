@@ -1,0 +1,556 @@
+{
+  "id": "hema-leucemias-agudas",
+  "especialidad": "Hematología",
+  "tema": "Leucemias agudas",
+  "orden": 8,
+  "fuentes": [
+    {
+      "id": "eln-lpa2019",
+      "sociedad": "ELN",
+      "guia": "Management of acute promyelocytic leukemia: updated recommendations from an expert panel of the European LeukemiaNet (Sanz et al., Blood 2019;133(15):1630-1643)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509567/"
+    },
+    {
+      "id": "oms2022",
+      "sociedad": "OMS",
+      "guia": "The 5th edition of the WHO Classification of Haematolymphoid Tumours: Myeloid and Histiocytic/Dendritic Neoplasms (Khoury et al., Leukemia 2022;36:1703-1719)",
+      "anio": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9252913/"
+    },
+    {
+      "id": "ash2020",
+      "sociedad": "ASH",
+      "guia": "American Society of Hematology 2020 guidelines for treating newly diagnosed acute myeloid leukemia in older adults (Sekeres et al., Blood Adv 2020;4(15):3528-3549)",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7422124/"
+    },
+    {
+      "id": "nci-lma",
+      "sociedad": "NCI (PDQ)",
+      "guia": "Acute Myeloid Leukemia Treatment (PDQ), Health Professional Version (actualizada el 14 de marzo de 2025)",
+      "anio": 2025,
+      "url": "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq"
+    },
+    {
+      "id": "nci-lla",
+      "sociedad": "NCI (PDQ)",
+      "guia": "Acute Lymphoblastic Leukemia Treatment (PDQ), Health Professional Version (actualizada el 17 de marzo de 2025)",
+      "anio": 2025,
+      "url": "https://www.cancer.gov/types/leukemia/hp/adult-all-treatment-pdq"
+    },
+    {
+      "id": "ges2025",
+      "sociedad": "MINSAL",
+      "guia": "Guía de Práctica Clínica GES Leucemia aguda en personas de 15 años y más, resumen ejecutivo (Resolución Exenta N°1456, noviembre 2025; reemplaza a la guía 2018)",
+      "anio": 2025,
+      "url": "https://diprece.minsal.cl/wp-content/uploads/2026/06/Resumen-ejecutivo-LA.pdf"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Las leucemias agudas nacen de un progenitor hematopoyético inmaduro que acumula alteraciones genéticas y moleculares: prolifera muy rápido, se detiene su maduración y se frena su apoptosis. Si el progenitor es linfoide es una leucemia linfoblástica aguda (LLA); si es mieloide, una leucemia mieloide aguda (LMA). Los blastos ocupan la médula y desplazan la hematopoyesis normal, lo que explica el síndrome anémico, el síndrome purpúrico (petequias, gingivorragia, epistaxis) y las infecciones bacterianas por falta de neutrófilos, con una historia de semanas. En la leucemia promielocítica aguda (LPA), definida por la fusión PML::RARA, se suma una coagulopatía compleja con consumo y fibrinólisis primaria y secundaria; las hemorragias intracerebral y pulmonar son la principal causa de muerte antes y poco después de iniciar el tratamiento. Son factores predisponentes el síndrome de Down, la radiación ionizante, el benceno y la quimioterapia previa, además del tabaquismo y la obesidad, aunque en el 90% de los casos no se identifica causa.",
+      "esquema": [
+        "Progenitor mieloide o linfoide con alteraciones genéticas (p. ej., PML::RARA, RUNX1::RUNX1T1, BCR::ABL1)",
+        "Proliferación de blastos con detención de la maduración y menor apoptosis; en LPA, coagulopatía de consumo con hiperfibrinólisis",
+        "Falla medular (anemia, sangrado, infecciones) e infiltración; en LPA, riesgo de hemorragia fatal precoz"
+      ],
+      "fuente": ["ges2025", "eln-lpa2019"],
+      "seccion": "GES: Descripción y epidemiología; ELN: Supportive measures to counteract the coagulopathy"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Clínica de semanas (habitualmente 4-6): debilidad, fiebre, infecciones, palidez y sangrado; menos frecuente, compromiso del SNC, testicular o sarcoma mieloide.",
+        "LMA: se requiere ≥20% de blastos en sangre periférica o médula, excepto con t(15;17), t(8;21), inv(16) o t(16;16), que permiten el diagnóstico con menos blastos (NCI).",
+        "OMS 2022: la mayoría de las LMA con alteración genética definitoria (incluye NPM1 mutado y reordenamientos de KMT2A, MECOM y NUP98) se diagnostican sin umbral de 20%; solo LMA con BCR::ABL1 y LMA con mutación de CEBPA exigen ≥20%.",
+        "Citometría de flujo: herramienta principal para definir estirpe (LMA, LLA o LMC); la morfología sola no basta.",
+        "Bastones de Auer: se ven en mieloblastos (p. ej., LMA con t(8;21)); en la LPA forman haces (células faggot) y son más grandes.",
+        "LLA: precursores B expresan CD10, CD19, CD34 y TdT; precursores T, CD2, CD3, CD7, CD34 y TdT. El cromosoma Philadelphia está en ~20% de los adultos con LLA y en 1-2% de las LMA.",
+        "LPA: sospecha por clínica hemorragípara con CID y frotis con promielocitos anormales; confirmar PML::RARA en laboratorio de referencia. Se considera de alto riesgo con GB >10.000/µL."
+      ],
+      "fuente": ["nci-lma", "oms2022", "nci-lla", "eln-lpa2019"],
+      "seccion": "NCI LMA: Clinical presentation, Diagnostic evaluation, APL with PML::RARA; OMS 2022: AML with defining genetic abnormalities; NCI LLA: General information; ELN: Table 1"
+    },
+    "estudio": {
+      "puntos": [
+        "El mielograma con biopsia evalúa morfología y entrega material para citometría, citogenética y estudio molecular; la citogenética convencional es obligatoria en la sospecha de LMA (cerca de la mitad tiene alteraciones cromosómicas).",
+        "En LLA B, buscar BCR::ABL1 por RT-PCR y FISH con prioridad: su detección cambia el tratamiento.",
+        "La guía GES 2025 recomienda agregar secuenciación de nueva generación (NGS) a los exámenes habituales para la confirmación diagnóstica.",
+        "En la sospecha de LPA, el diagnóstico se confirma por detección molecular de PML::RARA (FISH, RT-PCR o RQ-PCR); la RT-PCR o RQ-PCR debe correrse siempre porque define la isoforma y permite medir enfermedad residual."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Hemograma y frotis", "Blastos, citopenias, bastones de Auer, promielocitos anormales"],
+          ["Mielograma y biopsia", "Porcentaje de blastos, morfología y material para estudios"],
+          ["Citometría de flujo", "Estirpe mieloide o linfoide (B o T) y subtipo"],
+          ["Cariotipo, FISH y RT-PCR", "t(15;17)/PML::RARA, t(8;21), inv(16), BCR::ABL1"],
+          ["Estudio molecular (NGS)", "NPM1, FLT3, CEBPA y genes de pronóstico"],
+          ["TP, TTPA, tiempo de trombina, fibrinógeno, productos de degradación", "CID, sobre todo en LPA; controlar al menos diario mientras dure"],
+          ["Búsqueda de infección activa", "Foco antes de la inducción"]
+        ]
+      },
+      "fuente": ["nci-lma", "nci-lla", "ges2025", "eln-lpa2019"],
+      "seccion": "NCI LMA: Diagnostic evaluation y Prognosis; NCI LLA: General information; GES: recomendación de buena práctica; ELN: Genetic diagnosis y Table 1"
+    },
+    "tratamiento": {
+      "puntos": [
+        "LMA apta para terapia intensiva: inducción 7+3 (citarabina en infusión continua 7 días + antraciclina 3 días), con remisión completa en ~65%. Con mutación de FLT3, la guía GES recomienda agregar midostaurina a la quimioterapia.",
+        "Consolidación de LMA (GES 2025): se sugiere citarabina en dosis intermedia (1-1,5 g/m²) por sobre la dosis alta (2-3 g/m²). En LMA de riesgo bajo o intermedio (ELN 2022), se sugiere agregar gemtuzumab ozogamicina a la quimioterapia.",
+        "Adulto mayor con LMA (ASH 2020): ofrecer tratamiento antileucémico por sobre solo soporte; si es candidato, terapia intensiva por sobre la de baja intensidad. Si no es candidato a terapia intensiva, la guía GES 2025 recomienda venetoclax más azacitidina por sobre azacitidina sola.",
+        "LMA: no se indica profilaxis del SNC (≤5% desarrolla compromiso del SNC).",
+        "LLA: inducción, profilaxis del SNC (intratecal y/o quimioterapia sistémica en dosis altas, a veces radioterapia craneal) y consolidación-mantención por 1,5-3 años. Ph+: inhibidor de tirosina quinasa en la inducción (GES lo sugiere por sobre quimioterapia). CD20+: rituximab más quimioterapia (GES). LLA B candidata a trasplante: blinatumomab (GES).",
+        "LPA ante la sospecha: hospitalizar como emergencia, iniciar ATRA de inmediato sin esperar la confirmación genética y transfundir fibrinógeno o crioprecipitado, plaquetas y plasma para mantener fibrinógeno >100-150 mg/dL, plaquetas >30.000-50.000/µL e INR <1,5. No usar heparina ni ácido tranexámico de rutina. Evitar CVC, punción lumbar y broncoscopía mientras dure la coagulopatía.",
+        "LPA con GB ≤10.000/µL: ATRA + trióxido de arsénico (ATO) sin quimioterapia; ATRA + antraciclina es la segunda opción. GB >10.000/µL: citorreducción sin esperar el resultado molecular y ATRA + ATO con algo de quimioterapia, o ATRA + antraciclina. Evitar leucoféresis por riesgo de hemorragia fatal.",
+        "ATO: mantener potasio >4,0 mEq/L y magnesio >1,8 mg/dL, ECG para QTc al menos dos veces por semana; si el QTc supera 500 ms, suspender el ATO, reponer electrolitos y retirar otros fármacos que alarguen el QT; reanudar al 50% cuando vuelva a ~460 ms.",
+        "Síndrome de diferenciación (dificultad respiratoria por ATRA o ATO): dexametasona 10 mg EV cada 12 h ante la primera sospecha; suspender ATRA o ATO solo si es grave.",
+        "Consolidación de LPA sin quimioterapia: 4 ciclos de ATO 0,15 mg/kg/día 5 días por semana (4 semanas sí, 4 no) y 7 ciclos de ATRA 45 mg/m²/día (2 semanas sí, 2 no).",
+        "Soporte en inducción: transfundir GR y plaquetas según necesidad (plaquetas profilácticas con 10.000/µL dan resultados similares a 20.000/µL); profilaxis con fluoroquinolona y triazol o equinocandina si se espera neutropenia profunda prolongada; aciclovir si hay seropositividad para herpes simple. No se indican aislamiento con aire filtrado ni dieta neutropénica, ni factores estimulantes de colonias de rutina."
+      ],
+      "algoritmo": [
+        { "paso": "Sospecha de leucemia aguda: hemograma con frotis, coagulación con fibrinógeno, mielograma con citometría de flujo, citogenética y estudio molecular" },
+        { "si": "Sospecha de LPA (promielocitos anormales, CID)", "entonces": "ATRA inmediato y soporte transfusional sin esperar PML::RARA", "sino": "Definir estirpe por citometría: LMA o LLA" },
+        { "si": "LPA con GB ≤10.000/µL", "entonces": "ATRA + ATO sin quimioterapia", "sino": "Citorreducción inmediata; ATRA + ATO con quimioterapia o ATRA + antraciclina" },
+        { "si": "LMA apta para terapia intensiva", "entonces": "Inducción 7+3, más midostaurina si FLT3 está mutado", "sino": "Venetoclax + azacitidina (GES 2025)" },
+        { "paso": "LLA: inducción con profilaxis del SNC; inhibidor de tirosina quinasa si es Ph+; rituximab si es CD20+" }
+      ],
+      "fuente": ["nci-lma", "nci-lla", "ges2025", "ash2020", "eln-lpa2019"],
+      "seccion": "NCI LMA: Phases of therapy, Supportive care, Induction therapy; NCI LLA: Treatment option overview; GES: recomendaciones 1-8; ASH: recomendaciones 1-2; ELN: Tablas 1 y 2"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Remisión completa de LMA: médula con <5% de blastos, sin blastos circulantes ni con bastones de Auer, sin enfermedad extramedular, RAN ≥1.000/µL y plaquetas ≥100.000/µL.",
+        "Remisión de LLA: médula normocelular con ≤5% de blastos, sin signos de leucemia en SNC ni extramedular, con hemograma normal.",
+        "LMA que responde a terapia de baja intensidad: continuarla indefinidamente hasta progresión o toxicidad inaceptable (ASH 2020). Si ya no recibe tratamiento antileucémico, mantener disponibles las transfusiones de GR.",
+        "LPA: no cambiar el tratamiento por maduración incompleta de blastos hasta 50 días o más; el mielograma post inducción no se recomienda de rutina. Evaluar remisión molecular en médula al final de la consolidación (sensibilidad de al menos 1 en 10.000).",
+        "LPA de alto riesgo: enfermedad residual en médula cada 3 meses por 3 años tras la consolidación; en no alto riesgo puede omitirse o hacerse en sangre. Toda PCR positiva se repite en médula dentro de 2 semanas en un laboratorio de referencia.",
+        "LPA: hemograma mensual los primeros 12 meses y luego cada 3-4 meses hasta completar 2-3 años."
+      ],
+      "fuente": ["nci-lma", "nci-lla", "ash2020", "eln-lpa2019"],
+      "seccion": "NCI LMA: Table 2; NCI LLA: Stage information; ASH: recomendaciones 5 y 6; ELN: Response criteria y Table 2"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "hema-leucemias-agudas-01",
+      "enunciado": "Según la clasificación de la OMS 2022, ¿qué cambió en el diagnóstico de LMA con alteraciones genéticas definitorias?",
+      "alternativas": [
+        { "texto": "Se bajó el umbral de blastos a 10% para todas", "explicacion": "La OMS no fijó otro umbral arbitrario; eliminó el requisito en la mayoría de estos tipos." },
+        { "texto": "Se mantuvo el 20% de blastos para todas", "explicacion": "Ese requisito se eliminó salvo en LMA con BCR::ABL1 y con mutación de CEBPA." },
+        { "texto": "Se eliminó el requisito de 20% de blastos en la mayoría", "explicacion": "Correcta. La mayoría se diagnostica con menos de 20% de blastos, correlacionando morfología y genética; las excepciones son BCR::ABL1 y CEBPA." },
+        { "texto": "Se exige confirmar con biopsia de médula y no aspirado", "explicacion": "La clasificación no cambió el tipo de muestra requerida." },
+        { "texto": "Se reemplazó la genética por la morfología", "explicacion": "Es al revés: la clasificación privilegia la genética sobre la morfología." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "oms2022",
+        "seccion": "Acute myeloid leukaemia (Tabla 7)",
+        "respaldo": "La OMS 2022 separa la LMA con alteraciones genéticas definitorias de la LMA definida por diferenciación y elimina el requisito de 20% de blastos en la mayoría de los tipos con alteración definitoria, excepto LMA con BCR::ABL1 y con mutación de CEBPA.",
+        "cita": "elimination of the 20% blast requirement for AML types with defining genetic abnormalities",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9252913/"
+      },
+      "puntoClave": "OMS 2022: LMA con alteración genética definitoria no necesita 20% de blastos (salvo BCR::ABL1 y CEBPA)."
+    },
+    {
+      "id": "hema-leucemias-agudas-02",
+      "enunciado": "Hombre de 55 años con pancitopenia y 60% de blastos de aspecto indiferenciado en sangre periférica. ¿Qué examen permite definir si la leucemia es mieloide o linfoide?",
+      "alternativas": [
+        { "texto": "Biopsia de médula con tinción de hematoxilina-eosina", "explicacion": "La morfología sola no basta para definir el linaje." },
+        { "texto": "Cariotipo convencional", "explicacion": "Aporta pronóstico y alteraciones definitorias, pero no es la herramienta principal para el linaje." },
+        { "texto": "Frotis con tinción de Wright", "explicacion": "La morfología simple no es adecuada para determinar el linaje." },
+        { "texto": "LDH y ácido úrico", "explicacion": "Reflejan recambio celular, no el linaje." },
+        { "texto": "Citometría de flujo", "explicacion": "Correcta. Evalúa los antígenos de superficie y es la herramienta principal para diferenciar LMA, LLA y LMC." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "nci-lma",
+        "seccion": "Diagnostic evaluation",
+        "respaldo": "Distinguir LMA de LMC y LLA tiene implicancias terapéuticas; la herramienta principal es la citometría de flujo de los antígenos de superficie, porque la morfología sola no es adecuada.",
+        "cita": "The primary diagnostic tool in this determination is flow cytometry to evaluate surface antigens on the leukemia cells.",
+        "enlace": "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq"
+      },
+      "puntoClave": "El linaje de una leucemia aguda se define por citometría de flujo."
+    },
+    {
+      "id": "hema-leucemias-agudas-03",
+      "enunciado": "Hombre de 48 años con LMA recién diagnosticada, apto para quimioterapia intensiva, con mutación de FLT3. Según la guía GES 2025, ¿qué se recomienda?",
+      "alternativas": [
+        { "texto": "Quimioterapia de inducción sola", "explicacion": "La guía recomienda agregar midostaurina por sobre la quimioterapia sola." },
+        { "texto": "Azacitidina en monoterapia", "explicacion": "Es una opción de baja intensidad, no la de un paciente apto para terapia intensiva." },
+        { "texto": "Midostaurina junto a quimioterapia", "explicacion": "Correcta. La guía GES recomienda midostaurina asociada a quimioterapia en LMA con mutación de FLT3." },
+        { "texto": "Trasplante alogénico sin inducción previa", "explicacion": "El trasplante se plantea en remisión, no como primera medida." },
+        { "texto": "ATRA y trióxido de arsénico", "explicacion": "Es el tratamiento de la LPA, no de la LMA con FLT3 mutado." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ges2025",
+        "seccion": "Recomendación 3",
+        "respaldo": "En personas de 15 años y más con LMA y mutación de FLT3, el Ministerio de Salud recomienda midostaurina junto a quimioterapia por sobre quimioterapia sola, por mayor sobrevida global.",
+        "cita": "el Ministerio de Salud recomienda el uso de Midostaurina junto a quimioterapia por sobre usar quimioterapia",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2026/06/Resumen-ejecutivo-LA.pdf#page=4"
+      },
+      "puntoClave": "LMA con FLT3 mutado: midostaurina más quimioterapia (GES 2025)."
+    },
+    {
+      "id": "hema-leucemias-agudas-04",
+      "enunciado": "Mujer de 60 años inicia inducción por LMA; se espera neutropenia profunda (<100/µL) por más de 7 días. Según el NCI, ¿qué medida de soporte es apropiada?",
+      "alternativas": [
+        { "texto": "Habitación con aire filtrado y alimentación estéril", "explicacion": "Las instalaciones de aislamiento elaboradas no están indicadas." },
+        { "texto": "Fluoroquinolona y antifúngico triazólico o equinocandina", "explicacion": "Correcta. Es apropiada la profilaxis antibacteriana y antifúngica cuando se espera neutropenia profunda y prolongada." },
+        { "texto": "Dieta neutropénica con alimentos cocidos", "explicacion": "Los estudios aleatorizados no mostraron ventaja de la dieta neutropénica." },
+        { "texto": "Filgrastim desde el inicio de la inducción", "explicacion": "Los factores estimulantes no se recomiendan de rutina en la inducción." },
+        { "texto": "Eritropoyetina para reducir transfusiones", "explicacion": "Los estimulantes de la eritropoyesis no tienen rol durante el tratamiento de la LMA." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "nci-lma",
+        "seccion": "Supportive care during therapy: antimicrobial therapy",
+        "respaldo": "La profilaxis con fluoroquinolona y antifúngica con triazol oral o equinocandina parenteral es apropiada si se espera neutropenia profunda y prolongada; el aislamiento elaborado y la dieta neutropénica no aportan beneficio.",
+        "cita": "Antibiotic prophylaxis with a fluoroquinolone and antifungal prophylaxis with an oral triazole or parenteral echinocandin is appropriate",
+        "enlace": "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq"
+      },
+      "puntoClave": "Inducción de LMA: profilaxis con fluoroquinolona y antifúngico; sin aislamiento elaborado ni dieta neutropénica."
+    },
+    {
+      "id": "hema-leucemias-agudas-05",
+      "enunciado": "Paciente con sospecha de LPA y CID activa. Según ELN 2019, ¿qué procedimiento debe evitarse antes y durante la inducción?",
+      "alternativas": [
+        { "texto": "Punción lumbar", "explicacion": "Correcta. Junto con el CVC y la broncoscopía, debe evitarse mientras dure la coagulopatía por alto riesgo de hemorragia." },
+        { "texto": "Mielograma", "explicacion": "Es necesario para el diagnóstico genético, idealmente en médula." },
+        { "texto": "Electrocardiograma basal", "explicacion": "Es indispensable para vigilar el QTc si se usará trióxido de arsénico." },
+        { "texto": "Transfusión de crioprecipitado", "explicacion": "Está indicada para mantener el fibrinógeno sobre 100-150 mg/dL." },
+        { "texto": "Toma de muestra para PCR de PML::RARA", "explicacion": "Es la forma de confirmar el diagnóstico." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "eln-lpa2019",
+        "seccion": "Supportive measures to counteract the coagulopathy; recomendación 1.9",
+        "respaldo": "Los procedimientos invasivos como el catéter venoso central, la punción lumbar y la broncoscopía deben evitarse al diagnóstico y durante el tratamiento inicial mientras la coagulopatía esté activa.",
+        "cita": "Invasive procedures such as central venous catheterization, lumbar puncture, and bronchoscopy should be avoided at diagnosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509567/"
+      },
+      "puntoClave": "LPA con coagulopatía: evitar CVC, punción lumbar y broncoscopía."
+    },
+    {
+      "id": "hema-leucemias-agudas-06",
+      "enunciado": "Según ELN 2019, ¿qué metas de soporte transfusional se buscan en la coagulopatía de la LPA?",
+      "alternativas": [
+        { "texto": "Fibrinógeno >50 mg/dL, plaquetas >10.000/µL e INR <2,0", "explicacion": "Son metas insuficientes para el riesgo hemorrágico de la LPA." },
+        { "texto": "Fibrinógeno >200 mg/dL, plaquetas >100.000/µL e INR <1,0", "explicacion": "Son metas más altas que las de la guía." },
+        { "texto": "Solo plaquetas >20.000/µL, sin metas de fibrinógeno", "explicacion": "El fibrinógeno es central en la coagulopatía de la LPA." },
+        { "texto": "Fibrinógeno >100-150 mg/dL, plaquetas >30.000-50.000/µL e INR <1,5", "explicacion": "Correcta. Son las metas de ELN, con transfusiones diarias o más frecuentes si es necesario." },
+        { "texto": "Heparina en dosis bajas y plasma solo si sangra", "explicacion": "La heparina no se recomienda de rutina y el soporte se inicia apenas hay sospecha." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "eln-lpa2019",
+        "seccion": "Supportive measures to counteract the coagulopathy; recomendación 1.6",
+        "respaldo": "Se transfunde fibrinógeno o crioprecipitado, plaquetas y plasma desde la sospecha y luego a diario o más si es necesario, para mantener fibrinógeno sobre 100-150 mg/dL, plaquetas sobre 30.000-50.000/µL e INR bajo 1,5.",
+        "cita": "to maintain the fibrinogen concentration above 100 to 150 mg/dL",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509567/"
+      },
+      "puntoClave": "LPA: fibrinógeno >100-150 mg/dL, plaquetas >30.000-50.000/µL, INR <1,5."
+    },
+    {
+      "id": "hema-leucemias-agudas-07",
+      "enunciado": "Paciente con LPA que inicia trióxido de arsénico. Según ELN 2019, ¿qué niveles de electrolitos se deben mantener?",
+      "alternativas": [
+        { "texto": "Potasio >3,5 mEq/L y magnesio >1,5 mg/dL", "explicacion": "La guía pide umbrales más altos por el riesgo de arritmia." },
+        { "texto": "Potasio >4,0 mEq/L y magnesio >1,8 mg/dL", "explicacion": "Correcta. Son los valores que recomienda ELN durante el tratamiento con trióxido de arsénico." },
+        { "texto": "Potasio >5,0 mEq/L y magnesio >2,5 mg/dL", "explicacion": "Son metas excesivas, en rango de hiperkalemia." },
+        { "texto": "Solo calcio iónico normal", "explicacion": "La guía se centra en potasio y magnesio." },
+        { "texto": "No requiere control si el ECG basal es normal", "explicacion": "El control de electrolitos y del QTc se mantiene durante todo el tratamiento." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eln-lpa2019",
+        "seccion": "Tabla 1, recomendación 1.18",
+        "respaldo": "El tratamiento con trióxido de arsénico exige mantener los electrolitos en rango normal, con potasio sobre 4,0 mEq/L y magnesio sobre 1,8 mg/dL.",
+        "cita": "keeping the serum potassium above 4.0 mEq/L and serum magnesium above 1.8 mg/dL",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509567/"
+      },
+      "puntoClave": "Trióxido de arsénico: potasio >4,0 mEq/L y magnesio >1,8 mg/dL."
+    },
+    {
+      "id": "hema-leucemias-agudas-08",
+      "enunciado": "Mujer de 79 años con LMA, no candidata a terapia intensiva, logra respuesta después de 6 ciclos de azacitidina con buena tolerancia. Según ASH 2020, ¿qué se sugiere?",
+      "alternativas": [
+        { "texto": "Suspender tras 6 ciclos y observar", "explicacion": "La guía sugiere no detener la terapia mientras haya respuesta y tolerancia." },
+        { "texto": "Cambiar a inducción intensiva 7+3", "explicacion": "La paciente no es candidata a terapia intensiva." },
+        { "texto": "Completar 12 ciclos y luego suspender", "explicacion": "La guía no fija un número de ciclos." },
+        { "texto": "Pasar a solo soporte transfusional", "explicacion": "Abandonar una terapia eficaz no es lo que sugiere la guía." },
+        { "texto": "Continuar hasta progresión o toxicidad", "explicacion": "Correcta. ASH sugiere continuar indefinidamente la terapia de baja intensidad hasta progresión o toxicidad inaceptable." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ash2020",
+        "seccion": "Recomendación 5",
+        "respaldo": "En adultos mayores con LMA que responden a terapia de baja intensidad, el panel de ASH sugiere continuarla indefinidamente hasta progresión o toxicidad inaceptable en vez de detenerla.",
+        "cita": "suggests continuing therapy indefinitely until progression or unacceptable toxicity over stopping therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7422124/"
+      },
+      "puntoClave": "Respuesta a azacitidina u otra terapia de baja intensidad: continuar hasta progresión o toxicidad."
+    },
+    {
+      "id": "hema-leucemias-agudas-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 36 años, derivada desde el SAPU por gingivorragia y equimosis de 10 días. Hb 8,1 g/dL, GB 2.900/µL con promielocitos anormales y haces de bastones de Auer, plaquetas 18.000/µL, TP 48%, fibrinógeno 82 mg/dL y dímero D muy elevado. El PCR para PML::RARA estará en 48 horas. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Esperar PML::RARA antes de tratar", "explicacion": "Esperar aumenta el riesgo de muerte hemorrágica precoz; ATRA y soporte se inician con la sospecha." },
+        { "texto": "ATRA, crioprecipitado y plaquetas ahora", "explicacion": "Correcta. Ante la sospecha de LPA se inicia ATRA de inmediato y se transfunden fibrinógeno o crioprecipitado, plaquetas y plasma sin esperar la confirmación." },
+        { "texto": "Heparina en dosis bajas por la CID", "explicacion": "La heparina y los antifibrinolíticos no se recomiendan de rutina en la LPA." },
+        { "texto": "Instalar CVC y hacer punción lumbar", "explicacion": "Los procedimientos invasivos se evitan mientras dure la coagulopatía." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eln-lpa2019",
+        "seccion": "Approach to the patient with suspected APL; recomendaciones 1.5 y 1.6",
+        "respaldo": "Ante la sospecha de LPA se maneja como emergencia: ATRA y medidas contra la coagulopatía se inician de inmediato basándose solo en la clínica y el frotis, con transfusión de fibrinógeno o crioprecipitado, plaquetas y plasma.",
+        "cita": "Transfusions of fibrinogen and/or cryoprecipitate, platelets, and fresh-frozen plasma should be given immediately upon suspicion of the diagnosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509567/"
+      },
+      "puntoClave": "Sospecha de LPA: ATRA y soporte de la coagulopatía de inmediato, sin esperar PML::RARA."
+    },
+    {
+      "id": "hema-leucemias-agudas-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 45 años con LPA confirmada por PML::RARA. GB 4.300/µL, plaquetas 25.000/µL, fibrinógeno 160 mg/dL. ECG con QTc de 430 ms, potasio y magnesio normales, sin cardiopatía. El tratamiento de inducción de elección es:",
+      "alternativas": [
+        { "texto": "ATRA más idarubicina", "explicacion": "Es la segunda opción, cuando el trióxido de arsénico está contraindicado o no es accesible." },
+        { "texto": "Citarabina más daunorrubicina (7+3)", "explicacion": "Es la inducción de la LMA no promielocítica." },
+        { "texto": "Trióxido de arsénico en monoterapia", "explicacion": "El estándar combina ATRA con trióxido de arsénico." },
+        { "texto": "ATRA más trióxido de arsénico", "explicacion": "Correcta. Con GB ≤10.000/µL (no alto riesgo), ATRA + ATO sin quimioterapia es el estándar." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "eln-lpa2019",
+        "seccion": "Treatment options: non–high-risk patients; recomendación 2.2",
+        "respaldo": "En LPA con GB ≤10.000/µL, la inducción con ATRA y trióxido de arsénico sin quimioterapia es el nuevo estándar; ATRA con quimioterapia basada en antraciclina queda como segunda opción si el ATO está contraindicado o no es asequible.",
+        "cita": "support the combination of ATRA and ATO without chemotherapy as the new standard of care",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509567/"
+      },
+      "puntoClave": "LPA con GB ≤10.000/µL: ATRA + trióxido de arsénico sin quimioterapia."
+    },
+    {
+      "id": "hema-leucemias-agudas-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 29 años con LPA de riesgo bajo, en el día 9 de ATRA + trióxido de arsénico. Presenta disnea progresiva y temperatura 38,2 °C. PA 108/68 mmHg, SatO2 92% ambiental. Radiografía con infiltrados pulmonares bilaterales. GB 13.500/µL (eran 3.000/µL al ingreso). Se tomaron hemocultivos. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Dexametasona 10 mg EV cada 12 horas", "explicacion": "Correcta. Ante la primera sospecha de síndrome de diferenciación se inician corticoides de inmediato; ATRA y ATO se suspenden solo si es grave." },
+        { "texto": "Suspender definitivamente ATRA y arsénico", "explicacion": "La suspensión es temporal y solo en el síndrome de diferenciación grave." },
+        { "texto": "Reclasificar como LPA de alto riesgo", "explicacion": "El alza de GB tras iniciar ATRA o ATO refleja diferenciación y no reclasifica al paciente." },
+        { "texto": "Leucoféresis por la leucocitosis", "explicacion": "En LPA la leucoféresis se evita por riesgo de hemorragia fatal." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "eln-lpa2019",
+        "seccion": "Tabla 1, recomendaciones 1.13 y 1.14",
+        "respaldo": "Los corticoides (dexametasona 10 mg EV dos veces al día) se inician apenas se sospecha un síndrome de diferenciación incipiente; la suspensión transitoria de ATRA o ATO se reserva para el síndrome grave.",
+        "cita": "Corticosteroids (10 mg of dexamethasone IV twice daily) should be started immediately at the earliest clinical suspicion",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509567/"
+      },
+      "puntoClave": "Síndrome de diferenciación: dexametasona 10 mg EV cada 12 h desde la primera sospecha."
+    },
+    {
+      "id": "hema-leucemias-agudas-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años derivado por astenia y equimosis de 3 semanas. Hb 7,8 g/dL, GB 38.000/µL con 70% de blastos, plaquetas 22.000/µL. La citometría de flujo muestra blastos CD10+, CD19+, CD34+ y TdT+, sin marcadores mieloides. ¿Qué examen corresponde solicitar con prioridad para definir el tratamiento?",
+      "alternativas": [
+        { "texto": "Mutación de FLT3 en sangre periférica", "explicacion": "Es relevante en LMA, no define la conducta inicial en esta LLA B." },
+        { "texto": "BCR::ABL1 por RT-PCR y FISH", "explicacion": "Correcta. En LLA B se debe buscar BCR::ABL1 porque el diagnóstico oportuno de LLA Ph+ cambia el tratamiento (inhibidor de tirosina quinasa)." },
+        { "texto": "PML::RARA por RT-PCR", "explicacion": "Define la LPA; el inmunofenotipo es de precursor B." },
+        { "texto": "Biopsia de ganglio periférico", "explicacion": "El diagnóstico ya está hecho en sangre y médula; no aporta al tratamiento." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "nci-lla",
+        "seccion": "General information: diagnostic evaluation",
+        "respaldo": "En la LLA de estirpe B, las células leucémicas deben estudiarse con RT-PCR y FISH para el gen de fusión BCR::ABL1, porque el diagnóstico oportuno de LLA Ph+ cambia significativamente el enfoque terapéutico.",
+        "cita": "for B-cell disease, the malignant cells should be analyzed using RT-PCR and FISH for evidence of the BCR::ABL1 fusion gene",
+        "enlace": "https://www.cancer.gov/types/leukemia/hp/adult-all-treatment-pdq"
+      },
+      "puntoClave": "LLA B: buscar BCR::ABL1 de inmediato; si es Ph+, se agrega inhibidor de tirosina quinasa."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "hema-leucemias-agudas-e01",
+      "tipo": "vf",
+      "afirmacion": "En LPA de riesgo bajo, si los GB suben sobre 10.000/µL después de iniciar ATRA o trióxido de arsénico, el paciente no debe reclasificarse como de alto riesgo.",
+      "verdadero": true,
+      "explicacion": "El alza refleja la diferenciación inducida por ATRA o ATO; se puede agregar hidroxiurea si el aumento es importante.",
+      "fuente": {
+        "ref": "eln-lpa2019",
+        "seccion": "Tabla 1, recomendación 1.15",
+        "respaldo": "Un aumento de GB sobre 10.000/µL tras iniciar ATRA o ATO se interpreta como signo de diferenciación y no lleva a reclasificar al paciente como de alto riesgo.",
+        "cita": "should not lead to reclassification of the patient as having high-risk disease",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509567/"
+      },
+      "puntoClave": "El riesgo de la LPA se define con el recuento de GB al diagnóstico."
+    },
+    {
+      "id": "hema-leucemias-agudas-e02",
+      "tipo": "vf",
+      "afirmacion": "En LPA con hiperleucocitosis, la leucoféresis está indicada para prevenir la leucostasia.",
+      "verdadero": false,
+      "explicacion": "Falsa. En LPA la leucoféresis se evita porque puede precipitar una hemorragia fatal; se usa citorreducción con quimioterapia.",
+      "fuente": {
+        "ref": "eln-lpa2019",
+        "seccion": "Tabla 1, recomendación 1.11",
+        "respaldo": "En LPA con GB sobre 10.000/µL se inicia quimioterapia citorreductora sin demora y se debe evitar la leucoféresis por riesgo de hemorragia fatal.",
+        "cita": "Leukapheresis should be avoided due to risk of precipitating fatal hemorrhage",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509567/"
+      },
+      "puntoClave": "LPA con hiperleucocitosis: citorreducción con quimioterapia, nunca leucoféresis."
+    },
+    {
+      "id": "hema-leucemias-agudas-e03",
+      "tipo": "vf",
+      "afirmacion": "La guía GES 2025 sugiere usar inhibidores de tirosina quinasa en la inducción de la LLA Philadelphia positivo, por sobre la quimioterapia.",
+      "verdadero": true,
+      "explicacion": "Es una recomendación condicional basada en mayor tasa de remisión y menor mortalidad.",
+      "fuente": {
+        "ref": "ges2025",
+        "seccion": "Recomendación 2",
+        "respaldo": "En personas de 15 años y más con LLA Ph+ en inducción, el Ministerio de Salud sugiere inhibidores de tirosina quinasa por sobre la quimioterapia.",
+        "cita": "el Ministerio de Salud sugiere el uso de Inhibidores de la tirosina quinasa (TKI) por sobre el uso de Quimioterapia",
+        "enlace": "https://diprece.minsal.cl/wp-content/uploads/2026/06/Resumen-ejecutivo-LA.pdf#page=4"
+      },
+      "puntoClave": "LLA Ph+: inhibidor de tirosina quinasa desde la inducción."
+    },
+    {
+      "id": "hema-leucemias-agudas-e04",
+      "tipo": "vf",
+      "afirmacion": "En la LMA, al igual que en la LLA, se indica profilaxis del SNC de rutina.",
+      "verdadero": false,
+      "explicacion": "Falsa. En LMA solo 5% o menos desarrolla compromiso del SNC y la profilaxis no está indicada; en LLA sí es parte esencial del tratamiento.",
+      "fuente": {
+        "ref": "nci-lma",
+        "seccion": "Phases of therapy",
+        "respaldo": "Como solo 5% o menos de los pacientes con LMA desarrolla enfermedad del SNC, el tratamiento profiláctico no está indicado.",
+        "cita": "Because only 5% or fewer of patients with AML develop CNS disease, prophylactic treatment is not indicated.",
+        "enlace": "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq"
+      },
+      "puntoClave": "Profilaxis del SNC: sí en LLA, no en LMA."
+    },
+    {
+      "id": "hema-leucemias-agudas-e05",
+      "tipo": "cifra",
+      "texto": "En la consolidación sin quimioterapia de la LPA, el trióxido de arsénico se indica en dosis de ___ mg/kg/día, 5 días por semana.",
+      "correcta": "0,15",
+      "distractores": ["0,5", "1,5", "0,015"],
+      "explicacion": "Son 4 ciclos de 0,15 mg/kg/día, 4 semanas sí y 4 no, junto a 7 ciclos de ATRA 45 mg/m²/día.",
+      "fuente": {
+        "ref": "eln-lpa2019",
+        "seccion": "Tabla 2, recomendación 2.7",
+        "respaldo": "Para los pacientes tratados sin quimioterapia se recomiendan 4 ciclos de consolidación con trióxido de arsénico 0,15 mg/kg/día 5 días por semana (4 semanas sí, 4 no) y 7 ciclos de ATRA.",
+        "cita": "4 consolidation courses of ATO (0.15 mg/kg/d 5 days/wk, 4 wk on 4 wk off)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509567/"
+      },
+      "puntoClave": "Trióxido de arsénico en LPA: 0,15 mg/kg/día."
+    },
+    {
+      "id": "hema-leucemias-agudas-e06",
+      "tipo": "cifra",
+      "texto": "Durante el tratamiento con trióxido de arsénico, se suspende transitoriamente el fármaco si el QTc supera ___ ms.",
+      "correcta": "500",
+      "distractores": ["440", "460", "480"],
+      "explicacion": "Se suspende, se reponen potasio y magnesio y se retiran otros fármacos que alarguen el QT; se reanuda al 50% cuando el QTc vuelve a ~460 ms.",
+      "fuente": {
+        "ref": "eln-lpa2019",
+        "seccion": "Supportive care; recomendación 1.19",
+        "respaldo": "Si el QTc supera 500 ms o hay síncope, taquicardia o arritmia, se hospitaliza con monitoreo, se suspende transitoriamente el trióxido de arsénico y se reanuda al 50% cuando el QTc vuelve a ~460 ms con electrolitos repuestos.",
+        "cita": "Patients who reach an absolute QTc interval value longer than 500 milliseconds",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509567/"
+      },
+      "puntoClave": "Trióxido de arsénico: QTc >500 ms obliga a suspenderlo."
+    },
+    {
+      "id": "hema-leucemias-agudas-e07",
+      "tipo": "cifra",
+      "texto": "El cromosoma Philadelphia está presente en aproximadamente el ___% de los adultos con LLA.",
+      "correcta": "20",
+      "distractores": ["5", "50", "80"],
+      "explicacion": "Es mucho más frecuente que en la LMA (1-2%) y su detección cambia el tratamiento.",
+      "fuente": {
+        "ref": "nci-lla",
+        "seccion": "Molecular genetics",
+        "respaldo": "El cromosoma Philadelphia aparece en solo 1-2% de las LMA, pero en cerca de 20% de los adultos con LLA y en un pequeño porcentaje de los niños.",
+        "cita": "but it occurs in about 20% of adults and a small percentage of children with ALL",
+        "enlace": "https://www.cancer.gov/types/leukemia/hp/adult-all-treatment-pdq"
+      },
+      "puntoClave": "LLA del adulto: ~20% es Ph+."
+    },
+    {
+      "id": "hema-leucemias-agudas-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada alteración genética con su consecuencia práctica.",
+      "pares": [
+        ["PML::RARA", "Leucemia promielocítica aguda"],
+        ["BCR::ABL1 en LLA", "Agregar inhibidor de tirosina quinasa"],
+        ["FLT3 mutado en LMA", "Agregar midostaurina"],
+        ["NPM1 mutado sin FLT3-ITD", "Mejor pronóstico"]
+      ],
+      "explicacion": "PML::RARA define la LPA; BCR::ABL1 en LLA indica inhibidor de tirosina quinasa; FLT3 mutado en LMA indica midostaurina; NPM1 mutado sin FLT3-ITD confiere mejor pronóstico.",
+      "fuente": {
+        "ref": "nci-lma",
+        "seccion": "AML with NPM1 pathogenic variants",
+        "respaldo": "Una variante patogénica de NPM1 confiere mejor pronóstico en ausencia de duplicación interna en tándem de FLT3.",
+        "cita": "An NPM1 pathogenic variant confers improved prognosis in the absence of FLT3–internal tandem duplication (ITD) variants.",
+        "enlace": "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq"
+      },
+      "puntoClave": "NPM1 mutado sin FLT3-ITD: pronóstico favorable."
+    },
+    {
+      "id": "hema-leucemias-agudas-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada parámetro con su valor en la remisión completa o el diagnóstico de LMA.",
+      "pares": [
+        ["Blastos en médula en remisión", "Menos de 5%"],
+        ["Neutrófilos en remisión", "1.000/µL o más"],
+        ["Plaquetas en remisión", "100.000/µL o más"],
+        ["Blastos para diagnosticar LMA", "20% o más"]
+      ],
+      "explicacion": "La remisión completa exige <5% de blastos en médula, RAN ≥1.000/µL y plaquetas ≥100.000/µL; el diagnóstico exige ≥20% de blastos salvo alteraciones genéticas definitorias.",
+      "fuente": {
+        "ref": "nci-lma",
+        "seccion": "Tabla 2: Treatment response categories",
+        "respaldo": "La remisión completa se define por blastos en médula bajo 5%, ausencia de blastos circulantes y con bastones de Auer, ausencia de enfermedad extramedular, RAN ≥1.000/µL y plaquetas ≥100.000/µL.",
+        "cita": "Bone marrow blasts <5%; absence of circulating blasts and blasts with Auer rods; absence of extramedullary disease;",
+        "enlace": "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq"
+      },
+      "puntoClave": "Remisión completa: blastos <5%, RAN ≥1.000/µL, plaquetas ≥100.000/µL."
+    },
+    {
+      "id": "hema-leucemias-agudas-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de una LPA con GB ≤10.000/µL según ELN 2019.",
+      "pasos": [
+        "Sospecha por clínica y frotis",
+        "ATRA inmediato y soporte de la coagulopatía",
+        "Confirmación genética de PML::RARA",
+        "Agregar trióxido de arsénico",
+        "PCR en médula al terminar la consolidación"
+      ],
+      "explicacion": "Con GB ≤10.000/µL, el ATO o la quimioterapia pueden esperar la confirmación genética, pero el ATRA y el soporte se inician con la sospecha; la remisión molecular se evalúa al final de la consolidación.",
+      "fuente": {
+        "ref": "eln-lpa2019",
+        "seccion": "Initiation of ATRA; recomendación 2.9",
+        "respaldo": "El ATRA se inicia apenas se sospecha la LPA; en pacientes con GB ≤10.000/µL, el trióxido de arsénico o la quimioterapia pueden diferirse hasta confirmar el diagnóstico genético. La remisión molecular en médula se evalúa al completar la consolidación.",
+        "cita": "administration of other antileukemic agents such as ATO or chemotherapy may be delayed until the genetic diagnosis is confirmed",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509567/"
+      },
+      "puntoClave": "LPA de bajo riesgo: ATRA con la sospecha; ATO tras confirmar PML::RARA."
+    }
+  ],
+  "tarjetas": [
+    { "id": "hema-leucemias-agudas-t01", "frente": "¿Qué son las células faggot?", "reverso": "Promielocitos con haces de bastones de Auer, típicos de la LPA; la LPA se asocia a CID.", "ref": "nci-lma" },
+    { "id": "hema-leucemias-agudas-t02", "frente": "¿Cuándo una LPA es de alto riesgo?", "reverso": "GB >10.000/µL al diagnóstico: citorreducción inmediata aunque falte el resultado molecular.", "ref": "eln-lpa2019" },
+    { "id": "hema-leucemias-agudas-t03", "frente": "¿Tratamiento del síndrome de diferenciación?", "reverso": "Dexametasona 10 mg EV cada 12 h desde la sospecha; suspender ATRA o arsénico solo si es grave.", "ref": "eln-lpa2019" },
+    { "id": "hema-leucemias-agudas-t04", "frente": "¿Qué es la inducción 7+3?", "reverso": "Citarabina en infusión continua 7 días más antraciclina 3 días; remisión completa en ~65%.", "ref": "nci-lma" },
+    { "id": "hema-leucemias-agudas-t05", "frente": "¿Dosis de citarabina en consolidación de LMA (GES 2025)?", "reverso": "Dosis intermedia (1-1,5 g/m²) por sobre dosis alta (2-3 g/m²): menos eventos adversos serios.", "ref": "ges2025" },
+    { "id": "hema-leucemias-agudas-t06", "frente": "¿LMA no apta para terapia intensiva (GES 2025)?", "reverso": "Venetoclax más azacitidina por sobre azacitidina sola.", "ref": "ges2025" },
+    { "id": "hema-leucemias-agudas-t07", "frente": "¿Qué agrega la guía GES 2025 en LLA CD20 positiva?", "reverso": "Rituximab más quimioterapia por sobre quimioterapia sola.", "ref": "ges2025" },
+    { "id": "hema-leucemias-agudas-t08", "frente": "¿Cuáles son las fases del tratamiento de la LLA?", "reverso": "Inducción, profilaxis del SNC y consolidación-mantención; en total 1,5 a 3 años.", "ref": "nci-lla" }
+  ]
+}

@@ -1,0 +1,868 @@
+{
+  "id": "hema-anemias-hemoliticas",
+  "especialidad": "Hematología",
+  "tema": "Anemias hemolíticas",
+  "orden": 2,
+  "fuentes": [
+    {
+      "id": "onko2026",
+      "sociedad": "DGHO (Onkopedia)",
+      "guia": "Autoimmunhämolytische Anämien (AIHA), guía Onkopedia de las sociedades de hematología y oncología de Alemania, Austria y Suiza (versión de junio de 2026; incorpora el Consenso Internacional de 2020)",
+      "anio": 2026,
+      "url": "https://www.onkopedia.com/de/onkopedia/guidelines/autoimmunhaemolytische-anaemien-aiha/@@guideline/html/index.html"
+    },
+    {
+      "id": "ash2025w",
+      "sociedad": "ASH (revisión del Programa Educativo)",
+      "guia": "Management of autoimmune hemolytic anemia (Fattizzo y Barcellini, Hematology Am Soc Hematol Educ Program 2025; autoras del Consenso Internacional de AHAI 2020)",
+      "anio": 2025,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891454/"
+    },
+    {
+      "id": "ash2025c",
+      "sociedad": "ASH (revisión del Programa Educativo)",
+      "guia": "Diagnosis and management of cold agglutinin disease (Berentsen, Hematology Am Soc Hematol Educ Program 2025)",
+      "anio": 2025,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891375/"
+    },
+    {
+      "id": "sev2023",
+      "sociedad": "Revisión (Front Immunol 2023; Mulder, Evers, Barcellini y cols.)",
+      "guia": "Severe autoimmune hemolytic anemia; epidemiology, clinical management, outcomes and knowledge gaps (Front Immunol 2023;14:1228142)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545865/"
+    },
+    {
+      "id": "ksh2022",
+      "sociedad": "Korean Society of Hematology (RBC Disorder Working Party)",
+      "guia": "Korean clinical practice guidelines for the diagnosis of hereditary hemolytic anemia (Blood Res 2022;57:86-94)",
+      "anio": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9242826/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La hemólisis es la destrucción prematura de los GR. En la extravascular, los macrófagos del bazo y del hígado fagocitan GR opsonizados y predomina el alza de bilirrubina no conjugada; en la intravascular, el complemento terminal lisa los GR en la circulación, con LDH muy alta, hemoglobinuria y, si es crónica, hemosiderinuria y ferropenia. Las causas se dividen en inmunes, con Coombs directo positivo (AHAI caliente por IgG, 60-70%; enfermedad por crioaglutininas por IgM, 20-25%; formas mixtas, hemoglobinuria paroxística a frigore, aloanticuerpos postransfusionales y fármacos), y no inmunes (membranopatías como la esferocitosis, enzimopatías como el déficit de G6PD, hemoglobinopatías, microangiopatías y HPN). En la AHAI caliente la IgG reacciona a 37 °C y los GR opsonizados se transforman en microesferocitos que el bazo destruye; cerca de la mitad es secundaria. En la enfermedad por crioaglutininas un clon B medular produce IgM monoclonal anti-I que activa el complemento clásico: los GR cargados de C3 se destruyen sobre todo en el hígado y la aglutinación con el frío causa acrocianosis.",
+      "esquema": [
+        "Autoanticuerpo IgG (caliente) o IgM (frío), aloanticuerpo, fármaco o defecto intrínseco del GR",
+        "Fagocitosis en bazo (IgG) o hígado (C3), o lisis por complemento terminal en la circulación",
+        "Anemia con reticulocitosis, bilirrubina no conjugada y LDH altas, haptoglobina baja; riesgo de trombosis e infecciones"
+      ],
+      "fuente": [
+        "onko2026",
+        "ash2025w",
+        "ash2025c"
+      ],
+      "seccion": "Onkopedia 2.1-2.3; ASH 2025 (AHAI): introducción y fisiopatología; ASH 2025 (EAC): patogenia"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Hemólisis: reticulocitos altos (en número absoluto), bilirrubina no conjugada y LDH elevadas y haptoglobina baja. Para diagnosticar AHAI se requieren estos marcadores más un Coombs directo positivo.",
+        "Confusores: bilirrubina alta en el síndrome de Gilbert, LDH alta por necrosis tisular, haptoglobina baja en hepatopatía o hipohaptoglobinemia congénita, y haptoglobina falsamente normal en inflamación grave (reactante de fase aguda).",
+        "La LDH predomina en la hemólisis intravascular y la bilirrubina no conjugada en la extravascular; hemoglobinuria en la intravascular grave.",
+        "Reticulocitopenia o reticulocitosis inadecuada en ~20% de los adultos con AHAI: son las formas más graves. Buscar también parvovirus B19 o mielosupresión.",
+        "El Coombs directo (DAT) monoespecífico es obligatorio: detecta anticuerpos o complemento unidos a los GR. El indirecto busca anticuerpos libres en el plasma (estudio pretransfusional).",
+        "AHAI caliente: DAT IgG, con C3d débil en ~1/3. Enfermedad por crioaglutininas: DAT C3d (IgG débil hasta en 20%). AHAI mixta: IgG y C3d fuertes más crioaglutininas.",
+        "DAT negativo en 5-10% de las AHAI (IgA, anticuerpos de baja afinidad o bajo el umbral). Falsos positivos tras IGIV, inmunoglobulina anti-D, globulina antitimocítica o daratumumab, y por aloanticuerpos tras transfusión (reacción hemolítica tardía).",
+        "Frotis: microesferocitos en la AHAI caliente, aglutinación en la enfermedad por crioaglutininas y esquistocitos si es una microangiopatía trombótica.",
+        "Enfermedad por crioaglutininas: hemólisis crónica, título de crioaglutininas ≥64 a 4 °C, DAT C3d y sin otra causa (salvo la gammapatía IgM). Un DAT negativo para C3 la descarta. IgM kappa monoclonal en >90%.",
+        "Síndrome por crioaglutininas secundario: Mycoplasma, VEB, SARS-CoV-2 o linfomas agresivos; inicio brusco y, si es infeccioso, autolimitado en 4-6 semanas.",
+        "Hemólisis con Coombs negativo: considerar causas congénitas (esferocitosis, déficit de G6PD) y adquiridas (microangiopatía, HPN) y, si se descartan, una AHAI Coombs negativa."
+      ],
+      "fuente": [
+        "ash2025w",
+        "onko2026",
+        "ash2025c"
+      ],
+      "seccion": "ASH 2025 (AHAI): Diagnosis; Onkopedia 4.1, 4.2, 4.5 y 4.8; ASH 2025 (EAC): Tabla 1"
+    },
+    "estudio": {
+      "puntos": [
+        "Toda AHAI caliente: buscar enfermedad autoinmune (ANA, FR, anticuerpos antifosfolípidos), inmunodeficiencia (inmunoglobulinas cuantitativas e inmunofijación) y enfermedad linfoproliferativa (frotis, citometría de flujo en sangre periférica, imagen por adenopatías o esplenomegalia).",
+        "Serologías útiles: Mycoplasma, VEB, CMV, VHB, VHC y VIH, además de ANA, ANCA y anticuerpos antifosfolípidos. TC de cuello, tórax y abdomen según el caso.",
+        "Estudio de médula ósea en toda enfermedad por crioaglutininas antes de tratar, y en la AHAI caliente o mixta si recae tras corticoides.",
+        "Enfermedad por crioaglutininas: título de crioaglutininas, EFP e inmunofijación, médula ósea con citometría de flujo e imagen para documentar el clon B.",
+        "Síndrome de Evans (AHAI más PTI o neutropenia autoinmune): en pacientes jóvenes estudiar inmunodeficiencia común variable o síndrome linfoproliferativo autoinmune.",
+        "Esferocitosis hereditaria: con historia familiar, esplenomegalia, esferocitos y CHCM alta no se necesitan más exámenes; si hay duda, test de unión de eosina-5-maleimida (EMA).",
+        "Déficit de G6PD: hemólisis aguda gatillada por fármacos, infecciones o habas; medir la actividad enzimática (puede salir falsamente normal con reticulocitosis o tras transfusión)."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Reticulocitos (absolutos)",
+            "Altos; respuesta inadecuada en ~20% de las AHAI del adulto"
+          ],
+          [
+            "Bilirrubina no conjugada, LDH, haptoglobina",
+            "Alta, alta y baja; LDH predomina en la hemólisis intravascular"
+          ],
+          [
+            "Frotis",
+            "Microesferocitos (caliente), aglutinación (crioaglutininas), esquistocitos (microangiopatía)"
+          ],
+          [
+            "Coombs directo monoespecífico",
+            "IgG ± C3d (caliente); C3d solo (crioaglutininas)"
+          ],
+          [
+            "Título de crioaglutininas",
+            "≥64 a 4 °C en la enfermedad por crioaglutininas"
+          ],
+          [
+            "EFP e inmunofijación",
+            "IgM kappa monoclonal en la enfermedad por crioaglutininas"
+          ],
+          [
+            "ANA, FR, antifosfolípidos, inmunoglobulinas",
+            "Causa secundaria de AHAI caliente (LES, inmunodeficiencia)"
+          ],
+          [
+            "Médula ósea",
+            "Crioaglutininas antes de tratar; caliente si recae tras corticoides"
+          ],
+          [
+            "Test EMA",
+            "Esferocitosis hereditaria con diagnóstico dudoso"
+          ],
+          [
+            "Actividad de G6PD",
+            "Hemólisis tras oxidantes, infección o habas"
+          ]
+        ]
+      },
+      "fuente": [
+        "onko2026",
+        "ksh2022"
+      ],
+      "seccion": "Onkopedia 4.3, 4.4.2 y Tabla 7; KSH 2022: Laboratory tests y Fig. 1"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Se trata la hemólisis sintomática; un Coombs positivo aislado no es indicación de tratamiento.",
+        "Soporte en toda hemólisis activa: ácido fólico 1-5 mg/día, B12 o hierro solo si hay déficit demostrado, y tromboprofilaxis con heparina de bajo peso molecular si la hemólisis es marcada y hay otros factores de riesgo (inmovilidad, obesidad, edad >70 años, cáncer, trombosis previa).",
+        "AHAI caliente, primera línea: prednisona 1 mg/kg/día (o equivalente) sin cambios por 2-3 semanas; responde >80%. Si responde (idealmente Hb >10 g/dL), descenso lento hasta suspender en 4-6 meses. Cerca de un tercio recae.",
+        "Agregar rituximab desde el inicio en formas graves: Hb <8 g/dL, necesidad de transfusión, subtipo IgA, trombosis o síndrome de Evans (Onkopedia). Pedir serología de VHB antes.",
+        "Formas graves: pulsos de metilprednisolona 250-1000 mg/día por 1-3 días; IGIV 0,4 g/kg/día por 5 días añadida a corticoides (no sirve sola); eritropoyetina si la reticulocitosis es inadecuada; plasmaféresis en casos con riesgo vital.",
+        "Segunda línea (recaída o falta de respuesta): rituximab 375 mg/m² semanal por 4 dosis o 1 g los días 1 y 15; respuesta ~80%, con mediana de 3-6 semanas.",
+        "Tercera línea: azatioprina, micofenolato, ciclofosfamida o ciclosporina; esplenectomía (respuesta 70-80%, desaconsejada sobre 65-70 años o en AHAI secundaria; vacunar antes contra neumococo, meningococo y Haemophilus); ensayos clínicos.",
+        "Transfusión: no retrasarla en anemia crítica. En la AHAI caliente las pruebas cruzadas salen incompatibles: elegir la unidad menos incompatible, Rh y Kell compatible, e iniciar corticoides de inmediato.",
+        "Enfermedad por crioaglutininas: protección del frío, tratar precozmente las infecciones y transfundir con calentador. Sin síntomas y con Hb >10-11 g/dL basta observar. Corticoides, azatioprina, ciclofosfamida y esplenectomía no son eficaces.",
+        "Enfermedad por crioaglutininas sintomática: si predomina la hemólisis, sutimlimab (anti-C1s, de uso crónico, con vacunas contra bacterias capsuladas); si predominan acrocianosis o Raynaud, rituximab, con bendamustina en pacientes jóvenes y en buena condición. Crisis grave: sutimlimab, eculizumab o plasmaféresis a 37 °C.",
+        "Síndrome por crioaglutininas secundario: tratar la causa y transfundir con las mismas precauciones; los corticoides no son útiles."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Confirmar hemólisis (reticulocitos, bilirrubina no conjugada, LDH, haptoglobina) y pedir Coombs directo monoespecífico"
+        },
+        {
+          "si": "DAT IgG (± C3d débil)",
+          "entonces": "AHAI caliente: buscar causa secundaria y dar prednisona 1 mg/kg/día, con rituximab si es grave",
+          "sino": "DAT C3d con crioaglutininas ≥64: enfermedad por crioaglutininas; DAT negativo: buscar causas no inmunes"
+        },
+        {
+          "si": "Respuesta a corticoides (Hb >10 g/dL)",
+          "entonces": "Descenso lento hasta suspender en 4-6 meses",
+          "sino": "Rituximab 375 mg/m² semanal por 4 dosis (descartar VHB)"
+        },
+        {
+          "paso": "Recaída o refractariedad tras rituximab: inmunosupresores, esplenectomía o ensayo clínico"
+        },
+        {
+          "paso": "Crioaglutininas sintomática: protección del frío; sutimlimab si predomina la hemólisis, rituximab ± bendamustina si predominan los síntomas circulatorios"
+        }
+      ],
+      "fuente": [
+        "onko2026",
+        "ash2025w",
+        "ash2025c"
+      ],
+      "seccion": "Onkopedia 5.1.1.1-5.1.1.5, 5.2.1-5.2.6, 5.3 y 6.1; ASH 2025 (AHAI): Treatment"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Respuesta: alza de Hb ≥2 g/dL o normalización, sin marcadores de hemólisis y sin transfusión en los últimos 7 días. Respuesta completa: Hb normal con bilirrubina, LDH, haptoglobina y reticulocitos normales; en crioaglutininas, además sin acrocianosis, sin clon B y sin IgM monoclonal.",
+        "Corticoides: evaluar respuesta tras 2-3 semanas a dosis plena. La recaída durante o tras el descenso, o la falta de respuesta, indican segunda línea. Refractaria: sin respuesta a al menos 3 líneas.",
+        "Trombosis en 11-20% de las AHAI: más con hemólisis activa, anemia grave, LDH alta o esplenectomía reciente.",
+        "Corticoides prolongados (≥7,5 mg de prednisona por ≥3 meses): calcio 1000 mg y vitamina D 1000 UI, y considerar bisfosfonato. IBP si hay riesgo de complicación digestiva. Profilaxis de Pneumocystis con >15-20 mg/día de prednisona por más de un mes.",
+        "Rituximab: riesgo de infecciones, hipogammaglobulinemia y reactivación de VHB.",
+        "Sutimlimab: la hemólisis recae 3-4 semanas después de suspenderlo; puede aparecer o empeorar la acrocianosis porque no actúa sobre la aglutinación.",
+        "Hemólisis extravascular crónica puede llevar a sobrecarga de hierro; la intravascular con hemoglobinuria, a ferropenia. El hierro se da solo con ferropenia demostrada."
+      ],
+      "fuente": [
+        "onko2026",
+        "ash2025c"
+      ],
+      "seccion": "Onkopedia 5 (criterios de respuesta), 6.2 y 7.1; ASH 2025 (EAC): complement-directed therapy"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "hema-anemias-hemoliticas-01",
+      "enunciado": "Hombre de 60 años con neumonía grave. Hb 7,8 g/dL, reticulocitos altos, bilirrubina no conjugada 2,9 mg/dL, LDH elevada y Coombs directo IgG positivo; la haptoglobina es normal. ¿Cuál es la interpretación más adecuada?",
+      "alternativas": [
+        {
+          "texto": "La haptoglobina normal descarta hemólisis",
+          "explicacion": "La haptoglobina es reactante de fase aguda y puede ser normal pese a hemólisis activa."
+        },
+        {
+          "texto": "El cuadro sugiere síndrome de Gilbert",
+          "explicacion": "Gilbert eleva la bilirrubina, pero no explica anemia, reticulocitosis, LDH alta ni Coombs positivo."
+        },
+        {
+          "texto": "La haptoglobina normal indica hemólisis intravascular",
+          "explicacion": "La hemólisis intravascular baja más la haptoglobina; su normalidad aquí se explica por la inflamación."
+        },
+        {
+          "texto": "Haptoglobina falsamente normal por la inflamación",
+          "explicacion": "Correcta. Con inflamación grave la haptoglobina sube como reactante de fase aguda."
+        },
+        {
+          "texto": "El Coombs es un falso positivo por la infección",
+          "explicacion": "Con anemia y marcadores de hemólisis, un DAT IgG positivo apoya una AHAI caliente."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ash2025w",
+        "seccion": "Diagnosis: hemolytic markers",
+        "respaldo": "Para diagnosticar AHAI se requieren DAT positivo y marcadores de hemólisis; la haptoglobina puede subir con inflamación grave por ser reactante de fase aguda y verse falsamente normal.",
+        "cita": "the haptoglobin level may increase in the setting of severe inflammation as it is an acute-phase reactant",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891454/"
+      },
+      "puntoClave": "Haptoglobina normal no descarta hemólisis si hay inflamación grave."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-02",
+      "enunciado": "En un paciente con hemólisis, ¿qué patrón de Coombs directo monoespecífico es típico de la enfermedad por crioaglutininas?",
+      "alternativas": [
+        {
+          "texto": "Positivo solo para C3d",
+          "explicacion": "Correcta. La IgM se desprende en el lavado, pero deja el complemento fijado; hasta 20% tiene además IgG débil."
+        },
+        {
+          "texto": "IgG fuerte sin complemento",
+          "explicacion": "Es el patrón de la AHAI caliente."
+        },
+        {
+          "texto": "IgA aislada",
+          "explicacion": "Es una forma atípica de AHAI caliente, que suele dar DAT estándar negativo."
+        },
+        {
+          "texto": "Negativo para C3 con crioaglutininas en título alto",
+          "explicacion": "Un DAT negativo para C3 descarta la enfermedad y el síndrome por crioaglutininas."
+        },
+        {
+          "texto": "IgG y C3d fuertes con anticuerpo caliente libre en el suero",
+          "explicacion": "Junto con crioaglutininas, corresponde a una AHAI mixta."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ash2025c",
+        "seccion": "Diagnosis (Tabla 1)",
+        "respaldo": "El DAT monoespecífico es obligatorio y en la enfermedad por crioaglutininas suele ser positivo solo para C3d, con IgG débil hasta en 20%; un DAT negativo para C3 la descarta.",
+        "cita": "Monospecific DAT is mandatory and is usually positive for C3(d) only",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891375/"
+      },
+      "puntoClave": "Crioaglutininas: Coombs directo C3d; si C3 es negativo, se descarta."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-03",
+      "enunciado": "Mujer de 66 años con AHAI caliente recién diagnosticada. ¿Qué estudio de causa secundaria corresponde?",
+      "alternativas": [
+        {
+          "texto": "Solo ANA, por el predominio en mujeres",
+          "explicacion": "La búsqueda es más amplia: autoinmunidad, inmunodeficiencia y linfoproliferación."
+        },
+        {
+          "texto": "Mielograma de inmediato en todos los casos",
+          "explicacion": "En la AHAI caliente la médula se recomienda en recaída o refractariedad a la primera línea; en la enfermedad por crioaglutininas se estudia antes de tratar."
+        },
+        {
+          "texto": "Autoinmunidad, inmunoglobulinas e inmunofijación, y linfoproliferación",
+          "explicacion": "Correcta. Cerca de la mitad es secundaria, sobre todo a LLC, LES e inmunodeficiencia común variable."
+        },
+        {
+          "texto": "PET-CT y biopsia ganglionar en todos los pacientes, aunque no tengan adenopatías",
+          "explicacion": "La imagen se indica según hallazgos; la biopsia solo si hay adenopatías."
+        },
+        {
+          "texto": "Solo serología de Mycoplasma",
+          "explicacion": "Mycoplasma se asocia al síndrome por crioaglutininas, no a la AHAI caliente."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ash2025w",
+        "seccion": "Diagnosis (secondary forms)",
+        "respaldo": "La revisión ASH indica buscar autoinmunidad (ANA, anti-DNA, anti-ENA, anticoagulante lúpico, anticardiolipina, anti-β2 glicoproteína), inmunodeficiencia (IgG, IgA, IgM, subpoblaciones linfocitarias) e infecciones, con imagen; la médula se reserva para recaída o refractariedad. Onkopedia 2026 (Tabla 7) pide en toda AHAI caliente ANA, FR, antifosfolípidos, inmunoglobulinas con inmunofijación y búsqueda de linfoproliferación.",
+        "cita": "include screening for autoimmune (antinuclear antibody, anti-DNA, anti-extractable nuclear antigen, lupus-like anti-coagulant, anti-cardiolipin, anti-beta2 glycoprotein), immunodeficiency",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891454/"
+      },
+      "puntoClave": "AHAI caliente: buscar autoinmunidad, inmunodeficiencia y linfoproliferación (la mitad es secundaria)."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-04",
+      "enunciado": "Hombre de 45 años con AHAI caliente primaria (Hb inicial 8,6 g/dL) que responde a prednisona 1 mg/kg/día, con Hb de 11,2 g/dL a las 3 semanas. Según la revisión ASH 2025, ¿cómo se continúa?",
+      "alternativas": [
+        {
+          "texto": "Suspender la prednisona en 1 semana",
+          "explicacion": "La suspensión rápida favorece la recaída; el descenso es lento."
+        },
+        {
+          "texto": "Mantener 1 mg/kg/día sin cambios durante 6 meses",
+          "explicacion": "La dosis plena se mantiene solo unas semanas; luego se desciende para limitar la toxicidad."
+        },
+        {
+          "texto": "Agregar azatioprina de rutina",
+          "explicacion": "Los inmunosupresores clásicos son de líneas posteriores o ahorradores de corticoides en casos seleccionados."
+        },
+        {
+          "texto": "Esplenectomía para prevenir recaídas",
+          "explicacion": "Hoy se reserva para líneas posteriores."
+        },
+        {
+          "texto": "Descenso lento hasta suspender en 4-6 meses",
+          "explicacion": "Correcta. Con respuesta (idealmente Hb >10 g/dL) se desciende lentamente; las formas leves pueden acortarlo."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ash2025w",
+        "seccion": "Treatment: first line",
+        "respaldo": "La prednisona 1 mg/kg/día induce respuesta en más de 80% en 2-3 semanas; en quienes responden (idealmente Hb >10 g/dL) se indica descenso lento y suspensión en 4 a 6 meses con control estrecho.",
+        "cita": "a slow tapering and discontinuation over 4 to 6 months is indicated, provided close monitoring",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891454/"
+      },
+      "puntoClave": "AHAI caliente que responde: descenso lento de prednisona en 4-6 meses."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-05",
+      "enunciado": "Mujer de 50 años con AHAI caliente primaria que recae al bajar la prednisona a 10 mg/día. Según la revisión ASH 2025, ¿cuál es la segunda línea preferida?",
+      "alternativas": [
+        {
+          "texto": "Esplenectomía laparoscópica programada",
+          "explicacion": "Fue la segunda línea clásica, pero se desplazó a líneas posteriores por el riesgo infeccioso y trombótico."
+        },
+        {
+          "texto": "Rituximab 375 mg/m² semanal por 4 dosis",
+          "explicacion": "Correcta. Eficacia ~80%, con respuesta en 3-6 semanas y duración de ~2 años."
+        },
+        {
+          "texto": "Ciclofosfamida",
+          "explicacion": "Los inmunosupresores clásicos (eficacia 40-60%) quedan para cuando el rituximab falla o no está disponible."
+        },
+        {
+          "texto": "IGIV mensual como monoterapia de mantención",
+          "explicacion": "La IGIV no es eficaz sola; se agrega a los corticoides."
+        },
+        {
+          "texto": "Sutimlimab",
+          "explicacion": "Es un anti-C1s indicado en la enfermedad por crioaglutininas, no en la AHAI caliente."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ash2025w",
+        "seccion": "Treatment: second line",
+        "respaldo": "El rituximab 375 mg/m² semanal por 4 dosis es la segunda línea preferida, con eficacia ~80%, mediana de respuesta de 3-6 semanas y duración de ~2 años.",
+        "cita": "has become the preferred second-line treatment, with efficacy in approximately 80% of patients",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891454/"
+      },
+      "puntoClave": "AHAI caliente recaída o refractaria a corticoides: rituximab."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-06",
+      "enunciado": "Hombre de 72 años con enfermedad por crioaglutininas, Hb 8,9 g/dL y fatiga marcada. ¿Cuál afirmación sobre su tratamiento es correcta?",
+      "alternativas": [
+        {
+          "texto": "Prednisona 1 mg/kg/día es la primera línea",
+          "explicacion": "Los corticoides no son eficaces en la enfermedad por crioaglutininas."
+        },
+        {
+          "texto": "La esplenectomía es eficaz porque los GR se destruyen en el bazo",
+          "explicacion": "Los GR cargados de complemento se destruyen sobre todo en el hígado."
+        },
+        {
+          "texto": "La azatioprina sirve como ahorrador de corticoides",
+          "explicacion": "La azatioprina tampoco es eficaz en esta enfermedad."
+        },
+        {
+          "texto": "Corticoides, inmunosupresores y esplenectomía no son eficaces",
+          "explicacion": "Correcta. Se usan terapias contra el complemento o contra el clon B."
+        },
+        {
+          "texto": "Se puede transfundir sin calentador si la Hb es baja",
+          "explicacion": "La guía indica transfundir idealmente con calentador de sangre."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ash2025c",
+        "seccion": "Management",
+        "respaldo": "Un estudio observacional reciente confirma la falta de efecto de los corticoides (en dosis aceptables) y de la esplenectomía en la enfermedad por crioaglutininas. Onkopedia 2026 (5.2.3) agrega que azatioprina y ciclofosfamida tampoco son eficaces, porque los GR cargados de complemento se destruyen sobre todo en el hígado.",
+        "cita": "A recent observational study confirms the lack of effect of corticosteroids (at least in acceptable doses) or splenectomy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891375/"
+      },
+      "puntoClave": "Crioaglutininas: ni corticoides ni esplenectomía (destrucción hepática)."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-07",
+      "enunciado": "Mujer de 38 años con AHAI caliente, Hb 4,9 g/dL, angina y taquicardia. El banco de sangre informa que todas las unidades son incompatibles en la prueba cruzada. ¿Qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "No transfundir hasta encontrar una unidad compatible",
+          "explicacion": "El autoanticuerpo reacciona con todos los GR; esperar una unidad compatible retrasa una transfusión vital."
+        },
+        {
+          "texto": "Diferir la transfusión hasta completar 72 h de corticoides en dosis altas",
+          "explicacion": "Las transfusiones vitales no se retrasan."
+        },
+        {
+          "texto": "Transfundir la unidad menos incompatible e iniciar corticoides",
+          "explicacion": "Correcta. Con anemia crítica se transfunde y se inician corticoides de inmediato."
+        },
+        {
+          "texto": "Transfusión masiva hasta Hb 10 g/dL",
+          "explicacion": "La guía recomienda evitar las transfusiones masivas."
+        },
+        {
+          "texto": "Plasmaféresis antes de cualquier transfusión",
+          "explicacion": "La plasmaféresis es una opción de rescate en formas muy graves, no un requisito para transfundir."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "sev2023",
+        "seccion": "Supportive care: transfusion",
+        "respaldo": "En indicaciones vitales (anemia <6 g/dL, riesgo cardiovascular) la transfusión no debe negarse y, con síntomas de hipoxemia, se da sin demora aunque el estudio pretransfusional esté incompleto; las unidades se eligen Rh y K compatibles y, si son incompatibles, conviene iniciar corticoides antes de la primera unidad. Onkopedia 2026 (6.1) indica elegir la unidad menos incompatible y evitar transfusiones masivas.",
+        "cita": "for vital indications (severe anemia < 6g/dl, cardiovascular risk factors) blood transfusions should not be withheld",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545865/"
+      },
+      "puntoClave": "AHAI con anemia crítica: transfundir la unidad menos incompatible y no retrasar."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-08",
+      "enunciado": "Hombre de 24 años, previamente sano, presenta palidez, ictericia, dolor lumbar y orina rojo-pardo 2 días después de comer habas. Coombs directo negativo. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        {
+          "texto": "Esferocitosis hereditaria",
+          "explicacion": "Suele ser hemólisis crónica con esplenomegalia y esferocitos, sin un gatillo oxidativo."
+        },
+        {
+          "texto": "AHAI caliente",
+          "explicacion": "El Coombs directo negativo la hace poco probable."
+        },
+        {
+          "texto": "Enfermedad por crioaglutininas",
+          "explicacion": "Afecta a adultos mayores y da Coombs C3d positivo."
+        },
+        {
+          "texto": "Talasemia beta menor",
+          "explicacion": "Da microcitosis con anemia leve, no crisis hemolíticas agudas."
+        },
+        {
+          "texto": "Déficit de G6PD",
+          "explicacion": "Correcta. Hemólisis aguda gatillada por oxidantes, infecciones o habas, con dolor lumbar y orina oscura."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ksh2022",
+        "seccion": "Clinical presentation (enzymopathies)",
+        "respaldo": "Tras la infancia, la mayoría con déficit de G6PD no tiene anemia basal; la hemólisis aguda se gatilla por fármacos, infecciones o habas, con palidez, ictericia, dolor lumbar y orina rojo-pardo.",
+        "cita": "hemolysis is triggered by oxidative stressors including medication, infections or fava beans",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9242826/"
+      },
+      "puntoClave": "Hemólisis aguda tras habas, fármaco o infección con Coombs negativo: déficit de G6PD."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 58 años, derivada desde el consultorio por anemia e ictericia leve de 3 semanas. Sin fármacos nuevos ni antecedentes familiares. Esplenomegalia leve, sin adenopatías. Hb 8,2 g/dL, VCM 104 fL, reticulocitos 9%, bilirrubina no conjugada 3,1 mg/dL, LDH 1,8 veces el valor normal y haptoglobina indetectable. Frotis con microesferocitos. ¿Qué examen solicita para confirmar el diagnóstico?",
+      "alternativas": [
+        {
+          "texto": "Test de eosina-5-maleimida (EMA)",
+          "explicacion": "Sirve para esferocitosis hereditaria, poco probable en un cuadro nuevo a los 58 años sin historia familiar."
+        },
+        {
+          "texto": "Coombs directo monoespecífico",
+          "explicacion": "Correcta. Hemólisis adquirida con microesferocitos sugiere AHAI caliente; el DAT es la piedra angular."
+        },
+        {
+          "texto": "Citometría de flujo para HPN",
+          "explicacion": "La HPN da hemólisis intravascular Coombs negativo; primero se descarta la causa inmune."
+        },
+        {
+          "texto": "Actividad de G6PD",
+          "explicacion": "No hay gatillo oxidativo y los microesferocitos orientan a hemólisis inmune."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ash2025w",
+        "seccion": "Diagnosis",
+        "respaldo": "El Coombs directo, hecho con antisueros monoespecíficos (anti-IgG, anti-IgM, anti-IgA y anti-complemento), es la piedra angular del diagnóstico de AHAI.",
+        "cita": "The diagnostic cornerstone is the direct antiglobulin test (DAT) or Coombs test, which should be performed with monospecific antisera",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891454/"
+      },
+      "puntoClave": "Hemólisis adquirida con microesferocitos: Coombs directo monoespecífico."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 71 años con AHAI caliente primaria (Coombs IgG positivo, estudio de causa secundaria negativo). Inició prednisona 1 mg/kg/día. Al séptimo día la Hb es 6,8 g/dL, ha requerido 3 unidades de GR y la LDH sigue 3 veces sobre el valor normal. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Ácido fólico y control en 3 semanas",
+          "explicacion": "El folato es solo soporte; una AHAI grave sin respuesta a corticoides necesita más tratamiento."
+        },
+        {
+          "texto": "Esplenectomía de urgencia en esta hospitalización",
+          "explicacion": "Es una opción de rescate en refractarios y se desaconseja sobre 65-70 años."
+        },
+        {
+          "texto": "Azatioprina 2 mg/kg/día",
+          "explicacion": "Los inmunosupresores clásicos son de tercera línea y de acción lenta."
+        },
+        {
+          "texto": "Rituximab y tromboprofilaxis con HBPM",
+          "explicacion": "Correcta. AHAI grave sin respuesta a corticoides en la primera semana: rituximab precoz; la hemólisis marcada y la edad >70 años indican tromboprofilaxis."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "sev2023",
+        "seccion": "Therapeutic strategies",
+        "respaldo": "Se recomienda rituximab precoz en las formas graves de AHAI caliente y por crioaglutininas que no responden a corticoides (dentro de 1 semana). La revisión ASH 2025 aconseja tromboprofilaxis con heparina de bajo peso molecular con hemólisis marcada y otros factores de riesgo, como edad >70 años. Onkopedia 2026 (5.1.1.1) agrega rituximab desde el inicio con Hb <8 g/dL, transfusión, subtipo IgA, trombosis o Evans.",
+        "cita": "Early administration of rituximab is recommended in severe cases of CAD and wAIHA unresponsive to steroids",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10545865/"
+      },
+      "puntoClave": "AHAI caliente grave sin respuesta a corticoides en 1 semana: rituximab precoz más tromboprofilaxis."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 69 años con acrocianosis de los dedos en invierno y fatiga de 1 año. Sin adenopatías ni esplenomegalia. Hb 9,1 g/dL, VCM 118 fL, reticulocitos altos, bilirrubina no conjugada 2,6 mg/dL y haptoglobina indetectable. Coombs directo positivo solo para C3d, crioaglutininas con título 2048 y EFP con componente monoclonal IgM kappa. El diagnóstico más probable es:",
+      "alternativas": [
+        {
+          "texto": "Enfermedad por crioaglutininas",
+          "explicacion": "Correcta. Hemólisis crónica, DAT C3d, título ≥64, IgM kappa monoclonal y acrocianosis; el VCM alto puede ser artefacto por aglutinación."
+        },
+        {
+          "texto": "AHAI caliente secundaria a LLC",
+          "explicacion": "La AHAI caliente da DAT IgG y no explica las crioaglutininas en título alto."
+        },
+        {
+          "texto": "Hemoglobinuria paroxística a frigore",
+          "explicacion": "Se debe a anticuerpos bifásicos de Donath-Landsteiner con crisis de hemoglobinuria, no a IgM monoclonal."
+        },
+        {
+          "texto": "Síndrome por crioaglutininas por Mycoplasma",
+          "explicacion": "Es agudo y autolimitado, con anticuerpos policlonales; aquí la evolución es de 1 año con IgM monoclonal."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ash2025c",
+        "seccion": "Introducción y diagnóstico",
+        "respaldo": "En la enfermedad por crioaglutininas los autoanticuerpos son crioaglutininas monoclonales, casi siempre IgM kappa anti-I, producidas por un clon B medular; se distingue del síndrome secundario a infecciones o linfomas.",
+        "cita": "The autoantibodies in CAD are monoclonal CA, usually of the IgMκ class and with anti-I specificity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891375/"
+      },
+      "puntoClave": "Hemólisis crónica con DAT C3d, crioaglutininas ≥64 e IgM kappa monoclonal: enfermedad por crioaglutininas."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 74 años con enfermedad por crioaglutininas confirmada (IgM kappa, infiltrado linfoide B medular de 6%). Hb 7,8 g/dL, transfusión cada 4 semanas y fatiga invalidante; acrocianosis leve solo con frío intenso. Ya usa guantes y evita el frío. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Prednisona 1 mg/kg/día",
+          "explicacion": "Los corticoides no son eficaces en la enfermedad por crioaglutininas."
+        },
+        {
+          "texto": "Esplenectomía",
+          "explicacion": "No es eficaz: la destrucción ocurre sobre todo en el hígado."
+        },
+        {
+          "texto": "Sutimlimab y vacunas contra capsulados",
+          "explicacion": "Correcta. Predomina la hemólisis con anemia, transfusiones y fatiga, con síntomas circulatorios mínimos: corresponde una terapia dirigida al complemento."
+        },
+        {
+          "texto": "Observación y transfusiones según necesidad",
+          "explicacion": "La observación sirve sin síntomas y con Hb >10-11 g/dL; esta paciente es sintomática y dependiente de transfusiones."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ash2025c",
+        "seccion": "Clinical phenotypes and treatment algorithm (Figura 6)",
+        "respaldo": "El fenotipo clínico (hemólisis predominante o síntomas circulatorios predominantes) guía la elección entre terapia dirigida al complemento (sutimlimab) y terapia dirigida al clon B (rituximab ± bendamustina); los inhibidores del complemento no mejoran los síntomas circulatorios. Onkopedia 2026 (5.2.3) indica sutimlimab en la forma sintomática con hemólisis, anemia, transfusiones y fatiga, con vacunas contra bacterias capsuladas.",
+        "cita": "provides a guide for selecting complement-directed vs B-cell–directed therapy in individual patients",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891375/"
+      },
+      "puntoClave": "Crioaglutininas con hemólisis predominante: sutimlimab; con síntomas circulatorios predominantes: rituximab."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "hema-anemias-hemoliticas-e01",
+      "tipo": "vf",
+      "afirmacion": "En la AHAI caliente, alrededor de la mitad de los casos es secundaria (linfoproliferativos, enfermedades autoinmunes, inmunodeficiencias o fármacos).",
+      "verdadero": true,
+      "explicacion": "Por eso toda AHAI caliente exige buscar una causa subyacente.",
+      "fuente": {
+        "ref": "ash2025w",
+        "seccion": "Introducción",
+        "respaldo": "Cerca de 50% de las AHAI calientes son primarias y el resto secundarias a infecciones, linfoproliferativos, autoinmunidad, inmunodeficiencias congénitas, trasplante o fármacos.",
+        "cita": "Approximately 50% of wAIHA are primary, whereas the remainder are secondary to various conditions",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891454/"
+      },
+      "puntoClave": "AHAI caliente: ~50% secundaria."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-e02",
+      "tipo": "vf",
+      "afirmacion": "Un Coombs directo negativo para C3 es compatible con enfermedad por crioaglutininas si el título de crioaglutininas es alto.",
+      "verdadero": false,
+      "explicacion": "Falsa. Un DAT negativo para C3 descarta la enfermedad y el síndrome por crioaglutininas, cualquiera sea el título.",
+      "fuente": {
+        "ref": "ash2025c",
+        "seccion": "Diagnosis",
+        "respaldo": "Un DAT negativo para C3 descarta la enfermedad por crioaglutininas y el síndrome por crioaglutininas.",
+        "cita": "A negative DAT for C3 rules out CAD and CAS",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891375/"
+      },
+      "puntoClave": "Sin C3d en el Coombs directo no hay enfermedad por crioaglutininas."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-e03",
+      "tipo": "vf",
+      "afirmacion": "La hemólisis extravascular se marca sobre todo por bilirrubina no conjugada elevada y suele ser menos grave que la intravascular.",
+      "verdadero": true,
+      "explicacion": "La intravascular se marca más por la LDH y destruye muchos más GR por hora.",
+      "fuente": {
+        "ref": "ash2025w",
+        "seccion": "Treatment: pathogenic mechanisms",
+        "respaldo": "La hemólisis extravascular se marca por bilirrubina no conjugada elevada y es menos grave que la intravascular, que se marca principalmente por LDH elevada.",
+        "cita": "EVH is usually marked by increased unconjugated bilirubin and is less severe than intravascular hemolysis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891454/"
+      },
+      "puntoClave": "Extravascular: bilirrubina no conjugada; intravascular: LDH y hemoglobinuria."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-e04",
+      "tipo": "vf",
+      "afirmacion": "La IGIV en monoterapia es eficaz en la AHAI caliente y puede reemplazar a los corticoides.",
+      "verdadero": false,
+      "explicacion": "Falsa. La IGIV (0,4 g/kg/día por 5 días) se agrega a los corticoides; sola en general no es eficaz.",
+      "fuente": {
+        "ref": "ash2025w",
+        "seccion": "Treatment: first line",
+        "respaldo": "La IGIV 0,4 g/kg/día por 5 días puede agregarse a los corticoides, pero en general no es eficaz sola; se indica sobre todo con inmunodeficiencia, infección o embarazo.",
+        "cita": "IVIG (0.4  g/kg/day for 5 days) may be added to steroids (they are not generally effective alone)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891454/"
+      },
+      "puntoClave": "IGIV en AHAI caliente: solo asociada a corticoides."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-e05",
+      "tipo": "cifra",
+      "texto": "Para el diagnóstico de enfermedad por crioaglutininas se exige un título de crioaglutininas de al menos ___.",
+      "correcta": "64",
+      "distractores": [
+        "16",
+        "256",
+        "1024"
+      ],
+      "explicacion": "Es el corte de la mayoría de la literatura, aunque la evidencia para ese valor exacto es débil; ante duda ayuda la amplitud térmica.",
+      "fuente": {
+        "ref": "ash2025c",
+        "seccion": "Diagnosis (Tabla 1)",
+        "respaldo": "Según la mayoría de la literatura se requiere un título de crioaglutininas ≥64 para el diagnóstico.",
+        "cita": "a CA titer of greater than or equal to 64 is required for CAD diagnosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891375/"
+      },
+      "puntoClave": "Crioaglutininas: título ≥64 a 4 °C."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-e06",
+      "tipo": "cifra",
+      "texto": "La dosis inicial de prednisona en la AHAI caliente es ___ mg/kg/día.",
+      "correcta": "1",
+      "distractores": [
+        "0,5",
+        "2",
+        "0,25"
+      ],
+      "explicacion": "Induce respuesta en más de 80% en 2-3 semanas.",
+      "fuente": {
+        "ref": "ash2025w",
+        "seccion": "Treatment: first line",
+        "respaldo": "Prednisona 1 mg/kg/día, o dosis equivalentes de metilprednisolona, induce respuesta en más de 80% de los casos.",
+        "cita": "Prednisone 1  mg/ kg/day (or equivalent [methyl]prednisolone doses) induces a response in more than 80% of cases",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891454/"
+      },
+      "puntoClave": "AHAI caliente: prednisona 1 mg/kg/día, respuesta >80%."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-e07",
+      "tipo": "cifra",
+      "texto": "La reticulocitopenia o reticulocitosis inadecuada aparece en cerca de ___% de los adultos con AHAI.",
+      "correcta": "20",
+      "distractores": [
+        "5",
+        "50",
+        "80"
+      ],
+      "explicacion": "Hasta 40% en niños; explica las formas más graves y puede justificar eritropoyetina.",
+      "fuente": {
+        "ref": "ash2025w",
+        "seccion": "Diagnosis: hemolytic markers",
+        "respaldo": "La reticulocitopenia o reticulocitosis inadecuada se reporta en ~20% de los adultos y hasta 40% de los niños con AHAI, y se asocia a las formas más graves.",
+        "cita": "reticulocytopenia/inadequate reticulocytosis is reported in approximately 20% of adults and up to 40% of children",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891454/"
+      },
+      "puntoClave": "AHAI con reticulocitos inadecuados (~20%): forma más grave."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada resultado serológico con el diagnóstico que sugiere.",
+      "pares": [
+        [
+          "DAT IgG con C3d débil",
+          "AHAI caliente"
+        ],
+        [
+          "DAT C3d y crioaglutininas ≥64",
+          "Enfermedad por crioaglutininas"
+        ],
+        [
+          "IgG y C3d fuertes, crioaglutininas",
+          "AHAI mixta"
+        ],
+        [
+          "DAT negativo, esferocitos y CHCM alta",
+          "Esferocitosis hereditaria"
+        ]
+      ],
+      "explicacion": "El patrón del Coombs monoespecífico define el tipo de AHAI; con DAT negativo se piensa en causas no inmunes.",
+      "fuente": {
+        "ref": "ash2025w",
+        "seccion": "Diagnosis",
+        "respaldo": "En la AHAI caliente el DAT detecta IgG sobre los GR y en ~1/3 una positividad débil para complemento; la enfermedad por crioaglutininas da C3d, y la mixta IgG y C3d con crioaglutininas.",
+        "cita": "In wAIHA, the DAT detects IgG autoantibody on the patient's erythrocytes",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891454/"
+      },
+      "puntoClave": "IgG = caliente; C3d = crioaglutininas; ambos fuertes con crioaglutininas = mixta."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada hallazgo con el examen que corresponde pedir.",
+      "pares": [
+        [
+          "Esferocitos con diagnóstico dudoso",
+          "Test de unión EMA"
+        ],
+        [
+          "Hemólisis aguda tras comer habas",
+          "Actividad de G6PD"
+        ],
+        [
+          "Crioaglutininas antes de tratar",
+          "Biopsia de médula ósea"
+        ],
+        [
+          "Esquistocitos en el frotis",
+          "Estudio de microangiopatía trombótica"
+        ]
+      ],
+      "explicacion": "El frotis y el contexto clínico orientan el examen confirmatorio.",
+      "fuente": {
+        "ref": "ksh2022",
+        "seccion": "Conclusion y Fig. 1",
+        "respaldo": "Si hay esferocitos u otros rasgos de membranopatía se pide primero el test EMA; si el frotis no es concluyente, estudio enzimático o genético.",
+        "cita": "If spherocytes or other features of membranopathy are present, the EMA-binding test should be performed first",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9242826/"
+      },
+      "puntoClave": "Esferocitos dudosos: EMA; gatillo oxidativo: G6PD; esquistocitos: microangiopatía."
+    },
+    {
+      "id": "hema-anemias-hemoliticas-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena las líneas de tratamiento de la AHAI caliente primaria.",
+      "pasos": [
+        "Prednisona 1 mg/kg/día (más rituximab si es grave)",
+        "Descenso lento de corticoides si hay respuesta",
+        "Rituximab ante recaída o falta de respuesta",
+        "Inmunosupresores, esplenectomía o ensayo clínico"
+      ],
+      "explicacion": "Corticoides primero; la recaída al descender o la falta de respuesta llevan a rituximab, y luego a tercera línea.",
+      "fuente": {
+        "ref": "ash2025w",
+        "seccion": "Treatment: second and further lines",
+        "respaldo": "Los corticoides son la primera línea; ante falta de respuesta o recaída, rituximab es la segunda línea preferida; los inmunosupresores clásicos se usan cuando la esplenectomía no es factible o el rituximab es ineficaz o no está disponible. Onkopedia 2026 (5.1.1.2) define la recaída al descender o la falta de respuesta como indicación de segunda línea.",
+        "cita": "They are used when splenectomy is not feasible or was declined, rituximab is ineffective, contraindicated, or unavailable",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12891454/"
+      },
+      "puntoClave": "AHAI caliente: corticoides, luego rituximab, luego inmunosupresores o esplenectomía."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "hema-anemias-hemoliticas-t01",
+      "frente": "¿Frecuencia de AHAI caliente y por crioaglutininas?",
+      "reverso": "Caliente 60-70%; crioaglutininas 20-25%; mixtas y hemoglobinuria paroxística a frigore 5-10%.",
+      "ref": "ash2025w"
+    },
+    {
+      "id": "hema-anemias-hemoliticas-t02",
+      "frente": "¿Qué detecta el Coombs indirecto?",
+      "reverso": "Anticuerpos libres en el plasma (estudio pretransfusional); el directo, los unidos a los GR.",
+      "ref": "onko2026"
+    },
+    {
+      "id": "hema-anemias-hemoliticas-t03",
+      "frente": "¿Por qué la esplenectomía no sirve en crioaglutininas?",
+      "reverso": "Los GR cargados de complemento se destruyen sobre todo en el hígado.",
+      "ref": "onko2026"
+    },
+    {
+      "id": "hema-anemias-hemoliticas-t04",
+      "frente": "¿Cuándo estudiar médula ósea en AHAI?",
+      "reverso": "En toda enfermedad por crioaglutininas antes de tratar; en caliente o mixta si recae tras corticoides.",
+      "ref": "onko2026"
+    },
+    {
+      "id": "hema-anemias-hemoliticas-t05",
+      "frente": "¿Frecuencia de trombosis en AHAI?",
+      "reverso": "11-20%; mayor con hemólisis activa, LDH alta y esplenectomía reciente.",
+      "ref": "onko2026"
+    },
+    {
+      "id": "hema-anemias-hemoliticas-t06",
+      "frente": "¿Qué es el síndrome de Evans?",
+      "reverso": "AHAI más PTI o neutropenia autoinmune; en jóvenes, estudiar inmunodeficiencia común variable o síndrome linfoproliferativo autoinmune.",
+      "ref": "onko2026"
+    },
+    {
+      "id": "hema-anemias-hemoliticas-t07",
+      "frente": "¿Qué serología pedir antes de rituximab?",
+      "reverso": "Hepatitis B, con profilaxis de reactivación si corresponde.",
+      "ref": "onko2026"
+    },
+    {
+      "id": "hema-anemias-hemoliticas-t08",
+      "frente": "¿Causas del síndrome por crioaglutininas secundario?",
+      "reverso": "Mycoplasma, VEB, SARS-CoV-2, otras infecciones, linfomas agresivos y LES.",
+      "ref": "onko2026"
+    }
+  ]
+}

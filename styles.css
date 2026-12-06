@@ -538,3 +538,8 @@ details.fallada[open] .txt-fallada { display: block; }
 
 .acceso-prueba { margin-top: 18px; flex-direction: column; gap: 2px; min-height: 72px; }
 .acceso-prueba small { font-weight: 400; font-size: 15px; color: var(--tenue); }
+
+.acciones-esp { display: flex; flex-direction: column; gap: 10px; margin-top: 16px; }
+.acciones-esp .btn.primario { flex-direction: column; gap: 2px; min-height: 72px; }
+.acciones-esp .btn.primario small { font-weight: 400; font-size: 15px; opacity: 0.85; }
+.acciones-esp .acceso-prueba { margin-top: 0; }

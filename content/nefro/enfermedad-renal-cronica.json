@@ -1,0 +1,823 @@
+{
+  "id": "nefro-enfermedad-renal-cronica",
+  "especialidad": "Nefrología",
+  "tema": "Enfermedad renal crónica",
+  "orden": 1,
+  "fuentes": [
+    {
+      "id": "kdigo2024",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (Kidney Int 2024;105(4S):S117-S314)",
+      "anio": 2024,
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+    },
+    {
+      "id": "minsal2018",
+      "sociedad": "MINSAL (Chile)",
+      "guia": "Guía de Práctica Clínica GES Prevención de la progresión de la enfermedad renal crónica (problema de salud AUGE N° 64)",
+      "anio": 2018,
+      "url": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/prevencion-de-la-progresion-de-la-enfermedad-renal-cronica/recomendaciones/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La ERC se define por alteraciones de la estructura o de la función renal que persisten al menos 3 meses y tienen consecuencias para la salud. Se clasifica por causa, categoría de VFG (G1-G5) y categoría de albuminuria (A1-A3), el sistema CGA: el riesgo de falla renal, eventos cardiovasculares, muerte y otras complicaciones aumenta tanto al bajar la VFG como al subir la albuminuria, y por eso se representa en un mapa de calor. Los factores de riesgo más comunes son HTA, diabetes, enfermedad cardiovascular (incluida la IC) y AKI o AKD previa; otros son enfermedades multisistémicas (LES, vasculitis, VIH), nefrotóxicos, litiasis recurrente, uropatía estructural, antecedente familiar o genético y preeclampsia. La caída de la VFG y la albuminuria suelen ser silentes y solo se detectan con exámenes. Al progresar aparecen anemia, alteraciones del metabolismo mineral y óseo, acidosis metabólica e hiperkalemia, y crece el riesgo cardiovascular; el tratamiento busca frenar la progresión y reducir ese riesgo.",
+      "esquema": [
+        "Daño renal por HTA, diabetes, enfermedad cardiovascular, AKI previa, enfermedades sistémicas, nefrotóxicos o causas genéticas",
+        "VFG <60 mL/min/1,73 m² o marcadores de daño (albuminuria, sedimento, imagen) por ≥3 meses; riesgo según G y A",
+        "Progresión a falla renal, complicaciones (anemia, CKD-MBD, acidosis, hiperkalemia) y mayor riesgo cardiovascular"
+      ],
+      "fuente": "kdigo2024",
+      "seccion": "Introducción (definición y clasificación, Tablas 1-3) y Tabla 5 (factores de riesgo)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "ERC: cualquiera de estos por ≥3 meses: VFG <60 mL/min/1,73 m² (G3a-G5) o ≥1 marcador de daño: albuminuria (RAC ≥30 mg/g), alteraciones del sedimento urinario, hematuria persistente, alteraciones electrolíticas por trastornos tubulares, alteraciones histológicas, alteraciones estructurales en imágenes o antecedente de trasplante renal.",
+        "Categorías de VFG (mL/min/1,73 m²): G1 ≥90 (normal o alta), G2 60-89 (levemente disminuida), G3a 45-59, G3b 30-44, G4 15-29 (severamente disminuida) y G5 <15 (falla renal). Sin marcadores de daño, G1 y G2 no son ERC.",
+        "Categorías de albuminuria (RAC): A1 <30 mg/g (normal a levemente aumentada), A2 30-300 mg/g (moderadamente aumentada) y A3 >300 mg/g (severamente aumentada).",
+        "La definición acepta varios marcadores de daño, pero la clasificación (CGA) usa solo VFG y albuminuria.",
+        "Un hallazgo incidental (RAC elevada, hematuria o VFG baja) se repite para confirmar. No asumir cronicidad con un solo valor alterado: puede ser una AKI o una AKD.",
+        "La cronicidad se demuestra con VFG, albuminuria o sedimentos previos, imágenes (riñones de menor tamaño, corteza adelgazada), histología (fibrosis, atrofia), antecedentes clínicos o repitiendo los exámenes dentro y después de los 3 meses.",
+        "Se puede iniciar tratamiento desde la primera VFG baja o RAC elevada si otros elementos clínicos hacen probable la ERC."
+      ],
+      "fuente": "kdigo2024",
+      "seccion": "Tablas 1-3 y Practice Points 1.1.1.2, 1.1.3.1-1.1.3.3"
+    },
+    "estudio": {
+      "puntos": [
+        "Tamizaje con VFG y albuminuria (ambas) en personas en riesgo: HTA, diabetes, enfermedad cardiovascular, AKI o AKD previa, LES, vasculitis, VIH, litiasis recurrente, uropatía estructural, nefrotóxicos, antecedente familiar de falla renal, preeclampsia, prematurez.",
+        "En diabetes el tamizaje es anual (consenso ADA-KDIGO): en DM2 desde el diagnóstico y en DM1 desde los 5 años de evolución.",
+        "VFG: usar creatinina con una ecuación validada, no la creatinina sola, y sin coeficiente de raza (CKD-EPI 2021). Si hay cistatina C, estimar con la combinación creatinina-cistatina C (eGFRcr-cys), y pedirla cuando la estimación por creatinina sea menos exacta y la VFG cambie la decisión.",
+        "Situaciones en que la creatinina es poco confiable: obesidad clase III, amputación supracondílea, lesión medular, desnutrición, cirrosis, IC, cáncer, enfermedades musculares, dietas extremas o suplementos de creatina.",
+        "Albuminuria: RAC en orina aislada, de preferencia primera orina de la mañana; una RAC ≥30 mg/g en muestra al azar se confirma con primera orina de la mañana. Pueden elevarla la hematuria, la menstruación, el ejercicio y la infección urinaria sintomática.",
+        "Causa: historia clínica y familiar, fármacos, examen físico, orina completa con sedimento, RAC, serología y ecografía. La biopsia renal es un examen aceptable y seguro cuando orienta el tratamiento.",
+        "MINSAL 2010 (recomendaciones vigentes en la guía 2018, difiere): en personas en riesgo pedir orina completa y creatinina, y estimar la VFG con Cockcroft-Gault o MDRD; KDIGO 2024 prefiere CKD-EPI 2021 y la RAC."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Creatinina con eGFR (CKD-EPI 2021, sin raza)",
+            "VFG <60 mL/min/1,73 m² por ≥3 meses; categoría G"
+          ],
+          [
+            "Cistatina C (eGFRcr-cys)",
+            "Estimación más exacta si la creatinina es poco confiable (masa muscular extrema, amputación, cirrosis, IC, cáncer)"
+          ],
+          [
+            "RAC en primera orina de la mañana",
+            "≥30 mg/g confirma albuminuria; categoría A"
+          ],
+          [
+            "Orina completa con sedimento",
+            "Hematuria persistente, cilindros eritrocitarios u otras alteraciones"
+          ],
+          [
+            "Ecografía renal",
+            "Tamaño, simetría, obstrucción, quistes o reflujo; riñones pequeños con corteza delgada apoyan cronicidad"
+          ],
+          [
+            "Estudio dirigido según sospecha",
+            "Anti-PLA2R, ANCA, anti-MBG, cadenas livianas libres, electroforesis e inmunofijación"
+          ]
+        ]
+      },
+      "fuente": [
+        "kdigo2024",
+        "minsal2018"
+      ],
+      "seccion": "Tabla 5, Figura 3, Recomendaciones 1.1.2.1, 1.2.2.1, 1.2.4.1, Practice Points 1.2.4.2, 1.3.1.1-1.3.1.3, Tablas 6, 8 y 16; MINSAL: recomendaciones vigentes de la guía anterior"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Estilo de vida: actividad física moderada ≥150 min/semana (o lo que tolere), evitar el sedentarismo, peso óptimo, no fumar; dieta con más alimentos de origen vegetal y menos ultraprocesados.",
+        "Proteínas: 0,8 g/kg/día en G3-G5; evitar >1,3 g/kg/día si hay riesgo de progresión. Dieta muy baja en proteínas (0,3-0,4 g/kg/día con cetoanálogos) solo con supervisión estrecha; no restringir en personas metabólicamente inestables; en adultos mayores frágiles o con sarcopenia, metas proteicas más altas. MINSAL 2018 coincide: dieta normoproteica de 0,8 g/kg de peso ideal, aunque su panel comenta que en etapa 4 una dieta hipoproteica puede aliviar los síntomas urémicos.",
+        "Sodio <2 g/día (<5 g de NaCl), salvo nefropatías perdedoras de sal.",
+        "Presión arterial: PAS <120 mmHg con medición estandarizada en consulta, si se tolera; metas menos intensas en fragilidad, riesgo de caídas, expectativa de vida muy limitada o hipotensión postural sintomática.",
+        "IECA o ARA II: recomendados en A3 sin diabetes y en A2-A3 con diabetes (1B); sugeridos en A2 sin diabetes (2C); en A1 solo por otra indicación (HTA, IC con FE reducida). Usar la dosis máxima aprobada que se tolere. No combinar IECA, ARA II ni inhibidor directo de renina.",
+        "Con IECA o ARA II: controlar PA, creatinina y K a las 2-4 semanas de iniciar o subir la dosis; continuar salvo alza de creatinina >30% en 4 semanas. La hiperkalemia se maneja primero bajando el K. Considerar reducir o suspender en hipotensión sintomática, hiperkalemia no controlada pese a tratamiento o para aliviar síntomas urémicos con VFG <15. Mantenerlos aunque la VFG baje de 30.",
+        "iSGLT2: DM2 con ERC y VFG ≥20 (1A); ERC con VFG ≥20 y RAC ≥200 mg/g, o con IC (1A); VFG 20-45 con RAC <200 mg/g (2B). Continuar aunque la VFG baje de 20, salvo intolerancia o inicio de TRR; suspender transitoriamente en ayuno prolongado, cirugía o enfermedad crítica. La caída inicial reversible de la VFG no obliga a suspender.",
+        "MINSAL 2018 (difiere, previa a los grandes ensayos con iSGLT2): con VFG >30 y albuminuria sugería solo metformina en vez de agregar iSGLT2. KDIGO 2024 los recomienda con evidencia 1A.",
+        "DM2: finerenona (ARM no esteroidal) si VFG >25, K normal y albuminuria >30 mg/g pese a IECA o ARA II en dosis máxima (2A); puede sumarse al iSGLT2, con control de K. GLP-1 RA de acción prolongada si no logra su meta glicémica con metformina e iSGLT2 o no puede usarlos.",
+        "Acidosis metabólica: KDIGO 2024 considera tratamiento farmacológico (con o sin dieta) para evitar bicarbonato <18 mEq/L, sin superar el límite normal ni empeorar PA, K o volemia. MINSAL 2018 (difiere): bicarbonato oral si es <22 mEq/L, con meta de 24 mEq/L.",
+        "Hiperuricemia: tratar la sintomática, con inhibidores de xantina oxidasa antes que uricosúricos (considerarlo tras la primera crisis de gota); no tratar la asintomática para frenar la progresión (KDIGO 2024; MINSAL 2018 igual). Gota aguda: colchicina en dosis baja o corticoides antes que AINE.",
+        "Estatinas: ≥50 años con VFG <60 sin diálisis ni trasplante: estatina o estatina con ezetimiba (1A); ≥50 años con VFG ≥60: estatina (1B); 18-49 años: si tiene coronariopatía, diabetes, ACV isquémico previo o riesgo coronario a 10 años >10% (2A). Elegir el esquema que más baje el LDL.",
+        "Aspirina en dosis baja como prevención secundaria. FA en G1-G4: anticoagulante oral directo antes que antagonista de vitamina K, con dosis ajustada a la VFG.",
+        "Fármacos: ajustar dosis a la VFG, revisar nefrotóxicos y productos de venta libre; considerar suspender metformina, IECA, ARA II e iSGLT2 48-72 h antes de una cirugía electiva y dejar claro cuándo reiniciarlos."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Confirmar ERC (≥3 meses) y etapificar por causa, G y A"
+        },
+        {
+          "paso": "Para todos: actividad física, sodio <2 g/día, proteínas 0,8 g/kg/día en G3-G5, PAS <120 mmHg si se tolera, estatina según edad y VFG"
+        },
+        {
+          "si": "A2-A3 con diabetes, o A3 sin diabetes (A2 sin diabetes: sugerido)",
+          "entonces": "IECA o ARA II en dosis máxima tolerada; creatinina y K en 2-4 semanas",
+          "sino": "IECA o ARA II solo por otra indicación (HTA, IC)"
+        },
+        {
+          "si": "VFG ≥20 con DM2, RAC ≥200 mg/g o IC",
+          "entonces": "Agregar iSGLT2 (1A)",
+          "sino": "VFG 20-45 con RAC <200 mg/g: sugerir iSGLT2 (2B)"
+        },
+        {
+          "si": "DM2 con albuminuria persistente pese a IECA o ARA II máximo, VFG >25 y K normal",
+          "entonces": "Agregar finerenona",
+          "sino": "Mantener el esquema y reevaluar"
+        },
+        {
+          "paso": "Tratar complicaciones: acidosis, hiperkalemia, anemia, CKD-MBD, hiperuricemia sintomática"
+        }
+      ],
+      "fuente": [
+        "kdigo2024",
+        "minsal2018"
+      ],
+      "seccion": "Capítulo 3 (Recomendaciones 3.2.2.1-3.15.2.1, Practice Points 3.6.1-3.6.7, 3.7.1-3.7.3, 3.8.1-3.8.3, 3.10.1-3.10.2, 3.14.1-3.14.3) y Capítulo 4; MINSAL: recomendaciones GRADE"
+    },
+    "seguimiento": {
+      "puntos": [
+        "VFG y albuminuria al menos una vez al año; más seguido si el riesgo de progresión es alto y el resultado cambia la conducta. El mapa de calor guía la frecuencia: de 1 a 4 o más controles al año según G y A.",
+        "Un cambio de eGFR >20% entre dos controles excede la variabilidad esperada y debe evaluarse; tras iniciar terapias con efecto hemodinámico, el umbral es una caída >30%. Una duplicación de la RAC también excede la variabilidad del laboratorio.",
+        "En G3-G5 estimar el riesgo absoluto de falla renal con una ecuación validada (por ejemplo, KFRE): riesgo a 5 años de 3-5% apoya derivar a nefrología; a 2 años >10%, atención multidisciplinaria; a 2 años >40%, preparar la TRR (educación en modalidades, acceso vascular, trasplante).",
+        "Derivar a nefrología: causa incierta, enfermedad hereditaria, litiasis recurrente extensa, VFG <30, caída sostenida >20% (>30% tras iniciar terapias hemodinámicas), RAC ≥300 mg/g con hematuria, RAC >700 mg/g, cilindros eritrocitarios o >20 GR por campo sin explicación, HTA refractaria a ≥4 fármacos, alteraciones persistentes del K, acidosis, anemia, enfermedad ósea o desnutrición.",
+        "En cada control preguntar por síntomas urémicos (apetito, náuseas, fatiga). Tamizaje de desnutrición dos veces al año en G4-G5, mayores de 65 años o con baja de peso involuntaria.",
+        "Revisar periódicamente los fármacos y en cada transición de cuidados (adherencia, indicación vigente, interacciones)."
+      ],
+      "fuente": "kdigo2024",
+      "seccion": "Practice Points 2.1.1-2.1.5, 2.2.1-2.2.3, 4.3.1, 5.2.2.1, 5.2.3.2 y Figuras 13 y 48"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "nefro-enfermedad-renal-cronica-01",
+      "enunciado": "Mujer de 61 años, hipertensa. En dos controles separados por 4 meses tiene eGFR de 38 y 41 mL/min/1,73 m², con RAC de 180 y 210 mg/g. Según KDIGO 2024, ¿cómo se clasifica?",
+      "alternativas": [
+        {
+          "texto": "ERC G3a A2",
+          "explicacion": "G3a corresponde a una VFG de 45-59 mL/min/1,73 m²; con 38-41 es G3b."
+        },
+        {
+          "texto": "ERC G3b A2",
+          "explicacion": "VFG de 30-44 es G3b y una RAC de 30-300 mg/g es A2, ambas persistentes por más de 3 meses."
+        },
+        {
+          "texto": "ERC G3b A3",
+          "explicacion": "A3 exige una RAC >300 mg/g."
+        },
+        {
+          "texto": "ERC G4 A2",
+          "explicacion": "G4 corresponde a una VFG de 15-29 mL/min/1,73 m²."
+        },
+        {
+          "texto": "Enfermedad renal aguda (AKD), porque la VFG fluctúa",
+          "explicacion": "La AKD dura 3 meses o menos; aquí la alteración persiste más de 3 meses y la diferencia entre controles es menor del 20%."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Introducción, Tablas 2 y 3",
+        "respaldo": "La ERC se clasifica por causa, categoría de VFG y categoría de albuminuria. G3b corresponde a 30-44 mL/min/1,73 m² y A2 a una RAC de 30-300 mg/g.",
+        "cita": "CKD is classified based on Cause, GFR category (G1–G5), and Albuminuria category (A1–A3)",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=22"
+      },
+      "puntoClave": "G3a 45-59, G3b 30-44, G4 15-29; A2 = RAC 30-300 mg/g, A3 >300."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-02",
+      "enunciado": "Hombre de 47 años con DM2 y amputación supracondílea bilateral por enfermedad arterial. Creatinina 0,7 mg/dL, con eGFR por creatinina de 112 mL/min/1,73 m², y RAC de 60 mg/g. Hay que decidir la dosis de un fármaco de eliminación renal. ¿Qué conducta permite estimar mejor la VFG?",
+      "alternativas": [
+        {
+          "texto": "Usar la ecuación CKD-EPI 2009 con coeficiente de raza",
+          "explicacion": "KDIGO 2024 recomienda no usar la raza en el cálculo de la VFG, y el problema aquí es la baja masa muscular."
+        },
+        {
+          "texto": "Basarse solo en la creatinina plasmática",
+          "explicacion": "Se recomienda una ecuación validada en vez del marcador sérico solo; además la creatinina subestima la caída de VFG con poca masa muscular."
+        },
+        {
+          "texto": "Calcular Cockcroft-Gault con el peso actual",
+          "explicacion": "Sigue dependiendo de la creatinina, que es poco confiable tras una amputación."
+        },
+        {
+          "texto": "Medir cistatina C y estimar con creatinina-cistatina C",
+          "explicacion": "La amputación altera la generación de creatinina; con comorbilidad (DM2) se sugiere eGFRcr-cys cuando la VFG cambia la decisión."
+        },
+        {
+          "texto": "Repetir la creatinina en 3 meses antes de decidir",
+          "explicacion": "Repetir el mismo examen no corrige el error por baja masa muscular."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Recomendación 1.2.2.1 y Tabla 8",
+        "respaldo": "Se recomienda usar la VFG estimada con creatinina y cistatina C cuando la estimación por creatinina es menos exacta y la VFG influye en la decisión clínica. En la amputación supracondílea con comorbilidad se sugiere eGFRcr-cys.",
+        "cita": "We recommend using eGFRcr-cys in clinical situations when eGFRcr is less accurate and GFR affects clinical decision-making",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=36"
+      },
+      "puntoClave": "Creatinina poco confiable (amputación, masa muscular extrema, cirrosis): pedir cistatina C y usar eGFRcr-cys."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-03",
+      "enunciado": "Hombre de 58 años con ERC G3a A3 por nefropatía diabética. Se inicia enalapril y se titula a dosis máxima. A las 3 semanas la creatinina subió de 1,40 a 1,62 mg/dL, el K es 5,0 mEq/L y la PA 126/78 mmHg, sin síntomas. ¿Cuál es la conducta según KDIGO 2024?",
+      "alternativas": [
+        {
+          "texto": "Suspender el enalapril por caída de la VFG",
+          "explicacion": "El alza es de 16%, bajo el umbral de 30% que obliga a reevaluar."
+        },
+        {
+          "texto": "Reducir el enalapril a la mitad de la dosis",
+          "explicacion": "Los beneficios se demostraron con la dosis máxima tolerada; no hay hipotensión ni hiperkalemia no controlada."
+        },
+        {
+          "texto": "Cambiar el enalapril por losartán",
+          "explicacion": "El ARA II produce el mismo efecto hemodinámico; el cambio no tiene fundamento."
+        },
+        {
+          "texto": "Agregar losartán para potenciar el efecto antiproteinúrico",
+          "explicacion": "Se recomienda evitar cualquier combinación de IECA, ARA II e inhibidor directo de renina."
+        },
+        {
+          "texto": "Mantener el enalapril y continuar los controles",
+          "explicacion": "Se continúa salvo que la creatinina suba más de 30% en las 4 semanas tras iniciar o subir la dosis."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Practice Points 3.6.1, 3.6.2 y 3.6.4",
+        "respaldo": "Tras iniciar o subir un IECA o ARA II se controlan PA, creatinina y K en 2-4 semanas. Se continúa la terapia salvo que la creatinina suba más de 30% en las 4 semanas siguientes.",
+        "cita": "Continue ACEi or ARB therapy unless serum creatinine rises by more than 30% within 4 weeks",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=44"
+      },
+      "puntoClave": "IECA o ARA II: tolerar alza de creatinina de hasta 30% en las primeras 4 semanas."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-04",
+      "enunciado": "Hombre de 66 años sin diabetes, con ERC de causa no precisada. eGFR 36 mL/min/1,73 m², RAC 640 mg/g pese a losartán 100 mg/día, K 4,7 mEq/L y PA 124/76 mmHg. ¿Qué fármaco agregar según KDIGO 2024?",
+      "alternativas": [
+        {
+          "texto": "Un inhibidor de SGLT2",
+          "explicacion": "Recomendado (1A) en adultos con ERC, VFG ≥20 y RAC ≥200 mg/g, con o sin diabetes."
+        },
+        {
+          "texto": "Enalapril asociado al losartán",
+          "explicacion": "El doble bloqueo del sistema renina-angiotensina está desaconsejado."
+        },
+        {
+          "texto": "Finerenona",
+          "explicacion": "La recomendación de finerenona es para adultos con DM2 y albuminuria persistente."
+        },
+        {
+          "texto": "Alopurinol para frenar la progresión",
+          "explicacion": "No se sugiere bajar el ácido úrico en hiperuricemia asintomática para retrasar la progresión."
+        },
+        {
+          "texto": "Dieta de 0,3 g/kg/día de proteínas sin suplementos",
+          "explicacion": "La dieta muy baja en proteínas se usa solo con aminoácidos esenciales o cetoanálogos y supervisión estrecha; la meta habitual es 0,8 g/kg/día."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Recomendación 3.7.2",
+        "respaldo": "Se recomienda tratar con iSGLT2 a adultos con ERC y VFG ≥20 con RAC ≥200 mg/g, o con insuficiencia cardíaca independientemente de la albuminuria (1A).",
+        "cita": "We recommend treating adults with CKD with an SGLT2i for the following",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=44"
+      },
+      "puntoClave": "iSGLT2 también sin diabetes: VFG ≥20 con RAC ≥200 mg/g, o IC."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-05",
+      "enunciado": "Mujer de 63 años con DM2 y ERC: eGFR 48 mL/min/1,73 m², K 4,5 mEq/L y RAC 420 mg/g pese a losartán 100 mg/día y dapagliflozina. HbA1c 6,9% y PA 128/78 mmHg. Según KDIGO 2024, ¿qué fármaco agregar para reducir el riesgo renal y cardiovascular?",
+      "alternativas": [
+        {
+          "texto": "Espironolactona",
+          "explicacion": "Los ARM esteroidales se usan en IC, hiperaldosteronismo o HTA refractaria, y pueden causar hiperkalemia o caída reversible de la VFG."
+        },
+        {
+          "texto": "Enalapril asociado al losartán",
+          "explicacion": "Se recomienda evitar la combinación de IECA y ARA II."
+        },
+        {
+          "texto": "Finerenona",
+          "explicacion": "ARM no esteroidal sugerido en DM2 con VFG >25, K normal y albuminuria >30 mg/g pese a dosis máxima de IECA o ARA II."
+        },
+        {
+          "texto": "Aliskireno",
+          "explicacion": "El inhibidor directo de renina tampoco debe combinarse con IECA o ARA II."
+        },
+        {
+          "texto": "Clortalidona",
+          "explicacion": "La PA está en meta; la albuminuria residual en DM2 se aborda con finerenona."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Recomendación 3.8.1 y Practice Point 3.8.2",
+        "respaldo": "Se sugiere un ARM no esteroidal con beneficio renal o cardiovascular demostrado en adultos con DM2, VFG >25, K normal y albuminuria >30 mg/g pese a la dosis máxima tolerada de IECA o ARA II; puede sumarse a un iSGLT2.",
+        "cita": "We suggest a nonsteroidal mineralocorticoid receptor antagonist with proven kidney or cardiovascular benefit for adults with T2D",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=44"
+      },
+      "puntoClave": "Finerenona: DM2, VFG >25, K normal y albuminuria pese a IECA o ARA II máximo."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-06",
+      "enunciado": "Hombre de 70 años con ERC G4 A2, clínicamente estable, IMC 26 kg/m² y sin desnutrición. ¿Qué aporte proteico sugiere KDIGO 2024?",
+      "alternativas": [
+        {
+          "texto": "1,3 g/kg/día",
+          "explicacion": "Es el umbral de ingesta alta que se debe evitar en ERC con riesgo de progresión."
+        },
+        {
+          "texto": "0,3-0,4 g/kg/día sin suplementos",
+          "explicacion": "La dieta muy baja en proteínas requiere aminoácidos esenciales o cetoanálogos y supervisión estrecha."
+        },
+        {
+          "texto": "1,5 g/kg/día",
+          "explicacion": "Supera el límite de 1,3 g/kg/día que se debe evitar."
+        },
+        {
+          "texto": "0,8 g/kg/día",
+          "explicacion": "Es la ingesta que KDIGO 2024 sugiere en adultos con ERC G3-G5."
+        },
+        {
+          "texto": "0,5 g/kg/día",
+          "explicacion": "No es la meta sugerida y aumenta el riesgo de desnutrición."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Recomendación 3.3.1.1 y Practice Points 3.3.1.1-3.3.1.3",
+        "respaldo": "Se sugiere mantener una ingesta proteica de 0,8 g/kg/día en adultos con ERC G3-G5 y evitar más de 1,3 g/kg/día si hay riesgo de progresión.",
+        "cita": "We suggest maintaining a protein intake of 0.8 g/kg body weight/d in adults with CKD G3–G5",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=42"
+      },
+      "puntoClave": "Proteínas en ERC G3-G5: 0,8 g/kg/día; evitar >1,3 g/kg/día."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-07",
+      "enunciado": "Hombre de 56 años con ERC G3b A1, sin diálisis ni trasplante y sin enfermedad coronaria. LDL 98 mg/dL. ¿Cuál es la conducta según KDIGO 2024?",
+      "alternativas": [
+        {
+          "texto": "No indicar hipolipemiante porque el LDL es menor de 100 mg/dL",
+          "explicacion": "La indicación en ERC depende de la edad y la VFG, no del nivel de LDL."
+        },
+        {
+          "texto": "Indicar estatina o estatina con ezetimiba",
+          "explicacion": "Recomendado (1A) en adultos de 50 años o más con VFG <60 sin diálisis ni trasplante."
+        },
+        {
+          "texto": "Indicar estatina solo si el riesgo coronario a 10 años supera 10%",
+          "explicacion": "Ese criterio aplica a los adultos de 18 a 49 años con ERC."
+        },
+        {
+          "texto": "Indicar un fibrato",
+          "explicacion": "La guía se basa en regímenes con estatina para bajar el LDL."
+        },
+        {
+          "texto": "Indicar un inhibidor de PCSK9 como primera línea",
+          "explicacion": "Los inhibidores de PCSK9 se consideran cuando existe una indicación específica, no como primera línea."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Recomendaciones 3.15.1.1-3.15.1.3",
+        "respaldo": "En adultos de 50 años o más con VFG <60 que no están en diálisis ni trasplantados se recomienda estatina o estatina con ezetimiba (1A).",
+        "cita": "(GFR categories G3a–G5), we recommend treatment with a statin or statin/ezetimibe combination",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=47"
+      },
+      "puntoClave": "ERC ≥50 años con VFG <60 sin diálisis: estatina o estatina/ezetimiba, sin importar el LDL."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-08",
+      "enunciado": "Mujer de 67 años con ERC G3b A3 sin diabetes, en tratamiento con enalapril 20 mg cada 12 h. K 5,7 mEq/L, ECG sin alteraciones y PA 132/80 mmHg. ¿Cuál es la conducta según KDIGO 2024?",
+      "alternativas": [
+        {
+          "texto": "Suspender definitivamente el enalapril",
+          "explicacion": "Se suspende o reduce solo si la hiperkalemia no se controla pese al tratamiento."
+        },
+        {
+          "texto": "Reducir el enalapril a la mitad",
+          "explicacion": "La guía prioriza bajar el K antes que reducir la dosis del IECA."
+        },
+        {
+          "texto": "Cambiar el enalapril por losartán",
+          "explicacion": "El ARA II tiene el mismo efecto sobre el K."
+        },
+        {
+          "texto": "Agregar espironolactona",
+          "explicacion": "Un ARM esteroidal aumentaría aún más el K."
+        },
+        {
+          "texto": "Bajar el K y mantener el enalapril",
+          "explicacion": "La hiperkalemia asociada a IECA o ARA II suele manejarse con medidas que bajan el K (dieta, revisar fármacos, quelante), sin reducir ni suspender el fármaco."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Practice Points 3.6.3, 3.6.5 y 3.11.5.2",
+        "respaldo": "La hiperkalemia asociada a IECA o ARA II a menudo se maneja con medidas para bajar el K en vez de reducir la dosis o suspender. Se considera reducir o suspender ante hiperkalemia no controlada pese a tratamiento.",
+        "cita": "Hyperkalemia associated with use of RASi can often be managed by measures to reduce the serum potassium levels",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=44"
+      },
+      "puntoClave": "Hiperkalemia con IECA o ARA II: primero bajar el K; suspender solo si no se controla."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 54 años con DM2 de 6 años e HTA, derivada desde el consultorio para evaluar daño renal. Usa metformina y amlodipino. PA 134/82 mmHg, IMC 29. Creatinina 0,9 mg/dL (eGFR 76 mL/min/1,73 m²) y orina completa sin proteínas ni hematuria en la cinta. El examen que corresponde solicitar es:",
+      "alternativas": [
+        {
+          "texto": "Proteinuria en orina de 24 horas",
+          "explicacion": "Para el tamizaje se prefiere la razón albúmina/creatinina en muestra aislada; la recolección de 24 horas no es necesaria."
+        },
+        {
+          "texto": "Cistatina C plasmática",
+          "explicacion": "Se pide cuando la creatinina es poco confiable; aquí falta medir la albuminuria."
+        },
+        {
+          "texto": "Razón albúmina/creatinina urinaria",
+          "explicacion": "Correcta. Las personas en riesgo se estudian con VFG y albuminuria; la cinta para proteínas totales no detecta albuminuria moderada."
+        },
+        {
+          "texto": "Ecografía renal",
+          "explicacion": "Sirve para estudiar la causa una vez detectada la ERC, no para el tamizaje."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Practice Points 1.1.1.1 y 1.3.1.1",
+        "respaldo": "En personas en riesgo de ERC se mide la albuminuria y se evalúa la VFG. La prueba inicial preferida es la RAC, idealmente en primera orina de la mañana.",
+        "cita": "using both urine albumin measurement and assessment of glomerular filtration rate (GFR)",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=34"
+      },
+      "puntoClave": "Tamizaje de ERC: VFG más RAC; una cinta negativa para proteínas no descarta albuminuria."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 68 años, no diabético, derivado desde el consultorio por ERC de causa hipertensiva. Usa losartán 100 mg/día y amlodipino 10 mg/día. PA 124/76 mmHg, sin edema. Creatinina 2,0 mg/dL (eGFR 34 mL/min/1,73 m²), K 4,6 mEq/L, glicemia 92 mg/dL y RAC de 520 mg/g en dos muestras. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Agregar un inhibidor de SGLT2",
+          "explicacion": "Correcta. Con VFG ≥20 y RAC ≥200 mg/g se recomienda iSGLT2 aunque no haya diabetes (1A)."
+        },
+        {
+          "texto": "Agregar enalapril al losartán",
+          "explicacion": "La combinación de IECA y ARA II está desaconsejada."
+        },
+        {
+          "texto": "Agregar finerenona al tratamiento",
+          "explicacion": "La finerenona tiene indicación en DM2 con albuminuria persistente; este paciente no es diabético."
+        },
+        {
+          "texto": "Mantener y controlar en 6 meses",
+          "explicacion": "Con albuminuria A3 persistente pese a ARA II hay una terapia con beneficio demostrado que falta agregar."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Recomendación 3.7.2",
+        "respaldo": "Se recomienda iSGLT2 en adultos con ERC y VFG ≥20 con RAC ≥200 mg/g, o con insuficiencia cardíaca independientemente de la albuminuria (1A).",
+        "cita": "eGFR ≥20 ml/min per 1.73 m2 with urine ACR ≥200 mg/g",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=44"
+      },
+      "puntoClave": "ERC sin diabetes con VFG ≥20 y RAC ≥200 mg/g: agregar iSGLT2."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 59 años sin antecedentes, hospitalizado hace 3 semanas por gastroenteritis con deshidratación y creatinina de 2,8 mg/dL. Derivado desde el consultorio por creatinina de 1,5 mg/dL (eGFR 52 mL/min/1,73 m²) en el control posalta, sin exámenes previos. Asintomático, PA 122/74 mmHg, orina completa normal y RAC 12 mg/g. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Diagnosticar ERC G3a A1 e iniciar IECA",
+          "explicacion": "Un solo valor alterado tras una AKI no demuestra cronicidad, y en A1 el IECA no está indicado salvo por otra causa."
+        },
+        {
+          "texto": "Repetir exámenes y confirmar a los 3 meses",
+          "explicacion": "Correcta. Se repiten creatinina y RAC: la alteración puede ser una AKI o AKD en recuperación, y la ERC requiere persistencia por al menos 3 meses."
+        },
+        {
+          "texto": "Solicitar biopsia renal percutánea",
+          "explicacion": "No hay indicación: aún no se confirma enfermedad renal persistente ni hay sedimento activo."
+        },
+        {
+          "texto": "Derivar a nefrología como ERC G3a",
+          "explicacion": "Primero hay que confirmar la ERC; además no cumple criterios de derivación (VFG <30, albuminuria A3 o caída rápida)."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Practice Points 1.1.3.1 y 1.1.3.2",
+        "respaldo": "No se debe asumir cronicidad con un único valor alterado de VFG o RAC, porque puede ser una AKI o AKD reciente. La cronicidad se demuestra con mediciones repetidas dentro y después de los 3 meses.",
+        "cita": "Do not assume chronicity based upon a single abnormal level for eGFR and ACR",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=34"
+      },
+      "puntoClave": "VFG baja tras una AKI: repetir y confirmar a los 3 meses antes de rotular ERC."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 72 años con ERC G4 (eGFR 22 mL/min/1,73 m²) e HTA, consulta por dolor, aumento de volumen y eritema de la primera articulación metatarsofalángica derecha de 1 día de evolución. Sin diabetes ni antecedente de úlcera péptica. Temperatura 37,4 °C, ácido úrico 9,8 mg/dL. El tratamiento de elección de la crisis es:",
+      "alternativas": [
+        {
+          "texto": "Naproxeno 500 mg cada 12 horas",
+          "explicacion": "En ERC se prefieren colchicina en dosis baja o corticoides antes que los AINE, por su nefrotoxicidad."
+        },
+        {
+          "texto": "Alopurinol en dosis plena",
+          "explicacion": "El hipouricemiante es tratamiento de fondo, no de la crisis aguda."
+        },
+        {
+          "texto": "Probenecid oral",
+          "explicacion": "Es uricosúrico, no trata la crisis, y en ERC se prefieren los inhibidores de xantina oxidasa."
+        },
+        {
+          "texto": "Colchicina en dosis baja",
+          "explicacion": "Correcta. Junto con los corticoides orales o intraarticulares, es preferible a los AINE en la gota aguda con ERC."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Practice Points 3.14.2 y 3.14.3",
+        "respaldo": "Para la gota aguda en ERC, la colchicina en dosis baja o los corticoides intraarticulares u orales son preferibles a los AINE. Como hipouricemiante se prefieren los inhibidores de xantina oxidasa sobre los uricosúricos.",
+        "cita": "low-dose colchicine or intra-articular/oral glucocorticoids are preferable to nonsteroidal anti-inflammatory drugs (NSAIDs)",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=46"
+      },
+      "puntoClave": "Gota aguda en ERC: colchicina en dosis baja o corticoides, no AINE."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "nefro-enfermedad-renal-cronica-e01",
+      "tipo": "vf",
+      "afirmacion": "Una persona con eGFR de 72 mL/min/1,73 m² sin albuminuria ni otro marcador de daño renal no cumple criterios de ERC.",
+      "verdadero": true,
+      "explicacion": "G1 y G2 solo son ERC si hay algún marcador de daño, como albuminuria, hematuria persistente o alteraciones en imágenes.",
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Tabla 2 (nota al pie)",
+        "respaldo": "Sin evidencia de daño renal, las categorías G1 y G2 no cumplen los criterios de ERC.",
+        "cita": "In the absence of evidence of kidney damage, neither G1 nor G2 fulfills the criteria for CKD",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=22"
+      },
+      "puntoClave": "VFG ≥60 sin marcador de daño no es ERC."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-e02",
+      "tipo": "vf",
+      "afirmacion": "En ERC con albuminuria A3 se recomienda combinar un IECA con un ARA II para maximizar la reducción de la albuminuria.",
+      "verdadero": false,
+      "explicacion": "Se recomienda evitar cualquier combinación de IECA, ARA II e inhibidor directo de renina, con o sin diabetes. Se usa uno solo en dosis máxima tolerada.",
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Recomendación 3.6.4",
+        "respaldo": "Se recomienda evitar cualquier combinación de IECA, ARA II e inhibidor directo de renina en personas con ERC, con o sin diabetes (1B).",
+        "cita": "We recommend avoiding any combination of ACEi, ARB, and direct renin inhibitor (DRI) therapy in people with CKD",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=43"
+      },
+      "puntoClave": "Nunca doble bloqueo: IECA o ARA II, uno solo, en dosis máxima tolerada."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-e03",
+      "tipo": "vf",
+      "afirmacion": "Una vez iniciado, el iSGLT2 puede mantenerse aunque la VFG baje de 20 mL/min/1,73 m², salvo intolerancia o inicio de terapia de reemplazo renal.",
+      "verdadero": true,
+      "explicacion": "El umbral de 20 es para iniciarlo, no para suspenderlo. Se suspende transitoriamente en ayuno prolongado, cirugía o enfermedad crítica.",
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Practice Points 3.7.1 y 3.7.2",
+        "respaldo": "Es razonable continuar el iSGLT2 aunque la VFG baje de 20, salvo que no se tolere o se inicie TRR; se suspende durante ayuno prolongado, cirugía o enfermedad crítica.",
+        "cita": "it is reasonable to continue an SGLT2i even if the eGFR falls below 20 ml/min per 1.73 m2",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=44"
+      },
+      "puntoClave": "iSGLT2: iniciar con VFG ≥20 y mantener bajo 20 hasta la TRR."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-e04",
+      "tipo": "vf",
+      "afirmacion": "En ERC con hiperuricemia asintomática se sugiere iniciar alopurinol para retrasar la progresión de la enfermedad renal.",
+      "verdadero": false,
+      "explicacion": "KDIGO 2024 sugiere no usar hipouricemiantes en la hiperuricemia asintomática con ese fin, y MINSAL 2018 coincide. Se tratan la gota y la hiperuricemia sintomática.",
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Recomendaciones 3.14.1 y 3.14.2",
+        "respaldo": "Se recomienda tratar la hiperuricemia sintomática y se sugiere no usar fármacos hipouricemiantes en la hiperuricemia asintomática para retrasar la progresión de la ERC.",
+        "cita": "We suggest not using agents to lower serum uric acid in people with CKD and asymptomatic hyperuricemia",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=46"
+      },
+      "puntoClave": "Hiperuricemia asintomática en ERC: no tratar para frenar la progresión."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-e05",
+      "tipo": "cifra",
+      "texto": "En adultos con ERC e HTA, KDIGO 2024 sugiere una PAS menor de ___ mmHg con medición estandarizada en consulta, si se tolera.",
+      "correcta": "120",
+      "distractores": [
+        "130",
+        "140",
+        "125"
+      ],
+      "explicacion": "Se aceptan metas menos intensas en fragilidad, riesgo de caídas, expectativa de vida muy limitada o hipotensión postural sintomática.",
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Recomendación 3.4.1 y Practice Point 3.4.1",
+        "respaldo": "Se sugiere tratar a los adultos con ERC e HTA con una meta de PAS <120 mmHg, si se tolera, usando medición estandarizada en consulta.",
+        "cita": "We suggest that adults with high BP and CKD be treated with a target systolic blood pressure",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=43"
+      },
+      "puntoClave": "Meta de PAS en ERC: <120 mmHg con medición estandarizada, si se tolera."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-e06",
+      "tipo": "cifra",
+      "texto": "En personas con ERC se sugiere una ingesta de sodio menor de ___ g al día.",
+      "correcta": "2",
+      "distractores": [
+        "3",
+        "4",
+        "5"
+      ],
+      "explicacion": "Equivale a menos de 5 g de cloruro de sodio al día; no aplica a nefropatías perdedoras de sal.",
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Recomendación 3.3.2.1",
+        "respaldo": "Se sugiere una ingesta de sodio menor de 2 g al día (menos de 90 mmol de sodio o 5 g de cloruro de sodio) en personas con ERC.",
+        "cita": "We suggest that sodium intake be <2 g of sodium per day",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=42"
+      },
+      "puntoClave": "Sodio en ERC: <2 g/día (<5 g de sal)."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-e07",
+      "tipo": "cifra",
+      "texto": "Según la guía MINSAL 2018, en ERC etapa 2-4 se sugiere bicarbonato oral si el bicarbonato plasmático es menor de ___ mEq/L.",
+      "correcta": "22",
+      "distractores": [
+        "20",
+        "24",
+        "16"
+      ],
+      "explicacion": "La guía chilena apunta a llevarlo a 24 mEq/L. KDIGO 2024 usa otro umbral: evitar que baje de 18 mEq/L.",
+      "fuente": {
+        "ref": "minsal2018",
+        "seccion": "Recomendaciones GRADE (bicarbonato)",
+        "respaldo": "En ERC etapa 2-4 con acidosis metabólica o bicarbonato menor de 22 mmol/L se sugiere usar bicarbonato; el objetivo es llevarlo a niveles normales (24 mmol/L).",
+        "cita": "Personas con enfermedad renal crónica (etapa 2-4) con acidosis metabólica o con bicarbonato menor de 22 mmol/L",
+        "enlace": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/prevencion-de-la-progresion-de-la-enfermedad-renal-cronica/recomendaciones/"
+      },
+      "puntoClave": "Bicarbonato en ERC: MINSAL trata si <22 (meta 24); KDIGO evita <18."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada categoría de VFG con su rango (mL/min/1,73 m²).",
+      "pares": [
+        [
+          "G3a",
+          "45 a 59"
+        ],
+        [
+          "G3b",
+          "30 a 44"
+        ],
+        [
+          "G4",
+          "15 a 29"
+        ],
+        [
+          "G5",
+          "Menor de 15"
+        ]
+      ],
+      "explicacion": "G1 es ≥90 y G2 60-89. La clasificación combina la categoría G con la de albuminuria (A1-A3) y la causa.",
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Tabla 2",
+        "respaldo": "La ERC se clasifica por causa, categoría de VFG (G1-G5) y de albuminuria (A1-A3); G3a 45-59, G3b 30-44, G4 15-29 y G5 <15 mL/min/1,73 m².",
+        "cita": "CKD is classified based on Cause, GFR category (G1–G5), and Albuminuria category (A1–A3)",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=22"
+      },
+      "puntoClave": "G3a 45-59, G3b 30-44, G4 15-29, G5 <15."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación en ERC con el fármaco que prefiere KDIGO 2024.",
+      "pares": [
+        [
+          "Gota o hiperuricemia sintomática",
+          "Inhibidor de xantina oxidasa"
+        ],
+        [
+          "Fibrilación auricular en G1-G4",
+          "Anticoagulante oral directo"
+        ],
+        [
+          "DM2 con albuminuria pese a IECA",
+          "Finerenona"
+        ],
+        [
+          "Prevención secundaria cardiovascular",
+          "Aspirina en dosis baja"
+        ]
+      ],
+      "explicacion": "Los uricosúricos quedan en segundo lugar; los anticoagulantes directos se prefieren a los antagonistas de vitamina K con ajuste por VFG.",
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Practice Point 3.14.2, Recomendaciones 3.8.1, 3.15.2.1 y 3.16.1",
+        "respaldo": "Inhibidores de xantina oxidasa antes que uricosúricos; anticoagulantes orales directos antes que antagonistas de vitamina K en FA con ERC G1-G4; ARM no esteroidal en DM2 con albuminuria pese a IECA o ARA II; aspirina en dosis baja en prevención secundaria.",
+        "cita": "Prescribe xanthine oxidase inhibitors in preference to uricosuric agents in people with CKD and symptomatic hyperuricemia",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=46"
+      },
+      "puntoClave": "ERC: xantina oxidasa para gota, anticoagulante directo en FA, finerenona en DM2 albuminúrica."
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos del algoritmo de tamizaje y diagnóstico de ERC en adultos (KDIGO 2024).",
+      "pasos": [
+        "Identificar adultos con factores de riesgo de ERC",
+        "Medir VFG y RAC, descartando AKI o AKD",
+        "Confirmar VFG <60 o RAC ≥30 a los 3 meses",
+        "Etapificar según VFG y RAC",
+        "Establecer la causa, estimar riesgo e iniciar tratamiento"
+      ],
+      "explicacion": "Si la VFG es ≥60, la RAC <30 y no hay otro marcador de daño, no hay ERC y el control se repite según el riesgo individual.",
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Figura 3",
+        "respaldo": "El algoritmo identifica adultos en riesgo, mide VFG y RAC excluyendo AKI o AKD, confirma la alteración a los 3 meses, etapifica por VFG y RAC, y luego establece la causa, estima el riesgo e inicia el tratamiento.",
+        "cita": "Screening algorithm for diagnosis and staging of chronic kidney disease (CKD) in adults",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=24"
+      },
+      "puntoClave": "Riesgo, VFG + RAC, confirmar a los 3 meses, etapificar, buscar causa y tratar."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "nefro-enfermedad-renal-cronica-t01",
+      "frente": "¿Marcadores de daño renal que definen ERC además de la VFG?",
+      "reverso": "Albuminuria, sedimento alterado, hematuria persistente, tubulopatía, histología o imagen alteradas, o trasplante renal; todos por ≥3 meses.",
+      "ref": "kdigo2024"
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-t02",
+      "frente": "¿Ecuación para estimar la VFG en adultos?",
+      "reverso": "Creatinina con ecuación validada sin raza (CKD-EPI 2021); si hay cistatina C, ecuación combinada creatinina-cistatina C.",
+      "ref": "kdigo2024"
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-t03",
+      "frente": "¿Cuándo controlar creatinina y K tras iniciar IECA o ARA II?",
+      "reverso": "A las 2-4 semanas de iniciar o subir la dosis, junto con la presión arterial.",
+      "ref": "kdigo2024"
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-t04",
+      "frente": "¿Cuándo considerar reducir o suspender IECA o ARA II?",
+      "reverso": "Hipotensión sintomática, hiperkalemia no controlada pese a tratamiento, o síntomas urémicos con VFG <15.",
+      "ref": "kdigo2024"
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-t05",
+      "frente": "¿Cuándo suspender transitoriamente un iSGLT2?",
+      "reverso": "Ayuno prolongado, cirugía o enfermedad crítica, por riesgo de cetosis.",
+      "ref": "kdigo2024"
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-t06",
+      "frente": "¿Estatina en ERC de 18 a 49 años sin diálisis?",
+      "reverso": "Si tiene coronariopatía, diabetes, ACV isquémico previo o riesgo de muerte coronaria o infarto a 10 años >10%.",
+      "ref": "kdigo2024"
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-t07",
+      "frente": "¿Qué cambio de eGFR obliga a evaluar en ERC?",
+      "reverso": "Cambio >20% entre controles; caída >30% si se inició una terapia con efecto hemodinámico. También la duplicación de la RAC.",
+      "ref": "kdigo2024"
+    },
+    {
+      "id": "nefro-enfermedad-renal-cronica-t08",
+      "frente": "¿Cuándo agregar GLP-1 RA en DM2 con ERC?",
+      "reverso": "Si no logra su meta glicémica con metformina e iSGLT2, o no puede usarlos; preferir los de beneficio cardiovascular.",
+      "ref": "kdigo2024"
+    }
+  ]
+}

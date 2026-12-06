@@ -1,0 +1,529 @@
+{
+  "id": "nefro-nefropatia-membranosa",
+  "especialidad": "Nefrología",
+  "tema": "Nefropatía membranosa",
+  "orden": 8,
+  "fuentes": [
+    {
+      "id": "kdigo2021",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases (Kidney Int 2021;100(4S):S1-S276), capítulo 3 y capítulo 1 (vigentes; las actualizaciones 2024-2025 cambiaron otros capítulos)",
+      "anio": 2021,
+      "url": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf"
+    },
+    {
+      "id": "nad-nm",
+      "sociedad": "Sociedad Española de Nefrología (Nefrología al Día)",
+      "guia": "Nefropatía membranosa (Praga M., capítulo de Nefrología al Día, actualizado 2022)",
+      "anio": 2022,
+      "url": "https://nefrologiaaldia.org/articulo/nefropatia-membranosa/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La nefropatía membranosa (NM) es una enfermedad autoinmune: anticuerpos contra antígenos del podocito forman inmunocomplejos in situ en la cara externa (subepitelial) de la membrana basal glomerular. En el 70-80% de las NM primarias el antígeno es el receptor de la fosfolipasa A2 tipo M (PLA2R), con anticuerpos principalmente IgG4; otros antígenos son THSD7A, exostosinas 1/2, NELL-1, semaforina 3B, protocadherina 7, NCAM1 y contactina-1, y cerca de 20% no tiene PLA2R ni THSD7A. Los depósitos activan el complemento sobre todo por la vía de las lectinas; el complejo terminal C5b-9 altera el podocito y sus diafragmas de hendidura y genera proteinuria masiva. En las formas secundarias el mecanismo es el mismo, pero el antígeno proviene de infecciones (VHB, sífilis), fármacos (AINE, oro, penicilamina), tumores o enfermedades sistémicas como el lupus.",
+      "esquema": [
+        "Autoanticuerpos (anti-PLA2R IgG4 en 70-80%; THSD7A, NELL-1, exostosinas y otros) o antígenos de causas secundarias",
+        "Inmunocomplejos subepiteliales in situ, activación del complemento (lectinas) y daño del podocito por C5b-9",
+        "Síndrome nefrótico con alto riesgo trombótico; remisión espontánea, persistencia o progresión a ERC"
+      ],
+      "fuente": ["nad-nm", "kdigo2021"],
+      "seccion": "NaD Etiología y patogenia; KDIGO Investigación recomendada del capítulo 3"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Una de las causas más frecuentes de SN en adultos y ancianos; rara en niños. En 80% debuta con SN completo; el resto, con proteinuria no nefrótica.",
+        "Microhematuria relativamente frecuente; la hematuria macroscópica es muy rara y obliga a descartar trombosis de venas renales o tumor urológico. La trombosis venosa o el TEP pueden ser la primera manifestación.",
+        "Complemento sérico normal. Al diagnóstico, la mayoría tiene función renal y PA normales.",
+        "Anti-PLA2R positivo con SN: no se requiere biopsia para diagnosticar NM (sensibilidad 78%, especificidad 99%). Anti-PLA2R negativo: biopsia con tinción para PLA2R.",
+        "Biopsiar aunque el anti-PLA2R sea positivo si hay VFG <60 mL/min/1,73 m² (según NaD), curso atípico o caída rápida de VFG, serología alterada (ANA positivos), o falta de respuesta con deterioro de VFG o SN persistente pese a negativizar el anti-PLA2R.",
+        "Histología: engrosamiento difuso de la pared capilar sin proliferación; espigas (spikes) con plata-metenamina; IgG y C3 granular en la pared capilar; depósitos electrondensos subepiteliales. Los estadios I-IV correlacionan poco con el pronóstico, salvo la fibrosis tubulointersticial.",
+        "Sugieren NM secundaria: predominio de IgG1-3 en vez de IgG4, depósitos mesangiales o subendoteliales, marcadores de vía clásica del complemento, proliferación celular e inclusiones tubulorreticulares (lupus).",
+        "Todo paciente con NM se evalúa por condiciones asociadas, sea o no positivo para anti-PLA2R o anti-THSD7A. THSD7A y NELL-1 obligan a buscar neoplasia; exostosinas y NCAM1 se asocian a lupus."
+      ],
+      "fuente": ["nad-nm", "kdigo2021"],
+      "seccion": "KDIGO Prácticas 3.1.1 y 3.1.2, Figuras 28 y 29; NaD Cuadro clínico, Anatomía patológica y Diagnóstico"
+    },
+    "estudio": {
+      "puntos": [
+        "Anti-PLA2R: la inmunofluorescencia indirecta es más sensible que ELISA. ELISA positivo desde 14 RU/mL; entre 2 y 14 RU/mL es equívoco y conviene repetir con inmunofluorescencia.",
+        "En pacientes anti-PLA2R positivos, los anticuerpos pueden no detectarse en etapas iniciales porque quedan atrapados en el riñón (efecto sumidero).",
+        "Tamizaje de cáncer según edad y programas nacionales: radiografía o TC de tórax, buscar ferropenia, mamografía y colon según programa, APE en hombres >50-60 años; el rendimiento es bajo en jóvenes."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Anti-PLA2R (ELISA o inmunofluorescencia)", "Positivo con SN: diagnóstico sin biopsia; el título también estratifica riesgo"],
+          ["Proteinuria de 24 h y albúmina (púrpura de bromocresol)", "Categoría de riesgo y umbral de anticoagulación"],
+          ["Creatinina y VFG", "VFG <60 o caída rápida: riesgo alto o muy alto; considerar biopsia"],
+          ["ANA", "Lupus (NM secundaria)"],
+          ["VHB, VHC, VIH y serología treponémica (según indicación)", "Causas infecciosas de NM secundaria"],
+          ["Radiografía de tórax", "Sarcoidosis y tamizaje de neoplasia"],
+          ["Ecografía renal", "Tamaño renal y masas"],
+          ["Anamnesis de fármacos y examen físico", "AINE, oro, penicilamina; enfermedad sistémica, tiroides, piel y articulaciones"]
+        ]
+      },
+      "fuente": ["kdigo2021", "nad-nm"],
+      "seccion": "KDIGO Figuras 27 y 29; NaD Diagnóstico"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Todos: soporte óptimo (IECA/ARA II a dosis máxima tolerada, sodio <2 g/d, diuréticos, estatina, anticoagulación según riesgo). En la mayoría es razonable esperar 6 meses una remisión espontánea con antiproteinúricos máximos.",
+        "No esperar 6 meses si hay deterioro de la función renal, SN grave que no responde o complicaciones graves del SN (IRA, infecciones, trombosis).",
+        "Riesgo bajo (VFG normal, proteinuria <3,5 g/d y albúmina >3,0 g/dL, o caída >50% tras 6 meses de IECA/ARA II): solo observar, sin inmunosupresión.",
+        "Riesgo moderado (VFG normal, proteinuria >3,5 g/d sin caída >50% tras 6 meses de IECA/ARA II, sin criterios de alto riesgo): observar, rituximab o anticalcineurínico ± glucocorticoides.",
+        "Riesgo alto (VFG <60 y/o proteinuria >8 g/d por >6 meses; o VFG normal con proteinuria persistente más albúmina <2,5 g/dL, anti-PLA2R >50 RU/mL u otros marcadores): rituximab, ciclofosfamida + glucocorticoides, o anticalcineurínico + rituximab.",
+        "Riesgo muy alto (SN con riesgo vital o deterioro rápido de función renal sin otra causa): ciclofosfamida + glucocorticoides. Con VFG reducida, solo los alquilantes han demostrado beneficio.",
+        "Esquemas: ciclofosfamida cíclica (metilprednisolona 1 g EV por 3 días al inicio de los meses 1, 3 y 5; prednisona 0,5 mg/kg/d en meses 1, 3 y 5; ciclofosfamida 2,5 mg/kg/d en meses 2, 4 y 6); rituximab 1 g EV dos veces en 2 semanas o 375 mg/m² 1 a 4 veces semanales; tacrolimus 0,05-0,1 mg/kg/d por 12 meses; ciclosporina 3,5 mg/kg/d.",
+        "Ciclofosfamida: reducir la dosis a la mitad si la VFG cae bajo 50; dosis acumulada máxima 36 g (riesgo de neoplasia) y 10 g si se quiere preservar la fertilidad.",
+        "No sirven en monoterapia los corticoides ni el micofenolato. Los anticalcineurínicos tienen alta tasa de recaída al suspenderlos.",
+        "Anticoagulación: con albúmina <2,0 g/dL (púrpura de bromocresol) o <2,5 g/dL (verde de bromocresol) y bajo riesgo de sangrado, warfarina o HBPM + aspirina; con albúmina <3,0 g/dL y riesgo arterial >20/1000 pacientes-año, aspirina. La aspirina sola no previene la TEV; no omitir anticoagulación al iniciar prednisona."
+      ],
+      "algoritmo": [
+        { "paso": "Confirmar NM (anti-PLA2R positivo con SN, o biopsia) y buscar condiciones asociadas" },
+        { "paso": "Soporte óptimo para todos y anticoagulación según albúmina y riesgo de sangrado" },
+        { "si": "Riesgo bajo", "entonces": "Solo observación y soporte", "sino": "Estimar riesgo moderado, alto o muy alto" },
+        { "si": "Riesgo moderado", "entonces": "Observar, rituximab o anticalcineurínico ± glucocorticoides", "sino": "Riesgo alto: rituximab, ciclofosfamida + glucocorticoides o anticalcineurínico + rituximab" },
+        { "paso": "Riesgo muy alto (SN con riesgo vital o caída rápida de VFG): ciclofosfamida + glucocorticoides" },
+        { "paso": "Anti-PLA2R a los 6 meses del inicio: si desapareció, no agregar terapia; si persiste alto, reconsiderar el tratamiento" }
+      ],
+      "fuente": ["kdigo2021", "nad-nm"],
+      "seccion": "KDIGO Prácticas 3.2.1, 3.3.1-3.3.4 y 3.4.5, Recomendación 3.3.1, Figuras 30-34 y 38; NaD Tratamiento"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Historia natural: remisión espontánea en 30-45% (sobre todo en los 2 primeros años y con caída gradual de la proteinuria); curso agresivo en 15-20%; SN persistente sin deterioro en 40-60%.",
+        "Remisión completa: proteinuria <0,3 g/24 h; parcial: bajo el rango nefrótico (3,5 g/24 h) y sobre 0,3 g/24 h. La remisión parcial mantenida ya mejora la sobrevida renal.",
+        "Anti-PLA2R cada 3-6 meses (intervalo más corto si el título basal es alto, >150 RU/mL). La desaparición precede a la remisión clínica; ELISA <2 RU/mL o inmunofluorescencia negativa definen remisión inmunológica.",
+        "La mayoría responde dentro de 3 meses de iniciada la terapia; la proteinuria puede persistir 12-24 meses, así que la proteinuria moderada persistente no define resistencia.",
+        "Recaída: aumento de proteinuria con caída de albúmina tras una remisión; evaluar anti-PLA2R al momento de la remisión y de la recaída. Proteinuria persistente con albúmina que se normaliza sugiere GEFS secundaria.",
+        "Resistencia: persistencia de anti-PLA2R alto o sin cambios tras una línea de tratamiento en dosis y tiempo suficientes; derivar a centro experto si no responde a rituximab ni a ciclofosfamida.",
+        "Trasplante: anti-PLA2R positivos al trasplante implican alto riesgo de recurrencia (~50%; ~10% si desaparecieron). Después del trasplante, proteinuria mensual (biopsia si llega a 1 g/d) y anti-PLA2R cada 1-3 meses; recurrencia con proteinuria >1 g/d: rituximab 1 g los días 1 y 15."
+      ],
+      "fuente": ["kdigo2021", "nad-nm"],
+      "seccion": "KDIGO Figuras 27, 33-36; secciones 3.4.2 y 3.4.3; NaD Curso clínico y Marcadores pronósticos"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "nefro-nefropatia-membranosa-01",
+      "enunciado": "¿Contra qué antígeno se dirigen los anticuerpos en la mayoría (70-80%) de las nefropatías membranosas primarias?",
+      "alternativas": [
+        { "texto": "THSD7A", "explicacion": "Es un antígeno minoritario y su detección obliga a buscar neoplasia." },
+        { "texto": "Exostosina 1/2", "explicacion": "Se asocia sobre todo a NM lúpica, no a la mayoría de las primarias." },
+        { "texto": "Receptor de la fosfolipasa A2 tipo M (PLA2R)", "explicacion": "Correcta. Es el antígeno de 70-80% de las NM primarias; los anticuerpos son principalmente IgG4." },
+        { "texto": "Endopeptidasa neutra", "explicacion": "Fue el primer antígeno podocitario descrito, en NM neonatal, pero es muy raro." },
+        { "texto": "Dominio NC1 del colágeno IV de la membrana basal glomerular", "explicacion": "Es el antígeno de la enfermedad anti-membrana basal, no de la membranosa." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "nad-nm",
+        "seccion": "Etiología y patogenia",
+        "respaldo": "El receptor de la fosfolipasa A2 tipo M es el antígeno responsable de 70-80% de las NM primarias; los anticuerpos, principalmente IgG4, se unen a la cara subepitelial de la pared capilar.",
+        "cita": "constituye el antígeno responsable de un 70-80% de las NM primarias",
+        "enlace": "https://nefrologiaaldia.org/articulo/nefropatia-membranosa/"
+      },
+      "puntoClave": "NM primaria: anti-PLA2R (IgG4) en 70-80%."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-02",
+      "enunciado": "En la biopsia de un paciente con nefropatía membranosa, ¿qué hallazgo orienta a una causa secundaria?",
+      "alternativas": [
+        { "texto": "Espigas en la tinción de plata-metenamina", "explicacion": "Son típicas de la NM en general (estadio II), primaria o secundaria." },
+        { "texto": "IgG y C3 granular a lo largo de la pared capilar", "explicacion": "Es el patrón de inmunofluorescencia de toda NM." },
+        { "texto": "Depósitos electrondensos subepiteliales distribuidos en todos los glomérulos", "explicacion": "Son el hallazgo característico de la NM, no distinguen la causa." },
+        { "texto": "Predominio de IgG1-3 con depósitos subendoteliales y mesangiales", "explicacion": "Correcta. La NM primaria es IgG4 con depósitos solo subepiteliales; IgG1-3 y otras localizaciones sugieren secundaria (por ejemplo, lupus)." },
+        { "texto": "Tinción glomerular positiva para PLA2R", "explicacion": "Indica NM asociada a anti-PLA2R, que se considera primaria aunque coexista otra condición." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "nad-nm",
+        "seccion": "Anatomía patológica (Tabla 3)",
+        "respaldo": "Orientan a NM secundaria la activación de la vía clásica del complemento, los inmunocomplejos en mesangio o subendotelio además de los subepiteliales, y el predominio de IgG1-3 en lugar de la IgG4 característica de la primaria.",
+        "cita": "la predominancia de IgG1-3 en lugar de la IgG4 característica de la NM primaria",
+        "enlace": "https://nefrologiaaldia.org/articulo/nefropatia-membranosa/"
+      },
+      "puntoClave": "IgG4 y depósitos solo subepiteliales = primaria; IgG1-3, depósitos mesangiales o subendoteliales = secundaria."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-03",
+      "enunciado": "Hombre de 49 años con NM anti-PLA2R positiva. Tras 6 meses de losartán en dosis máxima mantiene proteinuria de 9 g/d, albúmina 2,3 g/dL (púrpura de bromocresol) y VFG 88 mL/min/1,73 m². Según KDIGO 2021, ¿en qué categoría de riesgo de progresión está?",
+      "alternativas": [
+        { "texto": "Riesgo bajo", "explicacion": "Exige proteinuria <3,5 g/d con albúmina >3,0 g/dL o caída >50% tras 6 meses de IECA/ARA II." },
+        { "texto": "Riesgo moderado", "explicacion": "Se reserva para quien no cumple criterios de alto riesgo; aquí hay proteinuria >8 g/d por >6 meses y albúmina <2,5 g/dL." },
+        { "texto": "Riesgo muy alto", "explicacion": "Requiere SN con riesgo vital o deterioro rápido de función renal sin otra explicación." },
+        { "texto": "Sin categoría hasta medir el título de anti-PLA2R", "explicacion": "El título ayuda, pero la clasificación usa VFG, proteinuria y albúmina, que ya definen la categoría." },
+        { "texto": "Riesgo alto", "explicacion": "Correcta. Proteinuria >8 g/d por más de 6 meses, o proteinuria persistente con albúmina <2,5 g/dL, definen riesgo alto." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Práctica 3.2.1 y Figura 30",
+        "respaldo": "Riesgo alto: VFG <60 y/o proteinuria >8 g/d por >6 meses, o VFG normal con proteinuria >3,5 g/d sin caída >50% tras 6 meses de IECA/ARA II más albúmina <25 g/L, anti-PLA2R >50 RU/mL u otros marcadores. Con proteinuria >8 g/d por más de 6 meses la probabilidad de remisión espontánea es solo 34%.",
+        "cita": "a 34% chance of spontaneous remission in patients with proteinuria >8 g/d for more than 6 months",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=135"
+      },
+      "puntoClave": "NM de alto riesgo: proteinuria >8 g/d por >6 meses, VFG <60 o albúmina <2,5 g/dL con proteinuria persistente."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-04",
+      "enunciado": "Mujer de 63 años con NM y SN grave. En 3 meses su creatinina sube de 1,1 a 2,0 mg/dL sin otra causa (sin diuréticos excesivos, hipotensión ni fármacos nefrotóxicos). Según KDIGO 2021, ¿qué tratamiento corresponde?",
+      "alternativas": [
+        { "texto": "Ciclofosfamida con glucocorticoides", "explicacion": "Correcta. En el riesgo muy alto (deterioro rápido de función renal) se usa ciclofosfamida + glucocorticoides; con VFG reducida solo los alquilantes han demostrado beneficio." },
+        { "texto": "Rituximab en monoterapia", "explicacion": "No hay evidencia suficiente de que el rituximab en dosis estándar prevenga la falla renal; se reserva para quien no tolera ciclofosfamida." },
+        { "texto": "Tacrolimus por 12 meses", "explicacion": "Los anticalcineurínicos no han demostrado reducir la falla renal y son nefrotóxicos con VFG en caída." },
+        { "texto": "Mantener solo IECA y diuréticos por otros 6 meses", "explicacion": "La espera no corresponde cuando la función renal se deteriora." },
+        { "texto": "Prednisona en monoterapia", "explicacion": "Los corticoides solos no son efectivos en la NM." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Recomendación 3.3.1 y Figura 31",
+        "respaldo": "En riesgo muy alto se indica ciclofosfamida + glucocorticoides; los alquilantes reducen el riesgo de falla renal y, con VFG reducida, son los únicos de beneficio probado.",
+        "cita": "In patients with reduced eGFR, only alkylating agents are of proven benefit",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=138"
+      },
+      "puntoClave": "NM con deterioro rápido de VFG (riesgo muy alto): ciclofosfamida + glucocorticoides."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-05",
+      "enunciado": "Según KDIGO 2021, ¿qué fármaco NO se recomienda en monoterapia para tratar la nefropatía membranosa?",
+      "alternativas": [
+        { "texto": "Rituximab", "explicacion": "Es una opción de primera línea en riesgo moderado y alto." },
+        { "texto": "Tacrolimus", "explicacion": "Puede usarse en riesgo moderado, aunque con alta tasa de recaída al suspenderlo." },
+        { "texto": "Ciclosporina", "explicacion": "Es un anticalcineurínico aceptado en riesgo moderado." },
+        { "texto": "Micofenolato", "explicacion": "Correcta. La guía 2012 lo desaconsejó en monoterapia y KDIGO 2021 lo mantiene: en un ensayo no aumentó las remisiones." },
+        { "texto": "Ciclofosfamida asociada a glucocorticoides", "explicacion": "No es monoterapia y es el esquema para riesgo alto o muy alto." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Figura 32 (nota al pie)",
+        "respaldo": "La guía KDIGO 2012 desaconsejó el micofenolato en monoterapia en NM y esa posición se mantiene: en un ensayo de 36 pacientes no aumentó la tasa de remisión.",
+        "cita": "The KDIGO 2012 guideline argued against the use of MMF monotherapy in patients with MN",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=137"
+      },
+      "puntoClave": "En NM no sirven en monoterapia el micofenolato ni los corticoides."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-06",
+      "enunciado": "Paciente con NM anti-PLA2R positiva tratado con rituximab. A los 6 meses el anti-PLA2R es indetectable, pero la proteinuria aún es de 4 g/d con albúmina en ascenso. ¿Cuál es la conducta más adecuada según KDIGO 2021?",
+      "alternativas": [
+        { "texto": "Agregar ciclofosfamida por resistencia al rituximab", "explicacion": "La proteinuria persistente no define resistencia; la remisión inmunológica precede a la clínica." },
+        { "texto": "No agregar terapia y seguir controlando", "explicacion": "Correcta. La desaparición del anti-PLA2R precede a la remisión clínica y debe llevar a no agregar más terapia." },
+        { "texto": "Repetir rituximab de inmediato", "explicacion": "La redosis se plantea si el anticuerpo persiste, no si ya desapareció." },
+        { "texto": "Biopsia renal urgente", "explicacion": "Se considera si la proteinuria persiste pese a la pérdida del anticuerpo con albúmina normal; aquí la albúmina va mejorando." },
+        { "texto": "Cambiar a tacrolimus", "explicacion": "No hay indicación de cambiar terapia con remisión inmunológica." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Figura 30 (nota) y Figura 33",
+        "respaldo": "La desaparición de los anti-PLA2R precede a la remisión clínica y debe llevar a abstenerse de terapia adicional.",
+        "cita": "Disappearance of anti-PLA2R antibodies precedes clinical remission and should lead to refraining from additional therapy",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=56"
+      },
+      "puntoClave": "Anti-PLA2R negativo tras tratamiento: esperar la remisión clínica, sin terapia adicional."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-07",
+      "enunciado": "Según KDIGO 2021, en NM con síndrome nefrótico, ¿bajo qué concentración de albúmina medida con púrpura de bromocresol se considera alto el riesgo de tromboembolismo venoso?",
+      "alternativas": [
+        { "texto": "2,0 g/dL", "explicacion": "Correcta. Equivale a ~2,5 g/dL con verde de bromocresol, el método usado en la mayoría de los estudios." },
+        { "texto": "3,5 g/dL", "explicacion": "Es el límite de remisión completa, no de riesgo trombótico." },
+        { "texto": "3,0 g/dL", "explicacion": "Con púrpura de bromocresol, bajo 3,0 g/dL se evalúa el riesgo arterial (aspirina), no el venoso." },
+        { "texto": "1,5 g/dL", "explicacion": "Es demasiado bajo; el riesgo venoso alto empieza bajo 2,0 g/dL con este método." },
+        { "texto": "2,5 g/dL", "explicacion": "Es el umbral con verde de bromocresol; con púrpura de bromocresol corresponde 2,0 g/dL." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Práctica 3.4.5 y Figura 38",
+        "respaldo": "La guía sugiere usar 25 g/L como umbral con verde de bromocresol y 20 g/L con púrpura de bromocresol o inmunonefelometría.",
+        "cita": "as a threshold when using BCG, and 20 g/l (2.0 g/dl) when using BCP or immunonephelometry",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=61"
+      },
+      "puntoClave": "Umbral de riesgo venoso en NM: albúmina <2,0 g/dL (púrpura) o <2,5 g/dL (verde de bromocresol)."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-08",
+      "enunciado": "Mujer de 44 años con NM anti-PLA2R positiva: proteinuria 2,4 g/d, albúmina 3,4 g/dL (púrpura de bromocresol) y VFG 95 mL/min/1,73 m². ¿Qué corresponde?",
+      "alternativas": [
+        { "texto": "Rituximab 1 g por 2 dosis", "explicacion": "La inmunosupresión agrega riesgo sin beneficio en este perfil de bajo riesgo." },
+        { "texto": "Ciclofosfamida cíclica con glucocorticoides por 6 meses", "explicacion": "Se reserva para riesgo alto o muy alto." },
+        { "texto": "Tacrolimus por 12 meses", "explicacion": "No se indica inmunosupresión con proteinuria <3,5 g/d, albúmina >3,0 g/dL y VFG >60." },
+        { "texto": "Biopsia renal antes de decidir", "explicacion": "Con anti-PLA2R positivo y VFG normal la biopsia no cambia el diagnóstico." },
+        { "texto": "IECA/ARA II y control, sin inmunosupresión", "explicacion": "Correcta. Riesgo bajo: tratamiento conservador y vigilancia de proteinuria y VFG." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Práctica 3.3.2",
+        "respaldo": "No se requiere inmunosupresión en NM con proteinuria <3,5 g/d, albúmina >30 g/L (púrpura de bromocresol o inmunoensayo) y VFG >60 mL/min/1,73 m².",
+        "cita": "Immunosuppressive therapy is not required in patients with MN, proteinuria <3.5 g/d, serum albumin >30 g/l",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=135"
+      },
+      "puntoClave": "NM con proteinuria <3,5 g/d, albúmina >3,0 g/dL y VFG >60: sin inmunosupresión."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 58 años, sin antecedentes, derivado desde el consultorio por edema de extremidades inferiores de 2 meses. PA 128/80 mmHg. Proteinuria 7,5 g/24 h, albúmina 2,4 g/dL, creatinina 0,9 mg/dL (VFG 92 mL/min/1,73 m²). Sedimento con escasos glóbulos rojos. C3 y C4 normales, ANA negativo, anti-PLA2R 180 RU/mL. ¿La conducta más adecuada es?",
+      "alternativas": [
+        { "texto": "Biopsia renal para confirmar el diagnóstico", "explicacion": "Con SN, anti-PLA2R positivo y VFG normal, la biopsia no es necesaria para diagnosticar NM." },
+        { "texto": "Diagnóstico de NM sin biopsia y buscar causas asociadas", "explicacion": "Correcta. Se confirma la NM por serología y se evalúan causas asociadas (fármacos, infecciones, neoplasia según edad)." },
+        { "texto": "PET-CT para descartar una neoplasia oculta asociada", "explicacion": "El tamizaje de cáncer es según edad y programas poblacionales; un anti-PLA2R positivo no obliga a PET-CT." },
+        { "texto": "Iniciar ciclofosfamida con glucocorticoides", "explicacion": "Primero se confirma y estratifica el riesgo con soporte; la ciclofosfamida se reserva para riesgo alto o muy alto." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Prácticas 3.1.1 y 3.1.2",
+        "respaldo": "No se requiere biopsia para confirmar NM en pacientes con SN y anti-PLA2R positivo; todo paciente con NM debe evaluarse por condiciones asociadas, sea o no positivo para los anticuerpos.",
+        "cita": "A kidney biopsy is not required to confirm the diagnosis of membranous nephropathy (MN) in patients with nephrotic syndrome",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=55"
+      },
+      "puntoClave": "SN + anti-PLA2R positivo + VFG normal: NM sin biopsia, y siempre buscar condiciones asociadas."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 66 años, tabáquico de 40 paquetes-año, con baja de 5 kg en 4 meses. Derivado por SN: proteinuria 6 g/24 h, albúmina 2,6 g/dL, VFG 75 mL/min/1,73 m². Anti-PLA2R negativo. Biopsia renal: nefropatía membranosa con tinción glomerular positiva para THSD7A. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "Anti-PLA2R por inmunofluorescencia", "explicacion": "La biopsia ya identificó el antígeno (THSD7A); repetir el anti-PLA2R no cambia la conducta." },
+        { "texto": "ANCA", "explicacion": "No hay datos de vasculitis; no orienta a la causa de esta NM." },
+        { "texto": "TC de tórax, abdomen y pelvis", "explicacion": "Correcta. La NM asociada a THSD7A obliga a buscar neoplasia, más aún con tabaquismo y baja de peso." },
+        { "texto": "Crioglobulinas", "explicacion": "Se asocian a glomerulonefritis membranoproliferativa con complemento bajo, no a esta NM." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "nad-nm",
+        "seccion": "Nefropatías membranosas secundarias",
+        "respaldo": "Aunque la medición de anticuerpos contra THSD7A no es generalizada, su detección obliga a profundizar en la búsqueda de tumores, al igual que NELL-1.",
+        "cita": "su detección obligaría a profundizar en la búsqueda de tumores",
+        "enlace": "https://nefrologiaaldia.org/articulo/nefropatia-membranosa/"
+      },
+      "puntoClave": "NM con THSD7A o NELL-1: buscar neoplasia."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 39 años con NM anti-PLA2R positiva (35 RU/mL). Tras 6 meses de enalapril en dosis máxima y dieta hiposódica: proteinuria 5,2 g/24 h (inicial 5,8), albúmina 3,1 g/dL (púrpura de bromocresol), VFG 98 mL/min/1,73 m². Desea inmunosupresión por edema persistente. ¿El tratamiento de elección es?",
+      "alternativas": [
+        { "texto": "Ciclofosfamida cíclica con glucocorticoides", "explicacion": "Su toxicidad la restringe a riesgo alto o muy alto; aquí el riesgo es moderado." },
+        { "texto": "Prednisona en monoterapia", "explicacion": "Los corticoides solos no son efectivos en la NM." },
+        { "texto": "Micofenolato en monoterapia", "explicacion": "No se recomienda en monoterapia en la NM." },
+        { "texto": "Rituximab", "explicacion": "Correcta. En riesgo moderado con función renal conservada, rituximab (o anticalcineurínico) se prefiere por su perfil de efectos adversos." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Recomendación 3.3.1 y Figura 31",
+        "respaldo": "Rituximab y anticalcineurínicos aumentan las remisiones y su mejor perfil de efectos adversos favorece su uso sobre la ciclofosfamida como tratamiento inicial en NM con función renal conservada.",
+        "cita": "favors their use over cyclophosphamide as initial treatment in patients with MN and maintained kidney function",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=137"
+      },
+      "puntoClave": "NM de riesgo moderado con VFG normal: rituximab o anticalcineurínico, no ciclofosfamida."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 45 años con NM recién diagnosticada. Proteinuria 11 g/24 h, albúmina 1,8 g/dL (púrpura de bromocresol), VFG 80 mL/min/1,73 m². Sin antecedentes de sangrado, plaquetas y coagulación normales; riesgo de sangrado bajo en la calculadora GN tools. Va a iniciar prednisona con ciclofosfamida. Respecto de la trombosis, ¿la conducta más adecuada es?",
+      "alternativas": [
+        { "texto": "Aspirina 100 mg/d", "explicacion": "La aspirina es insuficiente para prevenir el tromboembolismo venoso." },
+        { "texto": "Diferir la anticoagulación por el inicio de corticoides", "explicacion": "Los glucocorticoides aumentan el riesgo de trombosis; no se debe omitir la anticoagulación al iniciarlos." },
+        { "texto": "Solo deambulación y medias de compresión", "explicacion": "Con albúmina <2,0 g/dL y bajo riesgo de sangrado corresponde anticoagulación farmacológica." },
+        { "texto": "Warfarina o HBPM con aspirina", "explicacion": "Correcta. Albúmina <2,0 g/dL (púrpura) con bajo riesgo de sangrado: anticoagulación profiláctica." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Práctica 3.4.5 y Figura 38",
+        "respaldo": "Con albúmina bajo el umbral, alto riesgo venoso y bajo riesgo de sangrado se indica warfarina o HBPM + aspirina; la aspirina es insuficiente para prevenir la TEV, y los glucocorticoides aumentan el riesgo de trombosis.",
+        "cita": "Use of aspirin is insufficient to prevent venous thromboembolism (VTE); use of warfarin is sufficient to prevent ATE",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=61"
+      },
+      "puntoClave": "NM con albúmina <2,0 g/dL y bajo riesgo de sangrado: warfarina o HBPM + aspirina; la aspirina sola no basta."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "nefro-nefropatia-membranosa-e01",
+      "tipo": "vf",
+      "afirmacion": "En la NM asociada a anti-PLA2R, los anticuerpos se miden cada 3 a 6 meses, con el intervalo más corto si el título basal es alto.",
+      "verdadero": true,
+      "explicacion": "Un título alto (>150 RU/mL por ELISA) justifica controles más seguidos; los cambios del título ayudan a estimar el riesgo.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Figura 30 (nota) y Figura 27",
+        "respaldo": "Los anti-PLA2R deben medirse cada 3 a 6 meses, con el intervalo más corto en pacientes con títulos basales altos.",
+        "cita": "Anti-PLA2R antibodies should be measured at 3-to-6-month intervals",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=56"
+      },
+      "puntoClave": "Anti-PLA2R cada 3-6 meses; más seguido si el título basal es alto."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-e02",
+      "tipo": "vf",
+      "afirmacion": "En la nefropatía membranosa el complemento sérico está típicamente disminuido.",
+      "verdadero": false,
+      "explicacion": "Falso. El complemento sérico es normal; un C3 bajo orienta a otras glomerulopatías (lupus, postinfecciosa, membranoproliferativa).",
+      "fuente": {
+        "ref": "nad-nm",
+        "seccion": "Cuadro clínico",
+        "respaldo": "Los pacientes muestran las alteraciones del SN (hiperlipidemia, hipoalbuminemia, proteínas totales bajas) con niveles de complemento sérico normales.",
+        "cita": "(hiperlipidemia, hipoalbuminemia y descenso de proteínas totales). Los niveles de complemento sérico son normales.",
+        "enlace": "https://nefrologiaaldia.org/articulo/nefropatia-membranosa/"
+      },
+      "puntoClave": "NM: complemento sérico normal."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-e03",
+      "tipo": "vf",
+      "afirmacion": "La monoterapia con corticoides no es efectiva para inducir remisión en la nefropatía membranosa.",
+      "verdadero": true,
+      "explicacion": "Los corticoides solo aportan combinados con ciclofosfamida (o anticalcineurínico); solos no superan al tratamiento conservador.",
+      "fuente": {
+        "ref": "nad-nm",
+        "seccion": "Regímenes basados en ciclofosfamida",
+        "respaldo": "La monoterapia con corticoides no es efectiva según un estudio prospectivo, aunque probablemente potencian la acción de otros fármacos.",
+        "cita": "Es importante recordar que la monoterapia con corticoides no es efectiva, según los resultados de un estudio prospectivo",
+        "enlace": "https://nefrologiaaldia.org/articulo/nefropatia-membranosa/"
+      },
+      "puntoClave": "NM: corticoides solos no sirven."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-e04",
+      "tipo": "vf",
+      "afirmacion": "La hematuria macroscópica es una forma habitual de presentación de la nefropatía membranosa.",
+      "verdadero": false,
+      "explicacion": "Falso. La microhematuria es relativamente frecuente, pero la macroscópica es muy rara y obliga a descartar trombosis de venas renales o tumor urológico.",
+      "fuente": {
+        "ref": "nad-nm",
+        "seccion": "Cuadro clínico",
+        "respaldo": "La hematuria macroscópica es muy rara en la NM y obliga a descartar trombosis de las venas renales o tumores urológicos.",
+        "cita": "es muy rara y obliga a descartar la presencia de trombosis de las venas renales o tumores urológicos",
+        "enlace": "https://nefrologiaaldia.org/articulo/nefropatia-membranosa/"
+      },
+      "puntoClave": "NM con hematuria macroscópica: pensar en trombosis de vena renal o tumor urológico."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-e05",
+      "tipo": "cifra",
+      "texto": "KDIGO 2021 fija en ___ g la dosis acumulada máxima de ciclofosfamida en la NM para limitar el riesgo de neoplasia.",
+      "correcta": "36",
+      "distractores": ["18", "50", "72"],
+      "explicacion": "El tope por riesgo de neoplasia es 36 g; para mayor seguridad KDIGO suele limitarla a 25 g, y si se quiere preservar la fertilidad, a 10 g. Seis meses de ciclofosfamida cíclica en un hombre de 80 kg suman 18 g.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Figuras 33 y 34 (notas)",
+        "respaldo": "La dosis acumulada de ciclofosfamida no debe exceder 36 g para limitar el riesgo de neoplasias, ni 10 g si se requiere preservar la fertilidad.",
+        "cita": "The cumulative dose should not exceed 36 g to limit risk of malignancies",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=58"
+      },
+      "puntoClave": "Ciclofosfamida: máximo acumulado 36 g (10 g si se quiere preservar fertilidad)."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-e06",
+      "tipo": "cifra",
+      "texto": "Por ELISA, un anti-PLA2R bajo ___ RU/mL define remisión inmunológica completa.",
+      "correcta": "2",
+      "distractores": ["14", "20", "50"],
+      "explicacion": "Bajo 2 RU/mL es remisión inmunológica completa; desde 14 RU/mL el ELISA es positivo, y >50 RU/mL es un criterio de alto riesgo.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Figura 33 (nota)",
+        "respaldo": "Una inmunofluorescencia negativa indica remisión inmunológica; por ELISA se usa un corte de 2 RU/mL para definir remisión inmunológica completa.",
+        "cita": "a cutoff value of 2 RU/ml should be used to define complete immunologic remission",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=58"
+      },
+      "puntoClave": "Remisión inmunológica completa: anti-PLA2R <2 RU/mL por ELISA."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-e07",
+      "tipo": "cifra",
+      "texto": "Si la VFG cae bajo ___ mL/min/1,73 m², la dosis de ciclofosfamida en la NM se reduce a la mitad.",
+      "correcta": "50",
+      "distractores": ["30", "45", "60"],
+      "explicacion": "Bajo 50 mL/min/1,73 m² se usa media dosis; si no se tolera o ya no puede usarse ciclofosfamida, se ofrece rituximab.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Figura 31 (nota)",
+        "respaldo": "Si la VFG cae bajo 50 mL/min por 1,73 m², las dosis de ciclofosfamida deben reducirse a la mitad.",
+        "cita": "If eGFR falls below 50 ml/min per 1.73 m2, the doses of cyclophosphamide should be halved",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=57"
+      },
+      "puntoClave": "Ciclofosfamida en NM: media dosis si VFG <50."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada categoría de riesgo de la NM (KDIGO 2021) con un criterio que la define.",
+      "pares": [
+        ["Riesgo bajo", "Proteinuria <3,5 g/d, albúmina >3,0"],
+        ["Riesgo moderado", "Proteinuria >3,5 sin criterios altos"],
+        ["Riesgo alto", "Proteinuria >8 g/d por >6 meses"],
+        ["Riesgo muy alto", "SN con riesgo vital"]
+      ],
+      "explicacion": "Todas las categorías salvo el muy alto suponen evaluar la respuesta a 6 meses de IECA/ARA II; el muy alto incluye también el deterioro rápido de función renal sin otra causa.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Práctica 3.2.1 y Figura 30",
+        "respaldo": "La guía clasifica el riesgo de pérdida progresiva de función renal en bajo, moderado, alto y muy alto según VFG, proteinuria, albúmina y biomarcadores como anti-PLA2R.",
+        "cita": "In patients with MN, use clinical and laboratory criteria to assess the risk of progressive loss of kidney function",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=56"
+      },
+      "puntoClave": "Riesgo NM: bajo (<3,5 g/d), moderado, alto (>8 g/d, VFG <60, albúmina <2,5), muy alto (riesgo vital)."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco con su esquema habitual en la NM según KDIGO 2021.",
+      "pares": [
+        ["Rituximab", "1 g x2, separadas 2 semanas"],
+        ["Ciclofosfamida cíclica", "2,5 mg/kg/d en meses pares"],
+        ["Tacrolimus", "0,05-0,1 mg/kg/d por 12 meses"],
+        ["Ciclosporina", "3,5 mg/kg/d"]
+      ],
+      "explicacion": "La ciclofosfamida cíclica alterna con metilprednisolona y prednisona en los meses 1, 3 y 5; los anticalcineurínicos suelen asociarse a prednisona 10 mg/d.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Figura 32 y Figura 33 (nota)",
+        "respaldo": "Rituximab 1 g EV dos veces en 2 semanas (o 375 mg/m² 1 a 4 veces); ciclofosfamida 2,5 mg/kg/d en meses 2, 4 y 6; tacrolimus 0,05-0,1 mg/kg/d por 12 meses; ciclosporina 3,5 mg/kg/d.",
+        "cita": "Retreatment with rituximab should be given similarly to the initial treatment with 1 or 2 infusions of 1 g rituximab",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=58"
+      },
+      "puntoClave": "Rituximab 1 g x2 en 2 semanas; ciclofosfamida 2,5 mg/kg/d meses pares; tacrolimus 12 meses."
+    },
+    {
+      "id": "nefro-nefropatia-membranosa-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena la secuencia esperada tras iniciar inmunosupresión en una NM anti-PLA2R positiva.",
+      "pasos": [
+        "Iniciar inmunosupresión según categoría de riesgo",
+        "Negativización del anti-PLA2R (remisión inmunológica)",
+        "Proteinuria bajo 3,5 g/d (remisión parcial)",
+        "Proteinuria bajo 0,3 g/d (remisión completa)"
+      ],
+      "explicacion": "La caída del anticuerpo precede en semanas a meses a la de la proteinuria; por eso el anti-PLA2R guía la decisión de agregar o no terapia.",
+      "fuente": {
+        "ref": "nad-nm",
+        "seccion": "Marcadores pronósticos",
+        "respaldo": "La disminución de anti-PLA2R (remisión inmunológica) precede en varias semanas o meses a la remisión clínica, manifestada por la disminución de la proteinuria.",
+        "cita": "la disminución de anti-PLA2R (remisión inmunológica) precede en varias semanas-meses a la remisión clínica",
+        "enlace": "https://nefrologiaaldia.org/articulo/nefropatia-membranosa/"
+      },
+      "puntoClave": "Primero cae el anti-PLA2R, después la proteinuria."
+    }
+  ],
+  "tarjetas": [
+    { "id": "nefro-nefropatia-membranosa-t01", "frente": "¿Sensibilidad y especificidad del anti-PLA2R para diagnosticar NM?", "reverso": "78% y 99% (metaanálisis citado por KDIGO 2021).", "ref": "kdigo2021" },
+    { "id": "nefro-nefropatia-membranosa-t02", "frente": "¿Con qué frecuencia remite espontáneamente la NM con SN?", "reverso": "30-45%, la mayoría en los primeros 2 años y con descenso gradual de la proteinuria.", "ref": "nad-nm" },
+    { "id": "nefro-nefropatia-membranosa-t03", "frente": "¿Qué fracción de NM tiene un curso agresivo?", "reverso": "15-20%: proteinuria masiva y caída de función renal en 12-24 meses.", "ref": "nad-nm" },
+    { "id": "nefro-nefropatia-membranosa-t04", "frente": "¿Qué fármacos se asocian a NM secundaria?", "reverso": "AINE, oro y penicilamina.", "ref": "kdigo2021" },
+    { "id": "nefro-nefropatia-membranosa-t05", "frente": "¿Principal problema de los anticalcineurínicos en la NM?", "reverso": "Recaídas cercanas a 50% al suspenderlos, sobre todo con retiro rápido.", "ref": "nad-nm" },
+    { "id": "nefro-nefropatia-membranosa-t06", "frente": "¿Cuánto observar con antiproteinúrico antes de inmunosuprimir una NM?", "reverso": "En la mayoría, 6 meses; antes si hay deterioro de VFG, SN grave refractario o complicaciones.", "ref": "kdigo2021" },
+    { "id": "nefro-nefropatia-membranosa-t07", "frente": "¿Qué glomerulopatía tiene el mayor riesgo trombótico?", "reverso": "La NM, sobre todo en los primeros 6-12 meses del inicio.", "ref": "kdigo2021" },
+    { "id": "nefro-nefropatia-membranosa-t08", "frente": "¿Qué anti-PLA2R al momento del trasplante predice recurrencia?", "reverso": "Anticuerpos presentes: mayor riesgo; ausentes: riesgo bajo.", "ref": "kdigo2021" }
+  ]
+}

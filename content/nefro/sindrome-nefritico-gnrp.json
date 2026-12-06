@@ -1,0 +1,856 @@
+{
+  "id": "nefro-sindrome-nefritico-gnrp",
+  "especialidad": "Nefrología",
+  "tema": "Síndrome nefrítico y GN rápidamente progresiva",
+  "orden": 9,
+  "fuentes": [
+    {
+      "id": "kdigo2021",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases (Kidney Int 2021;100(4S):S1-S276)",
+      "anio": 2021,
+      "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf"
+    },
+    {
+      "id": "kdigo2021irgn",
+      "sociedad": "KDIGO",
+      "guia": "Top 10 Takeaways for Clinicians from the KDIGO 2021 Guideline for Infection-related Glomerulonephritis",
+      "anio": 2021,
+      "url": "https://kdigo.org/wp-content/uploads/2017/02/Key-Takeaways-Infection-related-Glomerulonephritis-GD-GL-Clinicians.pdf"
+    },
+    {
+      "id": "kdigo2025iga",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2025 Clinical Practice Guideline for the Management of IgA Nephropathy (IgAN) and IgA Vasculitis (IgAV) (Kidney Int 2025;108(4S):S1-S71)",
+      "anio": 2025,
+      "url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2025-IgAN-IgAV-Guideline.pdf"
+    },
+    {
+      "id": "kdigo2024ln",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2024 Clinical Practice Guideline for the Management of Lupus Nephritis (Kidney Int 2024;105(1S):S1-S69)",
+      "anio": 2024,
+      "url": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO_2024_Lupus_Nephritis_Guideline.pdf"
+    },
+    {
+      "id": "kdigo2024aav",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2024 Clinical Practice Guideline for the Management of ANCA-Associated Vasculitis (Kidney Int 2024;105(3S):S71-S116)",
+      "anio": 2024,
+      "url": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El síndrome nefrítico es la expresión clínica de la inflamación glomerular: hematuria glomerular, proteinuria, hipertensión, edema y caída de la filtración. En la GN los eritrocitos urinarios son dismórficos y pequeños, y los cilindros hemáticos o los acantocitos indican inflamación glomerular activa. La agresión inmune tiene tres patrones en la inmunofluorescencia: depósitos granulares de inmunocomplejos (GN postinfecciosa, nefropatía IgA, nefritis lúpica, GN membranoproliferativa), depósito lineal de IgG a lo largo de la membrana basal (enfermedad anti-MBG) o patrón pauciinmune, con poco o nada de inmunocomplejos (vasculitis ANCA). En la GN postinfecciosa el C3 suele predominar sobre la IgG, lo que sugiere activación de la vía alterna del complemento. Cuando la inflamación es intensa se forman medias lunas y la VFG cae en días o semanas: es la GN rápidamente progresiva (GNRP).",
+      "esquema": [
+        "Agresión inmune: inmunocomplejos (postinfecciosa, IgA, lupus), anticuerpos anti-MBG o ANCA",
+        "Inflamación y proliferación glomerular; medias lunas si la lesión es grave",
+        "Hematuria glomerular, proteinuria, HTA, edema y caída rápida de la VFG (GNRP)"
+      ],
+      "fuente": [
+        "kdigo2021",
+        "kdigo2024aav"
+      ],
+      "seccion": "KDIGO 2021, 1.3 (hematuria) y 7.1.1; KDIGO 2024 ANCA, 9.1"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Hematuria glomerular: la tira reactiva positiva se confirma con sedimento fresco. En la GN 50-80% de los eritrocitos son dismórficos; cilindros hemáticos o acantocitos >5% indican habitualmente GN inflamatoria. La hematuria visible glomerular da orina rojiza o café, sin coágulos y sin síntomas urinarios.",
+        "GNRP: caída de la VFG en días o semanas con sedimento glomerular. KDIGO 2025 define la nefropatía IgA rápidamente progresiva como caída ≥50% de la VFGe en ≤3 meses, una vez excluidas vasculitis ANCA, anti-MBG y causas reversibles.",
+        "Ante caída rápida de la función con proteína y sangre en la orina y sedimento glomerular sin infección urinaria: considerar GNRP, buscar manifestaciones extrarrenales, pedir ANCA, ANA, anti-MBG y complemento, descartar infección y biopsiar si es factible.",
+        "Lesión pulmonar y renal simultánea (síndrome pulmón-riñón) obliga a sospechar vasculitis. Un anti-MBG positivo indica plasmaféresis urgente sin esperar la biopsia; el diagnóstico de anti-MBG debe hacerse sin demora en toda GNRP.",
+        "GN postinfecciosa: aparece tras una latencia de días a varias semanas (faringitis 1-2 semanas, impétigo 4-6 semanas). El estreptococo explica hoy solo 28-47% de los casos; Staphylococcus 12-24% y gramnegativos hasta 22%.",
+        "GN por endocarditis (sobre todo Staphylococcus aureus): C3 bajo en 53% y C4 bajo en 19%; la lesión más frecuente es GN con medias lunas (>50%). GN IgA dominante asociada a infección: diabéticos y comórbidos con bacteriemia estafilocócica, hipocomplementemia en 30-50%.",
+        "Nefropatía IgA: el patrón de glomerulopatía primaria más frecuente del mundo; solo se diagnostica con biopsia. Puede dar IRA con hematuria macroscópica durante una infección respiratoria alta. Se presenta con hematuria, proteinuria y C3 normal.",
+        "Nefritis lúpica: estudiar en todo LES creatinina, orina con sedimento, índice proteína/creatinina, anti-DNA y complemento. Si hay proteinuria o sedimento anormal (acantocitos ≥5%, cilindros hemáticos o leucocitarios), cuantificar la proteinuria: con ≥500 mg/d, considerar biopsia; también si la VFG cae sin otra causa y se confirma al repetir. Clasificación ISN/RPS.",
+        "La biopsia es el estándar diagnóstico, pero puede tratarse sin ella en vasculitis ANCA MPO o PR3 positiva, enfermedad anti-MBG y LES; en niños, la GN postestreptocócica típica se maneja sin biopsia."
+      ],
+      "fuente": [
+        "kdigo2021",
+        "kdigo2024aav",
+        "kdigo2025iga",
+        "kdigo2024ln"
+      ],
+      "seccion": "KDIGO 2021: 1.1, 1.3, 7.1 y figuras 2 y 56; KDIGO 2024 ANCA: figura 3; KDIGO 2025 IgA: 1.2 y 1.5; KDIGO 2024 LN: 10.1"
+    },
+    "estudio": {
+      "puntos": [
+        "Toda glomerulopatía proteinúrica se estudia para VHB; con conductas de riesgo, también VHC y VIH.",
+        "Si la GN postinfecciosa es dudosa: ANA, ANCA (puede haber PR3-ANCA en nefritis del shunt y endocarditis) y anti-MBG.",
+        "La biopsia en GN asociada a infección sirve cuando no se demuestra la infección, el diagnóstico es dudoso o para pronóstico."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Sedimento urinario fresco",
+            "Eritrocitos dismórficos, acantocitos >5%, cilindros hemáticos"
+          ],
+          [
+            "Creatinina, VFG y proteinuria (IPC u orina de 24 h)",
+            "Velocidad de caída de la función y magnitud de la proteinuria"
+          ],
+          [
+            "C3 y C4",
+            "Bajos en postinfecciosa, endocarditis, GN membranoproliferativa o C3 y lupus; normal en IgA"
+          ],
+          [
+            "ASO, anti-DNasa B y cultivos (faringe, piel, hemocultivos)",
+            "Infección estreptocócica o bacteriana en curso"
+          ],
+          [
+            "ANCA (MPO y PR3), anti-MBG, ANA y anti-DNA",
+            "GN pauciinmune, anti-MBG o lupus"
+          ],
+          [
+            "VHB, VHC, VIH y crioglobulinas",
+            "GN asociada a virus o crioglobulinemia"
+          ],
+          [
+            "Ecocardiograma",
+            "Vegetaciones si se sospecha endocarditis"
+          ],
+          [
+            "Biopsia renal con inmunofluorescencia",
+            "Patrón granular, lineal o pauciinmune; proporción de medias lunas"
+          ]
+        ]
+      },
+      "fuente": [
+        "kdigo2021",
+        "kdigo2021irgn",
+        "kdigo2024aav"
+      ],
+      "seccion": "KDIGO 2021: figura 56, PP 7.1.1.1 y 7.2.2.1.1; Top 10 IRGN; KDIGO 2024 ANCA: figura 3"
+    },
+    "tratamiento": {
+      "puntos": [
+        "GN postinfecciosa: tratamiento de soporte (edema, HTA, proteinuria); la inmunosupresión en general no se aconseja. Antibióticos según la infección; no cambian el curso de la GN postinfecciosa, y en la postestreptocócica se dan si hay cultivo positivo para cortar el contagio. Los corticoides en dosis altas no tienen beneficio demostrado.",
+        "GN por endocarditis: erradicar la infección (a veces requiere recambio valvular); corticoides e inmunosupresión sin beneficio probado y con riesgo, incluso con medias lunas.",
+        "Nefropatía IgA (KDIGO 2025): IECA o ARA II en dosis máxima tolerada para todos (1B); sodio <2 g/d, dejar tabaco, PA ≤120/70 mmHg. Meta de proteinuria <0,5 g/d e idealmente <0,3 g/d. Con riesgo de progresión (proteinuria ≥0,5 g/d) se sugieren iSGLT2 (2B), sparsentan (2B, no junto a IECA ni ARA II) y budesonida de liberación dirigida por 9 meses (2B).",
+        "IgA sin acceso a budesonida dirigida: metilprednisolona 0,4 mg/kg/d (máximo 32 mg/d) por 2 meses y descenso de 4 mg/d cada mes, total 6-9 meses, con profilaxis de Pneumocystis jirovecii y antiviral en portadores de VHB. No hacer amigdalectomía en pacientes no japoneses.",
+        "IgA con IRA y hematuria macroscópica: soporte; rebiopsiar si la función no mejora 2 semanas después de cesar la hematuria. IgA rápidamente progresiva: ciclofosfamida y corticoides como en vasculitis ANCA; no hay evidencia para rituximab.",
+        "Nefritis lúpica (KDIGO 2024): hidroxicloroquina a todo LES salvo contraindicación (1C). Clase III o IV: corticoides más ácido micofenólico, o ciclofosfamida EV en dosis baja, o belimumab con alguno de ellos, o ácido micofenólico con inhibidor de calcineurina si la función renal no está muy deteriorada (1B). Mantención con ácido micofenólico (1B), total ≥36 meses.",
+        "GNRP según causa: anti-MBG con plasmaféresis, corticoides y ciclofosfamida sin esperar confirmación; vasculitis ANCA con corticoides más rituximab o ciclofosfamida sin esperar la biopsia; GN por inmunocomplejos idiopática con medias lunas, corticoides en dosis altas y ciclofosfamida."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Hematuria glomerular con proteinuria, HTA o edema: sedimento, creatinina y cuantificar proteinuria"
+        },
+        {
+          "si": "Caída rápida de la VFG (días a semanas)",
+          "entonces": "Sospechar GNRP: ANCA, anti-MBG, ANA, complemento, descartar infección y biopsia urgente",
+          "sino": "Orientar por contexto: infección reciente, LES, hematuria con cuadro respiratorio (IgA)"
+        },
+        {
+          "si": "Anti-MBG positivo o alta sospecha (GNRP con hemorragia alveolar)",
+          "entonces": "Plasmaféresis y corticoides de inmediato; ciclofosfamida al confirmar",
+          "sino": "ANCA MPO o PR3 positivo con clínica compatible: inducción sin esperar la biopsia"
+        },
+        {
+          "si": "C3 bajo con infección previa o en curso",
+          "entonces": "GN asociada a infección: soporte y tratar la infección",
+          "sino": "C3 normal con proteinuria ≥0,5 g/d: biopsia (nefropatía IgA)"
+        },
+        {
+          "paso": "C3 bajo que persiste más de 12 semanas: biopsia para descartar GN C3"
+        }
+      ],
+      "fuente": [
+        "kdigo2021",
+        "kdigo2021irgn",
+        "kdigo2025iga",
+        "kdigo2024ln",
+        "kdigo2024aav"
+      ],
+      "seccion": "KDIGO 2021: figura 57, PP 8.2.1.6, Rec 11.2.1; KDIGO 2025 IgA: 1.4 y 1.5; KDIGO 2024 LN: Rec 10.2.1.1, 10.2.3.1.1 y 10.2.3.2.1"
+    },
+    "seguimiento": {
+      "puntos": [
+        "GN asociada a infección: controlar función renal, C3, C4, orina y proteinuria hasta la remisión. Un C3 bajo persistente más allá de 12 semanas puede indicar biopsia para excluir GN C3.",
+        "Pronóstico de la GN postinfecciosa: excelente a corto plazo en niños; en el adulto mayor con albuminuria persistente el pronóstico renal es malo y la mortalidad llega a 20%.",
+        "Vigilar magnitud y persistencia de la hematuria: tiene valor pronóstico, sobre todo en nefropatía IgA.",
+        "Nefropatía IgA: la proteinuria es el único biomarcador precoz validado; la meta es perder <1 mL/min/año de VFG. Reevaluar el riesgo en el tiempo; las herramientas de predicción no sirven para elegir el fármaco.",
+        "Medias lunas en la biopsia sin alza de creatinina no constituyen IgA rápidamente progresiva, pero obligan a seguimiento estrecho.",
+        "Nefritis lúpica: bajar corticoides a la menor dosis posible en mantención; pueden suspenderse tras ≥12 meses de respuesta renal completa."
+      ],
+      "fuente": [
+        "kdigo2021",
+        "kdigo2025iga",
+        "kdigo2024ln"
+      ],
+      "seccion": "KDIGO 2021: figura 57 y PP 1.3.2; KDIGO 2025 IgA: PP 1.4.2.1 y 1.5.3; KDIGO 2024 LN: PP 10.2.3.2.2"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-01",
+      "enunciado": "Según KDIGO 2021, ¿qué hallazgo del sedimento urinario indica habitualmente una enfermedad glomerular inflamatoria?",
+      "alternativas": [
+        {
+          "texto": "Coágulos en una hematuria macroscópica",
+          "explicacion": "En la hematuria visible de origen glomerular no se forman coágulos; sugieren sangrado de la vía urinaria."
+        },
+        {
+          "texto": "Acantocitos sobre el 5% de los eritrocitos",
+          "explicacion": "Correcta. Los acantocitos >5% o los cilindros hemáticos indican habitualmente GN inflamatoria."
+        },
+        {
+          "texto": "Eritrocitos isomórficos con disuria",
+          "explicacion": "La hematuria glomerular es dismórfica y no suele acompañarse de síntomas urinarios."
+        },
+        {
+          "texto": "Cilindros hialinos aislados",
+          "explicacion": "No son marcadores de inflamación glomerular."
+        },
+        {
+          "texto": "Cristales de oxalato de calcio",
+          "explicacion": "Orientan a litiasis o a intoxicaciones, no a GN."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "1.3 Evaluación de la hematuria",
+        "respaldo": "En la GN los eritrocitos suelen ser dismórficos y pequeños; la presencia de cilindros hemáticos o de acantocitos (>5% de los eritrocitos) indica habitualmente enfermedad glomerular inflamatoria.",
+        "cita": "the presence of acanthocytes (>5% of all red blood cells) usually indicates an inflammatory glomerular disease",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=98"
+      },
+      "puntoClave": "Cilindros hemáticos o acantocitos >5% = hematuria de GN inflamatoria."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-02",
+      "enunciado": "Sobre la GN asociada a infección bacteriana en adultos, según KDIGO 2021, ¿cuál afirmación es correcta?",
+      "alternativas": [
+        {
+          "texto": "El estreptococo causa más del 90% de las GN postinfecciosas",
+          "explicacion": "Hoy el estreptococo explica solo 28-47%; Staphylococcus 12-24% y gramnegativos hasta 22%."
+        },
+        {
+          "texto": "Los corticoides en dosis altas mejoran el pronóstico renal",
+          "explicacion": "Su valor no está demostrado; el manejo es de soporte."
+        },
+        {
+          "texto": "Los antibióticos cambian el curso de la GN postinfecciosa",
+          "explicacion": "Se tratan las infecciones, pero el antibiótico no altera el curso de la GN postinfecciosa."
+        },
+        {
+          "texto": "La GN postinfecciosa aparece tras una latencia, a menudo de varias semanas",
+          "explicacion": "Correcta. Se distingue de la GN con infección en curso, como la endocarditis o la nefritis del shunt."
+        },
+        {
+          "texto": "La GN IgA dominante asociada a infección afecta sobre todo a jóvenes sanos",
+          "explicacion": "Afecta a pacientes con comorbilidad, especialmente diabéticos con bacteriemia estafilocócica."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Capítulo 7.1 y figura 57",
+        "respaldo": "La GN bacteriana puede aparecer tras la infección, después de un período de latencia de a menudo varias semanas (postinfecciosa), o con una infección aguda o crónica en curso. El tratamiento antibiótico no altera el curso de la GN postinfecciosa.",
+        "cita": "postinfectious glomerulonephritis after a latent period, often several weeks after an infection",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=177"
+      },
+      "puntoClave": "Postinfecciosa: tras latencia; infección-relacionada: con infección en curso."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-03",
+      "enunciado": "Hombre de 38 años, usuario de drogas endovenosas, con endocarditis por Staphylococcus aureus, hematuria dismórfica y creatinina en alza. Según KDIGO 2021, ¿cuál es la lesión glomerular más frecuente en este contexto?",
+      "alternativas": [
+        {
+          "texto": "GN con medias lunas",
+          "explicacion": "Correcta. En la GN por endocarditis la lesión más frecuente es la GN con medias lunas, en más de la mitad de los casos."
+        },
+        {
+          "texto": "Nefropatía membranosa",
+          "explicacion": "Se asocia a VHB, no es el patrón típico de la endocarditis."
+        },
+        {
+          "texto": "Enfermedad por cambios mínimos",
+          "explicacion": "Da síndrome nefrótico puro, sin hematuria nefrítica."
+        },
+        {
+          "texto": "Glomeruloesclerosis focal y segmentaria",
+          "explicacion": "No es el patrón descrito en la endocarditis."
+        },
+        {
+          "texto": "Nefropatía IgA primaria",
+          "explicacion": "La forma asociada a infección es la GN IgA dominante, distinta de la nefropatía IgA primaria."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "7.1.1 Diagnóstico",
+        "respaldo": "En la GN por endocarditis el cambio glomerular más frecuente es la GN con medias lunas en más del 50% de los pacientes, seguida por la proliferativa endocapilar difusa y la mesangial.",
+        "cita": "In endocarditis-related GN, the most frequent morphologic glomerular change is crescentic GN in >50% of the patients",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=178"
+      },
+      "puntoClave": "GN por endocarditis: medias lunas en >50% y C3 bajo en cerca de la mitad."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-04",
+      "enunciado": "Hombre de 32 años con nefropatía IgA demostrada por biopsia, proteinuria 1,2 g/24 h, VFGe 75 mL/min/1,73 m² y PA 134/84 mmHg. Según KDIGO 2025, ¿qué tratamiento corresponde a todos los pacientes con nefropatía IgA?",
+      "alternativas": [
+        {
+          "texto": "Amigdalectomía",
+          "explicacion": "KDIGO 2025 indica no hacerla como tratamiento de IgA en pacientes no japoneses."
+        },
+        {
+          "texto": "Ciclofosfamida oral por 3 meses",
+          "explicacion": "Se reserva para la IgA rápidamente progresiva."
+        },
+        {
+          "texto": "IECA o ARA II en dosis máxima tolerada",
+          "explicacion": "Correcta. Recomendación 1B para todos, salvo contraindicación (hipotensión, estenosis bilateral, hiperkalemia)."
+        },
+        {
+          "texto": "Observación hasta que la proteinuria supere 3,5 g/d",
+          "explicacion": "Con proteinuria ≥0,5 g/d ya hay riesgo de progresión y debe tratarse."
+        },
+        {
+          "texto": "Micofenolato en monoterapia",
+          "explicacion": "En pacientes no chinos no hay evidencia que lo respalde."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigo2025iga",
+        "seccion": "Recomendación 1.4.4.1",
+        "respaldo": "Se recomienda que todos los pacientes con nefropatía IgA reciban un IECA o un ARA II en la dosis máxima tolerada optimizada (1B), salvo contraindicaciones.",
+        "cita": "all patients with IgAN be treated with an optimized maximally tolerated dose of either an angiotensin-converting enzyme inhibitor",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2025-IgAN-IgAV-Guideline.pdf#page=25"
+      },
+      "puntoClave": "Nefropatía IgA: IECA o ARA II en dosis máxima tolerada para todos."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-05",
+      "enunciado": "Mujer de 28 años con nefropatía IgA conocida consulta por hematuria macroscópica al segundo día de una faringitis. La creatinina sube de 0,9 a 2,1 mg/dL. Según KDIGO 2025, ¿cuál es el manejo inicial?",
+      "alternativas": [
+        {
+          "texto": "Pulsos de metilprednisolona desde el ingreso",
+          "explicacion": "La IRA asociada a hematuria visible se maneja primero con soporte."
+        },
+        {
+          "texto": "Plasmaféresis diaria hasta normalizar la creatinina",
+          "explicacion": "No tiene indicación en este cuadro."
+        },
+        {
+          "texto": "Rituximab en dosis de inducción",
+          "explicacion": "No hay evidencia para rituximab, ni siquiera en IgA rápidamente progresiva."
+        },
+        {
+          "texto": "Ciclofosfamida y corticoides como en vasculitis ANCA",
+          "explicacion": "Es el tratamiento de la IgA rápidamente progresiva, no de la IRA por hematuria visible."
+        },
+        {
+          "texto": "Soporte de la IRA y rebiopsia si no mejora tras cesar la hematuria",
+          "explicacion": "Correcta. Se rebiopsia si la función no mejora en 2 semanas después de terminada la hematuria."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "kdigo2025iga",
+        "seccion": "Practice Point 1.5.2",
+        "respaldo": "La IRA en IgA puede ocurrir con hematuria visible intensa, a menudo durante una infección respiratoria alta. El manejo inmediato es de soporte, y se considera rebiopsia si la función no mejora en 2 semanas tras cesar la hematuria.",
+        "cita": "who fail to show improvement in kidney function within 2 weeks of cessation of the hematuria",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2025-IgAN-IgAV-Guideline.pdf#page=26"
+      },
+      "puntoClave": "IgA con IRA y hematuria macroscópica: soporte; rebiopsia si no mejora 2 semanas después."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-06",
+      "enunciado": "En un paciente con sospecha de GNRP, ¿qué afirmación sobre el diagnóstico de la enfermedad anti-MBG es correcta según KDIGO 2021?",
+      "alternativas": [
+        {
+          "texto": "Un ELISA anti-MBG negativo descarta la enfermedad",
+          "explicacion": "El inmunoensayo es negativo en hasta 10% de los pacientes."
+        },
+        {
+          "texto": "Si la serología es negativa, la biopsia con IgG lineal en la MBG establece el diagnóstico",
+          "explicacion": "Correcta. Por eso la biopsia con inmunofluorescencia debe hacerse y comunicarse el mismo día."
+        },
+        {
+          "texto": "La biopsia muestra depósitos granulares de IgG y C3",
+          "explicacion": "El patrón granular corresponde a GN por inmunocomplejos; en anti-MBG el depósito es lineal."
+        },
+        {
+          "texto": "La mayoría tiene menos del 10% de glomérulos con medias lunas",
+          "explicacion": "Cerca del 80% tiene medias lunas en la mitad o más de sus glomérulos."
+        },
+        {
+          "texto": "La broncoscopia es indispensable para diagnosticar la hemorragia alveolar",
+          "explicacion": "Se diagnostica clínicamente y se confirma con TAC de alta resolución; la broncoscopia suele ser innecesaria."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Capítulo 11.1 Diagnóstico",
+        "respaldo": "Los inmunoensayos anti-MBG pueden ser negativos en hasta 10% de los pacientes; en ellos el diagnóstico solo se establece con la biopsia que muestra depósito lineal de IgG a lo largo de la MBG.",
+        "cita": "diagnosis may be established only by kidney biopsy demonstrating linear IgG deposition along the GBM",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=236"
+      },
+      "puntoClave": "Anti-MBG: IgG lineal en la biopsia; la serología falla en hasta 10%."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-07",
+      "enunciado": "Mujer de 26 años con LES. Orina con cilindros hemáticos, proteinuria de 800 mg/24 h, creatinina 0,8 mg/dL, C3 bajo y anti-DNA elevado. Según KDIGO 2024, ¿cuál es la conducta?",
+      "alternativas": [
+        {
+          "texto": "Considerar biopsia renal",
+          "explicacion": "Correcta. Proteinuria ≥500 mg/d con sedimento activo justifica la biopsia para clasificar (ISN/RPS) y evaluar actividad y cronicidad."
+        },
+        {
+          "texto": "Repetir el examen de orina en 6 meses",
+          "explicacion": "Hay sedimento activo y proteinuria sobre el umbral; postergar arriesga daño renal."
+        },
+        {
+          "texto": "Solo hidroxicloroquina y control anual",
+          "explicacion": "La hidroxicloroquina se da a todos, pero no reemplaza el estudio de una nefritis activa."
+        },
+        {
+          "texto": "Esperar proteinuria nefrótica antes de estudiar",
+          "explicacion": "El umbral sugerido para investigar es 500 mg/d."
+        },
+        {
+          "texto": "Ecografía Doppler renal como único estudio",
+          "explicacion": "No permite clasificar ni medir actividad de la nefritis lúpica."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2024ln",
+        "seccion": "Practice Point 10.1.1 y figura 1",
+        "respaldo": "Se sugiere una proteinuria de 500 mg/d como umbral para investigar más; ante proteinuria o sedimento anormal (acantocitos ≥5%, cilindros) se cuantifica la proteinuria y, si es ≥500 mg/d, se considera biopsia renal, clasificada según ISN/RPS.",
+        "cita": "Although a proteinuria level of 500 mg/d is suggested as a threshold for further investigations",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO_2024_Lupus_Nephritis_Guideline.pdf#page=25"
+      },
+      "puntoClave": "LES con proteinuria ≥500 mg/d o sedimento activo: considerar biopsia renal."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-08",
+      "enunciado": "Según KDIGO 2021, ¿en cuál de estas situaciones no debe retrasarse el tratamiento inmunosupresor esperando la biopsia renal?",
+      "alternativas": [
+        {
+          "texto": "Hematuria microscópica aislada con proteinuria de 0,3 g/d",
+          "explicacion": "No hay indicación de inmunosupresión; la biopsia se plantea según la evolución."
+        },
+        {
+          "texto": "Sospecha de nefropatía IgA con proteinuria de 1 g/d",
+          "explicacion": "La nefropatía IgA solo se diagnostica con biopsia."
+        },
+        {
+          "texto": "C3 bajo persistente más de 12 semanas tras una GN postinfecciosa",
+          "explicacion": "Aquí la biopsia es justamente lo indicado, para descartar GN C3."
+        },
+        {
+          "texto": "Clínica de vasculitis de vaso pequeño con ANCA MPO o PR3 positivo",
+          "explicacion": "Correcta. Esperar la biopsia no debe retrasar el inicio, sobre todo si el paciente se deteriora rápido."
+        },
+        {
+          "texto": "IRA con hematuria macroscópica en un paciente con IgA conocida",
+          "explicacion": "Se maneja con soporte; no requiere inmunosupresión inmediata."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Practice Point 9.1.1 y figura 2",
+        "respaldo": "Con una presentación compatible con vasculitis de vaso pequeño y ANCA MPO o PR3 positivo, esperar la biopsia no debe retrasar la inmunosupresión, especialmente si el deterioro es rápido.",
+        "cita": "waiting for a kidney biopsy to be performed or reported should not delay starting immunosuppressive therapy",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=77"
+      },
+      "puntoClave": "ANCA MPO/PR3 positivo con clínica compatible: tratar sin esperar la biopsia."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 64 años, sin antecedentes, derivado desde el consultorio porque su creatinina subió de 1,0 mg/dL hace 2 meses a 3,8 mg/dL hoy. Refiere astenia y artralgias. PA 150/90 mmHg. Orina: proteínas 2+, sangre 3+, sedimento con eritrocitos dismórficos y cilindros hemáticos, urocultivo negativo. Ecografía: riñones de 11 cm sin hidronefrosis. Radiografía de tórax normal. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "ANCA, anti-MBG, ANA y complemento",
+          "explicacion": "Correcta. Es una GNRP: hay que buscar extrarrenal, pedir serologías autoinmunes, descartar infección y biopsiar."
+        },
+        {
+          "texto": "Cistoscopia",
+          "explicacion": "La hematuria es glomerular (dismorfia, cilindros), no de la vía urinaria."
+        },
+        {
+          "texto": "Electroforesis de proteínas",
+          "explicacion": "Orienta a mieloma, que no explica cilindros hemáticos ni dismorfia."
+        },
+        {
+          "texto": "Uro-TAC",
+          "explicacion": "La ecografía descartó obstrucción y el sedimento es glomerular."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Figura 3 (estrategia diagnóstica en GNRP)",
+        "respaldo": "Ante caída rápida de la función renal con proteína y sangre en la orina y sedimento con hematuria glomerular sin infección, se considera GNRP: evaluar manifestaciones extrarrenales, pedir ANCA, ANA, anti-MBG y complemento, descartar infección y biopsiar si es factible.",
+        "cita": "Obtain autoimmune serologies (ANCA, ANA, anti-GBM antibodies, complement)",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=23"
+      },
+      "puntoClave": "GNRP: ANCA, anti-MBG, ANA y complemento de inmediato, más biopsia."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 19 años, derivado desde el SAPU por edema palpebral y orina color café de 4 días. Hace 2 semanas tuvo faringoamigdalitis. PA 158/96 mmHg, edema pretibial 2+. Creatinina 1,4 mg/dL, sedimento con eritrocitos dismórficos y cilindros hemáticos, proteinuria 0,9 g/24 h. C3 bajo, C4 normal, ASO elevado. ANCA y anti-MBG negativos. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Pulsos de metilprednisolona",
+          "explicacion": "El valor de los corticoides en dosis altas en la GN postinfecciosa no está demostrado."
+        },
+        {
+          "texto": "Biopsia renal inmediata",
+          "explicacion": "El cuadro es típico; la biopsia se reserva para diagnóstico dudoso o C3 bajo persistente."
+        },
+        {
+          "texto": "Restricción de sodio, diurético y antihipertensivo",
+          "explicacion": "Correcta. La GN postinfecciosa se trata con soporte del edema, la HTA y la proteinuria."
+        },
+        {
+          "texto": "Plasmaféresis",
+          "explicacion": "Se usa en anti-MBG, no en la GN postinfecciosa."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigo2021irgn",
+        "seccion": "Top 10, punto 4",
+        "respaldo": "El tratamiento de la GN postinfecciosa es de soporte para controlar el edema, la proteinuria y la hipertensión; la inmunosupresión en general no se aconseja.",
+        "cita": "Treatment for post-infectious GN is supportive care to control edema, proteinuria, and hypertension.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/Key-Takeaways-Infection-related-Glomerulonephritis-GD-GL-Clinicians.pdf#page=1"
+      },
+      "puntoClave": "GN postestreptocócica típica: soporte (sodio, diurético, antihipertensivo), sin inmunosupresión."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 24 años, sana, derivada por segundo episodio de orina color coca-cola, que apareció al segundo día de un resfrío y cedió en 4 días. Entre episodios persiste hematuria microscópica. PA 128/80 mmHg. Creatinina 0,8 mg/dL, proteinuria 0,8 g/24 h, sedimento con eritrocitos dismórficos. C3 y C4 normales, ASO normal, ANA negativo. ¿El diagnóstico más probable es?",
+      "alternativas": [
+        {
+          "texto": "GN postestreptocócica",
+          "explicacion": "Tiene latencia de semanas tras la infección y C3 bajo; aquí la hematuria es simultánea y el C3 normal."
+        },
+        {
+          "texto": "Nefropatía IgA",
+          "explicacion": "Correcta. Hematuria macroscópica durante una infección respiratoria alta, con C3 normal y proteinuria."
+        },
+        {
+          "texto": "Nefritis lúpica",
+          "explicacion": "ANA negativo y complemento normal la hacen improbable."
+        },
+        {
+          "texto": "GN pauciinmune ANCA",
+          "explicacion": "Suele dar caída rápida de la VFG; no explica episodios recurrentes ligados a resfríos con función normal."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2025iga",
+        "seccion": "Practice Points 1.5.2 y 1.5.5",
+        "respaldo": "En la nefropatía IgA la hematuria visible intensa se asocia a menudo a infección respiratoria alta; se presenta con hematuria, proteinuria y C3 normal, y el diagnóstico se confirma con biopsia.",
+        "cita": "in the context of severe visible hematuria, commonly in association with an upper respiratory tract infection",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2025-IgAN-IgAV-Guideline.pdf#page=26"
+      },
+      "puntoClave": "Hematuria macroscópica junto a infección respiratoria, C3 normal: nefropatía IgA."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 23 años, fumador, derivado desde urgencia por hemoptisis y disnea de 3 días. SatO2 88% ambiental. Creatinina 4,2 mg/dL (0,9 hace 1 mes), orina con cilindros hemáticos. TAC de tórax: infiltrados alveolares bilaterales. Anti-MBG positivo, ANCA negativo. La biopsia renal está programada para mañana. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Esperar el resultado de la biopsia para decidir",
+          "explicacion": "Ante sospecha alta el tratamiento debe partir sin demora, dentro de 24 h."
+        },
+        {
+          "texto": "Corticoides orales solos",
+          "explicacion": "Insuficiente: hay que remover los anticuerpos y suprimir su producción."
+        },
+        {
+          "texto": "Rituximab y corticoides sin plasmaféresis",
+          "explicacion": "Rituximab se reserva para enfermedad refractaria."
+        },
+        {
+          "texto": "Plasmaféresis, corticoides y ciclofosfamida de inmediato",
+          "explicacion": "Correcta. Con hemorragia pulmonar se trata siempre, aunque la función renal esté muy comprometida."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Practice Point 11.2.1",
+        "respaldo": "Con alta sospecha de enfermedad anti-MBG, el tratamiento con plasmaféresis e inmunosupresión debe iniciarse sin demora (dentro de 24 horas), incluso antes de confirmar con la biopsia.",
+        "cita": "If there is a high index of suspicion of anti-GBM disease, treatment should start without delay (within 24 hours)",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=238"
+      },
+      "puntoClave": "Anti-MBG con hemorragia alveolar: plasmaféresis, corticoides y ciclofosfamida sin esperar la biopsia."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-e01",
+      "tipo": "vf",
+      "afirmacion": "En la hematuria visible de origen glomerular no se forman coágulos.",
+      "verdadero": true,
+      "explicacion": "La hematuria glomerular da orina rojiza o café, sin coágulos y sin síntomas urinarios; los coágulos sugieren sangrado de la vía urinaria.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "1.3 Evaluación de la hematuria",
+        "respaldo": "La hematuria macroscópica de la GN da un color rojizo o café ahumado, sin coágulos y en general sin síntomas urinarios.",
+        "cita": "In visible hematuria due to GN, clots do not occur.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=98"
+      },
+      "puntoClave": "Coágulos en la orina apuntan a la vía urinaria, no al glomérulo."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-e02",
+      "tipo": "vf",
+      "afirmacion": "Actualmente, el estreptococo causa más del 90% de las GN postinfecciosas agudas.",
+      "verdadero": false,
+      "explicacion": "El estreptococo explica solo 28-47%; Staphylococcus aureus o epidermidis 12-24% y gramnegativos hasta 22%.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Capítulo 7.1",
+        "respaldo": "El término postestreptocócica es hoy impreciso: los estreptococos explican solo 28-47% de las GN agudas postinfecciosas.",
+        "cita": "streptococcal infections account for only 28%–47% of this postinfectious acute GN",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=177"
+      },
+      "puntoClave": "GN postinfecciosa del adulto: el estreptococo es la mitad o menos; considerar estafilococo."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-e03",
+      "tipo": "vf",
+      "afirmacion": "Todo paciente con una glomerulopatía proteinúrica debe estudiarse para infección por virus hepatitis B.",
+      "verdadero": true,
+      "explicacion": "El VHB causa GN y además se reactiva con la inmunosupresión que muchas glomerulopatías requieren.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Practice Point 7.2.2.1.1",
+        "respaldo": "Los pacientes con enfermedad glomerular proteinúrica deben estudiarse para infección por VHB.",
+        "cita": "Patients with proteinuric glomerular disease should undergo testing for HBV infection.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=73"
+      },
+      "puntoClave": "Glomerulopatía proteinúrica: pedir VHB antes de inmunosuprimir."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-e04",
+      "tipo": "vf",
+      "afirmacion": "KDIGO 2025 recomienda amigdalectomía en la nefropatía IgA de pacientes no japoneses con proteinuria persistente.",
+      "verdadero": false,
+      "explicacion": "La amigdalectomía se recomienda solo en las guías japonesas; KDIGO 2025 indica no hacerla en pacientes no japoneses.",
+      "fuente": {
+        "ref": "kdigo2025iga",
+        "seccion": "Practice Point 1.4.3.5",
+        "respaldo": "La amigdalectomía, sola o con pulsos de corticoides, tiene respaldo en estudios japoneses; no debe hacerse como tratamiento de IgA en pacientes no japoneses.",
+        "cita": "Tonsillectomy should not be performed as a treatment of IgAN in non-Japanese patients.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2025-IgAN-IgAV-Guideline.pdf#page=25"
+      },
+      "puntoClave": "Amigdalectomía en IgA: solo en Japón."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-e05",
+      "tipo": "cifra",
+      "texto": "En nefropatía IgA, la proteinuria debe mantenerse al menos bajo ___ g/d, idealmente bajo 0,3 g/d.",
+      "correcta": "0,5",
+      "distractores": [
+        "1,0",
+        "3,5",
+        "0,15"
+      ],
+      "explicacion": "La proteinuria es el único biomarcador precoz validado; el objetivo final es perder menos de 1 mL/min/año de VFG.",
+      "fuente": {
+        "ref": "kdigo2025iga",
+        "seccion": "Practice Point 1.4.2.1",
+        "respaldo": "La excreción urinaria de proteínas debe mantenerse como mínimo bajo 0,5 g/d y, de ser posible, bajo 0,3 g/d.",
+        "cita": "should be maintained at a minimum of <0.5 g/d (or equivalent), and ideally at <0.3 g/d (or equivalent)",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2025-IgAN-IgAV-Guideline.pdf#page=17"
+      },
+      "puntoClave": "Meta de proteinuria en IgA: <0,5 g/d, ideal <0,3 g/d."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-e06",
+      "tipo": "cifra",
+      "texto": "Esquema reducido de corticoides en nefropatía IgA: metilprednisolona ___ mg/kg/d (máximo 32 mg/d) por 2 meses, luego descenso de 4 mg/d cada mes.",
+      "correcta": "0,4",
+      "distractores": [
+        "1,0",
+        "0,8",
+        "2,0"
+      ],
+      "explicacion": "Total 6-9 meses, con profilaxis de Pneumocystis jirovecii, antiviral en portadores de VHB y protección gástrica y ósea.",
+      "fuente": {
+        "ref": "kdigo2025iga",
+        "seccion": "Practice Point 1.4.3.2",
+        "respaldo": "El esquema reducido es metilprednisolona 0,4 mg/kg/d (máximo 32 mg/d) por 2 meses, con descenso de 4 mg/d por mes, total 6-9 meses.",
+        "cita": "Methylprednisolone (or equivalent) 0.4 mg/kg/d (maximum 32 mg/d) for 2 months followed by dose tapering by 4 mg/d each month",
+        "enlace": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2025-IgAN-IgAV-Guideline.pdf#page=23"
+      },
+      "puntoClave": "IgA: metilprednisolona 0,4 mg/kg/d (máx. 32) y profilaxis de Pneumocystis."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-e07",
+      "tipo": "cifra",
+      "texto": "En la GN asociada a endocarditis por Staphylococcus aureus, el C3 sérico está bajo en cerca del ___ % de los pacientes estudiados.",
+      "correcta": "53",
+      "distractores": [
+        "19",
+        "90",
+        "5"
+      ],
+      "explicacion": "El C4 está bajo solo en 19%; puede haber ANCA o ANA positivos, lo que confunde con vasculitis.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Capítulo 7.1",
+        "respaldo": "En la GN por endocarditis estafilocócica el C3 sérico está bajo en 53% y el C4 en 19% de los pacientes estudiados.",
+        "cita": "Patients demonstrate low serum complement C3 (53% of 32 tested) or C4 (only 19% of 32 tested).",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=178"
+      },
+      "puntoClave": "Endocarditis: C3 bajo en la mitad, C4 rara vez."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada enfermedad con su patrón en la inmunofluorescencia.",
+      "pares": [
+        [
+          "Enfermedad anti-MBG",
+          "IgG lineal en la MBG"
+        ],
+        [
+          "Vasculitis ANCA",
+          "Pauciinmune"
+        ],
+        [
+          "GN postinfecciosa",
+          "Granular con C3 predominante"
+        ],
+        [
+          "Nefropatía IgA",
+          "IgA mesangial dominante"
+        ]
+      ],
+      "explicacion": "El patrón de inmunofluorescencia orienta la causa de una GN con medias lunas: lineal, granular por inmunocomplejos o pauciinmune.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Capítulos 7.1.1 y 11.1",
+        "respaldo": "En la GN asociada a infección los depósitos son granulares y la intensidad del C3 suele superar a la IgG; el predominio de C3 sin C4 sugiere activación de la vía alterna. En la anti-MBG el depósito de IgG es lineal.",
+        "cita": "C3 predominance without C4 suggests alternate rather than direct complement pathway activation",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=178"
+      },
+      "puntoClave": "Lineal = anti-MBG; granular = inmunocomplejos; pauciinmune = ANCA."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada GN asociada a infección con su rasgo clínico característico.",
+      "pares": [
+        [
+          "GN postestreptocócica",
+          "Latencia tras faringitis o impétigo"
+        ],
+        [
+          "GN por endocarditis",
+          "Medias lunas en más de la mitad"
+        ],
+        [
+          "GN IgA asociada a infección",
+          "Diabético con bacteriemia estafilocócica"
+        ],
+        [
+          "Nefritis del shunt",
+          "Derivación ventrículo-atrial infectada"
+        ]
+      ],
+      "explicacion": "La postinfecciosa aparece tras la infección; las otras ocurren con la infección en curso.",
+      "fuente": {
+        "ref": "kdigo2021irgn",
+        "seccion": "Top 10, punto 1",
+        "respaldo": "La GN bacteriana incluye la postinfecciosa tras una latencia, la nefritis del shunt, la GN por endocarditis y la GN IgA dominante asociada a infección en pacientes con comorbilidad, sobre todo diabetes.",
+        "cita": "after a latent period, (often days to several weeks after an infection)",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/Key-Takeaways-Infection-related-Glomerulonephritis-GD-GL-Clinicians.pdf#page=1"
+      },
+      "puntoClave": "Postinfecciosa: después; endocarditis, shunt e IgA dominante: durante la infección."
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena la estrategia diagnóstica ante una caída rápida de la función renal según KDIGO 2024.",
+      "pasos": [
+        "Examen de orina: tira positiva para proteína y sangre",
+        "Sedimento con hematuria glomerular sin infección",
+        "Considerar GN rápidamente progresiva",
+        "Serologías autoinmunes y descartar infección",
+        "Biopsia renal si es factible"
+      ],
+      "explicacion": "Si la tira o el sedimento no muestran compromiso glomerular, se buscan causas no glomerulares de IRA.",
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Figura 3",
+        "respaldo": "Ante deterioro rápido de la función renal: examen de orina; si hay proteína y sangre y el sedimento muestra hematuria glomerular sin infección, considerar GNRP, pedir serologías, descartar infección y biopsiar.",
+        "cita": "Urine sediment positive for glomerular hematuria and/or pyuria without infection",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=23"
+      },
+      "puntoClave": "IRA rápida: orina, sedimento, sospechar GNRP, serologías y biopsia."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-t01",
+      "frente": "¿Latencia de la GN postestreptocócica tras faringitis y tras impétigo?",
+      "reverso": "Faringitis 1-2 semanas; impétigo 4-6 semanas (KDIGO 2021, figura 56).",
+      "ref": "kdigo2021"
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-t02",
+      "frente": "¿Cuándo biopsiar una GN postinfecciosa con C3 bajo?",
+      "reverso": "Si el C3 sigue bajo más allá de 12 semanas, para descartar GN C3.",
+      "ref": "kdigo2021"
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-t03",
+      "frente": "¿Definición de nefropatía IgA rápidamente progresiva?",
+      "reverso": "Caída ≥50% de la VFGe en ≤3 meses, excluidas vasculitis ANCA, anti-MBG y causas reversibles.",
+      "ref": "kdigo2025iga"
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-t04",
+      "frente": "¿Tratamiento de la nefropatía IgA rápidamente progresiva?",
+      "reverso": "Ciclofosfamida y corticoides sistémicos, como en vasculitis ANCA; rituximab sin evidencia.",
+      "ref": "kdigo2025iga"
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-t05",
+      "frente": "¿Metas de PA y sodio en nefropatía IgA?",
+      "reverso": "PA ≤120/70 mmHg y sodio en la dieta <2 g/d.",
+      "ref": "kdigo2025iga"
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-t06",
+      "frente": "¿Qué fármaco reciben todos los pacientes con LES y nefritis lúpica?",
+      "reverso": "Hidroxicloroquina u otro antimalárico, salvo contraindicación (1C).",
+      "ref": "kdigo2024ln"
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-t07",
+      "frente": "¿Duración total de la inmunosupresión en nefritis lúpica proliferativa?",
+      "reverso": "Al menos 36 meses sumando fase inicial y mantención.",
+      "ref": "kdigo2024ln"
+    },
+    {
+      "id": "nefro-sindrome-nefritico-gnrp-t08",
+      "frente": "¿Cuándo es la GN asociada a infección candidata a biopsia?",
+      "reverso": "Si no se demuestra la infección, el diagnóstico es dudoso o se necesita pronóstico.",
+      "ref": "kdigo2021"
+    }
+  ]
+}

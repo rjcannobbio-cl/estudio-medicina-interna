@@ -1,0 +1,538 @@
+{
+  "id": "nefro-hipernatremia-diabetes-insipida",
+  "especialidad": "Nefrología",
+  "tema": "Hipernatremia y diabetes insípida",
+  "orden": 6,
+  "fuentes": [
+    {
+      "id": "nad2025",
+      "sociedad": "S.E.N. (Nefrología al Día)",
+      "guia": "Trastornos del agua: disnatremias (actualizado 2025), sección Hipernatremia",
+      "anio": 2025,
+      "url": "https://nefrologiaaldia.org/articulo/trastornos-del-agua-disnatremias/"
+    },
+    {
+      "id": "sfe2018",
+      "sociedad": "Society for Endocrinology (Reino Unido)",
+      "guia": "Society for Endocrinology Clinical Guidance: Inpatient management of cranial diabetes insipidus (Endocr Connect 2018;7(7):G8-G11)",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/"
+    },
+    {
+      "id": "jcem2024",
+      "sociedad": "Grupo de Trabajo Internacional para el cambio de nombre de la diabetes insípida (Endocrine Society)",
+      "guia": "Approach to the Patient With Suspected Hypotonic Polyuria (J Clin Endocrinol Metab 2025;110(2):e506-e514, publicado en línea en 2024)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747752/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La natremia refleja la osmolalidad del líquido extracelular, así que la hipernatremia es un trastorno del agua: pérdida de agua libre o, con menos frecuencia, ganancia de sodio. Un alza pequeña de la osmolalidad estimula la sed y la liberación de vasopresina (AVP), que concentra la orina. La sed es la defensa principal: incluso con diuresis de 10-15 L/día, como en la deficiencia de AVP, la natremia se mantiene si el paciente puede beber. Por eso la hipernatremia por pérdida de agua aparece en quien no percibe la sed o no tiene acceso al agua: adultos con compromiso de conciencia, adultos mayores dependientes, pacientes hospitalizados y lactantes. La hiperosmolalidad deshidrata las neuronas; en la forma crónica el cerebro se adapta y una corrección rápida produce edema cerebral, mientras que en la aguda el riesgo es la hemorragia cerebral. La diabetes insípida central y la nefrogénica se denominan hoy deficiencia de AVP (AVP-D) y resistencia a la AVP (AVP-R); la tercera causa de poliuria hipotónica es la polidipsia primaria, en que el exceso de ingesta suprime la AVP.",
+      "esquema": [
+        "Pérdida de agua (AVP-D, AVP-R, pérdidas insensibles o digestivas, diuresis osmótica) o ganancia de sodio",
+        "Sin sed o sin acceso al agua, la pérdida no se compensa y sube la natremia",
+        "Deshidratación neuronal; en la forma crónica, edema cerebral si se corrige rápido"
+      ],
+      "fuente": ["nad2025", "jcem2024"],
+      "seccion": "NaD: Hipernatremia (introducción y principios del tratamiento); JCEM: introducción (nomenclatura)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Hipernatremia: Na >145 mEq/L. La Society for Endocrinology la clasifica en leve (146-149), moderada (150-159) y grave (>160 mEq/L).",
+        "Un Na >150 mEq/L prácticamente no se ve en un adulto consciente con sed normal y acceso al agua. Si un paciente alerta está hipernatrémico, pensar en una lesión hipotalámica del centro de la sed o en un trastorno psiquiátrico.",
+        "Síntomas neurológicos: letargia, debilidad e irritabilidad, que pueden progresar a convulsiones, coma y muerte; además sed intensa. La gravedad depende más de la velocidad de instalación: en la forma crónica puede haber pocos síntomas con 170-180 mEq/L.",
+        "Primer paso: volumen extracelular. Hipovolemia por pérdidas renales o extrarrenales (la más frecuente), hipervolemia por aporte de soluciones hipertónicas, euvolemia en la deficiencia o resistencia a la AVP.",
+        "Segundo paso, respuesta renal: osmolalidad urinaria >800 mOsm/kg con oliguria indica que el riñón concentra (pérdidas insensibles, hipodipsia o sobrecarga de sodio). Poliuria con orina hipotónica (<300 mOsm/kg) indica diuresis acuosa por AVP-D o AVP-R grave; poliuria con orina concentrada, diuresis osmótica (glucosuria, dieta hiperproteica, manitol).",
+        "Poliuria: no hay definición universal; el criterio menos estricto es ≥3 L/24 h o >40 mL/kg/24 h en adultos. Se confirma con diuresis de 24 h y su osmolalidad, porque lo que refiere el paciente no es confiable.",
+        "Antes de estudiar la AVP: descartar hiperglicemia, hipokalemia e hipercalcemia, y causas de diuresis de solutos (iSGLT2, diuréticos, manitol, nutrición hiperproteica, recuperación de una LRA u obstrucción). Hipernatremia sugiere AVP-D o AVP-R; hiponatremia sugiere polidipsia primaria.",
+        "AVP-D adquirida: cirugía transesfenoidal o intracraneal, TEC por desaceleración, craneofaringioma, germinoma, metástasis, sarcoidosis, histiocitosis de Langerhans, hipofisitis, síndrome de Sheehan. AVP-R adquirida: litio (puede ser irreversible tras años de uso), hipercalcemia, hipokalemia, demeclociclina, cisplatino, anfotericina B, amiloidosis, Sjögren, poliquistosis y obstrucción urinaria.",
+        "La poliuria asociada al embarazo se debe a vasopresinasa placentaria; aparece en el tercer trimestre y se resuelve 4-6 semanas después del parto.",
+        "El déficit de cortisol puede enmascarar una AVP-D, que se hace evidente al iniciar glucocorticoides (los glucocorticoides permiten excretar agua libre)."
+      ],
+      "fuente": ["nad2025", "sfe2018", "jcem2024"],
+      "seccion": "NaD: Hipernatremia (etiología, diagnóstico, clínica y Tabla 10); SfE: Assessment of fluid status; JCEM: Clinical suspicion y Tabla 1"
+    },
+    "estudio": {
+      "puntos": [
+        "Laboratorio inicial: Na, glicemia, K, calcio, creatinina, osmolalidad plasmática y urinaria, y diuresis.",
+        "La copeptina se libera junto con la AVP en cantidades equimolares, pero es estable y fácil de medir; por eso reemplaza a la medición de AVP.",
+        "La copeptina estimulada con NaCl 3% es el estándar para distinguir AVP-D de polidipsia primaria. Exige un centro con experiencia y Na cada 30 min, y se evita en la insuficiencia cardíaca o con predisposición a convulsiones.",
+        "La prueba de restricción hídrica indirecta queda como alternativa si no hay copeptina: su precisión es de solo 70-77% y es baja para distinguir AVP-D parcial de polidipsia primaria. Una osmolalidad urinaria matinal en ayunas >800 mOsm/kg (en la práctica >600) descarta una AVP-D clínicamente significativa.",
+        "RM hipotálamo-hipofisaria para buscar tumores o infiltración. La ausencia del brillo de la neurohipófisis no es específica: falta en el 68% de los pacientes con AVP-D y en el 14% de los con polidipsia primaria."
+      ],
+      "tabla": {
+        "columnas": ["Prueba", "Resultado e interpretación"],
+        "filas": [
+          ["Copeptina basal", "≥21,4 pmol/L: AVP-R, sin necesidad de otras pruebas"],
+          ["Copeptina tras NaCl 3% (Na ≥149 mEq/L)", "≤4,9 pmol/L: AVP-D; >4,9: polidipsia primaria (precisión ~96%)"],
+          ["Copeptina 60 min tras arginina", "Corte 3,8 pmol/L; <3,0 orienta a AVP-D y >5,2 a polidipsia (precisión 74%)"],
+          ["Restricción hídrica: osmolalidad urinaria <300 y alza >50% con desmopresina", "AVP-D completa"],
+          ["Restricción hídrica: osmolalidad urinaria baja sin respuesta a desmopresina", "AVP-R"],
+          ["Restricción hídrica: osmolalidad urinaria 300-800", "Alza >9% con desmopresina: AVP-D parcial; <9%: polidipsia primaria"]
+        ]
+      },
+      "fuente": ["jcem2024", "nad2025"],
+      "seccion": "JCEM: Rationale for use of copeptin, Copeptin stimulation tests, Use of water deprivation tests y caso 3; NaD: diagnóstico"
+    },
+    "tratamiento": {
+      "puntos": [
+        "La hipernatremia en un paciente con AVP-D es una emergencia médica: manejo en unidad de cuidados intermedios o intensivos (Society for Endocrinology).",
+        "Con depleción de volumen o hipotensión: restaurar primero la volemia con SF 0,9%, antes de aportar agua libre. Optimizar los fluidos tiene prioridad sobre la desmopresina.",
+        "Déficit de agua = 0,6 × peso (kg) × (Na − 140)/140, usando 0,5 en mujeres. Es orientativo: no incluye las pérdidas en curso ni las isoosmóticas, por lo que se ajusta con controles frecuentes de Na plasmático y urinario.",
+        "Elección del fluido (Nefrología al Día): pérdida pura de agua (DI) con agua libre oral o EV; el SG 5% no debe pasar de 300 mL/h por riesgo de hiperglicemia y poliuria osmótica. Pérdida de agua y sodio (vómitos, diarrea, diuréticos): suero salino hipotónico. Sobrecarga de sodio: inducir natriuresis con diurético (hemodiálisis si hay falla renal) y sueros hipotónicos. En general, hipernatremia con poliuria se repone con agua libre y con oliguria con suero hiposalino o salino.",
+        "Pasar a agua oral o por SNG en cuanto sea seguro: amortigua los cambios bruscos de natremia.",
+        "Velocidad según la Society for Endocrinology (guía para pacientes con AVP-D hospitalizados): sin síntomas o con síntomas leves, ≤0,5 mEq/L/h y ≤10 mEq/L en 24 h; en la hipernatremia aguda (<48 h) sintomática, bajar 5 mEq/L en la primera hora (o hasta que mejoren los síntomas) y no más de 10 mEq/L en 24 h.",
+        "Velocidad según Nefrología al Día: ≤0,5 mEq/L/h u 8 mEq/L al día; con Na >170 mEq/L, no bajar de 150 en las primeras 48-72 h. Reconoce que un metaanálisis no encontró más mortalidad con correcciones >0,5 mEq/L/h, pero recomienda cautela.",
+        "AVP-D: desmopresina. Dosis habituales: oral o sublingual 100-200 µg, intranasal 10-20 µg, IM o EV 1-2 µg. En la AVP-D descompensada con orina diluida abundante: 1-2 µg EV o IM; nuevas dosis cuando reaparezca diuresis diluida (orina ~100 mOsm/kg).",
+        "La desmopresina produce una antidiuresis que no se suprime: riesgo de hiponatremia si el paciente sigue bebiendo mucho. Se reduce permitiendo períodos regulares de acuaresis, por ejemplo retrasando una dosis una vez por semana.",
+        "AVP-R: la desmopresina es ineficaz. Tratamiento principal: tiazida con dieta pobre en sodio y proteínas. La amilorida tiene indicación específica en la AVP-R por litio, porque impide la entrada del litio a la célula.",
+        "Polidipsia primaria: no usar desmopresina (hiponatremia grave); terapia conductual.",
+        "AVP-D adípsica: dosis fija de desmopresina y volumen fijo de agua, ajustado al cambio de peso diario."
+      ],
+      "algoritmo": [
+        { "paso": "Confirmar Na >145 mEq/L y evaluar volemia, conciencia y acceso al agua" },
+        { "si": "Hipovolemia o hipotensión", "entonces": "SF 0,9% hasta restaurar la volemia", "sino": "Calcular el déficit de agua y elegir el fluido según la causa" },
+        { "si": "AVP-D conocida con orina diluida abundante", "entonces": "Desmopresina 1-2 µg EV o IM", "sino": "Buscar pérdidas extrarrenales, diuresis osmótica o sobrecarga de sodio" },
+        { "si": "Hipernatremia aguda (<48 h) sintomática", "entonces": "Bajar 5 mEq/L la primera hora; máximo 10 en 24 h", "sino": "≤0,5 mEq/L/h y ≤10 mEq/L en 24 h (Society for Endocrinology)" },
+        { "paso": "Na cada 4 h durante la reposición; pasar a agua oral o por SNG cuanto antes" }
+      ],
+      "fuente": ["sfe2018", "nad2025", "jcem2024"],
+      "seccion": "SfE: significantly unwell / decompensated CDI y Tabla 1; NaD: Tratamiento (déficit de agua, fluidos, DI central y nefrogénica); JCEM: therapeutic trial y disorders of thirst"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Na cada 4 h durante la reanimación con fluidos y luego al menos cada 12 h hasta la estabilidad clínica y bioquímica (Society for Endocrinology).",
+        "Paciente con AVP-D conocida, Na normal y fluidos EV: volumen y tipo de fluido de mantención habituales más su desmopresina, y Na al menos cada 24 h para detectar una hiponatremia oculta. Con compromiso de conciencia o sin manejo propio de fluidos: balance hídrico y Na al menos cada 12 h.",
+        "Organización hospitalaria: identificar al ingreso a todo paciente con AVP-D, avisar a endocrinología, tener desmopresina disponible las 24 h en todos los servicios y alertas que eviten omisiones; planificar el manejo antes de una cirugía electiva.",
+        "Grupos de riesgo de descompensación rápida: frágiles, confusos, con compromiso de conciencia, en régimen cero, que no pueden administrarse la desmopresina, con disnatremia, adípsicos o con dificultad para comunicarse.",
+        "Prueba terapéutica con desmopresina sin diagnóstico confirmado: medir Na a los 2-5 días; el riesgo de hiponatremia es mayor en adultos mayores y en mujeres.",
+        "Tratamiento crónico con desmopresina: titulación individual para controlar los síntomas y minimizar las disnatremias."
+      ],
+      "fuente": ["sfe2018", "jcem2024", "nad2025"],
+      "seccion": "SfE: Monitoring, Organisational guidance y Box 1; JCEM: therapeutic trial; NaD: tratamiento de la DI central"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-01",
+      "enunciado": "Mujer de 88 años, institucionalizada, con demencia avanzada, consulta tras 4 días de fiebre por neumonía. Na 158 mEq/L. Según Nefrología al Día, ¿qué condición explica que la pérdida de agua haya producido hipernatremia?",
+      "alternativas": [
+        { "texto": "Déficit de vasopresina secundario a la neumonía", "explicacion": "La neumonía no produce deficiencia de AVP; la pérdida de agua se compensaría bebiendo si hubiera sed y acceso al agua." },
+        { "texto": "Exceso de sodio en la alimentación", "explicacion": "La ganancia de sodio es una causa rara y no explica el cuadro." },
+        { "texto": "Resistencia renal a la vasopresina por la edad", "explicacion": "Aun con orina poco concentrada, la sed mantiene el balance si el paciente puede beber." },
+        { "texto": "Falta de acceso al agua o de respuesta a la sed", "explicacion": "Correcta. La sed es la defensa principal; la hipernatremia por pérdida de agua aparece en hipodipsia, alteración del estado mental o sin acceso al agua." },
+        { "texto": "Diuresis osmótica provocada por la fiebre", "explicacion": "La fiebre aumenta las pérdidas insensibles, no causa diuresis osmótica." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Hipernatremia (introducción)",
+        "respaldo": "Aunque la AVP y la sed son básicas, la sed es la defensa principal. Por eso la hipernatremia por pérdida de agua solo ocurre en pacientes con hipodipsia o, más a menudo, en adultos con alteración mental o sin acceso al agua, y en lactantes.",
+        "cita": "ocurre solo en pacientes con hipodipsia o, más comúnmente, en adultos con alteración del estado mental",
+        "enlace": "https://nefrologiaaldia.org/articulo/trastornos-del-agua-disnatremias/"
+      },
+      "puntoClave": "Hipernatremia por pérdida de agua = sin sed o sin acceso al agua."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-02",
+      "enunciado": "Mujer de 76 años, 60 kg, con Na 154 mEq/L por pérdida de agua libre. Según la fórmula de Nefrología al Día, ¿cuál es su déficit de agua estimado?",
+      "alternativas": [
+        { "texto": "3,0 L", "explicacion": "Correcta. 0,5 × 60 × (154 − 140)/140 = 30 × 0,1 = 3,0 L." },
+        { "texto": "3,6 L", "explicacion": "Usa el factor 0,6, que corresponde a hombres; en mujeres se usa 0,5." },
+        { "texto": "1,5 L", "explicacion": "Equivale a la mitad del déficit calculado." },
+        { "texto": "6,0 L", "explicacion": "Duplica el resultado; el factor es 0,5 × peso, no el peso completo." },
+        { "texto": "4,2 L", "explicacion": "No corresponde a la fórmula con ninguno de los factores de agua corporal." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Tratamiento: cálculo del déficit de agua",
+        "respaldo": "El déficit de agua se estima como 0,6 × peso × (Na − 140)/140, usando 0,5 en mujeres. Es orientativo y obliga a monitorizar el Na para ajustar la reposición.",
+        "cita": "Déficit de agua = 0,6 x peso (kg) x ([Na (p)] – 140)/140 (0,5 en mujeres)",
+        "enlace": "https://nefrologiaaldia.org/articulo/trastornos-del-agua-disnatremias/"
+      },
+      "puntoClave": "Déficit de agua = 0,6 (0,5 en mujeres) × peso × (Na − 140)/140."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-03",
+      "enunciado": "Hombre de 81 años con deficiencia de AVP conocida, hospitalizado con Na 162 mEq/L de varios días de evolución, levemente somnoliento, sin convulsiones. Según la Society for Endocrinology, ¿cuál es la velocidad máxima de corrección?",
+      "alternativas": [
+        { "texto": "1 mEq/L por hora hasta normalizar en 24 h", "explicacion": "Supera el límite de 0,5 mEq/L/h y de 10 mEq/L en 24 h." },
+        { "texto": "5 mEq/L en la primera hora y luego hasta 10 en 24 h", "explicacion": "Ese esquema es para la hipernatremia aguda (<48 h) con síntomas." },
+        { "texto": "≤0,5 mEq/L por hora y ≤10 mEq/L en 24 h", "explicacion": "Correcta. Es el límite para pacientes sin síntomas o con síntomas leves." },
+        { "texto": "≤0,5 mEq/L por hora y ≤20 mEq/L en 24 h", "explicacion": "El tope diario es 10 mEq/L, no 20." },
+        { "texto": "Sin límite mientras el paciente no tenga convulsiones", "explicacion": "En la forma crónica la corrección rápida puede producir edema cerebral." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "sfe2018",
+        "seccion": "Avoidance of over-rapid overcorrection of hypernatraemia",
+        "respaldo": "En pacientes sin síntomas o con síntomas leves se recomienda corregir la hipernatremia a no más de 0,5 mmol/L/h y no más de 10 mmol/L en 24 h. Nefrología al Día usa un tope de 8 mEq/L al día.",
+        "cita": "hypernatraemia be corrected at a rate not exceeding 0.5 mmol/L/h and is limited to 10 mmol/L/24 h",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/"
+      },
+      "puntoClave": "Hipernatremia sin síntomas graves: ≤0,5 mEq/L/h y ≤10 mEq/L en 24 h (SfE)."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-04",
+      "enunciado": "Hombre de 52 años con deficiencia de AVP, hospitalizado por cirugía de cadera. Se omitió su desmopresina por 36 h y no pudo beber. Na previo 140 mEq/L; ahora 158 mEq/L, con confusión y una convulsión. Según la Society for Endocrinology, ¿cuál es la meta de descenso de la natremia?",
+      "alternativas": [
+        { "texto": "0,5 mEq/L por hora desde el inicio, máximo 8 en 24 h", "explicacion": "Es la velocidad para la forma crónica o poco sintomática, no para la aguda con convulsión." },
+        { "texto": "Normalizar el Na en las primeras 6 h", "explicacion": "Supera el límite de 10 mEq/L en 24 h." },
+        { "texto": "2 mEq/L en la primera hora y hasta 12 en 24 h", "explicacion": "Las cifras no corresponden a la guía: 5 en la primera hora y máximo 10 en 24 h." },
+        { "texto": "No más de 5 mEq/L en las primeras 24 h", "explicacion": "Con síntomas graves en una forma aguda se busca bajar 5 mEq/L ya en la primera hora." },
+        { "texto": "5 mEq/L en la primera hora y ≤10 en 24 h", "explicacion": "Correcta. Hipernatremia de <48 h con síntomas: bajar 5 mEq/L en la primera hora (o hasta que mejoren los síntomas), con tope diario de 10 mEq/L." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "sfe2018",
+        "seccion": "Avoidance of over-rapid overcorrection of hypernatraemia",
+        "respaldo": "En la hipernatremia sintomática de menos de 48 h se recomienda bajar el Na 5 mmol/L en la primera hora, o hasta que mejoren los síntomas, con un límite de 10 mmol/L en 24 h.",
+        "cita": "serum sodium be corrected at a rate of 5 mmol/L in the first hour (or until symptoms improve)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/"
+      },
+      "puntoClave": "Hipernatremia aguda sintomática: −5 mEq/L la primera hora; máximo 10 en 24 h."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-05",
+      "enunciado": "Mujer de 58 años con trastorno bipolar, 20 años en tratamiento con litio, con poliuria de 5 L/día y copeptina basal de 34 pmol/L. Además de evaluar el litio con psiquiatría, ¿qué fármaco tiene indicación específica?",
+      "alternativas": [
+        { "texto": "Desmopresina oral", "explicacion": "En la resistencia a la AVP los fármacos que actúan vía AVP son ineficaces." },
+        { "texto": "Amilorida", "explicacion": "Correcta. Impide la entrada del litio a la célula del túbulo colector." },
+        { "texto": "Furosemida", "explicacion": "Los diuréticos de asa figuran entre las causas de diabetes insípida nefrogénica." },
+        { "texto": "Demeclociclina", "explicacion": "Es causa de diabetes insípida nefrogénica, no tratamiento." },
+        { "texto": "Carbamazepina", "explicacion": "Aumenta la secreción o el efecto de la AVP; se ha usado en la forma central, no en la resistencia a la AVP." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Tratamiento de la DI nefrogénica",
+        "respaldo": "En la DI nefrogénica la desmopresina es ineficaz. El tratamiento principal es la tiazida con dieta pobre en sodio y proteínas, y la amilorida tiene indicación específica en la toxicidad por litio porque impide su entrada a la célula.",
+        "cita": "El amiloride tiene una indicación específica en la toxicidad por litio, ya que impide su entrada en la célula",
+        "enlace": "https://nefrologiaaldia.org/articulo/trastornos-del-agua-disnatremias/"
+      },
+      "puntoClave": "AVP-R por litio: amilorida; en general, tiazida con dieta pobre en sodio y proteínas."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-06",
+      "enunciado": "Hombre de 40 años con poliuria hipotónica de 6 L/día. Na 144 mEq/L; glicemia, K y calcio normales. Copeptina basal 28 pmol/L. ¿Cuál es la interpretación?",
+      "alternativas": [
+        { "texto": "Polidipsia primaria", "explicacion": "En la polidipsia la ingesta suprime la AVP y la copeptina basal es baja." },
+        { "texto": "Deficiencia de AVP completa", "explicacion": "La deficiencia de AVP cursa con copeptina baja." },
+        { "texto": "Se requiere copeptina estimulada con NaCl 3% para concluir", "explicacion": "La estimulación se usa para separar AVP-D de polidipsia; una copeptina basal ≥21,4 ya diagnostica AVP-R." },
+        { "texto": "Resistencia a la AVP", "explicacion": "Correcta. Una copeptina basal ≥21,4 pmol/L diagnostica AVP-R sin necesidad de más pruebas." },
+        { "texto": "Deficiencia de AVP parcial", "explicacion": "La copeptina alta indica que la AVP se secreta y que el defecto está en el riñón." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "jcem2024",
+        "seccion": "Copeptin stimulation tests in the differential diagnosis of polyuria polydipsia syndrome",
+        "respaldo": "La copeptina basal no estimulada permite diagnosticar la AVP-R, en que suele ser ≥21,4 pmol/L. Para separar AVP-D de polidipsia primaria se requiere una prueba de estimulación, porque los valores basales se superponen.",
+        "cita": "unstimulated copeptin levels can be used to diagnose AVP-R where patients usually present with a copeptin level ≥ 21.4 pmol/L",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747752/"
+      },
+      "puntoClave": "Copeptina basal ≥21,4 pmol/L = resistencia a la AVP."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-07",
+      "enunciado": "Mujer de 33 años con poliuria. En la prueba de restricción hídrica la osmolalidad urinaria máxima es 210 mOsm/kg con Na 147 mEq/L; tras desmopresina sube a 520 mOsm/kg. ¿Cuál es el diagnóstico?",
+      "alternativas": [
+        { "texto": "Deficiencia de AVP completa", "explicacion": "Correcta. Orina <300 mOsm/kg durante la restricción con alza >50% tras desmopresina." },
+        { "texto": "Resistencia a la AVP", "explicacion": "En la AVP-R la orina sigue diluida después de la desmopresina." },
+        { "texto": "Polidipsia primaria", "explicacion": "En la polidipsia la orina concentra a 300-800 mOsm/kg con la restricción y sube <9% con desmopresina." },
+        { "texto": "Deficiencia de AVP parcial", "explicacion": "En la forma parcial la orina supera 300 mOsm/kg durante la restricción." },
+        { "texto": "Respuesta normal", "explicacion": "Lo normal es concentrar la orina sobre 800 mOsm/kg con la restricción." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "jcem2024",
+        "seccion": "Use of water deprivation tests",
+        "respaldo": "Si la osmolalidad urinaria se mantiene bajo 300 mOsm/kg durante la restricción y aumenta más de 50% con desmopresina, se diagnostica AVP-D completa; sin respuesta a la desmopresina, AVP-R.",
+        "cita": "In patients where the urinary osmolality stays below 300 mOsm/kg during fluid deprivation but increases over 50% upon desmopressin administration",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747752/"
+      },
+      "puntoClave": "Restricción hídrica: orina <300 que sube >50% con desmopresina = AVP-D completa."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-08",
+      "enunciado": "¿Cuál de las siguientes es causa de resistencia a la AVP (antes diabetes insípida nefrogénica) y debe descartarse antes de estudios complejos de poliuria?",
+      "alternativas": [
+        { "texto": "Craneofaringioma", "explicacion": "Es causa de deficiencia de AVP (central)." },
+        { "texto": "Síndrome de Sheehan", "explicacion": "Es causa vascular de deficiencia de AVP." },
+        { "texto": "Histiocitosis de células de Langerhans", "explicacion": "Es causa granulomatosa de deficiencia de AVP." },
+        { "texto": "TEC por desaceleración", "explicacion": "Es causa traumática de deficiencia de AVP." },
+        { "texto": "Hipercalcemia", "explicacion": "Correcta. La hipercalcemia y la hipokalemia producen resistencia a la AVP y se descartan al inicio del estudio." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "jcem2024",
+        "seccion": "Overall approach to the patient (clinical suspicion) y Tabla 1",
+        "respaldo": "Antes de estudios complejos hay que excluir causas comunes de poliuria y polidipsia, como la hipokalemia y la hipercalcemia, que figuran entre las causas metabólicas de resistencia a la AVP.",
+        "cita": "it is important to exclude common causes of polyuria and polydipsia, including hypokalemia and hypercalcemia",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747752/"
+      },
+      "puntoClave": "Hipercalcemia e hipokalemia causan resistencia a la AVP: descartarlas primero."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años, derivada desde atención primaria por sed y poliuria de inicio brusco hace 3 meses, con nicturia de 4 veces. Solo usa anticonceptivos orales. PA 110/70 mmHg, IMC 23. Na 144 mEq/L, glicemia 88 mg/dL, K 4,2 mEq/L, calcio 9,4 mg/dL, creatinina 0,7 mg/dL. Diuresis de 24 h: 7,2 L con osmolalidad de 95 mOsm/kg. Copeptina basal 2,1 pmol/L; tras NaCl 3% (Na 151 mEq/L) la copeptina es 1,8 pmol/L. El diagnóstico más probable es:",
+      "alternativas": [
+        { "texto": "Resistencia a la AVP", "explicacion": "La copeptina basal es baja; en la resistencia a la AVP es ≥21,4 pmol/L." },
+        { "texto": "Polidipsia primaria", "explicacion": "En la polidipsia la copeptina estimulada con NaCl 3% supera 4,9 pmol/L." },
+        { "texto": "Deficiencia de AVP", "explicacion": "Correcta. Poliuria hipotónica con copeptina ≤4,9 pmol/L pese a Na ≥149 mEq/L tras NaCl 3%." },
+        { "texto": "Diuresis osmótica", "explicacion": "La orina es hipotónica (95 mOsm/kg) y la glicemia es normal." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "jcem2024",
+        "seccion": "Case 2 discussion y Copeptin stimulation tests",
+        "respaldo": "La copeptina estimulada con NaCl hipertónico (Na ≥149 mmol/L) es el estándar para separar polidipsia primaria de AVP-D: un valor ≤4,9 pmol/L indica AVP-D y uno >4,9 indica polidipsia, con precisión sobre 95%.",
+        "cita": "The hypertonic saline-stimulated copeptin is the gold standard test to differentiate PP from AVP-D",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747752/"
+      },
+      "puntoClave": "Copeptina ≤4,9 pmol/L tras NaCl 3% = deficiencia de AVP."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años, derivado desde consultorio por nicturia y sed. Sin fármacos. PA 128/80 mmHg. Glicemia 92 mg/dL, Na 140 mEq/L, K 4,3 mEq/L, calcio 9,6 mg/dL, creatinina 0,9 mg/dL. Dice tomar mucha agua, pero no sabe cuánto orina. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "Diuresis de 24 h con osmolalidad urinaria", "explicacion": "Correcta. Con Na normal, el paso siguiente es confirmar que hay poliuria y que es hipotónica." },
+        { "texto": "Copeptina tras infusión de NaCl 3%", "explicacion": "Se usa una vez confirmada la poliuria hipotónica, para separar AVP-D de polidipsia." },
+        { "texto": "Prueba de restricción hídrica de 16 h", "explicacion": "Es una alternativa a la copeptina, pero solo después de confirmar la poliuria hipotónica." },
+        { "texto": "RM de silla turca con gadolinio", "explicacion": "Se pide cuando el estudio orienta a deficiencia de AVP, para buscar su causa." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "jcem2024",
+        "seccion": "Overall approach to the patient: clinical suspicion",
+        "respaldo": "Si la osmolalidad plasmática y el Na son normales, el siguiente paso es confirmar la poliuria hipotónica con una recolección de orina de 24 h y su osmolalidad, porque lo que refiere el paciente no es confiable.",
+        "cita": "If the plasma osmolality and serum sodium are normal, the next step is confirming the presence of hypotonic polyuria",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747752/"
+      },
+      "puntoClave": "Sospecha de poliuria: primero diuresis de 24 h con osmolalidad urinaria."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 86 años, traída desde un ELEAM por somnolencia tras 4 días de diarrea y fiebre. PA 82/50 mmHg, FC 118/min, mucosas secas, llene capilar lento. Na 163 mEq/L, K 3,4 mEq/L, creatinina 2,1 mg/dL (basal 0,8), glicemia 130 mg/dL. La conducta inicial más adecuada es:",
+      "alternativas": [
+        { "texto": "SG 5% EV para corregir el déficit de agua en 24 h", "explicacion": "Primero hay que restaurar la perfusión; el agua libre viene después y con un límite de corrección." },
+        { "texto": "Agua libre por SNG 200 mL cada 4 h", "explicacion": "No corrige la hipotensión ni la hipoperfusión, que son la prioridad." },
+        { "texto": "Desmopresina 1 µg EV", "explicacion": "No hay deficiencia de AVP; la pérdida es extrarrenal por diarrea." },
+        { "texto": "SF 0,9% EV hasta restaurar la volemia", "explicacion": "Correcta. Con hipotensión se usa suero fisiológico para mejorar la perfusión, aunque sea hipoosmótico respecto del plasma de la paciente." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Tratamiento: elección de fluidos",
+        "respaldo": "El suero fisiológico se indica cuando el paciente está inicialmente hipotenso: primero se mejora la perfusión tisular, considerando que el suero es hipoosmótico respecto del plasma hipernatrémico.",
+        "cita": "Se prescribe cuando el paciente está inicialmente hipotenso. En esta situación se debe mejorar inicialmente la perfusión tisular",
+        "enlace": "https://nefrologiaaldia.org/articulo/trastornos-del-agua-disnatremias/"
+      },
+      "puntoClave": "Hipernatremia con hipotensión: primero SF 0,9%; después agua libre."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 61 años con deficiencia de AVP tras cirugía de craneofaringioma hace 5 años, usuario de desmopresina oral. Hospitalizado por neumonía, confuso y en régimen cero; no ha recibido desmopresina en 2 días. PA 124/76 mmHg, FC 92/min, sin signos de hipovolemia. Na 156 mEq/L, diuresis 300 mL/h, osmolalidad urinaria 90 mOsm/kg. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Suspender la desmopresina hasta que el Na baje de 145 mEq/L", "explicacion": "La omisión de la desmopresina es la causa de la descompensación." },
+        { "texto": "Desmopresina 1-2 µg EV, fluidos para el déficit y Na cada 4 h", "explicacion": "Correcta. AVP-D conocida con orina diluida abundante: desmopresina EV o IM con reposición controlada y control estrecho del Na." },
+        { "texto": "SF 0,9% 2 L en 2 h y luego evaluar desmopresina", "explicacion": "El SF se usa primero si hay depleción de volumen, que este paciente no tiene; aportaría sodio sin corregir el déficit de agua." },
+        { "texto": "Furosemida EV y SG 5%", "explicacion": "La furosemida aumenta la pérdida de agua y no corresponde en la AVP-D." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "sfe2018",
+        "seccion": "Patients significantly unwell with decompensated CDI: DDAVP administration",
+        "respaldo": "En un paciente con AVP-D conocida y diuresis excesiva e inapropiadamente diluida se recomienda desmopresina EV o IM 1-2 µg con observación estrecha, Na cada 4 h durante la reposición y nuevas dosis cuando reaparezca orina diluida.",
+        "cita": "We recommend treatment with IV or IM DDAVP 1–2 μg in a patient with known CDI",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/"
+      },
+      "puntoClave": "AVP-D descompensada con orina diluida: desmopresina 1-2 µg EV o IM y Na cada 4 h."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-e01",
+      "tipo": "vf",
+      "afirmacion": "Un Na mayor de 150 mEq/L prácticamente no se observa en adultos conscientes con sed normal y libre acceso al agua.",
+      "verdadero": true,
+      "explicacion": "Si un paciente alerta tiene hipernatremia, hay que pensar en una lesión hipotalámica del centro de la sed o en un trastorno psiquiátrico.",
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Hipernatremia: disminución de la ingesta de agua",
+        "respaldo": "La hipernatremia por baja ingesta de agua solo aparece con hipodipsia o sin acceso al agua; un Na >150 mmol/L prácticamente no se ve en adultos conscientes con sed normal.",
+        "cita": "una concentración plasmática de sodio superior a 150 mmol/l no se ve prácticamente en adultos conscientes",
+        "enlace": "https://nefrologiaaldia.org/articulo/trastornos-del-agua-disnatremias/"
+      },
+      "puntoClave": "Adulto alerta con Na >150: buscar alteración de la sed."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-e02",
+      "tipo": "vf",
+      "afirmacion": "En la diabetes insípida nefrogénica, la desmopresina en dosis altas es el tratamiento principal.",
+      "verdadero": false,
+      "explicacion": "Los fármacos que actúan vía AVP son ineficaces; el tratamiento principal es una tiazida con dieta pobre en sodio y proteínas.",
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Tratamiento de la DI nefrogénica",
+        "respaldo": "En la DI nefrogénica la desmopresina es ineficaz; la principal forma de tratamiento es la tiazida con dieta pobre en sodio y proteínas.",
+        "cita": "La principal forma de tratamiento es el uso de tiazidas con una dieta pobre en sodio y proteínas",
+        "enlace": "https://nefrologiaaldia.org/articulo/trastornos-del-agua-disnatremias/"
+      },
+      "puntoClave": "AVP-R: tiazida y dieta pobre en sodio y proteínas, no desmopresina."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-e03",
+      "tipo": "vf",
+      "afirmacion": "La ausencia del brillo de la neurohipófisis en la RM confirma una deficiencia de AVP y descarta la polidipsia primaria.",
+      "verdadero": false,
+      "explicacion": "El brillo falta en el 68% de los pacientes con AVP-D, pero también en el 14% de los con polidipsia primaria; se interpreta en el contexto clínico.",
+      "fuente": {
+        "ref": "jcem2024",
+        "seccion": "Case 3 discussion",
+        "respaldo": "En un estudio multicéntrico, el brillo de la neurohipófisis estaba ausente en el 68% de los pacientes con AVP-D y en el 14% de los con polidipsia primaria.",
+        "cita": "the pituitary bright spot was absent in 68% of patients with AVP-D and in 14% of patients with PP",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747752/"
+      },
+      "puntoClave": "Brillo neurohipofisario ausente: orienta, pero no confirma la AVP-D."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-e04",
+      "tipo": "vf",
+      "afirmacion": "El déficit de cortisol puede enmascarar una deficiencia de AVP, que se hace evidente al iniciar glucocorticoides.",
+      "verdadero": true,
+      "explicacion": "Los glucocorticoides permiten excretar agua libre; por eso la poliuria aparece al reemplazarlos.",
+      "fuente": {
+        "ref": "jcem2024",
+        "seccion": "Case 3 discussion",
+        "respaldo": "El déficit de cortisol puede enmascarar una AVP-D, que se manifiesta con el reemplazo de glucocorticoides.",
+        "cita": "cortisol deficiency, while not a feature of this case, may mask AVP-D which then becomes manifest with glucocorticoid replacement",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747752/"
+      },
+      "puntoClave": "Hipopituitarismo: la AVP-D puede aparecer al iniciar glucocorticoides."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-e05",
+      "tipo": "cifra",
+      "texto": "Según la Society for Endocrinology, el umbral que define la hipernatremia grave es un Na mayor de ___ mEq/L.",
+      "correcta": "160",
+      "distractores": ["150", "155", "170"],
+      "explicacion": "Leve 146-149, moderada 150-159 y grave >160 mEq/L. En un paciente con AVP-D, cualquier hipernatremia es una emergencia médica.",
+      "fuente": {
+        "ref": "sfe2018",
+        "seccion": "Assessment of fluid status; the presence or absence of hypernatraemia",
+        "respaldo": "La hipernatremia se clasifica en leve (146-149 mmol/L), moderada (150-159 mmol/L) o grave (>160 mmol/L).",
+        "cita": "Hypernatraemia may be classified as mild (sodium 146–149 mmol/L), moderate (sodium 150–159 mmol/L) or severe (sodium >160 mmol/L)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/"
+      },
+      "puntoClave": "Hipernatremia: leve 146-149, moderada 150-159, grave >160 mEq/L."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-e06",
+      "tipo": "cifra",
+      "texto": "Tras infusión de NaCl 3% hasta Na ≥149 mEq/L, el punto de corte de copeptina que separa la deficiencia de AVP de la polidipsia primaria es ___ pmol/L.",
+      "correcta": "4,9",
+      "distractores": ["2,6", "21,4", "3,8"],
+      "explicacion": "Un valor ≤4,9 indica AVP-D y uno >4,9, polidipsia primaria. El corte de 3,8 corresponde a la prueba con arginina y el de 21,4 a la copeptina basal en la AVP-R.",
+      "fuente": {
+        "ref": "jcem2024",
+        "seccion": "Case 2 discussion",
+        "respaldo": "La copeptina estimulada con NaCl hipertónico es el estándar para separar polidipsia de AVP-D; un valor >4,9 pmol/L diagnostica polidipsia primaria con precisión sobre 95%.",
+        "cita": "a copeptin level > 4.9 pmol/L is diagnostic of PP with an accuracy above 95%",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747752/"
+      },
+      "puntoClave": "Copeptina estimulada con NaCl 3%: corte 4,9 pmol/L."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-e07",
+      "tipo": "cifra",
+      "texto": "La velocidad máxima de SG 5% EV que indica Nefrología al Día al reponer agua libre es ___ mL/h.",
+      "correcta": "300",
+      "distractores": ["150", "500", "1.000"],
+      "explicacion": "A mayor velocidad hay riesgo de hiperglicemia y de poliuria osmótica, que empeora la pérdida de agua.",
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Tratamiento: fluidos",
+        "respaldo": "El agua libre oral o EV se indica en la hipernatremia por pérdida pura de agua; el SG 5% no debe pasar de 300 mL/h por riesgo de hiperglicemia y poliuria osmótica.",
+        "cita": "No administrar glucosado al 5% a más de 300 ml/h por riesgo de hiperglucemia y de poliuria osmótica",
+        "enlace": "https://nefrologiaaldia.org/articulo/trastornos-del-agua-disnatremias/"
+      },
+      "puntoClave": "SG 5% a no más de 300 mL/h."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada resultado de la prueba de restricción hídrica (osmolalidad urinaria y respuesta a desmopresina) con su diagnóstico.",
+      "pares": [
+        ["<300 y sube >50%", "AVP-D completa"],
+        ["Baja y sin respuesta", "Resistencia a la AVP"],
+        ["300-800 y sube >9%", "AVP-D parcial"],
+        ["300-800 y sube <9%", "Polidipsia primaria"]
+      ],
+      "explicacion": "La prueba tiene una precisión de solo 70-77%, sobre todo para separar la AVP-D parcial de la polidipsia; la copeptina estimulada la supera.",
+      "fuente": {
+        "ref": "jcem2024",
+        "seccion": "Use of water deprivation tests",
+        "respaldo": "Orina <300 con alza >50% tras desmopresina indica AVP-D completa; orina baja sin respuesta, AVP-R; orina de 300 a 800 mOsm/kg con alza >9% tras desmopresina, AVP-D parcial, y con alza <9%, polidipsia primaria.",
+        "cita": "with further increases in osmolality seen upon desmopressin injection of more than 9% in patients with partial AVP-D",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11747752/"
+      },
+      "puntoClave": "Restricción hídrica: <300/+50% completa; 300-800 con >9% parcial y <9% polidipsia."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación de hipernatremia con el fluido o la medida que indica Nefrología al Día.",
+      "pares": [
+        ["Pérdida pura de agua (DI)", "Agua libre oral o EV"],
+        ["Pérdida de agua y sodio, normotenso", "Suero salino hipotónico"],
+        ["Hipotensión inicial", "Suero fisiológico 0,9%"],
+        ["Sobrecarga de sodio", "Inducir natriuresis con diurético"]
+      ],
+      "explicacion": "En general, la hipernatremia con poliuria se repone con agua libre y la con oliguria con suero hiposalino o salino.",
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Tratamiento: fluidos y sobrecarga de sodio",
+        "respaldo": "El agua libre se usa en la pérdida pura de agua; el salino hipotónico cuando también se pierde sodio; el salino fisiológico si el paciente está hipotenso; y en la sobrecarga de sodio se induce natriuresis con diuréticos o se dializa si hay falla renal.",
+        "cita": "Suero salino hipotónico. Se administra cuando también existe una pérdida de sodio (vómitos, diarrea, diuréticos).",
+        "enlace": "https://nefrologiaaldia.org/articulo/trastornos-del-agua-disnatremias/"
+      },
+      "puntoClave": "El fluido depende de qué se perdió (agua o agua y sodio) y de la volemia."
+    },
+    {
+      "id": "nefro-hipernatremia-diabetes-insipida-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de un paciente con deficiencia de AVP descompensada e hipernatremia, según la Society for Endocrinology.",
+      "pasos": [
+        "Evaluar volemia y medir Na, K y función renal",
+        "Restaurar la volemia con SF 0,9% si hay depleción",
+        "Reponer agua libre con corrección controlada",
+        "Evaluar desmopresina si la orina sigue diluida"
+      ],
+      "explicacion": "La guía da prioridad a los fluidos y luego evalúa la desmopresina; el Na se controla cada 4 h durante la reposición.",
+      "fuente": {
+        "ref": "sfe2018",
+        "seccion": "Patients significantly unwell with decompensated CDI",
+        "respaldo": "Se evalúan con urgencia la volemia y la función renal; si hay depleción, se repone con SF 0,9% antes del agua libre; optimizar los fluidos tiene prioridad y luego se evalúa la necesidad de desmopresina.",
+        "cita": "optimising fluid replacement should take priority, followed by assessing the need for DDAVP administration",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6013691/"
+      },
+      "puntoClave": "AVP-D descompensada: volemia, SF si hay depleción, agua libre y luego desmopresina."
+    }
+  ],
+  "tarjetas": [
+    { "id": "nefro-hipernatremia-diabetes-insipida-t01", "frente": "¿Nombres actuales de la DI central y nefrogénica?", "reverso": "Deficiencia de arginina vasopresina (AVP-D) y resistencia a la arginina vasopresina (AVP-R).", "ref": "jcem2024" },
+    { "id": "nefro-hipernatremia-diabetes-insipida-t02", "frente": "¿Definición menos estricta de poliuria en adultos?", "reverso": "≥3 L/24 h o >40 mL/kg/24 h, confirmada con diuresis de 24 h.", "ref": "jcem2024" },
+    { "id": "nefro-hipernatremia-diabetes-insipida-t03", "frente": "¿Prueba con arginina: momento y corte de copeptina?", "reverso": "A los 60 min, corte 3,8 pmol/L; menos precisa que con NaCl 3% (74% vs 96%).", "ref": "jcem2024" },
+    { "id": "nefro-hipernatremia-diabetes-insipida-t04", "frente": "¿Dosis de desmopresina según vía?", "reverso": "Oral o sublingual 100-200 µg; intranasal 10-20 µg; IM o EV 1-2 µg.", "ref": "sfe2018" },
+    { "id": "nefro-hipernatremia-diabetes-insipida-t05", "frente": "¿Na >170 mEq/L: límite en las primeras 48-72 h?", "reverso": "No bajar la natremia de 150 mEq/L (Nefrología al Día).", "ref": "nad2025" },
+    { "id": "nefro-hipernatremia-diabetes-insipida-t06", "frente": "¿Control de Na en AVP-D con fluidos EV y desmopresina?", "reverso": "Al menos cada 24 h, para detectar una hiponatremia oculta.", "ref": "sfe2018" },
+    { "id": "nefro-hipernatremia-diabetes-insipida-t07", "frente": "¿Riesgo de dar desmopresina en polidipsia primaria?", "reverso": "Retención de agua e hiponatremia peligrosa; si se hace una prueba terapéutica, Na a los 2-5 días.", "ref": "jcem2024" },
+    { "id": "nefro-hipernatremia-diabetes-insipida-t08", "frente": "¿Causa de la poliuria asociada al embarazo?", "reverso": "Vasopresinasa placentaria; aparece en el tercer trimestre y cede 4-6 semanas posparto.", "ref": "nad2025" }
+  ]
+}

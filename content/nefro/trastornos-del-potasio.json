@@ -1,0 +1,538 @@
+{
+  "id": "nefro-trastornos-del-potasio",
+  "especialidad": "Nefrología",
+  "tema": "Hiperkalemia e hipokalemia",
+  "orden": 4,
+  "fuentes": [
+    {
+      "id": "ukka2026",
+      "sociedad": "UK Kidney Association",
+      "guia": "Clinical Practice Guidelines: Treatment of Acute Hyperkalaemia in Adults (original 2020; actualizada octubre 2023 y julio 2026)",
+      "anio": 2026,
+      "url": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf"
+    },
+    {
+      "id": "kdigok2020",
+      "sociedad": "KDIGO",
+      "guia": "Potassium homeostasis and management of dyskalemia in kidney diseases: conclusions from a KDIGO Controversies Conference (Kidney Int 2020;97:42-61; manuscrito aceptado en repositorio UCL)",
+      "anio": 2020,
+      "url": "https://discovery.ucl.ac.uk/10086353/1/Wheeler_Potassium%20homeostasis%20and%20management%20of%20dyskalemia%20in%20kidney%20diseases_AOP.pdf"
+    },
+    {
+      "id": "rcuk2025",
+      "sociedad": "Resuscitation Council UK / ERC",
+      "guia": "Special circumstances guidelines 2025 (adaptación de European Resuscitation Council Guidelines 2025 Special Circumstances in Resuscitation, Resuscitation 2025;215 Suppl 1:110753)",
+      "anio": 2025,
+      "url": "https://www.resus.org.uk/library/2025-resuscitation-guidelines/special-circumstances-guidelines"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El riñón es la principal vía de eliminación del potasio, por eso la causa más común de hiperkalemia es la función renal alterada; en la ERC avanzada el colon asume parte de la excreción y la constipación puede precipitarla. Los fármacos que bloquean el eje renina-angiotensina-aldosterona, los ahorradores de potasio, el trimetoprim y los AINE reducen la excreción renal. La insulina y los agonistas beta-2 meten potasio a las células activando la bomba Na-K ATPasa, lo que se aprovecha en el tratamiento agudo. El potasio extracelular alto despolariza el miocardio; el calcio contrarresta ese efecto sobre la membrana sin bajar el potasio. La hipokalemia se debe sobre todo a pérdida renal por fármacos (las tiazidas multiplican el riesgo por 5), exceso de mineralocorticoides, tubulopatías, pérdidas digestivas y desplazamiento al intracelular (insulina, catecholaminas, parálisis periódica). Ambos extremos se asocian a arritmias y a mayor mortalidad, con una relación en U.",
+      "esquema": [
+        "Hiperkalemia: menor excreción renal (ERC, LRA, bloqueo del SRAA, ahorradores, trimetoprim, AINE) o salida desde las células",
+        "Hipokalemia: pérdida renal (tiazidas, asa, exceso mineralocorticoide, tubulopatías), pérdida digestiva o entrada a las células",
+        "Ambas alteran el potencial de membrana del miocardio: arritmias, paro y mayor mortalidad"
+      ],
+      "fuente": ["ukka2026", "kdigok2020"],
+      "seccion": "UKKA, resumen e introducción, Tabla 9 y rationale 16.2-16.3; KDIGO, sección Hypokalemia"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Hiperkalemia (UKKA, que adopta la definición del Consejo Europeo de Resucitación): K ≥5,5 mEq/L. Leve 5,5-5,9; moderada 6,0-6,4; severa ≥6,5 mEq/L.",
+        "KDIGO 2020 la define como K sobre el límite normal (5,0) y gradúa la gravedad por la cifra y la presencia de cambios en el ECG.",
+        "Secuencia en el ECG: T picudas, PR prolongado, ensanchamiento progresivo del QRS, onda sinusoidal, fibrilación ventricular y asistolia. Las T picudas son lo más frecuente (~30%); bradicardia, ritmo de la unión y QRS ancho se asocian a eventos adversos.",
+        "Pseudohiperkalemia: el K del suero supera al del plasma en >0,4 mEq/L. Causas: transporte prolongado o frío, punción difícil, puño cerrado, torniquete >1 min, hemólisis, trombocitosis, leucocitosis, eritrocitosis, contaminación con EDTA o muestra del brazo con infusión de K. Sospecharla con función renal normal, ECG normal y enfermedad hematológica.",
+        "Fármacos que causan hiperkalemia: IECA, ARA II, antagonistas mineralocorticoides, suplementos de K, diuréticos ahorradores, trimetoprim/cotrimoxazol, AINE y betabloqueadores no selectivos. Más riesgo con ERC, diabetes, edad avanzada y más de un bloqueador del SRAA.",
+        "Hipokalemia: K <3,5 mEq/L. En casos severos, onda U y arritmias ventriculares en 25-66%.",
+        "Causas frecuentes de hipokalemia: fármacos (sobre todo tiazidas), hipertensión con exceso mineralocorticoide, tubulopatías y pérdidas digestivas; cerca de un cuarto de los pacientes de alto riesgo la presenta tras la preparación para colonoscopia."
+      ],
+      "fuente": ["ukka2026", "kdigok2020"],
+      "seccion": "UKKA introducción, Tabla 9 y Guideline 15.3; KDIGO secciones Hypokalemia y Acute hyperkalemia, Figura 4"
+    },
+    "estudio": {
+      "puntos": [
+        "Hipokalemia con hipertensión y VFG normal: sospechar hiperaldosteronismo y pedir razón aldosterona/renina; para el primer examen basta suspender los antagonistas mineralocorticoides.",
+        "Hipokalemia en normotenso sin causa evidente: Na y Cl en orina aislada para distinguir tubulopatía de causas ocultas. Patrones (KDIGO): vómitos con Na/Cl urinario >1,6 y Cl urinario bajo; laxantes con Na/Cl <0,7 y Cl alto; diurético activo, similar a tubulopatía; tubulopatía con K/creatinina urinario >2,5 mmol/mmol (≈22 mEq/g) y Na/Cl ≈1.",
+        "El K urinario tiene alta variabilidad en la misma persona y poca especificidad; el gradiente transtubular de potasio (TTKG) no se recomienda.",
+        "En hiperkalemia, repetir el K para descartar pseudohiperkalemia sin retrasar el tratamiento si hay cambios en el ECG."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["ECG de 12 derivaciones", "Urgente en todo hospitalizado con K ≥6,0 mEq/L"],
+          ["Monitor cardíaco continuo", "K ≥6,5, cambios en el ECG, o K 6,0-6,4 con paciente inestable o alza rápida esperable"],
+          ["K en gases (point of care)", "Cifra inmediata en emergencias mientras llega el laboratorio"],
+          ["K en plasma (heparina de litio) pareado con suero, más hemograma", "Pseudohiperkalemia si suero − plasma >0,4 mEq/L"],
+          ["Creatinina, gases y glicemia", "Causa (LRA, ERC, acidosis) y glicemia previa a la insulina"],
+          ["Magnesio", "Hipomagnesemia concomitante en la hipokalemia"],
+          ["Razón aldosterona/renina", "Hipokalemia con hipertensión"],
+          ["Na y Cl en orina aislada", "Hipokalemia en normotenso sin causa: tubulopatía vs vómitos, laxantes o diuréticos ocultos"]
+        ]
+      },
+      "fuente": ["ukka2026", "kdigok2020"],
+      "seccion": "UKKA Guidelines 14.1, 14.2, 15.2 y 15.3; KDIGO Figura 3 y sección Hypokalemia"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Hiperkalemia en hospital: enfoque en 5 pasos (UKKA): proteger el corazón, desplazar el K a las células, eliminarlo del cuerpo, monitorizar y prevenir la recurrencia.",
+        "Paso 1, con cambios en el ECG (incluidas T picudas aisladas): 30 mL de gluconato de calcio al 10% EV en 10 min o 10 mL de cloruro de calcio al 10% en 5 min (dosis equivalente, 6,8 mmol). UKKA: cloruro en paro o periparo y gluconato en los demás; RCUK/ERC 2025 (difiere) prefiere el cloruro también en la hiperkalemia severa con cambios en el ECG, y el gluconato si no hay cloruro. Actúa en 3 min, dura 30-60 min y puede repetirse; no baja el K. Con ECG normal no se indica calcio.",
+        "Paso 2: insulina cristalina 10 U con 25 g de glucosa EV en hiperkalemia severa (recomendado) y moderada (sugerido). Si la glicemia previa es <7 mmol/L (126 mg/dL), agregar suero glucosado al 10% a 50 mL/h por 5 h. El K empieza a bajar a los 15 min, con efecto máximo a los 30-60 min.",
+        "Salbutamol nebulizado 10-20 mg como coadyuvante en hiperkalemia severa (y en moderada); nunca como monoterapia en la severa. Insulina y salbutamol tienen efecto aditivo.",
+        "Bicarbonato de sodio EV: no de rutina en la hiperkalemia aguda (UKKA); KDIGO lo deja como opción si hay acidemia metabólica, con datos de eficacia contradictorios.",
+        "Paso 3: ciclosilicato de sodio y zirconio 10 g cada 8 h hasta 72 h en hiperkalemia severa (considerar en moderada); actúa en ~1 h. Patiromer es opción con K ≥6,0 (actúa en 4-7 h). El poliestireno sulfonato de calcio ya no se usa de rutina en la forma aguda. KDIGO: furosemida EV salvo anuria o hipovolemia severa.",
+        "Diálisis: hiperkalemia refractaria al manejo médico. Pacientes en hemodiálisis con K ≥6,5: diálisis urgente, con calcio EV si hay cambios en el ECG aunque la diálisis esté disponible, y manejo médico si no lo está.",
+        "Paro cardíaco por hiperkalemia (RCUK/ERC 2025): 10 mL de cloruro de calcio al 10% EV y 50 mmol de bicarbonato de sodio EV por vías separadas; insulina-glucosa; considerar diálisis o soporte extracorpóreo si fracasa la reanimación inicial.",
+        "Ambulatorio: K ≥6,5 se deriva para evaluación hospitalaria inmediata. Suspender bloqueadores del SRAA en enfermedad aguda intercurrente (sepsis, hipovolemia, LRA) y si K ≥6,0 sin opción de quelante. Precaución al iniciar IECA o ARA II con K >5,0; evitar iniciar antagonistas mineralocorticoides con K >5,0 o eGFR <30. Cautela con trimetoprim en ERC o con bloqueo del SRAA.",
+        "Hipokalemia: el tratamiento depende de la severidad, los síntomas y el ECG. Vía oral preferida en casos no críticos. KCl EV hasta 20 mEq/h si es severa o no hay vía oral; concentraciones altas por vía periférica causan dolor y esclerosis venosa. Cada 0,3 mEq/L menos de K equivale a ~100 mEq de déficit corporal.",
+        "Hipokalemia: corregir el magnesio en paralelo; cuidado con la hiponatremia severa concomitante (reponer K sube el Na). Parálisis periódica hipokalémica: corregir con mucha cautela por el alto riesgo de hiperkalemia de rebote. Por diurético: considerar suspenderlo; ahorradores de K o antagonistas mineralocorticoides son más eficaces que los suplementos. Hiperaldosteronismo primario por adenoma: la cirugía corrige la hipokalemia.",
+        "Paro cardíaco por hipokalemia (RCUK/ERC 2025): 20 mEq de KCl EV en 2-3 min, luego 10 mEq en 2 min, y ajustar según K."
+      ],
+      "algoritmo": [
+        { "paso": "K ≥6,0 mEq/L: ECG de 12 derivaciones, monitor cardíaco y K en gases; descartar pseudohiperkalemia si hay sospecha" },
+        { "si": "Cambios de hiperkalemia en el ECG (incluso T picudas aisladas)", "entonces": "Gluconato de calcio al 10% 30 mL EV en 10 min (cloruro 10 mL en paro)", "sino": "Sin calcio" },
+        { "si": "K ≥6,0 (moderada o severa)", "entonces": "Insulina 10 U + glucosa 25 g EV, más salbutamol 10-20 mg nebulizado; SG 10% 50 mL/h por 5 h si la glicemia previa es <126 mg/dL", "sino": "Hiperkalemia leve: tratar la causa y revisar fármacos y dieta" },
+        { "paso": "Eliminar K: ciclosilicato de sodio y zirconio 10 g cada 8 h (severa; considerar en moderada); diálisis si es refractaria" },
+        { "paso": "Monitorizar: K a 1, 2, 4, 6 y 24 h (meta <6,0 en 2 h) y glicemia por 6 h" },
+        { "paso": "Prevenir recurrencia: revisar fármacos y dieta antes del alta y controlar K después" }
+      ],
+      "fuente": ["ukka2026", "kdigok2020", "rcuk2025"],
+      "seccion": "UKKA Guidelines 2.1-2.7, 4.1, 11.2, 16.1-16.6, 18.1-18.3 y 22.1; KDIGO sección Hypokalemia, Tabla 4 y Figura 5; RCUK/ERC 2025, hiper/hipokalemia"
+    },
+    "seguimiento": {
+      "puntos": [
+        "K a 1, 2, 4, 6 y 24 h tras tratar una hiperkalemia moderada o severa; la meta es K <6,0 mEq/L dentro de 2 h. Vigilar hiperkalemia de rebote cuando pasa el efecto de la insulina y el salbutamol.",
+        "Glicemia a los 0, 30, 60, 90, 120, 180, 240, 300 y 360 min tras la insulina-glucosa.",
+        "Al alta, control de K en la comunidad para todo paciente que requirió tratamiento; evaluar el riesgo de recurrencia antes de reiniciar fármacos que contribuyeron.",
+        "IECA o ARA II: electrolitos a las 1-2 semanas de iniciar y tras cada aumento de dosis. Antagonistas mineralocorticoides: a la semana, luego mensual por 3 meses, trimestral el primer año y cada 4 meses después.",
+        "Hiperkalemia detectada en la comunidad: repetir K dentro de 3 días si es leve y dentro de 1 día si es moderada.",
+        "Hipokalemia: monitoreo seriado durante la reposición oral; el rango de K asociado a mejor pronóstico en estudios observacionales es 4-5 mEq/L."
+      ],
+      "fuente": ["ukka2026", "kdigok2020"],
+      "seccion": "UKKA Guidelines 1.2.1-1.2.2, 2.3-2.4, 17.1.1-17.2 y 21.3-21.4; KDIGO sección Hypokalemia"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "nefro-trastornos-del-potasio-01",
+      "enunciado": "Según la guía UKKA (que adopta la definición del Consejo Europeo de Resucitación), un potasio plasmático de 6,2 mEq/L corresponde a:",
+      "alternativas": [
+        { "texto": "Hiperkalemia leve", "explicacion": "La forma leve va de 5,5 a 5,9 mEq/L." },
+        { "texto": "Valor normal alto, sin hiperkalemia", "explicacion": "UKKA define hiperkalemia desde 5,5 mEq/L." },
+        { "texto": "Hiperkalemia severa", "explicacion": "La forma severa es ≥6,5 mEq/L." },
+        { "texto": "Hiperkalemia moderada", "explicacion": "Correcta. La moderada va de 6,0 a 6,4 mEq/L." },
+        { "texto": "Hiperkalemia severa solo si hay cambios en el ECG", "explicacion": "La clasificación UKKA es por cifra; KDIGO es la que ajusta la gravedad según el ECG." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Introducción",
+        "respaldo": "UKKA adopta la definición del ERC de hiperkalemia con K ≥5,5 mmol/L y la clasifica en leve (5,5-5,9), moderada (6,0-6,4) y severa (≥6,5).",
+        "cita": "It is further classified by severity into mild (5.5-5.9 mmol/l), moderate (6.0-6.4 mmol/l) or severe (≥ 6.5 mmol/l).",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=10"
+      },
+      "puntoClave": "Hiperkalemia: leve 5,5-5,9; moderada 6,0-6,4; severa ≥6,5 mEq/L."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-02",
+      "enunciado": "Hombre de 61 años con trombocitosis esencial (plaquetas 1.250.000/mm³), asintomático, con creatinina normal, K sérico de 6,4 mEq/L y ECG normal. ¿Qué examen confirma una pseudohiperkalemia?",
+      "alternativas": [
+        { "texto": "K en orina de 24 horas", "explicacion": "La excreción urinaria no distingue un artefacto de laboratorio de una hiperkalemia real." },
+        { "texto": "K en plasma con heparina de litio pareado con K en suero", "explicacion": "Correcta. Se miden en paralelo plasma (sin coagular) y suero; si el suero supera al plasma en >0,4 mEq/L hay pseudohiperkalemia." },
+        { "texto": "Gradiente transtubular de potasio", "explicacion": "KDIGO no recomienda el TTKG, y además evalúa la excreción renal, no el artefacto." },
+        { "texto": "Repetir el K en suero con torniquete prolongado", "explicacion": "El torniquete prolongado es justamente una causa de falso aumento del K." },
+        { "texto": "Razón aldosterona/renina", "explicacion": "Estudia el exceso mineralocorticoide, que produce hipokalemia, no pseudohiperkalemia." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guideline 15.3 (rationale)",
+        "respaldo": "La pseudohiperkalemia se detecta cuando el K del suero supera al del plasma en más de 0,4 mmol/L; se descarta midiendo en paralelo el K en plasma con heparina de litio y en muestra coagulada. Considerarla con función renal y ECG normales y en trastornos hematológicos.",
+        "cita": "Pseudo-hyperkalaemia is detected when the serum K+ level exceeds that of the plasma by more than 0.4 mmol/L.",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=74"
+      },
+      "puntoClave": "Pseudohiperkalemia: K en suero supera al plasmático en >0,4 mEq/L (muestras pareadas)."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-03",
+      "enunciado": "Mujer de 70 años en el servicio de urgencia, hemodinámicamente estable, con K de 7,0 mEq/L y QRS ancho en el ECG. Según UKKA, ¿qué dosis de calcio corresponde?",
+      "alternativas": [
+        { "texto": "10 mL de gluconato de calcio al 10% EV en 2 min, repetido según respuesta", "explicacion": "El esquema de dosis secuenciales de 10 mL fue reemplazado por una dosis equivalente única de 6,8 mmol." },
+        { "texto": "30 mL de gluconato de calcio al 10% EV en 1 min", "explicacion": "La dosis es correcta, pero la velocidad indicada es en 10 min." },
+        { "texto": "No dar calcio hasta confirmar el K con una segunda muestra", "explicacion": "Con cambios en el ECG no se retrasa el calcio por confirmar la cifra." },
+        { "texto": "10 mL de cloruro de calcio al 10% EV en 5 min", "explicacion": "Es la alternativa en paro o periparo; en los demás pacientes UKKA indica gluconato." },
+        { "texto": "30 mL de gluconato de calcio al 10% EV en 10 min", "explicacion": "Correcta. Fuera del paro, UKKA indica gluconato de calcio, 30 mL al 10% en 10 min (6,8 mmol)." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guidelines 16.2a y 16.2b",
+        "respaldo": "Con cambios en el ECG se sugiere una dosis equivalente de calcio EV (6,8 mmol): 30 mL de gluconato de calcio al 10% en 10 min o 10 mL de cloruro de calcio al 10% en 5 min. El cloruro se prefiere en paro o periparo y el gluconato en los demás pacientes.",
+        "cita": "a dose and rate of 30ml 10% Calcium Gluconate over 10 minutes",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=14"
+      },
+      "puntoClave": "Calcio en hiperkalemia con ECG alterado: gluconato 10% 30 mL EV en 10 min (cloruro 10 mL en paro)."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-04",
+      "enunciado": "Según UKKA, ¿cuál es el esquema de insulina para desplazar potasio al intracelular en una hiperkalemia severa?",
+      "alternativas": [
+        { "texto": "Insulina cristalina 10 U con 25 g de glucosa EV", "explicacion": "Correcta. Es el esquema recomendado para K ≥6,5 y sugerido para 6,0-6,4." },
+        { "texto": "Insulina cristalina 10 U EV sin glucosa en no diabéticos normoglicémicos", "explicacion": "Sin glucosa el riesgo de hipoglicemia es inaceptable; UKKA siempre la asocia a 25 g de glucosa." },
+        { "texto": "Solo glucosa hipertónica EV en no diabéticos", "explicacion": "UKKA usa insulina con glucosa en todos; la glucosa sola no es el esquema recomendado." },
+        { "texto": "Insulina NPH 10 U subcutánea", "explicacion": "Se usa insulina cristalina (soluble) por vía EV." },
+        { "texto": "Insulina cristalina 0,1 U/kg/h en infusión continua", "explicacion": "Es un esquema de cetoacidosis, no el de hiperkalemia." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guidelines 16.3.1 y 16.3.2",
+        "respaldo": "Se recomienda insulina-glucosa EV (10 U de insulina soluble en 25 g de glucosa) para la hiperkalemia severa (K ≥6,5) y se sugiere para la moderada (6,0-6,4).",
+        "cita": "insulin-glucose (10 units soluble insulin in 25g glucose) by intravenous infusion is used to treat severe hyperkalaemia",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=14"
+      },
+      "puntoClave": "Insulina cristalina 10 U + 25 g de glucosa EV, en todos, diabéticos o no."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-05",
+      "enunciado": "Respecto del salbutamol en la hiperkalemia severa, según UKKA es correcto que:",
+      "alternativas": [
+        { "texto": "Se usa en dosis de 2,5 mg nebulizado, igual que en asma", "explicacion": "La dosis para hiperkalemia es 10-20 mg nebulizado." },
+        { "texto": "Reemplaza a la insulina si la glicemia es normal", "explicacion": "Hasta 20-40% de los pacientes baja <0,5 mEq/L con salbutamol: no reemplaza a la insulina." },
+        { "texto": "Es coadyuvante en dosis de 10-20 mg nebulizado, no monoterapia", "explicacion": "Correcta. UKKA recomienda 10-20 mg nebulizado como coadyuvante y no usarlo solo en la hiperkalemia severa." },
+        { "texto": "Se prefiere por vía EV sobre la nebulizada", "explicacion": "UKKA recomienda la vía nebulizada." },
+        { "texto": "Está contraindicado si se usa insulina, por riesgo de hipoglicemia", "explicacion": "Son aditivos y su uso conjunto es recomendado; el salbutamol incluso parece reducir la hipoglicemia." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guidelines 16.4.1-16.4.3",
+        "respaldo": "Se recomienda salbutamol nebulizado 10-20 mg como coadyuvante en la hiperkalemia severa y no usarlo como monoterapia.",
+        "cita": "We recommend that salbutamol is not used as monotherapy in the treatment of severe hyperkalaemia.",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=15"
+      },
+      "puntoClave": "Salbutamol 10-20 mg nebulizado: coadyuvante de la insulina, nunca solo."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-06",
+      "enunciado": "Según UKKA 2026, ¿qué fármaco se recomienda para eliminar potasio del cuerpo en el manejo de urgencia de la hiperkalemia severa?",
+      "alternativas": [
+        { "texto": "Poliestireno sulfonato de calcio oral", "explicacion": "UKKA ya no lo recomienda de rutina en la hiperkalemia aguda: inicio lento (>4 h) y eficacia impredecible." },
+        { "texto": "Bicarbonato de sodio EV", "explicacion": "No elimina K del cuerpo y UKKA sugiere no usarlo de rutina en la hiperkalemia aguda." },
+        { "texto": "Patiromer como primera opción", "explicacion": "Es una opción con K ≥6,0, pero actúa en 4-7 h; el recomendado para la severa es el ciclosilicato." },
+        { "texto": "Fludrocortisona oral", "explicacion": "No forma parte del tratamiento de urgencia de la hiperkalemia." },
+        { "texto": "Ciclosilicato de sodio y zirconio", "explicacion": "Correcta. Se recomienda en la hiperkalemia severa, 10 g cada 8 h hasta 72 h, con inicio de acción en ~1 h." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guidelines 16.6.1a, 16.6.2 y 16.6.3",
+        "respaldo": "Se recomienda ciclosilicato de sodio y zirconio en el manejo de urgencia de la hiperkalemia severa (10 g tres veces al día hasta 72 h); patiromer es una opción con K ≥6,0; la resina de calcio ya no se usa de rutina en la forma aguda.",
+        "cita": "We recommend that Sodium Zirconium Cyclosilicate is used in the emergency management of severe hyperkalaemia",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=15"
+      },
+      "puntoClave": "Quelante en hiperkalemia aguda: ciclosilicato de sodio y zirconio; las resinas ya no de rutina."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-07",
+      "enunciado": "Hombre de 47 años con hipertensión de difícil manejo en amlodipino, con K de 3,0 mEq/L sin diuréticos, sin vómitos ni diarrea, y VFG normal. Según KDIGO 2020, ¿qué examen corresponde?",
+      "alternativas": [
+        { "texto": "K/creatinina en orina aislada", "explicacion": "El K urinario es muy variable y poco específico; con hipertensión el primer examen es la razón aldosterona/renina." },
+        { "texto": "Gradiente transtubular de potasio", "explicacion": "KDIGO lo considera con demasiadas limitaciones para recomendarlo." },
+        { "texto": "Razón aldosterona/renina plasmática", "explicacion": "Correcta. Hipokalemia con hipertensión y VFG normal debe hacer sospechar hiperaldosteronismo." },
+        { "texto": "Estudio genético de tubulopatías", "explicacion": "Se usa para confirmar tubulopatías, que cursan con presión normal o baja." },
+        { "texto": "Na y Cl en orina aislada", "explicacion": "Es el examen para el normotenso sin causa evidente, no para el hipertenso." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigok2020",
+        "seccion": "Hypokalemia; Figura 3",
+        "respaldo": "La hipokalemia en una persona con hipertensión y VFG normal debe hacer sospechar hiperaldosteronismo, y la razón aldosterona/renina puede ser diagnóstica; para el examen inicial basta suspender los antagonistas mineralocorticoides.",
+        "cita": "The presence of hypokalemia in a person with hypertension and normal GFR should raise suspicion for hyperaldosteronism",
+        "enlace": "https://discovery.ucl.ac.uk/10086353/1/Wheeler_Potassium%20homeostasis%20and%20management%20of%20dyskalemia%20in%20kidney%20diseases_AOP.pdf#page=7"
+      },
+      "puntoClave": "Hipokalemia + HTA con VFG normal: razón aldosterona/renina."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-08",
+      "enunciado": "Mujer de 55 años hospitalizada con K de 2,7 mEq/L por diarrea, con náuseas que impiden la vía oral. Según KDIGO 2020, ¿qué corresponde respecto de la reposición?",
+      "alternativas": [
+        { "texto": "KCl EV a no más de 20 mEq/h, más corregir el magnesio", "explicacion": "Correcta. KCl EV hasta 20 mEq/h es una alternativa segura en hipokalemia severa sin vía oral, y la hipomagnesemia concomitante debe corregirse." },
+        { "texto": "KCl EV a 60 mEq/h por vía periférica para corregir en 1 hora", "explicacion": "Excede la velocidad que KDIGO considera segura, y las concentraciones altas por vía periférica causan dolor y esclerosis." },
+        { "texto": "Esperar a que tolere la vía oral, porque la EV es insegura", "explicacion": "Con hipokalemia severa y sin vía oral, el KCl EV hasta 20 mEq/h es una alternativa segura." },
+        { "texto": "Espironolactona como primera medida", "explicacion": "Los ahorradores de K sirven en la hipokalemia crónica por diuréticos, no en la reposición aguda por diarrea." },
+        { "texto": "KCl EV sin controlar magnesio, porque no influye", "explicacion": "La hipomagnesemia concomitante es importante y debe corregirse junto con el K." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigok2020",
+        "seccion": "Hypokalemia (tratamiento) y Tabla 4",
+        "respaldo": "Los suplementos orales se prefieren en escenarios no críticos; el KCl EV hasta 20 mmol/h es una alternativa segura en hipokalemia severa o sin vía oral; las concentraciones altas por vía periférica causan dolor o esclerosis; hay que corregir la hipomagnesemia concomitante.",
+        "cita": "at a rate up to 20 mmol/h can be a safe alternative in persons with severe hypokalemia",
+        "enlace": "https://discovery.ucl.ac.uk/10086353/1/Wheeler_Potassium%20homeostasis%20and%20management%20of%20dyskalemia%20in%20kidney%20diseases_AOP.pdf#page=7"
+      },
+      "puntoClave": "Hipokalemia severa sin vía oral: KCl EV hasta 20 mEq/h y corregir el magnesio."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 76 años con ERC etapa 4, usuaria de enalapril y espironolactona, consulta en urgencia por 3 días de diarrea y debilidad. PA 104/62 mmHg, FC 48 lpm. K 7,4 mEq/L, creatinina 3,9 mg/dL (basal 2,4), glicemia 98 mg/dL. ECG con bradicardia, QRS de 160 ms y T picudas. La primera medida es:",
+      "alternativas": [
+        { "texto": "Insulina cristalina 10 U con 25 g de glucosa EV", "explicacion": "Es necesaria de inmediato, pero con cambios en el ECG lo primero es proteger el corazón con calcio." },
+        { "texto": "Gluconato de calcio al 10%, 30 mL EV en 10 min", "explicacion": "Correcta. Con cambios de hiperkalemia en el ECG, el paso 1 es el calcio EV, que estabiliza la membrana en minutos." },
+        { "texto": "Ciclosilicato de sodio y zirconio 10 g oral", "explicacion": "Elimina K, pero actúa en ~1 h; no es la primera medida con QRS ancho y bradicardia." },
+        { "texto": "Bicarbonato de sodio EV en bolo", "explicacion": "UKKA no lo recomienda de rutina en la hiperkalemia aguda fuera del paro cardíaco." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guidelines 16.1, 16.2a y 16.2b",
+        "respaldo": "El tratamiento sigue 5 pasos y el primero es proteger el corazón: con cambios en el ECG se da calcio EV, gluconato al 10% 30 mL en 10 min (o cloruro en paro o periparo).",
+        "cita": "IV Calcium Gluconate should be used for all other patients in the presence of ECG signs of hyperkalaemia",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=14"
+      },
+      "puntoClave": "Hiperkalemia con ECG alterado: primero calcio EV, luego desplazar y eliminar K."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 29 años, derivada desde el consultorio por K de 2,8 mEq/L en dos controles y fatiga. Niega vómitos, uso de laxantes o diuréticos. PA 104/66 mmHg, IMC 19. Gases venosos: pH 7,48, HCO3 31 mEq/L. Magnesio 1,6 mg/dL. Creatinina 0,7 mg/dL. ¿Qué examen corresponde solicitar?",
+      "alternativas": [
+        { "texto": "Razón aldosterona/renina plasmática", "explicacion": "Se pide cuando la hipokalemia se acompaña de hipertensión; esta paciente es normotensa." },
+        { "texto": "Gradiente transtubular de potasio", "explicacion": "KDIGO no lo recomienda por sus múltiples limitaciones." },
+        { "texto": "Sodio y cloro en orina aislada", "explicacion": "Correcta. En el normotenso sin causa evidente, Na y Cl urinarios distinguen tubulopatía de vómitos, laxantes o diuréticos ocultos." },
+        { "texto": "Cortisol libre urinario de 24 h", "explicacion": "El exceso de cortisol cursa con hipertensión; no es el siguiente paso en una normotensa." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigok2020",
+        "seccion": "Hypokalemia; Figura 3",
+        "respaldo": "En pacientes normotensos sin causa evidente, el Na y Cl en orina aislada ayudan a distinguir tubulopatías de causas ocultas; las tubulopatías hereditarias pueden confirmarse con estudio genético. Vómitos: Cl urinario bajo; laxantes: Na/Cl <0,7; diurético activo: similar a tubulopatía.",
+        "cita": "measurement of a spot urine sodium and chloride level helps distinguish tubulopathy and surreptitious causes",
+        "enlace": "https://discovery.ucl.ac.uk/10086353/1/Wheeler_Potassium%20homeostasis%20and%20management%20of%20dyskalemia%20in%20kidney%20diseases_AOP.pdf#page=7"
+      },
+      "puntoClave": "Hipokalemia en normotenso sin causa: Na y Cl en orina aislada."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 68 años sin diabetes, con LRA y K de 6,7 mEq/L, ECG sin alteraciones. Glicemia previa al tratamiento 99 mg/dL. Recibe insulina cristalina 10 U con 25 g de glucosa EV y salbutamol 10 mg nebulizado. La conducta más adecuada a continuación es:",
+      "alternativas": [
+        { "texto": "Suero glucosado al 10% por 5 h y glicemias seriadas", "explicacion": "Correcta. Con glicemia previa <7 mmol/L (126 mg/dL) se agrega glucosa al 10% a 50 mL/h por 5 h, con glicemias durante 6 h, para evitar la hipoglicemia, que puede aparecer horas después." },
+        { "texto": "No agregar glucosa, porque no es diabético", "explicacion": "Los no diabéticos con glicemia previa baja son justamente los de mayor riesgo de hipoglicemia tardía." },
+        { "texto": "Glicemia capilar única a la hora y alta del monitor", "explicacion": "UKKA indica glicemias durante 6 h y K seriado, no un control único." },
+        { "texto": "Repetir la insulina cada 30 min hasta K <5,0 mEq/L", "explicacion": "No hay esquema de dosis repetidas cada 30 min; la meta inicial es K <6,0 en 2 h con control seriado." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guidelines 16.3.3 y 17.2",
+        "respaldo": "Se recomienda iniciar glucosa al 10% a 50 mL/h por 5 h (25 g) tras la insulina-glucosa en pacientes con glicemia previa <7,0 mmol/L para evitar la hipoglicemia, y medir la glicemia a intervalos durante 360 min.",
+        "cita": "in patients with a pre-treatment blood glucose < 7.0 mmol/l to avoid hypoglycaemia",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=14"
+      },
+      "puntoClave": "Glicemia previa <126 mg/dL: SG 10% 50 mL/h por 5 h tras la insulina, y glicemias por 6 h."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 59 años en hemodiálisis crónica, que faltó a su sesión del lunes. Llega el miércoles a la unidad de diálisis con debilidad. K 6,9 mEq/L. ECG con T picudas y PR prolongado. Hay un monitor de diálisis disponible de inmediato. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Hemodiálisis de inmediato, sin calcio porque la diálisis está disponible", "explicacion": "Con cambios tóxicos en el ECG se da calcio EV aunque la diálisis esté disponible de inmediato." },
+        { "texto": "Insulina con glucosa y repetir K en 2 h antes de dializar", "explicacion": "En hemodiálisis con K ≥6,5 la diálisis es urgente; no se posterga para controlar." },
+        { "texto": "Ciclosilicato de sodio y zirconio y diálisis en la próxima sesión", "explicacion": "El quelante puede ayudar en el periodo interdialítico, pero aquí la diálisis es urgente." },
+        { "texto": "Gluconato de calcio EV y hemodiálisis urgente", "explicacion": "Correcta. K ≥6,5 en hemodiálisis exige diálisis urgente, y con cambios en el ECG se da calcio EV aunque la diálisis esté disponible." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guidelines 18.1-18.3",
+        "respaldo": "Los pacientes en hemodiálisis con K ≥6,5 deben recibir diálisis urgente; si hay cambios tóxicos en el ECG, también calcio EV aun cuando la diálisis esté disponible de inmediato; si no lo está, tratamiento médico estándar.",
+        "cita": "to reduce risk of arrhythmias even when dialysis is immediately available",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=15"
+      },
+      "puntoClave": "Hemodiálisis con K ≥6,5: diálisis urgente, más calcio EV si el ECG está alterado."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "nefro-trastornos-del-potasio-e01",
+      "tipo": "vf",
+      "afirmacion": "Según UKKA, las T picudas aisladas en el ECG bastan para indicar calcio EV en un paciente con hiperkalemia.",
+      "verdadero": true,
+      "explicacion": "UKKA recomienda calcio EV ante cualquier cambio de hiperkalemia en el ECG, incluidas T picudas aisladas; con ECG normal no lo indica.",
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guideline 16.2 (rationale)",
+        "respaldo": "Con la evidencia disponible y opinión experta, UKKA recomienda calcio EV en pacientes con cambios en el ECG, incluidas las T picudas aisladas, y no lo recomienda con ECG normal.",
+        "cita": "we recommend IV calcium for patients with ECG changes, including isolated peaked T waves",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=81"
+      },
+      "puntoClave": "Cualquier cambio de hiperkalemia en el ECG, incluso T picudas solas, indica calcio EV."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-e02",
+      "tipo": "vf",
+      "afirmacion": "El bicarbonato de sodio EV es parte del tratamiento de rutina de la hiperkalemia aguda según UKKA.",
+      "verdadero": false,
+      "explicacion": "UKKA sugiere no usarlo de rutina; queda para el paro cardíaco por hiperkalemia (y KDIGO lo considera si hay acidemia metabólica).",
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guideline 16.5",
+        "respaldo": "Se sugiere que la infusión EV de bicarbonato de sodio no se use de rutina en el tratamiento agudo de la hiperkalemia.",
+        "cita": "intravenous sodium bicarbonate infusion is not used routinely for the acute treatment of hyperkalaemia",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=15"
+      },
+      "puntoClave": "Bicarbonato EV en hiperkalemia: no de rutina; sí en el paro por hiperkalemia."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-e03",
+      "tipo": "vf",
+      "afirmacion": "El calcio EV no baja el potasio y su efecto protector dura solo 30 a 60 minutos.",
+      "verdadero": true,
+      "explicacion": "Por eso no hay que retrasar las medidas que bajan el K, y puede requerirse otra dosis de calcio.",
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guideline 16.2 (rationale)",
+        "respaldo": "El calcio EV mejora el ECG en 3 min, pero su efecto dura solo 30-60 min; como no baja el K, no se debe retrasar la administración de fármacos que lo reducen.",
+        "cita": "As IV calcium does not lower serum K+, it is essential to avoid delay in administration of K+-lowering drugs.",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=77"
+      },
+      "puntoClave": "Calcio EV: protege el corazón 30-60 min, pero no baja el K."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-e04",
+      "tipo": "vf",
+      "afirmacion": "En la parálisis periódica hipokalémica se repone potasio en forma agresiva porque el déficit corporal total es grande.",
+      "verdadero": false,
+      "explicacion": "El K está desplazado al intracelular, no perdido; KDIGO pide corregirla con mucha cautela por el alto riesgo de hiperkalemia de rebote.",
+      "fuente": {
+        "ref": "kdigok2020",
+        "seccion": "Tabla 4 y sección Hypokalemia",
+        "respaldo": "La hipokalemia por parálisis periódica hipokalémica debe corregirse con mucha cautela por su alto riesgo de sobrecorrección, y además puede recurrir.",
+        "cita": "hypokalemia due to hypokalemic periodic paralysis should be corrected very cautiously because it has high risk for overcorrection",
+        "enlace": "https://discovery.ucl.ac.uk/10086353/1/Wheeler_Potassium%20homeostasis%20and%20management%20of%20dyskalemia%20in%20kidney%20diseases_AOP.pdf#page=9"
+      },
+      "puntoClave": "Parálisis periódica hipokalémica: reponer con cautela (rebote de hiperkalemia)."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-e05",
+      "tipo": "cifra",
+      "texto": "Hay pseudohiperkalemia cuando el K del suero supera al del plasma en más de ___ mEq/L.",
+      "correcta": "0,4",
+      "distractores": ["0,1", "1,0", "0,8"],
+      "explicacion": "Se miden muestras pareadas: suero (coagulada) y plasma con heparina de litio.",
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guideline 15.3 (rationale)",
+        "respaldo": "La pseudohiperkalemia se detecta cuando el K del suero excede al del plasma en más de 0,4 mmol/L.",
+        "cita": "Pseudo-hyperkalaemia is detected when the serum K+ level exceeds that of the plasma by more than 0.4 mmol/L.",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=74"
+      },
+      "puntoClave": "Pseudohiperkalemia: suero − plasma >0,4 mEq/L."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-e06",
+      "tipo": "cifra",
+      "texto": "Según KDIGO 2020, el KCl EV en hipokalemia severa puede darse en forma segura hasta ___ mEq/h.",
+      "correcta": "20",
+      "distractores": ["10", "40", "60"],
+      "explicacion": "Las concentraciones altas por vía periférica causan dolor y esclerosis venosa.",
+      "fuente": {
+        "ref": "kdigok2020",
+        "seccion": "Hypokalemia (tratamiento)",
+        "respaldo": "El KCl EV a una velocidad de hasta 20 mmol/h puede ser una alternativa segura en hipokalemia severa o cuando no es posible la vía oral.",
+        "cita": "at a rate up to 20 mmol/h can be a safe alternative in persons with severe hypokalemia",
+        "enlace": "https://discovery.ucl.ac.uk/10086353/1/Wheeler_Potassium%20homeostasis%20and%20management%20of%20dyskalemia%20in%20kidney%20diseases_AOP.pdf#page=7"
+      },
+      "puntoClave": "KCl EV: hasta 20 mEq/h."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-e07",
+      "tipo": "cifra",
+      "texto": "Según UKKA, la meta del tratamiento agudo es lograr un K menor de ___ mEq/L dentro de 2 horas.",
+      "correcta": "6,0",
+      "distractores": ["5,0", "5,5", "4,5"],
+      "explicacion": "Por eso el K se mide a la 1 y 2 h, y luego a las 4, 6 y 24 h.",
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guidelines 17.1.1-17.1.2 (rationale)",
+        "respaldo": "El objetivo es un control rápido con K <6,0 mmol/L dentro de 2 h de iniciado el tratamiento; por eso el K se mide a la 1 y 2 h.",
+        "cita": "The aim of treatment is to achieve rapid control with a serum K+ < 6.0 mmol/L within 2 hours",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=113"
+      },
+      "puntoClave": "Meta inicial en hiperkalemia aguda: K <6,0 en 2 h."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada tratamiento de la hiperkalemia con su inicio de acción según UKKA.",
+      "pares": [
+        ["Calcio EV", "Dentro de 3 minutos"],
+        ["Insulina con glucosa EV", "Dentro de 15 minutos"],
+        ["Ciclosilicato de sodio y zirconio", "Dentro de 1 hora"],
+        ["Patiromer", "Entre 4 y 7 horas"]
+      ],
+      "explicacion": "El orden de acción explica la secuencia: proteger el corazón, desplazar y luego eliminar K.",
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Rationale de Guidelines 16.2, 16.3 y 17.1",
+        "respaldo": "El calcio EV mejora el ECG en 3 min; con insulina-glucosa el K empieza a bajar en 15 min; el ciclosilicato actúa en 1 h y el patiromer en 4-7 h.",
+        "cita": "IV calcium is effective within 3 minutes at improving adverse ECG appearances",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=77"
+      },
+      "puntoClave": "Calcio en 3 min, insulina en 15 min, ciclosilicato en 1 h, patiromer en 4-7 h."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada causa de hipokalemia con su hallazgo típico según KDIGO 2020.",
+      "pares": [
+        ["Hipertensión con hipokalemia", "Razón aldosterona/renina alterada"],
+        ["Vómitos", "Cloro urinario bajo"],
+        ["Abuso de laxantes", "Na/Cl urinario <0,7"],
+        ["Tubulopatía (Gitelman, Bartter)", "K/creatinina urinario >2,5 mmol/mmol"]
+      ],
+      "explicacion": "En el normotenso, Na y Cl urinarios separan vómitos, laxantes y tubulopatía; un diurético en uso imita una tubulopatía.",
+      "fuente": {
+        "ref": "kdigok2020",
+        "seccion": "Figura 3 (algoritmo diagnóstico de hipokalemia)",
+        "respaldo": "Presentaciones típicas: vómitos con Na/Cl urinario >1,6 y Cl urinario bajo; laxantes con Na/Cl <0,7 y Cl alto; diurético activo similar a tubulopatía; tubulopatía con K/creatinina urinario >2,5 mmol/mmol y Na/Cl cercano a 1. Con hipertensión, razón aldosterona/renina.",
+        "cita": "Typical presentations: vomiting: urine Na/Cl > 1.6, low urine Cl; laxative: urine Na/Cl < 0.7, high urine Cl",
+        "enlace": "https://discovery.ucl.ac.uk/10086353/1/Wheeler_Potassium%20homeostasis%20and%20management%20of%20dyskalemia%20in%20kidney%20diseases_AOP.pdf#page=8"
+      },
+      "puntoClave": "Vómitos: Cl urinario bajo; laxantes: Na/Cl <0,7; tubulopatía: K/creatinina urinario alto."
+    },
+    {
+      "id": "nefro-trastornos-del-potasio-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los 5 pasos del tratamiento de la hiperkalemia en hospital según UKKA.",
+      "pasos": [
+        "Proteger el corazón con calcio EV",
+        "Desplazar el K a las células",
+        "Eliminar el K del cuerpo",
+        "Monitorizar K y glicemia",
+        "Prevenir la recurrencia"
+      ],
+      "explicacion": "UKKA insiste en no retirarse sin completar los 5 pasos.",
+      "fuente": {
+        "ref": "ukka2026",
+        "seccion": "Guideline 16.1 y Figura 4",
+        "respaldo": "Se recomienda que el tratamiento de la hiperkalemia en hospital siga un enfoque lógico de 5 pasos: proteger el corazón, desplazar el K a las células, eliminarlo, monitorizar y prevenir la recurrencia.",
+        "cita": "We recommend that the treatment of hyperkalaemia in hospital follow a logical 5-step approach.",
+        "enlace": "https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf#page=14"
+      },
+      "puntoClave": "Hiperkalemia: proteger, desplazar, eliminar, monitorizar, prevenir."
+    }
+  ],
+  "tarjetas": [
+    { "id": "nefro-trastornos-del-potasio-t01", "frente": "¿Secuencia del ECG en hiperkalemia progresiva?", "reverso": "T picudas, PR largo, QRS ancho, onda sinusoidal, FV y asistolia.", "ref": "kdigok2020" },
+    { "id": "nefro-trastornos-del-potasio-t02", "frente": "¿Hallazgos del ECG que más predicen eventos adversos en hiperkalemia?", "reverso": "Bradicardia, ritmo de la unión y QRS ancho (no las T picudas solas).", "ref": "kdigok2020" },
+    { "id": "nefro-trastornos-del-potasio-t03", "frente": "¿Cuándo preferir cloruro de calcio sobre gluconato?", "reverso": "UKKA: en paro o periparo, 10 mL al 10% en 5 min (RCUK/ERC 2025 lo prefiere siempre que esté disponible).", "ref": "ukka2026" },
+    { "id": "nefro-trastornos-del-potasio-t04", "frente": "¿Tratamiento del paro cardíaco por hiperkalemia?", "reverso": "Cloruro de calcio 10% 10 mL EV y bicarbonato 50 mmol EV por vías separadas; insulina-glucosa; considerar diálisis.", "ref": "rcuk2025" },
+    { "id": "nefro-trastornos-del-potasio-t05", "frente": "¿Tratamiento del paro cardíaco por hipokalemia?", "reverso": "KCl 20 mEq EV en 2-3 min, luego 10 mEq en 2 min; corregir magnesio.", "ref": "rcuk2025" },
+    { "id": "nefro-trastornos-del-potasio-t06", "frente": "¿IECA o ARA II con hiperkalemia durante sepsis o LRA?", "reverso": "Suspenderlos durante la enfermedad aguda, cualquiera sea la severidad de la hiperkalemia.", "ref": "ukka2026" },
+    { "id": "nefro-trastornos-del-potasio-t07", "frente": "¿Déficit corporal estimado por cada 0,3 mEq/L de K bajo?", "reverso": "Alrededor de 100 mEq, si la hipokalemia es por déficit y no por redistribución.", "ref": "kdigok2020" },
+    { "id": "nefro-trastornos-del-potasio-t08", "frente": "¿Antibiótico que causa hiperkalemia y exige cautela con bloqueo del SRAA?", "reverso": "Trimetoprim (y cotrimoxazol): bloquea los canales de sodio del nefrón distal.", "ref": "ukka2026" }
+  ]
+}

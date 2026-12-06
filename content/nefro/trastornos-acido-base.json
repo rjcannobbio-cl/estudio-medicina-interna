@@ -1,0 +1,571 @@
+{
+  "id": "nefro-trastornos-acido-base",
+  "especialidad": "Nefrología",
+  "tema": "Trastornos ácido-base",
+  "orden": 5,
+  "fuentes": [
+    {
+      "id": "srlf2019",
+      "sociedad": "SRLF/SFMU",
+      "guia": "Diagnosis and management of metabolic acidosis: guidelines from a French expert panel (Ann Intensive Care 2019;9:92)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/"
+    },
+    {
+      "id": "nad2025",
+      "sociedad": "S.E.N. (Nefrología al Día)",
+      "guia": "Alteraciones del metabolismo ácido-base (Alcázar, Albalate, de Sequera; actualizado 2025)",
+      "anio": 2025,
+      "url": "https://nefrologiaaldia.org/articulo/alteraciones-del-metabolismo-acido-base/"
+    },
+    {
+      "id": "nadpruebas2024",
+      "sociedad": "S.E.N. (Nefrología al Día)",
+      "guia": "Pruebas de función renal glomerular y tubular (actualizado 2024)",
+      "anio": 2024,
+      "url": "https://nefrologiaaldia.org/articulo/pruebas-de-funcion-renal-glomerular-y-tubular/"
+    },
+    {
+      "id": "nadtub2023",
+      "sociedad": "S.E.N. (Nefrología al Día)",
+      "guia": "Tubulopatías (actualizado 2023)",
+      "anio": 2023,
+      "url": "https://nefrologiaaldia.org/articulo/tubulopatias/"
+    },
+    {
+      "id": "msd2025",
+      "sociedad": "Manual MSD (versión para profesionales)",
+      "guia": "Trastornos del equilibrio ácido-base, Acidosis metabólica y Alcalosis metabólica (revisión 2025)",
+      "anio": 2025,
+      "url": "https://www.msdmanuals.com/es/professional/nefrolog%C3%ADa/regulaci%C3%B3n-y-trastornos-del-equilibrio-%C3%A1cido-base/trastornos-del-equilibrio-%C3%A1cido-base"
+    },
+    {
+      "id": "extrip2015",
+      "sociedad": "EXTRIP Workgroup",
+      "guia": "Recommendations for the role of extracorporeal treatments in the management of acute methanol poisoning (Crit Care Med 2015;43:461-472)",
+      "anio": 2015,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25493973/"
+    },
+    {
+      "id": "extrip2023",
+      "sociedad": "EXTRIP Workgroup",
+      "guia": "Extracorporeal treatment for ethylene glycol poisoning: systematic review and recommendations (Crit Care 2023;27:56)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921105/"
+    },
+    {
+      "id": "kdigo2024",
+      "sociedad": "KDIGO",
+      "guia": "Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease (Kidney Int 2024;105(4S):S117-S314), sección 3.10 Acidosis metabólica",
+      "anio": 2024,
+      "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El pH depende de la relación entre la PaCO2, que regula el pulmón, y el HCO3, que regula el riñón. Ante una carga ácida actúan tres sistemas: los tampones intra y extracelulares (minutos), la compensación respiratoria (se inicia en minutos y se completa en horas) y la excreción renal de ácido como acidez titulable y amonio, más lenta (la producción de amonio llega a su máximo en 3 a 7 días). La compensación es proporcional, pero nunca normaliza el pH: si lo hace, hay un trastorno mixto. En la acidosis con anión gap (AG) elevado se acumula un ácido cuyo anión no se mide (lactato, cetoácidos, formato, glicolato, salicilato); al metabolizarse ese anión se regenera el HCO3. En la acidosis con AG normal se pierde HCO3 por vía digestiva o renal y el cloro sube para mantener la electroneutralidad (acidosis hiperclorémica). La alcalosis metabólica persiste solo si el riñón no puede excretar el exceso de HCO3: déficit de cloro o potasio, contracción de volumen, exceso de mineralocorticoides o insuficiencia renal grave.",
+      "esquema": [
+        "Generación: ganancia de ácido (AG elevado), pérdida de HCO3 (AG normal) o pérdida de H+ y aporte de base (alcalosis)",
+        "Amortiguación por tampones, compensación respiratoria (horas) y renal (días), que nunca normalizan el pH",
+        "Mantención renal de la alcalosis: déficit de cloro y potasio, hipovolemia, mineralocorticoides o insuficiencia renal"
+      ],
+      "fuente": ["nad2025"],
+      "seccion": "Fisiología del equilibrio ácido-base; Respuestas secundarias; Alcalosis metabólica (etiología)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Medir gases y electrolitos al mismo tiempo y leerlos en orden: pH, PaCO2, HCO3 y anión gap. Referencia en Nefrología al Día: pH 7,35-7,45, PaCO2 35-45 mmHg y HCO3 22-28 mEq/L.",
+        "En la gasometría venosa el pH y el HCO3 son similares a los arteriales, pero la PCO2 venosa es en promedio 6 mmHg mayor y varía con la perfusión: para evaluar la compensación, si hay dudas, gases arteriales. La guía francesa sugiere gases arteriales ante un HCO3 bajo para descartar alcalosis respiratoria y trastornos mixtos.",
+        "Anión gap = Na − (Cl + HCO3). Normal 10 ± 2 mEq/L según Nefrología al Día (12 ± 4 en la guía francesa, que considera patológico un AG >12); depende del laboratorio.",
+        "Corregir por albúmina: el AG baja 2,5 mEq/L por cada g/dL que la albúmina cae bajo 4 g/dL (AG corregido = AG + 2,5 × [4 − albúmina]). La guía francesa sugiere usar el AG corregido para distinguir carga ácida de pérdida de base.",
+        "Compensación esperada (Nefrología al Día): en la acidosis metabólica la PaCO2 baja ~1 mmHg (0,85-1,2) por cada mEq/L que baja el HCO3; en la alcalosis metabólica la PaCO2 sube 0,7 mmHg por mEq/L; en la acidosis respiratoria el HCO3 sube 1 mEq/L por cada 10 mmHg si es aguda y 3-4 si es crónica; en la alcalosis respiratoria el HCO3 baja 2-2,5 por cada 10 mmHg si es aguda y 4-5 si es crónica.",
+        "Fórmula de Winter: PaCO2 esperada = 1,5 × HCO3 + 8 ± 2 mmHg. Si la PaCO2 es mayor, hay acidosis respiratoria agregada; si es menor, alcalosis respiratoria agregada.",
+        "Brecha delta (Manual MSD): AG del paciente − AG normal. Sumada al HCO3 medido, el resultado debería quedar en rango normal; si queda sobre él, hay una alcalosis metabólica agregada.",
+        "AG elevado: cetoacidosis, acidosis láctica (lactato >2 mmol/L con pH <7,35), ERC avanzada (suele aparecer con FG <20 mL/min y con AG moderadamente alto), metanol, etilenglicol, salicilatos, D-lactato (intestino corto) y ácido piroglutámico (paracetamol en dosis altas y prolongadas).",
+        "Gap osmolar = osmolalidad medida − calculada (2 × Na + glicemia/18 + BUN/2,8). El Manual MSD considera que >10 indica una sustancia osmóticamente activa; Nefrología al Día usa >20, porque gaps menores se ven en cetoacidosis, acidosis láctica e insuficiencia renal. Un gap normal no descarta un alcohol tóxico ya metabolizado (el gap osmolar baja y el AG sube con las horas).",
+        "Salicilatos: alcalosis respiratoria inicial más acidosis metabólica con AG elevado."
+      ],
+      "fuente": ["nad2025", "srlf2019", "msd2025"],
+      "seccion": "NaD: parámetros básicos, Tabla 2 y Ecuación 5; SRLF: R1.1, R1.3 y R1.5; MSD: diagnóstico y brecha delta"
+    },
+    "estudio": {
+      "puntos": [
+        "AG elevado sin causa evidente: glicemia, cetonemia, lactato, BUN y creatinina, salicilemia y osmolalidad plasmática medida (gap osmolar). En la intoxicación por etilenglicol puede haber cristales de oxalato de calcio en la orina.",
+        "AG normal: anión gap urinario = Na + K − Cl en orina. Negativo (−20 a −50 mEq/L) indica excreción de amonio conservada y origen extrarrenal (diarrea). Positivo indica excreción inapropiada de amonio: ATR distal, ATR tipo 4 o ERC. Es poco confiable con cetonuria u otros aniones urinarios y en la hipovolemia.",
+        "La guía francesa sugiere calcular el AG urinario solo en la acidosis sin aniones no medidos ni causa evidente, y medir el pH urinario solo si además hay sospecha clínica de ATR.",
+        "Alcalosis metabólica: cloro urinario <20 mEq/L indica alcalosis que responde al cloro (vómitos, aspiración gástrica, diuréticos ya suspendidos); >20 mEq/L, alcalosis resistente al cloro. Con HTA, estudiar exceso de mineralocorticoides; sin HTA y con K urinario >30 mEq/día, diurético en curso, Bartter o Gitelman. No es interpretable en ERC etapa 4-5."
+      ],
+      "tabla": {
+        "columnas": ["Cuadro", "K sérico", "pH urinario", "AG urinario", "Otros hallazgos"],
+        "filas": [
+          ["Diarrea", "Bajo", "Puede ser >5,5 (mucho amonio)", "Negativo", "Pérdida digestiva de HCO3"],
+          ["ATR distal (tipo 1)", "Normal o bajo", ">5,5 (habitual >6,5)", "Positivo", "Hipercalciuria, hipocitraturia, nefrocalcinosis y litiasis"],
+          ["ATR proximal (tipo 2)", "Bajo", "Acidificación distal intacta", "Negativo", "FE de HCO3 >15%; síndrome de Fanconi"],
+          ["ATR tipo 4", "Alto", "<5,5", "Positivo", "Hipoaldosteronismo: DM, edad, AINE, IECA o ARA II, heparina, anticalcineurínicos"]
+        ]
+      },
+      "fuente": ["nad2025", "nadpruebas2024", "nadtub2023", "srlf2019", "msd2025"],
+      "seccion": "NaD ácido-base: Tabla 8 y acidosis con hiato aniónico normal; NaD pruebas: anión gap urinario; SRLF: R1.6 y R1.7; MSD: alcalosis metabólica"
+    },
+    "tratamiento": {
+      "puntos": [
+        "La base es tratar la causa: insulina en la cetoacidosis, restaurar la perfusión en la acidosis láctica, suspender el fármaco causal. En la acidosis con AG elevado el anión acumulado se metaboliza y regenera HCO3, por lo que el bicarbonato EV se reserva para situaciones puntuales.",
+        "Guía francesa: bicarbonato probablemente indicado en UCI con pH ≤7,20, PaCO2 <45 mmHg y LRA moderada o grave; no rutinario en el paro cardiorrespiratorio (salvo hiperkalemia previa o tóxicos estabilizadores de membrana); probablemente no en la cetoacidosis diabética. La guía ADA 2024 (tema de crisis hiperglicémicas) lo considera en la CAD solo con pH <7,0.",
+        "Acidosis con AG normal: bicarbonato si el pH es <7,20, para llevarlo a ese valor (Nefrología al Día), o ante mala tolerancia de pérdidas digestivas o renales (guía francesa). En la diarrea: cristaloides y potasio; bicarbonato oral si la acidosis es crónica y el HCO3 es <22 mEq/L.",
+        "Cálculo del bicarbonato: Nefrología al Día usa (HCO3 objetivo − HCO3 actual) × 0,5 × peso (0,8 si el HCO3 es ~5 mEq/L o la producción de ácido es muy alta), con un objetivo de seguridad de 8-12 mEq/L en la acidosis con AG elevado, y da la mitad en las primeras 12 h. El Manual MSD usa 0,4 × peso con un HCO3 objetivo = 0,3 × PaCO2 (pH 7,10) y lo indica sobre todo con pH <7,0. El bicarbonato genera CO2: exige ventilación adecuada.",
+        "Metanol y etilenglicol: bloquear la alcohol deshidrogenasa con fomepizol o etanol; en el metanol, además ácido fólico o folínico. EXTRIP prefiere la hemodiálisis intermitente (continua si no hay intermitente).",
+        "Hemodiálisis en metanol (EXTRIP 2015): coma, convulsiones, déficit visual nuevo, pH ≤7,15, acidosis persistente pese a antídotos, AG >24, metanol >70 mg/dL con fomepizol (>60 con etanol; >50 sin bloqueador) o falla renal.",
+        "Hemodiálisis en etilenglicol (EXTRIP 2023): se recomienda con AG (calculado con K) >27, coma, convulsiones o LRA KDIGO 2-3, y se sugiere con AG 23-27 o ERC con VFG <45. No indicarla solo por la dosis referida. La guía francesa usa AG >20, insuficiencia renal o compromiso visual.",
+        "Salicilatos (guía francesa): bicarbonato cualquiera sea el pH (alcaliniza la orina y limita el paso del salicilato al SNC); diálisis con compromiso neurológico, salicilemia >90 mg/dL o pH ≤7,20.",
+        "Acidosis láctica asociada a metformina (Nefrología al Día): depuración extrarrenal, de preferencia hemodiálisis intermitente, con lactato >20 mmol/L, pH <7,0, shock, falta de respuesta al soporte o compromiso de conciencia.",
+        "ATR: álcali como bicarbonato de sodio o citrato de potasio, con parte como sal de potasio. Dosis: proximal 3-15 mEq/kg/día y distal ~1 mEq/kg/día. ATR tipo 4: tratar la hiperkalemia (diuréticos, quelantes), no restringir la sal y fludrocortisona 0,1-0,2 mg/día si hay hipoaldosteronismo.",
+        "ERC: KDIGO 2024 sugiere considerar tratamiento farmacológico, con o sin dieta, para evitar un HCO3 <18 mEq/L. Nefrología al Día inicia bicarbonato de sodio con HCO3 <20 mEq/L, en dosis de ~1 mEq/kg/día.",
+        "Alcalosis que responde al cloro: SF 0,9% y KCl (no otras sales de potasio, que se metabolizan a bicarbonato). Resistente al cloro en edematosos: el SF está contraindicado; usar ahorradores de potasio o acetazolamida 250 mg una o dos veces al día. Alcalosis extrema (HCO3 >55, pH >7,60 o PaCO2 >60): diálisis si hay insuficiencia renal avanzada; si no, HCl por vía central."
+      ],
+      "algoritmo": [
+        { "paso": "Gases y electrolitos simultáneos: pH, PaCO2, HCO3 y AG corregido por albúmina" },
+        { "si": "Acidosis metabólica", "entonces": "Comprobar compensación con Winter y calcular la brecha delta", "sino": "Alcalosis metabólica: cloro urinario (<20 responde al cloro; >20 resistente)" },
+        { "si": "AG elevado", "entonces": "Lactato, cetonas, creatinina, salicilemia y gap osmolar", "sino": "AG normal: descartar diarrea; AG urinario y pH urinario si se sospecha ATR" },
+        { "si": "Gap osmolar alto o sospecha de alcohol tóxico", "entonces": "Fomepizol o etanol y evaluar hemodiálisis según EXTRIP", "sino": "Tratar la causa; bicarbonato solo en indicaciones específicas" },
+        { "paso": "Reponer potasio, controlar gases seriados y evitar la sobrecorrección" }
+      ],
+      "fuente": ["srlf2019", "nad2025", "msd2025", "extrip2015", "extrip2023", "kdigo2024"],
+      "seccion": "SRLF: R3.5-R3.13; NaD: tratamiento, Ecuación 4, ATR, ERC y alcalosis; MSD: tratamiento; EXTRIP metanol (resumen) y etilenglicol (Tabla 8); KDIGO 2024: PP 3.10.1"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Bicarbonato: dar la mitad del déficit calculado en las primeras 12 h (24 h en la acidosis con AG normal), controlar gases y recalcular. Evitar la corrección total rápida: la hiperventilación persiste horas y puede dejar una alcalosis respiratoria.",
+        "Al tratar la causa, el lactato y los cetoácidos vuelven a ser HCO3: el bicarbonato exógeno puede producir alcalosis metabólica de rebote. Otros riesgos: hipokalemia, hipernatremia, hipocalcemia y sobrecarga de volumen.",
+        "Vigilar el potasio: por cada 0,1 que sube el pH, el K baja ~0,6 mEq/L. Un K normal en una acidosis indica un déficit de potasio subyacente.",
+        "Metanol: suspender la hemodiálisis cuando el metanol baja de 20 mg/dL y hay mejoría clínica; mantener el bloqueador de la alcohol deshidrogenasa y el ácido folínico durante la diálisis, y evitar la anticoagulación sistémica. Etilenglicol: suspender con AG <18 mEq/L.",
+        "Ventilación mecánica en acidosis metabólica grave (guía francesa): subir la frecuencia hasta 35/min o el volumen corriente hasta 8 mL/kg vigilando la presión meseta; la meta es pH ≥7,15, no normalizarlo.",
+        "ERC: comprobar que el tratamiento no lleve el HCO3 sobre el límite normal ni altere la PA, el potasio o la volemia (KDIGO 2024).",
+        "Alcalosis extrema tratada con HCl: gases cada 2 h (Nefrología al Día)."
+      ],
+      "fuente": ["nad2025", "msd2025", "srlf2019", "extrip2015", "extrip2023", "kdigo2024"],
+      "seccion": "NaD: Ecuación 4 y alcalosis; MSD: tratamiento; SRLF: R3.14; EXTRIP: cese; KDIGO 2024: PP 3.10.2"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "nefro-trastornos-acido-base-01",
+      "enunciado": "Hombre de 62 años con cirrosis y sepsis. Na 138 mEq/L, Cl 106 mEq/L, HCO3 20 mEq/L y albúmina 2,0 g/dL. El laboratorio informa como normal un AG ≤12 mEq/L. ¿Cuál es la interpretación correcta?",
+      "alternativas": [
+        { "texto": "AG de 12: acidosis metabólica con AG normal (hiperclorémica)", "explicacion": "El AG sin corregir parece normal, pero la hipoalbuminemia lo hace bajar y oculta el ácido acumulado." },
+        { "texto": "AG corregido de 7: AG bajo por la hipoalbuminemia, sin relevancia", "explicacion": "La corrección suma, no resta: con menos albúmina el AG real es mayor que el medido." },
+        { "texto": "AG corregido de 17: acidosis con AG elevado oculta por la hipoalbuminemia", "explicacion": "Correcta. AG 12 + 2,5 × (4 − 2) = 17 mEq/L, sobre el límite normal." },
+        { "texto": "AG corregido de 22: acidosis con AG elevado e hiperclorémica", "explicacion": "Usa 5 mEq/L por g/dL; la corrección es de 2,5 mEq/L por cada g/dL que baja la albúmina." },
+        { "texto": "El AG no es interpretable con albúmina menor de 2,5 g/dL", "explicacion": "Justamente en la hipoalbuminemia se recomienda usar el AG corregido por albúmina." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Fisiología del equilibrio ácido-base (hiato aniónico)",
+        "respaldo": "Cerca de tres cuartos del anión gap corresponden a la albúmina, por lo que en la hipoalbuminemia el AG baja 2,5 mEq/L por cada g/dL de descenso. La guía francesa sugiere usar el AG corregido por albúmina.",
+        "cita": "por cada g/dl de descenso en la albúmina sérica, el hiato aniónico disminuye en 2,5 mEq/l",
+        "enlace": "https://nefrologiaaldia.org/articulo/alteraciones-del-metabolismo-acido-base/"
+      },
+      "puntoClave": "AG corregido = AG + 2,5 × (4 − albúmina en g/dL); la hipoalbuminemia esconde la acidosis con AG elevado."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-02",
+      "enunciado": "Mujer de 70 años con EPOC y neumonía grave. pH 7,10, HCO3 12 mEq/L, PaCO2 38 mmHg y AG 24 mEq/L. ¿Cómo se interpreta?",
+      "alternativas": [
+        { "texto": "Acidosis metabólica con acidosis respiratoria agregada", "explicacion": "Correcta. La PaCO2 esperada es 1,5 × 12 + 8 ± 2 = 24-28 mmHg; una PaCO2 de 38 es mayor que la esperada." },
+        { "texto": "Acidosis metabólica con compensación respiratoria adecuada", "explicacion": "Para un HCO3 de 12, la PaCO2 debería estar entre 24 y 28 mmHg." },
+        { "texto": "Acidosis metabólica con alcalosis respiratoria agregada", "explicacion": "La alcalosis respiratoria agregada daría una PaCO2 menor que la esperada, no mayor." },
+        { "texto": "Acidosis respiratoria crónica compensada", "explicacion": "En la acidosis respiratoria crónica la PaCO2 está alta y el HCO3 sube; aquí el HCO3 está bajo." },
+        { "texto": "Alcalosis metabólica con acidosis respiratoria", "explicacion": "El HCO3 bajo y el AG alto indican acidosis metabólica, no alcalosis." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "srlf2019",
+        "seccion": "R1.1 (gases arteriales y PaCO2 esperada)",
+        "respaldo": "La PaCO2 que mantiene un pH normal en la acidosis metabólica se calcula como 1,5 × HCO3 + 8 ± 2 mmHg. Si la PaCO2 medida es mayor que la esperada, hay un trastorno mixto con acidosis respiratoria.",
+        "cita": "can be calculated using the formula: expected PaCO2 = 1.5 × [HCO3−] + 8 ± 2 mmHg",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/"
+      },
+      "puntoClave": "Winter: PaCO2 esperada = 1,5 × HCO3 + 8 ± 2; PaCO2 mayor = acidosis respiratoria agregada."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-03",
+      "enunciado": "Hombre de 50 años, alcohólico, con 4 días de vómitos y sin comer. Na 140 mEq/L, Cl 88 mEq/L, HCO3 20 mEq/L, pH 7,35 y PaCO2 37 mmHg. El laboratorio usa un AG normal de 12 mEq/L. ¿Cuál es el diagnóstico ácido-base?",
+      "alternativas": [
+        { "texto": "Acidosis metabólica con AG elevado pura", "explicacion": "El HCO3 corregido (20 + 20 = 40) queda sobre el rango normal, lo que revela un segundo trastorno." },
+        { "texto": "Acidosis metabólica con AG elevado más acidosis con AG normal", "explicacion": "La acidosis con AG normal agregada daría un HCO3 corregido bajo el rango normal, no sobre él." },
+        { "texto": "Alcalosis respiratoria primaria compensada", "explicacion": "La PaCO2 de 37 es la esperada para el HCO3 por Winter (38 ± 2) y el AG está muy elevado." },
+        { "texto": "Acidosis metabólica con AG normal y alcalosis respiratoria", "explicacion": "El AG es 32 mEq/L, claramente elevado." },
+        { "texto": "Acidosis metabólica con AG elevado y alcalosis metabólica", "explicacion": "Correcta. AG = 140 − 108 = 32; brecha delta 20; HCO3 corregido 40 mEq/L: alcalosis metabólica por vómitos más cetoacidosis." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "msd2025",
+        "seccion": "Trastornos del equilibrio ácido-base: brecha delta",
+        "respaldo": "La brecha delta es la diferencia entre el AG del paciente y el normal. Sumada al HCO3 medido, el resultado debería quedar en rango normal; si queda elevado, hay una alcalosis metabólica concomitante.",
+        "cita": "si se agrega la brecha delta a la concentración de HCO3− medida, el resultado debe ubicarse dentro del rango normal",
+        "enlace": "https://www.msdmanuals.com/es/professional/nefrolog%C3%ADa/regulaci%C3%B3n-y-trastornos-del-equilibrio-%C3%A1cido-base/trastornos-del-equilibrio-%C3%A1cido-base"
+      },
+      "puntoClave": "HCO3 medido + brecha delta sobre el rango normal = alcalosis metabólica agregada."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-04",
+      "enunciado": "Mujer de 24 años ingirió ácido acetilsalicílico con fines suicidas hace 8 h. Está confusa y con tinnitus. pH 7,38, PaCO2 22 mmHg, HCO3 13 mEq/L, AG 24 mEq/L, salicilemia 98 mg/dL. Según la guía francesa, ¿cuál es la conducta?",
+      "alternativas": [
+        { "texto": "Bicarbonato EV solo si el pH baja de 7,20", "explicacion": "La guía sugiere bicarbonato en la intoxicación por salicilatos cualquiera sea el pH." },
+        { "texto": "Bicarbonato EV y hemodiálisis", "explicacion": "Correcta. Tiene compromiso neurológico y salicilemia >90 mg/dL: cada uno basta para indicar diálisis, y la alcalinización se mantiene." },
+        { "texto": "Hemodiálisis solo si la salicilemia supera 120 mg/dL", "explicacion": "El umbral de la guía es 90 mg/dL, y el compromiso neurológico basta por sí solo." },
+        { "texto": "Diuresis forzada con SF y furosemida", "explicacion": "La alcalinización simple logra una excreción de salicilato igual o mayor que la diuresis forzada; no es la conducta indicada." },
+        { "texto": "Observación y salicilemia en 4 h, porque el pH es normal", "explicacion": "El pH normal refleja un trastorno mixto (alcalosis respiratoria más acidosis metabólica), no ausencia de gravedad." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "srlf2019",
+        "seccion": "R3.9 y R3.13 (salicilatos)",
+        "respaldo": "Se sugiere bicarbonato en la intoxicación por salicilatos cualquiera sea el pH, y terapia de reemplazo renal si hay compromiso neurológico, salicilemia >6,5 mmol/L (90 mg/dL) o pH ≤7,20.",
+        "cita": "renal replacement therapy when there is neurological involvement and/or if the salicylic acid concentration is above 6.5 mmol/L (90 mg/dL)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/"
+      },
+      "puntoClave": "Salicilatos: bicarbonato siempre; diálisis con compromiso neurológico, salicilemia >90 mg/dL o pH ≤7,20."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-05",
+      "enunciado": "Hombre de 58 años con diarrea crónica. Na 138, K 3,1, Cl 115 y HCO3 15 mEq/L (AG 8). En orina: Na 30, K 25 y Cl 95 mEq/L. ¿Cuál es la interpretación del anión gap urinario?",
+      "alternativas": [
+        { "texto": "AG urinario +40: defecto de acidificación renal", "explicacion": "El cálculo es 30 + 25 − 95 = −40; el signo es negativo." },
+        { "texto": "AG urinario −40: ATR tipo 4", "explicacion": "La ATR tipo 4 tiene AG urinario positivo e hiperkalemia." },
+        { "texto": "AG urinario −40: ATR distal", "explicacion": "La ATR distal tiene AG urinario positivo porque no excreta amonio." },
+        { "texto": "AG urinario −40: amonio urinario adecuado, origen extrarrenal", "explicacion": "Correcta. Hay un catión no medido (NH4+) en la orina: el riñón acidifica bien y la pérdida de HCO3 es digestiva." },
+        { "texto": "El AG urinario no es interpretable con K sérico bajo", "explicacion": "La hipokalemia no invalida el cálculo; sí lo alteran la cetonuria, otros aniones urinarios o la hipovolemia." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Acidosis metabólica con hiato aniónico normal (hiato aniónico urinario)",
+        "respaldo": "Si (Na + K) urinarios es menor que el Cl urinario, hay un catión acompañante, habitualmente amonio: la acidificación renal está intacta y la causa es extrarrenal, en general digestiva. Si es mayor, el origen es renal.",
+        "cita": "existe un catión acompañante, habitualmente el NH4+, lo que indica que el mecanismo de acidificación está intacto",
+        "enlace": "https://nefrologiaaldia.org/articulo/alteraciones-del-metabolismo-acido-base/"
+      },
+      "puntoClave": "AG urinario negativo = amonio adecuado = acidosis de origen extrarrenal (diarrea)."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-06",
+      "enunciado": "Hombre de 68 años con diabetes tipo 2 de 20 años, VFG 45 mL/min y uso de enalapril. K 6,0 mEq/L, Cl 112 mEq/L, HCO3 18 mEq/L, AG 9 mEq/L y pH urinario 5,1. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        { "texto": "ATR distal (tipo 1)", "explicacion": "La ATR distal cursa con pH urinario >5,5 y potasio normal o bajo." },
+        { "texto": "ATR tipo 4 por hipoaldosteronismo hiporreninémico", "explicacion": "Correcta. Acidosis hiperclorémica con hiperkalemia y pH urinario <5,5 en un diabético que usa un IECA." },
+        { "texto": "ATR proximal (tipo 2) por síndrome de Fanconi", "explicacion": "La ATR proximal cursa con hipokalemia y FE de HCO3 >15%." },
+        { "texto": "Acidosis urémica por ERC avanzada", "explicacion": "La acidosis de la ERC suele aparecer con FG <20 mL/min y con AG moderadamente elevado." },
+        { "texto": "Acidosis por pérdida digestiva de bicarbonato", "explicacion": "La diarrea produce hipokalemia, no hiperkalemia, y no hay pérdidas digestivas en el caso." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Acidosis tubular tipo IV",
+        "respaldo": "La ATR tipo 4 se debe a un defecto en la producción o acción de la aldosterona; como hipoaldosteronismo hiporreninémico se asocia a diabetes, edad avanzada y fármacos como AINE, bloqueadores del eje renina-angiotensina y heparina. Cursa con acidosis hiperclorémica, hiperkalemia y menor excreción de amonio, con pH urinario <5,5.",
+        "cita": "Cursa con acidosis metabólica hiperclorémica e hiperpotasemia, así como con déficit en la excreción renal de amonio",
+        "enlace": "https://nefrologiaaldia.org/articulo/alteraciones-del-metabolismo-acido-base/"
+      },
+      "puntoClave": "Acidosis hiperclorémica + hiperkalemia + pH urinario <5,5 en diabético = ATR tipo 4."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-07",
+      "enunciado": "Hombre de 55 años con 6 días de vómitos por estenosis pilórica. PA 96/60 mmHg. pH 7,52, HCO3 36 mEq/L, K 2,9 mEq/L. Cloro urinario 8 mEq/L. ¿Cuál es el tratamiento indicado?",
+      "alternativas": [
+        { "texto": "Acetazolamida 250 mg EV", "explicacion": "Se usa en la alcalosis resistente al cloro de pacientes edematosos, no en la hipovolemia por vómitos." },
+        { "texto": "Espironolactona oral", "explicacion": "Los ahorradores de potasio se usan en la alcalosis resistente al cloro; aquí la alcalosis responde al cloro." },
+        { "texto": "Ácido clorhídrico EV por vía central", "explicacion": "Se reserva para la alcalosis extrema (HCO3 >55, pH >7,60) cuando no se puede dializar." },
+        { "texto": "Medir renina y aldosterona antes de tratar", "explicacion": "Con cloro urinario <20 mEq/L la alcalosis responde al cloro; el estudio de mineralocorticoides es para la resistente con HTA." },
+        { "texto": "SF 0,9% EV y KCl", "explicacion": "Correcta. Cloro urinario <20 mEq/L indica alcalosis que responde al cloro: se repone volumen con SF y potasio como cloruro." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "msd2025",
+        "seccion": "Alcalosis metabólica: diagnóstico y tratamiento",
+        "respaldo": "Un cloro urinario <20 mEq/L indica reabsorción renal de cloro elevada y alcalosis que responde al cloro; se trata con SF 0,9% EV y corrección de la hipokalemia. Un cloro urinario >20 mEq/L sugiere una forma que no responde al cloro.",
+        "cita": "Una concentración urinaria de Cl < 20 mEq/L (< 20 mmol/L) indica que la reabsorción renal de Cl− es elevada",
+        "enlace": "https://www.msdmanuals.com/es/professional/nefrolog%C3%ADa/regulaci%C3%B3n-y-trastornos-del-equilibrio-%C3%A1cido-base/alcalosis-metab%C3%B3lica"
+      },
+      "puntoClave": "Alcalosis con cloro urinario <20 mEq/L: responde al cloro; SF 0,9% y KCl."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-08",
+      "enunciado": "Hombre de 66 años en UCI por shock séptico, en ventilación mecánica con compensación respiratoria adecuada. pH 7,19, PaCO2 19 mmHg, HCO3 7 mEq/L, lactato 8 mmol/L; la creatinina subió de 1,0 a 3,1 mg/dL. Según la guía francesa, ¿qué corresponde respecto del bicarbonato?",
+      "alternativas": [
+        { "texto": "Administrar bicarbonato de sodio EV", "explicacion": "Correcta. Con pH ≤7,20, PaCO2 <45 mmHg y LRA moderada o grave, la guía sugiere bicarbonato para mejorar el pronóstico (BICAR-ICU)." },
+        { "texto": "No darlo: está contraindicado en la acidosis láctica", "explicacion": "No está contraindicado; en este subgrupo con LRA la guía lo recomienda (grado 2+)." },
+        { "texto": "Darlo solo si el pH baja de 7,00", "explicacion": "El umbral de la guía francesa en UCI es pH ≤7,20; 7,0 es el umbral de la ADA para la cetoacidosis." },
+        { "texto": "Subir la ventilación para normalizar el pH", "explicacion": "La meta ventilatoria es pH ≥7,15, no normalizarlo, y la compensación es solo transitoria." },
+        { "texto": "Darlo hasta normalizar el HCO3 en 24 mEq/L", "explicacion": "La reposición es parcial: el objetivo nunca es un HCO3 normal, por riesgo de alcalosis de rebote y sobrecarga." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "srlf2019",
+        "seccion": "R3.6 (bicarbonato en UCI)",
+        "respaldo": "En pacientes de UCI con acidemia metabólica grave (pH ≤7,20 y PaCO2 <45 mmHg) y LRA moderada a grave, el bicarbonato de sodio probablemente debe administrarse para mejorar el pronóstico (grado 2+).",
+        "cita": "should probably be administered to intensive care patients with severe metabolic acidemia (pH ≤ 7.20, PaCO2 < 45 mmHg)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6695455/"
+      },
+      "puntoClave": "UCI con pH ≤7,20, PaCO2 <45 y LRA moderada o grave: bicarbonato (guía francesa)."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 44 años, trasladado desde un hospital rural 20 h después de beber alcohol de fabricación casera con otros tres amigos. Refiere visión borrosa desde hace 6 h. Glasgow 15, PA 128/80 mmHg. pH 7,14, PaCO2 18 mmHg, HCO3 6 mEq/L, Na 140 mEq/L, Cl 103 mEq/L (AG 31), lactato 2,1 mmol/L, glicemia 105 mg/dL, BUN 14 mg/dL, creatinina 1,0 mg/dL. Osmolalidad medida 322 mOsm/kg (calculada 291). La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Fomepizol y gases de control en 6 horas", "explicacion": "El antídoto es necesario, pero con déficit visual nuevo y pH ≤7,15 EXTRIP indica además hemodiálisis." },
+        { "texto": "Fomepizol, ácido folínico y hemodiálisis intermitente", "explicacion": "Correcta. Intoxicación grave por metanol: bloquear la alcohol deshidrogenasa, dar folato y dializar; la hemodiálisis intermitente es la modalidad de elección." },
+        { "texto": "Bicarbonato EV y diuresis forzada", "explicacion": "No bloquea la formación de ácido fórmico ni lo elimina con la rapidez de la diálisis." },
+        { "texto": "Etanol EV y hemodiálisis solo si aparece coma", "explicacion": "El etanol es un bloqueador válido, pero el déficit visual y el pH ≤7,15 ya son criterios de diálisis." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "extrip2015",
+        "seccion": "Resumen: indicaciones de tratamiento extracorpóreo en metanol",
+        "respaldo": "EXTRIP recomienda tratamiento extracorpóreo en la intoxicación grave por metanol: coma, convulsiones, déficit visual nuevo, pH ≤7,15, acidosis persistente pese a antídotos, AG >24 o niveles altos de metanol. La hemodiálisis intermitente es la modalidad de elección y se mantienen el bloqueador de la alcohol deshidrogenasa y el ácido fólico o folínico.",
+        "cita": "coma, seizures, new vision deficits, metabolic acidosis with blood pH ≤ 7.15",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/25493973/"
+      },
+      "puntoClave": "Metanol con déficit visual o pH ≤7,15: fomepizol (o etanol), folato y hemodiálisis intermitente."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 36 años con antecedente de depresión, derivada desde urgencia por compromiso de conciencia de 12 h de evolución. Glasgow 12, PA 118/72 mmHg, sin signos de hipoperfusión. pH 7,23, PaCO2 22 mmHg, HCO3 9 mEq/L, Na 141 mEq/L, Cl 101 mEq/L (AG 31), lactato 1,9 mmol/L (VN <2,0), glicemia 98 mg/dL, cetonemia negativa, creatinina 0,9 mg/dL y salicilemia indetectable. ¿Qué examen solicita para orientar la causa?",
+      "alternativas": [
+        { "texto": "Anión gap urinario (Na + K − Cl)", "explicacion": "Se usa en la acidosis con AG normal, sin aniones no medidos; aquí el AG es 31." },
+        { "texto": "pH urinario en muestra fresca", "explicacion": "Se reserva para la acidosis con AG normal y sospecha de acidosis tubular." },
+        { "texto": "Cloro urinario en muestra aislada", "explicacion": "Orienta en la alcalosis metabólica, no en la acidosis con AG elevado." },
+        { "texto": "Osmolalidad plasmática medida", "explicacion": "Correcta. Descartados lactato, cetoacidosis, uremia y salicilatos, el gap osmolar orienta a metanol o etilenglicol." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "msd2025",
+        "seccion": "Acidosis metabólica: diagnóstico (posibles toxinas)",
+        "respaldo": "En la acidosis con AG elevado sin causa evidente se miden BUN, creatinina, glucosa, lactato y posibles tóxicos. El metanol y el etilenglicol no se miden en la mayoría de los laboratorios: se sospechan por un gap osmolar elevado y, en el etilenglicol, por cristales de oxalato en la orina.",
+        "cita": "su presencia puede sospecharse por la existencia de una brecha osmolar",
+        "enlace": "https://www.msdmanuals.com/es/professional/nefrolog%C3%ADa/regulaci%C3%B3n-y-trastornos-del-equilibrio-%C3%A1cido-base/acidosis-metab%C3%B3lica"
+      },
+      "puntoClave": "Acidosis con AG elevado sin lactato, cetonas, uremia ni salicilatos: medir osmolalidad y calcular el gap osmolar."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 46 años con síndrome de Sjögren, derivada desde urología tras su tercer cólico renal. Sin diarrea ni fármacos. PA 112/70 mmHg. Na 140, K 2,9, Cl 116 y HCO3 15 mEq/L (AG 9), pH venoso 7,30. En orina: pH 6,8, Na 40, K 30 y Cl 50 mEq/L. Ecografía: nefrocalcinosis bilateral. El diagnóstico más probable es:",
+      "alternativas": [
+        { "texto": "Acidosis tubular renal distal (tipo 1)", "explicacion": "Correcta. Acidosis hiperclorémica con hipokalemia, pH urinario >5,5, AG urinario positivo (+20) y nefrocalcinosis." },
+        { "texto": "Acidosis tubular renal proximal (tipo 2)", "explicacion": "En la proximal la acidificación distal está intacta y el AG urinario es negativo." },
+        { "texto": "Acidosis tubular renal tipo 4", "explicacion": "La tipo 4 cursa con hiperkalemia y pH urinario <5,5." },
+        { "texto": "Pérdida digestiva oculta por laxantes", "explicacion": "La pérdida digestiva deja el AG urinario negativo porque el riñón excreta amonio." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "nadtub2023",
+        "seccion": "Acidosis tubular renal distal tipo I",
+        "respaldo": "La ATR distal se diagnostica por acidosis hiperclorémica con AG normal, potasio normal o bajo y pH urinario >5,5 pese a la acidosis sistémica, con hipercalciuria y nefrocalcinosis. En adultos se asocia a litiasis, nefrocalcinosis y enfermedades autoinmunes.",
+        "cita": "normopotasémica o hipopotasémica con pH urinario superior a 5,5, a pesar de la acidosis sistémica",
+        "enlace": "https://nefrologiaaldia.org/articulo/tubulopatias/"
+      },
+      "puntoClave": "ATR distal: hipokalemia, pH urinario >5,5, AG urinario positivo, litiasis y nefrocalcinosis."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 74 años con insuficiencia cardíaca, hospitalizado por congestión y tratado 6 días con furosemida EV en dosis altas. Persiste con edema y crépitos. PA 138/82 mmHg. pH 7,53, PaCO2 47 mmHg, HCO3 38 mEq/L, K 4,1 mEq/L tras reposición, creatinina 1,3 mg/dL. Cloro urinario 60 mEq/L. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "SF 0,9% 1.000 mL EV", "explicacion": "En los estados edematosos el SF está contraindicado: agrava el edema y no mejora la excreción de HCO3." },
+        { "texto": "Suspender la furosemida e iniciar hemodiálisis", "explicacion": "La diálisis se reserva para la alcalosis grave con insuficiencia renal avanzada." },
+        { "texto": "Acetazolamida 250 mg una o dos veces al día", "explicacion": "Correcta. Alcalosis resistente al cloro en un paciente edematoso: la acetazolamida aumenta la excreción de HCO3; vigilar el potasio." },
+        { "texto": "Ácido clorhídrico 0,1 N por vía central", "explicacion": "Se reserva para la alcalosis extrema (HCO3 >55, pH >7,60 o PaCO2 >60)." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Alcalosis metabólica: tratamiento (resistente al cloro)",
+        "respaldo": "En los estados edematosos la alcalosis suele deberse a diuréticos; el SF está contraindicado. Son útiles los ahorradores de potasio y puede considerarse acetazolamida 250 mg una o dos veces al día, vigilando el potasio.",
+        "cita": "También puede considerarse el uso de acetazolamida en dosis de 250 mg una o dos veces al día",
+        "enlace": "https://nefrologiaaldia.org/articulo/alteraciones-del-metabolismo-acido-base/"
+      },
+      "puntoClave": "Alcalosis por diuréticos en edematoso: sin SF; acetazolamida o ahorradores de potasio."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "nefro-trastornos-acido-base-e01",
+      "tipo": "vf",
+      "afirmacion": "Una compensación respiratoria completa puede llevar el pH de una acidosis metabólica a un valor normal.",
+      "verdadero": false,
+      "explicacion": "La compensación nunca normaliza el pH. Si la PaCO2 baja más de lo esperado y el pH se normaliza, hay una alcalosis respiratoria agregada.",
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Respuestas secundarias",
+        "respaldo": "Las respuestas secundarias no normalizan el equilibrio ácido-base; un pH normal con PaCO2 menor que la esperada indica un trastorno mixto.",
+        "cita": "Las respuestas secundarias no normalizan el equilibrio ácido-base. Así, si ante una acidosis metabólica",
+        "enlace": "https://nefrologiaaldia.org/articulo/alteraciones-del-metabolismo-acido-base/"
+      },
+      "puntoClave": "pH normal con HCO3 y PaCO2 alterados = trastorno mixto."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-e02",
+      "tipo": "vf",
+      "afirmacion": "En la ERC, KDIGO 2024 sugiere considerar tratamiento farmacológico, con o sin dieta, para evitar una acidosis con HCO3 <18 mEq/L.",
+      "verdadero": true,
+      "explicacion": "Es un punto de práctica, no una recomendación graduada. Además, el tratamiento no debe llevar el HCO3 sobre el límite normal.",
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Practice Point 3.10.1",
+        "respaldo": "En personas con ERC se considera tratamiento farmacológico, con o sin intervención dietaria, para prevenir una acidosis con implicancias clínicas (por ejemplo, HCO3 <18 mmol/L en adultos).",
+        "cita": "In people with CKD, consider use of pharmacological treatment with or without dietary",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=107"
+      },
+      "puntoClave": "ERC: evitar HCO3 <18 mEq/L sin superar el límite normal (KDIGO 2024)."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-e03",
+      "tipo": "vf",
+      "afirmacion": "En la ATR tipo 4 el pH urinario es característicamente mayor de 5,5.",
+      "verdadero": false,
+      "explicacion": "En la tipo 4 el pH urinario se mantiene <5,5; lo que falla es la excreción de amonio. El pH >5,5 es propio de la ATR distal (tipo 1).",
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Acidosis tubular tipo IV",
+        "respaldo": "La ATR tipo 4 cursa con acidosis hiperclorémica, hiperkalemia y déficit de excreción de amonio, aunque el pH urinario se mantiene <5,5.",
+        "cita": "aunque el pH urinario se mantiene inferior a 5,5",
+        "enlace": "https://nefrologiaaldia.org/articulo/alteraciones-del-metabolismo-acido-base/"
+      },
+      "puntoClave": "ATR 4: hiperkalemia con pH urinario <5,5; ATR 1: pH urinario >5,5."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-e04",
+      "tipo": "vf",
+      "afirmacion": "Un gap osmolar normal no descarta una intoxicación por metanol o etilenglicol.",
+      "verdadero": true,
+      "explicacion": "Con las horas, la alcohol deshidrogenasa metaboliza el alcohol: el gap osmolar baja y el anión gap sube.",
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Acidosis metabólica por intoxicación por alcoholes",
+        "respaldo": "Un hiato osmolal normal no excluye la intoxicación por alcoholes, porque a medida que pasan las horas el alcohol se metaboliza, disminuye el hiato osmolal y aumenta el hiato aniónico.",
+        "cita": "un hiato osmolal normal no excluye intoxicación por alcoholes, ya que a medida que pasan las horas",
+        "enlace": "https://nefrologiaaldia.org/articulo/alteraciones-del-metabolismo-acido-base/"
+      },
+      "puntoClave": "Alcohol tóxico tardío: gap osmolar normal y AG muy elevado."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-e05",
+      "tipo": "cifra",
+      "texto": "Según EXTRIP 2023, en la intoxicación por etilenglicol se recomienda hemodiálisis si el anión gap (calculado con K) es mayor de ___ mEq/L.",
+      "correcta": "27",
+      "distractores": ["20", "24", "18"],
+      "explicacion": "Con AG de 23-27 la hemodiálisis se sugiere. La guía francesa usa un umbral de AG >20, y EXTRIP suspende la diálisis con AG <18.",
+      "fuente": {
+        "ref": "extrip2023",
+        "seccion": "Tabla 8 (indicaciones: anión gap)",
+        "respaldo": "EXTRIP recomienda tratamiento extracorpóreo en la intoxicación por etilenglicol si el AG (Na + K − Cl − HCO3) es >27 mmol/L y lo sugiere con AG de 23 a 27 mmol/L.",
+        "cita": "In patients presenting with EG poisoning, we recommend ECTR if the anion gap is > 27 mmol/L",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9921105/"
+      },
+      "puntoClave": "Etilenglicol: hemodiálisis recomendada con AG >27 (sugerida con 23-27)."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-e06",
+      "tipo": "cifra",
+      "texto": "Según Nefrología al Día (Tubulopatías), el umbral de excreción fraccional de bicarbonato que define la ATR proximal (tipo 2) es ___ %.",
+      "correcta": "15",
+      "distractores": ["3", "30", "50"],
+      "explicacion": "El diagnóstico exige FE de HCO3 >15% con AG urinario negativo y acidificación distal intacta. Lo normal es <3% (límite normal, no umbral de ATR).",
+      "fuente": {
+        "ref": "nadtub2023",
+        "seccion": "Acidosis tubular renal proximal tipo II",
+        "respaldo": "La ATR proximal se diagnostica por acidosis hiperclorémica con AG normal, excreción fraccional de bicarbonato >15%, AG urinario negativo y acidificación distal conservada.",
+        "cita": "con excreción fraccionada de bicarbonato >15%, anión Gap urinario negativo y mecanismos de acidificación distal indemnes",
+        "enlace": "https://nefrologiaaldia.org/articulo/tubulopatias/"
+      },
+      "puntoClave": "ATR proximal: FE de HCO3 >15% y AG urinario negativo."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-e07",
+      "tipo": "cifra",
+      "texto": "En la intoxicación por metanol, EXTRIP fija en ___ mg/dL el umbral de metanol bajo el cual puede suspenderse la hemodiálisis, si hay mejoría clínica.",
+      "correcta": "20",
+      "distractores": ["50", "10", "70"],
+      "explicacion": "Equivale a 200 mg/L (6,2 mmol/L). El bloqueador de la alcohol deshidrogenasa y el ácido folínico se mantienen durante la diálisis.",
+      "fuente": {
+        "ref": "extrip2015",
+        "seccion": "Resumen: cese del tratamiento extracorpóreo",
+        "respaldo": "El tratamiento extracorpóreo puede terminarse cuando la concentración de metanol es <200 mg/L (6,2 mmol/L) y se observa mejoría clínica.",
+        "cita": "Extracorporeal treatment can be terminated when the methanol concentration is <200 mg/L or 6.2 mmol/L",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/25493973/"
+      },
+      "puntoClave": "Metanol: suspender la diálisis con metanol <20 mg/dL y mejoría clínica."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada trastorno primario con su compensación esperada (Nefrología al Día).",
+      "pares": [
+        ["Acidosis metabólica", "PaCO2 baja ~1 mmHg/mEq"],
+        ["Alcalosis metabólica", "PaCO2 sube 0,7 mmHg/mEq"],
+        ["Acidosis respiratoria crónica", "HCO3 sube 3-4 por 10 mmHg"],
+        ["Alcalosis respiratoria crónica", "HCO3 baja 4-5 por 10 mmHg"]
+      ],
+      "explicacion": "En las formas respiratorias agudas la compensación es menor: el HCO3 sube 1 o baja 2-2,5 mEq/L por cada 10 mmHg.",
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "Respuestas secundarias y Tabla 2",
+        "respaldo": "En la acidosis metabólica la PaCO2 baja ~1 mmHg por mEq/L de HCO3; en la alcalosis metabólica sube 0,7 mmHg; en la hipercapnia crónica el HCO3 sube 3-4 mEq/L por 10 mmHg y en la hipocapnia crónica baja 4-5 mEq/L.",
+        "cita": "En la alcalosis metabólica: por cada mmol/l de aumento de HCO3- debe subir 0,7 mmHg la pCO2.",
+        "enlace": "https://nefrologiaaldia.org/articulo/alteraciones-del-metabolismo-acido-base/"
+      },
+      "puntoClave": "Compensaciones: 1 y 0,7 en lo metabólico; 3-4 y 4-5 por 10 mmHg en lo respiratorio crónico."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada acidosis con AG normal con su hallazgo característico.",
+      "pares": [
+        ["ATR distal (tipo 1)", "pH urinario >5,5 con hipokalemia"],
+        ["ATR proximal (tipo 2)", "FE de bicarbonato >15%"],
+        ["ATR tipo 4", "Hiperkalemia con pH urinario <5,5"],
+        ["Diarrea", "Pérdida extrarrenal de bicarbonato"]
+      ],
+      "explicacion": "El AG urinario es positivo en la ATR distal, la tipo 4 y la ERC, y negativo en la diarrea y la ATR proximal.",
+      "fuente": {
+        "ref": "nadpruebas2024",
+        "seccion": "Determinación del pH urinario. Anión gap, gap osmolar y amonio en orina",
+        "respaldo": "Un AG urinario positivo indica excreción inapropiada de amonio, como en la ERC, la ATR distal y el hipoaldosteronismo (ATR tipo 4); en la pérdida digestiva el AG urinario es negativo.",
+        "cita": "indica excreción inapropiada de amonio, como ocurre en la ERC, la ATR distal (tipo 1)",
+        "enlace": "https://nefrologiaaldia.org/articulo/pruebas-de-funcion-renal-glomerular-y-tubular/"
+      },
+      "puntoClave": "AG normal: K, pH urinario, AG urinario y FE de HCO3 separan diarrea y ATR 1, 2 y 4."
+    },
+    {
+      "id": "nefro-trastornos-acido-base-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena la lectura de un examen ácido-base según Nefrología al Día.",
+      "pasos": [
+        "Mirar el pH",
+        "Mirar la pCO2",
+        "Mirar el HCO3",
+        "Calcular el anión gap"
+      ],
+      "explicacion": "Después se evalúa si la compensación es adecuada (Winter) y se busca la causa.",
+      "fuente": {
+        "ref": "nad2025",
+        "seccion": "¿De qué trastorno se trata?",
+        "respaldo": "Los parámetros se revisan en orden: pH, pCO2, HCO3 y anión gap, siguiendo el algoritmo de la Figura 1.",
+        "cita": "siguiendo este orden: pH, pCO2, HCO3- e hiato aniónico, nos permitirán reconocer el tipo de trastorno",
+        "enlace": "https://nefrologiaaldia.org/articulo/alteraciones-del-metabolismo-acido-base/"
+      },
+      "puntoClave": "Orden: pH, pCO2, HCO3, anión gap; luego compensación y causa."
+    }
+  ],
+  "tarjetas": [
+    { "id": "nefro-trastornos-acido-base-t01", "frente": "¿Fórmula y valor normal del anión gap?", "reverso": "Na − (Cl + HCO3): 10 ± 2 mEq/L (Nefrología al Día) o 12 ± 4 (guía francesa), según el laboratorio.", "ref": "nad2025" },
+    { "id": "nefro-trastornos-acido-base-t02", "frente": "¿Cómo se calcula la osmolalidad plasmática?", "reverso": "2 × Na + glicemia/18 + BUN/2,8; el gap osmolar es la medida menos la calculada.", "ref": "nad2025" },
+    { "id": "nefro-trastornos-acido-base-t03", "frente": "¿Antídotos en la intoxicación por metanol?", "reverso": "Fomepizol o etanol (bloquean la alcohol deshidrogenasa) más ácido fólico o folínico.", "ref": "extrip2015" },
+    { "id": "nefro-trastornos-acido-base-t04", "frente": "¿Modalidad de diálisis de elección en alcoholes tóxicos?", "reverso": "Hemodiálisis intermitente; la terapia continua es alternativa si no hay intermitente.", "ref": "extrip2023" },
+    { "id": "nefro-trastornos-acido-base-t05", "frente": "¿Diálisis en acidosis láctica por metformina?", "reverso": "Lactato >20 mmol/L, pH <7,0, shock, falta de respuesta al soporte o compromiso de conciencia.", "ref": "nad2025" },
+    { "id": "nefro-trastornos-acido-base-t06", "frente": "¿Dosis de álcali en ATR proximal y distal?", "reverso": "Proximal 3-15 mEq/kg/día; distal ~1 mEq/kg/día; parte como sal de potasio.", "ref": "nad2025" },
+    { "id": "nefro-trastornos-acido-base-t07", "frente": "¿Bicarbonato en paro cardiorrespiratorio?", "reverso": "No de rutina; solo con hiperkalemia previa o intoxicación por estabilizadores de membrana.", "ref": "srlf2019" },
+    { "id": "nefro-trastornos-acido-base-t08", "frente": "¿Cuándo usar HCl en alcalosis metabólica?", "reverso": "Alcalosis extrema (HCO3 >55, pH >7,60 o PaCO2 >60) sin opción de diálisis, por vía central.", "ref": "nad2025" }
+  ]
+}

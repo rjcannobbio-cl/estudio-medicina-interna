@@ -1,0 +1,534 @@
+{
+  "id": "nefro-lesion-renal-aguda",
+  "especialidad": "Nefrología",
+  "tema": "Lesión renal aguda",
+  "orden": 3,
+  "fuentes": [
+    {
+      "id": "kdigo2012",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO Clinical Practice Guideline for Acute Kidney Injury (Kidney Int Suppl 2012;2:1-138). Vigente: la actualización KDIGO AKI/AKD solo existe como borrador de consulta pública (marzo 2026)",
+      "anio": 2012,
+      "url": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf"
+    },
+    {
+      "id": "acrnkf2020",
+      "sociedad": "ACR/NKF",
+      "guia": "Use of Intravenous Iodinated Contrast Media in Patients With Kidney Disease: Consensus Statements from the American College of Radiology and the National Kidney Foundation (Kidney Med 2020;2(1):85-93; publicado también en Radiology 2020)",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525144/"
+    },
+    {
+      "id": "nice2024",
+      "sociedad": "NICE",
+      "guia": "Acute kidney injury: prevention, detection and management (NG148, publicada 2019, actualizada octubre 2024)",
+      "anio": 2024,
+      "url": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La lesión renal aguda (LRA) no es una enfermedad sino un síndrome heterogéneo, a menudo producto de varias agresiones simultáneas, en que la filtración glomerular cae en horas o días y se detecta por alza de la creatinina o caída de la diuresis. El riesgo nace de la interacción entre la susceptibilidad del paciente (deshidratación, edad, ERC y otras comorbilidades) y la exposición (sepsis, shock, cirugía mayor, nefrotóxicos, contraste). Los nefrotóxicos participan en 20-30% de los casos. Las causas que exigen diagnóstico y tratamiento específico inmediato son la hipoperfusión renal, la glomerulonefritis aguda, la vasculitis, la nefritis intersticial, la microangiopatía trombótica y la obstrucción urinaria. Al perder función aparecen sobrecarga de volumen, hiperkalemia, acidosis metabólica y uremia, que pueden amenazar la vida. La LRA aumenta el riesgo de ERC aun cuando la creatinina vuelve al basal. Con contraste yodado EV hay que separar la LRA asociada (coincidente, de cualquier causa) de la inducida por el contraste, cuyo riesgo real es bajo y se concentra en eGFR <30.",
+      "esquema": [
+        "Susceptibilidad (ERC, edad, deshidratación) + exposición (sepsis, cirugía, nefrotóxicos, contraste)",
+        "Hipoperfusión renal, daño intrínseco (tubular, glomerular, intersticial, microvascular) u obstrucción urinaria",
+        "Caída abrupta de la filtración: alza de creatinina, oliguria, sobrecarga de volumen, hiperkalemia, acidosis y uremia"
+      ],
+      "fuente": ["kdigo2012", "acrnkf2020"],
+      "seccion": "KDIGO capítulos 2.1-2.3 y Tabla 5; ACR-NKF, riesgo de LRA asociada vs inducida por contraste"
+    },
+    "diagnostico": {
+      "puntos": [
+        "LRA (KDIGO): alza de creatinina ≥0,3 mg/dL en 48 h, o alza a ≥1,5 veces el basal conocido o presunto de los 7 días previos, o diuresis <0,5 mL/kg/h por 6 h.",
+        "Etapa 1: creatinina 1,5-1,9 veces el basal o alza ≥0,3 mg/dL; diuresis <0,5 mL/kg/h por 6-12 h.",
+        "Etapa 2: creatinina 2,0-2,9 veces el basal; diuresis <0,5 mL/kg/h por ≥12 h.",
+        "Etapa 3: creatinina 3,0 veces el basal, o creatinina ≥4,0 mg/dL, o inicio de terapia de reemplazo renal (TRR); diuresis <0,3 mL/kg/h por ≥24 h o anuria por ≥12 h.",
+        "Si creatinina y diuresis dan etapas distintas, se asigna la etapa más alta.",
+        "Enfermedad renal aguda (AKD, KDIGO 2012): LRA, o VFG <60 mL/min/1,73 m² por menos de 3 meses, o caída de la VFG ≥35% o alza de creatinina >50% por menos de 3 meses.",
+        "El criterio de diuresis está menos validado: requiere juicio clínico (fármacos, balance hídrico, obesidad).",
+        "Determinar siempre la causa, con atención especial a las reversibles."
+      ],
+      "fuente": ["kdigo2012", "nice2024"],
+      "seccion": "KDIGO 2.1.1-2.1.3, Tabla 2, Tabla 11 y 2.3.1; NICE 1.3.1"
+    },
+    "estudio": {
+      "puntos": [
+        "Historia de fármacos que incluya los de venta libre, hierbas y drogas; examen de volemia, signos de insuficiencia cardíaca y de sepsis.",
+        "Para evaluar la volemia, las variables dinámicas (variación de presión de pulso, colapso de vena cava, ecocardiografía) sirven más que la presión venosa central.",
+        "La respuesta al tratamiento (por ejemplo, suspender un nefrotóxico) aporta al diagnóstico de la causa.",
+        "No pedir ecografía de rutina si la causa ya está identificada."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Creatinina, BUN, electrolitos y hemograma con diferencial", "Comparar con el basal, etapificar y detectar hiperkalemia o acidosis"],
+          ["Volemia e índices urinarios", "Hipoperfusión renal (KDIGO Tabla 5)"],
+          ["Orina completa con sedimento, serologías y estudio hematológico", "Glomerulonefritis aguda, vasculitis, nefritis intersticial o microangiopatía trombótica"],
+          ["Tira reactiva de orina en toda LRA (NICE)", "Hematuria con proteinuria sin ITU ni trauma por sonda: pensar en nefritis aguda"],
+          ["Ecografía renal y de vía urinaria", "Obstrucción: en <24 h si no hay causa clara o hay riesgo de obstrucción; en <6 h si se sospecha pionefrosis"]
+        ]
+      },
+      "fuente": ["kdigo2012", "nice2024"],
+      "seccion": "KDIGO capítulo 2.3 (rationale) y Tabla 5; NICE 1.4.2-1.4.6"
+    },
+    "tratamiento": {
+      "puntos": [
+        "En toda etapa (KDIGO, Figura 4): suspender nefrotóxicos cuando sea posible, asegurar volemia y presión de perfusión, considerar monitoreo hemodinámico funcional, controlar creatinina y diuresis, evitar la hiperglicemia y considerar alternativas al contraste. Desde la etapa 2: ajustar dosis de fármacos, considerar TRR e ingreso a UCI. En etapa 3: evitar catéteres subclavios.",
+        "Expansión de volumen: cristaloides isotónicos en vez de coloides (albúmina, almidones), salvo shock hemorrágico. En shock vasomotor, vasopresores junto con fluidos.",
+        "Diuréticos: no usarlos para prevenir LRA (1B) ni para tratarla (2C), salvo para manejar sobrecarga de volumen. NICE: considerar diurético de asa para sobrecarga mientras se espera la TRR o durante la recuperación.",
+        "No usar dopamina en dosis baja (1A), fenoldopam ni péptido natriurético auricular para prevenir o tratar la LRA.",
+        "Considerar suspender transitoriamente IECA y ARA II en pacientes con diarrea, vómitos o sepsis hasta que se estabilicen (NICE).",
+        "Pacientes críticos: insulina con meta de glicemia 110-149 mg/dL; aporte de 20-30 kcal/kg/día por vía enteral de preferencia. Proteínas 0,8-1,0 g/kg/día sin diálisis, 1,0-1,5 g/kg/día en TRR y hasta 1,7 g/kg/día en TRR continua o hipercatabolismo; no restringir proteínas para diferir la TRR.",
+        "Obstrucción alta: derivar a urología; nefrostomía o stent lo antes posible y dentro de 12 h. Derivación inmediata si hay pionefrosis, riñón único obstruido, obstrucción bilateral o complicaciones de la LRA.",
+        "Nefropatía por contraste (ACR-NKF 2020): profilaxis con suero fisiológico EV si hay LRA o eGFR <30 y el paciente no está en diálisis crónica; con eGFR 30-44 solo en alto riesgo individual, a criterio del tratante; no indicada con eGFR estable ≥45. Regímenes típicos: desde 1 h antes hasta 3-12 h después del contraste (500 mL antes y después, o 1-3 mL/kg/h).",
+        "Contraste, otras medidas: bicarbonato probablemente equivalente al suero fisiológico pero no preferido; N-acetilcisteína no recomendada por ACR-NKF (KDIGO 2012 sugería NAC oral junto a cristaloides, 2D); suspender nefrotóxicos no esenciales 24-48 h antes y 48 h después; suspender metformina si hay LRA o eGFR <30. Riñón único no cambia la conducta. No negar contraste en un diagnóstico de riesgo vital. No iniciar ni modificar diálisis por haber recibido contraste. KDIGO: dosis mínima de contraste iso- o hipoosmolar y no hemodiálisis profiláctica. NICE 2024: en hospitalizados de muy alto riesgo (eGFR <30, trasplante renal, gran volumen de contraste o vía intraarterial) considerar expansión con suero fisiológico o bicarbonato isotónico, y considerar suspender IECA y ARA II si la eGFR es <30.",
+        "TRR de urgencia: hiperkalemia, acidosis metabólica, complicaciones urémicas (pericarditis, encefalopatía), sobrecarga de volumen o edema pulmonar que no responden al manejo médico (NICE). La decisión se basa en el cuadro completo y las tendencias, no en un valor aislado de urea, creatinina o potasio.",
+        "La acidosis metabólica de la LRA suele corregirse con bicarbonato y rara vez requiere diálisis urgente si no hay sobrecarga de volumen ni uremia. Tóxicos que pueden requerir TRR: salicilatos, etilenglicol, metanol y metformina.",
+        "Acceso para TRR: catéter no tunelizado; vena preferida yugular derecha, luego femoral, luego yugular izquierda y por último subclavia del lado dominante; inserción guiada por ecografía. TRR continua en inestabilidad hemodinámica y en edema cerebral o hipertensión endocraneana."
+      ],
+      "algoritmo": [
+        { "paso": "Confirmar LRA con criterios KDIGO y etapificar por creatinina y diuresis (la etapa más alta)" },
+        { "si": "No hay causa identificada o hay riesgo de obstrucción", "entonces": "Ecografía de vía urinaria en <24 h (<6 h si se sospecha pionefrosis)", "sino": "No pedir ecografía de rutina" },
+        { "paso": "En toda etapa: suspender nefrotóxicos, cristaloides isotónicos si hay hipovolemia, asegurar presión de perfusión y controlar creatinina y diuresis" },
+        { "si": "Hematuria y proteinuria sin ITU, causa poco clara o etapa 3", "entonces": "Discutir con nefrología en <24 h (glomerulonefritis, vasculitis, nefritis intersticial, mieloma)", "sino": "Tratar la causa identificada" },
+        { "si": "Hiperkalemia, acidosis, uremia complicada, sobrecarga o edema pulmonar refractarios a manejo médico", "entonces": "Derivar de inmediato para TRR de urgencia", "sino": "Manejo médico y reevaluar tendencias" },
+        { "paso": "Control a los 3 meses: resolución, ERC nueva o empeoramiento de ERC previa" }
+      ],
+      "fuente": ["kdigo2012", "acrnkf2020", "nice2024"],
+      "seccion": "KDIGO 3.1.1-3.5.3, 4.3-4.5, 5.1, 5.4 y 5.6; ACR-NKF recomendaciones 5-10; NICE 1.2.8, 1.2.9, 1.2.14, 1.5.1-1.5.9"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Evaluar a los 3 meses de la LRA: resolución, aparición de ERC o empeoramiento de una ERC previa. Si no hay ERC, considerar al paciente de mayor riesgo de ERC.",
+        "Durante la hospitalización, creatinina en forma regular (habitualmente diaria) en todo paciente con LRA o en riesgo.",
+        "Discutir con nefrología dentro de 24 h si hay causa posible que requiera tratamiento específico, LRA sin causa clara, mala respuesta, complicaciones, etapa 3, trasplante renal o ERC 4-5.",
+        "Tras recuperarse, considerar derivación a nefrología si la eGFR queda ≤30 mL/min/1,73 m².",
+        "Suspender la TRR cuando la función propia vuelva a ser suficiente o ya no concuerde con los objetivos del cuidado; no usar diuréticos para acelerar la recuperación ni para acortar la TRR."
+      ],
+      "fuente": ["kdigo2012", "nice2024"],
+      "seccion": "KDIGO 2.3.4, 5.2.1 y 5.2.2; NICE 1.3.2, 1.5.15 y 1.5.16"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "nefro-lesion-renal-aguda-01",
+      "enunciado": "Según los criterios KDIGO, ¿cuál de los siguientes pacientes cumple la definición de lesión renal aguda?",
+      "alternativas": [
+        { "texto": "Creatinina de 1,0 a 1,2 mg/dL en 48 h, con diuresis de 0,8 mL/kg/h", "explicacion": "Un alza de 0,2 mg/dL en 48 h no alcanza el umbral de 0,3 mg/dL y la diuresis es normal." },
+        { "texto": "Creatinina de 1,1 a 1,5 mg/dL en 3 semanas", "explicacion": "Es un alza de 1,36 veces y fuera de la ventana de 7 días: no cumple el criterio relativo." },
+        { "texto": "Creatinina de 0,9 a 1,2 mg/dL en 36 h", "explicacion": "Correcta. Un alza de 0,3 mg/dL dentro de 48 h basta para definir LRA, aunque sea menos de 1,5 veces el basal." },
+        { "texto": "Diuresis de 0,4 mL/kg/h durante 4 h, con creatinina estable", "explicacion": "El criterio de diuresis exige <0,5 mL/kg/h por al menos 6 h." },
+        { "texto": "Creatinina estable de 2,1 mg/dL durante 5 meses", "explicacion": "Una creatinina elevada y estable por más de 3 meses corresponde a ERC, no a LRA." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendación 1.3.1 (criterios KDIGO 2.1.1)",
+        "respaldo": "La LRA se detecta por un alza de creatinina de 26 µmol/L (0,3 mg/dL) o más en 48 h, un alza de 50% o más conocida o presunta en los últimos 7 días, o una diuresis menor de 0,5 mL/kg/h por más de 6 h en adultos.",
+        "cita": "a rise in serum creatinine of 26 micromol/litre or greater within 48 hours",
+        "enlace": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+      },
+      "puntoClave": "LRA: +0,3 mg/dL en 48 h, o ≥1,5 veces el basal en 7 días, o diuresis <0,5 mL/kg/h por 6 h."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-02",
+      "enunciado": "Hombre de 66 años con neumonía y LRA prerrenal, hipotenso, con signos clínicos de hipovolemia y sin hemorragia. Según KDIGO, ¿qué solución corresponde como manejo inicial de la expansión de volumen?",
+      "alternativas": [
+        { "texto": "Cristaloides isotónicos", "explicacion": "Correcta. KDIGO sugiere cristaloides isotónicos en vez de coloides para expandir el intravascular en LRA o riesgo de LRA, salvo shock hemorrágico." },
+        { "texto": "Albúmina al 20%", "explicacion": "La albúmina es un coloide; KDIGO prefiere cristaloides isotónicos como manejo inicial." },
+        { "texto": "Hidroxietilalmidón", "explicacion": "Los almidones son coloides; KDIGO prefiere cristaloides isotónicos como manejo inicial." },
+        { "texto": "Suero glucosado al 5%", "explicacion": "No es un expansor de volumen intravascular: se distribuye como agua libre." },
+        { "texto": "Furosemida en bolo para probar respuesta", "explicacion": "KDIGO sugiere no usar diuréticos para tratar la LRA, salvo sobrecarga de volumen; este paciente está hipovolémico." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2012",
+        "seccion": "Recomendación 3.1.1",
+        "respaldo": "En ausencia de shock hemorrágico, KDIGO sugiere usar cristaloides isotónicos en lugar de coloides (albúmina o almidones) como manejo inicial de la expansión de volumen en pacientes con LRA o en riesgo de ella (2B).",
+        "cita": "In the absence of hemorrhagic shock, we suggest using isotonic crystalloids rather than colloids (albumin or starches)",
+        "enlace": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=11"
+      },
+      "puntoClave": "Expansión de volumen en LRA: cristaloides isotónicos, no coloides (salvo shock hemorrágico)."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-03",
+      "enunciado": "Mujer de 71 años con LRA etapa 2 por necrosis tubular tras cirugía abdominal, euvolémica, con diuresis de 0,4 mL/kg/h y sin edema. El residente propone furosemida en infusión para mejorar la evolución renal. Según KDIGO, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "Iniciar furosemida, porque acelera la recuperación de la función renal", "explicacion": "KDIGO sugiere no usar diuréticos para mejorar la recuperación ni para acortar la TRR." },
+        { "texto": "Agregar dopamina en dosis baja junto con la furosemida", "explicacion": "KDIGO recomienda no usar dopamina en dosis baja para prevenir ni tratar la LRA (1A)." },
+        { "texto": "Iniciar manitol para mantener el flujo urinario", "explicacion": "No hay recomendación para usar diuréticos osmóticos en el tratamiento de la LRA; tampoco hay sobrecarga que manejar." },
+        { "texto": "No usar diuréticos, porque no hay sobrecarga de volumen", "explicacion": "Correcta. Los diuréticos no se usan para tratar la LRA; se reservan para manejar la sobrecarga de volumen." },
+        { "texto": "Furosemida solo si la diuresis cae a <0,3 mL/kg/h", "explicacion": "La oliguria por sí sola no es indicación de diurético; la indicación es la sobrecarga de volumen." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2012",
+        "seccion": "Recomendaciones 3.4.1 y 3.4.2",
+        "respaldo": "KDIGO recomienda no usar diuréticos para prevenir la LRA (1B) y sugiere no usarlos para tratarla, salvo para el manejo de la sobrecarga de volumen (2C).",
+        "cita": "We suggest not using diuretics to treat AKI, except in the management of volume overload.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=12"
+      },
+      "puntoClave": "Diuréticos en LRA: solo para sobrecarga de volumen; no previenen ni tratan la LRA."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-04",
+      "enunciado": "Paciente de 58 años en UCI con LRA etapa 3 que requiere hemodiálisis. No hay contraindicaciones anatómicas. Según KDIGO, ¿qué vena es la primera elección para el catéter de diálisis?",
+      "alternativas": [
+        { "texto": "Subclavia del lado dominante", "explicacion": "La subclavia es la última opción: en la etapa 3 KDIGO aconseja evitar catéteres subclavios por el riesgo de estenosis." },
+        { "texto": "Yugular interna derecha", "explicacion": "Correcta. KDIGO prefiere en orden: yugular derecha, femoral, yugular izquierda y, al final, subclavia del lado dominante." },
+        { "texto": "Yugular interna izquierda", "explicacion": "Es la tercera opción, después de la yugular derecha y la femoral." },
+        { "texto": "Femoral", "explicacion": "Es la segunda opción, después de la yugular derecha." },
+        { "texto": "Subclavia del lado no dominante", "explicacion": "La subclavia es la última elección; si se usa, KDIGO prefiere el lado dominante." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2012",
+        "seccion": "Recomendación 5.4.2",
+        "respaldo": "Para insertar un catéter de diálisis en LRA, KDIGO propone como primera opción la yugular derecha, segunda la femoral, tercera la yugular izquierda y última la subclavia del lado dominante.",
+        "cita": "When choosing a vein for insertion of a dialysis catheter in patients with AKI, consider these preferences",
+        "enlace": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=15"
+      },
+      "puntoClave": "Catéter de diálisis en LRA: yugular derecha > femoral > yugular izquierda > subclavia."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-05",
+      "enunciado": "Según el consenso ACR-NKF 2020, ¿cuál de estos pacientes que recibirá contraste yodado EV para una TC tiene indicación de profilaxis con suero fisiológico EV?",
+      "alternativas": [
+        { "texto": "Hombre de 60 años con eGFR estable de 52 mL/min/1,73 m² y diabetes", "explicacion": "Con eGFR estable ≥45 la profilaxis no está indicada, y la diabetes no modifica el umbral." },
+        { "texto": "Mujer de 45 años con riñón único y eGFR de 75 mL/min/1,73 m²", "explicacion": "El riñón único no influye en la decisión: se evalúa por eGFR y LRA." },
+        { "texto": "Hombre de 70 años en hemodiálisis crónica y anúrico", "explicacion": "La profilaxis no está indicada en pacientes en diálisis crónica." },
+        { "texto": "Mujer de 80 años con insuficiencia cardíaca descompensada y eGFR de 40", "explicacion": "Con eGFR 30-44 la profilaxis es solo a criterio en alto riesgo, y la insuficiencia cardíaca es justamente un riesgo de la expansión de volumen." },
+        { "texto": "Hombre de 74 años con eGFR de 24 mL/min/1,73 m², sin diálisis", "explicacion": "Correcta. La profilaxis con suero fisiológico EV está indicada con LRA o eGFR <30 en pacientes que no están en diálisis crónica." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "acrnkf2020",
+        "seccion": "Profilaxis: ¿quién debe recibirla? (recomendaciones 9 y 10)",
+        "respaldo": "La profilaxis está indicada en pacientes con LRA o eGFR <30 mL/min/1,73 m² que no están en diálisis de mantención; en eGFR 30-44 puede considerarse en alto riesgo individual. No está indicada con eGFR estable ≥45, en diálisis crónica ni en pacientes en riesgo de insuficiencia cardíaca.",
+        "cita": "Prophylaxis is indicated for patients who have AKI or an eGFR less than 30",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525144/"
+      },
+      "puntoClave": "Contraste EV: profilaxis con suero fisiológico si LRA o eGFR <30 sin diálisis (ACR-NKF)."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-06",
+      "enunciado": "Mujer de 68 años con diabetes tipo 2 en metformina y eGFR de 26 mL/min/1,73 m², que requiere TC con contraste EV. Según el consenso ACR-NKF 2020, ¿qué corresponde respecto de la metformina?",
+      "alternativas": [
+        { "texto": "Mantenerla, porque la metformina aumenta el riesgo de LRA solo con contraste intraarterial", "explicacion": "La metformina no aumenta el riesgo de LRA, pero con eGFR <30 debe suspenderse por riesgo de acidosis láctica." },
+        { "texto": "Mantenerla y agregar N-acetilcisteína", "explicacion": "ACR-NKF no recomienda N-acetilcisteína como profilaxis para contraste EV." },
+        { "texto": "Suspenderla, porque tiene eGFR <30", "explicacion": "Correcta. Con LRA o eGFR <30 la metformina se suspende: si se produce LRA, sube el riesgo de acidosis láctica." },
+        { "texto": "Suspenderla solo si la creatinina sube a las 48 h", "explicacion": "Con eGFR <30 se suspende de entrada; no se espera al control." },
+        { "texto": "Suspenderla y realizar hemodiálisis después del contraste", "explicacion": "La TRR no se inicia ni se modifica solo por haber recibido contraste." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "acrnkf2020",
+        "seccion": "Metformina y otros fármacos",
+        "respaldo": "La metformina no aumenta el riesgo de LRA asociada a contraste, pero si se produce LRA aumenta el riesgo de acidosis láctica; por eso se suspende en pacientes con LRA o eGFR <30. Entre 30 y 59 la decisión se individualiza.",
+        "cita": "Therefore, metformin should be withheld in patients with AKI or eGFR less than 30",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525144/"
+      },
+      "puntoClave": "Metformina y contraste: suspender si LRA o eGFR <30; individualizar con eGFR 30-59."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-07",
+      "enunciado": "En un paciente con LRA, ¿cuál de los siguientes hallazgos, por sí solo, NO es indicación de terapia de reemplazo renal de urgencia según NICE?",
+      "alternativas": [
+        { "texto": "Creatinina de 6,8 mg/dL sin complicaciones", "explicacion": "Correcta. La decisión de iniciar TRR se basa en el cuadro completo, no en un valor aislado de urea, creatinina o potasio." },
+        { "texto": "Edema pulmonar que no responde a diuréticos", "explicacion": "El edema pulmonar refractario al manejo médico es indicación de derivar de inmediato para TRR." },
+        { "texto": "Frote pericárdico atribuible a uremia", "explicacion": "La pericarditis urémica es una complicación de la uremia e indica TRR de urgencia." },
+        { "texto": "Hiperkalemia que persiste pese al tratamiento médico", "explicacion": "La hiperkalemia refractaria al manejo médico es indicación de TRR." },
+        { "texto": "Acidosis metabólica refractaria al manejo médico", "explicacion": "La acidosis metabólica que no responde al tratamiento médico es indicación de TRR." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendaciones 1.5.8 y 1.5.9",
+        "respaldo": "Se deriva de inmediato para TRR si no responden al manejo médico la hiperkalemia, la acidosis metabólica, los síntomas o complicaciones de la uremia (pericarditis, encefalopatía), la sobrecarga de volumen o el edema pulmonar. La decisión se basa en el paciente en su conjunto y no en un valor aislado de urea, creatinina o potasio.",
+        "cita": "and not on an isolated urea, creatinine or potassium value",
+        "enlace": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+      },
+      "puntoClave": "Diálisis de urgencia por complicaciones refractarias, no por una cifra aislada de creatinina."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-08",
+      "enunciado": "Hombre de 52 años con LRA sin causa evidente, sin sonda vesical ni síntomas urinarios. La tira reactiva de orina muestra sangre 3+ y proteínas 2+, nitritos y leucocitos negativos. Según NICE, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "Tratar como ITU y repetir la tira en 1 semana", "explicacion": "Los nitritos y leucocitos son negativos; no hay base para tratar una ITU." },
+        { "texto": "Atribuirlo a necrosis tubular y controlar creatinina diaria", "explicacion": "Hematuria con proteinuria sin ITU ni trauma por sonda orienta a nefritis, no a necrosis tubular." },
+        { "texto": "Pedir TC con contraste para descartar obstrucción", "explicacion": "La obstrucción se estudia con ecografía; el contraste no aporta y suma riesgo." },
+        { "texto": "Sospechar nefritis aguda y discutir con nefrología", "explicacion": "Correcta. Hematuria y proteinuria sin ITU ni trauma por sonda en una LRA sin causa obvia obligan a pensar en nefritis y derivar." },
+        { "texto": "Pedir eosinófilos urinarios antes de derivar", "explicacion": "No cambia la conducta: el hallazgo ya obliga a discutir con nefrología, que debe ocurrir dentro de 24 h." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendaciones 1.4.2, 1.4.3 y 1.5.15",
+        "respaldo": "Se hace tira reactiva de orina a toda persona con LRA. Si no hay causa obvia y la tira muestra hematuria y proteinuria sin ITU ni trauma por sonda, hay que pensar en nefritis aguda y derivar a nefrología; las causas que pueden requerir tratamiento específico se discuten con nefrología dentro de 24 h.",
+        "cita": "Think about a diagnosis of acute nephritis and referral to the nephrology team",
+        "enlace": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+      },
+      "puntoClave": "LRA con hematuria + proteinuria sin ITU ni sonda: pensar en nefritis y derivar a nefrología."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 72 años, diabético usuario de metformina y enalapril, con ERC conocida. El oncólogo solicita TC de tórax y abdomen con contraste EV para etapificar un cáncer de colon; el examen es electivo. Euvolémico, PA 132/78 mmHg, sin insuficiencia cardíaca. Creatinina 2,6 mg/dL (eGFR 24 mL/min/1,73 m²), estable hace 6 meses. No está en diálisis. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Realizar la TC sin profilaxis, porque el riesgo es sobreestimado", "explicacion": "El riesgo está sobreestimado en general, pero con eGFR <30 la profilaxis está indicada." },
+        { "texto": "Suspender metformina y dar suero fisiológico EV antes y después", "explicacion": "Correcta. Con eGFR <30 sin diálisis corresponde profilaxis con suero fisiológico EV, y la metformina se suspende con eGFR <30." },
+        { "texto": "Dar N-acetilcisteína oral y realizar la TC sin hidratación EV", "explicacion": "ACR-NKF no recomienda N-acetilcisteína y no la acepta como reemplazo de la expansión con suero fisiológico." },
+        { "texto": "Programar hemodiálisis inmediatamente después del contraste", "explicacion": "La diálisis no se inicia ni se modifica solo por la administración de contraste." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "acrnkf2020",
+        "seccion": "Profilaxis; Metformina; Diálisis y contraste",
+        "respaldo": "Con LRA o eGFR <30 en pacientes sin diálisis está indicada la profilaxis con suero fisiológico isotónico, que es el método preferido; la N-acetilcisteína no se recomienda; la metformina se suspende con eGFR <30, y la TRR no se inicia ni se modifica por el contraste.",
+        "cita": "When prophylaxis is indicated, isotonic volume expansion with normal saline is the preferred method.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525144/"
+      },
+      "puntoClave": "TC electiva con eGFR <30: suero fisiológico EV pre y post, suspender metformina; no NAC ni diálisis."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 64 años hospitalizado en sala por shock séptico de foco urinario, ya sin vasopresores. Cursa LRA etapa 3, oligúrica, al quinto día. Refiere dolor torácico que mejora al sentarse; se ausculta frote pericárdico. Euvolémico, sin crépitos. BUN 128 mg/dL, creatinina 6,4 mg/dL, K 5,3 mEq/L, HCO3 19 mEq/L. ECG con supradesnivel difuso del ST. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Furosemida en dosis alta y control de creatinina en 24 h", "explicacion": "No hay sobrecarga que manejar, y los diuréticos no tratan la LRA ni sus complicaciones urémicas." },
+        { "texto": "Bicarbonato de sodio EV y reevaluar en 12 h", "explicacion": "La acidosis es leve; la indicación de TRR aquí es la pericarditis urémica." },
+        { "texto": "AINE y colchicina como en pericarditis viral", "explicacion": "Es una complicación urémica, que se trata con TRR; los AINE además son nefrotóxicos." },
+        { "texto": "Iniciar terapia de reemplazo renal de urgencia", "explicacion": "Correcta. La pericarditis urémica es una complicación de la uremia e indica TRR de urgencia." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2012",
+        "seccion": "Recomendación 5.1.1 (rationale) y Tabla 17",
+        "respaldo": "Aunque no hay ensayos clínicos, se acepta que los pacientes con hiperkalemia grave, acidosis grave, edema pulmonar y complicaciones urémicas (pericarditis, sangrado) deben dializarse de emergencia. NICE agrega que se deriva de inmediato a TRR ante síntomas o complicaciones de la uremia.",
+        "cita": "it is widely accepted that patients with severe hyperkalemia, severe acidosis, pulmonary edema, and uremic complications should be dialyzed emergently",
+        "enlace": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=92"
+      },
+      "puntoClave": "Pericarditis o encefalopatía urémica en LRA: TRR de urgencia."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 78 años, derivado desde el consultorio por creatinina de 3,1 mg/dL (basal de 1,0 hace 2 meses). Refiere chorro débil, goteo terminal y nicturia de varios meses. No usa AINE ni IECA. Afebril, PA 148/84 mmHg, globo vesical dudoso por obesidad. Orina completa sin leucocitos ni nitritos, sin hematuria. ¿Qué examen corresponde solicitar?",
+      "alternativas": [
+        { "texto": "Ecografía renal y vesical dentro de 24 h", "explicacion": "Correcta. LRA sin causa identificada y con riesgo de obstrucción: ecografía urgente de la vía urinaria dentro de 24 h." },
+        { "texto": "TC de abdomen y pelvis con contraste EV", "explicacion": "La obstrucción se estudia con ecografía; el contraste no aporta y suma riesgo en LRA." },
+        { "texto": "Biopsia renal percutánea", "explicacion": "Sin sedimento activo y con sospecha de obstrucción, la biopsia no es el primer paso." },
+        { "texto": "Eosinófilos urinarios", "explicacion": "No hay fármacos sospechosos de nefritis intersticial, y el examen no descarta ni confirma obstrucción." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendación 1.4.6",
+        "respaldo": "Cuando no hay causa identificada de la LRA o hay riesgo de obstrucción urinaria, se ofrece ecografía urgente de la vía urinaria, realizada dentro de 24 h de la evaluación.",
+        "cita": "offer urgent ultrasound of the urinary tract (to be performed within 24 hours of assessment)",
+        "enlace": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+      },
+      "puntoClave": "LRA sin causa clara o con riesgo de obstrucción: ecografía de vía urinaria en <24 h."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 69 años hospitalizada por pielonefritis. Creatinina basal 1,4 mg/dL; a las 72 h, 4,1 mg/dL. Diuresis de 0,4 mL/kg/h durante las últimas 8 h. Sin terapia de reemplazo renal. Según KDIGO, la etapa de la lesión renal aguda es:",
+      "alternativas": [
+        { "texto": "Etapa 1, por el criterio de diuresis", "explicacion": "La diuresis da etapa 1, pero se asigna la etapa más alta que alcance cualquiera de los criterios." },
+        { "texto": "Etapa 2, porque la creatinina subió 2,9 veces", "explicacion": "La razón es 2,9 veces, pero la creatinina llegó a ≥4,0 mg/dL, lo que por sí solo es etapa 3." },
+        { "texto": "Etapa 3, porque la creatinina llegó a 4,1 mg/dL", "explicacion": "Correcta. Una creatinina ≥4,0 mg/dL en un paciente que cumple la definición de LRA es etapa 3, y se asigna la etapa más alta." },
+        { "texto": "No se puede etapificar sin creatinina de 7 días", "explicacion": "El basal es conocido y el alza ocurrió en 72 h: se puede etapificar." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigo2012",
+        "seccion": "Recomendación 2.1.2 y Tabla 2 (capítulo 2.1)",
+        "respaldo": "La etapa 3 incluye creatinina 3,0 veces el basal, creatinina ≥4,0 mg/dL o inicio de TRR. Cuando creatinina y diuresis dan etapas distintas, se asigna la que da la etapa más alta.",
+        "cita": "the criteria that give them the highest stage. Thus when creatinine and urine output map to different stages",
+        "enlace": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=23"
+      },
+      "puntoClave": "Creatinina ≥4,0 mg/dL en una LRA es etapa 3; con criterios discordantes manda la etapa más alta."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "nefro-lesion-renal-aguda-e01",
+      "tipo": "vf",
+      "afirmacion": "Según KDIGO, la dopamina en dosis baja no debe usarse para prevenir ni para tratar la lesión renal aguda.",
+      "verdadero": true,
+      "explicacion": "Es una recomendación fuerte con evidencia alta (1A); NICE dice lo mismo.",
+      "fuente": {
+        "ref": "kdigo2012",
+        "seccion": "Recomendación 3.5.1",
+        "respaldo": "KDIGO recomienda no usar dopamina en dosis baja para prevenir o tratar la LRA (1A).",
+        "cita": "We recommend not using low-dose dopamine to prevent or treat AKI.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=12"
+      },
+      "puntoClave": "Dopamina en dosis baja: sin rol en LRA (1A)."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-e02",
+      "tipo": "vf",
+      "afirmacion": "KDIGO recomienda furosemida en pacientes de alto riesgo para prevenir la lesión renal aguda.",
+      "verdadero": false,
+      "explicacion": "Es al revés: KDIGO recomienda no usar diuréticos para prevenir la LRA (1B).",
+      "fuente": {
+        "ref": "kdigo2012",
+        "seccion": "Recomendación 3.4.1",
+        "respaldo": "KDIGO recomienda no usar diuréticos para prevenir la LRA (1B).",
+        "cita": "We recommend not using diuretics to prevent AKI.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=12"
+      },
+      "puntoClave": "Los diuréticos no previenen la LRA."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-e03",
+      "tipo": "vf",
+      "afirmacion": "Según ACR-NKF, tener un riñón único no debe influir por sí solo en la decisión sobre el riesgo de nefropatía por contraste.",
+      "verdadero": true,
+      "explicacion": "El riesgo se define por la eGFR y la presencia de LRA, no por el número de riñones.",
+      "fuente": {
+        "ref": "acrnkf2020",
+        "seccion": "¿Riñón único aumenta el riesgo?",
+        "respaldo": "Los pacientes con riñón único se manejan igual que los con dos riñones: el riesgo se determina por la eGFR y la situación clínica (LRA).",
+        "cita": "The presence of a solitary functioning kidney should not influence decision making regarding the risk of CA-AKI or CI-AKI.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525144/"
+      },
+      "puntoClave": "Contraste: el riesgo lo define la eGFR (y la LRA), no el riñón único."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-e04",
+      "tipo": "vf",
+      "afirmacion": "Según NICE, la nefrostomía o el stent para una obstrucción urinaria alta con LRA debe realizarse dentro de 48 h del diagnóstico.",
+      "verdadero": false,
+      "explicacion": "El plazo es lo antes posible y dentro de 12 h del diagnóstico.",
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendación 1.5.2",
+        "respaldo": "Cuando se usa nefrostomía o stent para tratar una obstrucción alta en LRA, se realiza lo antes posible y dentro de 12 h del diagnóstico.",
+        "cita": "carry it out as soon as possible and within 12 hours of diagnosis",
+        "enlace": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+      },
+      "puntoClave": "Desobstrucción alta en LRA: dentro de 12 h."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-e05",
+      "tipo": "cifra",
+      "texto": "Según ACR-NKF 2020, la profilaxis con suero fisiológico antes de contraste EV está indicada con LRA o eGFR menor de ___ mL/min/1,73 m² en pacientes sin diálisis.",
+      "correcta": "30",
+      "distractores": ["45", "60", "15"],
+      "explicacion": "Con eGFR 30-44 solo se considera en alto riesgo individual; KDIGO 2012 usaba un umbral más alto.",
+      "fuente": {
+        "ref": "acrnkf2020",
+        "seccion": "Profilaxis (recomendación 9)",
+        "respaldo": "La profilaxis con suero fisiológico EV está indicada en pacientes sin diálisis con LRA o eGFR <30; con eGFR 30-44 puede considerarse en alto riesgo individual.",
+        "cita": "Prophylaxis is indicated for patients who have AKI or an eGFR less than 30",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7525144/"
+      },
+      "puntoClave": "Umbral de profilaxis para contraste EV: eGFR <30 o LRA."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-e06",
+      "tipo": "cifra",
+      "texto": "KDIGO recomienda reevaluar al paciente ___ meses después de una LRA para buscar resolución, ERC nueva o empeoramiento de una ERC previa.",
+      "correcta": "3",
+      "distractores": ["1", "6", "12"],
+      "explicacion": "La LRA es factor de riesgo de ERC; a los 3 meses se define si quedó daño crónico.",
+      "fuente": {
+        "ref": "kdigo2012",
+        "seccion": "Recomendación 2.3.4",
+        "respaldo": "Evaluar a los pacientes 3 meses después de la LRA por resolución, aparición o empeoramiento de ERC; si no tienen ERC, considerarlos de mayor riesgo.",
+        "cita": "Evaluate patients 3 months after AKI for resolution, new onset, or worsening of pre-existing CKD.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=11"
+      },
+      "puntoClave": "Control post LRA a los 3 meses."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-e07",
+      "tipo": "cifra",
+      "texto": "Definición KDIGO de LRA por diuresis: menos de ___ mL/kg/h durante 6 horas.",
+      "correcta": "0,5",
+      "distractores": ["0,3", "1,0", "0,8"],
+      "explicacion": "El umbral de 0,3 mL/kg/h por ≥24 h corresponde a la etapa 3.",
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendación 1.3.1",
+        "respaldo": "La LRA se detecta, entre otros criterios, por una diuresis menor de 0,5 mL/kg/h por más de 6 h en adultos.",
+        "cita": "a fall in urine output to less than 0.5 ml/kg/hour for more than 6 hours in adults",
+        "enlace": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+      },
+      "puntoClave": "Oliguria que define LRA: <0,5 mL/kg/h por 6 h."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con la conducta que indica NICE.",
+      "pares": [
+        ["Sospecha de pionefrosis", "Ecografía dentro de 6 h"],
+        ["LRA sin causa identificada", "Ecografía dentro de 24 h"],
+        ["Causa de LRA ya identificada", "Sin ecografía de rutina"],
+        ["Obstrucción alta que requiere nefrostomía", "Desobstruir dentro de 12 h"]
+      ],
+      "explicacion": "La urgencia de la imagen depende del riesgo: infección más obstrucción es lo más urgente.",
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendaciones 1.4.4-1.4.6 y 1.5.2",
+        "respaldo": "Ecografía inmediata (en 6 h) si se sospecha pionefrosis; urgente (en 24 h) si no hay causa o hay riesgo de obstrucción; no de rutina si la causa está identificada; nefrostomía o stent dentro de 12 h.",
+        "cita": "offer immediate ultrasound of the urinary tract (to be performed within 6 hours of assessment)",
+        "enlace": "https://www.nice.org.uk/guidance/ng148/chapter/Recommendations"
+      },
+      "puntoClave": "Pionefrosis: eco en 6 h; LRA sin causa: eco en 24 h; desobstrucción en 12 h."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada hallazgo, en un paciente con creatinina basal conocida, con su clasificación KDIGO.",
+      "pares": [
+        ["Creatinina 1,5-1,9 veces el basal", "Etapa 1"],
+        ["Diuresis <0,5 mL/kg/h por ≥12 h", "Etapa 2"],
+        ["Anuria por ≥12 h", "Etapa 3"],
+        ["Diuresis <0,5 mL/kg/h por 4 h", "No cumple criterio de LRA"]
+      ],
+      "explicacion": "El criterio de diuresis exige <0,5 mL/kg/h por al menos 6 h; con menos horas no define LRA. Si creatinina y diuresis dan etapas distintas, se asigna la más alta.",
+      "fuente": {
+        "ref": "kdigo2012",
+        "seccion": "Recomendaciones 2.1.1 y 2.1.2 (Tabla 2)",
+        "respaldo": "LRA por diuresis: <0,5 mL/kg/h por 6 h. Etapa 1: 1,5-1,9 veces o +0,3 mg/dL, diuresis <0,5 por 6-12 h; etapa 2: 2,0-2,9 veces, diuresis <0,5 por ≥12 h; etapa 3: 3 veces, ≥4,0 mg/dL o TRR, diuresis <0,3 por ≥24 h o anuria ≥12 h.",
+        "cita": "AKI is staged for severity according to the following criteria (Table 2).",
+        "enlace": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=11"
+      },
+      "puntoClave": "Anuria ≥12 h o diuresis <0,3 por ≥24 h = etapa 3."
+    },
+    {
+      "id": "nefro-lesion-renal-aguda-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena las venas para el catéter de diálisis en LRA, de primera a última elección según KDIGO.",
+      "pasos": [
+        "Yugular interna derecha",
+        "Femoral",
+        "Yugular interna izquierda",
+        "Subclavia del lado dominante"
+      ],
+      "explicacion": "La subclavia queda al final por el riesgo de estenosis venosa que compromete futuros accesos.",
+      "fuente": {
+        "ref": "kdigo2012",
+        "seccion": "Recomendación 5.4.2",
+        "respaldo": "Primera elección yugular derecha; segunda femoral; tercera yugular izquierda; última subclavia, de preferencia del lado dominante.",
+        "cita": "When choosing a vein for insertion of a dialysis catheter in patients with AKI, consider these preferences",
+        "enlace": "https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf#page=15"
+      },
+      "puntoClave": "Acceso en LRA: yugular derecha primero, subclavia al último."
+    }
+  ],
+  "tarjetas": [
+    { "id": "nefro-lesion-renal-aguda-t01", "frente": "¿Criterios de etapa 3 de LRA por creatinina?", "reverso": "3 veces el basal, o creatinina ≥4,0 mg/dL, o inicio de TRR (KDIGO).", "ref": "kdigo2012" },
+    { "id": "nefro-lesion-renal-aguda-t02", "frente": "¿Criterios de etapa 3 por diuresis?", "reverso": "<0,3 mL/kg/h por ≥24 h o anuria por ≥12 h.", "ref": "kdigo2012" },
+    { "id": "nefro-lesion-renal-aguda-t03", "frente": "¿Tres grupos de causas de LRA que exigen diagnóstico inmediato?", "reverso": "Hipoperfusión renal; GN aguda, vasculitis, nefritis intersticial o MAT; obstrucción urinaria.", "ref": "kdigo2012" },
+    { "id": "nefro-lesion-renal-aguda-t04", "frente": "¿Indicaciones de diálisis de urgencia en LRA?", "reverso": "Hiperkalemia, acidosis metabólica, uremia complicada (pericarditis, encefalopatía), sobrecarga o edema pulmonar refractarios.", "ref": "nice2024" },
+    { "id": "nefro-lesion-renal-aguda-t05", "frente": "¿Profilaxis preferida para contraste EV en riesgo?", "reverso": "Suero fisiológico EV, desde 1 h antes hasta 3-12 h después (ACR-NKF).", "ref": "acrnkf2020" },
+    { "id": "nefro-lesion-renal-aguda-t06", "frente": "¿Qué fármacos considerar suspender con diarrea, vómitos o sepsis?", "reverso": "IECA y ARA II, en forma transitoria hasta que el paciente se estabilice (NICE).", "ref": "nice2024" },
+    { "id": "nefro-lesion-renal-aguda-t07", "frente": "¿Desde qué etapa KDIGO se considera TRR e ingreso a UCI?", "reverso": "Desde la etapa 2, junto con ajustar la dosis de fármacos.", "ref": "kdigo2012" },
+    { "id": "nefro-lesion-renal-aguda-t08", "frente": "¿La acidosis metabólica de la LRA suele requerir diálisis?", "reverso": "Rara vez: suele corregirse con bicarbonato si no hay sobrecarga ni uremia.", "ref": "kdigo2012" }
+  ]
+}

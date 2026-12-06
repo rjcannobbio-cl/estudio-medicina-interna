@@ -1,0 +1,543 @@
+{
+  "id": "nefro-sindrome-nefrotico",
+  "especialidad": "Nefrología",
+  "tema": "Síndrome nefrótico (cambios mínimos y GEFS)",
+  "orden": 7,
+  "fuentes": [
+    {
+      "id": "kdigo2021",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases (Kidney Int 2021;100(4S):S1-S276), capítulos 1, 5 y 6 (vigentes; las actualizaciones 2024-2025 cambiaron otros capítulos)",
+      "anio": 2021,
+      "url": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf"
+    },
+    {
+      "id": "nad-sindromes",
+      "sociedad": "Sociedad Española de Nefrología (Nefrología al Día)",
+      "guia": "Síndromes clínicos en nefrología (capítulo de Nefrología al Día, actualizado 2020)",
+      "anio": 2020,
+      "url": "https://nefrologiaaldia.org/articulo/sindromes-clinicos-en-nefrologia/"
+    },
+    {
+      "id": "nad-ncm",
+      "sociedad": "Sociedad Española de Nefrología (Nefrología al Día)",
+      "guia": "Nefropatía por cambios mínimos (capítulo de Nefrología al Día, actualizado 2022)",
+      "anio": 2022,
+      "url": "https://nefrologiaaldia.org/articulo/nefropatia-por-cambios-minimos/"
+    },
+    {
+      "id": "nad-gesf",
+      "sociedad": "Sociedad Española de Nefrología (Nefrología al Día)",
+      "guia": "Síndrome nefrótico por glomeruloesclerosis focal y segmentaria (caso comentado de Nefrología al Día, actualizado 2022, basado en KDIGO 2021)",
+      "anio": 2022,
+      "url": "https://nefrologiaaldia.org/articulo/sindrome-nefrotico-por-glomeruloesclerosis-focal-y-segmentaria/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El síndrome nefrótico (SN) es la expresión de una barrera de filtración glomerular dañada, casi siempre a nivel del podocito. Cambios mínimos y GEFS son podocitopatías sin depósitos de inmunocomplejos: en cambios mínimos la microscopía óptica es normal y la electrónica muestra fusión extensa de pedicelos; la evidencia apunta a una desregulación de linfocitos T, y la respuesta a rituximab sugiere un rol de los linfocitos B. La GEFS primaria se atribuye a un factor circulante de permeabilidad aún no identificado (recurre rápido en el injerto y responde a plasmaféresis); la secundaria es adaptativa (hipertensión glomerular por obesidad o menos nefronas) o por virus y fármacos, y la genética por mutaciones de proteínas del podocito o de la membrana basal. La pérdida urinaria de albúmina lleva a hipoalbuminemia, edema (con retención renal intrínseca de sodio) e hiperlipidemia; la de inmunoglobulinas favorece infecciones, y la de antitrombina III, la trombosis.",
+      "esquema": [
+        "Daño del podocito: cambios mínimos (factor circulante, linfocitos T y B), GEFS primaria (factor de permeabilidad), GEFS secundaria (hiperfiltración, virus, fármacos) o genética",
+        "Proteinuria >3,5 g/d con hipoalbuminemia <3,0 g/dL",
+        "Edema, dislipidemia y lipiduria, infecciones, trombosis venosa (TVP, vena renal) e IRA"
+      ],
+      "fuente": ["kdigo2021", "nad-sindromes", "nad-ncm"],
+      "seccion": "KDIGO capítulos 1.4, 5 y 6 (Definiciones); NaD Síndromes clínicos (Manifestaciones del SN)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Definición (KDIGO): proteinuria >3,5 g/d más albúmina plasmática <3,0 g/dL, a menudo con dislipidemia y edema. NaD acepta también un índice proteína/creatinina >3 g/g; la lipiduria se ve como cilindros grasos en el sedimento.",
+        "Cambios mínimos causa el 10-25% del SN del adulto. Se presenta como SN brusco con edema intenso; en el adulto puede haber microhematuria, HTA e IRA (más en mayores).",
+        "Biopsia renal: obligatoria en el adulto con SN cuando la causa no es evidente. Excepciones clásicas: diabetes sin sospecha de otra nefropatía, amiloidosis ya demostrada en otro tejido, y membranosa con anti-PLA2R positivo.",
+        "Cambios mínimos solo se diagnostica con biopsia: microscopía óptica normal, inmunofluorescencia negativa o con C3/IgM tenue, y fusión extensa de pedicelos sin depósitos en la electrónica. Una muestra pequeña puede omitir lesiones de GEFS.",
+        "GEFS primaria: lesión de GEFS en la microscopía óptica, fusión difusa de pedicelos en la electrónica y SN clínico (típicamente de inicio brusco), sin otra causa identificable.",
+        "GEFS sin SN (proteinuria de rango nefrótico con albúmina >3,0 g/dL, o proteinuria <3,5 g/d) obliga a buscar causa secundaria. Si no se encuentra causa genética ni secundaria y no hay SN ni fusión difusa, es GEFS de causa indeterminada.",
+        "Causas de GEFS secundaria: virus (VIH; probable CMV), fármacos (anticalcineurínicos, inhibidores de mTOR, antraciclinas, litio, interferón, esteroides anabolizantes, AINE, heroína), menos nefronas (reflujo, displasia, edad) o número normal con hiperfiltración (obesidad, diabetes, nefroesclerosis).",
+        "Estudio genético en casos seleccionados: historia familiar o rasgos sindromáticos, corticorresistencia, planificación de trasplante y evaluación de donante vivo emparentado."
+      ],
+      "fuente": ["kdigo2021", "nad-sindromes", "nad-ncm"],
+      "seccion": "KDIGO 1.1, Prácticas 5.1.1, 6.1.1.1 y 6.1.2.1, Figuras 2, 51-53; NaD Síndromes clínicos (Evaluación)"
+    },
+    "estudio": {
+      "puntos": [
+        "Antes de inmunosuprimir: tamizaje de tuberculosis, VHB, VHC, VIH y sífilis según contexto; los corticoides, la ciclofosfamida y el rituximab pueden reactivar gravemente el VHB.",
+        "Las ecuaciones basadas en creatinina sobreestiman la VFG real en el SN con hipoalbuminemia (hasta 50% o más con depuración de creatinina).",
+        "La albúmina medida con verde de bromocresol da valores más altos que con púrpura de bromocresol o inmunoensayo (2,5 equivale a ~2,0 g/dL y 3,2 a ~3,0 g/dL); importa al aplicar umbrales de anticoagulación."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Proteinuria de 24 h (o índice proteína/creatinina)", ">3,5 g/d; la de 24 h se pide al iniciar o intensificar inmunosupresión"],
+          ["Albúmina plasmática", "<3,0 g/dL define SN; <2,0-2,5 g/dL activa la evaluación de anticoagulación profiláctica"],
+          ["Perfil lipídico", "Hiperlipidemia persistente: estatina como primera línea"],
+          ["Creatinina y VFG (CKD-EPI)", "IRA asociada; recordar que sobreestima la VFG con hipoalbuminemia"],
+          ["Sedimento urinario", "Hematuria dismórfica o cilindros hemáticos (orientan a otra glomerulopatía); cilindros grasos"],
+          ["Estudio etiológico", "Glicemia, ANA, anti-DNA, complemento, crioglobulinas, función tiroidea, electroforesis de proteínas, VHB, VHC, VIH; anti-PLA2R"],
+          ["Biopsia renal", "Cambios mínimos vs GEFS (primaria, secundaria o indeterminada) vs membranosa u otras"]
+        ]
+      },
+      "fuente": ["kdigo2021", "nad-sindromes"],
+      "seccion": "KDIGO Prácticas 1.2.1, 1.2.9, 1.8.2, Figuras 5, 6 y 13; NaD Síndromes clínicos (Evaluación)"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Edema: restringir sodio a <2,0 g/d; diurético de asa como primera línea, de preferencia dos veces al día y titulado hasta diuresis significativa. Si hay resistencia, agregar tiazida, amilorida o espironolactona, pasar a asa EV y, en el resistente al diurético EV máximo con albúmina <2,0 g/dL, considerar albúmina EV con el asa. La restricción hídrica no suele ser necesaria (salvo hiponatremia).",
+        "Antiproteinúrico: IECA o ARA II titulado a la dosis máxima tolerada. No suspender por un alza de creatinina moderada y estable (hasta 30%). No iniciarlos en el SN de inicio brusco (pueden causar IRA, sobre todo en cambios mínimos); se puede diferir en podocitopatías que se espera respondan rápido a inmunosupresión.",
+        "Lípidos: estatina como primera línea en la hiperlipidemia persistente (cuidado con miopatía si se combina con anticalcineurínico).",
+        "Trombosis: anticoagulación plena por 6-12 meses o mientras dure el SN si hay un evento. Profilaxis si albúmina <2,0-2,5 g/dL más un factor adicional (proteinuria >10 g/d, IMC >35, trombofilia, IC NYHA III-IV, cirugía reciente, inmovilización) y bajo riesgo de sangrado. Heparinas y warfarina (INR 2-3) son los fármacos de elección; los anticoagulantes orales directos no están estudiados en SN.",
+        "Infecciones: vacuna antineumocócica, influenza (paciente y convivientes) y herpes zóster recombinante; cotrimoxazol profiláctico con prednisona en dosis alta, rituximab o ciclofosfamida.",
+        "Cambios mínimos, primer episodio: prednisona 1 mg/kg/d (máx. 80 mg) o 2 mg/kg en días alternos (máx. 120 mg), mínimo 4 semanas y máximo 16. Iniciar el descenso 2 semanas después de la remisión completa, para ~24 semanas totales. Si los corticoides están contraindicados: ciclofosfamida, anticalcineurínico o micofenolato con corticoide en dosis reducida.",
+        "Cambios mínimos con recaídas: las infrecuentes, con corticoides. Recaídas frecuentes o corticodependencia: ciclofosfamida si no la ha recibido y no hay preferencia en contra; si ya la recibió o quiere evitarla, rituximab, anticalcineurínico o micofenolato.",
+        "GEFS primaria: prednisona en las mismas dosis que cambios mínimos, mínimo 4 semanas y hasta remisión completa o máximo 16 semanas; quien responde recibe corticoides por 6 meses en total. Si hay contraindicación, anticalcineurínico de inicio.",
+        "GEFS primaria corticorresistente: ciclosporina (3-5 mg/kg/d) o tacrolimus (0,05-0,1 mg/kg/d) por ≥6 meses; si responde, mantener ≥12 meses. Resistencia o intolerancia: derivar a centro especializado (rebiopsia, otras terapias, ensayos).",
+        "GEFS secundaria o de causa indeterminada: sin inmunosupresión. Soporte (bloqueo SRAA, control de PA, sal) y tratar la causa."
+      ],
+      "algoritmo": [
+        { "paso": "Confirmar SN (proteinuria >3,5 g/d, albúmina <3,0 g/dL) e iniciar soporte: sodio <2 g/d, diurético de asa, estatina y anticoagulación según albúmina y riesgo" },
+        { "si": "Causa evidente (diabetes sin sospecha de otra nefropatía, amiloidosis demostrada) o anti-PLA2R positivo", "entonces": "Manejar sin biopsia según la causa", "sino": "Biopsia renal" },
+        { "si": "Cambios mínimos", "entonces": "Prednisona 1 mg/kg/d (máx. 80 mg), 4 a 16 semanas; descenso desde 2 semanas tras la remisión completa", "sino": "Evaluar GEFS" },
+        { "si": "GEFS con SN y fusión difusa de pedicelos (primaria)", "entonces": "Prednisona en dosis alta hasta remisión o 16 semanas; 6 meses en total si responde", "sino": "Buscar causa secundaria o genética; solo soporte, sin inmunosupresión" },
+        { "si": "Sin remisión tras 16 semanas de prednisona (corticorresistente)", "entonces": "GEFS: ciclosporina o tacrolimus ≥6 meses. Cambios mínimos: considerar rebiopsia (lesiones de GEFS)", "sino": "Seguir según recaídas" },
+        { "paso": "Recaídas frecuentes o corticodependencia: ciclofosfamida si no la recibió; si no, rituximab, anticalcineurínico o micofenolato" }
+      ],
+      "fuente": ["kdigo2021", "nad-gesf"],
+      "seccion": "KDIGO Figuras 7, 8, 10, 11, 12, 44-47, 54 y 55; Recomendaciones 5.3.1, 5.3.1.1, 6.2.2.1 y 6.3.1.1; Prácticas 1.8.1-1.8.4, 6.2.1.1"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Definiciones (KDIGO, cambios mínimos y GEFS): remisión completa con proteinuria <0,3 g/d, creatinina estable y albúmina >3,5 g/dL; remisión parcial con proteinuria 0,3-3,5 g/d y caída >50%; recaída con proteinuria >3,5 g/d tras remisión completa.",
+        "Corticorresistencia: proteinuria >3,5 g/d con caída <50% pese a prednisona 1 mg/kg/d o 2 mg/kg en días alternos por >16 semanas. Recaídas frecuentes: ≥2 en 6 meses (o ≥4 en 12 meses). Corticodependencia: recaída durante el tratamiento o dentro de 2 semanas de terminarlo.",
+        "En cambios mínimos del adulto, solo ~50% responde a las 4 semanas y otro 10-25% lo hace hacia las 16 semanas. Un 10-20% es corticorresistente; en la rebiopsia aparecen lesiones de GEFS con peor pronóstico.",
+        "Con IECA/ARA II controlar creatinina y potasio con frecuencia; suspender temporalmente en situaciones de depleción de volumen.",
+        "Con anticalcineurínico: titular según proteinuria y creatinina; reducir la dosis si la creatinina sube >30% del basal y suspender si no baja tras reducirla.",
+        "Pronóstico de GEFS: con SN, sobrevida renal a 10 años de 57% vs 92% con menor proteinuria; la remisión inducida por tratamiento mejora la sobrevida renal.",
+        "La GEFS primaria recurre con frecuencia tras el trasplante (32% en una serie, a una mediana de 1,5 meses); las formas genéticas recurren muy poco.",
+        "Una caída ≥40% de la VFG en 2-3 años se usa como marcador sustituto de falla renal."
+      ],
+      "fuente": "kdigo2021",
+      "seccion": "KDIGO Figuras 46, 50 y 54; Prácticas 1.5.5, 1.9.2, 5.2.1, 5.3.2; secciones 6.1.2 y 6.2.2"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "nefro-sindrome-nefrotico-01",
+      "enunciado": "Según KDIGO 2021, ¿qué combinación define el síndrome nefrótico en el adulto?",
+      "alternativas": [
+        { "texto": "Proteinuria >3,5 g/d y albúmina plasmática <3,0 g/dL", "explicacion": "Correcta. La dislipidemia y el edema acompañan a menudo, pero no son obligatorios para la definición." },
+        { "texto": "Proteinuria >3,5 g/d, edema y colesterol total >300 mg/dL", "explicacion": "La dislipidemia es frecuente, pero no forma parte obligatoria de la definición; falta la hipoalbuminemia." },
+        { "texto": "Proteinuria >1 g/d con hematuria dismórfica e HTA", "explicacion": "Describe un patrón nefrítico, no nefrótico." },
+        { "texto": "Proteinuria >3,5 g/d, aunque la albúmina sea normal", "explicacion": "Proteinuria de rango nefrótico sin hipoalbuminemia no es SN; en GEFS obliga a buscar causa secundaria." },
+        { "texto": "Albúmina <2,5 g/dL con edema, sea cual sea la proteinuria", "explicacion": "La hipoalbuminemia con edema tiene otras causas (cirrosis, desnutrición); el SN exige proteinuria >3,5 g/d." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Capítulo 6, Definiciones (GEFS primaria)",
+        "respaldo": "La guía define el SN como proteinuria >3,5 g/d más hipoalbuminemia (<30 g/L), acompañada a menudo, pero no necesariamente, de dislipidemia y edema.",
+        "cita": "plus hypoalbuminemia (<30 g/l), often, but not necessarily accompanied by dyslipidemia and edema",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=166"
+      },
+      "puntoClave": "SN = proteinuria >3,5 g/d + albúmina <3,0 g/dL; edema y dislipidemia son frecuentes pero no obligatorios."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-02",
+      "enunciado": "Hombre de 34 años con síndrome nefrótico de inicio brusco. Biopsia renal: microscopía óptica sin lesiones glomerulares, inmunofluorescencia con C3 tenue y microscopía electrónica con fusión extensa de pedicelos sin depósitos electrondensos. ¿Cuál es el diagnóstico?",
+      "alternativas": [
+        { "texto": "Nefropatía membranosa en estadio I", "explicacion": "En la membranosa precoz la óptica puede ser normal, pero la inmunofluorescencia muestra IgG y C3 granular y la electrónica, depósitos subepiteliales." },
+        { "texto": "GEFS primaria", "explicacion": "La GEFS requiere lesiones de esclerosis segmentaria en la óptica; la fusión de pedicelos sola no la distingue." },
+        { "texto": "Glomerulonefritis membranoproliferativa", "explicacion": "Muestra proliferación y depósitos con complemento; no calza con una óptica normal." },
+        { "texto": "Nefropatía por IgA", "explicacion": "Tiene depósitos mesangiales de IgA en la inmunofluorescencia y suele presentarse con hematuria." },
+        { "texto": "Enfermedad de cambios mínimos", "explicacion": "Correcta. Óptica normal, inmunofluorescencia negativa o con C3/IgM tenue y fusión extensa de pedicelos sin depósitos son diagnósticos." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Práctica 5.1.1",
+        "respaldo": "En cambios mínimos la óptica no muestra lesiones o solo prominencia mesangial mínima; la inmunofluorescencia es negativa o con C3/IgM de baja intensidad, y la electrónica muestra fusión extensa de pedicelos sin depósitos electrondensos.",
+        "cita": "Immunofluorescence microscopy is negative or shows low-intensity staining for C3 and/or IgM",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=158"
+      },
+      "puntoClave": "Cambios mínimos: óptica normal, IF negativa (o C3/IgM tenue), fusión extensa de pedicelos sin depósitos."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-03",
+      "enunciado": "Mujer de 41 años, 70 kg, con cambios mínimos confirmado por biopsia y sin contraindicación a corticoides. Según KDIGO 2021, ¿cuál es el esquema inicial adecuado?",
+      "alternativas": [
+        { "texto": "Prednisona 1 mg/kg/d (máx. 80 mg) por 8 semanas fijas y suspensión brusca", "explicacion": "La duración se ajusta a la remisión (4 a 16 semanas) y luego se desciende en forma gradual." },
+        { "texto": "Prednisona 70 mg/d al menos 4 semanas y hasta la remisión (máx. 16)", "explicacion": "Correcta. 1 mg/kg/d (máx. 80 mg), al menos 4 semanas y no más de 16 semanas de dosis alta." },
+        { "texto": "Prednisona 0,5 mg/kg/d por 6 meses sin dosis de ataque", "explicacion": "La dosis reducida solo se usa asociada a micofenolato cuando hay contraindicación a corticoides." },
+        { "texto": "Rituximab 375 mg/m² semanal por 4 dosis como primera línea", "explicacion": "Rituximab se reserva para recaídas frecuentes o corticodependencia, o como opción si los corticoides están contraindicados." },
+        { "texto": "Prednisona 1 mg/kg/d hasta 24 semanas de dosis alta antes de declarar corticorresistencia", "explicacion": "La dosis alta no debe superar 16 semanas; ese es el plazo para definir corticorresistencia." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Recomendación 5.3.1, Práctica 5.3.2 y Figura 45",
+        "respaldo": "Se recomiendan glucocorticoides orales en dosis alta: prednisona 1 mg/kg/d (máx. 80 mg) o 2 mg/kg en días alternos (máx. 120 mg), mínimo 4 semanas y máximo 16 semanas.",
+        "cita": "High-dose glucocorticoid treatment for MCD should be given for no longer than 16 weeks",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=66"
+      },
+      "puntoClave": "Cambios mínimos: prednisona 1 mg/kg/d (máx. 80 mg), mínimo 4 y máximo 16 semanas de dosis alta."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-04",
+      "enunciado": "Hombre de 29 años con cambios mínimos que logró remisión completa con prednisona. Recae 10 días después de terminar el descenso de corticoides. Según las definiciones de KDIGO 2021, ¿cómo se clasifica?",
+      "alternativas": [
+        { "texto": "Corticorresistente", "explicacion": "La corticorresistencia es la falta de respuesta (caída <50%) tras >16 semanas de prednisona; este paciente sí remitió." },
+        { "texto": "Recaída infrecuente", "explicacion": "Por el momento en que recae, cumple la definición de corticodependencia." },
+        { "texto": "Corticodependiente", "explicacion": "Correcta. Corticodependencia es la recaída durante el tratamiento o dentro de 2 semanas de completarlo." },
+        { "texto": "Recaídas frecuentes", "explicacion": "Requiere ≥2 recaídas en 6 meses o ≥4 en 12 meses; aquí hay una sola." },
+        { "texto": "Remisión parcial", "explicacion": "La remisión parcial es una proteinuria de 0,3-3,5 g/d con caída >50%; aquí hubo remisión completa seguida de recaída." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Figura 46",
+        "respaldo": "KDIGO define corticodependencia como la recaída durante el tratamiento con glucocorticoides o dentro de las 2 semanas siguientes a completarlo, y recaídas frecuentes como ≥2 en 6 meses (o ≥4 en 12 meses).",
+        "cita": "Definition of remission, relapse, resistance, and dependence for MCD",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=66"
+      },
+      "puntoClave": "Corticodependencia: recaída con corticoides o dentro de 2 semanas de suspenderlos."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-05",
+      "enunciado": "En un adulto con lesiones de GEFS en la biopsia, ¿qué hallazgo apoya más que se trate de una GEFS primaria?",
+      "alternativas": [
+        { "texto": "Proteinuria de 4 g/d con albúmina de 3,8 g/dL y obesidad mórbida", "explicacion": "Proteinuria nefrótica sin hipoalbuminemia y obesidad orientan a GEFS secundaria adaptativa." },
+        { "texto": "Antecedente de nefropatía por reflujo en la infancia", "explicacion": "La reducción del número de nefronas es causa de GEFS secundaria." },
+        { "texto": "SN de inicio brusco con albúmina de 1,9 g/dL y fusión difusa de pedicelos", "explicacion": "Correcta. La GEFS primaria se presenta típicamente con proteinuria marcada de inicio brusco, SN y fusión difusa de pedicelos." },
+        { "texto": "Uso crónico de litio", "explicacion": "El litio es causa de GEFS secundaria por fármacos." },
+        { "texto": "Varios familiares con enfermedad renal y sordera", "explicacion": "Sugiere una forma genética o sindromática, no primaria." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Sección 6.1.1",
+        "respaldo": "La GEFS primaria se caracteriza por inicio brusco de proteinuria marcada; si el paciente no tiene SN al momento de la biopsia, se debe revisar el diagnóstico y buscar una condición subyacente.",
+        "cita": "Primary FSGS is typically characterized by an abrupt onset of marked proteinuria",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=169"
+      },
+      "puntoClave": "GEFS primaria: SN brusco con hipoalbuminemia y fusión difusa; sin SN, buscar causa secundaria."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-06",
+      "enunciado": "Mujer de 37 años con GEFS primaria que tras 16 semanas de prednisona 1 mg/kg/d mantiene proteinuria de 6 g/d (caída de 20%), VFG 85 mL/min/1,73 m². Según KDIGO 2021, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "Prolongar la prednisona en dosis alta 12 semanas más", "explicacion": "La dosis alta no debe superar 16 semanas; seguir con corticoides solos no se recomienda en la corticorresistencia." },
+        { "texto": "Ciclofosfamida oral por 12 semanas", "explicacion": "No es la recomendación para la GEFS corticorresistente." },
+        { "texto": "Micofenolato en monoterapia", "explicacion": "No es la primera opción en GEFS corticorresistente." },
+        { "texto": "Suspender la inmunosupresión y dejar solo IECA", "explicacion": "En la GEFS primaria corticorresistente se recomienda un anticalcineurínico antes de abandonar la inmunosupresión." },
+        { "texto": "Ciclosporina o tacrolimus por al menos 6 meses", "explicacion": "Correcta. Recomendación 1C de KDIGO para la GEFS primaria corticorresistente." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Recomendación 6.3.1.1",
+        "respaldo": "En adultos con GEFS primaria corticorresistente se recomienda ciclosporina o tacrolimus por ≥6 meses en vez de seguir con glucocorticoides solos o no tratar.",
+        "cita": "For adults with steroid-resistant primary FSGS, we recommend that cyclosporine or tacrolimus be given",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=70"
+      },
+      "puntoClave": "GEFS primaria corticorresistente: ciclosporina o tacrolimus ≥6 meses."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-07",
+      "enunciado": "Hombre de 55 años con GEFS secundaria a obesidad, proteinuria de 3 g/d e HTA. Al titular enalapril, la creatinina sube de 1,0 a 1,2 mg/dL y se mantiene estable a las 4 semanas; potasio 4,8 mEq/L. ¿Qué corresponde?",
+      "alternativas": [
+        { "texto": "Mantener enalapril y seguir titulando según PA y proteinuria", "explicacion": "Correcta. Un alza moderada y estable (hasta 30%) refleja el efecto hemodinámico del fármaco y no obliga a suspenderlo." },
+        { "texto": "Suspender enalapril porque hay daño renal progresivo", "explicacion": "Solo se suspende si la función sigue empeorando o hay hiperkalemia refractaria." },
+        { "texto": "Cambiar a un ARA II porque el IECA es nefrotóxico", "explicacion": "IECA y ARA II tienen el mismo efecto hemodinámico; el cambio no aporta." },
+        { "texto": "Agregar aliskiren para potenciar el efecto antiproteinúrico", "explicacion": "La combinación con inhibidor directo de renina no se recomienda por riesgo de hiperkalemia." },
+        { "texto": "Reemplazar el IECA por amlodipino", "explicacion": "Las dihidropiridinas tienen poco efecto sobre la proteinuria e incluso pueden aumentarla." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Sección 1.5 y Figura 8",
+        "respaldo": "IECA y ARA II reducen la VFG y es frecuente un alza de creatinina de 10-20%; si la creatinina no sigue subiendo, refleja un efecto hemodinámico y no debe motivar la suspensión (Figura 8: hasta 30%).",
+        "cita": "Unless creatinine continues to rise, this moderate increase reflects their effect on kidney hemodynamics",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=101"
+      },
+      "puntoClave": "IECA/ARA II: alza de creatinina estable hasta 30% no obliga a suspender."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-08",
+      "enunciado": "Según KDIGO 2021, ¿en cuál de estos pacientes con síndrome nefrótico y bajo riesgo de sangrado se debe considerar anticoagulación profiláctica en dosis plena?",
+      "alternativas": [
+        { "texto": "Albúmina 3,2 g/dL, proteinuria 4 g/d, sin otros factores", "explicacion": "Con albúmina sobre 2,5 g/dL no se cumple el criterio de profilaxis." },
+        { "texto": "Albúmina 2,8 g/dL y antecedente de cirugía ortopédica reciente", "explicacion": "El factor adicional existe, pero la albúmina no está bajo 2,0-2,5 g/dL." },
+        { "texto": "Albúmina 2,1 g/dL sin ningún factor de riesgo adicional", "explicacion": "La guía pide albúmina baja y además algún factor adicional." },
+        { "texto": "Albúmina 1,8 g/dL y proteinuria de 12 g/d", "explicacion": "Correcta. Albúmina <2,0-2,5 g/dL más proteinuria >10 g/d, con bajo riesgo de sangrado." },
+        { "texto": "Albúmina 1,6 g/dL con hemorragia digestiva reciente", "explicacion": "El sangrado digestivo previo es contraindicación relativa o absoluta de la profilaxis." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Práctica 1.7.1 y Figura 11",
+        "respaldo": "La profilaxis se usa cuando el riesgo tromboembólico supera el de sangrado: albúmina <20-25 g/L con algún factor adicional (proteinuria >10 g/d, IMC >35, trombofilia, IC NYHA III-IV, cirugía reciente, inmovilización).",
+        "cita": "Prophylactic anticoagulation should be employed in patients with nephrotic syndrome when the risk of thromboembolism exceeds",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=41"
+      },
+      "puntoClave": "Profilaxis: albúmina <2,0-2,5 g/dL + un factor adicional + bajo riesgo de sangrado."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 22 años, sin antecedentes, derivado desde el consultorio por edema de 2 semanas. PA 118/72 mmHg. Proteinuria 9 g/24 h, albúmina 1,8 g/dL, creatinina 0,8 mg/dL, glicemia normal. Sedimento sin hematuria. C3 y C4 normales, ANA negativo, VHB, VHC y VIH negativos, anti-PLA2R negativo. Ecografía renal normal. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "Biopsia renal", "explicacion": "Correcta. En el adulto con SN sin causa evidente (y anti-PLA2R negativo) la biopsia es necesaria para el diagnóstico." },
+        { "texto": "Anticuerpos anti-THSD7A", "explicacion": "No hay datos suficientes para usar anti-THSD7A como reemplazo de la biopsia." },
+        { "texto": "Proteinuria de control en 3 meses", "explicacion": "Diferir el estudio expone a complicaciones del SN; corresponde definir la histología." },
+        { "texto": "Estudio genético de podocitopatía", "explicacion": "Se reserva para casos seleccionados (familia, rasgos sindromáticos, corticorresistencia), no como primer paso." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Sección 1.1",
+        "respaldo": "La biopsia renal ha sido obligatoria en el adulto con SN cuando la causa no es evidente en la evaluación inicial, y en la mayoría de los casos lo sigue siendo; el tratamiento sin biopsia es propio del niño <12 años o de la membranosa anti-PLA2R positiva.",
+        "cita": "Kidney biopsy has been mandatory for diagnosis in adults with nephrotic syndrome (NS) when the cause is not evident",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=93"
+      },
+      "puntoClave": "Adulto con SN sin causa evidente y anti-PLA2R negativo: biopsia renal."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años con cambios mínimos diagnosticado por biopsia hace 8 meses. Remitió con prednisona, pero ha tenido 3 recaídas en los últimos 5 meses, todas tratadas con corticoides; hoy presenta glicemia de ayuno 138 mg/dL y cataratas incipientes. Nunca ha recibido ciclofosfamida y no manifiesta preferencias. Según KDIGO 2021, ¿el tratamiento de elección es?",
+      "alternativas": [
+        { "texto": "Prednisona en dosis baja indefinida", "explicacion": "KDIGO recomienda otros inmunosupresores en vez de prednisona sola en recaídas frecuentes." },
+        { "texto": "Ciclofosfamida oral", "explicacion": "Correcta. En recaídas frecuentes sin ciclofosfamida previa ni preferencia en contra, el algoritmo de KDIGO propone ciclofosfamida." },
+        { "texto": "Micofenolato en monoterapia", "explicacion": "Es opción si ya recibió ciclofosfamida o quiere evitarla." },
+        { "texto": "Plasmaféresis", "explicacion": "No es tratamiento de cambios mínimos con recaídas frecuentes." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Recomendación 5.3.1.1 y Figura 47",
+        "respaldo": "Para recaídas frecuentes o corticodependencia se recomienda ciclofosfamida, rituximab, anticalcineurínicos o micofenolato en vez de prednisona sola; el algoritmo propone ciclofosfamida si no se ha usado antes ni hay preferencia en contra, y los otros si ya se usó o se quiere evitar.",
+        "cita": "In patients who are FR/SD experiencing side effects from glucocorticoids, cyclophosphamide has traditionally been the preferred second-line agent",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=162"
+      },
+      "puntoClave": "Cambios mínimos con recaídas frecuentes o corticodependencia: ciclofosfamida si no la recibió; si no, rituximab, anticalcineurínico o micofenolato."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 38 años, IMC 41 kg/m², hipertenso en tratamiento con amlodipino, derivado por proteinuria en control de salud. PA 146/92 mmHg. Proteinuria 4,2 g/24 h, albúmina 3,8 g/dL, creatinina 1,1 mg/dL, sin edema. Biopsia: GEFS perihiliar con glomerulomegalia y fusión de pedicelos segmentaria. Serologías virales negativas. ¿La conducta más adecuada es?",
+      "alternativas": [
+        { "texto": "Prednisona 1 mg/kg/d por 16 semanas", "explicacion": "Sin SN y con obesidad, es GEFS secundaria adaptativa: los corticoides no tienen beneficio y sí daño." },
+        { "texto": "Tacrolimus por 12 meses", "explicacion": "La inmunosupresión no se usa en la GEFS secundaria." },
+        { "texto": "IECA o ARA II a dosis máxima y baja de peso", "explicacion": "Correcta. Soporte con bloqueo SRAA, control de PA, sal y manejo de la causa (obesidad)." },
+        { "texto": "Rituximab 1 g por 2 dosis", "explicacion": "No hay indicación de inmunosupresión en la GEFS secundaria." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Práctica 6.2.1.1",
+        "respaldo": "No se debe usar inmunosupresión en la GEFS de causa indeterminada ni en la secundaria; estos pacientes reciben soporte (bloqueo SRAA, control de PA, restricción de sal) y manejo de la causa.",
+        "cita": "Immunosuppression should not be used in adults with FSGS of undetermined cause (FSGS-UC), or in those with secondary FSGS",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=68"
+      },
+      "puntoClave": "GEFS secundaria (obesidad, sin SN): bloqueo SRAA y tratar la causa, sin inmunosupresión."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 46 años, sin antecedentes mórbidos, derivada desde el consultorio por edema de 3 semanas y síndrome nefrótico. Biopsia renal: enfermedad de cambios mínimos. Proteinuria 8 g/24 h, albúmina 2,0 g/dL, transaminasas normales. Se planifica prednisona 1 mg/kg/d. ¿Qué examen corresponde solicitar antes de iniciarla?",
+      "alternativas": [
+        { "texto": "Anticuerpos anti-PLA2R", "explicacion": "La biopsia ya definió cambios mínimos; el anti-PLA2R orienta a membranosa." },
+        { "texto": "Estudio genético de podocitopatía", "explicacion": "Se reserva para corticorresistencia o sospecha familiar o sindromática." },
+        { "texto": "Proteinuria de 24 h repetida en 1 mes", "explicacion": "La proteinuria ya está cuantificada; repetirla retrasa el tratamiento." },
+        { "texto": "Serología de VHB, VHC y VIH", "explicacion": "Correcta. Los corticoides y otros inmunosupresores pueden reactivar gravemente el VHB; se tamiza antes de inmunosuprimir." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Práctica 1.8.2 y sección 1.8",
+        "respaldo": "Antes de inmunosuprimir se tamiza TBC, VHB, VHC, VIH y sífilis según contexto; los glucocorticoides, citotóxicos y rituximab pueden exacerbar gravemente la replicación del VHB y agravar la hepatopatía.",
+        "cita": "can induce a serious exacerbation of HBV replication and thus aggravate liver disease",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=108"
+      },
+      "puntoClave": "Antes de inmunosuprimir: tamizaje de VHB, VHC, VIH (y TBC, sífilis según contexto)."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "nefro-sindrome-nefrotico-e01",
+      "tipo": "vf",
+      "afirmacion": "En el edema nefrótico el diurético de asa es la primera línea, y se prefiere administrarlo dos veces al día.",
+      "verdadero": true,
+      "explicacion": "El asa es primera línea; suelen necesitarse dosis altas por la menor llegada del fármaco al asa de Henle y su unión a la albúmina filtrada.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Sección 1.4 (Edema nefrótico) y Práctica 1.4.1",
+        "respaldo": "Los diuréticos de asa son primera línea en el edema nefrótico y suele preferirse su uso dos veces al día.",
+        "cita": "Loop diuretics are considered first-line in treating nephrotic edema, and twice daily administration is usually preferred",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=100"
+      },
+      "puntoClave": "Edema nefrótico: diurético de asa dos veces al día + sodio <2 g/d."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-e02",
+      "tipo": "vf",
+      "afirmacion": "La restricción hídrica estricta es parte habitual del manejo del edema en el síndrome nefrótico.",
+      "verdadero": false,
+      "explicacion": "Falso. No suele ser necesaria porque estos pacientes a menudo tienen depleción intravascular y se deshidratan con diuréticos intensivos; solo se restringe agua si hay hiponatremia.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Sección 1.4 (Edema nefrótico)",
+        "respaldo": "La restricción hídrica habitualmente no es necesaria, porque los pacientes suelen estar con depleción intravascular y más propensos a deshidratarse con diuréticos; puede requerirse si hay hiponatremia.",
+        "cita": "as patients are often intravascularly volume depleted and more prone to dehydration with intensive diuretics",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=101"
+      },
+      "puntoClave": "En el SN se restringe la sal, no el agua (salvo hiponatremia)."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-e03",
+      "tipo": "vf",
+      "afirmacion": "En la GEFS secundaria no hay fundamento para usar glucocorticoides ni otros inmunosupresores.",
+      "verdadero": true,
+      "explicacion": "Se maneja la causa y se da soporte (bloqueo SRAA, PA, sal); la inmunosupresión solo agrega daño.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Sección 6.2.1",
+        "respaldo": "En la GEFS secundaria no hay evidencia ni fundamento para usar glucocorticoides u otros inmunosupresores, y su potencial de daño es claro.",
+        "cita": "There is no evidence or a priori rationale justifying the use of glucocorticoids or other immunosuppressive drugs in this population",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=170"
+      },
+      "puntoClave": "GEFS secundaria: tratar la causa, sin inmunosupresión."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-e04",
+      "tipo": "vf",
+      "afirmacion": "Los anticoagulantes orales directos son los fármacos de elección para la profilaxis de trombosis en el síndrome nefrótico.",
+      "verdadero": false,
+      "explicacion": "Falso. Las heparinas y los cumarínicos (warfarina, INR 2-3) son los de elección; los anticoagulantes directos no se han estudiado sistemáticamente en el SN.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Sección 1.7 y Figura 12",
+        "respaldo": "La heparina y sus derivados y los cumarínicos son los agentes de elección para profilaxis y tratamiento de la trombosis en el SN; los anticoagulantes orales directos no se han estudiado en forma sistemática.",
+        "cita": "Heparin or its derivatives and/or coumarin agents (vitamin K antagonists or warfarin) are the current agents of choice",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=105"
+      },
+      "puntoClave": "Anticoagulación en SN: heparinas o warfarina; anticoagulantes directos no validados."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-e05",
+      "tipo": "cifra",
+      "texto": "En cambios mínimos del adulto, la prednisona inicial es 1 mg/kg/d con un máximo de ___ mg/d.",
+      "correcta": "80",
+      "distractores": ["60", "100", "120"],
+      "explicacion": "1 mg/kg/d con tope de 80 mg; la alternativa en días alternos es 2 mg/kg con tope de 120 mg.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Figura 45 y Práctica 5.3.5",
+        "respaldo": "La prednisona inicial es 1 mg/kg/d (máximo 80 mg/d) o 2 mg/kg en días alternos (máximo 120 mg).",
+        "cita": "was similar to conventional high-dose prednisone alone (1 mg/kg/d, maximum dose 80 mg daily)",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=161"
+      },
+      "puntoClave": "Prednisona en cambios mínimos y GEFS: 1 mg/kg/d, máximo 80 mg."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-e06",
+      "tipo": "cifra",
+      "texto": "En cambios mínimos del adulto, la duración máxima de la prednisona en dosis alta según KDIGO 2021 es ___ semanas.",
+      "correcta": "16",
+      "distractores": ["8", "12", "24"],
+      "explicacion": "Solo la mitad responde a las 4 semanas y otro 10-25% lo hace hacia las 16 semanas; más allá no se prolonga la dosis alta.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Práctica 5.3.2",
+        "respaldo": "Se recomienda una duración máxima de 16 semanas de dosis alta para dar tiempo a la remisión, porque la respuesta en adultos es más lenta que en niños.",
+        "cita": "a maximum duration of 16 weeks is recommended to allow the patient to reach remission",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=159"
+      },
+      "puntoClave": "Dosis alta de prednisona en cambios mínimos: hasta 16 semanas."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-e07",
+      "tipo": "cifra",
+      "texto": "En la GEFS primaria corticorresistente que responde a anticalcineurínico, la duración total mínima que fija KDIGO 2021 para este es ___ meses.",
+      "correcta": "12",
+      "distractores": ["3", "6", "24"],
+      "explicacion": "Se prueba ≥6 meses (4-6 meses en niveles meta) para juzgar respuesta, y quien responde lo mantiene al menos 12 meses para reducir recaídas.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Práctica 6.3.3.1",
+        "respaldo": "Los adultos con GEFS primaria corticorresistente que responden al anticalcineurínico deben recibirlo por un mínimo de 12 meses para minimizar recaídas.",
+        "cita": "Adults with steroid-resistant primary FSGS who respond to CNI treatment should receive CNIs for a minimum of 12 months",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=70"
+      },
+      "puntoClave": "GEFS corticorresistente con respuesta a anticalcineurínico: mantenerlo ≥12 meses."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada término con su definición según KDIGO 2021 (cambios mínimos).",
+      "pares": [
+        ["Remisión completa", "Proteinuria <0,3 g/d"],
+        ["Remisión parcial", "0,3-3,5 g/d y caída >50%"],
+        ["Recaídas frecuentes", "≥2 recaídas en 6 meses"],
+        ["Corticodependencia", "Recaída ≤2 semanas post-corticoides"]
+      ],
+      "explicacion": "La remisión completa exige además creatinina estable y albúmina >3,5 g/dL; la corticorresistencia es caída <50% tras >16 semanas de prednisona.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Figura 46",
+        "respaldo": "Remisión completa: proteinuria <0,3 g/d; parcial: 0,3-3,5 g/d con caída >50%; recaídas frecuentes: ≥2 en 6 meses o ≥4 en 12 meses; corticodependencia: recaída durante o dentro de 2 semanas de completar los corticoides.",
+        "cita": "Definitions of remission and relapse that are useful in clinically classifying MCD are provided in Figure 46",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=161"
+      },
+      "puntoClave": "Recaídas frecuentes ≥2 en 6 meses; corticodependencia: recaída hasta 2 semanas tras suspender."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada causa de GEFS secundaria con su categoría según KDIGO 2021.",
+      "pares": [
+        ["VIH", "Infección viral"],
+        ["Litio", "Fármaco"],
+        ["Nefropatía por reflujo", "Menor número de nefronas"],
+        ["Obesidad", "Hiperfiltración con nefronas normales"]
+      ],
+      "explicacion": "Las causas secundarias se dividen en daño directo del epitelio (virus, fármacos) y cambios adaptativos con hipertensión glomerular, con número de nefronas reducido o normal.",
+      "fuente": {
+        "ref": "nad-gesf",
+        "seccion": "Comentarios (clasificación KDIGO 2021, Figura 52)",
+        "respaldo": "Las causas secundarias de GEFS son infecciones (VIH, CMV, parvovirus B19, VEB, VHC), fármacos o tóxicos (anticalcineurínicos, inhibidores de mTOR, antraciclinas, heroína, litio, interferón, anabolizantes, AINE) y cambios adaptativos con hipertensión glomerular (menos nefronas, obesidad, HTA, nefropatía diabética).",
+        "cita": "fármacos/tóxicos (antivirales, inhibidores mTOR, anticalcineurínicos, antraciclinas, adulterantes de la heroína, litio, interferón",
+        "enlace": "https://nefrologiaaldia.org/articulo/sindrome-nefrotico-por-glomeruloesclerosis-focal-y-segmentaria/"
+      },
+      "puntoClave": "GEFS secundaria: virus, fármacos o hiperfiltración (menos nefronas u obesidad)."
+    },
+    {
+      "id": "nefro-sindrome-nefrotico-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el curso de corticoides del primer episodio de cambios mínimos según KDIGO 2021.",
+      "pasos": [
+        "Prednisona 1 mg/kg/d, máximo 80 mg",
+        "Mantener hasta remisión completa (mínimo 4 semanas)",
+        "Seguir dosis alta 2 semanas tras la remisión",
+        "Descenso gradual hasta ~24 semanas en total"
+      ],
+      "explicacion": "La dosis alta no supera 16 semanas; tras la remisión se mantiene 2 semanas y luego se desciende 5-10 mg por semana.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Prácticas 5.3.2 y 5.3.3, Figura 45",
+        "respaldo": "El descenso de corticoides comienza 2 semanas después de la remisión completa; habitualmente se reducen 5-10 mg por semana hasta completar unas 24 semanas de exposición.",
+        "cita": "Begin tapering of glucocorticoids 2 weeks after complete remission",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf#page=66"
+      },
+      "puntoClave": "Descenso de prednisona: desde 2 semanas tras la remisión completa, total ~24 semanas."
+    }
+  ],
+  "tarjetas": [
+    { "id": "nefro-sindrome-nefrotico-t01", "frente": "¿Qué fracción del SN del adulto corresponde a cambios mínimos?", "reverso": "10-25% (KDIGO 2021).", "ref": "kdigo2021" },
+    { "id": "nefro-sindrome-nefrotico-t02", "frente": "¿Qué porcentaje de adultos con cambios mínimos es corticorresistente?", "reverso": "10-20%; en la rebiopsia muchos muestran lesiones de GEFS, con peor pronóstico.", "ref": "kdigo2021" },
+    { "id": "nefro-sindrome-nefrotico-t03", "frente": "¿Cuándo agregar albúmina EV al diurético en el edema nefrótico?", "reverso": "Si no responde al diurético EV en dosis máxima o combinado y la albúmina es <2,0 g/dL.", "ref": "kdigo2021" },
+    { "id": "nefro-sindrome-nefrotico-t04", "frente": "¿Qué vacunas indica KDIGO en el síndrome nefrótico?", "reverso": "Neumococo, influenza (paciente y convivientes) y herpes zóster recombinante.", "ref": "kdigo2021" },
+    { "id": "nefro-sindrome-nefrotico-t05", "frente": "¿Cuándo dar cotrimoxazol profiláctico en glomerulopatías?", "reverso": "Con prednisona en dosis alta u otros inmunosupresores como rituximab o ciclofosfamida.", "ref": "kdigo2021" },
+    { "id": "nefro-sindrome-nefrotico-t06", "frente": "¿Qué trombosis son las más frecuentes en el síndrome nefrótico?", "reverso": "TVP y trombosis de vena renal; más en los primeros 6 meses y sobre todo en membranosa.", "ref": "kdigo2021" },
+    { "id": "nefro-sindrome-nefrotico-t07", "frente": "¿Por qué no iniciar IECA/ARA II en un SN de inicio brusco?", "reverso": "Pueden precipitar IRA, especialmente en cambios mínimos, que suele responder rápido a corticoides.", "ref": "kdigo2021" },
+    { "id": "nefro-sindrome-nefrotico-t08", "frente": "¿Recurre la GEFS en el trasplante renal?", "reverso": "La primaria con frecuencia (32% en una serie); las formas genéticas casi no recurren.", "ref": "kdigo2021" }
+  ]
+}

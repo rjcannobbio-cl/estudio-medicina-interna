@@ -1,0 +1,889 @@
+{
+  "id": "hema-hemostasia-coagulopatias",
+  "especialidad": "Hematología",
+  "tema": "Hemostasia y coagulopatías",
+  "orden": 6,
+  "fuentes": [
+    {
+      "id": "wfh2020",
+      "sociedad": "WFH",
+      "guia": "WFH Guidelines for the Management of Hemophilia, 3rd edition (Haemophilia 2020;26 Suppl 6:1-158)",
+      "anio": 2020,
+      "url": "https://www1.wfh.org/publications/files/pdf-1863.pdf"
+    },
+    {
+      "id": "minsalhemo",
+      "sociedad": "MINSAL Chile",
+      "guia": "Guía de Práctica Clínica GES Hemofilia (problema de salud AUGE N°33), recomendaciones GRADE (preguntas priorizadas en 2019)",
+      "anio": 2019,
+      "url": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/hemofilia/recomendaciones-grade/"
+    },
+    {
+      "id": "vwddx2021",
+      "sociedad": "ASH/ISTH/NHF/WFH",
+      "guia": "ASH ISTH NHF WFH 2021 guidelines on the diagnosis of von Willebrand disease (Blood Adv 2021;5:280-300)",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805340/"
+    },
+    {
+      "id": "vwdtx2021",
+      "sociedad": "ASH/ISTH/NHF/WFH",
+      "guia": "ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease (Blood Adv 2021;5:301-325)",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805326/"
+    },
+    {
+      "id": "cid2014",
+      "sociedad": "Síntesis de las guías BCSH, JSTH, SISET y la guía armonizada ISTH/SSC 2013",
+      "guia": "Diagnosis and treatment of disseminated intravascular coagulation (DIC) according to four DIC guidelines (J Intensive Care 2014;2:15)",
+      "anio": 2014,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267589/"
+    },
+    {
+      "id": "cid2025",
+      "sociedad": "Revisión de Gando, Levi y Toh (algoritmo diagnóstico ISTH)",
+      "guia": "Disseminated intravascular coagulation (J Intensive Care 2025;13:32)",
+      "anio": 2025,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12143096/"
+    },
+    {
+      "id": "trauma2023",
+      "sociedad": "Task Force for Advanced Bleeding Care in Trauma (ESA/ESAIC y sociedades europeas)",
+      "guia": "The European guideline on management of major bleeding and coagulopathy following trauma: sixth edition (Crit Care 2023;27:80)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/"
+    },
+    {
+      "id": "ash2018",
+      "sociedad": "ASH",
+      "guia": "American Society of Hematology 2018 guidelines for management of venous thromboembolism: optimal management of anticoagulation therapy (Blood Adv 2018;2:3257-3291)",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258922/"
+    },
+    {
+      "id": "ehra2021",
+      "sociedad": "EHRA",
+      "guia": "2021 European Heart Rhythm Association Practical Guide on the use of non-vitamin K antagonist oral anticoagulants in patients with atrial fibrillation (Europace 2021;23:1612-1676)",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636576/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "El paciente que sangra se estudia con recuento de plaquetas, TP y TTPa, que orientan a qué parte de la hemostasia falla. La hemofilia es un trastorno congénito ligado al X por déficit de factor VIII (hemofilia A, mucho más frecuente) o IX (hemofilia B); cerca de 30% de los casos se deben a variantes genéticas espontáneas. Su gravedad depende del nivel de factor y predomina el sangrado articular y muscular. La enfermedad de von Willebrand es el trastorno hemorrágico hereditario más frecuente, se hereda igual en hombres y mujeres y produce sangrado mucocutáneo: el tipo 1 es un déficit cuantitativo parcial de FvW, el tipo 2 un defecto cualitativo y el tipo 3 su ausencia casi total, con FVIII muy bajo. En la CID, la activación sistémica de la coagulación genera trombina y fibrina con trombosis de vasos pequeños y medianos, consumo de plaquetas y factores, y finalmente daño de órganos y sangrado. Los antagonistas de vitamina K bajan los factores II, VII, IX y X: el INR depende sobre todo del FVII.",
+      "esquema": [
+        "Déficit de un factor (FVIII, FIX), de FvW, consumo (CID) o efecto de un anticoagulante",
+        "Falla de la hemostasia primaria (FvW, plaquetas: sangrado mucocutáneo) o de la generación de trombina (factores: hemartrosis, hematomas)",
+        "Patrón de plaquetas, TP y TTPa que orienta el estudio; confirmación con dosificación específica"
+      ],
+      "fuente": [
+        "wfh2020",
+        "vwddx2021",
+        "cid2014",
+        "trauma2023"
+      ],
+      "seccion": "WFH cap. 2 (Diagnóstico) y Tabla 2-1; ASH/ISTH EvW diagnóstico, Introducción; Wada 2014, Introducción; guía europea de trauma, Reversión de anticoagulantes"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Hemofilia: sospechar ante hematomas fáciles, sangrado espontáneo en articulaciones, músculos y tejidos blandos, o sangrado excesivo tras trauma o cirugía. Preguntar por sangrado en hermanos y familiares hombres por línea materna. El diagnóstico definitivo es la dosificación de FVIII o FIX.",
+        "Gravedad de la hemofilia por nivel de factor: grave <1 UI/dL (<1%), sangrado espontáneo articular o muscular; moderada 1-5 UI/dL, sangrado espontáneo ocasional y prolongado con trauma menor; leve 5-40 UI/dL, sangrado grave con trauma o cirugía mayor.",
+        "EvW: sangrado mucocutáneo (menstruación abundante, epistaxis, equimosis, sangrado de heridas, cavidad oral, digestivo, tras extracción dental, parto o cirugía); hemartrosis en las formas graves. Las mujeres consultan más por sangrado ginecológico y obstétrico.",
+        "EvW, tamizaje: con probabilidad baja (atención primaria), usar una herramienta validada de evaluación de sangrado (BAT) para decidir quién se estudia. Con probabilidad intermedia o alta (derivado a hematología, familiar de primer grado afectado) no depender del BAT y pedir los exámenes específicos.",
+        "EvW tipo 1: FvW <30 UI/dL (0,30 UI/mL) aunque no haya sangrado, o <50 UI/dL en pacientes con sangrado anormal.",
+        "EvW tipo 2 (2A, 2B, 2M): cociente actividad plaquetaria del FvW/FvW:Ag <0,7 (la guía 2021 descarta el corte antiguo de <0,5). Tipo 2N: unión reducida del FvW al FVIII.",
+        "CID, puntaje ISTH (solo si hay una enfermedad de base que la explique): plaquetas <50.000/µL (2) o 50.000-100.000/µL (1); aumento fuerte (3) o moderado (2) de marcadores de fibrina (dímero D, PDF); TP prolongado ≥6 s (2) o 3-6 s (1); fibrinógeno <100 mg/dL (1). Con ≥5 puntos hay CID manifiesta y se repite diariamente; <5 sugiere CID no manifiesta y se repite en 1-2 días."
+      ],
+      "fuente": [
+        "wfh2020",
+        "vwddx2021",
+        "cid2025"
+      ],
+      "seccion": "WFH cap. 2 y Tabla 2-1; ASH/ISTH EvW diagnóstico, Recomendaciones 1-3, 6 y 8; Gando 2025, Tabla 2 (algoritmo ISTH)"
+    },
+    "estudio": {
+      "puntos": [
+        "Tamizaje inicial: recuento de plaquetas, TP y TTPa. Muestra en citrato 3,2% con proporción sangre:citrato 9:1; con llenado <90% el resultado se altera.",
+        "Un TTPa normal no descarta hemofilia leve, y las pruebas de tamizaje pueden ser normales en algunas variantes de EvW, defectos plaquetarios y déficit de FXIII.",
+        "TTPa prolongado: el estudio de mezcla con plasma normal distingue déficit de factor (corrige) de anticoagulante circulante o inhibidor (no corrige o se prolonga con la incubación, como en los autoanticuerpos contra FVIII).",
+        "EvW, exámenes específicos: FvW antígeno (FvW:Ag), actividad plaquetaria del FvW (de preferencia ensayos nuevos tipo FvW:GPIbM sobre el cofactor de ristocetina) y FVIII:C. Para tipo 2: multímeros o FvW:CB/FvW:Ag; para 2B, genética dirigida; para 1C, prueba de desmopresina con muestras a 1 y 4 h.",
+        "CID: el TP se prolonga en ~50% de los casos; la caída del recuento de plaquetas (o su tendencia a la baja) es un signo sensible; el fibrinógeno bajo orienta a CID por leucemia o causa obstétrica, pero no se ve en la mayoría de las CID sépticas. Los marcadores de fibrina suben también en trauma, cirugía o TEV.",
+        "Anticoagulantes orales directos: el TP y el TTPa no miden con exactitud su efecto. Con dabigatrán, un TTPa normal excluye niveles supraterapéuticos y un tiempo de trombina normal excluye su presencia. Con apixabán, rivaroxabán o edoxabán, un TP normal no excluye niveles terapéuticos; medir anti-Xa calibrado para el fármaco."
+      ],
+      "tabla": {
+        "columnas": [
+          "Patrón",
+          "Orienta a"
+        ],
+        "filas": [
+          [
+            "TP normal, TTPa prolongado, plaquetas normales",
+            "Hemofilia A o B; también déficit de FXI, FXII, precalicreína o cininógeno de alto peso molecular"
+          ],
+          [
+            "TP normal, TTPa normal o prolongado, plaquetas normales o bajas",
+            "Enfermedad de von Willebrand"
+          ],
+          [
+            "TP y TTPa normales, plaquetas normales o bajas",
+            "Defecto plaquetario (o EvW leve, hemofilia leve, déficit de FXIII)"
+          ],
+          [
+            "TP prolongado con TTPa normal",
+            "Déficit de FVII; efecto de antagonistas de vitamina K (el INR depende del FVII)"
+          ],
+          [
+            "TP y TTPa prolongados, plaquetas bajas, fibrinógeno bajo y dímero D alto",
+            "CID (calcular puntaje ISTH)"
+          ],
+          [
+            "TTPa prolongado y tiempo de trombina muy prolongado",
+            "Dabigatrán"
+          ]
+        ]
+      },
+      "fuente": [
+        "wfh2020",
+        "vwddx2021",
+        "cid2014",
+        "ehra2021"
+      ],
+      "seccion": "WFH cap. 3, Tabla 3-1 y Recomendaciones 3.2.7-3.2.9; ASH/ISTH EvW diagnóstico, Recomendaciones 4 y 7-11; Wada 2014, Diagnosis; EHRA 2021, Tabla 11"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Hemofilia, reposición: 1 UI/kg de FVIII sube el FVIII ~2 UI/dL (vida media ~12 h en adultos); dosis = peso (kg) × nivel deseado (UI/dL) × 0,5. 1 UI/kg de FIX sube el FIX ~1 UI/dL (vida media 18-24 h); dosis = peso × nivel deseado. Medir el nivel máximo 15-30 min después.",
+        "Niveles máximos de factor (WFH, práctica de dosis alta para hemofilia A): hemartrosis 40-60 UI/dL por 1-2 días; hemorragia intracraneana inicial 80-100 UI/dL; cirugía mayor preoperatoria 80-100 UI/dL. En práctica de dosis baja: hemartrosis 10-20 y hemorragia intracraneana 50-80 UI/dL.",
+        "Sospecha de hemorragia intracraneana o trauma craneal significativo en hemofilia: concentrado de factor inmediato, sin esperar síntomas, laboratorio ni imagen.",
+        "MINSAL (GES): hematoma de psoas y hemorragia de cuello o boca con dosis de ataque hasta 60-80% del factor deficitario (en cuello y boca, recomendación fuerte). Sugiere profilaxis regular en fenotipo hemorrágico, y anticuerpos monoclonales sobre profilaxis con factor o agentes bypass, con o sin inhibidores.",
+        "Desmopresina 0,3 µg/kg EV o SC: sube el FVIII 3 a 6 veces; útil en hemofilia A leve o moderada, sin valor en hemofilia B. No más de 3 días seguidos (taquifilaxia, riesgo de hiponatremia).",
+        "Sin concentrados de factor: el crioprecipitado contiene FVIII, FvW, fibrinógeno y FXIII pero no FIX; en hemofilia B se usa plasma fresco congelado. La WFH prefiere concentrados inactivados viralmente y acepta crio o plasma solo si no hay concentrados.",
+        "Analgesia en hemofilia: paracetamol, inhibidores selectivos de COX-2, tramadol o morfina; evitar los demás AINE y las inyecciones intramusculares.",
+        "EvW: prueba de desmopresina antes de usarla (principalmente tipo 1 con FvW <30 UI/dL). Contraindicada en tipo 3 (ineficaz) y 2B (trombocitopenia); evitar en enfermedad cardiovascular activa, convulsiones y <2 años. Restringir agua libre por riesgo de hiponatremia.",
+        "EvW, cirugía mayor: FvW y FVIII ≥50 UI/dL por al menos 3 días. Cirugía menor: ≥50 UI/dL más ácido tranexámico; en tipo 1 leve con FvW >30 UI/dL y procedimiento mucoso menor, ácido tranexámico solo. Sangrado menstrual abundante: terapia hormonal o ácido tranexámico sobre desmopresina; si busca embarazo, ácido tranexámico. Profilaxis a largo plazo si hay sangrados graves y frecuentes.",
+        "CID: tratar la causa (pilar del manejo). Plaquetas si sangra con <50.000/µL (10.000-20.000/µL si no sangra tras quimioterapia). Plasma fresco congelado 15 mL/kg si sangra con TP o TTPa >1,5 veces lo normal. Fibrinógeno <150 mg/dL: concentrado de fibrinógeno o crioprecipitado. Heparina en dosis terapéutica si predomina la trombosis; profilaxis de TEV estándar. Antifibrinolíticos solo en la CID de tipo hemorrágico.",
+        "Reversión de antagonistas de vitamina K con sangrado grave: suspender, complejo protrombínico (CCP) de 4 factores (preferido sobre plasma) y vitamina K 5-10 mg EV. INR 4,5-10 sin sangrado: suspensión transitoria sin vitamina K.",
+        "Dabigatrán con sangrado vital: idarucizumab 5 g EV. Apixabán o rivaroxabán con sangrado vital: andexanet alfa; si no está disponible o con edoxabán, CCP 25-50 U/kg. Heparina no fraccionada o HBPM con sangrado vital: protamina.",
+        "Sangrado mayor en trauma: ácido tranexámico 1 g en 10 min (dentro de 3 h) y 1 g en 8 h; reponer fibrinógeno 3-4 g si el fibrinógeno de Clauss es ≤150 mg/dL."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Historia de sangrado (mucocutáneo vs articular/muscular) y antecedentes familiares; revisar anticoagulantes"
+        },
+        {
+          "paso": "Plaquetas, TP y TTPa en citrato 3,2%"
+        },
+        {
+          "si": "TTPa prolongado aislado",
+          "entonces": "Estudio de mezcla: si corrige, dosificar FVIII, FIX y FXI; si no corrige, buscar inhibidor",
+          "sino": "Seguir según patrón"
+        },
+        {
+          "si": "Sangrado mucocutáneo con tamizaje normal o TTPa levemente prolongado",
+          "entonces": "FvW:Ag, actividad del FvW y FVIII:C (tipo 1 <30 o <50 UI/dL con sangrado; tipo 2 cociente <0,7)",
+          "sino": "Considerar defecto plaquetario o FXIII"
+        },
+        {
+          "si": "TP y TTPa prolongados con plaquetas y fibrinógeno bajos y enfermedad de base",
+          "entonces": "Puntaje ISTH de CID; tratar la causa y transfundir solo si sangra o requiere procedimiento",
+          "sino": "Si toma anticoagulante: reversión específica ante sangrado grave"
+        }
+      ],
+      "fuente": [
+        "wfh2020",
+        "minsalhemo",
+        "vwdtx2021",
+        "cid2014",
+        "trauma2023",
+        "ash2018"
+      ],
+      "seccion": "WFH caps. 5 y 7, Tabla 7-2; MINSAL recomendaciones GRADE; ASH/ISTH EvW manejo, Recomendaciones 1-6; Wada 2014, Treatment; guía europea de trauma, Recomendaciones de TXA, fibrinógeno y reversión; ASH 2018, Recomendaciones 16-20"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Hemofilia: atención integral en centros especializados; procedimientos invasivos y cirugías en centros con experiencia en hemofilia (MINSAL). Educación en reconocimiento de sangrados, autotratamiento y cuidado dental.",
+        "Tras una hemorragia intracraneana, considerar profilaxis secundaria (3-6 meses o de por vida).",
+        "Ajustar las dosis siguientes de factor según vida media y recuperación individual; en cirugía o sangrado grave, medir niveles mínimos de factor.",
+        "EvW con FvW que se normaliza con la edad: reconsiderar el diagnóstico, no eliminarlo.",
+        "EvW con enfermedad cardiovascular que requiere antiagregantes o anticoagulantes: se sugiere darlos, con evaluación individual del riesgo de sangrado.",
+        "CID: repetir el puntaje y los exámenes (plaquetas, TP, fibrinógeno, dímero D) a diario mientras dure la causa; evaluar la respuesta a los hemocomponentes con controles clínicos y de laboratorio.",
+        "Tras un sangrado mayor con anticoagulación por TEV que requiere anticoagulación a largo plazo, se sugiere reanudar la anticoagulación oral dentro de 90 días."
+      ],
+      "fuente": [
+        "wfh2020",
+        "minsalhemo",
+        "vwddx2021",
+        "vwdtx2021",
+        "cid2014",
+        "ash2018"
+      ],
+      "seccion": "WFH caps. 2, 5 y 7; MINSAL recomendaciones GRADE; ASH/ISTH EvW diagnóstico Recomendación 5 y manejo Recomendación 3; Wada 2014; ASH 2018, Recomendación 21"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "hema-hemostasia-coagulopatias-01",
+      "enunciado": "Un paciente con sangrado tiene TP normal, TTPa prolongado y recuento de plaquetas normal. Según la WFH, este patrón es compatible con:",
+      "alternativas": [
+        {
+          "texto": "Déficit de factor VII",
+          "explicacion": "El déficit de FVII prolonga el TP con TTPa normal."
+        },
+        {
+          "texto": "Hemofilia A o B, o déficit de FXI o FXII",
+          "explicacion": "Correcta. La WFH señala que el mismo patrón de la hemofilia aparece en esos otros déficits de la vía intrínseca."
+        },
+        {
+          "texto": "Defecto de la función plaquetaria",
+          "explicacion": "Los defectos plaquetarios dan TP y TTPa normales."
+        },
+        {
+          "texto": "Déficit de factor XIII",
+          "explicacion": "El déficit de FXIII no se detecta con las pruebas de tamizaje habituales."
+        },
+        {
+          "texto": "Efecto de antagonistas de vitamina K en rango terapéutico",
+          "explicacion": "Los antagonistas de vitamina K prolongan principalmente el TP (el INR depende sobre todo del FVII)."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "wfh2020",
+        "seccion": "Cap. 3, Tabla 3-1 (Interpretation of screening tests)",
+        "respaldo": "En hemofilia A o B el TP y las plaquetas son normales y el TTPa está prolongado; el mismo patrón puede deberse a déficits de FXI, FXII, precalicreína o cininógeno de alto peso molecular.",
+        "cita": "The same pattern can occur in the presence of FXI, FXII, prekallikrein, or high molecular weight kininogen deficiencies",
+        "enlace": "https://www1.wfh.org/publications/files/pdf-1863.pdf#page=44"
+      },
+      "puntoClave": "TP normal + TTPa prolongado: hemofilia A/B o déficit de FXI, FXII, precalicreína o cininógeno."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-02",
+      "enunciado": "Hombre de 28 años con sangrado prolongado tras una extracción dental; un tío materno tiene hemofilia. Plaquetas, TP y TTPa normales. Según la WFH, ¿qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Descartar hemofilia porque el TTPa es normal",
+          "explicacion": "Un TTPa en rango normal no permite descartar una hemofilia leve."
+        },
+        {
+          "texto": "Solicitar tiempo de sangría como siguiente paso",
+          "explicacion": "El tiempo de sangría es poco sensible y específico; la WFH prefiere otras pruebas de función plaquetaria."
+        },
+        {
+          "texto": "Estudio de mezcla con plasma normal para descartar inhibidor adquirido",
+          "explicacion": "El estudio de mezcla se usa para investigar un TTPa prolongado, no uno normal."
+        },
+        {
+          "texto": "Indicar desmopresina empírica antes de cualquier procedimiento",
+          "explicacion": "Sin diagnóstico no corresponde tratamiento empírico; además la desmopresina no sirve en hemofilia B."
+        },
+        {
+          "texto": "Dosificar FVIII y FIX, porque un TTPa normal no descarta hemofilia leve",
+          "explicacion": "Correcta. La historia familiar por línea materna obliga a dosificar los factores: el diagnóstico definitivo es la dosificación de FVIII o FIX."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "wfh2020",
+        "seccion": "Recomendación 3.2.8",
+        "respaldo": "La WFH recomienda no usar un TTPa en rango de referencia para descartar hemofilia A o B leve, porque en algunos casos leves el TTPa es normal.",
+        "cita": "In some cases of mild hemophilia A or B, APTT may be within the normal range",
+        "enlace": "https://www1.wfh.org/publications/files/pdf-1863.pdf#page=44"
+      },
+      "puntoClave": "TTPa normal no descarta hemofilia leve: dosificar FVIII y FIX."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-03",
+      "enunciado": "Hombre de 70 kg con hemofilia A grave y sospecha de hemorragia intracraneana. Se busca un nivel de FVIII de 80 UI/dL. Según la fórmula de la WFH, ¿qué dosis de FVIII corresponde?",
+      "alternativas": [
+        {
+          "texto": "2.800 UI",
+          "explicacion": "Correcta. 70 kg × 80 UI/dL × 0,5 = 2.800 UI, porque cada UI/kg de FVIII sube ~2 UI/dL."
+        },
+        {
+          "texto": "5.600 UI",
+          "explicacion": "Es la dosis que resulta sin multiplicar por 0,5, como se calcula el FIX."
+        },
+        {
+          "texto": "1.400 UI",
+          "explicacion": "Equivale a multiplicar por 0,25: alcanzaría solo ~40 UI/dL."
+        },
+        {
+          "texto": "560 UI",
+          "explicacion": "Subestima la dosis diez veces."
+        },
+        {
+          "texto": "4.000 UI",
+          "explicacion": "No corresponde a la fórmula; sobrepasa el nivel buscado."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "wfh2020",
+        "seccion": "Cap. 5, Concentrados de FVIII: dosificación",
+        "respaldo": "Sin inhibidor, cada UI/kg de FVIII sube el FVIII plasmático ~2 UI/dL. La dosis se calcula multiplicando el peso por el nivel deseado en UI/dL y luego por 0,5.",
+        "cita": "multiply the patient’s weight in kilograms by the FVIII level in IU/dL desired, then multiply by 0.5",
+        "enlace": "https://www1.wfh.org/publications/files/pdf-1863.pdf#page=70"
+      },
+      "puntoClave": "Dosis de FVIII = peso × nivel deseado × 0,5."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-04",
+      "enunciado": "Hombre de 24 años con hemofilia B leve (FIX 12%) programado para una extracción dental. ¿Qué afirmación sobre la desmopresina es correcta según la WFH?",
+      "alternativas": [
+        {
+          "texto": "Es de elección porque evita la exposición a concentrados",
+          "explicacion": "Eso aplica a la hemofilia A leve o moderada, no a la B."
+        },
+        {
+          "texto": "Debe administrarse en dosis de 0,3 µg/kg dos veces al día por una semana",
+          "explicacion": "Además de no servir en hemofilia B, no se usa más de 3 días seguidos por taquifilaxia."
+        },
+        {
+          "texto": "No sirve, porque no modifica los niveles de FIX",
+          "explicacion": "Correcta. La desmopresina libera FVIII y FvW, pero no afecta el FIX."
+        },
+        {
+          "texto": "Solo sirve por vía intranasal",
+          "explicacion": "Se usa EV o SC (0,3 µg/kg) y también intranasal; ninguna vía sube el FIX."
+        },
+        {
+          "texto": "Debe combinarse con crioprecipitado",
+          "explicacion": "El crioprecipitado no contiene FIX."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "wfh2020",
+        "seccion": "Cap. 5, Desmopresina (DDAVP)",
+        "respaldo": "La desmopresina aumenta los niveles plasmáticos de FVIII y FvW y puede ser de elección en hemofilia A leve o moderada, pero no afecta el FIX y no tiene valor en hemofilia B.",
+        "cita": "DDAVP does not affect FIX levels and is of no value in hemophilia B",
+        "enlace": "https://www1.wfh.org/publications/files/pdf-1863.pdf#page=76"
+      },
+      "puntoClave": "Desmopresina: útil en hemofilia A leve/moderada; inútil en hemofilia B."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-05",
+      "enunciado": "Paciente con hemofilia B y hemartrosis, en un centro sin concentrado de FIX disponible. ¿Qué hemoderivado corresponde?",
+      "alternativas": [
+        {
+          "texto": "Crioprecipitado",
+          "explicacion": "Contiene FVIII, FvW, fibrinógeno y FXIII, pero no FIX."
+        },
+        {
+          "texto": "Concentrado de plaquetas",
+          "explicacion": "La hemofilia es un déficit de factor, no de plaquetas."
+        },
+        {
+          "texto": "Desmopresina",
+          "explicacion": "No es un hemoderivado y no sube el FIX."
+        },
+        {
+          "texto": "Plasma fresco congelado",
+          "explicacion": "Correcta. Contiene todos los factores, incluido el FIX; se acepta solo si no hay concentrado."
+        },
+        {
+          "texto": "Concentrado de fibrinógeno",
+          "explicacion": "No aporta FIX."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "wfh2020",
+        "seccion": "Cap. 5.5, Otros productos plasmáticos",
+        "respaldo": "El crioprecipitado contiene cantidades importantes de FVIII, FvW, fibrinógeno y FXIII, pero no FIX ni FXI. El plasma fresco congelado contiene todos los factores; ambos se aceptan solo si no hay concentrados.",
+        "cita": "Cryoprecipitate contains significant quantities of FVIII (about 3-10 IU/mL), VWF, fibrinogen, and FXIII but not FIX nor FXI",
+        "enlace": "https://www1.wfh.org/publications/files/pdf-1863.pdf#page=76"
+      },
+      "puntoClave": "Sin concentrado: crio para hemofilia A, plasma para hemofilia B."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-06",
+      "enunciado": "Según la guía ASH/ISTH/NHF/WFH 2021, ¿qué nivel de FvW confirma la enfermedad de von Willebrand tipo 1?",
+      "alternativas": [
+        {
+          "texto": "FvW <50 UI/dL en cualquier persona, aunque no tenga sangrado",
+          "explicacion": "El corte de 50 UI/dL se aplica solo a pacientes con sangrado anormal."
+        },
+        {
+          "texto": "FvW <30 UI/dL, o <50 UI/dL si hay sangrado anormal",
+          "explicacion": "Correcta. Es una recomendación fuerte que busca no dejar sin diagnóstico a pacientes con fenotipo hemorrágico."
+        },
+        {
+          "texto": "FvW <10 UI/dL con FVIII muy bajo",
+          "explicacion": "Una ausencia casi total de FvW con FVIII muy bajo corresponde al tipo 3."
+        },
+        {
+          "texto": "Cociente actividad/antígeno del FvW <0,7",
+          "explicacion": "Ese cociente confirma el tipo 2 (2A, 2B o 2M), no el tipo 1."
+        },
+        {
+          "texto": "FvW <40 UI/dL solo en personas de grupo sanguíneo O",
+          "explicacion": "La guía usa cortes únicos (30 y 50 UI/dL) para uniformar el diagnóstico internacional."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "vwddx2021",
+        "seccion": "Recomendación 6",
+        "respaldo": "El panel recomienda un nivel de FvW <0,30 UI/mL independiente del sangrado, y <0,50 UI/mL en pacientes con sangrado anormal, para confirmar EvW tipo 1.",
+        "cita": "VWF level of <0.30 IU/mL regardless of bleeding, and for patients with abnormal bleeding, a VWF level of <0.50 IU/mL",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805340/"
+      },
+      "puntoClave": "EvW tipo 1: FvW <30 UI/dL, o <50 UI/dL con sangrado anormal."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-07",
+      "enunciado": "¿En cuál de los siguientes pacientes con enfermedad de von Willebrand la desmopresina está contraindicada por causar trombocitopenia?",
+      "alternativas": [
+        {
+          "texto": "Tipo 1 con FvW basal de 25 UI/dL",
+          "explicacion": "Es el candidato típico: se sugiere una prueba de desmopresina y tratar según su resultado."
+        },
+        {
+          "texto": "Tipo 1 con buena respuesta en la prueba de desmopresina",
+          "explicacion": "Una respuesta adecuada en la prueba permite usarla."
+        },
+        {
+          "texto": "Tipo 2M con sangrado leve",
+          "explicacion": "Muchos tipo 2 no responden, pero puede ser útil en sangrados leves; no está contraindicada por trombocitopenia."
+        },
+        {
+          "texto": "Tipo 3",
+          "explicacion": "Está contraindicada, pero por falta de eficacia, no por trombocitopenia."
+        },
+        {
+          "texto": "Tipo 2B",
+          "explicacion": "Correcta. El FvW tipo 2B tiene mayor afinidad por las plaquetas, y la desmopresina aumenta su unión y produce trombocitopenia."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "vwdtx2021",
+        "seccion": "Recomendación 2, comentarios",
+        "respaldo": "La desmopresina está contraindicada en el tipo 3 por falta de eficacia y en el tipo 2B por aumento de la unión a plaquetas con trombocitopenia secundaria.",
+        "cita": "in type 2B VWD because of increased platelet binding with subsequent thrombocytopenia",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805326/"
+      },
+      "puntoClave": "Desmopresina: contraindicada en EvW 2B (trombocitopenia) y en tipo 3 (ineficaz)."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-08",
+      "enunciado": "Paciente con CID secundaria a sepsis, con sangrado activo por sitios de punción, TP 2 veces lo normal y fibrinógeno de 220 mg/dL. Según la síntesis de guías de CID, ¿cuál es la dosis inicial de plasma fresco congelado?",
+      "alternativas": [
+        {
+          "texto": "15 mL/kg",
+          "explicacion": "Correcta. Es la dosis inicial recomendada cuando sangra con TP o TTPa >1,5 veces lo normal."
+        },
+        {
+          "texto": "5 mL/kg",
+          "explicacion": "Es insuficiente para corregir los factores; se requieren volúmenes grandes de plasma."
+        },
+        {
+          "texto": "40-60 mL/kg",
+          "explicacion": "Es el volumen de un recambio plasmático en PTT, no la dosis de plasma en CID."
+        },
+        {
+          "texto": "No se transfunde plasma en CID",
+          "explicacion": "Las guías indican plasma en CID con sangrado activo o alto riesgo de sangrado por procedimientos."
+        },
+        {
+          "texto": "10 mL/kg solo si el fibrinógeno es <100 mg/dL",
+          "explicacion": "El fibrinógeno bajo se corrige con concentrado de fibrinógeno o crioprecipitado; el plasma se guía por el TP o TTPa."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "cid2014",
+        "seccion": "Treatment: blood transfusion",
+        "respaldo": "Se transfunden plaquetas y plasma a pacientes con CID con sangrado activo o alto riesgo. Con TP o TTPa >1,5 veces lo normal o fibrinógeno <1,5 g/L se necesitan grandes volúmenes de plasma; la dosis inicial es 15 mL/kg.",
+        "cita": "An initial dose of 15 ml/kg of FFP is clinically recommended and usually administered",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267589/"
+      },
+      "puntoClave": "CID que sangra: plasma 15 mL/kg si TP/TTPa >1,5 veces; plaquetas si <50.000/µL."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 24 años, derivada por matrona por menstruaciones abundantes desde la menarquia con anemia ferropénica. Refiere epistaxis frecuentes y sangrado prolongado tras extracción dental; su madre tiene diagnóstico de enfermedad de von Willebrand. Hb 10,8 g/dL, plaquetas 260.000/µL, TP 12 s (VN 11-13,5), TTPa 37 s (VN 25-35). ¿Qué examen solicita?",
+      "alternativas": [
+        {
+          "texto": "FvW antígeno, actividad del FvW y FVIII",
+          "explicacion": "Correcta. Sangrado mucocutáneo con familiar afectado: probabilidad alta de EvW; se piden los exámenes específicos."
+        },
+        {
+          "texto": "Herramienta de evaluación de sangrado antes de decidir estudio",
+          "explicacion": "Con probabilidad alta (familiar de primer grado afectado) no se depende del BAT para decidir el estudio."
+        },
+        {
+          "texto": "Dosificación de factor IX",
+          "explicacion": "La hemofilia es ligada al X y da sangrado articular y muscular; el cuadro mucocutáneo en una mujer orienta a EvW."
+        },
+        {
+          "texto": "Mielograma",
+          "explicacion": "Plaquetas normales y anemia ferropénica explicada por el sangrado: no hay indicación de estudio medular."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "vwddx2021",
+        "seccion": "Recomendaciones 1-3 (observaciones)",
+        "respaldo": "Los exámenes específicos para EvW son el FvW:Ag, la actividad plaquetaria del FvW (por ejemplo FvW:GPIbM) y el FVIII:C. Con probabilidad alta se piden sin depender de una herramienta de evaluación de sangrado.",
+        "cita": "Specific blood testing for VWD refers to VWF:Ag, platelet-dependent VWF activity (eg, VWF:GPIbM), and FVIII:C",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805340/"
+      },
+      "puntoClave": "Sospecha de EvW: FvW:Ag, actividad del FvW y FVIII:C."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 30 años con sangrado mucocutáneo de larga data. Plaquetas 240.000/µL. FvW antígeno 48 UI/dL, actividad plaquetaria del FvW (FvW:GPIbM) 29 UI/dL, FVIII 52 UI/dL. Cociente actividad/antígeno 0,60. El diagnóstico más probable es:",
+      "alternativas": [
+        {
+          "texto": "Enfermedad de von Willebrand tipo 1",
+          "explicacion": "Con el corte antiguo de 0,5 se habría clasificado como tipo 1; la guía 2021 usa <0,7 para confirmar tipo 2."
+        },
+        {
+          "texto": "Enfermedad de von Willebrand tipo 3",
+          "explicacion": "El tipo 3 es una ausencia casi total de FvW con FVIII muy bajo."
+        },
+        {
+          "texto": "Enfermedad de von Willebrand tipo 2",
+          "explicacion": "Correcta. Un cociente actividad/antígeno <0,7 confirma un defecto cualitativo (2A, 2B o 2M)."
+        },
+        {
+          "texto": "Hemofilia A leve con FvW normal para la edad",
+          "explicacion": "El FVIII es normal y el defecto está en la actividad del FvW."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "vwddx2021",
+        "seccion": "Recomendación 8",
+        "respaldo": "El panel sugiere no usar el corte de 0,5 del cociente actividad plaquetaria del FvW/FvW:Ag y usar <0,7 para confirmar EvW tipo 2 (2A, 2B o 2M).",
+        "cita": "rather using a higher cutoff of <0.7 to confirm type 2 VWD (2A, 2B, or 2M)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805340/"
+      },
+      "puntoClave": "Cociente actividad/antígeno del FvW <0,7: EvW tipo 2."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 79 años, usuario de warfarina por TEP hace 4 meses, sufre una caída. Llega con Glasgow 13 y la TC muestra un hematoma subdural agudo. PA 150/85 mmHg, plaquetas 210.000/µL, INR 3,8. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Suspender warfarina y dar vitamina K oral 2 mg",
+          "explicacion": "Ante sangrado con riesgo vital, la vitamina K oral sola es demasiado lenta; se requiere CCP y vitamina K EV."
+        },
+        {
+          "texto": "Suspender warfarina, complejo protrombínico y vitamina K 5-10 mg EV",
+          "explicacion": "Correcta. La reversión urgente combina CCP con vitamina K EV; el CCP de 4 factores se prefiere sobre el plasma."
+        },
+        {
+          "texto": "Plasma fresco congelado como único tratamiento",
+          "explicacion": "El CCP de 4 factores se prefiere sobre el plasma, y debe agregarse vitamina K EV."
+        },
+        {
+          "texto": "Protamina EV y control de INR en 6 horas antes de decidir cirugía",
+          "explicacion": "La protamina revierte heparinas, no antagonistas de vitamina K."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "trauma2023",
+        "seccion": "Recomendación de reversión de anticoagulantes orales dependientes de vitamina K",
+        "respaldo": "En el paciente de trauma que sangra, se recomienda revertir de urgencia los antagonistas de vitamina K con uso precoz de CCP y 5-10 mg de vitamina K1 EV. La ASH sugiere CCP de 4 factores sobre plasma en el sangrado con riesgo vital.",
+        "cita": "emergency reversal of vitamin K-dependent oral anticoagulants with the early use of both PCC and 5–10 mg i.v. phytomenadione",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/"
+      },
+      "puntoClave": "Sangrado grave con AVK: suspender, CCP de 4 factores y vitamina K 5-10 mg EV."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 72 años con fibrilación auricular en dabigatrán 150 mg cada 12 h, última dosis hace 4 horas. Consulta por hematemesis y melena; PA 80/50 mmHg, FC 124 lpm, Hb 6,9 g/dL, TTPa 58 s (VN 25-35), TP 14 s (VN 11-13,5). Además de la reanimación y el manejo endoscópico, ¿qué indica?",
+      "alternativas": [
+        {
+          "texto": "Andexanet alfa",
+          "explicacion": "Revierte los inhibidores del factor Xa (apixabán, rivaroxabán), no el dabigatrán."
+        },
+        {
+          "texto": "Vitamina K 10 mg EV y plasma fresco congelado",
+          "explicacion": "El dabigatrán es un inhibidor directo de la trombina; la vitamina K no lo revierte."
+        },
+        {
+          "texto": "Protamina",
+          "explicacion": "La protamina revierte heparinas."
+        },
+        {
+          "texto": "Idarucizumab 5 g EV",
+          "explicacion": "Correcta. Es el anticuerpo que une específicamente al dabigatrán; indicado en sangrado con riesgo vital."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "trauma2023",
+        "seccion": "Reversión de inhibidores directos de la trombina",
+        "respaldo": "Si el sangrado amenaza la vida en un paciente con dabigatrán, se recomienda idarucizumab 5 g EV. La ASH 2018 también sugiere idarucizumab en el sangrado con riesgo vital por dabigatrán.",
+        "cita": "If bleeding is life-threatening in those receiving dabigatran, we recommend treatment with idarucizumab (i.v. 5 g)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/"
+      },
+      "puntoClave": "Sangrado vital con dabigatrán: idarucizumab 5 g EV."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "hema-hemostasia-coagulopatias-e01",
+      "tipo": "vf",
+      "afirmacion": "En un paciente con hemofilia y trauma craneal significativo, el concentrado de factor se administra de inmediato, antes de la TC y sin esperar síntomas.",
+      "verdadero": true,
+      "explicacion": "Toda sospecha de hemorragia intracraneana en hemofilia se trata primero; el retraso para estudiar aumenta el daño.",
+      "fuente": {
+        "ref": "wfh2020",
+        "seccion": "Cap. 7.3, Hemorragia del SNC e intracraneana",
+        "respaldo": "Ante trauma craneal significativo o sospecha clínica de hemorragia del SNC, se requiere tratamiento inmediato con concentrado de factor sin esperar más síntomas ni evaluación de laboratorio o radiológica.",
+        "cita": "immediate treatment with CFC infusion is required without waiting for further symptoms to develop or for laboratory or radiologic evaluation",
+        "enlace": "https://www1.wfh.org/publications/files/pdf-1863.pdf#page=102"
+      },
+      "puntoClave": "Hemofilia + sospecha de hemorragia intracraneana: factor primero, imagen después."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-e02",
+      "tipo": "vf",
+      "afirmacion": "La desmopresina puede repetirse a diario por tiempo indefinido en hemofilia A leve sin perder efecto.",
+      "verdadero": false,
+      "explicacion": "Con dosis repetidas aparece taquifilaxia y aumentan las complicaciones (hiponatremia): en general no se usa más de 3 días seguidos.",
+      "fuente": {
+        "ref": "wfh2020",
+        "seccion": "Cap. 5, Desmopresina: dosificación",
+        "respaldo": "Con dosis sucesivas disminuye la respuesta (taquifilaxia) y sube el riesgo de complicaciones, por lo que en general no debe usarse más de 3 días consecutivos.",
+        "cita": "in general, DDAVP should not be used for more than 3 consecutive days",
+        "enlace": "https://www1.wfh.org/publications/files/pdf-1863.pdf#page=76"
+      },
+      "puntoClave": "Desmopresina: máximo 3 días seguidos por taquifilaxia."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-e03",
+      "tipo": "vf",
+      "afirmacion": "En una mujer con EvW y sangrado menstrual abundante que no desea embarazo, se sugiere terapia hormonal o ácido tranexámico por sobre desmopresina.",
+      "verdadero": true,
+      "explicacion": "Si desea embarazo, se sugiere ácido tranexámico sobre desmopresina.",
+      "fuente": {
+        "ref": "vwdtx2021",
+        "seccion": "Recomendación 6a",
+        "respaldo": "El panel sugiere terapia hormonal (anticoncepción combinada o DIU con levonorgestrel) o ácido tranexámico sobre desmopresina en mujeres con EvW y sangrado menstrual abundante que no desean concebir.",
+        "cita": "or tranexamic acid over desmopressin to treat women with VWD with heavy menstrual bleeding who do not wish to conceive",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805326/"
+      },
+      "puntoClave": "EvW con menorragia: hormonal o ácido tranexámico, no desmopresina."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-e04",
+      "tipo": "vf",
+      "afirmacion": "En un paciente con apixabán, un TP normal descarta que tenga niveles terapéuticos del fármaco.",
+      "verdadero": false,
+      "explicacion": "El efecto de los anti-Xa sobre el TP depende del reactivo; un TP normal no excluye niveles terapéuticos, sobre todo de apixabán. Se mide anti-Xa calibrado.",
+      "fuente": {
+        "ref": "ehra2021",
+        "seccion": "Impact of NOACs on other coagulation assays",
+        "respaldo": "El efecto de apixabán, edoxabán y rivaroxabán sobre el TP depende mucho del reactivo; un TP normal no excluye necesariamente niveles terapéuticos, en particular de apixabán.",
+        "cita": "a normal PT does not necessarily exclude therapeutic levels of rivaroxaban, edoxaban and particularly apixaban",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11636576/"
+      },
+      "puntoClave": "Anti-Xa: TP normal no descarta efecto; usar anti-Xa calibrado."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-e05",
+      "tipo": "cifra",
+      "texto": "Sin inhibidor, cada UI/kg de FVIII infundido eleva el FVIII plasmático en aproximadamente ___ UI/dL.",
+      "correcta": "2",
+      "distractores": [
+        "1",
+        "0,5",
+        "4"
+      ],
+      "explicacion": "Por eso la dosis de FVIII se multiplica por 0,5. El FIX sube ~1 UI/dL por UI/kg.",
+      "fuente": {
+        "ref": "wfh2020",
+        "seccion": "Cap. 5, Concentrados de FVIII: dosificación",
+        "respaldo": "Sin inhibidor, cada UI de FVIII por kg infundida eleva el FVIII plasmático en aproximadamente 2 UI/dL; la recuperación depende del IMC.",
+        "cita": "will raise the plasma FVIII level by approximately 2 IU/dL",
+        "enlace": "https://www1.wfh.org/publications/files/pdf-1863.pdf#page=70"
+      },
+      "puntoClave": "FVIII: 1 UI/kg sube ~2 UI/dL; FIX: ~1 UI/dL."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-e06",
+      "tipo": "cifra",
+      "texto": "La dosis única de desmopresina por vía EV o SC es de ___ µg/kg.",
+      "correcta": "0,3",
+      "distractores": [
+        "0,03",
+        "1",
+        "3"
+      ],
+      "explicacion": "Aumenta el FVIII 3 a 6 veces con un máximo alrededor de 60 minutos; por vía EV se diluye y se pasa en 20-30 minutos.",
+      "fuente": {
+        "ref": "wfh2020",
+        "seccion": "Cap. 5, Desmopresina: dosificación",
+        "respaldo": "Una dosis única de 0,3 µg/kg EV o SC eleva el FVIII 3 a 6 veces; el máximo se alcanza unos 60 minutos después.",
+        "cita": "A single dose of 0.3 μg/kg body weight, either via intravenous or subcutaneous administration",
+        "enlace": "https://www1.wfh.org/publications/files/pdf-1863.pdf#page=76"
+      },
+      "puntoClave": "Desmopresina 0,3 µg/kg EV o SC."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-e07",
+      "tipo": "cifra",
+      "texto": "En sangrado mayor de trauma se repone fibrinógeno si el fibrinógeno de Clauss es ≤ ___ mg/dL.",
+      "correcta": "150",
+      "distractores": [
+        "50",
+        "100",
+        "250"
+      ],
+      "explicacion": "Equivale a 1,5 g/L. La dosis inicial sugerida es 3-4 g de concentrado de fibrinógeno o 15-20 unidades de crioprecipitado.",
+      "fuente": {
+        "ref": "trauma2023",
+        "seccion": "Recomendación sobre fibrinógeno",
+        "respaldo": "Se recomienda concentrado de fibrinógeno o crioprecipitado si el sangrado mayor se acompaña de hipofibrinogenemia (signos viscoelásticos o fibrinógeno de Clauss ≤1,5 g/L).",
+        "cita": "accompanied by hypofibrinogenemia (viscoelastic signs of a functional fibrinogen deficit or a plasma Clauss fibrinogen level ≤ 1.5 g/L)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9977110/"
+      },
+      "puntoClave": "Fibrinógeno ≤150 mg/dL con sangrado mayor: concentrado de fibrinógeno o crio."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada anticoagulante con su reversión ante sangrado con riesgo vital.",
+      "pares": [
+        [
+          "Warfarina",
+          "CCP y vitamina K EV"
+        ],
+        [
+          "Dabigatrán",
+          "Idarucizumab"
+        ],
+        [
+          "Rivaroxabán o apixabán",
+          "Andexanet alfa"
+        ],
+        [
+          "Heparina no fraccionada",
+          "Protamina"
+        ]
+      ],
+      "explicacion": "Si no hay andexanet alfa, o con edoxabán, se usa CCP 25-50 U/kg. La protamina se sugiere solo en sangrado con riesgo vital.",
+      "fuente": {
+        "ref": "ash2018",
+        "seccion": "Recomendaciones 17-20",
+        "respaldo": "En sangrado con riesgo vital, la ASH sugiere CCP de 4 factores con vitamina K EV para AVK, andexanet para inhibidores del Xa, idarucizumab para dabigatrán y protamina para HNF o HBPM, además de suspender el fármaco.",
+        "cita": "the ASH guideline panel suggests using protamine in addition to cessation of LMWH or UFH rather than no protamine",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258922/"
+      },
+      "puntoClave": "AVK: CCP + vit K; dabigatrán: idarucizumab; anti-Xa: andexanet o CCP; heparina: protamina."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada tipo de enfermedad de von Willebrand con su defecto.",
+      "pares": [
+        [
+          "Tipo 1",
+          "Déficit cuantitativo parcial"
+        ],
+        [
+          "Tipo 2B",
+          "Mayor afinidad por plaquetas"
+        ],
+        [
+          "Tipo 2N",
+          "Menor unión al FVIII"
+        ],
+        [
+          "Tipo 3",
+          "Ausencia casi total de FvW"
+        ]
+      ],
+      "explicacion": "El tipo 2A pierde los multímeros de alto peso molecular y el 2M tiene menor interacción con plaquetas o colágeno.",
+      "fuente": {
+        "ref": "vwddx2021",
+        "seccion": "Introducción (clasificación ISTH)",
+        "respaldo": "Tipo 1: déficit cuantitativo parcial; tipo 2: anomalías cualitativas (2A sin multímeros grandes, 2B ganancia de función con mayor afinidad por plaquetas, 2M menor interacción, 2N menor unión al FVIII); tipo 3: ausencia virtual de FvW.",
+        "cita": "type 2B results from a gain of function in VWF that increases its affinity for platelets",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7805340/"
+      },
+      "puntoClave": "EvW: 1 cuantitativo parcial; 2 cualitativo; 3 ausencia casi total."
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el estudio de un hombre con sospecha de hemofilia según la WFH.",
+      "pasos": [
+        "Historia de sangrado y antecedentes familiares",
+        "Recuento de plaquetas, TP y TTPa",
+        "Estudio de mezcla si el TTPa está prolongado",
+        "Dosificación de FVIII y FIX"
+      ],
+      "explicacion": "El estudio de mezcla separa déficit de factor de inhibidor; el diagnóstico definitivo de hemofilia es la dosificación del factor.",
+      "fuente": {
+        "ref": "wfh2020",
+        "seccion": "Cap. 3, Screening tests y Correction studies",
+        "respaldo": "Tras la historia, el tamizaje con plaquetas, TP y TTPa orienta la categoría; un tiempo prolongado se estudia con mezcla para definir si es déficit de factor o inhibidor, y luego se dosifica el factor.",
+        "cita": "may help to define whether prolonged coagulation times are due to factor deficiency or circulating anticoagulants or inhibitors",
+        "enlace": "https://www1.wfh.org/publications/files/pdf-1863.pdf#page=44"
+      },
+      "puntoClave": "Historia, tamizaje, mezcla y dosificación de factor."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "hema-hemostasia-coagulopatias-t01",
+      "frente": "¿Gravedad de la hemofilia según nivel de factor?",
+      "reverso": "Grave <1 UI/dL; moderada 1-5 UI/dL; leve 5-40 UI/dL.",
+      "ref": "wfh2020"
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-t02",
+      "frente": "¿Cómo se calcula la dosis de FIX?",
+      "reverso": "Peso (kg) × nivel deseado (UI/dL); vida media de 18-24 h.",
+      "ref": "wfh2020"
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-t03",
+      "frente": "¿FVIII inicial en hemorragia intracraneana (práctica de dosis alta)?",
+      "reverso": "80-100 UI/dL; en práctica de dosis baja, 50-80 UI/dL.",
+      "ref": "wfh2020"
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-t04",
+      "frente": "¿Analgésicos permitidos en hemofilia?",
+      "reverso": "Paracetamol, inhibidores selectivos de COX-2, tramadol o morfina; evitar otros AINE e inyecciones intramusculares.",
+      "ref": "wfh2020"
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-t05",
+      "frente": "¿Qué puntaje ISTH define CID manifiesta?",
+      "reverso": "≥5 puntos (plaquetas, marcadores de fibrina, TP y fibrinógeno), con enfermedad de base.",
+      "ref": "cid2025"
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-t06",
+      "frente": "¿Metas de FvW y FVIII en cirugía mayor por EvW?",
+      "reverso": "Ambos ≥50 UI/dL por al menos 3 días.",
+      "ref": "vwdtx2021"
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-t07",
+      "frente": "¿INR 4,5-10 sin sangrado en usuario de AVK (ASH)?",
+      "reverso": "Suspensión transitoria del AVK, sin vitamina K.",
+      "ref": "ash2018"
+    },
+    {
+      "id": "hema-hemostasia-coagulopatias-t08",
+      "frente": "¿Meta de factor en hematoma de psoas según MINSAL?",
+      "reverso": "Dosis de ataque hasta 60-80% del factor deficitario.",
+      "ref": "minsalhemo"
+    }
+  ]
+}

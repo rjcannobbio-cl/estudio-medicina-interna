@@ -1,0 +1,876 @@
+{
+ "id": "hema-linfomas-y-llc",
+ "especialidad": "Hematología",
+ "tema": "Linfomas y leucemia linfática crónica",
+ "orden": 11,
+ "fuentes": [
+  {
+   "id": "lugano2014",
+   "sociedad": "Clasificación de Lugano",
+   "guia": "Recommendations for initial evaluation, staging, and response assessment of Hodgkin and non-Hodgkin lymphoma: the Lugano classification (Cheson et al. J Clin Oncol 2014;32(27):3059-3068)",
+   "anio": 2014,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4979083/"
+  },
+  {
+   "id": "ehahl2026",
+   "sociedad": "EHA",
+   "guia": "Hodgkin lymphoma: EHA Clinical Practice Guidelines for diagnosis, treatment, and follow-up (HemaSphere 2026;10(6):e70422)",
+   "anio": 2026,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13288861/"
+  },
+  {
+   "id": "ehalbcl2025",
+   "sociedad": "EHA",
+   "guia": "Large B-cell lymphoma (LBCL): EHA Clinical Practice Guidelines for diagnosis, treatment, and follow-up (HemaSphere 2025;9(9):e70207)",
+   "anio": 2025,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12456099/"
+  },
+  {
+   "id": "ehafl2026",
+   "sociedad": "EHA",
+   "guia": "Newly diagnosed and relapsed follicular lymphoma: EHA Clinical Practice Guidelines for diagnosis, treatment, and follow-up (HemaSphere 2026;10(10):e70507)",
+   "anio": 2026,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13680546/"
+  },
+  {
+   "id": "ehacll2026",
+   "sociedad": "EHA",
+   "guia": "EHA Guidelines on management of chronic lymphocytic leukemia and Richter transformation (HemaSphere 2026;10(6):e70403)",
+   "anio": 2026,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13254007/"
+  },
+  {
+   "id": "iwwm7",
+   "sociedad": "IWWM-7",
+   "guia": "Treatment recommendations for patients with Waldenström macroglobulinemia (WM) and related disorders: IWWM-7 consensus (Blood 2014;124(9):1404-1411)",
+   "anio": 2014,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4148763/"
+  },
+  {
+   "id": "minsal2013",
+   "sociedad": "MINSAL",
+   "guia": "Guía de Práctica Clínica GES N° 17, Linfoma No Hodgkin en personas de 15 años y más: recomendaciones vigentes de la guía 2013 (Chile)",
+   "anio": 2013,
+   "url": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/linfoma-en-personas-de-15-anos-y-mas/linfoma-no-hodgkin/recomendaciones-vigentes-de-la-guia-anterior/"
+  }
+ ],
+ "resumen": {
+  "fisiopatologia": {
+   "texto": "Los linfomas son proliferaciones clonales de linfocitos maduros, en su mayoría de estirpe B. El linfoma de Hodgkin clásico (cerca de 95% de los Hodgkin) deriva de células B y su sello histológico son las células de Hodgkin y Reed-Sternberg; tiene distribución etaria bimodal, con un peak en el adulto joven y otro sobre los 55 años. Entre los no Hodgkin, el linfoma de células B grandes es el más frecuente (alrededor de un tercio de los linfomas del adulto), y los reordenamientos de MYC y BCL2 marcan mal pronóstico. El folicular, segundo en frecuencia en Europa, porta la t(14;18) en ~85% de los casos, que sobreexpresa la proteína antiapoptótica BCL2; es indolente y su sobrevida mediana hoy supera los 20 años. La LLC es una expansión de linfocitos B clonales CD5+ CD23+ en sangre, médula y ganglios (mediana de edad al diagnóstico 70 años); su curso depende del estado mutacional de IGHV y de las alteraciones de TP53. Entre 2% y 10% de las LLC se transforma en un linfoma agresivo (síndrome de Richter).",
+   "esquema": [
+    "Clon de linfocitos B maduros (células de Hodgkin y Reed-Sternberg en el Hodgkin clásico)",
+    "Alteraciones genéticas: t(14;18)/BCL2 en el folicular; MYC y BCL2 en células B grandes; TP53 e IGHV no mutado en la LLC",
+    "Adenopatías, masa mediastínica, síntomas B y citopenias por infiltración medular o autoinmunes",
+    "Indolentes (folicular, LLC): vigilancia hasta cumplir criterios; agresivos (Hodgkin, células B grandes): tratamiento curativo inmediato"
+   ],
+   "fuente": [
+    "ehahl2026",
+    "ehalbcl2025",
+    "ehafl2026",
+    "ehacll2026"
+   ],
+   "seccion": "EHA HL: Incidence and epidemiology; EHA LBCL: Abstract; EHA FL: Diagnosis; EHA CLL: Diagnosis y Richter transformation"
+  },
+  "diagnostico": {
+   "puntos": [
+    "Sospecha (guía GES): ganglios no dolorosos de más de 1 cm persistentes por más de un mes, masa abdominal, sudoración nocturna persistente, baja de peso, fiebre sin causa infecciosa, o esplenomegalia con sudoración y baja de peso. Derivar al especialista en un plazo no mayor de 2 semanas.",
+    "El diagnóstico es histológico: biopsia excisional (o incisional) del ganglio, con morfología, inmunohistoquímica, citometría de flujo y estudios moleculares revisados por un hematopatólogo. La punción con aguja fina es insuficiente. La biopsia con aguja gruesa se acepta solo si la excisional no es posible, y si no es diagnóstica debe seguirse de una excisional.",
+    "Síntomas B: fiebre >38,3 °C, sudoración nocturna profusa y baja de peso inexplicada >10% en 6 meses. Según Lugano, el sufijo A o B solo se asigna en el linfoma de Hodgkin, porque solo ahí orienta el tratamiento.",
+    "Hodgkin clásico: adenopatía indolora o síntomas por masa mediastínica; con menos frecuencia prurito, fatiga o dolor ganglionar al ingerir alcohol.",
+    "LLC: ≥5 × 10⁹/L (≥5.000/µL) linfocitos B clonales en sangre periférica, CD19+ CD5+ CD23+ por citometría de flujo; no requiere biopsia de médula para el diagnóstico. Linfoma linfocítico pequeño: <5 × 10⁹/L con compromiso de ganglios o bazo. Linfocitosis B monoclonal: 0,5 a <5 × 10⁹/L sin adenopatías, citopenias ni síntomas B; evoluciona a LLC con necesidad de tratamiento ~1% al año.",
+    "Transformación de Richter: sospechar ante progresión rápida; requiere biopsia, idealmente excisional, y el PET-CT orienta qué lesión biopsiar."
+   ],
+   "fuente": [
+    "minsal2013",
+    "lugano2014",
+    "ehahl2026",
+    "ehacll2026"
+   ],
+   "seccion": "MINSAL: recomendaciones vigentes; Lugano: Initial evaluation; EHA HL: Diagnosis; EHA CLL: Table 2, Diagnosis y Management of RT"
+  },
+  "estudio": {
+   "puntos": [
+    "Etapificación con PET-CT en los linfomas ávidos de FDG (casi todos). TC con contraste en LLC o linfoma linfocítico pequeño, linfoplasmocítico/Waldenström, micosis fungoide y linfomas de la zona marginal, salvo sospecha de transformación. La radiografía de tórax ya no se requiere.",
+    "Etapas de Ann Arbor modificadas (Lugano): I, un ganglio o grupo adyacente; II, dos o más grupos al mismo lado del diafragma; III, ganglios a ambos lados del diafragma (o supradiafragmáticos con bazo); IV, compromiso extralinfático no contiguo. Limitada = I-II no bulky; avanzada = III-IV.",
+    "Bulky: en Hodgkin, masa única ≥10 cm o mayor que un tercio del diámetro transtorácico; en células B grandes, ≥7,5 cm (EHA 2025). Esplenomegalia por TC: >13 cm de longitud vertical.",
+    "Biopsia de médula: no se recomienda en Hodgkin si hay PET-CT basal; en células B grandes, solo si se sospecha otra neoplasia hematológica coexistente (linfoma de bajo grado, mielodisplasia) que cambiaría el manejo.",
+    "Células B grandes: el IPI es obligatorio y el CNS-IPI recomendado antes de tratar (edad, LDH, ECOG, etapa, sitios extranodales). Con alto riesgo de recaída en el SNC, RM y estudio del LCR.",
+    "Antes de tratar: hemograma, LDH, bioquímica y serologías de VHB, VHC y VIH. En Hodgkin además VHS, ECG, ecocardiograma (o MUGA), pruebas de función pulmonar, test de embarazo y consejería reproductiva.",
+    "LLC antes de cada línea: FISH para del(17p) y secuenciación de TP53 (NGS); estado de IGHV una sola vez, antes de la primera línea; Coombs directo; TC solo si se considera venetoclax (riesgo de lisis); ECG y evaluación cardiovascular si se considera un inhibidor de BTK.",
+    "LLC: etapificación clínica de Rai o Binet con examen físico y hemograma, sin imágenes. En etapa temprana asintomática no se necesita perfil biológico."
+   ],
+   "tabla": {
+    "columnas": [
+     "Examen",
+     "Para qué sirve"
+    ],
+    "filas": [
+     [
+      "Biopsia excisional de ganglio",
+      "Diagnóstico histológico (la PAAF no basta)"
+     ],
+     [
+      "PET-CT",
+      "Etapificación de linfomas ávidos de FDG y respuesta (Deauville)"
+     ],
+     [
+      "TC con contraste",
+      "Etapificación de LLC, Waldenström y zona marginal"
+     ],
+     [
+      "Citometría de flujo en sangre",
+      "Diagnóstico de LLC (CD19, CD5, CD23)"
+     ],
+     [
+      "FISH del(17p) y NGS de TP53",
+      "Elegir tratamiento de la LLC, antes de cada línea"
+     ],
+     [
+      "Serología de VHB, VHC y VIH",
+      "Antes de la inmunoquimioterapia"
+     ],
+     [
+      "Ecocardiograma",
+      "Antes de antraciclinas (Hodgkin; células B grandes si edad avanzada o riesgo)"
+     ]
+    ]
+   },
+   "fuente": [
+    "lugano2014",
+    "ehahl2026",
+    "ehalbcl2025",
+    "ehacll2026"
+   ],
+   "seccion": "Lugano: Staging, Tables 1-2; EHA HL: Table 2; EHA LBCL: Tables 2-3; EHA CLL: Table 4"
+  },
+  "tratamiento": {
+   "puntos": [
+    "Hodgkin clásico precoz favorable (sin masa mediastínica grande, sin compromiso extranodal, VHS no elevada y <3 áreas ganglionares): 2 ciclos de ABVD + radioterapia del sitio comprometido 20 Gy.",
+    "Hodgkin precoz desfavorable en ≤60 años: 2 eBEACOPP + 2 ABVD, con radioterapia de 30 Gy solo si el PET-CT final es positivo; alternativa menos intensa: 4 ABVD + 30 Gy.",
+    "Hodgkin avanzado en ≤60 años: BrECADD, 4 ciclos si el PET interino tras 2 ciclos es negativo (Deauville ≤3) o 6 si es positivo; N-AVD por 6 ciclos es la alternativa basada en ABVD y la opción en >60 años aptos.",
+    "Bleomicina: omitirla después del 2.º ciclo de ABVD reduce la toxicidad pulmonar (estudio RATHL); en >60 años no más de 2 ciclos, y considerar omitirla en >70 años.",
+    "Células B grandes: IPI 0 en ≤60 años, 4 ciclos de R-CHOP; un factor de riesgo, 6 ciclos de R-CHOP; IPI 2-5, 6 ciclos de Pola-R-CHP (R-CHOP si no está disponible). R-CHOP cada 14 días no supera al de cada 21, y el trasplante autólogo en primera línea no mejora la sobrevida. Profilaxis primaria con G-CSF en tratamiento curativo, sobre todo en >60 años.",
+    "Folicular asintomático sin alta carga tumoral: vigilancia activa (alternativa: rituximab en monoterapia). Alta carga (masa ≥7 cm, ≥3 sitios ganglionares de ≥3 cm, esplenomegalia sintomática, compresión, derrames, Hb <10 g/dL o plaquetas <100.000/µL por infiltración, síntomas B o progresión rápida): inmunoquimioterapia con rituximab u obinutuzumab. Etapa limitada: radioterapia de 24 Gy a los sitios comprometidos.",
+    "LLC: tratar solo con criterios iwCLL de enfermedad activa: falla medular progresiva (Hb <10 g/dL o plaquetas <100.000/µL), adenopatías masivas (>10 cm) o progresivas, esplenomegalia masiva (>6 cm bajo el reborde) o progresiva, alza de linfocitos >50% en 2 meses o duplicación en <6 meses, autoinmunidad que responde mal a corticoides, compromiso extranodal sintomático, o síntomas (baja de peso >10% en 6 meses, ECOG ≥2, fiebre >38 °C por ≥2 semanas o sudoración nocturna >1 mes sin infección).",
+    "LLC sin alteración de TP53: preferir terapias dirigidas de duración fija sobre las continuas; la quimioinmunoterapia (FCR, BR, clorambucilo con obinutuzumab) ya no se recomienda. Con TP53 alterado: tratamiento continuo con inhibidor de BTK.",
+    "Inhibidores de BTK: preferir acalabrutinib o zanubrutinib sobre ibrutinib por menor toxicidad cardíaca. Evitarlos con arritmias ventriculares o insuficiencia cardíaca no controlada; con cardiopatía o anticoagulación, preferir un inhibidor de BCL-2 (venetoclax).",
+    "LLC con citopenia autoinmune sin indicación de tratar la LLC: corticoides ± inmunoglobulina; si responde mal, rituximab o iniciar el tratamiento de la LLC. Enfermedad por aglutininas frías: rituximab.",
+    "Waldenström: plasmaféresis ante hiperviscosidad sintomática; puede considerarse plasmaféresis preventiva antes de rituximab si la IgM es ≥4 g/dL, por el alza transitoria de IgM (flare); bortezomib si la IgM es alta o hay riesgo de hiperviscosidad."
+   ],
+   "algoritmo": [
+    {
+     "paso": "Ganglio no doloroso >1 cm por más de un mes o síntomas B: derivar al especialista en ≤2 semanas (GES)"
+    },
+    {
+     "paso": "Biopsia excisional con inmunohistoquímica; la LLC se diagnostica por citometría de flujo en sangre"
+    },
+    {
+     "si": "Linfoma ávido de FDG (Hodgkin, células B grandes, folicular)",
+     "entonces": "PET-CT de etapificación",
+     "sino": "TC con contraste (LLC, Waldenström, zona marginal)"
+    },
+    {
+     "si": "Linfoma agresivo (Hodgkin, células B grandes)",
+     "entonces": "Tratamiento curativo según etapa, factores de riesgo e IPI; PET-CT de respuesta (Deauville)",
+     "sino": "Indolente: vigilancia activa hasta cumplir criterios (iwCLL o alta carga tumoral)"
+    },
+    {
+     "paso": "LLC con criterios iwCLL: FISH y NGS de TP53, IGHV y elegir terapia dirigida"
+    }
+   ],
+   "fuente": [
+    "ehahl2026",
+    "ehalbcl2025",
+    "ehafl2026",
+    "ehacll2026",
+    "iwwm7"
+   ],
+   "seccion": "EHA HL: Management of newly diagnosed cHL; EHA LBCL: 1L treatment; EHA FL: Table 4; EHA CLL: Need for treatment, First-line treatment, AIC; IWWM-7: hiperviscosidad"
+  },
+  "seguimiento": {
+   "puntos": [
+    "Respuesta con PET-CT y escala de 5 puntos (Deauville): 1-3 es respuesta metabólica completa; 4-5 indica captación residual (respuesta parcial, sin respuesta o progresión). En Hodgkin, el PET interino es positivo con Deauville ≥4. Si se plantea más tratamiento por captación residual, biopsiar o repetir el PET.",
+    "No se recomiendan imágenes de vigilancia rutinarias tras la remisión (falsos positivos >20%); repetirlas solo ante síntomas o hallazgos.",
+    "Células B grandes: anamnesis, examen y hemograma al menos por 2 años; ecocardiograma de control al año, a los 3 y 5 años y luego cada 5 años.",
+    "Hodgkin: controles con anamnesis, examen, hemograma, VHS y bioquímica; buscar toxicidad tardía (segundas neoplasias, cardiopatía, daño pulmonar, fertilidad).",
+    "LLC en vigilancia: vacunas antineumocócica (conjugada 20-valente y luego polisacárida 23-valente), herpes zóster recombinante, hepatitis B, influenza y COVID-19; nunca vacunas vivas. Inmunoglobulina de reemplazo solo con infecciones recurrentes o graves e IgG <4 g/L (400 mg/dL).",
+    "Guía GES: el seguimiento se inicia a los 30 días de terminado el tratamiento, con especialista y exámenes según necesidad."
+   ],
+   "fuente": [
+    "lugano2014",
+    "ehalbcl2025",
+    "ehahl2026",
+    "ehacll2026",
+    "minsal2013"
+   ],
+   "seccion": "Lugano: Assessment of response y Follow-up; EHA LBCL: Summary of follow-up; EHA HL: Follow-up; EHA CLL: Vaccinations; MINSAL"
+  }
+ },
+ "preguntas": [
+  {
+   "id": "hema-linfomas-y-llc-01",
+   "enunciado": "Hombre de 45 años con adenopatía cervical de 3 cm, indolora, de 6 semanas de evolución, sin signos de infección. Según la clasificación de Lugano, ¿cuál es el procedimiento diagnóstico de elección?",
+   "alternativas": [
+    {
+     "texto": "Punción aspirativa con aguja fina y citología",
+     "explicacion": "Lugano la considera inadecuada para el diagnóstico inicial: no muestra la arquitectura ni da tejido suficiente."
+    },
+    {
+     "texto": "Citometría de flujo de sangre periférica",
+     "explicacion": "Sirve cuando hay expresión leucémica (como en la LLC); no reemplaza la histología de un ganglio."
+    },
+    {
+     "texto": "Biopsia excisional o incisional del ganglio",
+     "explicacion": "Correcta. Da tejido para morfología, inmunohistoquímica, citometría y estudios moleculares."
+    },
+    {
+     "texto": "PET-CT antes de cualquier biopsia",
+     "explicacion": "El PET-CT etapifica; no establece el diagnóstico histológico."
+    },
+    {
+     "texto": "Biopsia de médula ósea",
+     "explicacion": "Es un examen de etapificación en casos seleccionados, no el diagnóstico inicial."
+    }
+   ],
+   "correcta": 2,
+   "fuente": {
+    "ref": "lugano2014",
+    "seccion": "Initial evaluation: Diagnosis",
+    "respaldo": "El diagnóstico de linfoma requiere morfología, inmunohistoquímica y citometría revisadas por un hematopatólogo. La punción con aguja fina es inadecuada; se prefiere la biopsia excisional o incisional, y la de aguja gruesa se reserva para cuando la excisional no es posible.",
+    "cita": "A fine-needle aspirate is inadequate for initial diagnosis.",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4979083/"
+   },
+   "puntoClave": "Linfoma: biopsia excisional; la PAAF no basta y la aguja gruesa solo si la excisional no es posible."
+  },
+  {
+   "id": "hema-linfomas-y-llc-02",
+   "enunciado": "Mujer de 31 años con linfoma de Hodgkin clásico. Según Lugano, ¿cuál de estos hallazgos corresponde a un síntoma B?",
+   "alternativas": [
+    {
+     "texto": "Baja de peso inexplicada de 12% en los últimos 5 meses",
+     "explicacion": "Correcta. La baja de peso inexplicada >10% en 6 meses es síntoma B."
+    },
+    {
+     "texto": "Prurito generalizado persistente",
+     "explicacion": "Se registra en el Hodgkin, pero no es síntoma B."
+    },
+    {
+     "texto": "Dolor ganglionar al ingerir alcohol",
+     "explicacion": "Se consigna en el Hodgkin, pero no es síntoma B."
+    },
+    {
+     "texto": "Fiebre vespertina de 37,8 °C",
+     "explicacion": "El umbral de fiebre para síntoma B es >38,3 °C."
+    },
+    {
+     "texto": "Fatiga que limita las actividades habituales",
+     "explicacion": "La fatiga se anota, pero no define síntoma B."
+    }
+   ],
+   "correcta": 0,
+   "fuente": {
+    "ref": "lugano2014",
+    "seccion": "Initial evaluation: Patient evaluation",
+    "respaldo": "La evaluación clínica registra fiebre >38,3 °C, calofríos, sudoración nocturna profusa y baja de peso inexplicada >10% del peso en 6 meses; también fatiga, prurito y dolor ganglionar con alcohol en el Hodgkin.",
+    "cita": "unexplained weight loss more than 10% of body mass over 6 months",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4979083/"
+   },
+   "puntoClave": "Síntomas B: fiebre >38,3 °C, sudoración nocturna profusa y baja de peso >10% en 6 meses."
+  },
+  {
+   "id": "hema-linfomas-y-llc-03",
+   "enunciado": "Según la clasificación de Lugano, ¿en cuál de estos linfomas la etapificación se hace con TC con contraste en vez de PET-CT?",
+   "alternativas": [
+    {
+     "texto": "Linfoma de Hodgkin clásico",
+     "explicacion": "Es ávido de FDG: se etapifica con PET-CT."
+    },
+    {
+     "texto": "Linfoma difuso de células grandes B",
+     "explicacion": "Es ávido de FDG: se etapifica con PET-CT."
+    },
+    {
+     "texto": "Linfoma folicular",
+     "explicacion": "Es ávido de FDG: se etapifica con PET-CT."
+    },
+    {
+     "texto": "Linfoma de células del manto",
+     "explicacion": "Es habitualmente ávido de FDG, aunque el PET detecta mal el compromiso intestinal."
+    },
+    {
+     "texto": "Linfoma linfocítico pequeño",
+     "explicacion": "Correcta. La LLC/linfoma linfocítico pequeño, junto al linfoplasmocítico, la micosis fungoide y los de zona marginal, no es de captación confiable: se usa TC."
+    }
+   ],
+   "correcta": 4,
+   "fuente": {
+    "ref": "lugano2014",
+    "seccion": "Recommendation for revisions to staging criteria",
+    "respaldo": "El PET-CT es el estándar para etapificar los linfomas ganglionares ávidos de FDG, que son casi todos salvo LLC/linfoma linfocítico pequeño, linfoplasmocítico/Waldenström, micosis fungoide y zona marginal, en los que se usa TC.",
+    "cita": "essentially all histologies except chronic lymphocytic leukemia/small lymphocytic lymphoma, lymphoplasmacytic lymphoma/Waldenström's macroglobulinemia",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4979083/"
+   },
+   "puntoClave": "PET-CT en linfomas ávidos; TC en LLC, Waldenström, micosis fungoide y zona marginal."
+  },
+  {
+   "id": "hema-linfomas-y-llc-04",
+   "enunciado": "Hombre de 52 años con linfoma difuso de células grandes B tratado con 6 ciclos de R-CHOP. El PET-CT final muestra una masa residual con captación mayor que el mediastino pero menor que el hígado (Deauville 3). Según la guía EHA 2025, ¿cómo se interpreta?",
+   "alternativas": [
+    {
+     "texto": "Respuesta parcial que requiere radioterapia de consolidación",
+     "explicacion": "Deauville 3 se considera respuesta metabólica completa; la radioterapia se reserva para enfermedad residual PET positiva."
+    },
+    {
+     "texto": "Respuesta metabólica completa",
+     "explicacion": "Correcta. Deauville 1 a 3 indica respuesta metabólica completa, con o sin masa residual."
+    },
+    {
+     "texto": "Enfermedad estable; repetir el PET en 3 meses",
+     "explicacion": "No es enfermedad estable: la captación no supera al hígado."
+    },
+    {
+     "texto": "Progresión metabólica; iniciar tratamiento de rescate",
+     "explicacion": "La progresión requiere captación mayor que el hígado o lesiones nuevas."
+    },
+    {
+     "texto": "Resultado indeterminado que obliga a biopsiar la masa",
+     "explicacion": "La biopsia o el PET de control se reservan para captación residual positiva (Deauville 4-5)."
+    }
+   ],
+   "correcta": 1,
+   "fuente": {
+    "ref": "ehalbcl2025",
+    "seccion": "Response assessment",
+    "respaldo": "La respuesta se evalúa con PET-CT y la escala de 5 puntos (Deauville): puntajes 1 a 3 indican respuesta metabólica completa. Ante captación residual positiva se sugiere biopsia o PET de control.",
+    "cita": "with scores of 1–3 on the five‐point scale (Deauville Score [DS]) indicating complete metabolic response (CMR)",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12456099/"
+   },
+   "puntoClave": "Deauville 1-3 = respuesta metabólica completa; 4-5 = captación residual."
+  },
+  {
+   "id": "hema-linfomas-y-llc-05",
+   "enunciado": "Mujer de 26 años con linfoma de Hodgkin clásico etapa IIA: dos áreas ganglionares cervicales, sin masa mediastínica grande, sin compromiso extranodal y VHS 22 mm/h. Según la EHA 2026, ¿cuál es el tratamiento estándar?",
+   "alternativas": [
+    {
+     "texto": "4 ciclos de ABVD y radioterapia de 30 Gy",
+     "explicacion": "Es la alternativa menos intensa para el Hodgkin precoz desfavorable."
+    },
+    {
+     "texto": "2 ciclos de eBEACOPP y 2 de ABVD",
+     "explicacion": "Es el esquema del Hodgkin precoz desfavorable en ≤60 años."
+    },
+    {
+     "texto": "6 ciclos de N-AVD sin radioterapia",
+     "explicacion": "Es una opción para el Hodgkin avanzado."
+    },
+    {
+     "texto": "2 ciclos de ABVD y radioterapia de 20 Gy",
+     "explicacion": "Correcta. Sin factores de riesgo (masa mediastínica grande, extranodal, VHS alta, ≥3 áreas) es precoz favorable."
+    },
+    {
+     "texto": "BrECADD por 4 ciclos según PET interino",
+     "explicacion": "Es el estándar del Hodgkin avanzado en ≤60 años."
+    }
+   ],
+   "correcta": 3,
+   "fuente": {
+    "ref": "ehahl2026",
+    "seccion": "Treatment of early-stage cHL, recomendaciones y Table 1",
+    "respaldo": "El Hodgkin clásico precoz favorable (etapa I-II sin factores de riesgo) se trata con 2 ciclos de ABVD seguidos de radioterapia del sitio comprometido de 20 Gy. Los factores de riesgo son masa mediastínica grande, compromiso extranodal, VHS elevada y ≥3 áreas ganglionares.",
+    "cita": "Early‐stage favorable cHL should be treated with two cycles of ABVD followed by 20 Gy involved‐site RT",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13288861/"
+   },
+   "puntoClave": "Hodgkin precoz favorable: 2 ABVD + 20 Gy; los factores de riesgo lo vuelven desfavorable."
+  },
+  {
+   "id": "hema-linfomas-y-llc-06",
+   "enunciado": "Hombre de 55 años con linfoma difuso de células grandes B etapa III, LDH normal, ECOG 1 y un solo sitio extranodal (IPI 1, dado por la etapa). Según la EHA 2025, ¿cuál es el tratamiento estándar?",
+   "alternativas": [
+    {
+     "texto": "4 ciclos de R-CHOP",
+     "explicacion": "El esquema abreviado corresponde a IPI 0 en ≤60 años."
+    },
+    {
+     "texto": "6 ciclos de Pola-R-CHP",
+     "explicacion": "Es el estándar para IPI 2 a 5."
+    },
+    {
+     "texto": "6 ciclos de R-CHOP",
+     "explicacion": "Correcta. Con un factor de riesgo (etapa III-IV, o I-II con LDH alta o mal estado funcional), 6 ciclos de R-CHOP."
+    },
+    {
+     "texto": "6 ciclos de R-CHOP cada 14 días",
+     "explicacion": "El esquema dosis densa no es superior a R-CHOP cada 21 días."
+    },
+    {
+     "texto": "Quimioterapia en altas dosis con trasplante autólogo",
+     "explicacion": "En primera línea no mejora la sobrevida."
+    }
+   ],
+   "correcta": 2,
+   "fuente": {
+    "ref": "ehalbcl2025",
+    "seccion": "1L LBCL, 1 risk factor",
+    "respaldo": "En pacientes con un factor de riesgo (etapa III-IV sin otro factor, o etapa I-II con LDH alta o mal estado funcional), el estándar son 6 ciclos de R-CHOP.",
+    "cita": "R‐CHOP for six cycles is the standard approach",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12456099/"
+   },
+   "puntoClave": "Células B grandes: IPI 0 ≤60 años, 4 R-CHOP; IPI 1, 6 R-CHOP; IPI 2-5, 6 Pola-R-CHP."
+  },
+  {
+   "id": "hema-linfomas-y-llc-07",
+   "enunciado": "Hombre de 70 años con LLC Binet A, asintomático, en vigilancia. Según los criterios iwCLL que adopta la EHA 2026, ¿cuál de estos hallazgos indica iniciar tratamiento?",
+   "alternativas": [
+    {
+     "texto": "Tiempo de duplicación linfocitaria de 4 meses",
+     "explicacion": "Correcta. La duplicación en <6 meses (o alza >50% en 2 meses) es criterio de enfermedad activa."
+    },
+    {
+     "texto": "IGHV no mutado en el estudio molecular",
+     "explicacion": "El perfil de alto riesgo no es indicación de tratar sin enfermedad activa."
+    },
+    {
+     "texto": "Linfocitos de 45.000/µL estables por 2 años",
+     "explicacion": "La cifra absoluta de linfocitos no es criterio de tratamiento."
+    },
+    {
+     "texto": "Plaquetas de 135.000/µL estables",
+     "explicacion": "El corte de falla medular es <100.000/µL."
+    },
+    {
+     "texto": "Adenopatías cervicales de 2 cm sin cambios",
+     "explicacion": "Se requieren adenopatías masivas (>10 cm), progresivas o sintomáticas."
+    }
+   ],
+   "correcta": 0,
+   "fuente": {
+    "ref": "ehacll2026",
+    "seccion": "Need for treatment (criterios iwCLL 2018)",
+    "respaldo": "Basta un criterio iwCLL para tratar; entre ellos, linfocitosis progresiva con alza >50% en 2 meses o tiempo de duplicación <6 meses, descartando otras causas de linfocitosis.",
+    "cita": "Progressive lymphocytosis with an increase of >50% over a 2‐month period, or lymphocyte doubling time (LDT) < 6 months.",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13254007/"
+   },
+   "puntoClave": "LLC: tratar solo con criterios iwCLL (duplicación <6 meses, Hb <10, plaquetas <100.000, masas, síntomas)."
+  },
+  {
+   "id": "hema-linfomas-y-llc-08",
+   "enunciado": "Mujer de 66 años con LLC que cumple criterios iwCLL para iniciar la primera línea. Según la EHA 2026, ¿qué estudio debe hacerse antes de elegir el tratamiento y repetirse antes de cada línea siguiente?",
+   "alternativas": [
+    {
+     "texto": "Biopsia de médula ósea",
+     "explicacion": "Solo se considera ante citopenia grave o de causa poco clara."
+    },
+    {
+     "texto": "Cariotipo complejo por citogenética",
+     "explicacion": "No se recomienda fuera de ensayos clínicos por baja reproducibilidad."
+    },
+    {
+     "texto": "Estado mutacional de IGHV",
+     "explicacion": "Se determina una sola vez, antes de la primera línea, porque no cambia en el tiempo."
+    },
+    {
+     "texto": "PET-CT de cuerpo entero",
+     "explicacion": "La LLC no se etapifica con PET; la TC se pide solo si se considera venetoclax."
+    },
+    {
+     "texto": "FISH para del(17p) y secuenciación de TP53",
+     "explicacion": "Correcta. Ambas alteraciones de TP53 deben evaluarse antes de cada línea de tratamiento."
+    }
+   ],
+   "correcta": 4,
+   "fuente": {
+    "ref": "ehacll2026",
+    "seccion": "TP53 gene aberrations",
+    "respaldo": "Deben evaluarse la deleción 17p (por FISH) y las mutaciones de TP53 (por NGS) antes de cada línea de tratamiento, porque pueden aparecer con la evolución de la enfermedad.",
+    "cita": "Based on the current evidence, both del(17p) and TP53 gene mutations should be assessed before each line of treatment.",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13254007/"
+   },
+   "puntoClave": "TP53 (FISH y NGS) antes de cada línea; IGHV una sola vez."
+  },
+  {
+   "id": "hema-linfomas-y-llc-p01",
+   "estilo": "prueba",
+   "enunciado": "Hombre de 68 años, hipertenso, derivado desde el consultorio por linfocitosis en un hemograma de control. Asintomático, sin baja de peso. Examen: adenopatías cervicales y axilares de 1 a 1,5 cm, sin esplenomegalia. Hemograma: leucocitos 24.000/µL, linfocitos 19.500/µL, Hb 13,6 g/dL, plaquetas 198.000/µL. Frotis con linfocitos pequeños de aspecto maduro. ¿El examen que corresponde solicitar para confirmar el diagnóstico es?",
+   "alternativas": [
+    {
+     "texto": "Mielograma y biopsia de médula ósea",
+     "explicacion": "No se requiere para diagnosticar LLC; se reserva para citopenias graves o poco claras."
+    },
+    {
+     "texto": "Citometría de flujo de sangre periférica",
+     "explicacion": "Correcta. Confirma ≥5 × 10⁹/L linfocitos B clonales CD19+ CD5+ CD23+."
+    },
+    {
+     "texto": "Biopsia excisional de un ganglio axilar",
+     "explicacion": "Con expresión leucémica, el diagnóstico se hace en sangre; la biopsia se reserva para sospecha de transformación."
+    },
+    {
+     "texto": "PET-CT de cuello, tórax y abdomen",
+     "explicacion": "La LLC no es de captación confiable y su etapificación es clínica (Rai o Binet)."
+    }
+   ],
+   "correcta": 1,
+   "fuente": {
+    "ref": "ehacll2026",
+    "seccion": "Diagnosis",
+    "respaldo": "El diagnóstico de LLC se establece por citometría de flujo que documenta ≥5 × 10⁹/L linfocitos B clonales positivos para CD19, CD5 y CD23.",
+    "cita": "A diagnosis of CLL is established by immunophenotyping using flow cytometry to document the presence of",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13254007/"
+   },
+   "puntoClave": "LLC se confirma con citometría de flujo en sangre: ≥5.000/µL B clonales CD19+ CD5+ CD23+."
+  },
+  {
+   "id": "hema-linfomas-y-llc-p02",
+   "estilo": "prueba",
+   "enunciado": "Mujer de 27 años, sin antecedentes, derivada por adenopatía supraclavicular izquierda de 2,5 cm, indolora, de 6 semanas de evolución, con prurito y sudoración nocturna. Radiografía de tórax: ensanchamiento mediastínico. Hemograma: leucocitos 9.800/µL con fórmula normal; VHS 48 mm/h. ¿El examen que corresponde solicitar para el diagnóstico es?",
+   "alternativas": [
+    {
+     "texto": "Punción aspirativa con aguja fina del ganglio",
+     "explicacion": "Es insuficiente: el Hodgkin requiere ver la arquitectura y la inmunofenotipificación."
+    },
+    {
+     "texto": "PET-CT de cuerpo entero",
+     "explicacion": "Etapifica una vez hecho el diagnóstico; no lo reemplaza."
+    },
+    {
+     "texto": "Biopsia de médula ósea",
+     "explicacion": "No se recomienda en Hodgkin si hay PET-CT basal, y no es el examen diagnóstico."
+    },
+    {
+     "texto": "Biopsia excisional del ganglio supraclavicular",
+     "explicacion": "Correcta. La EHA recomienda biopsia excisional siempre que sea posible."
+    }
+   ],
+   "correcta": 3,
+   "fuente": {
+    "ref": "ehahl2026",
+    "seccion": "Histopathology and immunohistochemistry, recomendaciones",
+    "respaldo": "El diagnóstico de Hodgkin requiere histología: se recomienda biopsia excisional del ganglio, y aguja gruesa solo si no es posible; la punción con aguja fina es insuficiente.",
+    "cita": "The diagnosis of HL should be made based on an excisional lymph node biopsy whenever possible",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13288861/"
+   },
+   "puntoClave": "Sospecha de Hodgkin: biopsia excisional primero; el PET-CT viene después, para etapificar."
+  },
+  {
+   "id": "hema-linfomas-y-llc-p03",
+   "estilo": "prueba",
+   "enunciado": "Hombre de 72 años con macroglobulinemia de Waldenström diagnosticada hace un año, derivado por anemia progresiva (Hb 9,2 g/dL). Sin epistaxis, cefalea ni alteraciones visuales; fondo de ojo sin hemorragias. IgM sérica 5,1 g/dL. Se decide iniciar un esquema que incluye rituximab. ¿La conducta más adecuada antes de la primera dosis de rituximab es?",
+   "alternativas": [
+    {
+     "texto": "Plasmaféresis preventiva",
+     "explicacion": "Correcta. Con IgM ≥4 g/dL puede considerarse plasmaféresis previa para evitar un flare sintomático de IgM."
+    },
+    {
+     "texto": "Transfusión de 2 unidades de glóbulos rojos",
+     "explicacion": "No hay inestabilidad que la justifique, y con paraproteína alta conviene no aumentar la viscosidad."
+    },
+    {
+     "texto": "Rituximab sin otra medida y control de IgM al mes",
+     "explicacion": "Ignora el riesgo de alza transitoria de IgM con hiperviscosidad tras rituximab."
+    },
+    {
+     "texto": "Esperar a que aparezcan síntomas de hiperviscosidad",
+     "explicacion": "La medida es preventiva: se busca evitar el flare sintomático."
+    }
+   ],
+   "correcta": 0,
+   "fuente": {
+    "ref": "iwwm7",
+    "seccion": "Patients with symptomatic hyperviscosity, cryoglobulinemia, or cold agglutinemia",
+    "respaldo": "El rituximab puede producir un alza transitoria de IgM (flare) que empeora los síntomas por paraproteína. Se puede considerar plasmaféresis preventiva antes de rituximab con IgM ≥4 g/dL; el bortezomib baja la IgM rápidamente.",
+    "cita": "Preemptive plasmapheresis before rituximab may be considered for patients with IgM ≥ 4 g/dL to avoid symptomatic IgM flare.",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4148763/"
+   },
+   "puntoClave": "Waldenström con IgM ≥4 g/dL: plasmaféresis preventiva antes de rituximab por el flare."
+  },
+  {
+   "id": "hema-linfomas-y-llc-p04",
+   "estilo": "prueba",
+   "enunciado": "Mujer de 63 años derivada por adenopatías inguinales. Biopsia excisional: linfoma folicular grado 1-2. PET-CT: adenopatías inguinales, ilíacas y retroperitoneales (etapa III), la mayor de 2,8 cm, sin esplenomegalia ni derrames. Asintomática, Hb 13,1 g/dL, plaquetas 220.000/µL, LDH normal. ¿La conducta más adecuada es?",
+   "alternativas": [
+    {
+     "texto": "R-CHOP por 6 ciclos",
+     "explicacion": "Es el tratamiento del linfoma de células B grandes, no del folicular sin carga alta."
+    },
+    {
+     "texto": "Radioterapia de 24 Gy a los sitios comprometidos",
+     "explicacion": "La radioterapia es el tratamiento de la etapa limitada (I-II)."
+    },
+    {
+     "texto": "Vigilancia activa con controles clínicos",
+     "explicacion": "Correcta. Asintomática y sin criterios de alta carga tumoral: vigilancia hasta que aparezcan."
+    },
+    {
+     "texto": "Inmunoquimioterapia con anti-CD20 y mantención",
+     "explicacion": "Se reserva para la alta carga tumoral (masa ≥7 cm, ≥3 sitios de ≥3 cm, citopenias, síntomas)."
+    }
+   ],
+   "correcta": 2,
+   "fuente": {
+    "ref": "ehafl2026",
+    "seccion": "Advanced-stage FL: treatment indication (Table 4)",
+    "respaldo": "La indicación de tratar se basa en criterios de alta carga tumoral; los pacientes asintomáticos sin alta carga son candidatos a vigilancia activa, con rituximab en monoterapia como alternativa.",
+    "cita": "Generally, asymptomatic patients without high‐tumor burden disease are candidates for active surveillance",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13680546/"
+   },
+   "puntoClave": "Folicular avanzado asintomático sin alta carga tumoral: vigilancia activa."
+  }
+ ],
+ "ejercicios": [
+  {
+   "id": "hema-linfomas-y-llc-e01",
+   "tipo": "vf",
+   "afirmacion": "La guía GES chilena recomienda sospechar linfoma ante ganglios no dolorosos de más de 1 cm que persisten por más de un mes.",
+   "verdadero": true,
+   "explicacion": "Es uno de los signos de sospecha de la guía, junto a sudoración nocturna, baja de peso, fiebre sin infección y masa abdominal; luego se deriva al especialista en ≤2 semanas.",
+   "fuente": {
+    "ref": "minsal2013",
+    "seccion": "Recomendaciones vigentes de la guía anterior",
+    "respaldo": "La guía recomienda sospechar linfoma ante ganglios no dolorosos persistentes de más de 1 cm y por más de un mes, entre otros signos y síntomas.",
+    "cita": "Ganglios no dolorosos persistentes de más de 1 cm y por más de un mes.",
+    "enlace": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/linfoma-en-personas-de-15-anos-y-mas/linfoma-no-hodgkin/recomendaciones-vigentes-de-la-guia-anterior/"
+   },
+   "puntoClave": "GES: ganglio indoloro >1 cm por más de un mes = sospecha de linfoma."
+  },
+  {
+   "id": "hema-linfomas-y-llc-e02",
+   "tipo": "vf",
+   "afirmacion": "En el linfoma de Hodgkin etapificado con PET-CT, la biopsia de médula ósea sigue siendo obligatoria.",
+   "verdadero": false,
+   "explicacion": "Falso. Por su mayor sensibilidad, el PET-CT basal reemplazó a la biopsia de médula en el Hodgkin.",
+   "fuente": {
+    "ref": "ehahl2026",
+    "seccion": "Staging and response assessment, recomendaciones",
+    "respaldo": "Dada su mayor sensibilidad, el PET-CT reemplazó la biopsia de médula al diagnóstico; no se recomienda biopsia de médula si hay PET-CT basal.",
+    "cita": "A bone marrow biopsy is not recommended at initial staging if a baseline PET/CT is performed.",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13288861/"
+   },
+   "puntoClave": "Hodgkin con PET-CT basal: sin biopsia de médula."
+  },
+  {
+   "id": "hema-linfomas-y-llc-e03",
+   "tipo": "vf",
+   "afirmacion": "Para el tratamiento continuo de la LLC, la EHA 2026 prefiere acalabrutinib o zanubrutinib sobre ibrutinib.",
+   "verdadero": true,
+   "explicacion": "Los inhibidores de BTK de segunda generación son más selectivos y tienen menos toxicidad cardíaca; quien ya tolera bien ibrutinib no necesita cambiarlo.",
+   "fuente": {
+    "ref": "ehacll2026",
+    "seccion": "Continuous treatment, recomendación",
+    "respaldo": "Acalabrutinib y zanubrutinib, más selectivos y con menos toxicidad cardíaca, se prefieren sobre ibrutinib en pacientes nuevos; quienes están bien controlados con ibrutinib no deben cambiarse.",
+    "cita": "Acalabrutinib and zanubrutinib should be preferred over ibrutinib for continuous treatment of all new patients",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13254007/"
+   },
+   "puntoClave": "iBTK continuo en LLC: acalabrutinib o zanubrutinib antes que ibrutinib."
+  },
+  {
+   "id": "hema-linfomas-y-llc-e04",
+   "tipo": "vf",
+   "afirmacion": "En la LLC Binet A asintomática, un IGHV no mutado o un índice pronóstico de alto riesgo es indicación para iniciar tratamiento.",
+   "verdadero": false,
+   "explicacion": "Falso. Sin enfermedad activa según iwCLL no se trata, aunque el perfil biológico sea de alto riesgo; tratar antes no ha mejorado la sobrevida.",
+   "fuente": {
+    "ref": "ehacll2026",
+    "seccion": "Staging and prognostic scores",
+    "respaldo": "Clasificar a un paciente como de alto riesgo por índices pronósticos no es indicación de tratar la LLC asintomática sin enfermedad activa según iwCLL.",
+    "cita": "is not an indication to start treatment for CLL in asymptomatic patients without active disease",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13254007/"
+   },
+   "puntoClave": "LLC asintomática: el alto riesgo biológico no es indicación de tratar."
+  },
+  {
+   "id": "hema-linfomas-y-llc-e05",
+   "tipo": "cifra",
+   "texto": "Para diagnosticar LLC se requieren ≥ ___ × 10⁹/L linfocitos B clonales CD19+ CD5+ CD23+ en sangre periférica.",
+   "correcta": "5",
+   "distractores": [
+    "0,5",
+    "10",
+    "3"
+   ],
+   "explicacion": "Con ≥5 × 10⁹/L es LLC; entre 0,5 y <5 × 10⁹/L sin adenopatías ni citopenias es linfocitosis B monoclonal.",
+   "fuente": {
+    "ref": "ehacll2026",
+    "seccion": "Diagnosis y Table 2",
+    "respaldo": "La LLC se define por ≥5 × 10⁹/L linfocitos B clonales positivos para CD19, CD5 y CD23 en sangre; la linfocitosis B monoclonal tiene menos de esa cifra.",
+    "cita": "clonal B lymphocytes that are positive for CD19, CD5, and CD23",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13254007/"
+   },
+   "puntoClave": "LLC ≥5 × 10⁹/L B clonales; linfocitosis B monoclonal 0,5 a <5 × 10⁹/L."
+  },
+  {
+   "id": "hema-linfomas-y-llc-e06",
+   "tipo": "cifra",
+   "texto": "Según Lugano, en el linfoma de Hodgkin una masa ganglionar única es bulky si mide ≥ ___ cm o más de un tercio del diámetro transtorácico.",
+   "correcta": "10",
+   "distractores": [
+    "5",
+    "7,5",
+    "13"
+   ],
+   "explicacion": "Es la definición de bulky para Hodgkin; en células B grandes la EHA 2025 usa ≥7,5 cm, y 13 cm es el corte de esplenomegalia por TC.",
+   "fuente": {
+    "ref": "lugano2014",
+    "seccion": "Tumor bulk",
+    "respaldo": "Para el Hodgkin se mantiene como bulky una masa ganglionar única de 10 cm o mayor que un tercio del diámetro transtorácico por TC.",
+    "cita": "of 10 cm or greater than a third of the transthoracic diameter at any level of thoracic vertebrae",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4979083/"
+   },
+   "puntoClave": "Bulky en Hodgkin: ≥10 cm o >1/3 del diámetro transtorácico."
+  },
+  {
+   "id": "hema-linfomas-y-llc-e07",
+   "tipo": "cifra",
+   "texto": "Criterio iwCLL de falla medular progresiva para tratar la LLC: hemoglobina < ___ g/dL.",
+   "correcta": "10",
+   "distractores": [
+    "12",
+    "8",
+    "11"
+   ],
+   "explicacion": "Hb <10 g/dL (100 g/L) o plaquetas <100.000/µL; un recuento de plaquetas bajo pero estable no obliga a tratar.",
+   "fuente": {
+    "ref": "ehacll2026",
+    "seccion": "Need for treatment (criterio 1)",
+    "respaldo": "La falla medular progresiva se considera indicación de tratar con hemoglobina <100 g/L o plaquetas <100 G/L; plaquetas bajas estables no siempre requieren tratamiento.",
+    "cita": "Cut‐off levels of hemoglobin <100 g/L or platelet counts <100 G/L are generally regarded as indication for treatment.",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13254007/"
+   },
+   "puntoClave": "Falla medular en LLC: Hb <10 g/dL o plaquetas <100.000/µL."
+  },
+  {
+   "id": "hema-linfomas-y-llc-e08",
+   "tipo": "emparejar",
+   "instruccion": "Une cada linfoma con su marcador característico.",
+   "pares": [
+    [
+     "Linfoma folicular",
+     "t(14;18) con sobreexpresión de BCL2"
+    ],
+    [
+     "Leucemia linfática crónica",
+     "Linfocitos B CD5+ CD23+"
+    ],
+    [
+     "Hodgkin clásico",
+     "Células de Hodgkin y Reed-Sternberg"
+    ],
+    [
+     "Células B grandes de alto grado",
+     "Reordenamiento de MYC y BCL2"
+    ]
+   ],
+   "explicacion": "La t(14;18) está en ~85% de los foliculares; CD5 y CD23 definen la LLC por citometría; las células de Reed-Sternberg son el sello del Hodgkin; MYC con BCL2 reordenados definen un linfoma B agresivo de mal pronóstico.",
+   "fuente": {
+    "ref": "ehafl2026",
+    "seccion": "Diagnosis",
+    "respaldo": "Alrededor de 85% de los linfomas foliculares tiene la translocación t(14;18)(q32;q21), que lleva a sobreexpresar la proteína antiapoptótica BCL2.",
+    "cita": "Approximately 85% of FL cases harbor the t(14;18)(q32;q21) translocation, leading to overexpression of the anti‐apoptotic BCL2 protein.",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13680546/"
+   },
+   "puntoClave": "Folicular t(14;18)/BCL2; LLC CD5+ CD23+; Hodgkin Reed-Sternberg; MYC + BCL2 = alto grado."
+  },
+  {
+   "id": "hema-linfomas-y-llc-e09",
+   "tipo": "emparejar",
+   "instruccion": "Une cada situación con el tratamiento de primera línea recomendado por la EHA.",
+   "pares": [
+    [
+     "Hodgkin precoz favorable",
+     "2 ABVD + radioterapia 20 Gy"
+    ],
+    [
+     "Células B grandes IPI 2-5",
+     "6 ciclos de Pola-R-CHP"
+    ],
+    [
+     "Folicular con alta carga tumoral",
+     "Inmunoquimioterapia con anti-CD20"
+    ],
+    [
+     "LLC con TP53 alterado",
+     "Inhibidor de BTK continuo"
+    ]
+   ],
+   "explicacion": "Pola-R-CHP mejoró en 6,5% la sobrevida libre de progresión a 2 años frente a R-CHOP en IPI 2-5; en LLC con TP53 alterado se sugiere tratamiento continuo sobre el de duración fija.",
+   "fuente": {
+    "ref": "ehalbcl2025",
+    "seccion": "1L LBCL, IPI 2-5",
+    "respaldo": "Pola-R-CHP mostró 6,5% más de sobrevida libre de progresión a 2 años que R-CHOP en el estudio POLARIX y es el estándar para IPI 2 a 5; R-CHOP es alternativa si no está disponible.",
+    "cita": "making it the standard for IPI 2–5 disease in many regions",
+    "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12456099/"
+   },
+   "puntoClave": "Pola-R-CHP para células B grandes con IPI 2-5."
+  },
+  {
+   "id": "hema-linfomas-y-llc-e10",
+   "tipo": "ordenar",
+   "instruccion": "Ordena el estudio de una adenopatía sospechosa de linfoma.",
+   "pasos": [
+    "Ganglio indoloro >1 cm persistente más de un mes",
+    "Derivación al especialista en ≤2 semanas",
+    "Biopsia excisional del ganglio",
+    "Etapificación con PET-CT",
+    "Tratamiento según etapa y factores de riesgo"
+   ],
+   "explicacion": "La guía GES define la sospecha, la derivación y la biopsia quirúrgica; la etapificación con PET-CT (Lugano) solo se hace con diagnóstico histológico.",
+   "fuente": {
+    "ref": "minsal2013",
+    "seccion": "Recomendaciones vigentes de la guía anterior",
+    "respaldo": "Todo paciente con sospecha de linfoma debe derivarse al especialista en no más de 2 semanas, y el diagnóstico se realiza por biopsia quirúrgica o excisional de ganglio o tejido.",
+    "cita": "El diagnóstico de linfoma se realiza por biopsia quirúrgica/excisional de ganglio o tejido.",
+    "enlace": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/guias-de-practica-clinica/linfoma-en-personas-de-15-anos-y-mas/linfoma-no-hodgkin/recomendaciones-vigentes-de-la-guia-anterior/"
+   },
+   "puntoClave": "Sospecha, derivación, biopsia excisional, PET-CT y recién entonces tratamiento."
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "hema-linfomas-y-llc-t01",
+   "frente": "¿Plazo GES de derivación ante sospecha de linfoma?",
+   "reverso": "Al especialista en no más de 2 semanas.",
+   "ref": "minsal2013"
+  },
+  {
+   "id": "hema-linfomas-y-llc-t02",
+   "frente": "¿Definición de bulky en células B grandes (EHA 2025)?",
+   "reverso": "Diámetro tumoral máximo ≥7,5 cm.",
+   "ref": "ehalbcl2025"
+  },
+  {
+   "id": "hema-linfomas-y-llc-t03",
+   "frente": "¿Primera línea del Hodgkin avanzado en ≤60 años (EHA 2026)?",
+   "reverso": "BrECADD: 4 ciclos si el PET interino es negativo, 6 si es positivo. Alternativa: 6 ciclos de N-AVD.",
+   "ref": "ehahl2026"
+  },
+  {
+   "id": "hema-linfomas-y-llc-t04",
+   "frente": "¿Qué es la transformación de Richter?",
+   "reverso": "Linfoma agresivo (células B grandes o, menos, Hodgkin) en 2-10% de las LLC; requiere biopsia, idealmente excisional.",
+   "ref": "ehacll2026"
+  },
+  {
+   "id": "hema-linfomas-y-llc-t05",
+   "frente": "¿AHAI caliente en LLC sin criterio para tratar la LLC?",
+   "reverso": "Corticoides ± inmunoglobulina; rituximab o tratar la LLC si responde mal.",
+   "ref": "ehacll2026"
+  },
+  {
+   "id": "hema-linfomas-y-llc-t06",
+   "frente": "¿Cuándo preferir venetoclax sobre un inhibidor de BTK en LLC?",
+   "reverso": "Con cardiopatía o anticoagulación; evitar iBTK con arritmias ventriculares o insuficiencia cardíaca no controlada.",
+   "ref": "ehacll2026"
+  },
+  {
+   "id": "hema-linfomas-y-llc-t07",
+   "frente": "¿Cuándo dar inmunoglobulina de reemplazo en LLC?",
+   "reverso": "Infecciones recurrentes o graves con IgG <4 g/L (400 mg/dL) confirmada.",
+   "ref": "ehacll2026"
+  },
+  {
+   "id": "hema-linfomas-y-llc-t08",
+   "frente": "¿PET-CT de vigilancia tras la remisión de un linfoma agresivo?",
+   "reverso": "No de rutina: más de 20% de falsos positivos. Imágenes solo ante síntomas o hallazgos.",
+   "ref": "lugano2014"
+  }
+ ]
+}

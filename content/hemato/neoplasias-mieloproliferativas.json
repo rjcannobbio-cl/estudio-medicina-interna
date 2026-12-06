@@ -1,0 +1,565 @@
+{
+  "id": "hema-neoplasias-mieloproliferativas",
+  "especialidad": "Hematología",
+  "tema": "Neoplasias mieloproliferativas",
+  "orden": 9,
+  "fuentes": [
+    {
+      "id": "eln2018",
+      "sociedad": "European LeukemiaNet (ELN)",
+      "guia": "Philadelphia chromosome-negative classical myeloproliferative neoplasms: revised management recommendations from European LeukemiaNet (Barbui et al., Leukemia 2018)",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986069/"
+    },
+    {
+      "id": "icc2022",
+      "sociedad": "International Consensus Classification (ICC)",
+      "guia": "International Consensus Classification of Myeloid Neoplasms and Acute Leukemias (Arber et al., Blood 2022)",
+      "anio": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9479031/"
+    },
+    {
+      "id": "who2022",
+      "sociedad": "OMS",
+      "guia": "The 5th edition of the World Health Organization Classification of Haematolymphoid Tumours: Myeloid and Histiocytic/Dendritic Neoplasms (Khoury et al., Leukemia 2022)",
+      "anio": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9252913/"
+    },
+    {
+      "id": "eln2025",
+      "sociedad": "European LeukemiaNet (ELN)",
+      "guia": "2025 European LeukemiaNet recommendations for the management of chronic myeloid leukemia (Apperley et al., Leukemia 2025)",
+      "anio": 2025,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310532/"
+    },
+    {
+      "id": "bsh2019",
+      "sociedad": "British Society for Haematology",
+      "guia": "A guideline for the management of specific situations in polycythaemia vera and secondary erythrocytosis (McMullin et al., Br J Haematol 2019)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6519221/"
+    },
+    {
+      "id": "minsal2025",
+      "sociedad": "MINSAL (Chile)",
+      "guia": "Guía de Práctica Clínica GES Leucemia crónica en personas de 15 años y más, resumen ejecutivo (Res. Exenta N°1284, octubre 2025)",
+      "anio": 2025,
+      "url": "https://diprece.minsal.cl/wp-content/uploads/2025/10/ResEj-LC-Final.pdf"
+    },
+    {
+      "id": "lrs",
+      "sociedad": "Superintendencia de Salud (Chile)",
+      "guia": "Ley Ricarte Soto: mielofibrosis primaria o secundaria a otras neoplasias mieloproliferativas, tratamiento con ruxolitinib (ficha de orientación, actualizada 2025)",
+      "anio": 2025,
+      "url": "https://www.superdesalud.gob.cl/orientacion-en-salud/mielofibrosis-primaria-o-secundaria-a-otras-neoplasias-mieloproliferativas/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Las neoplasias mieloproliferativas (NMP) son proliferaciones clonales de la célula madre mieloide. La leucemia mieloide crónica (LMC) se define por la fusión BCR::ABL1, producto de la t(9;22) que genera el cromosoma Filadelfia (Ph). Las NMP clásicas Ph negativas (policitemia vera, trombocitemia esencial y mielofibrosis primaria) comparten mutaciones driver en JAK2 (V617F o exón 12), CALR o MPL, y pueden portar otras mutaciones no driver (ASXL1, TET2, SRSF2 y otras). En la mielofibrosis, megacariocitos anormales estimulan fibroblastos policlonales que producen fibrosis reticulínica o colágena, osteoesclerosis y hematopoyesis extramedular. La PV y la TE se complican sobre todo con trombosis; la trombocitosis extrema se asocia a enfermedad de von Willebrand adquirida y hemorragia. Todas pueden progresar a mielofibrosis o a fase blástica; con inhibidores de tirosina quinasa (ITK), la LMC pasó a ser una enfermedad bifásica (crónica y blástica) para la OMS 2022.",
+      "esquema": [
+        "Mutación clonal en la célula madre: BCR::ABL1 (LMC) o JAK2, CALR o MPL (NMP Ph negativas)",
+        "Proliferación mieloide: eritrocitosis (PV), trombocitosis (TE), megacariocitos atípicos y fibrosis (MF), granulocitosis (LMC)",
+        "Trombosis y hemorragia, esplenomegalia y síntomas constitucionales; progresión a mielofibrosis o fase blástica"
+      ],
+      "fuente": ["who2022", "eln2018", "bsh2019"],
+      "seccion": "OMS 2022: Myeloproliferative neoplasms; ELN 2018: Diagnostic procedures; BSH 2019: Haemorrhage"
+    },
+    "diagnostico": {
+      "puntos": [
+        "PV, criterios mayores (OMS/ICC 2022): 1) Hb >16,5 g/dL en hombres o >16,0 g/dL en mujeres, o hematocrito >49% (hombres) o >48% (mujeres), o masa eritrocitaria >25% sobre lo predicho; 2) mutación JAK2 V617F o del exón 12; 3) biopsia de médula ósea con hipercelularidad para la edad y panmielosis. Criterio menor: eritropoyetina (EPO) sérica bajo lo normal. Diagnóstico: los 3 mayores, o los 2 primeros más el menor.",
+        "En PV la biopsia puede omitirse con eritrocitosis absoluta sostenida y mutación JAK2: ELN 2018 la exime con Hb >18,5 g/dL (hombres) o >16,5 g/dL (mujeres); ICC 2022 exige además hematocrito >55,5% o >49,5%.",
+        "TE (ICC 2022): plaquetas ≥450.000/µL; biopsia con proliferación de megacariocitos grandes y maduros de núcleo hiperlobulado, sin aumento significativo de granulopoyesis ni eritropoyesis; no cumplir criterios de LMC, PV, mielofibrosis primaria u otra neoplasia mieloide; mutación JAK2, CALR o MPL. Menor: marcador clonal o ausencia de trombocitosis reactiva. Se requieren los 4 mayores, o los 3 primeros más el menor.",
+        "Trombocitosis reactiva que hay que descartar antes de TE: ferropenia, infección crónica, enfermedad inflamatoria crónica, fármacos, neoplasias y antecedente de esplenectomía.",
+        "Mielofibrosis primaria (ICC 2022): biopsia con proliferación y atipia megacariocítica; fibrosis grado 2-3 en la forma fibrótica franca y <2 en la prefibrótica; mutación JAK2, CALR o MPL, otro marcador clonal o ausencia de fibrosis reactiva; no cumplir criterios de LMC, PV, TE u otra neoplasia mieloide; y al menos un criterio menor, confirmado en 2 determinaciones: anemia no atribuible a comorbilidad, leucocitosis ≥11.000/µL, esplenomegalia palpable, LDH elevada o, en la forma franca, leucoeritroblastosis.",
+        "LMC: el diagnóstico depende de detectar BCR::ABL1 por citogenética (cariotipo o FISH) o RT-PCR. OMS 2022 elimina la fase acelerada: fase blástica con ≥20% de blastos mieloides en sangre o médula, proliferación extramedular de blastos o aumento de linfoblastos. ICC 2022 mantiene la fase acelerada (blastos 10-19%, basófilos ≥20% o anomalías cromosómicas adicionales en células Ph+).",
+        "Mielofibrosis post-PV o post-TE: diagnóstico previo de PV o TE más fibrosis grado 2-3 y al menos 2 criterios adicionales (anemia, leucoeritroblastosis, aumento del bazo >5 cm o esplenomegalia nueva, síntomas constitucionales; en post-TE también LDH elevada)."
+      ],
+      "fuente": ["icc2022", "eln2018", "who2022", "eln2025"],
+      "seccion": "ICC 2022: Tablas 2-5; ELN 2018: Recommendations (Diagnostic procedures); OMS 2022: Chronic myeloid leukaemia"
+    },
+    "estudio": {
+      "puntos": [
+        "ELN 2018: estudio de mutaciones driver en sangre o médula a todo paciente con sospecha de NMP. JAK2 V617F es el primer examen; si es negativo, CALR y luego MPL en TE y mielofibrosis, y JAK2 exón 12 si se sospecha PV.",
+        "Si las 3 mutaciones driver son negativas y el cuadro es compatible con mielofibrosis, buscar marcadores clonales complementarios (ASXL1, EZH2, IDH1/IDH2, SRSF2).",
+        "Eritrocitosis secundaria (BSH 2019): enfermedad pulmonar hipóxica (EPOC), síndrome de apnea obstructiva del sueño, monóxido de carbono en fumadores y eritrocitosis post trasplante renal. Antes de diagnosticar eritrocitosis idiopática hay que excluir PV y causas secundarias.",
+        "LMC al diagnóstico (ELN 2025): morfología y cariotipo en médula ósea (detecta anomalías cromosómicas adicionales) y RT-PCR de BCR::ABL1 en sangre o médula para identificar el tipo de transcrito que se usará en el seguimiento. No se recomienda estudiar mutaciones de BCR::ABL1 en fase crónica al diagnóstico.",
+        "Estratificación de riesgo: PV por edad y trombosis previa; TE con IPSET-thrombosis en todos al diagnóstico; mielofibrosis con IPSS al diagnóstico y DIPSS o DIPSS-plus en el curso; LMC con el puntaje ELTS, que reemplazó a Sokal, Euro y EUTOS."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Hemograma y frotis", "Hb y hematocrito, plaquetas ≥450.000/µL, leucocitosis, basófilos, leucoeritroblastosis"],
+          ["EPO sérica", "Bajo lo normal: criterio menor de PV"],
+          ["JAK2 V617F en sangre periférica", "Primer examen ante cualquier NMP sospechada"],
+          ["CALR, MPL y JAK2 exón 12", "Si JAK2 V617F es negativo: CALR y MPL en TE o MF; exón 12 en sospecha de PV"],
+          ["Biopsia de médula ósea", "Panmielosis (PV), megacariocitos grandes hiperlobulados (TE), atipia megacariocítica y fibrosis (MF)"],
+          ["Cariotipo en médula y RT-PCR de BCR::ABL1", "LMC: cromosoma Ph, anomalías adicionales y tipo de transcrito"],
+          ["Basal en LMC", "Perfil lipídico, HbA1c, serología de hepatitis B, ECG y tamaño de bazo e hígado en cm"]
+        ]
+      },
+      "fuente": ["eln2018", "icc2022", "bsh2019", "eln2025"],
+      "seccion": "ELN 2018: Recommendations y Risk stratification; BSH 2019: Management of secondary erythrocytosis; ELN 2025: Tabla 1 y Prognosis"
+    },
+    "tratamiento": {
+      "puntos": [
+        "PV, todos los pacientes: flebotomías para mantener el hematocrito <45% más AAS en dosis baja diaria. Inducción con 300-450 mL por sesión, semanal o dos veces por semana, hasta llegar a la meta. Manejo agresivo de los factores de riesgo cardiovascular.",
+        "PV de alto riesgo (edad ≥60 años o trombosis previa): citorreducción con hidroxiurea o interferón alfa recombinante en primera línea a cualquier edad (precaución con hidroxiurea en jóvenes). Otras indicaciones: mala tolerancia a flebotomías, esplenomegalia sintomática o progresiva, síntomas severos, plaquetas >1.500.000/µL o leucocitos >15.000/µL.",
+        "PV con intolerancia o respuesta inadecuada a hidroxiurea: interferón alfa o ruxolitinib; interferón preferido en jóvenes que necesitarán tratamiento largo.",
+        "TE: AAS en dosis baja a todo IPSET-thrombosis alto; en riesgo bajo o intermedio solo si la edad es ≥60 años, hay factores de riesgo cardiovascular no controlados o mutación JAK2 V617F. Citorreducción en alto riesgo: hidroxiurea o interferón en primera línea; anagrelida o interferón en segunda. Plaquetas >1.500.000/µL son indicación adicional de citorreducción.",
+        "Trombocitosis extrema con hemorragia (BSH 2019): buscar enfermedad de von Willebrand adquirida si hay historia de sangrado, ser cauto con antiagregantes y anticoagulantes, optimizar la citorreducción y tratar el sangrado con ácido tranexámico o transfusión de plaquetas, suspendiendo o reduciendo el AAS.",
+        "Mielofibrosis: observación en riesgo bajo o intermedio-1 sin síntomas ni anemia significativa. Ruxolitinib es la primera línea para la esplenomegalia en riesgo intermedio-2 o alto, y en intermedio-1 con esplenomegalia muy sintomática; hidroxiurea en los demás que necesiten tratar el bazo. Trasplante alogénico en candidatos con riesgo intermedio-2 o alto (y en intermedio-1 con anemia refractaria transfusión-dependiente, blastos >2%, citogenética adversa o mutaciones de alto riesgo). Esplenectomía como paliación de esplenomegalia refractaria.",
+        "Anemia de la mielofibrosis: elegir según toxicidad; evitar andrógenos con patología prostática o hepática y talidomida con neuropatía grado 2; la lenalidomida se justifica si hay del(5q).",
+        "Chile: ruxolitinib para mielofibrosis primaria o secundaria está garantizado por la Ley Ricarte Soto (postulación por hematólogo u oncólogo según protocolo MINSAL).",
+        "LMC, primera línea (ELN 2025): imatinib 400 mg/día, dasatinib 100 mg/día, nilotinib 300 mg cada 12 h o bosutinib 400 mg/día (asciminib en algunos países). Los ITK de segunda generación logran respuestas más rápidas y profundas, pero ningún estudio mostró beneficio en sobrevida global frente a imatinib. Se prefieren ITK más potentes con ELTS alto o en jóvenes que buscan suspender el tratamiento.",
+        "LMC y comorbilidad: enfermedad pulmonar → evitar dasatinib; diabetes, riesgo cardiovascular alto o muy alto, eventos vasooclusivos o pancreatitis → evitar nilotinib; enfermedad digestiva, renal o hepática → considerar evitar bosutinib.",
+        "LMC resistente: estudio de mutaciones de BCR::ABL1 y cambio de ITK. La mutación T315I responde a ponatinib o asciminib. Tras resistencia a un ITK de segunda generación sin mutación específica, usar precozmente ponatinib o asciminib y buscar donante para trasplante. MINSAL 2025 sugiere, en LMC sin respuesta a primera línea, otros ITK por sobre imatinib.",
+        "Fase blástica: quimioterapia intensiva combinada con un ITK (idealmente dasatinib o ponatinib) seguida de trasplante alogénico en candidatos."
+      ],
+      "algoritmo": [
+        { "paso": "Eritrocitosis persistente: Hb >16,5 g/dL (hombre) o >16,0 g/dL (mujer), o hematocrito >49% o >48%" },
+        { "si": "Hipoxemia, EPOC, apnea del sueño, tabaquismo o trasplante renal", "entonces": "Estudiar y tratar la eritrocitosis secundaria (oxigenoterapia, CPAP, suspender tabaco)", "sino": "Pedir JAK2 V617F (y exón 12 si es negativo) y EPO sérica" },
+        { "si": "JAK2 positivo y criterios OMS/ICC de PV", "entonces": "Flebotomías con meta de hematocrito <45% y AAS en dosis baja", "sino": "Completar estudio con biopsia de médula ósea" },
+        { "si": "Edad ≥60 años o trombosis previa", "entonces": "Agregar hidroxiurea o interferón alfa", "sino": "Mantener flebotomías y AAS; controlar factores de riesgo cardiovascular" },
+        { "si": "Intolerancia o respuesta inadecuada a hidroxiurea", "entonces": "Cambiar a interferón alfa o ruxolitinib", "sino": "Mantener tratamiento y controles" }
+      ],
+      "fuente": ["eln2018", "bsh2019", "eln2025", "minsal2025", "lrs"],
+      "seccion": "ELN 2018: Management of PV, ET y MF; BSH 2019: Haemorrhage; ELN 2025: First-line, Second-line treatment y Advanced phase disease; MINSAL 2025: Recomendación 3"
+    },
+    "seguimiento": {
+      "puntos": [
+        "PV y TE de bajo riesgo: iniciar citorreducción cuando cumplen 60 años o presentan una trombosis mayor (en TE también una hemorragia mayor).",
+        "Mielofibrosis: reevaluar el pronóstico durante la evolución con DIPSS o DIPSS-plus; el estudio molecular (al menos ASXL1) ayuda a decidir trasplante en riesgo intermedio-1.",
+        "LMC: hemograma cada 2 semanas hasta la respuesta hematológica completa. BCR::ABL1 en escala internacional (IS) al menos cada 3 meses hasta lograr y confirmar la respuesta molecular mayor (RMM, ≤0,1%); luego cada 4-6 meses si se mantiene estable.",
+        "Hitos ELN 2025 (BCR::ABL1 IS): 3 meses favorable ≤10%; 6 meses favorable ≤1% y desfavorable >10%; 12 meses favorable ≤0,1% y desfavorable >1%. En cualquier momento son desfavorables la pérdida de una respuesta previa, mutaciones de resistencia y anomalías cromosómicas de alto riesgo. Antes de cambiar el ITK, revisar adherencia y la tendencia de los resultados previos.",
+        "Suspensión del ITK (remisión libre de tratamiento): solo en primera fase crónica, con paciente motivado y monitoreo molecular de calidad. Mínimo: transcrito típico e13a2 o e14a2, más de 5 años de ITK (más de 4 con ITK de segunda generación) y respuesta molecular profunda (MR4 o mejor) por más de 2 años. Cerca del 40-50% se mantiene sin tratamiento.",
+        "Tras suspender: BCR::ABL1 cada 6-8 semanas los primeros 6 meses, cada 2 meses entre los meses 6 y 12, y luego cada 3-6 meses. Reiniciar el ITK si se pierde la RMM. Un 20-30% presenta síndrome de retirada con artralgias o polimialgia.",
+        "Embarazo en LMC: en general no usar ITK durante el embarazo; el interferón puede usarse con seguridad. Los hombres pueden seguir con el ITK mientras buscan concebir."
+      ],
+      "fuente": ["eln2018", "eln2025"],
+      "seccion": "ELN 2018: Therapy change and second-line therapy; ELN 2025: Monitoring, Milestones (Tabla 4), Treatment free remission (Tabla 6) y Parenting"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "hema-neoplasias-mieloproliferativas-01",
+      "enunciado": "Hombre de 54 años con policitemia vera JAK2 V617F positiva, sin trombosis previa. Según ELN 2018, ¿cuál es la meta de hematocrito con flebotomías?",
+      "alternativas": [
+        { "texto": "Menor de 50%", "explicacion": "En el ensayo CYTO-PV la meta 45-50% tuvo más muertes cardiovasculares y trombosis mayores que la meta <45%." },
+        { "texto": "Menor de 52%", "explicacion": "Ese rango se cita para eritrocitosis secundaria hipóxica sintomática, no para PV." },
+        { "texto": "Menor de 45%", "explicacion": "Correcta. ELN recomienda con fuerza flebotomías para mantener el hematocrito bajo 45%, junto con AAS en dosis baja." },
+        { "texto": "Menor de 40%", "explicacion": "No es la meta recomendada; bajar más el hematocrito solo agrega flebotomías y ferropenia." },
+        { "texto": "Normalizar la hemoglobina bajo 14 g/dL", "explicacion": "La meta se expresa en hematocrito, no en hemoglobina." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "eln2018",
+        "seccion": "Management of PV, First-line therapy (Recommendations)",
+        "respaldo": "El panel recomienda con fuerza que todo paciente con PV se maneje con flebotomías para mantener el hematocrito bajo 45%, junto con AAS en dosis baja diaria.",
+        "cita": "all patients with PV should be managed with phlebotomy to maintain the hematocrit below 45%",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986069/"
+      },
+      "puntoClave": "PV: flebotomías con hematocrito <45% más AAS en dosis baja para todos."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-02",
+      "enunciado": "Hombre de 66 años con policitemia vera recién diagnosticada, sin trombosis previa, hipertenso controlado. Plaquetas 520.000/µL y leucocitos 9.800/µL. Además de flebotomías y AAS, ¿qué corresponde según ELN 2018?",
+      "alternativas": [
+        { "texto": "Solo flebotomías y AAS, porque nunca ha tenido trombosis", "explicacion": "Basta uno de los dos criterios (edad ≥60 años o trombosis previa) para ser de alto riesgo." },
+        { "texto": "Ruxolitinib como primera línea", "explicacion": "Ruxolitinib es segunda línea en PV, tras intolerancia o respuesta inadecuada a hidroxiurea." },
+        { "texto": "Anagrelida para controlar las plaquetas", "explicacion": "La anagrelida se usa en TE, no es citorreductor de primera línea en PV." },
+        { "texto": "Hidroxiurea o interferón alfa", "explicacion": "Correcta. Por tener 60 años o más es de alto riesgo y requiere citorreducción; hidroxiurea o interferón son primera línea a cualquier edad." },
+        { "texto": "Anticoagulación oral indefinida", "explicacion": "No hay indicación de anticoagulación sin un evento trombótico." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "eln2018",
+        "seccion": "Management of PV, First-line therapy (Recommendations)",
+        "respaldo": "La citorreducción se recomienda con fuerza en PV de alto riesgo, es decir, mayores de 60 años o con trombosis previa; hidroxiurea o interferón alfa son la primera línea a cualquier edad.",
+        "cita": "Cytoreduction is strongly recommended in high-risk cases, i.e., patients with an age older than 60 years",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986069/"
+      },
+      "puntoClave": "PV de alto riesgo (≥60 años o trombosis): agregar hidroxiurea o interferón."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-03",
+      "enunciado": "Mujer de 47 años con plaquetas de 780.000/µL persistentes, ferritina y PCR normales, sin esplenectomía. JAK2 V617F negativo. Según ELN 2018, ¿qué examen molecular sigue?",
+      "alternativas": [
+        { "texto": "JAK2 exón 12", "explicacion": "El exón 12 se busca cuando se sospecha PV con JAK2 V617F negativo, no en trombocitosis aislada." },
+        { "texto": "BCR::ABL1 por RT-PCR como único examen", "explicacion": "Excluir LMC es parte de los criterios, pero no reemplaza el estudio de mutaciones driver de TE." },
+        { "texto": "ASXL1 y SRSF2", "explicacion": "Los marcadores complementarios se buscan si las 3 mutaciones driver son negativas y el cuadro sugiere mielofibrosis." },
+        { "texto": "MPL y luego CALR", "explicacion": "El orden es inverso: primero CALR y después MPL." },
+        { "texto": "CALR y, si es negativo, MPL", "explicacion": "Correcta. Con JAK2 V617F negativo, en TE y mielofibrosis se estudia CALR y luego MPL." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "eln2018",
+        "seccion": "Diagnostic procedures (Recommendations)",
+        "respaldo": "JAK2 V617F es el primer examen; si es negativo, en TE y mielofibrosis se estudian CALR y MPL en ese orden, y en sospecha de PV el exón 12 de JAK2.",
+        "cita": "in the case of JAK2V617F negativity, CALR and MPL, in that order, should then be tested in ET and MF",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986069/"
+      },
+      "puntoClave": "Trombocitosis con JAK2 V617F negativo: CALR y después MPL."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-04",
+      "enunciado": "Mujer de 38 años con trombocitemia esencial CALR positiva, sin trombosis ni factores de riesgo cardiovascular, plaquetas 690.000/µL y sin síntomas. Según ELN 2018, la conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "AAS en dosis baja de por vida", "explicacion": "En TE de riesgo bajo o intermedio, el AAS se indica solo con edad ≥60 años, factores de riesgo cardiovascular no controlados o JAK2 V617F." },
+        { "texto": "Hidroxiurea y AAS", "explicacion": "No hay indicación de citorreducción: es de bajo riesgo y las plaquetas son <1.500.000/µL." },
+        { "texto": "Observación sin AAS ni citorreducción", "explicacion": "Correcta. IPSET-thrombosis de bajo riesgo, CALR, menor de 60 años y sin factores de riesgo: no cumple criterios para AAS ni para citorreducción." },
+        { "texto": "Anagrelida en monoterapia", "explicacion": "Anagrelida es segunda línea en TE de alto riesgo." },
+        { "texto": "Interferón alfa para lograr respuesta molecular", "explicacion": "La citorreducción no está indicada en TE de bajo riesgo." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "eln2018",
+        "seccion": "Management of ET, First-line therapy (Recommendations)",
+        "respaldo": "Todo paciente con IPSET-thrombosis alto recibe AAS en dosis baja; los de riesgo bajo o intermedio lo reciben solo si tienen 60 años o más, factores de riesgo cardiovascular no controlados o mutación JAK2 V617F.",
+        "cita": "Patients with low- or intermediate-risk ET should receive low-dose acetyl salicylic acid when age is ≥ 60 years",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986069/"
+      },
+      "puntoClave": "TE de bajo riesgo con CALR, <60 años y sin factores de riesgo: observar."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-05",
+      "enunciado": "Hombre de 63 años con mielofibrosis primaria IPSS intermedio-2, bazo palpable a 14 cm del reborde costal con saciedad precoz y Hb 10,8 g/dL. No es candidato a trasplante. Según ELN 2018, el tratamiento de elección para la esplenomegalia es:",
+      "alternativas": [
+        { "texto": "Ruxolitinib", "explicacion": "Correcta. Es la primera línea para la esplenomegalia de la mielofibrosis de riesgo intermedio-2 o alto." },
+        { "texto": "Hidroxiurea", "explicacion": "Se prefiere en riesgo bajo o intermedio-1 sin esplenomegalia muy sintomática." },
+        { "texto": "Esplenectomía", "explicacion": "Es paliación para esplenomegalia refractaria a fármacos, no la primera opción." },
+        { "texto": "Lenalidomida", "explicacion": "Su uso en mielofibrosis se justifica para la anemia con del(5q)." },
+        { "texto": "Observación", "explicacion": "La observación se reserva para riesgo bajo o intermedio-1 sin síntomas ni esplenomegalia significativa." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "eln2018",
+        "seccion": "Management of MF, Treatment of MF-associated splenomegaly (Recommendations)",
+        "respaldo": "Ruxolitinib se recomienda como primera línea para la esplenomegalia asociada a mielofibrosis en riesgo intermedio-2 o alto.",
+        "cita": "Ruxolitinib is recommended as first-line approach for MF-associated splenomegaly in patients with intermediate-2 or high-risk disease.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986069/"
+      },
+      "puntoClave": "Mielofibrosis intermedio-2 o alto con esplenomegalia: ruxolitinib."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-06",
+      "enunciado": "Hombre de 51 años con LMC recién diagnosticada, 14% de blastos en médula ósea y sin proliferación extramedular. Según la clasificación OMS 2022, ¿cómo se clasifica?",
+      "alternativas": [
+        { "texto": "Fase acelerada", "explicacion": "Así la clasifica la ICC 2022 (blastos 10-19%), pero la OMS 2022 eliminó la fase acelerada." },
+        { "texto": "Fase blástica", "explicacion": "Para la OMS 2022 la fase blástica requiere ≥20% de blastos mieloides, proliferación extramedular o aumento de linfoblastos." },
+        { "texto": "Leucemia mieloide aguda con BCR::ABL1", "explicacion": "Esa entidad exige ≥20% de blastos." },
+        { "texto": "Fase crónica con rasgos de alto riesgo", "explicacion": "Correcta. La OMS 2022 considera la LMC bifásica y trata los blastos 10-19% como un indicador de alto riesgo en fase crónica." },
+        { "texto": "Neoplasia mielodisplásica/mieloproliferativa con neutrofilia", "explicacion": "Es el nuevo nombre de la LMC atípica, que es BCR::ABL1 negativa." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "who2022",
+        "seccion": "Chronic myeloid leukaemia risk factors are refined, and accelerated phase is no longer required",
+        "respaldo": "La OMS 2022 omite la fase acelerada y enfatiza los rasgos de alto riesgo en fase crónica; la fase blástica se define por ≥20% de blastos mieloides, proliferación extramedular de blastos o aumento de linfoblastos.",
+        "cita": "AP is omitted in the current classification in favour of an emphasis on high risk features",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9252913/"
+      },
+      "puntoClave": "OMS 2022: LMC bifásica; blastos 10-19% = fase crónica de alto riesgo (ICC aún la llama acelerada)."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-07",
+      "enunciado": "Hombre de 59 años con diabetes tipo 2, infarto agudo al miocardio hace 2 años y LMC en fase crónica recién diagnosticada. Según ELN 2025, ¿qué ITK conviene evitar?",
+      "alternativas": [
+        { "texto": "Imatinib", "explicacion": "Imatinib no tiene esta restricción y prácticamente no se asocia a eventos arteriales." },
+        { "texto": "Nilotinib", "explicacion": "Correcta. Nilotinib se desaconseja con diabetes, riesgo cardiovascular alto o muy alto, eventos vasooclusivos previos o pancreatitis." },
+        { "texto": "Dasatinib", "explicacion": "Dasatinib se evita en enfermedad pulmonar por el derrame pleural y la hipertensión pulmonar." },
+        { "texto": "Bosutinib", "explicacion": "Bosutinib se evita con problemas digestivos, renales o hepáticos." },
+        { "texto": "Ninguno, la comorbilidad no influye en la elección", "explicacion": "ELN 2025 incluye las comorbilidades entre los factores para elegir el ITK." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eln2025",
+        "seccion": "First-line treatment",
+        "respaldo": "Algunas comorbilidades empeoran con ciertos ITK: la enfermedad pulmonar contraindica dasatinib y el nilotinib se desaconseja con diabetes, riesgo cardiovascular alto o muy alto, eventos vasooclusivos o pancreatitis.",
+        "cita": "Nilotinib is inadvisable in patients with diabetes mellitus, high or very high cardiovascular risk",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310532/"
+      },
+      "puntoClave": "Diabetes o enfermedad cardiovascular: evitar nilotinib; enfermedad pulmonar: evitar dasatinib."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-08",
+      "enunciado": "Mujer de 49 años con LMC que suspendió imatinib tras 7 años en MR4,5. A los 4 meses, el BCR::ABL1 IS sube a 0,3% (pérdida de la respuesta molecular mayor). Según ELN 2025, la conducta es:",
+      "alternativas": [
+        { "texto": "Repetir el examen en 3 meses antes de decidir", "explicacion": "Confirmar la pérdida de RMM en una segunda muestra no suele ser necesario y puede retrasar el reinicio." },
+        { "texto": "Estudiar mutaciones de BCR::ABL1 y cambiar a ponatinib", "explicacion": "La recaída tras suspender casi nunca se asocia a mutaciones y no se recomienda estudiarlas en este escenario." },
+        { "texto": "Reiniciar el ITK", "explicacion": "Correcta. La pérdida de RMM es el gatillo para reiniciar; habitualmente se reinicia el mismo ITK y 90-95% recupera la respuesta profunda." },
+        { "texto": "Iniciar interferón alfa", "explicacion": "El interferón se reserva para escenarios como el embarazo." },
+        { "texto": "Derivar a trasplante alogénico", "explicacion": "No hay resistencia: la recaída molecular tras suspender responde al reinicio del ITK." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "eln2025",
+        "seccion": "Treatment free remission y Tabla 6",
+        "respaldo": "La pérdida de RMM ha sido el gatillo para reiniciar el tratamiento; no suele requerir confirmación en una segunda muestra y 90-95% de los pacientes recupera su respuesta profunda al reiniciar el ITK.",
+        "cita": "Loss of MMR has been the trigger for restarting therapy in most studies",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310532/"
+      },
+      "puntoClave": "Tras suspender el ITK, perder la RMM obliga a reiniciarlo sin esperar confirmación."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 52 años, no fumadora, IMC 24. Consultorio la deriva por Hb 17,2 g/dL y hematocrito 51% en dos hemogramas separados por 3 meses. Refiere prurito después de la ducha. Examen: bazo palpable a 2 cm del reborde costal. Saturación de O₂ 98%, leucocitos 11.200/µL, plaquetas 510.000/µL, ferritina 18 ng/mL. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "Mutación CALR en sangre periférica", "explicacion": "CALR se estudia en TE o mielofibrosis con JAK2 V617F negativo, no como primer examen." },
+        { "texto": "Mutación JAK2 V617F en sangre periférica", "explicacion": "Correcta. Ante sospecha de PV (eritrocitosis sobre el umbral, prurito acuagénico, esplenomegalia), JAK2 V617F es el primer examen." },
+        { "texto": "Polisomnografía", "explicacion": "Sin obesidad, sin síntomas de apnea y con saturación normal, la causa secundaria es poco probable." },
+        { "texto": "BCR::ABL1 por RT-PCR", "explicacion": "El cuadro es una eritrocitosis, no una leucocitosis con desviación izquierda sugerente de LMC." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eln2018",
+        "seccion": "Diagnostic procedures (Recommendations)",
+        "respaldo": "JAK2 V617F debe ser el primer examen en pacientes con sospecha de cualquiera de las tres NMP Ph negativas; si es negativo y se sospecha PV, se estudia el exón 12.",
+        "cita": "JAK2V617F should be the first test in patients suspected of any of the three diseases",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986069/"
+      },
+      "puntoClave": "Eritrocitosis sin causa secundaria evidente: primero JAK2 V617F."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 64 años, fumador de 40 paquetes-año con EPOC. Lo deriva su médico por Hb 18,4 g/dL y hematocrito 54%. Asintomático, sin esplenomegalia. Saturación de O₂ ambiental 86%, leucocitos 7.600/µL, plaquetas 240.000/µL, EPO sérica elevada y JAK2 V617F negativo. ¿La conducta más adecuada es?",
+      "alternativas": [
+        { "texto": "Flebotomías con meta de hematocrito <45%", "explicacion": "Esa meta es de la PV. En eritrocitosis hipóxica la flebotomía se considera solo con síntomas de hiperviscosidad o hematocrito >56%." },
+        { "texto": "Biopsia de médula ósea", "explicacion": "Con EPO elevada, JAK2 negativo e hipoxemia, el cuadro es secundario; no hay sospecha de NMP que justifique biopsia." },
+        { "texto": "Iniciar hidroxiurea y AAS", "explicacion": "La citorreducción es tratamiento de NMP, no de una eritrocitosis secundaria." },
+        { "texto": "Evaluar oxigenoterapia y suspender el tabaco", "explicacion": "Correcta. La eritrocitosis por enfermedad pulmonar hipóxica se maneja corrigiendo la hipoxemia y suspendiendo el tabaco." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "bsh2019",
+        "seccion": "Management of secondary erythrocytosis: Recommendations, hypoxic pulmonary disease",
+        "respaldo": "Los pacientes con enfermedad pulmonar hipóxica que desarrollan eritrocitosis deben ser evaluados por un especialista respiratorio para considerar oxigenoterapia de largo plazo; si fuman, se les debe indicar con fuerza que dejen de fumar. La flebotomía se considera con síntomas de hiperviscosidad o hematocrito >56%.",
+        "cita": "who develop erythrocytosis should be evaluated by a respiratory physician for consideration of long‐term oxygen therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6519221/"
+      },
+      "puntoClave": "Eritrocitosis hipóxica: corregir la hipoxemia y suspender el tabaco, no tratar como PV."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 45 años con LMC en fase crónica, ELTS bajo, en tratamiento con imatinib 400 mg/día con buena adherencia comprobada. BCR::ABL1 IS: 8% a los 3 meses, 3% a los 6 meses y 4,5% a los 12 meses. Sin comorbilidades. ¿La conducta más adecuada es?",
+      "alternativas": [
+        { "texto": "Mantener imatinib y repetir BCR::ABL1 en 3 meses", "explicacion": "A los 12 meses un BCR::ABL1 >1% es desfavorable y, en un paciente joven sin comorbilidades, se recomienda actuar." },
+        { "texto": "Estudio de mutaciones de BCR::ABL1 y cambio de ITK", "explicacion": "Correcta. Con respuesta desfavorable a los 12 meses, en un paciente que tolera ITK más potentes, ELN recomienda estudiar mutaciones y cambiar de ITK." },
+        { "texto": "Suspender imatinib para intentar remisión libre de tratamiento", "explicacion": "La suspensión exige respuesta molecular profunda sostenida por años." },
+        { "texto": "Derivar de inmediato a trasplante alogénico", "explicacion": "El trasplante se plantea tras resistencia a ponatinib o asciminib, no tras la primera línea." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eln2025",
+        "seccion": "Milestones of response (Tabla 4)",
+        "respaldo": "A los 12 meses, un BCR::ABL1 IS >1% está en la categoría desfavorable. Para pacientes que toleran ITK más potentes, el estudio de mutaciones y el cambio de ITK siguen siendo lo recomendado, tras descartar mala adherencia.",
+        "cita": "a BCR::ABL1 mutation analysis and a switch of TKI remain our recommended approach.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310532/"
+      },
+      "puntoClave": "LMC con BCR::ABL1 >1% a los 12 meses: mutaciones de BCR::ABL1 y cambio de ITK."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 57 años con policitemia vera JAK2 V617F positiva diagnosticada hace 1 año, en flebotomías y AAS 100 mg/día. Consulta por epistaxis recurrente y equimosis espontáneas en el último mes. Hematocrito 44%, plaquetas 1.620.000/µL, leucocitos 12.400/µL. TP y TTPA normales. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        { "texto": "Estudio de factor von Willebrand", "explicacion": "Correcta. Con trombocitosis extrema e historia de sangrado hay que buscar enfermedad de von Willebrand adquirida." },
+        { "texto": "Mutación CALR", "explicacion": "La paciente ya tiene diagnóstico de PV con JAK2 V617F; CALR no cambia la conducta." },
+        { "texto": "Biopsia de médula ósea", "explicacion": "Las plaquetas altas no indican por sí solas progresión a mielofibrosis; el problema actual es el sangrado." },
+        { "texto": "Dosificación de fibrinógeno", "explicacion": "Con TP y TTPA normales y trombocitosis extrema, la causa esperable es la enfermedad de von Willebrand adquirida." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "bsh2019",
+        "seccion": "Haemorrhage (Recommendations)",
+        "respaldo": "La trombocitosis extrema (>1.500.000/µL) y la enfermedad de von Willebrand adquirida favorecen el sangrado en PV. Se recomienda buscarla si hay historia de sangrado, ser cauto con antiagregantes y optimizar la citorreducción.",
+        "cita": "Screen for acquired von Willebrand syndrome (aVWS) if a bleeding history is present.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6519221/"
+      },
+      "puntoClave": "Trombocitosis extrema que sangra: buscar von Willebrand adquirido."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "hema-neoplasias-mieloproliferativas-e01",
+      "tipo": "vf",
+      "afirmacion": "Según ELN 2018, la biopsia de médula ósea puede omitirse en la PV con Hb >18,5 g/dL en hombres o >16,5 g/dL en mujeres.",
+      "verdadero": true,
+      "explicacion": "La biopsia es necesaria en toda sospecha de NMP Ph negativa, salvo en PV con esas cifras de hemoglobina.",
+      "fuente": {
+        "ref": "eln2018",
+        "seccion": "Diagnostic procedures (Recommendations)",
+        "respaldo": "La biopsia de médula ósea es necesaria en cualquier sospecha de NMP Ph negativa, excepto en PV con Hb >18,5 g/dL en hombres y >16,5 g/dL en mujeres.",
+        "cita": "with the exception of patients with PV with a hemoglobin greater than 18.5 g/dl in males",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986069/"
+      },
+      "puntoClave": "PV con Hb >18,5 (hombre) o >16,5 g/dL (mujer): la biopsia es prescindible."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-e02",
+      "tipo": "vf",
+      "afirmacion": "En la trombocitemia esencial de alto riesgo, ELN 2018 recomienda anagrelida como citorreductor de primera línea.",
+      "verdadero": false,
+      "explicacion": "Falso. La primera línea es hidroxiurea o interferón alfa; anagrelida (o interferón) es la segunda línea tras hidroxiurea.",
+      "fuente": {
+        "ref": "eln2018",
+        "seccion": "Management of ET (Recommendations)",
+        "respaldo": "El panel recomienda hidroxiurea e interferón alfa como primera línea en TE; no hubo consenso para recomendar anagrelida en primera línea, y anagrelida o interferón son la segunda línea.",
+        "cita": "The Panel agreed on recommending hydroxyurea and rINFα as first-line therapy agents.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986069/"
+      },
+      "puntoClave": "TE de alto riesgo: hidroxiurea o interferón primero; anagrelida en segunda línea."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-e03",
+      "tipo": "vf",
+      "afirmacion": "En la LMC, ELN 2025 usa el puntaje ELTS, que reemplazó a Sokal, Euro y EUTOS.",
+      "verdadero": true,
+      "explicacion": "ELTS estima la probabilidad de morir por LMC con ITK, porque hoy la mayoría muere de otras causas.",
+      "fuente": {
+        "ref": "eln2025",
+        "seccion": "Prognosis",
+        "respaldo": "Los puntajes Sokal, Euro y EUTOS fueron reemplazados por ELTS, desarrollado para predecir la muerte por LMC en pacientes tratados con ITK.",
+        "cita": "The previous risk scores, Sokal, Euro, and EUTOS, have been replaced by the EUTOS Long Term Survival (ELTS) score",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310532/"
+      },
+      "puntoClave": "Riesgo en LMC: ELTS."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-e04",
+      "tipo": "vf",
+      "afirmacion": "En la mielofibrosis de riesgo bajo o intermedio-1 asintomática, ELN 2018 recomienda iniciar ruxolitinib para modificar la evolución de la enfermedad.",
+      "verdadero": false,
+      "explicacion": "Falso. Se recomienda solo observación si no hay síntomas, anemia significativa, esplenomegalia >10 cm, leucocitosis >25.000/µL ni plaquetas >1.000.000/µL.",
+      "fuente": {
+        "ref": "eln2018",
+        "seccion": "Asymptomatic patients with low- or intermediate-1 risk disease (Recommendations)",
+        "respaldo": "Se recomienda observación sola en mielofibrosis de riesgo bajo o intermedio-1 sin síntomas significativos, sin anemia (Hb <10 g/dL), sin bazo palpable >10 cm, sin leucocitosis >25.000/µL y sin plaquetas >1.000.000/µL.",
+        "cita": "We recommend observation alone for IPSS/DIPSS/DIPSS-plus low- or intermediate-1 MF risk patients who lack significant symptoms",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986069/"
+      },
+      "puntoClave": "Mielofibrosis bajo o intermedio-1 sin síntomas: observar."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-e05",
+      "tipo": "cifra",
+      "texto": "En la policitemia vera, la meta de hematocrito con flebotomías es menor de ___ %.",
+      "correcta": "45",
+      "distractores": ["50", "48", "42"],
+      "explicacion": "El ensayo CYTO-PV mostró menos muertes cardiovasculares y trombosis mayores con la meta <45% que con 45-50%.",
+      "fuente": {
+        "ref": "eln2018",
+        "seccion": "Management of PV, First-line therapy",
+        "respaldo": "Los resultados de CYTO-PV refuerzan la recomendación previa de mantener el hematocrito bajo 45%.",
+        "cita": "previous empirically determined recommendation to maintain the hematocrit lower than 45%",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986069/"
+      },
+      "puntoClave": "Hematocrito <45% en PV."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-e06",
+      "tipo": "cifra",
+      "texto": "En la fase de inducción de la PV, cada flebotomía extrae de 300 a ___ mL, una o dos veces por semana.",
+      "correcta": "450",
+      "distractores": ["500", "600", "250"],
+      "explicacion": "En mantención se extrae el mismo volumen y el intervalo lo define el hematocrito.",
+      "fuente": {
+        "ref": "eln2018",
+        "seccion": "Management of PV, First-line therapy (Recommendations)",
+        "respaldo": "En la inducción se extraen 300 a 450 mL de sangre semanal o dos veces por semana hasta alcanzar la meta de hematocrito.",
+        "cita": "phlebotomy regimen should vary from 300 to 450 ml of blood withdrawn weekly or twice weekly",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986069/"
+      },
+      "puntoClave": "Flebotomía en PV: 300-450 mL por sesión en la inducción."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-e07",
+      "tipo": "cifra",
+      "texto": "En la LMC, el intervalo máximo entre mediciones de BCR::ABL1 hasta lograr y confirmar la respuesta molecular mayor es de ___ meses.",
+      "correcta": "3",
+      "distractores": ["1", "6", "12"],
+      "explicacion": "Después de la RMM estable, el intervalo puede ampliarse a 4-6 meses.",
+      "fuente": {
+        "ref": "eln2025",
+        "seccion": "Monitoring response to treatment",
+        "respaldo": "El monitoreo molecular del BCR::ABL1 se recomienda al menos cada 3 meses hasta lograr y confirmar la RMM; luego cada 4-6 meses si se mantiene estable.",
+        "cita": "recommended at least every 3 months until major molecular remission is achieved and confirmed",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310532/"
+      },
+      "puntoClave": "BCR::ABL1 trimestral hasta la RMM confirmada."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada ITK con el efecto adverso que lo distingue según ELN 2025.",
+      "pares": [
+        ["Imatinib", "Edema periorbitario"],
+        ["Dasatinib", "Derrame pleural"],
+        ["Nilotinib", "Hipercolesterolemia"],
+        ["Bosutinib", "Diarrea"]
+      ],
+      "explicacion": "La tabla de efectos adversos de ELN 2025 marca como frecuentes el edema periorbitario con imatinib, el derrame pleural con dasatinib, el colesterol alto con nilotinib y la diarrea (muy frecuente, inicial) con bosutinib.",
+      "fuente": {
+        "ref": "eln2025",
+        "seccion": "First-line treatment y Tabla 8",
+        "respaldo": "La elección del ITK considera las comorbilidades: la enfermedad pulmonar contraindica dasatinib y los problemas digestivos, renales o hepáticos hacen evitar bosutinib, cuyo efecto más frecuente es la diarrea.",
+        "cita": "Patients with gastro-intestinal problems or with renal or liver dysfunction may chose to avoid bosutinib",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12310532/"
+      },
+      "puntoClave": "Toxicidad típica: imatinib edema, dasatinib derrame pleural, nilotinib metabólica, bosutinib diarrea."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada neoplasia con su hallazgo diagnóstico característico.",
+      "pares": [
+        ["Policitemia vera", "Panmielosis en la biopsia"],
+        ["Trombocitemia esencial", "Megacariocitos grandes hiperlobulados"],
+        ["Mielofibrosis primaria franca", "Fibrosis reticulínica grado 2-3"],
+        ["Leucemia mieloide crónica", "Fusión BCR::ABL1"]
+      ],
+      "explicacion": "Ningún parámetro aislado basta: la OMS exige integrar el hemograma, la biología molecular y la morfología de la médula.",
+      "fuente": {
+        "ref": "who2022",
+        "seccion": "Myeloproliferative neoplasms",
+        "respaldo": "La distinción entre PV, TE y mielofibrosis primaria se basa en integrar sangre periférica, datos moleculares y morfología de la médula ósea, porque ninguno tiene especificidad suficiente por sí solo.",
+        "cita": "Distinction between these types is based on integrating peripheral blood findings with molecular data and bone marrow morphologic evaluation findings",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9252913/"
+      },
+      "puntoClave": "PV panmielosis, TE megacariocitos grandes, MF fibrosis, LMC BCR::ABL1."
+    },
+    {
+      "id": "hema-neoplasias-mieloproliferativas-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el estudio molecular de una sospecha de mielofibrosis según ELN 2018.",
+      "pasos": [
+        "JAK2 V617F",
+        "CALR",
+        "MPL",
+        "Marcadores complementarios: ASXL1, EZH2, IDH1/IDH2, SRSF2"
+      ],
+      "explicacion": "Si las 3 mutaciones driver son negativas, los marcadores complementarios ayudan a demostrar clonalidad.",
+      "fuente": {
+        "ref": "eln2018",
+        "seccion": "Diagnostic procedures (Recommendations)",
+        "respaldo": "Primero JAK2 V617F; si es negativo, CALR y luego MPL en TE y mielofibrosis. Si las tres son negativas y el cuadro es compatible con mielofibrosis, se buscan ASXL1, EZH2, IDH1/IDH2 y SRSF2.",
+        "cita": "Search for complementary clonal markers, such as ASXL1, EZH2, IDH1/IDH2, and SRSF2 is recommended in patients who tested negative",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5986069/"
+      },
+      "puntoClave": "Mielofibrosis triple negativa: buscar ASXL1, EZH2, IDH1/2 y SRSF2."
+    }
+  ],
+  "tarjetas": [
+    { "id": "hema-neoplasias-mieloproliferativas-t01", "frente": "¿Umbral de hemoglobina para PV (OMS/ICC 2022)?", "reverso": ">16,5 g/dL en hombres y >16,0 g/dL en mujeres, o hematocrito >49% y >48%.", "ref": "icc2022" },
+    { "id": "hema-neoplasias-mieloproliferativas-t02", "frente": "¿Qué suma el puntaje IPSET-thrombosis en TE?", "reverso": "Edad >60 (1), factores de riesgo cardiovascular (1), trombosis previa (2), JAK2 V617F (2). Alto riesgo: ≥3 puntos.", "ref": "eln2018" },
+    { "id": "hema-neoplasias-mieloproliferativas-t03", "frente": "¿Qué ITK sirven ante la mutación T315I?", "reverso": "Ponatinib o asciminib.", "ref": "eln2025" },
+    { "id": "hema-neoplasias-mieloproliferativas-t04", "frente": "¿Variables del IPSS en mielofibrosis primaria?", "reverso": "Edad >65, síntomas constitucionales, Hb <10 g/dL, leucocitos >25.000/µL y blastos circulantes ≥1% (1 punto cada una).", "ref": "eln2018" },
+    { "id": "hema-neoplasias-mieloproliferativas-t05", "frente": "¿Segunda línea en PV tras falla de hidroxiurea?", "reverso": "Interferón alfa o ruxolitinib; interferón en jóvenes que necesitarán tratamiento largo.", "ref": "eln2018" },
+    { "id": "hema-neoplasias-mieloproliferativas-t06", "frente": "¿Cómo define la OMS 2022 la fase blástica de LMC?", "reverso": "≥20% de blastos mieloides en sangre o médula, proliferación extramedular de blastos o aumento de linfoblastos.", "ref": "who2022" },
+    { "id": "hema-neoplasias-mieloproliferativas-t07", "frente": "¿Dosis inicial de imatinib en LMC fase crónica?", "reverso": "400 mg al día (dasatinib 100 mg/día; nilotinib 300 mg cada 12 h; bosutinib 400 mg/día).", "ref": "eln2025" },
+    { "id": "hema-neoplasias-mieloproliferativas-t08", "frente": "¿Requisitos mínimos para suspender el ITK en LMC?", "reverso": "Primera fase crónica, transcrito típico, >5 años de ITK (>4 con segunda generación) y MR4 o mejor por >2 años.", "ref": "eln2025" }
+  ]
+}

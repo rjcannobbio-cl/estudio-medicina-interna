@@ -1,0 +1,544 @@
+{
+  "id": "hema-trombocitopenia-pti",
+  "especialidad": "Hematología",
+  "tema": "Trombocitopenia y PTI",
+  "orden": 4,
+  "fuentes": [
+    {
+      "id": "ash2026itp",
+      "sociedad": "ASH",
+      "guia": "2026 guidelines for immune thrombocytopenia: initial and second-line therapy for adults with primary ITP (Blood Adv 2026;10(20):7076-7097); actualiza la guía ASH 2019 e incluye en su Tabla 1 las recomendaciones de 2019 que siguen vigentes",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696133/"
+    },
+    {
+      "id": "icr2019",
+      "sociedad": "Panel internacional de consenso en PTI (ICR)",
+      "guia": "Updated international consensus report on the investigation and management of primary immune thrombocytopenia (Blood Adv 2019;3(22):3780-3817)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+    },
+    {
+      "id": "mcm2026",
+      "sociedad": "McMaster ITP Emergency Management Guideline Group",
+      "guia": "Guideline on the emergency management of critical bleeding in patients with immune thrombocytopenia (Blood Adv 2026;10(16):5558-5575)",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13487680/"
+    },
+    {
+      "id": "ash2018hit",
+      "sociedad": "ASH",
+      "guia": "2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia (Blood Adv 2018;2(22):3360-3392)",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La trombocitopenia inmune (PTI) es un trastorno autoinmune adquirido: los autoanticuerpos aceleran la destrucción de las plaquetas y además se altera su producción. Puede ser primaria o secundaria a otra condición, como VIH, VHC, VHB, enfermedades autoinmunes o linfoproliferativas, y se define por plaquetas <100.000/µL sin otra causa. El sangrado se correlaciona mal con el recuento, aunque su riesgo aumenta bajo 20.000/µL, y la PTI también produce fatiga y peor calidad de vida. La trombocitopenia inducida por heparina (TIH) es distinta: es una reacción adversa protrombótica en que anticuerpos IgG contra complejos de factor plaquetario 4 (PF4) y heparina activan las plaquetas. Por eso, pese a la trombocitopenia, entre un tercio y la mitad de los casos se complica con trombosis venosa o arterial.",
+      "esquema": [
+        "PTI: autoanticuerpos → destrucción plaquetaria y menor producción; TIH: IgG anti-PF4/heparina → activación plaquetaria",
+        "PTI: trombocitopenia aislada <100.000/µL; TIH: caída de plaquetas entre los días 5 y 14 de heparina",
+        "PTI: sangrado mucocutáneo y fatiga; TIH: trombosis venosa o arterial en un tercio a la mitad"
+      ],
+      "fuente": ["ash2026itp", "mcm2026", "icr2019", "ash2018hit"],
+      "seccion": "ASH 2026 (Descripción del problema); McMaster 2026 (Introducción); ICR (¿A quién tratar?); ASH 2018 (Resumen de recomendaciones)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "PTI: plaquetas <100.000/µL sin otra causa. Es un diagnóstico de exclusión basado en historia, examen físico, hemograma y frotis; no hay examen de referencia, y la respuesta al tratamiento apoya el diagnóstico sin excluir una PTI secundaria.",
+        "Descartar pseudotrombocitopenia por aglutinación plaquetaria dependiente de EDTA revisando el frotis.",
+        "El examen físico debe ser normal salvo el sangrado; una esplenomegalia moderada o masiva, fiebre, baja de peso o adenopatías orientan a otra causa.",
+        "Por duración: de diagnóstico reciente (0-3 meses), persistente (>3-12 meses) o crónica (>12 meses).",
+        "Diferenciales: hepatopatía e hipertensión portal, fármacos (heparina, valproato, quinina, quimioterapia, alcohol), enfermedades de la médula (SMD, leucemias, aplasia, anemia megaloblástica), trombocitopenias hereditarias, CID, PTT, SHU y síndrome de Evans.",
+        "TIH: estimar la probabilidad pretest con el puntaje 4T y no por impresión clínica. La caída de plaquetas aparece típicamente entre los días 5 y 14 de heparina; si hubo heparina en los 30 días previos, puede ocurrir en horas.",
+        "TIH, riesgo según exposición: bajo (<0,1%) en pacientes médicos u obstétricos con HBPM, tras cirugía menor con HBPM y con fondaparinux; intermedio con heparina no fraccionada en pacientes médicos y con HBPM tras cirugía o trauma mayor; alto (>1%) con heparina no fraccionada en el postoperatorio (2,6% en cirugía ortopédica y cardíaca)."
+      ],
+      "fuente": ["mcm2026", "icr2019", "ash2018hit"],
+      "seccion": "McMaster 2026 (Introducción); ICR (Diagnostic approach, Tablas 3 y 4, Classification); ASH 2018 (Recomendaciones 1.1 y 2.1)"
+    },
+    "estudio": {
+      "puntos": [
+        "Todo adulto con sospecha de PTI: historia, examen físico, hemograma con reticulocitos y frotis revisado por hematólogo o patólogo; serología de VIH y VHC (recomendada en todos, independiente de la prevalencia local) y VHB; inmunoglobulinas cuantitativas; Coombs directo; grupo Rh si se considera anti-D.",
+        "H. pylori con test de aire espirado o antígeno en deposiciones en adultos con PTI típica, con síntomas digestivos o de zonas de alta prevalencia; la serología es menos confiable y da falsos positivos tras IGIV.",
+        "Mielograma: no se requiere si la trombocitopenia es aislada y el examen y el frotis son normales. Indicarlo ante recaída tras remisión, falta de respuesta inicial, si se considera esplenectomía o hay otras alteraciones; incluir aspirado, biopsia, citometría y citogenética.",
+        "Anticuerpos antifosfolípidos solo si hay clínica de síndrome antifosfolípido; anticuerpos antiplaquetarios específicos no son de rutina.",
+        "TIH: si el 4T es bajo, no pedir exámenes de TIH. Si es intermedio o alto, inmunoensayo anti-PF4/heparina y, si es positivo, ensayo funcional cuando esté disponible."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["Frotis de sangre periférica", "Aglutinación por EDTA, esquistocitos (PTT/SHU), plaquetas gigantes (hereditaria)"],
+          ["VIH, VHC, VHB", "PTI secundaria; controlar la infección puede remitirla; VHB antes de rituximab"],
+          ["H. pylori (aire espirado o antígeno fecal)", "Infección tratable asociada a PTI"],
+          ["IgG, IgA, IgM", "Inmunodeficiencia común variable"],
+          ["Coombs directo", "Positivo en ~20%: buscar hemólisis"],
+          ["Mielograma (selectivo)", "SMD, linfoproliferativos o falla medular si hay atipias o no responde"],
+          ["Puntaje 4T y anti-PF4/heparina (TIH)", "4T bajo: no testear; intermedio o alto: inmunoensayo y, si es positivo, ensayo funcional"]
+        ]
+      },
+      "fuente": ["icr2019", "ash2018hit"],
+      "seccion": "ICR (Basic evaluation, H pylori testing, HIV and HCV testing, Bone marrow examination); ASH 2018 (Recomendaciones 2.1-2.2)"
+    },
+    "tratamiento": {
+      "puntos": [
+        "PTI de diagnóstico reciente, asintomática o con sangrado mucocutáneo menor: con plaquetas <30.000/µL se sugiere corticoide; con ≥30.000/µL se recomienda observar, salvo comorbilidad, anticoagulantes o antiagregantes, procedimientos o edad >60 años.",
+        "Debut con plaquetas <20.000/µL: se sugiere hospitalizar. PTI ya conocida con <20.000/µL sin sangrado importante: manejo ambulatorio.",
+        "Corticoide: prednisona 0,5-2 mg/kg/día (ICR: 1 mg/kg, máximo 80 mg, por 2 semanas) o dexametasona 40 mg/día por 4 días (hasta 3 ciclos). Duración total ≤6 semanas; si no hay respuesta en 2 semanas, reducir en 1 semana y suspender.",
+        "Cambio de ASH 2026: como terapia inicial sugiere corticoide combinado con rituximab o con un agente trombopoyético, en vez de corticoide solo (condicional). Es razonable un curso breve (≤2 semanas) de corticoide antes, para afianzar el diagnóstico.",
+        "IGIV 1 g/kg por 1-2 días (o 0,4 g/kg/día por 5 días) si hay sangrado, alto riesgo de sangrado, cirugía o falta de respuesta al corticoide.",
+        "Necesidad de más tratamiento tras el corticoide: agente trombopoyético (eltrombopag, romiplostim, avatrombopag; recomendación fuerte) o rituximab (condicional; el esquema más estudiado es 375 mg/m² semanal por 4 dosis). Si no son opción: inhibidor de BTK, micofenolato o inhibidor de SYK.",
+        "Antes del rituximab: serología de VHB. Esplenectomía: diferirla ≥1 año desde el diagnóstico, con vacunas (neumococo, meningococo, H. influenzae) ≥2 semanas antes.",
+        "Sangrado crítico (intracraneal, intraespinal, intraocular con pérdida de visión, retroperitoneal, pericárdico, muscular con síndrome compartimental, o con inestabilidad hemodinámica) y plaquetas <20.000/µL: combinar cuanto antes corticoide EV en dosis altas (dexametasona 40 mg/día por 4 días o metilprednisolona 1 g/día por 3 días), IGIV 1 g/kg por 1-2 días, transfusión de plaquetas, ácido tranexámico 1 g EV cada 6-8 h por ~3 días y agonista de trombopoyetina (romiplostim). Se sugiere no usar factor VIIa recombinante.",
+        "Medidas generales: suspender fármacos que alteran la función plaquetaria (AINE, antiagregantes), controlar la presión arterial, frenar la menstruación y evitar traumas.",
+        "TIH con 4T intermedio o alto: suspender toda heparina e iniciar un anticoagulante no heparínico en dosis terapéutica (con 4T intermedio y alto riesgo de sangrado, dosis profiláctica): argatroban, bivalirudina, danaparoide, fondaparinux o anticoagulante oral directo. Argatroban o bivalirudina si hay riesgo de sangrado o procedimientos urgentes; evitar argatroban o reducir dosis en daño hepático Child-Pugh B o C.",
+        "TIH: no iniciar antagonista de vitamina K antes de recuperar plaquetas (habitualmente ≥150.000/µL); si ya lo recibía, suspenderlo y dar vitamina K EV. No transfundir plaquetas de rutina (solo si sangra o tiene alto riesgo). No instalar filtro de vena cava de rutina.",
+        "TIH con trombosis tratada con rivaroxabán: 15 mg cada 12 h por 3 semanas y luego 20 mg al día."
+      ],
+      "algoritmo": [
+        { "paso": "Confirmar trombocitopenia aislada: frotis (descartar aglutinación por EDTA), VIH, VHC y VHB" },
+        { "si": "Sangrado crítico con plaquetas <20.000/µL", "entonces": "Corticoide EV + IGIV + plaquetas + ácido tranexámico + agonista de TPO, juntos", "sino": "Evaluar recuento y sangrado" },
+        { "si": "Plaquetas <30.000/µL o sangrado", "entonces": "Corticoide ± IGIV, idealmente con rituximab o agente trombopoyético (ASH 2026)", "sino": "Observar (≥30.000/µL sin sangrado)" },
+        { "si": "Necesita más tratamiento tras el corticoide", "entonces": "Agente trombopoyético (fuerte) o rituximab", "sino": "Suspender el corticoide en ≤6 semanas" },
+        { "paso": "Esplenectomía solo tras ≥1 año del diagnóstico, con vacunas ≥2 semanas antes" }
+      ],
+      "fuente": ["ash2026itp", "icr2019", "mcm2026", "ash2018hit"],
+      "seccion": "ASH 2026 (Recomendaciones 1-2b, buenas prácticas y Tabla 1); ICR (Initial treatment, Emergency treatment, Subsequent therapy); McMaster 2026 (Summary of recommendations); ASH 2018 (Recomendaciones 2.4-3.6)"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Meta en PTI: prevenir el sangrado grave manteniendo plaquetas de al menos 20.000-30.000/µL en pacientes sintomáticos; no es necesario normalizar el recuento.",
+        "Recuentos objetivo para procedimientos (ICR): extracción dental simple ≥30.000/µL; cirugía menor ≥50.000/µL; cirugía mayor ≥80.000/µL; neurocirugía mayor ≥100.000/µL; un antiagregante o anticoagulante ≥30.000-50.000/µL.",
+        "Agentes trombopoyéticos: son terapia de mantención y al suspenderlos suele volver la trombocitopenia; pueden asociarse a trombosis arterial y venosa, y rara vez a aumento de reticulina medular.",
+        "Cambiar de agente trombopoyético es razonable por respuesta insuficiente, efectos adversos, comorbilidad, mala adherencia o preferencia, evitando períodos sin tratamiento.",
+        "Tras la esplenectomía: control al menos anual del recuento, vacunas al día y educación para tratar precozmente la fiebre con antibióticos (riesgo de por vida de sepsis y trombosis).",
+        "TIH aislada sin trombosis: buscar TVP proximal asintomática con ecografía de ambas extremidades inferiores; anticoagular al menos hasta recuperar plaquetas y no más de 3 meses. TIH con trombosis: habitualmente 3 a 6 meses.",
+        "TIH subaguda (plaquetas ya recuperadas): preferir anticoagulante oral directo sobre antagonista de vitamina K."
+      ],
+      "fuente": ["icr2019", "ash2026itp", "ash2018hit"],
+      "seccion": "ICR (Goals of therapy, Tabla 6, TPO-RAs); ASH 2026 (Good practice statements); ASH 2018 (Recomendaciones 3.7-3.9)"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "hema-trombocitopenia-pti-01",
+      "enunciado": "Mujer de 35 años, sin comorbilidades ni fármacos, con petequias en las piernas. Plaquetas 42.000/µL, resto del hemograma y frotis normales, VIH y VHC negativos. Se diagnostica PTI. ¿Qué corresponde según ASH?",
+      "alternativas": [
+        { "texto": "Prednisona 1 mg/kg/día por 2 semanas", "explicacion": "Con ≥30.000/µL y sangrado menor, ASH recomienda no dar corticoides." },
+        { "texto": "IGIV 1 g/kg por 2 días", "explicacion": "La IGIV se reserva para sangrado, alto riesgo de sangrado o cirugía." },
+        { "texto": "Observación sin tratamiento", "explicacion": "Correcta. Con plaquetas ≥30.000/µL, asintomática o con sangrado mucocutáneo menor, ASH recomienda observar (recomendación fuerte)." },
+        { "texto": "Dexametasona 40 mg/día por 4 días", "explicacion": "Tampoco corresponde corticoide con este recuento y sin factores de riesgo." },
+        { "texto": "Hospitalización para vigilancia", "explicacion": "La hospitalización se sugiere en el debut con <20.000/µL." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ash2026itp",
+        "seccion": "Tabla 1 (recomendación 1b de ASH 2019, vigente)",
+        "respaldo": "En adultos con PTI reciente y plaquetas ≥30 × 10⁹/L, asintomáticos o con sangrado mucocutáneo menor, el panel recomienda no usar corticoides y observar; puede considerarse tratar con comorbilidades, anticoagulantes, procedimientos o edad >60 años.",
+        "cita": "the ASH guideline panel recommends against corticosteroids and in favor of management with observation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696133/"
+      },
+      "puntoClave": "PTI con ≥30.000/µL y sin sangrado relevante: observar."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-02",
+      "enunciado": "Hombre de 58 años, asintomático, con plaquetas de 38.000/µL en un control preoperatorio; un hemograma de hace 3 meses fue normal. No tiene petequias ni equimosis y el examen es normal. ¿Cuál es el primer paso?",
+      "alternativas": [
+        { "texto": "Revisar el frotis buscando aglutinación por EDTA", "explicacion": "Correcta. Ante trombocitopenia sin sangrado, primero se descarta la pseudotrombocitopenia por aglutinación dependiente de EDTA en el frotis." },
+        { "texto": "Iniciar prednisona", "explicacion": "Antes de tratar hay que confirmar que la trombocitopenia es real." },
+        { "texto": "Mielograma", "explicacion": "No está indicado en trombocitopenia aislada con examen normal, y menos sin confirmarla." },
+        { "texto": "Anticuerpos antiplaquetarios", "explicacion": "No son de rutina: tienen baja sensibilidad." },
+        { "texto": "Suspender la cirugía y transfundir plaquetas", "explicacion": "Es prematuro sin confirmar el recuento." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "icr2019",
+        "seccion": "Evaluation of peripheral blood smear",
+        "respaldo": "El frotis debe ser evaluado por un hematólogo o patólogo y se debe excluir la pseudotrombocitopenia por aglutinación plaquetaria dependiente de EDTA.",
+        "cita": "Pseudothrombocytopenia due to EDTA-dependent platelet agglutination should also be excluded",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      },
+      "puntoClave": "Trombocitopenia sin sangrado: primero descartar pseudotrombocitopenia por EDTA en el frotis."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-03",
+      "enunciado": "En un adulto con sospecha de PTI, ¿qué examen recomienda el consenso internacional en todos los pacientes, independiente de la prevalencia local y de sus factores de riesgo?",
+      "alternativas": [
+        { "texto": "Nivel de trombopoyetina", "explicacion": "Es de beneficio no demostrado en el diagnóstico diferencial." },
+        { "texto": "Anticuerpos antifosfolípidos", "explicacion": "Solo si hay clínica de síndrome antifosfolípido." },
+        { "texto": "Mielograma con citogenética", "explicacion": "No se requiere al diagnóstico si la trombocitopenia es aislada con examen y frotis normales." },
+        { "texto": "Serología de VIH y VHC", "explicacion": "Correcta. Pueden ser indistinguibles de la PTI primaria y tratar la infección puede lograr remisión." },
+        { "texto": "Anticuerpos antinucleares", "explicacion": "Son de utilidad potencial, no recomendados en todos." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "icr2019",
+        "seccion": "HIV and HCV testing",
+        "respaldo": "Se recomienda la serología de VIH y/o VHC en adultos con sospecha de PTI, sin importar la prevalencia local ni los factores de riesgo personales; controlar estas infecciones puede llevar a remisión hematológica completa.",
+        "cita": "Routine serologic evaluation for HIV and/or HCV infection in adult patients with suspected ITP is recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      },
+      "puntoClave": "PTI del adulto: VIH y VHC en todos."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-04",
+      "enunciado": "Mujer de 44 años con PTI recién diagnosticada, plaquetas 14.000/µL y epistaxis leve. Según la guía ASH 2026, ¿qué esquema inicial se sugiere si hay acceso a todos los fármacos?",
+      "alternativas": [
+        { "texto": "Corticoide solo por 8 semanas con reducción lenta", "explicacion": "El corticoide debe limitarse a ≤6 semanas, y ASH 2026 sugiere combinarlo." },
+        { "texto": "Corticoide más rituximab o más un agente trombopoyético", "explicacion": "Correcta. ASH 2026 sugiere estas combinaciones en lugar de corticoide solo o corticoide con micofenolato." },
+        { "texto": "Corticoide más micofenolato", "explicacion": "ASH 2026 sugiere las combinaciones con rituximab o agente trombopoyético sobre esta." },
+        { "texto": "Esplenectomía precoz", "explicacion": "Debe diferirse ≥1 año desde el diagnóstico por la posibilidad de remisión." },
+        { "texto": "Azatioprina", "explicacion": "Tiene un balance beneficio-riesgo menos favorable y no es terapia inicial." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ash2026itp",
+        "seccion": "Recomendación 1",
+        "respaldo": "En adultos con PTI primaria que requieren terapia inicial, el panel sugiere rituximab más corticoides o un agente trombopoyético más corticoides (con o sin IGIV), en vez de micofenolato más corticoides o corticoides solos.",
+        "cita": "suggests either rituximab plus corticosteroids (with or without IV immunoglobulin [IVIG]) or a thrombopoietic agent plus corticosteroids",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696133/"
+      },
+      "puntoClave": "ASH 2026: terapia inicial combinada (corticoide + rituximab o agente trombopoyético)."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-05",
+      "enunciado": "Hombre de 50 años con PTI de 4 meses. Respondió a dexametasona, pero recayó a 12.000/µL con equimosis al suspenderla. Según ASH 2026, ¿qué opción tiene recomendación fuerte?",
+      "alternativas": [
+        { "texto": "Esplenectomía inmediata", "explicacion": "Debe diferirse ≥1 año desde el diagnóstico." },
+        { "texto": "Prednisona en dosis baja indefinida", "explicacion": "Los cursos prolongados de corticoide se deben evitar por toxicidad." },
+        { "texto": "Azatioprina", "explicacion": "Tiene un balance beneficio-riesgo menos favorable que las alternativas sugeridas." },
+        { "texto": "Micofenolato", "explicacion": "Se sugiere solo si no es candidato o no quiere agente trombopoyético ni rituximab." },
+        { "texto": "Agente trombopoyético", "explicacion": "Correcta. Tras fallar el corticoide, ASH recomienda (fuerte) un agente trombopoyético o sugiere rituximab." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ash2026itp",
+        "seccion": "Recomendación 2a",
+        "respaldo": "En adultos con PTI que necesitan más tratamiento tras corticoides, el panel recomienda un agente trombopoyético (fuerte, certeza moderada) o sugiere rituximab (condicional).",
+        "cita": "the ASH guideline panel recommends a thrombopoietic agent (strong recommendation based on moderate certainty in the evidence of effects",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696133/"
+      },
+      "puntoClave": "Segunda línea en PTI: agente trombopoyético (fuerte) o rituximab (condicional)."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-06",
+      "enunciado": "Mujer de 32 años con PTI diagnosticada hace 7 meses, dependiente de corticoides. Pide una esplenectomía. Según ASH 2026, ¿cuál es la indicación correcta?",
+      "alternativas": [
+        { "texto": "Operar ahora y vacunar en el postoperatorio inmediato", "explicacion": "Las vacunas deben darse ≥2 semanas antes, y la cirugía debe diferirse." },
+        { "texto": "Operar ahora, con vacunas 2 semanas antes de la cirugía", "explicacion": "Las vacunas están bien indicadas, pero la esplenectomía se difiere ≥1 año desde el diagnóstico." },
+        { "texto": "Esperar ≥1 año del diagnóstico; vacunas ≥2 semanas antes", "explicacion": "Correcta. Se difiere por la posibilidad de remisión, y las vacunas se dan ≥2 semanas antes." },
+        { "texto": "Contraindicada en adultos con PTI", "explicacion": "Sigue siendo una opción después de las terapias médicas." },
+        { "texto": "Diferirla 5 años y vacunar solo contra neumococo", "explicacion": "El plazo es ≥1 año y se vacuna contra neumococo, meningococo y H. influenzae." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ash2026itp",
+        "seccion": "Good practice statements: splenectomy",
+        "respaldo": "Si es factible, la esplenectomía se difiere ≥1 año desde el diagnóstico por la posibilidad de remisión; las vacunas se administran ≥2 semanas antes.",
+        "cita": "If feasible, splenectomy should be delayed for ≥1 year after diagnosis because of the potential for remission.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696133/"
+      },
+      "puntoClave": "Esplenectomía en PTI: ≥1 año desde el diagnóstico, vacunas ≥2 semanas antes."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-07",
+      "enunciado": "Hombre de 70 años en UCI por sepsis, con enoxaparina profiláctica desde hace 2 días. Las plaquetas bajan de 190.000 a 120.000/µL, sin trombosis; tiene CID en evolución. El puntaje 4T es bajo (2 puntos). Según ASH 2018, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "No pedir exámenes de TIH ni cambiar la heparina", "explicacion": "Correcta. Con 4T bajo, ASH recomienda no pedir exámenes de TIH ni tratarla empíricamente." },
+        { "texto": "Pedir anti-PF4 y mantener la heparina", "explicacion": "Con 4T bajo no se recomiendan exámenes de TIH, salvo duda sobre el puntaje." },
+        { "texto": "Suspender la heparina e iniciar argatroban", "explicacion": "El tratamiento empírico de TIH con 4T bajo se desaconseja (recomendación fuerte)." },
+        { "texto": "Cambiar a heparina no fraccionada", "explicacion": "No soluciona nada y la heparina no fraccionada tiene más riesgo de TIH." },
+        { "texto": "Transfundir plaquetas profilácticas", "explicacion": "No hay indicación con este recuento y sin sangrado." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ash2018hit",
+        "seccion": "Recomendaciones 2.2 y 2.3",
+        "respaldo": "Con sospecha de TIH y 4T de baja probabilidad, el panel recomienda no pedir exámenes de laboratorio de TIH y no tratarla empíricamente (no suspender la heparina ni iniciar un anticoagulante no heparínico).",
+        "cita": "In patients with suspected HIT and a low-probability 4Ts score, the ASH guideline panel recommends against HIT laboratory testing",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/"
+      },
+      "puntoClave": "TIH con 4T bajo: no testear ni tratar."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-08",
+      "enunciado": "Mujer de 63 años con TIH confirmada y trombosis venosa femoral, en tratamiento con argatroban. Plaquetas de hoy: 62.000/µL. Se planea anticoagulación oral. ¿Cuándo se puede iniciar warfarina?",
+      "alternativas": [
+        { "texto": "De inmediato, superpuesta al argatroban", "explicacion": "Iniciar AVK con plaquetas bajas aumenta el riesgo de trombosis; está desaconsejado." },
+        { "texto": "Cuando las plaquetas superen 50.000/µL", "explicacion": "El umbral para el AVK es la recuperación plaquetaria, habitualmente ≥150.000/µL." },
+        { "texto": "Cuando el anti-PF4 se negativice", "explicacion": "No hay que esperar la negativización del inmunoensayo." },
+        { "texto": "Tras recuperar plaquetas, habitualmente ≥150.000/µL", "explicacion": "Correcta. ASH recomienda no iniciar AVK antes de la recuperación plaquetaria." },
+        { "texto": "Nunca: la warfarina está contraindicada tras una TIH", "explicacion": "Puede usarse una vez recuperadas las plaquetas, aunque en fase subaguda ASH prefiere un anticoagulante oral directo." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ash2018hit",
+        "seccion": "Recomendación 3.5",
+        "respaldo": "En TIH aguda, con o sin trombosis, el panel recomienda no iniciar un AVK antes de la recuperación plaquetaria (habitualmente ≥150 × 10⁹/L); si ya lo recibía, se suspende y se da vitamina K EV.",
+        "cita": "the ASH guideline panel recommends against initiation of a vitamin K antagonist (VKA) before platelet count recovery",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/"
+      },
+      "puntoClave": "TIH: AVK solo tras recuperar plaquetas (≥150.000/µL)."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 66 años, día 7 de postoperatorio de cirugía cardíaca con heparina no fraccionada. Sin heparina en los meses previos. Plaquetas: 245.000/µL antes de operarse y 98.000/µL hoy. Edema doloroso de la pierna izquierda con TVP femoral en la ecografía. Sin otra causa evidente de trombocitopenia. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Cambiar a enoxaparina 1 mg/kg cada 12 horas", "explicacion": "La HBPM tiene reacción cruzada; en TIH se suspende toda heparina." },
+        { "texto": "Suspender la heparina e iniciar argatroban terapéutico", "explicacion": "Correcta. Es una sospecha de alta probabilidad (caída >50% en la ventana típica, trombosis nueva y sin otra causa): se suspende la heparina y se inicia un anticoagulante no heparínico en dosis terapéutica. En el postoperatorio, con más riesgo de sangrado o de procedimientos, ASH señala que pueden preferirse argatroban o bivalirudina por su efecto más corto." },
+        { "texto": "Suspender la heparina e iniciar warfarina de inmediato", "explicacion": "El AVK no se inicia antes de recuperar plaquetas." },
+        { "texto": "Transfundir plaquetas y mantener la heparina actual", "explicacion": "Mantener heparina perpetúa la TIH; la transfusión no es de rutina." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ash2018hit",
+        "seccion": "Recomendaciones 2.6 y 3.1",
+        "respaldo": "Con sospecha de TIH y 4T de alta probabilidad, el panel recomienda suspender la heparina e iniciar un anticoagulante no heparínico en dosis terapéutica; sugiere argatroban, bivalirudina, danaparoide, fondaparinux o un anticoagulante oral directo.",
+        "cita": "the ASH guideline panel recommends discontinuation of heparin and initiation of a non-heparin anticoagulant at therapeutic intensity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/"
+      },
+      "puntoClave": "TIH con 4T alto: suspender toda heparina y anticoagular con un fármaco no heparínico en dosis terapéutica."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 29 años, derivada desde consultorio por plaquetas de 24.000/µL y petequias. Refiere dispepsia de meses. Examen físico sin esplenomegalia ni adenopatías. Hemoglobina y leucocitos normales; frotis con plaquetas escasas sin esquistocitos ni agregados. VIH y VHC ya solicitados. ¿Qué otro examen corresponde solicitar?",
+      "alternativas": [
+        { "texto": "Mielograma con biopsia", "explicacion": "No se requiere en trombocitopenia aislada con examen y frotis normales." },
+        { "texto": "Anticuerpos antiglicoproteína plaquetaria", "explicacion": "No son de rutina por su baja sensibilidad." },
+        { "texto": "Nivel de trombopoyetina", "explicacion": "Es de beneficio no demostrado en el estudio de la PTI." },
+        { "texto": "Test de aire espirado o antígeno fecal de H. pylori", "explicacion": "Correcta. En adultos con PTI típica y síntomas digestivos se busca H. pylori con test de aire espirado o antígeno en deposiciones." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "icr2019",
+        "seccion": "H pylori testing",
+        "respaldo": "La búsqueda de H. pylori con test de aire espirado o antígeno en deposiciones debe considerarse en adultos con PTI típica, con síntomas digestivos y de zonas de alta prevalencia.",
+        "cita": "should be considered in adults with typical ITP, in those with digestive symptoms, and those from areas of high prevalence",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      },
+      "puntoClave": "PTI del adulto con síntomas digestivos o en zona de alta prevalencia: buscar H. pylori (aire espirado o antígeno fecal)."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 55 años con PTI crónica, ingresa a urgencias por cefalea súbita y hemiparesia. TC: hemorragia intracerebral. Plaquetas 6.000/µL, PA 150/90 mmHg. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Corticoide EV, IGIV, plaquetas, tranexámico y romiplostim", "explicacion": "Correcta. En sangrado crítico, la guía recomienda (fuerte) combinar estos cinco tratamientos cuanto antes." },
+        { "texto": "Dexametasona y esperar 24 h la respuesta antes de la IGIV", "explicacion": "Los tratamientos deben darse en combinación y sin demora." },
+        { "texto": "Factor VIIa recombinante más transfusión de plaquetas", "explicacion": "Se sugiere no usar factor VIIa por riesgo de trombosis, salvo falla de lo recomendado." },
+        { "texto": "Esplenectomía de urgencia como primera medida", "explicacion": "Se sugiere solo si fallan los demás tratamientos." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "mcm2026",
+        "seccion": "Summary of recommendations",
+        "respaldo": "En sangrado crítico por PTI con plaquetas <20 × 10⁹/L, el panel recomendó (fuerte) usar combinados corticoides en dosis altas, IGIV en dosis altas, transfusión de plaquetas, ácido tranexámico y agonistas de TPO; sugiere esplenectomía urgente solo si fallan y no usar factor VIIa.",
+        "cita": "strong recommendations for the combined use of high-dose corticosteroids, high-dose IVIG, platelet transfusions, tranexamic acid, and TPO-RAs",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13487680/"
+      },
+      "puntoClave": "Sangrado crítico en PTI: cinco tratamientos combinados de inmediato."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 71 años, día 8 de heparina no fraccionada por TEP. Plaquetas de 210.000 a 115.000/µL; cursa además con neumonía. Puntaje 4T intermedio (4 puntos): se suspendió la heparina y se inició fondaparinux. El ELISA anti-PF4/heparina resulta negativo. La conducta más adecuada es:",
+      "alternativas": [
+        { "texto": "Mantener fondaparinux terapéutico por 3 meses", "explicacion": "Con inmunoensayo negativo la TIH queda descartada y no hay razón para evitar la heparina." },
+        { "texto": "Pedir ensayo funcional antes de decidir", "explicacion": "El ensayo funcional se pide cuando el inmunoensayo es positivo." },
+        { "texto": "Suspender fondaparinux y volver a la heparina", "explicacion": "Correcta. Con 4T intermedio e inmunoensayo negativo, ASH recomienda suspender el no heparínico y volver a la heparina si está indicada." },
+        { "texto": "Repetir el ELISA anti-PF4 en 1 semana", "explicacion": "Con 4T intermedio, un inmunoensayo negativo basta para descartar la TIH según ASH; no se indica repetirlo." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ash2018hit",
+        "seccion": "Recomendación 2.7",
+        "respaldo": "Con 4T de probabilidad intermedia e inmunoensayo negativo, el panel recomienda suspender el anticoagulante no heparínico y reanudar la heparina si está indicada.",
+        "cita": "recommends discontinuation of the non-heparin anticoagulant and resumption of heparin, if indicated",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/"
+      },
+      "puntoClave": "4T intermedio + inmunoensayo negativo: descarta TIH; volver a heparina."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "hema-trombocitopenia-pti-e01",
+      "tipo": "vf",
+      "afirmacion": "En un adulto con trombocitopenia aislada, examen físico normal y frotis sin alteraciones, no se requiere mielograma para diagnosticar PTI.",
+      "verdadero": true,
+      "explicacion": "El mielograma se reserva para recaídas, falta de respuesta, antes de esplenectomía u otras alteraciones del hemograma.",
+      "fuente": {
+        "ref": "icr2019",
+        "seccion": "Recommendations for diagnosis of primary ITP (Grado B)",
+        "respaldo": "Con trombocitopenia aislada sin hallazgos anormales en el examen físico ni en el frotis, el mielograma no se requiere al diagnóstico inicial, se trate o no al paciente.",
+        "cita": "a bone marrow examination is not required in the initial diagnosis",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      },
+      "puntoClave": "PTI típica: mielograma no es necesario al diagnóstico."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-e02",
+      "tipo": "vf",
+      "afirmacion": "En la TIH aguda con riesgo de sangrado promedio se recomienda transfundir plaquetas de rutina para evitar hemorragias.",
+      "verdadero": false,
+      "explicacion": "ASH sugiere no transfundir plaquetas de rutina; puede considerarse si hay sangrado activo o alto riesgo de sangrado.",
+      "fuente": {
+        "ref": "ash2018hit",
+        "seccion": "Recomendación 3.6",
+        "respaldo": "En TIH aguda con riesgo de sangrado promedio, el panel sugiere no transfundir plaquetas de rutina; puede ser una opción con sangrado activo o alto riesgo.",
+        "cita": "who are at average bleeding risk, the ASH guideline panel suggests against routine platelet transfusion",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/"
+      },
+      "puntoClave": "TIH: plaquetas solo si sangra o tiene alto riesgo de sangrado."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-e03",
+      "tipo": "vf",
+      "afirmacion": "La TIH aparece típicamente entre los días 5 y 14 tras iniciar la heparina.",
+      "verdadero": true,
+      "explicacion": "Si hubo heparina en los 30 días previos, la caída puede ocurrir en horas (TIH de inicio rápido).",
+      "fuente": {
+        "ref": "ash2018hit",
+        "seccion": "Recomendación 1.1: resumen de la evidencia",
+        "respaldo": "Los estudios muestran que la TIH se desarrolla típicamente entre 5 y 14 días después de iniciar la heparina; con exposición reciente, la caída puede ocurrir en horas.",
+        "cita": "Studies demonstrated that the typical timing of the development of HIT after heparin initiation was 5 to 14 days.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/"
+      },
+      "puntoClave": "TIH típica: días 5 a 14; inicio rápido si hubo heparina en los últimos 30 días."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-e04",
+      "tipo": "vf",
+      "afirmacion": "En el sangrado crítico por PTI se recomienda agregar factor VIIa recombinante a la terapia inicial.",
+      "verdadero": false,
+      "explicacion": "La guía sugiere no usar factor VIIa por riesgo de trombosis; se reserva para cuando no hay otras opciones o estas fallan.",
+      "fuente": {
+        "ref": "mcm2026",
+        "seccion": "Summary of recommendations",
+        "respaldo": "El panel emitió una recomendación condicional en contra del factor VIIa recombinante por riesgo de trombosis.",
+        "cita": "a conditional recommendation against the use of recombinant factor VIIa",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13487680/"
+      },
+      "puntoClave": "Sangrado crítico en PTI: no factor VIIa de rutina."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-e05",
+      "tipo": "cifra",
+      "texto": "En PTI recién diagnosticada, asintomática o con sangrado menor, ASH fija en ___ /µL el umbral bajo el cual sugiere corticoide y sobre el cual recomienda observar.",
+      "correcta": "30.000",
+      "distractores": ["10.000", "50.000", "20.000"],
+      "explicacion": "Bajo 30.000/µL se sugiere corticoide; desde 30.000/µL se recomienda observar. El corte de 20.000/µL es el de hospitalización en el debut.",
+      "fuente": {
+        "ref": "ash2026itp",
+        "seccion": "Tabla 1 (recomendación 1a de ASH 2019, umbral no actualizado)",
+        "respaldo": "En adultos con PTI reciente y plaquetas <30 × 10⁹/L, asintomáticos o con sangrado mucocutáneo menor, el panel sugiere corticoides sobre observación.",
+        "cita": "who are asymptomatic or have minor mucocutaneous bleeding, the ASH guideline panel suggests corticosteroids rather than management with observation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696133/"
+      },
+      "puntoClave": "Umbral de tratamiento en PTI reciente: <30.000/µL."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-e06",
+      "tipo": "cifra",
+      "texto": "La dexametasona en PTI se usa en dosis de 40 mg al día por ___ días, repetible hasta 3 veces.",
+      "correcta": "4",
+      "distractores": ["3", "5", "7"],
+      "explicacion": "Dexametasona 40 mg/día por 4 días, hasta 3 ciclos; alternativa: prednisona 1 mg/kg (máximo 80 mg) por 2 semanas.",
+      "fuente": {
+        "ref": "icr2019",
+        "seccion": "Recommendations for initial treatment of newly diagnosed patients",
+        "respaldo": "Los corticoides son el tratamiento inicial estándar: prednisona 1 mg/kg (máximo 80 mg) por 2 semanas o dexametasona 40 mg/día por 4 días, repetida hasta 3 veces.",
+        "cita": "or dexamethasone 40 mg/d for 4 days, repeated up to 3 times",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      },
+      "puntoClave": "Dexametasona en PTI: 40 mg/día × 4 días."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-e07",
+      "tipo": "cifra",
+      "texto": "El plazo mínimo entre las vacunas y la esplenectomía, cuando sea factible, es de ___ semanas.",
+      "correcta": "2",
+      "distractores": ["4", "1", "6"],
+      "explicacion": "Vacunas contra neumococo, meningococo y H. influenzae ≥2 semanas antes; además, educación sobre fiebre y riesgo de sepsis de por vida.",
+      "fuente": {
+        "ref": "ash2026itp",
+        "seccion": "Good practice statements: splenectomy",
+        "respaldo": "El clínico debe asegurar que el paciente reciba las vacunas apropiadas ≥2 semanas antes de la esplenectomía, cuando sea factible.",
+        "cita": "The treating clinician should ensure that patients receive appropriate immunizations ≥2 weeks before splenectomy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696133/"
+      },
+      "puntoClave": "Vacunas ≥2 semanas antes de la esplenectomía."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación de sospecha de TIH con la conducta de ASH 2018.",
+      "pares": [
+        ["4T bajo", "No pedir exámenes de TIH"],
+        ["4T intermedio o alto", "Pedir inmunoensayo anti-PF4"],
+        ["Inmunoensayo positivo", "Ensayo funcional si disponible"],
+        ["4T intermedio e inmunoensayo negativo", "Reanudar heparina si está indicada"]
+      ],
+      "explicacion": "El 4T define si se estudia; el inmunoensayo descarta (si es negativo) y el ensayo funcional confirma.",
+      "fuente": {
+        "ref": "ash2018hit",
+        "seccion": "Recomendación 2.1",
+        "respaldo": "Con 4T intermedio o alto se recomienda un inmunoensayo; si es positivo y hay ensayo funcional disponible, se sugiere hacerlo.",
+        "cita": "If there is an intermediate- or high-probability 4Ts score, the ASH guideline panel recommends an immunoassay",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/"
+      },
+      "puntoClave": "TIH: 4T → inmunoensayo → ensayo funcional."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada procedimiento con el recuento plaquetario objetivo del consenso internacional en PTI.",
+      "pares": [
+        ["Extracción dental simple", "≥30.000/µL"],
+        ["Cirugía menor", "≥50.000/µL"],
+        ["Cirugía mayor", "≥80.000/µL"],
+        ["Neurocirugía mayor", "≥100.000/µL"]
+      ],
+      "explicacion": "Son metas por consenso (nivel IV); dependen de la situación clínica y la urgencia.",
+      "fuente": {
+        "ref": "icr2019",
+        "seccion": "Tabla 6",
+        "respaldo": "El consenso propone recuentos objetivo para cirugía en adultos con PTI: extracción simple ≥30, cirugía menor ≥50, cirugía mayor ≥80 y neurocirugía mayor ≥100 × 10⁹/L.",
+        "cita": "Consensus-based recommendations for patients with ITP undergoing surgery are presented in Table 6.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+      },
+      "puntoClave": "Metas de plaquetas: 30.000 extracción, 50.000 cirugía menor, 80.000 mayor, 100.000 neurocirugía."
+    },
+    {
+      "id": "hema-trombocitopenia-pti-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el enfrentamiento de la sospecha de TIH según ASH 2018.",
+      "pasos": [
+        "Calcular el puntaje 4T",
+        "Si es intermedio o alto, inmunoensayo anti-PF4/heparina",
+        "Si el inmunoensayo es positivo, ensayo funcional",
+        "Iniciar AVK solo tras recuperar plaquetas"
+      ],
+      "explicacion": "El 4T reemplaza la impresión clínica; el inmunoensayo y luego el funcional confirman; el AVK nunca antes de la recuperación plaquetaria.",
+      "fuente": {
+        "ref": "ash2018hit",
+        "seccion": "Recomendaciones 2.1 y 3.5",
+        "respaldo": "Se recomienda usar el puntaje 4T para estimar la probabilidad de TIH en vez de la impresión clínica; con 4T intermedio o alto, inmunoensayo y luego ensayo funcional si es positivo.",
+        "cita": "the ASH guideline panel recommends using the 4Ts score to estimate the probability of HIT rather than a gestalt approach",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6258919/"
+      },
+      "puntoClave": "TIH: 4T → inmunoensayo → funcional → AVK solo con plaquetas recuperadas."
+    }
+  ],
+  "tarjetas": [
+    { "id": "hema-trombocitopenia-pti-t01", "frente": "¿Clasificación de la PTI según duración?", "reverso": "Diagnóstico reciente 0-3 meses; persistente >3-12 meses; crónica >12 meses.", "ref": "icr2019" },
+    { "id": "hema-trombocitopenia-pti-t02", "frente": "¿Dosis de IGIV en PTI?", "reverso": "1 g/kg por 1-2 días consecutivos (alternativa: 0,4 g/kg/día por 5 días).", "ref": "icr2019" },
+    { "id": "hema-trombocitopenia-pti-t03", "frente": "¿Duración máxima del corticoide en PTI del adulto?", "reverso": "≤6 semanas, incluida la reducción; si no responde en 2 semanas, reducir en 1 semana y suspender.", "ref": "icr2019" },
+    { "id": "hema-trombocitopenia-pti-t04", "frente": "¿Qué estudiar antes de dar rituximab?", "reverso": "VHB: riesgo de reactivación; con infección activa, antiviral concomitante.", "ref": "icr2019" },
+    { "id": "hema-trombocitopenia-pti-t05", "frente": "¿Qué define sangrado crítico en PTI?", "reverso": "Sitio crítico (intracraneal, intraespinal, intraocular, retroperitoneal, pericárdico, compartimental) o inestabilidad hemodinámica o respiratoria.", "ref": "mcm2026" },
+    { "id": "hema-trombocitopenia-pti-t06", "frente": "¿Anticoagulantes aceptados en TIH aguda?", "reverso": "Argatroban, bivalirudina, danaparoide, fondaparinux o anticoagulante oral directo.", "ref": "ash2018hit" },
+    { "id": "hema-trombocitopenia-pti-t07", "frente": "¿Duración de la anticoagulación en TIH sin trombosis?", "reverso": "Al menos hasta recuperar plaquetas y no más de 3 meses; con trombosis, 3 a 6 meses.", "ref": "ash2018hit" },
+    { "id": "hema-trombocitopenia-pti-t08", "frente": "¿Qué examen de imagen pedir en TIH aislada?", "reverso": "Ecografía compresiva de ambas extremidades inferiores para TVP proximal asintomática.", "ref": "ash2018hit" }
+  ]
+}

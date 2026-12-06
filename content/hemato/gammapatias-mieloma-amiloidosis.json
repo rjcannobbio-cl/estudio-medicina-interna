@@ -1,0 +1,886 @@
+{
+  "id": "hema-gammapatias-mieloma-amiloidosis",
+  "especialidad": "Hematología",
+  "tema": "Gammapatías monoclonales, mieloma y amiloidosis",
+  "orden": 10,
+  "fuentes": [
+    {
+      "id": "ehaesmo2021",
+      "sociedad": "EHA-ESMO",
+      "guia": "Multiple Myeloma: EHA-ESMO Clinical Practice Guidelines for Diagnosis, Treatment and Follow-up (Dimopoulos et al., HemaSphere 2021; con material suplementario de cuidados de soporte)",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7861652/"
+    },
+    {
+      "id": "imwg2014",
+      "sociedad": "IMWG (criterios 2014 reproducidos en revisión)",
+      "guia": "Multiple myeloma: 2024 update on diagnosis, risk-stratification, and management (Rajkumar, Am J Hematol 2024). Revisión anual que reproduce los criterios diagnósticos IMWG 2014 (Rajkumar et al., Lancet Oncol 2014, sin acceso abierto)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11404783/"
+    },
+    {
+      "id": "imwg2010",
+      "sociedad": "IMWG",
+      "guia": "Monoclonal gammopathy of undetermined significance (MGUS) and smoldering (asymptomatic) multiple myeloma: IMWG consensus perspectives risk factors for progression and guidelines for monitoring and management (Kyle et al., Leukemia 2010)",
+      "anio": 2010,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7020664/"
+    },
+    {
+      "id": "riss2015",
+      "sociedad": "IMWG",
+      "guia": "Revised International Staging System for Multiple Myeloma: A Report From International Myeloma Working Group (Palumbo et al., J Clin Oncol 2015)",
+      "anio": 2015,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4846284/"
+    },
+    {
+      "id": "mayo2018",
+      "sociedad": "Mayo Clinic",
+      "guia": "Risk stratification of smoldering multiple myeloma incorporating revised IMWG diagnostic criteria (Lakshman et al., Blood Cancer J 2018), modelo 20/2/20",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5997745/"
+    },
+    {
+      "id": "ash2026",
+      "sociedad": "American Society of Hematology (ASH)",
+      "guia": "American Society of Hematology 2026 guidelines on diagnosis of light chain amyloidosis (Kukreti et al., Blood Advances 2026)",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13425172/"
+    },
+    {
+      "id": "esc2021",
+      "sociedad": "European Society of Cardiology (ESC)",
+      "guia": "Diagnosis and treatment of cardiac amyloidosis: a position statement of the ESC Working Group on Myocardial and Pericardial Diseases (Garcia-Pavia et al., Eur Heart J 2021)",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8060056/"
+    },
+    {
+      "id": "minsal2021",
+      "sociedad": "MINSAL (Chile)",
+      "guia": "Guía de Práctica Clínica GES Mieloma múltiple en personas de 15 años y más (Problema de salud AUGE N°84; Res. Exenta N°1133, 2021)",
+      "anio": 2021,
+      "url": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/mieloma-multiple-en-personas-de-15-anos-y-mas/recomendaciones/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Las gammapatías monoclonales son proliferaciones clonales de células plasmáticas que secretan una proteína monoclonal (proteína M): una inmunoglobulina completa o solo cadenas livianas. Forman un espectro: la gammapatía monoclonal de significado incierto (MGUS) está presente en cerca del 5% de los mayores de 50 años y progresa a mieloma o a una neoplasia relacionada a razón de ~1% por año; el mieloma quiescente progresa ~10% por año en los primeros 5 años; y casi todo mieloma múltiple (MM) viene de una MGUS previa. En el MM, la infiltración medular y las citoquinas producen anemia, lesiones osteolíticas sin neoformación ósea, hipercalcemia, falla renal y mayor riesgo de infecciones. En la amiloidosis AL, cadenas livianas producidas por un clon plasmocitario, a menudo pequeño, se pliegan mal y se depositan como fibrillas amiloides en corazón, riñón, tubo digestivo y nervios, causando falla de órgano; el compromiso cardíaco concentra la mortalidad precoz.",
+      "esquema": [
+        "Clon de células plasmáticas que secreta proteína M (inmunoglobulina o cadena liviana)",
+        "MGUS → mieloma quiescente → mieloma activo; o depósito de cadenas livianas como amiloide (AL)",
+        "Daño de órgano: CRAB (calcio, riñón, anemia, hueso) en el mieloma; corazón, riñón y nervios en la amiloidosis"
+      ],
+      "fuente": [
+        "imwg2014",
+        "ash2026"
+      ],
+      "seccion": "Rajkumar 2024: Disease overview; ASH 2026: Description of the health problem"
+    },
+    "diagnostico": {
+      "puntos": [
+        "MGUS no IgM (IMWG): proteína M sérica <3 g/dL, células plasmáticas clonales en médula <10% y ausencia de daño de órgano (CRAB) atribuible.",
+        "Mieloma quiescente: proteína M sérica (IgG o IgA) ≥3 g/dL o urinaria ≥500 mg/24 h, y/o células plasmáticas clonales 10-60%, sin eventos definitorios de mieloma ni amiloidosis.",
+        "Mieloma múltiple: células plasmáticas clonales ≥10% o plasmocitoma demostrado por biopsia, más ≥1 evento definitorio.",
+        "Eventos CRAB: calcio >11 mg/dL o >1 mg/dL sobre el límite superior; clearance de creatinina <40 mL/min o creatinina >2 mg/dL; Hb <10 g/dL o >2 g/dL bajo el límite inferior; ≥1 lesión osteolítica en radiografía, TC o PET-CT.",
+        "Biomarcadores (SLiM), que definen mieloma aun sin CRAB: células plasmáticas clonales ≥60%, razón de cadenas livianas libres involucrada/no involucrada ≥100 (con cadena involucrada ≥100 mg/L) y >1 lesión focal ≥5 mm en RM. Cada uno implica ~80% de riesgo de progresión.",
+        "MGUS de cadenas livianas: razón kappa/lambda anormal (<0,26 o >1,65) con aumento de la cadena involucrada, sin cadena pesada en la inmunofijación, células plasmáticas <10% y proteína M urinaria <500 mg/24 h. Leucemia de células plasmáticas: criterios de mieloma más ≥5% de células plasmáticas en el frotis.",
+        "Amiloidosis AL (ASH 2026): la sospecha se refuerza con inmunofijación sérica y urinaria más cadenas livianas libres séricas; la electroforesis sola no sirve como tamizaje. El diagnóstico exige tejido con amiloide y tipificación del amiloide por un método validado.",
+        "Banderas rojas de AL: insuficiencia cardíaca con fracción de eyección preservada, hipertrofia ventricular sin hipertensión, bajo voltaje en el ECG, NT-proBNP o troponina elevados sin enfermedad coronaria, proteinuria de predominio albúmina sin diabetes, intolerancia nueva a IECA o ARA II, neuropatía de fibra fina o autonómica; macroglosia y equimosis espontáneas (ESC 2021)."
+      ],
+      "fuente": [
+        "imwg2014",
+        "ash2026",
+        "esc2021"
+      ],
+      "seccion": "Rajkumar 2024: Tabla 1 (criterios IMWG); ASH 2026: Recomendaciones 1-2 y red flags; ESC 2021: Tablas 1 y 5"
+    },
+    "estudio": {
+      "puntos": [
+        "Ante sospecha de mieloma: electroforesis de proteínas séricas, inmunofijación sérica y cadenas livianas libres séricas, más orina de 24 h con proteinuria, electroforesis e inmunofijación urinaria. Cerca del 2% de los mielomas son no secretores.",
+        "Médula ósea (aspirado y biopsia) con FISH para del(17p), t(4;14), t(14;16), ganancia 1q y t(11;14).",
+        "Imagen: TC de cuerpo entero en dosis baja obligatoria; PET-CT puede reemplazarla; RM de cuerpo entero si la TC es negativa y no se hizo PET-CT. La enfermedad ósea se evalúa mejor con TC de cuerpo entero en dosis baja o PET-CT que con radiografías.",
+        "Estadificación ISS: I con β2-microglobulina <3,5 mg/L y albúmina ≥3,5 g/dL; III con β2-microglobulina ≥5,5 mg/L; II el resto. ISS revisado (R-ISS): I = ISS I sin citogenética de alto riesgo [del(17p), t(4;14), t(14;16)] y LDH normal; III = ISS III con citogenética de alto riesgo o LDH alta; II el resto. Sobrevida a 5 años: 82%, 62% y 40%.",
+        "MGUS de bajo riesgo (IgG, proteína M <1,5 g/dL, razón de cadenas normal) sin sospecha clínica: no requiere médula ósea ni radiografías basales. Con proteína M >1,5 g/dL, tipo IgA o IgM, razón anormal, o con anemia, falla renal, hipercalcemia, lesiones óseas o sospecha de amiloidosis, sí se estudia la médula.",
+        "Razón kappa/lambda normal (Freelite): 0,26-1,65. Con TFGe ≤45 mL/min/1,73 m² y electroforesis con inmunofijación normales, se acepta hasta 2,0 (hasta 3,1 en diálisis).",
+        "Amiloidosis AL: biopsia sustituta de grasa abdominal más biopsia de médula ósea (sensibilidad conjunta 89%, contra 76,6% y 55,1% por separado), o biopsia del órgano afectado si son negativas. Con gammapatía presente no usar cintigrama óseo para diagnosticar AL cardíaca; sin gammapatía, el cintigrama óseo con SPECT diagnostica ATTR.",
+        "Amiloidosis AL confirmada: troponina, BNP o NT-proBNP e imagen cardíaca (ecocardiograma con strain longitudinal) en todos, aunque no tengan síntomas cardíacos."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Electroforesis e inmunofijación sérica",
+            "Proteína M, su isotipo y su cuantía"
+          ],
+          [
+            "Cadenas livianas libres séricas",
+            "Razón kappa/lambda (normal 0,26-1,65); ≥100 con involucrada ≥100 mg/L define mieloma"
+          ],
+          [
+            "Orina de 24 h con electroforesis e inmunofijación",
+            "Proteinuria, proteína de Bence Jones (cadenas livianas)"
+          ],
+          [
+            "Hemograma, calcio, creatinina",
+            "Eventos CRAB: Hb <10 g/dL, calcio >11 mg/dL, clearance <40 mL/min"
+          ],
+          [
+            "Albúmina, β2-microglobulina y LDH",
+            "Estadificación ISS y R-ISS"
+          ],
+          [
+            "Médula ósea con FISH",
+            "Células plasmáticas clonales (≥10%, ≥60%) y citogenética de alto riesgo"
+          ],
+          [
+            "TC de cuerpo entero en dosis baja o PET-CT",
+            "Lesiones osteolíticas"
+          ],
+          [
+            "RM de cuerpo entero",
+            "Más de una lesión focal ≥5 mm si la TC es negativa"
+          ]
+        ]
+      },
+      "fuente": [
+        "ehaesmo2021",
+        "imwg2014",
+        "imwg2010",
+        "riss2015",
+        "esc2021",
+        "ash2026"
+      ],
+      "seccion": "EHA-ESMO 2021: Tabla 1; Rajkumar 2024: Diagnosis; IMWG 2010: Initial evaluation; Palumbo 2015: R-ISS; ESC 2021: Tabla 3; ASH 2026: Recomendaciones 5-12"
+    },
+    "tratamiento": {
+      "puntos": [
+        "MGUS y mieloma quiescente: no se tratan. En el quiescente la conducta recomendada es observar; los de alto riesgo deberían entrar a ensayos clínicos (EHA-ESMO). Ningún tratamiento está aprobado para el mieloma quiescente.",
+        "Candidato a trasplante (EHA-ESMO: menores de 70 años sin comorbilidades): inducción de 4-6 ciclos que incluya bortezomib y dexametasona (DaraVTD es el estándar; VTD o VCD si no está disponible; VRd tiene el mejor perfil entre los tripletes), luego melfalán 200 mg/m² con trasplante autólogo y mantención con lenalidomida.",
+        "MINSAL 2021 (GES): sugiere trasplante autólogo también en mayores de 60 años fit, lenalidomida de mantención indefinida tras el trasplante, esquemas con daratumumab en primera línea con alto riesgo citogenético y en primera recaída, y un segundo trasplante autólogo si la recaída ocurre 3 años o más después del primero.",
+        "No candidato a trasplante: VRd, DaraVMP o DaraRd son los estándares; si no hay daratumumab, VRd en pacientes fit y Rd o VMP en los demás.",
+        "Toxicidades: bortezomib produce neuropatía periférica (menor con dosis semanal y vía subcutánea); toda persona con lenalidomida necesita tromboprofilaxis (AAS en la mayoría, anticoagulante profiláctico si el riesgo trombótico es mayor).",
+        "Falla renal por mieloma: los esquemas con bortezomib son la base, con dexametasona en dosis altas al menos el primer mes. Si hay trasplante, melfalán 100-140 mg/m².",
+        "Enfermedad ósea: zoledronato o denosumab a todo mieloma con enfermedad osteolítica, junto con el tratamiento antimieloma; también deben recibirlo quienes no tengan lesiones en radiografías. No en el mieloma quiescente. Con clearance <30 mL/min no usar bifosfonatos: denosumab es razonable. Al suspender denosumab, dar una dosis de zoledronato 6-9 meses después. Calcio y vitamina D obligatorios. MINSAL sugiere bifosfonato cada 12 semanas por sobre cada 4.",
+        "Plasmocitoma solitario: radioterapia local en dosis altas, tras descartar otras lesiones con RM de cuerpo entero y PET-CT.",
+        "Amiloidosis AL: tratamiento dirigido al clon lo antes posible; primera línea con daratumumab, bortezomib, ciclofosfamida y dexametasona (D-VCd) y, en casos seleccionados, quimioterapia en dosis altas con trasplante autólogo."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Proteína M: electroforesis e inmunofijación sérica y urinaria, cadenas livianas libres, hemograma, calcio y creatinina"
+        },
+        {
+          "si": "MGUS de bajo riesgo sin anemia, falla renal, hipercalcemia ni lesiones óseas",
+          "entonces": "Electroforesis a los 6 meses y, si es estable, cada 2-3 años",
+          "sino": "Médula ósea con FISH e imagen (TC de cuerpo entero en dosis baja o PET-CT)"
+        },
+        {
+          "si": "≥10% de células plasmáticas clonales o plasmocitoma más CRAB o SLiM",
+          "entonces": "Mieloma múltiple: estadificar con ISS y R-ISS y tratar",
+          "sino": "MGUS o mieloma quiescente: seguimiento estrecho, sin tratamiento"
+        },
+        {
+          "si": "Menor de 70 años sin comorbilidades (MINSAL: también >60 años fit)",
+          "entonces": "Inducción con bortezomib (DaraVTD), melfalán 200 mg/m² con trasplante autólogo y lenalidomida de mantención",
+          "sino": "VRd, DaraRd o DaraVMP"
+        },
+        {
+          "paso": "En todos: zoledronato o denosumab, calcio y vitamina D; tromboprofilaxis si recibe lenalidomida"
+        }
+      ],
+      "fuente": [
+        "ehaesmo2021",
+        "minsal2021",
+        "imwg2014",
+        "ash2026"
+      ],
+      "seccion": "EHA-ESMO 2021: Front-line therapy, Recommendations y Supportive care (suplemento); MINSAL 2021: Recomendaciones de tratamiento; Rajkumar 2024: Supportive care; ASH 2026: Description of the health problem"
+    },
+    "seguimiento": {
+      "puntos": [
+        "MGUS de bajo riesgo: electroforesis a los 6 meses y, si es estable, cada 2-3 años o ante síntomas sugerentes.",
+        "MGUS de riesgo intermedio o alto: electroforesis y hemograma a los 6 meses y luego anualmente de por vida.",
+        "Riesgo de progresión de MGUS (Mayo): proteína M ≥1,5 g/dL, tipo IgA o IgM y razón de cadenas libres anormal. A 20 años progresa el 5% sin factores, 21% con 1, 37% con 2 y 58% con los 3.",
+        "Mieloma quiescente: exámenes a los 2-3 meses del diagnóstico, luego cada 4-6 meses por 1 año y, si es estable, cada 6-12 meses. Alto riesgo con el modelo Mayo 2018 (20/2/20): ≥2 de células plasmáticas >20%, proteína M >2 g/dL y razón de cadenas >20; tiempo mediano a progresión cercano a 2 años.",
+        "Mieloma en tratamiento: hemograma, electroforesis sérica y urinaria, cadenas livianas libres, creatinina y calcio mensualmente o al menos cada 3 meses; imagen (TC en dosis baja, RM o PET-CT) si hay dolor óseo.",
+        "Zoledronato: 12-24 meses si se logra respuesta completa o muy buena respuesta parcial; más de 2 años solo si no se logra respuesta parcial; reiniciar en la recaída.",
+        "Amiloidosis AL: definir y seguir el compromiso de órganos (biomarcadores cardíacos, imagen cardíaca, proteinuria de 24 h); el compromiso cardíaco define el riesgo de muerte precoz."
+      ],
+      "fuente": [
+        "imwg2010",
+        "imwg2014",
+        "mayo2018",
+        "ehaesmo2021",
+        "ash2026"
+      ],
+      "seccion": "IMWG 2010: MGUS y SMM, monitoring; Rajkumar 2024: Smoldering multiple myeloma (Tabla 10); EHA-ESMO 2021: Follow-up y suplemento; ASH 2026: Recomendación 12"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-01",
+      "enunciado": "Hombre de 67 años con 18% de células plasmáticas clonales en médula ósea. ¿Cuál de estos hallazgos, atribuible a la gammapatía, define mieloma múltiple según IMWG?",
+      "alternativas": [
+        {
+          "texto": "Hb 11,2 g/dL con límite inferior de 13 g/dL",
+          "explicacion": "La anemia CRAB es Hb <10 g/dL o >2 g/dL bajo el límite inferior; aquí la diferencia es 1,8 g/dL."
+        },
+        {
+          "texto": "Calcio 10,6 mg/dL con límite superior de 10,2 mg/dL",
+          "explicacion": "La hipercalcemia CRAB es >11 mg/dL o >1 mg/dL sobre el límite superior."
+        },
+        {
+          "texto": "Una lesión focal de 7 mm en la RM",
+          "explicacion": "El biomarcador exige más de una lesión focal ≥5 mm en la RM."
+        },
+        {
+          "texto": "Clearance de creatinina de 34 mL/min",
+          "explicacion": "Correcta. Un clearance <40 mL/min (o creatinina >2 mg/dL) atribuible al clon es un evento CRAB."
+        },
+        {
+          "texto": "Razón de cadenas livianas libres de 45",
+          "explicacion": "El biomarcador exige una razón ≥100 con cadena involucrada ≥100 mg/L; >20 es factor de riesgo del quiescente."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "imwg2014",
+        "seccion": "Tabla 1: criterios diagnósticos IMWG",
+        "respaldo": "La insuficiencia renal que define mieloma es un clearance de creatinina <40 mL/min o creatinina >2 mg/dL atribuible al trastorno de células plasmáticas.",
+        "cita": "Renal insufficiency: creatinine clearance <40 mL per minute or serum creatinine >177 μmol/L (>2 mg/dL)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11404783/"
+      },
+      "puntoClave": "CRAB renal: clearance <40 mL/min o creatinina >2 mg/dL."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-02",
+      "enunciado": "Hombre de 62 años con proteína M IgG de 2,8 g/dL. Hb 13,1 g/dL, calcio 9,6 mg/dL, creatinina 0,9 mg/dL y TC de cuerpo entero en dosis baja sin lesiones. La biopsia de médula muestra 65% de células plasmáticas clonales. El diagnóstico es:",
+      "alternativas": [
+        {
+          "texto": "Mieloma quiescente de alto riesgo",
+          "explicacion": "El quiescente se define con células plasmáticas 10-60%; con ≥60% ya es mieloma."
+        },
+        {
+          "texto": "MGUS de alto riesgo",
+          "explicacion": "La MGUS exige <10% de células plasmáticas."
+        },
+        {
+          "texto": "Mieloma múltiple",
+          "explicacion": "Correcta. Células plasmáticas clonales ≥60% son un evento definitorio de mieloma aunque no haya CRAB."
+        },
+        {
+          "texto": "Leucemia de células plasmáticas",
+          "explicacion": "Requiere ≥5% de células plasmáticas en el frotis de sangre periférica."
+        },
+        {
+          "texto": "Plasmocitoma solitario con compromiso medular mínimo",
+          "explicacion": "Exige lesión única demostrada por biopsia y <10% de células plasmáticas en médula."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "imwg2014",
+        "seccion": "Diagnosis",
+        "respaldo": "Los eventos definitorios de mieloma incluyen los CRAB y 3 biomarcadores: células plasmáticas clonales ≥60%, razón de cadenas livianas ≥100 y más de una lesión focal en RM, cada uno con ~80% de riesgo de progresión.",
+        "cita": "3 specific biomarkers: clonal bone marrow plasma cells ≥60%, serum free light chain (FLC) ratio ≥100",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11404783/"
+      },
+      "puntoClave": "Células plasmáticas ≥60% = mieloma aunque no haya CRAB."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-03",
+      "enunciado": "Mujer de 71 años con dolor lumbar, anemia normocítica e insuficiencia renal de causa no aclarada. ¿Qué estudio inicial en suero detecta mejor una proteína M?",
+      "alternativas": [
+        {
+          "texto": "Electroforesis de proteínas séricas sola",
+          "explicacion": "La electroforesis sola no detecta proteínas M pequeñas ni mielomas de cadenas livianas."
+        },
+        {
+          "texto": "Cuantificación de inmunoglobulinas IgG, IgA e IgM",
+          "explicacion": "Mide cantidades totales pero no demuestra monoclonalidad."
+        },
+        {
+          "texto": "β2-microglobulina y albúmina",
+          "explicacion": "Sirven para estadificar (ISS) una vez hecho el diagnóstico."
+        },
+        {
+          "texto": "Proteína de Bence Jones en orina aislada",
+          "explicacion": "La orina se estudia en 24 h con electroforesis e inmunofijación, y no reemplaza el estudio sérico."
+        },
+        {
+          "texto": "Electroforesis, inmunofijación y cadenas livianas libres",
+          "explicacion": "Correcta. La combinación de los tres exámenes es la recomendada ante sospecha de mieloma."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "imwg2014",
+        "seccion": "Diagnosis",
+        "respaldo": "Ante sospecha clínica de mieloma se debe buscar la proteína M combinando electroforesis de proteínas séricas, inmunofijación sérica y cadenas livianas libres séricas.",
+        "cita": "combination of tests that should include a serum protein electrophoresis (SPEP), serum immunofixation (SIFE), and the serum FLC assay",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11404783/"
+      },
+      "puntoClave": "Buscar proteína M: electroforesis + inmunofijación + cadenas livianas libres."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-04",
+      "enunciado": "Hombre de 64 años con mieloma múltiple recién diagnosticado. ¿Qué estudio de imagen corresponde para evaluar la enfermedad ósea?",
+      "alternativas": [
+        {
+          "texto": "Cintigrama óseo con tecnecio",
+          "explicacion": "Las lesiones del mieloma son osteolíticas sin neoformación ósea, por lo que el cintigrama no las detecta bien."
+        },
+        {
+          "texto": "Serie radiológica ósea convencional",
+          "explicacion": "Es menos sensible que la TC de cuerpo entero en dosis baja o la PET-CT."
+        },
+        {
+          "texto": "TC de cuerpo entero en dosis baja",
+          "explicacion": "Correcta. Es obligatoria al diagnóstico según EHA-ESMO; la PET-CT puede reemplazarla."
+        },
+        {
+          "texto": "RM de columna lumbar",
+          "explicacion": "La RM se usa si la TC es negativa, en sospecha de compresión medular o para una zona sintomática."
+        },
+        {
+          "texto": "Densitometría ósea",
+          "explicacion": "Mide densidad mineral, no lesiones osteolíticas."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "imwg2014",
+        "seccion": "Diagnosis",
+        "respaldo": "La extensión de la enfermedad ósea se evalúa mejor con TC de cuerpo entero en dosis baja o PET-CT; EHA-ESMO la considera obligatoria al diagnóstico.",
+        "cita": "The extent of bone disease is best assessed by low-dose WB-CT or PET/CT imaging.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11404783/"
+      },
+      "puntoClave": "Hueso en mieloma: TC de cuerpo entero en dosis baja, no cintigrama."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-05",
+      "enunciado": "Mujer de 69 años con mieloma múltiple: β2-microglobulina 6,2 mg/L, albúmina 3,1 g/dL, LDH normal y del(17p) por FISH. ¿Cuál es su etapa R-ISS?",
+      "alternativas": [
+        {
+          "texto": "R-ISS III",
+          "explicacion": "Correcta. ISS III (β2-microglobulina ≥5,5 mg/L) con citogenética de alto riesgo [del(17p)]."
+        },
+        {
+          "texto": "R-ISS I",
+          "explicacion": "R-ISS I exige ISS I (β2-microglobulina <3,5 mg/L y albúmina ≥3,5 g/dL), sin citogenética de alto riesgo y con LDH normal."
+        },
+        {
+          "texto": "R-ISS II",
+          "explicacion": "R-ISS II agrupa las combinaciones que no son I ni III; ella cumple III."
+        },
+        {
+          "texto": "ISS II, porque la LDH es normal",
+          "explicacion": "La etapa ISS depende de β2-microglobulina y albúmina; con β2-microglobulina ≥5,5 mg/L es ISS III."
+        },
+        {
+          "texto": "No se puede estadificar sin PET-CT",
+          "explicacion": "El R-ISS usa ISS, citogenética por FISH y LDH; no incluye imagen."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "riss2015",
+        "seccion": "Results (definición de R-ISS)",
+        "respaldo": "R-ISS III incluye ISS III (β2-microglobulina >5,5 mg/L) más citogenética de alto riesgo [del(17p), t(4;14) o t(14;16)] o LDH alta.",
+        "cita": "including ISS stage III (serum β2-microglobulin level > 5.5 mg/L) and high-risk CA or high LDH level",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4846284/"
+      },
+      "puntoClave": "R-ISS III = ISS III + citogenética de alto riesgo o LDH alta."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-06",
+      "enunciado": "Hombre de 73 años con mieloma múltiple y lesiones osteolíticas en TC. Clearance de creatinina de 24 mL/min que no mejora tras la inducción. Según EHA-ESMO, el agente óseo más adecuado es:",
+      "alternativas": [
+        {
+          "texto": "Zoledronato mensual con dosis ajustada",
+          "explicacion": "Con clearance <30 mL/min no se recomiendan bifosfonatos."
+        },
+        {
+          "texto": "Pamidronato mensual",
+          "explicacion": "Es un bifosfonato; tiene la misma restricción con clearance <30 mL/min."
+        },
+        {
+          "texto": "Ningún agente óseo por la falla renal",
+          "explicacion": "Todo mieloma con enfermedad osteolítica debe recibir un antirresortivo."
+        },
+        {
+          "texto": "Denosumab",
+          "explicacion": "Correcta. No se elimina por el riñón y es razonable con clearance <30 mL/min, con calcio y vitamina D."
+        },
+        {
+          "texto": "Calcitonina",
+          "explicacion": "No es un tratamiento recomendado para la enfermedad ósea del mieloma."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ehaesmo2021",
+        "seccion": "Material suplementario, Supportive care: Bone disease",
+        "respaldo": "Con clearance <30 mL/min no se recomiendan bifosfonatos; denosumab es razonable porque no se elimina por el riñón, aunque hay pocos datos en ese rango. Calcio y vitamina D son obligatorios.",
+        "cita": "Denosumab is a reasonable approach for these patients as it is not cleared through the kidneys",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7861652/bin/hs9-5-e528-s001.pdf#page=3"
+      },
+      "puntoClave": "Mieloma con clearance <30 mL/min: denosumab en vez de bifosfonatos."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-07",
+      "enunciado": "Mujer de 66 años con mieloma múltiple que inicia bortezomib, lenalidomida y dexametasona. No tiene trombosis previa ni otros factores de riesgo trombótico. ¿Qué indicación corresponde?",
+      "alternativas": [
+        {
+          "texto": "Ninguna, la tromboprofilaxis solo se usa con talidomida",
+          "explicacion": "Toda persona tratada con lenalidomida requiere tromboprofilaxis."
+        },
+        {
+          "texto": "Anticoagulación con warfarina y meta de INR 2-3",
+          "explicacion": "No se indica anticoagulación terapéutica sin trombosis."
+        },
+        {
+          "texto": "AAS como tromboprofilaxis",
+          "explicacion": "Correcta. La lenalidomida exige tromboprofilaxis y el AAS basta en la mayoría; con mayor riesgo trombótico se usa anticoagulante profiláctico."
+        },
+        {
+          "texto": "Medias de compresión sin fármacos",
+          "explicacion": "No reemplazan la profilaxis farmacológica."
+        },
+        {
+          "texto": "Heparina de bajo peso molecular solo durante la hospitalización",
+          "explicacion": "El riesgo persiste durante todo el tratamiento ambulatorio con lenalidomida."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "imwg2014",
+        "seccion": "Treatment of newly diagnosed myeloma: lenalidomide",
+        "respaldo": "Todos los pacientes tratados con lenalidomida requieren profilaxis antitrombótica; el AAS es suficiente para la mayoría y en los de mayor riesgo se usa anticoagulación profiláctica.",
+        "cita": "All patients treated with lenalidomide require anti-thrombosis prophylaxis.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11404783/"
+      },
+      "puntoClave": "Lenalidomida = tromboprofilaxis siempre (AAS en la mayoría)."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-08",
+      "enunciado": "Hombre de 61 años no diabético con síndrome nefrótico (proteinuria 6 g/24 h, predominio albúmina), creatinina 1,1 mg/dL e inmunofijación sérica con cadena lambda libre monoclonal. Se sospecha amiloidosis AL renal. Según ASH 2026, ¿qué biopsia corresponde primero?",
+      "alternativas": [
+        {
+          "texto": "Biopsia renal de inmediato",
+          "explicacion": "La biopsia renal queda para cuando la grasa y la médula son negativas, no se pueden tipificar, o se sospecha otra nefropatía."
+        },
+        {
+          "texto": "Biopsia de grasa abdominal y biopsia de médula ósea",
+          "explicacion": "Correcta. ASH sugiere empezar por ambas biopsias sustitutas antes que la renal; si son positivas con tipificación, la biopsia renal es innecesaria."
+        },
+        {
+          "texto": "Biopsia de médula ósea sola",
+          "explicacion": "Por separado su sensibilidad es baja (55%); combinada con la grasa abdominal sube a 89%."
+        },
+        {
+          "texto": "Biopsia de glándula salival menor",
+          "explicacion": "No es la vía recomendada por la guía."
+        },
+        {
+          "texto": "Ninguna; iniciar tratamiento por la gammapatía y la proteinuria",
+          "explicacion": "El diagnóstico de AL exige demostrar amiloide en tejido y tipificarlo."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ash2026",
+        "seccion": "Recomendación sobre amiloidosis AL renal sospechada",
+        "respaldo": "Con sospecha de amiloidosis AL renal y gammapatía demostrada, ASH sugiere comenzar con biopsia de grasa abdominal más médula ósea antes que biopsia renal; si ambas son negativas, se biopsia el riñón.",
+        "cita": "the ASH guideline panel suggests starting with performing both abdominal fat-pad sampling and BM biopsy over renal biopsy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13425172/"
+      },
+      "puntoClave": "Sospecha de AL: primero grasa abdominal + médula ósea; biopsia de órgano si son negativas."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 68 años, normotenso. El cardiólogo lo deriva por insuficiencia cardíaca con FE 58%, septum de 15 mm, bajo voltaje en el ECG y NT-proBNP 4.800 pg/mL. Coronariografía normal. Proteinuria 1,8 g/24 h. Inmunofijación sérica con IgG lambda y razón kappa/lambda 0,08. El ecocardiograma muestra strain longitudinal reducido con respeto apical. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Cintigrama cardíaco con pirofosfato-Tc99m",
+          "explicacion": "Con gammapatía monoclonal presente, ASH desaconseja el cintigrama óseo para diagnosticar AL cardíaca."
+        },
+        {
+          "texto": "Resonancia magnética cardíaca",
+          "explicacion": "Con ecocardiograma ya compatible, ASH sugiere no hacer RM y pasar directo a la biopsia."
+        },
+        {
+          "texto": "Biopsia de grasa abdominal y de médula ósea",
+          "explicacion": "Correcta. Con biomarcadores, ecocardiograma y gammapatía positivos, ASH sugiere biopsia de grasa y médula, o endomiocárdica, sin demora."
+        },
+        {
+          "texto": "Biopsia renal",
+          "explicacion": "La proteinuria apoya el compromiso renal, pero se parte por biopsias sustitutas menos invasivas."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ash2026",
+        "seccion": "Recomendaciones sobre AL cardíaca sospechada",
+        "respaldo": "Con biomarcadores cardíacos anormales, ecocardiograma diagnóstico y gammapatía positiva, ASH sugiere comenzar con biopsia de grasa abdominal más médula ósea o con biopsia endomiocárdica; desaconseja el cintigrama óseo para diagnosticar AL y la RM si el ecocardiograma ya es compatible.",
+        "cita": "suggests either starting with performing both fat-pad sampling and bone marrow (BM) biopsy or with endomyocardial biopsy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13425172/"
+      },
+      "puntoClave": "AL cardíaca con gammapatía: biopsia (grasa + médula o endomiocárdica), no cintigrama."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 66 años derivada del consultorio por un componente monoclonal hallado en un estudio de osteoporosis. Asintomática. Proteína M IgG kappa 0,9 g/dL, razón kappa/lambda 1,2. Hb 13,4 g/dL, calcio 9,4 mg/dL, creatinina 0,8 mg/dL, orina sin proteinuria. ¿La conducta más adecuada es?",
+      "alternativas": [
+        {
+          "texto": "Biopsia de médula ósea y TC de cuerpo entero en dosis baja",
+          "explicacion": "En MGUS de bajo riesgo sin anemia, falla renal, hipercalcemia ni lesiones óseas no se indican de rutina."
+        },
+        {
+          "texto": "Electroforesis en 6 meses y luego cada 2-3 años",
+          "explicacion": "Correcta. Es una MGUS de bajo riesgo (IgG, <1,5 g/dL, razón normal): control a los 6 meses y, si está estable, cada 2-3 años."
+        },
+        {
+          "texto": "Lenalidomida para prevenir la progresión",
+          "explicacion": "La MGUS no se trata."
+        },
+        {
+          "texto": "Alta a atención primaria sin controles",
+          "explicacion": "Aunque el riesgo es bajo, se controla con electroforesis seriada."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "imwg2010",
+        "seccion": "MGUS: initial evaluation and monitoring",
+        "respaldo": "En MGUS de bajo riesgo (proteína M <15 g/L, IgG y razón normal) no se indica médula ósea ni radiografías basales de rutina; se controla con electroforesis a los 6 meses y, si es estable, cada 2-3 años o ante síntomas.",
+        "cita": "Patients should be followed with serum protein electrophoresis in 6 months, and if stable can be followed every 2–3 years",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7020664/"
+      },
+      "puntoClave": "MGUS de bajo riesgo: electroforesis a los 6 meses y luego cada 2-3 años."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 59 años derivado por hiperproteinemia. Asintomático. Proteína M IgA kappa 3,4 g/dL, razón kappa/lambda 32 (kappa 180 mg/L), 26% de células plasmáticas clonales en médula. Hb 13,2 g/dL, calcio 9,8 mg/dL, creatinina 0,9 mg/dL. TC de cuerpo entero sin lesiones; la RM muestra una lesión focal de 7 mm. ¿El diagnóstico más probable es?",
+      "alternativas": [
+        {
+          "texto": "MGUS de riesgo alto",
+          "explicacion": "Con proteína M ≥3 g/dL y células plasmáticas ≥10% ya no es MGUS."
+        },
+        {
+          "texto": "Mieloma múltiple por la lesión en RM",
+          "explicacion": "El biomarcador de RM exige más de una lesión focal; una sola es factor de riesgo, no evento definitorio."
+        },
+        {
+          "texto": "Mieloma quiescente de alto riesgo",
+          "explicacion": "Correcta. Cumple criterios de quiescente sin eventos definitorios y tiene los 3 factores Mayo 2018: células plasmáticas >20%, proteína M >2 g/dL y razón >20."
+        },
+        {
+          "texto": "Mieloma quiescente de bajo riesgo",
+          "explicacion": "Tener 2 o 3 factores del modelo 20/2/20 lo clasifica como alto riesgo."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "imwg2014",
+        "seccion": "Smoldering multiple myeloma (Tabla 10, criterios Mayo 2018)",
+        "respaldo": "Los factores Mayo 2018 son proteína M >2 g/dL, razón de cadenas >20 y células plasmáticas >20%; 2 o 3 factores definen mieloma quiescente de alto riesgo, con tiempo mediano a progresión de ~2 años.",
+        "cita": "2 or 3 of these factors is associated with a median TTP to multiple myeloma of approximately 2 years",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11404783/"
+      },
+      "puntoClave": "Quiescente con ≥2 de 20/2/20 = alto riesgo; una sola lesión en RM no define mieloma."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 63 años, ECOG 0, sin comorbilidades. Mieloma múltiple IgG con anemia y lesiones líticas; clearance de creatinina 72 mL/min. R-ISS II. ¿El tratamiento de elección es?",
+      "alternativas": [
+        {
+          "texto": "Inducción con bortezomib, trasplante autólogo y mantención con lenalidomida",
+          "explicacion": "Correcta. Es el tratamiento recomendado en menores de 70 años sin comorbilidades."
+        },
+        {
+          "texto": "Lenalidomida y dexametasona continuas, porque supera los 60 años",
+          "explicacion": "La edad sobre 60 no excluye el trasplante: EHA-ESMO lo indica bajo 70 años sin comorbilidades y MINSAL lo sugiere en mayores de 60 fit."
+        },
+        {
+          "texto": "Trasplante autólogo inmediato sin inducción",
+          "explicacion": "El trasplante va después de 4-6 ciclos de inducción."
+        },
+        {
+          "texto": "Observación hasta que aparezca falla renal",
+          "explicacion": "Ya tiene eventos CRAB (anemia, lesiones líticas): requiere tratamiento."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ehaesmo2021",
+        "seccion": "Front-line therapy: Recommendations",
+        "respaldo": "En menores de 70 años sin comorbilidades se recomienda inducción seguida de melfalán en dosis altas con trasplante autólogo y mantención con lenalidomida. La guía MINSAL 2021 sugiere además trasplante autólogo en mayores de 60 años fit.",
+        "cita": "For patients <70 years without comorbidities, induction therapy followed by HDM and ASCT is the recommended treatment (I, A).",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7861652/"
+      },
+      "puntoClave": "Mieloma <70 años sin comorbilidades: inducción, trasplante autólogo y lenalidomida."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-e01",
+      "tipo": "vf",
+      "afirmacion": "En el mieloma quiescente no se recomiendan bifosfonatos ni denosumab, salvo para tratar osteoporosis según sus guías.",
+      "verdadero": true,
+      "explicacion": "Los antirresortivos se reservan para el mieloma activo; en MGUS o quiescente con osteoporosis se usan con las dosis de osteoporosis.",
+      "fuente": {
+        "ref": "ehaesmo2021",
+        "seccion": "Material suplementario, Supportive care: Bone disease",
+        "respaldo": "En mieloma quiescente no se recomiendan bifosfonatos ni denosumab; si hay osteoporosis en MGUS o quiescente, se usan según las guías de osteoporosis.",
+        "cita": "In smouldering MM (SMM), bisphosphonates or denosumab are not recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/instance/7861652/bin/hs9-5-e528-s001.pdf#page=2"
+      },
+      "puntoClave": "Quiescente: sin antirresortivos salvo osteoporosis."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-e02",
+      "tipo": "vf",
+      "afirmacion": "La electroforesis de proteínas séricas y urinarias basta como tamizaje de amiloidosis AL.",
+      "verdadero": false,
+      "explicacion": "Falso. Se necesitan inmunofijación sérica y urinaria más cadenas livianas libres séricas; la electroforesis no detecta clones pequeños.",
+      "fuente": {
+        "ref": "ash2026",
+        "seccion": "Recomendaciones 1-2 (remarks)",
+        "respaldo": "La electroforesis sérica y urinaria no debe ser el tamizaje ni el único examen; se requiere combinarla con inmunofijación sérica y urinaria y cadenas livianas libres.",
+        "cita": "Serum and urine protein electrophoresis should not be the screening tests or only tests for suspected or confirmed AL amyloidosis.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13425172/"
+      },
+      "puntoClave": "Tamizaje de AL: inmunofijación sérica y urinaria + cadenas livianas libres."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-e03",
+      "tipo": "vf",
+      "afirmacion": "Ante sospecha de amiloidosis AL cardíaca, el cintigrama óseo con pirofosfato no sirve para confirmar el diagnóstico de AL.",
+      "verdadero": true,
+      "explicacion": "El cintigrama óseo sirve para diagnosticar ATTR cuando se ha descartado una gammapatía; la AL requiere biopsia.",
+      "fuente": {
+        "ref": "ash2026",
+        "seccion": "Recomendación sobre cintigrama óseo",
+        "respaldo": "ASH recomienda no usar el cintigrama óseo (PYP, DPD, HMDP) para diagnosticar AL cardíaca; sí lo recomienda para ATTR cuando las pruebas de gammapatía son normales.",
+        "cita": "the ASH guideline panel recommends against the use of bone scintigraphy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13425172/"
+      },
+      "puntoClave": "Cintigrama óseo: diagnostica ATTR sin gammapatía, nunca AL."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-e04",
+      "tipo": "vf",
+      "afirmacion": "En una MGUS IgG con proteína M <1,5 g/dL, razón de cadenas normal y sin hallazgos clínicos, siempre se requiere biopsia de médula ósea basal.",
+      "verdadero": false,
+      "explicacion": "Falso. En ese escenario de bajo riesgo la médula y las radiografías no se indican de rutina; sí se estudian con anemia, falla renal, hipercalcemia, lesiones óseas o sospecha de amiloidosis.",
+      "fuente": {
+        "ref": "imwg2010",
+        "seccion": "MGUS: initial evaluation",
+        "respaldo": "Con proteína M <15 g/L, tipo IgG y razón normal, no se indica de rutina la médula ósea ni las radiografías si la evaluación clínica y el laboratorio sugieren MGUS.",
+        "cita": "In this setting, a baseline BM examination or skeletal radiography is not routinely indicated",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7020664/"
+      },
+      "puntoClave": "MGUS de bajo riesgo: sin médula ósea de rutina."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-e05",
+      "tipo": "cifra",
+      "texto": "La hipercalcemia que define mieloma (CRAB) es un calcio sérico > ___ mg/dL o más de 1 mg/dL sobre el límite superior.",
+      "correcta": "11",
+      "distractores": [
+        "10,5",
+        "12",
+        "10"
+      ],
+      "explicacion": "Debe ser atribuible al trastorno de células plasmáticas.",
+      "fuente": {
+        "ref": "imwg2014",
+        "seccion": "Tabla 1: criterios diagnósticos IMWG",
+        "respaldo": "Hipercalcemia CRAB: calcio sérico >1 mg/dL sobre el límite superior normal o >11 mg/dL.",
+        "cita": "Hypercalcemia: serum calcium >0·25 mmol/L (>1 mg/dL) higher than the upper limit of normal or >2·75 mmol/L (>11 mg/dL)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11404783/"
+      },
+      "puntoClave": "CRAB calcio: >11 mg/dL."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-e06",
+      "tipo": "cifra",
+      "texto": "La guía GES de mieloma múltiple (MINSAL 2021) sugiere administrar bifosfonatos cada ___ semanas en la inducción.",
+      "correcta": "12",
+      "distractores": [
+        "4",
+        "8",
+        "24"
+      ],
+      "explicacion": "La pauta cada 12 semanas se prefiere a la mensual, aunque con compromiso óseo extenso podría convenir una frecuencia mayor.",
+      "fuente": {
+        "ref": "minsal2021",
+        "seccion": "Recomendaciones de tratamiento: bifosfonatos al diagnóstico",
+        "respaldo": "En mieloma al diagnóstico en inducción, MINSAL sugiere bifosfonatos como adyuvante cada 12 semanas por sobre cada 4 semanas (recomendación condicional, certeza muy baja).",
+        "cita": "el Ministerio de Salud SUGIERE usar bifosfonatos como adyuvante cada 12 semanas por sobre utilizarlo cada 4 semanas",
+        "enlace": "https://diprece.minsal.cl/garantias-explicitas-en-salud-auge-o-ges/mieloma-multiple-en-personas-de-15-anos-y-mas/recomendaciones/"
+      },
+      "puntoClave": "GES mieloma: bifosfonato cada 12 semanas."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-e07",
+      "tipo": "cifra",
+      "texto": "En el ISS, la etapa III se define por β2-microglobulina sérica ≥ ___ mg/L, sin importar la albúmina.",
+      "correcta": "5,5",
+      "distractores": [
+        "3,5",
+        "2,5",
+        "8,0"
+      ],
+      "explicacion": "La etapa I exige β2-microglobulina <3,5 mg/L y albúmina ≥3,5 g/dL; la II es todo lo intermedio.",
+      "fuente": {
+        "ref": "riss2015",
+        "seccion": "Patients and Methods (definición de ISS)",
+        "respaldo": "ISS III se define como β2-microglobulina ≥5,5 mg/L, independiente de la albúmina.",
+        "cita": "ISS stage III was defined as serum β2-microglobulin level ≥ 5.5 mg/L, irrespective of serum albumin level.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4846284/"
+      },
+      "puntoClave": "ISS III: β2-microglobulina ≥5,5 mg/L."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada entidad con su criterio diagnóstico (IMWG).",
+      "pares": [
+        [
+          "MGUS no IgM",
+          "Proteína M <3 g/dL, plasmáticas <10%"
+        ],
+        [
+          "Mieloma quiescente",
+          "Plasmáticas 10-60% sin eventos definitorios"
+        ],
+        [
+          "Leucemia de células plasmáticas",
+          "≥5% plasmáticas en frotis"
+        ],
+        [
+          "MGUS de cadenas livianas",
+          "Razón anormal sin cadena pesada"
+        ]
+      ],
+      "explicacion": "La leucemia de células plasmáticas además cumple criterios de mieloma; la MGUS de cadenas livianas tiene la cadena involucrada aumentada y proteína urinaria <500 mg/24 h.",
+      "fuente": {
+        "ref": "imwg2014",
+        "seccion": "Tabla 1: criterios diagnósticos IMWG",
+        "respaldo": "La leucemia de células plasmáticas exige criterios de mieloma más ≥5% de células plasmáticas en el recuento diferencial del frotis.",
+        "cita": "Presence of 5% or more plasma cells in conventional peripheral blood smear white blood cell differential count",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11404783/"
+      },
+      "puntoClave": "MGUS <10% y <3 g/dL; quiescente 10-60%; leucemia ≥5% en frotis."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco con su precaución principal.",
+      "pares": [
+        [
+          "Bortezomib",
+          "Neuropatía periférica"
+        ],
+        [
+          "Lenalidomida",
+          "Requiere tromboprofilaxis"
+        ],
+        [
+          "Zoledronato",
+          "Evitar con clearance <30 mL/min"
+        ],
+        [
+          "Denosumab",
+          "Rebote al suspenderlo"
+        ]
+      ],
+      "explicacion": "La neuropatía por bortezomib disminuye con dosis semanal subcutánea; al suspender denosumab se da una dosis de zoledronato para evitar el rebote osteoclástico.",
+      "fuente": {
+        "ref": "imwg2014",
+        "seccion": "Treatment of newly diagnosed myeloma y Supportive care",
+        "respaldo": "La neuropatía por bortezomib puede aparecer bruscamente y ser dolorosa e invalidante; se reduce con administración semanal y subcutánea.",
+        "cita": "Neuropathy with bortezomib can occur abruptly, and can be significantly painful and debilitating.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11404783/"
+      },
+      "puntoClave": "Bortezomib neuropatía; lenalidomida trombosis; zoledronato riñón; denosumab rebote."
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el tratamiento de un mieloma candidato a trasplante según EHA-ESMO.",
+      "pasos": [
+        "Inducción de 4-6 ciclos (DaraVTD)",
+        "Melfalán en dosis altas (200 mg/m²)",
+        "Trasplante autólogo de progenitores hematopoyéticos",
+        "Mantención con lenalidomida"
+      ],
+      "explicacion": "La consolidación con VRd o el doble trasplante se agregan en situaciones específicas (inducción con VCD o alto riesgo citogenético).",
+      "fuente": {
+        "ref": "ehaesmo2021",
+        "seccion": "Newly diagnosed patients who are eligible for high-dose therapy and autologous transplantation",
+        "respaldo": "En pacientes fit menores de 70 años sin comorbilidades, el tratamiento recomendado es inducción seguida de terapia en dosis altas con trasplante autólogo y mantención con lenalidomida.",
+        "cita": "induction followed by high-dose therapy (HDT) with autologous stem cell transplantation (ASCT) and lenalidomide maintenance is the recommended treatment",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7861652/"
+      },
+      "puntoClave": "Inducción → melfalán + trasplante autólogo → lenalidomida."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-t01",
+      "frente": "¿Criterios de MGUS no IgM?",
+      "reverso": "Proteína M sérica <3 g/dL, células plasmáticas clonales <10% y sin daño de órgano atribuible.",
+      "ref": "imwg2014"
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-t02",
+      "frente": "¿Factores de riesgo de progresión de MGUS (Mayo)?",
+      "reverso": "Proteína M ≥1,5 g/dL, tipo IgA o IgM y razón de cadenas libres anormal.",
+      "ref": "imwg2010"
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-t03",
+      "frente": "¿Qué biomarcadores SLiM definen mieloma sin CRAB?",
+      "reverso": "Plasmáticas ≥60%, razón de cadenas ≥100 (involucrada ≥100 mg/L), >1 lesión focal ≥5 mm en RM.",
+      "ref": "imwg2014"
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-t04",
+      "frente": "¿Rango normal de la razón kappa/lambda libre?",
+      "reverso": "0,26-1,65 (Freelite). Con TFGe ≤45 y inmunofijación normal se acepta hasta 2,0; en diálisis hasta 3,1.",
+      "ref": "esc2021"
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-t05",
+      "frente": "¿Banderas rojas cardíacas de amiloidosis AL?",
+      "reverso": "IC con FE preservada, hipertrofia sin hipertensión, bajo voltaje, NT-proBNP o troponina altos sin coronariopatía.",
+      "ref": "ash2026"
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-t06",
+      "frente": "¿Primera línea de la amiloidosis AL?",
+      "reverso": "Daratumumab, bortezomib, ciclofosfamida y dexametasona (D-VCd); trasplante autólogo en casos seleccionados.",
+      "ref": "ash2026"
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-t07",
+      "frente": "¿Base del tratamiento del mieloma con falla renal?",
+      "reverso": "Esquemas con bortezomib y dexametasona en dosis altas al menos el primer mes.",
+      "ref": "ehaesmo2021"
+    },
+    {
+      "id": "hema-gammapatias-mieloma-amiloidosis-t08",
+      "frente": "¿Cuánto dura el zoledronato si hay respuesta completa?",
+      "reverso": "12-24 meses; más de 2 años solo si no se logra respuesta parcial. Se reinicia en la recaída.",
+      "ref": "ehaesmo2021"
+    }
+  ]
+}

@@ -7,7 +7,14 @@ import { createHash } from 'node:crypto';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dirContenido = join(raiz, 'content');
-const NOMBRES = { endocrino: 'Endocrinología', _prueba: 'Prueba' };
+const NOMBRES = {
+  endocrino: 'Endocrinología', hemato: 'Hematología', gastro: 'Gastroenterología',
+  nefro: 'Nefrología', infecto: 'Infectología', uci: 'Medicina intensiva', _prueba: 'Prueba'
+};
+const ORDEN_ESP = Object.keys(NOMBRES);
+// --solo=endocrino,nefro publica solo esas especialidades (para no publicar contenido aún en revisión).
+const argSolo = process.argv.find(a => a.startsWith('--solo='));
+const SOLO = argSolo ? argSolo.slice(7).split(',') : null;
 const conPrueba = process.argv.includes('--prueba'); // incluye content/_prueba (solo para probar en local)
 
 const errores = [];
@@ -16,10 +23,11 @@ const idsPreguntas = new Set();
 const hash = createHash('sha1');
 const especialidades = [];
 
-for (const esp of readdirSync(dirContenido).sort()) {
+for (const esp of readdirSync(dirContenido).sort((a, b) => (ORDEN_ESP.indexOf(a) + 1 || 99) - (ORDEN_ESP.indexOf(b) + 1 || 99))) {
   const dirEsp = join(dirContenido, esp);
   if (!statSync(dirEsp).isDirectory()) continue;
   if (esp.startsWith('_') && !conPrueba) continue;
+  if (SOLO && !SOLO.includes(esp)) continue;
   const temas = [];
   for (const archivo of readdirSync(dirEsp).filter(f => f.endsWith('.json') && !f.startsWith('_')).sort()) {
     const ruta = `content/${esp}/${archivo}`;

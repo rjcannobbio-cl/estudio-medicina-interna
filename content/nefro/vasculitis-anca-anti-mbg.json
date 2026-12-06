@@ -1,0 +1,545 @@
+{
+  "id": "nefro-vasculitis-anca-anti-mbg",
+  "especialidad": "Nefrología",
+  "tema": "Vasculitis ANCA y enfermedad anti-MBG",
+  "orden": 10,
+  "fuentes": [
+    {
+      "id": "kdigo2024aav",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2024 Clinical Practice Guideline for the Management of ANCA-Associated Vasculitis (Kidney Int 2024;105(3S):S71-S116; versión con corrigendum)",
+      "anio": 2024,
+      "url": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf"
+    },
+    {
+      "id": "kdigo2021",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases, capítulo 11: Anti-GBM (Kidney Int 2021;100(4S):S1-S276)",
+      "anio": 2021,
+      "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf"
+    },
+    {
+      "id": "acr2021",
+      "sociedad": "ACR/Vasculitis Foundation",
+      "guia": "2021 ACR/Vasculitis Foundation Guideline for the Management of ANCA-Associated Vasculitis (Arthritis Rheumatol 2021;73:1366-1383)",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12327957/"
+    },
+    {
+      "id": "kdigo2025iga",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2025 Clinical Practice Guideline for the Management of IgA Nephropathy and IgA Vasculitis (Kidney Int 2025;108(4S):S1-S71)",
+      "anio": 2025,
+      "url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2025-IgAN-IgAV-Guideline.pdf"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Las vasculitis asociadas a ANCA (granulomatosis con poliangeítis, poliangeítis microscópica y granulomatosis eosinofílica con poliangeítis) son inflamaciones necrotizantes de arteriolas, capilares y vénulas con poco o nada de depósito de inmunocomplejos (pauciinmunes). Cerca del 90% tiene ANCA dirigidos contra mieloperoxidasa (MPO) o proteinasa 3 (PR3). En el riñón producen una GN necrotizante focal y segmentaria con medias lunas, que suele hacer caer la VFG en días o semanas. La GPA agrega inflamación granulomatosa (vía aérea alta y pulmón) y se asocia a PR3; la MPA no tiene granulomas y se asocia a MPO; la EGPA infiltra tejidos con eosinófilos y solo 40% tiene ANCA. En la enfermedad anti-MBG, autoanticuerpos contra el dominio no colágeno de la cadena α3 del colágeno IV se depositan en forma lineal en la membrana basal glomerular y alveolar: GN con medias lunas, con o sin hemorragia pulmonar (síndrome de Goodpasture).",
+      "esquema": [
+        "ANCA anti-MPO o anti-PR3 / anticuerpos contra la cadena α3 del colágeno IV",
+        "Vasculitis necrotizante pauciinmune / depósito lineal de IgG en la MBG",
+        "GN necrotizante con medias lunas y hemorragia alveolar (síndrome pulmón-riñón)"
+      ],
+      "fuente": ["kdigo2024aav", "kdigo2021", "acr2021"],
+      "seccion": "KDIGO 2024 ANCA: 9.1; KDIGO 2021: capítulo 11; ACR/VF 2021: introducción"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Compromiso renal: hematuria microscópica con eritrocitos dismórficos y cilindros hemáticos, proteinuria habitualmente moderada (1-3 g/d) y caída rápida de la VFG en días o semanas; también hay cursos lentos y diagnósticos con VFG normal.",
+        "Frecuencia de compromiso por órgano (KDIGO 2024, figura 4): riñón en MPA 90%, GPA 80% y EGPA 45%; oído, nariz y garganta en GPA 90%, EGPA 50% y MPA 35%; pulmón en GPA 90%, EGPA 70% y MPA 50%.",
+        "GPA: lesiones sinonasales destructivas, nódulos pulmonares y GN pauciinmune; c-ANCA anti-PR3. MPA: sin granulomas, GNRP pauciinmune y hemorragia alveolar; p-ANCA anti-MPO. EGPA: asma, eosinofilia periférica y neuropatía periférica; ANCA solo en 40%.",
+        "La hemorragia pulmonar afecta a 10% de las vasculitis ANCA y aumenta la mortalidad. Lesión pulmonar y renal simultánea obliga a sospechar vasculitis y a pedir serologías con urgencia.",
+        "ANCA: el método de tamizaje preferido es el inmunoensayo antígeno-específico para MPO y PR3. Cerca de 10% es persistentemente ANCA negativo; se trata igual, pero hay que descartar imitadores (LES, infecciones, neoplasias).",
+        "Con clínica compatible, ANCA MPO o PR3 positivo y baja sospecha de vasculitis secundaria, no se espera la biopsia para tratar; se biopsia poco después, si es factible. Con ANCA negativo, se biopsia antes.",
+        "Anti-MBG: se busca sin demora en toda GNRP. El inmunoensayo es negativo en hasta 10%; entonces el diagnóstico es la IgG lineal en la biopsia, que debe informarse el mismo día. La hemorragia alveolar se confirma con TAC de alta resolución.",
+        "Anti-MBG: incidencia 0,5-1 por millón; Goodpasture en 40-60%; cerca de 80% tiene medias lunas en la mitad o más de los glomérulos. La forma pulmonar predomina en hombres jóvenes y fumadores; la renal aislada aparece también en mayores.",
+        "Doble positivo: 5% de las vasculitis ANCA tienen anti-MBG y hasta un tercio de las anti-MBG tienen ANCA.",
+        "Vasculitis IgA del adulto: biopsiar si hay proteinuria ≥0,5 g/d por más de 4 semanas, deterioro de la función renal o GNRP; buscar causas secundarias y neoplasia. El adulto tiene enfermedad más grave y recidivante que el niño."
+      ],
+      "fuente": ["kdigo2024aav", "kdigo2021", "acr2021", "kdigo2025iga"],
+      "seccion": "KDIGO 2024 ANCA: 9.1, figuras 1, 3 y 4; KDIGO 2021: 11.1; ACR/VF 2021: introducción; KDIGO 2025: PP 1.7.1"
+    },
+    "estudio": {
+      "puntos": [
+        "La histología predice el pronóstico renal: con >50% de glomérulos normales (clase focal) el resultado es favorable; con >50% de glomérulos esclerosados, desfavorable. Aun así, la inducción no se niega por una histología desfavorable.",
+        "Antes de rituximab: medir IgG; un valor <3 g/L predice mayor riesgo de inmunodeficiencia secundaria."
+      ],
+      "tabla": {
+        "columnas": ["Examen", "Qué buscar"],
+        "filas": [
+          ["ANCA por inmunoensayo MPO y PR3", "Positivo en cerca de 90%; PR3 se asocia a GPA y MPO a MPA"],
+          ["Anticuerpos anti-MBG", "Positivo: plasmaféresis urgente; falso negativo en hasta 10%"],
+          ["ANA, complemento y estudio de infección", "Descartar LES, infección y otras causas que imitan vasculitis"],
+          ["Sedimento, creatinina y proteinuria", "Hematuria dismórfica, cilindros hemáticos, proteinuria 1-3 g/d"],
+          ["TAC de tórax de alta resolución", "Hemorragia alveolar, nódulos pulmonares"],
+          ["Hemograma y PCR", "Actividad inflamatoria; eosinofilia en EGPA"],
+          ["Biopsia renal con inmunofluorescencia", "Pauciinmune o IgG lineal; proporción de medias lunas y esclerosis"],
+          ["IgG sérica antes de rituximab", "IgG <3 g/L: riesgo de hipogammaglobulinemia"]
+        ]
+      },
+      "fuente": ["kdigo2024aav", "kdigo2021"],
+      "seccion": "KDIGO 2024 ANCA: 9.1, 9.2.2, figuras 3 y 5, Rec 9.3.1.1 (racional); KDIGO 2021: 11.1"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Inducción en vasculitis ANCA: corticoides más rituximab o ciclofosfamida (1B). Preferir rituximab en niños y adolescentes, fertilidad en riesgo, adultos frágiles, necesidad de ahorrar corticoides, enfermedad recidivante y PR3. Preferir ciclofosfamida si el rituximab es difícil de obtener o en GN grave (creatinina >4 mg/dL), donde puede combinarse rituximab con 2 pulsos EV de ciclofosfamida.",
+        "Dosis: rituximab 375 mg/m² semanal por 4 semanas o 1 g en semanas 0 y 2. Ciclofosfamida EV 15 mg/kg en semanas 0, 2, 4, 7, 10 y 13 (12,5 mg/kg a los 60 años, 10 mg/kg a los 70; restar 2,5 mg/kg con VFG <30). Ciclofosfamida oral 2 mg/kg/d por 3 meses (1,5 a los 60 años, 1,0 a los 70; restar 0,5 con VFG <30).",
+        "Corticoides: metilprednisolona EV 1-3 g en total en presentaciones graves (sin ensayo que lo respalde); prednisona 1 mg/kg/d la primera semana y luego descenso rápido tipo PEXIVAS, igual de eficaz y más seguro. Tras ciclofosfamida, 5 mg/d a los 6 meses; tras rituximab, puede suspenderse a los 6 meses.",
+        "Avacopan 30 mg cada 12 h puede reemplazar a los corticoides junto a rituximab o ciclofosfamida; beneficia más a quienes tienen alto riesgo de toxicidad esteroidal o VFG baja.",
+        "Plasmaféresis (KDIGO 2024): considerarla con creatinina >3,4 mg/dL, diálisis o alza rápida de creatinina, o hemorragia alveolar con hipoxemia; agregarla en el doble positivo ANCA y anti-MBG. PEXIVAS no redujo muerte ni falla renal; un metanálisis mostró menos falla renal a 12 meses a costa de más infecciones graves. ACR/VF 2021 difiere: no la recomienda de rutina en GN activa ni en hemorragia alveolar.",
+        "Profilaxis de Pneumocystis jirovecii con cotrimoxazol en dosis baja durante el curso de ciclofosfamida o por 6 meses tras rituximab.",
+        "Mantención: rituximab, o azatioprina con corticoides en dosis baja (1C); se prefiere rituximab en recidivantes, PR3, adultos frágiles, necesidad de ahorrar corticoides o alergia a azatioprina; azatioprina con IgG basal baja (<300 mg/dL) o poco acceso a rituximab. Duración de 18 meses a 4 años. Micofenolato o metotrexato si no tolera azatioprina; metotrexato contraindicado con VFG <60. Rituximab de mantención: 500 mg x2 en la remisión y 500 mg a los 6, 12 y 18 meses.",
+        "Recaída: reinducir, de preferencia con rituximab. Considerar la dosis acumulada de ciclofosfamida: sobre 36 g se asocia a neoplasias. Si sigue en diálisis a los 3 meses sin manifestaciones extrarrenales, considerar suspender la inmunosupresión.",
+        "Anti-MBG (KDIGO 2021, 1C): ciclofosfamida, corticoides y plasmaféresis en todos, salvo quien llega en diálisis con 100% de medias lunas o >50% de esclerosis global y sin hemorragia pulmonar. Iniciar sin demora ante la sospecha. Plasmaféresis diaria de 40-50 mL/kg con albúmina al 5% hasta que los anticuerpos sean indetectables (habitualmente 14 días), con plasma fresco si hay hemorragia alveolar o tras la biopsia.",
+        "Anti-MBG: ciclofosfamida oral 2-3 mg/kg/d por 3 meses (2 mg/kg sobre 55 años); metilprednisolona hasta 1 g/d por 3 días, luego prednisona 1 mg/kg/d con descenso a 20 mg/d a las 6 semanas y suspensión a los 6 meses. No requiere mantención; rituximab en refractarios.",
+        "Vasculitis IgA: no usar corticoides para prevenir nefritis en la forma extrarrenal aislada (1B). Con GNRP, tratar como vasculitis ANCA tras discutir riesgos y beneficios."
+      ],
+      "algoritmo": [
+        { "paso": "Sospecha de vasculitis renal: ANCA MPO y PR3, anti-MBG, ANA y complemento; TAC de tórax si hay hemoptisis o hipoxemia" },
+        { "si": "Anti-MBG positivo o alta sospecha", "entonces": "Plasmaféresis y corticoides de inmediato; ciclofosfamida al confirmar; sin mantención", "sino": "Evaluar ANCA" },
+        { "si": "ANCA MPO o PR3 positivo con clínica compatible", "entonces": "Corticoides (o avacopan) más rituximab o ciclofosfamida; biopsia pronto si es factible", "sino": "ANCA negativo: biopsia antes de tratar y descartar imitadores" },
+        { "si": "Creatinina >3,4 mg/dL, diálisis, alza rápida o hemorragia alveolar con hipoxemia", "entonces": "Considerar plasmaféresis (KDIGO 2024)", "sino": "Inducción sin plasmaféresis" },
+        { "paso": "Remisión: mantención con rituximab o azatioprina más corticoides en dosis baja por 18 meses a 4 años" }
+      ],
+      "fuente": ["kdigo2024aav", "kdigo2021", "acr2021", "kdigo2025iga"],
+      "seccion": "KDIGO 2024 ANCA: Rec 9.3.1.1, 9.3.2.1, PP 9.3.1.2-9.3.3.1, figuras 7-14; KDIGO 2021: Rec 11.2.1, PP 11.2.1-11.2.7, figura 99; ACR/VF 2021: Rec 2 y 3; KDIGO 2025: Rec 1.9.1.1"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Remisión en vasculitis ANCA: ausencia de manifestaciones de vasculitis (BVAS 0); en la GN, VFG estable o en mejoría. La hematuria y la proteinuria persisten en la mitad sin implicar necesariamente actividad; el retorno de la hematuria tras resolverse puede indicar recaída renal.",
+        "ANCA persistente, en alza o que se positiviza predice recaída solo en forma modesta: obliga a controles más frecuentes, pero no se trata por el ANCA aislado.",
+        "PR3 recae más que MPO. Otros factores de recaída: diagnóstico de GPA, creatinina más alta, compromiso de oído, nariz y garganta, recaída previa, ANCA positivo al terminar la inducción, menor exposición a ciclofosfamida y retiro de corticoides o inmunosupresores.",
+        "Con rituximab, medir IgG al inicio y cada 6 meses.",
+        "Trasplante: en vasculitis ANCA tras ≥6 meses de remisión clínica completa (el ANCA persistente no lo retrasa); en anti-MBG, con anticuerpos indetectables por ≥6 meses.",
+        "Anti-MBG: las recaídas son raras (0-6%), sobre todo en fumadores; dejar el tabaco. El doble positivo ANCA y anti-MBG recae como una vasculitis ANCA y requiere mantención.",
+        "Vasculitis IgA del adulto: la hipertensión no controlada y la proteinuria al inicio y durante el seguimiento predicen mal pronóstico renal."
+      ],
+      "fuente": ["kdigo2024aav", "kdigo2021", "kdigo2025iga"],
+      "seccion": "KDIGO 2024 ANCA: figura 2, 9.2.2, PP 9.2.3.1, figura 12, PP 9.4.2.1; KDIGO 2021: PP 11.2.4, 11.2.5 y 11.2.7; KDIGO 2025: PP 1.8.1"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-01",
+      "enunciado": "Según la guía ACR/VF 2021, ¿qué combinación caracteriza a la granulomatosis con poliangeítis?",
+      "alternativas": [
+        { "texto": "Asma, eosinofilia periférica y neuropatía periférica", "explicacion": "Es la granulomatosis eosinofílica con poliangeítis." },
+        { "texto": "Vasculitis sin granulomas con ANCA anti-MPO", "explicacion": "Corresponde a la poliangeítis microscópica." },
+        { "texto": "Lesiones sinonasales destructivas, nódulos pulmonares, GN pauciinmune y anti-PR3", "explicacion": "Correcta. La GPA agrega inflamación granulomatosa necrotizante y se asocia a c-ANCA anti-PR3." },
+        { "texto": "Depósito lineal de IgG en la membrana basal glomerular", "explicacion": "Es la enfermedad anti-MBG." },
+        { "texto": "Púrpura palpable con depósitos de IgA", "explicacion": "Es la vasculitis IgA." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "acr2021",
+        "seccion": "Introducción",
+        "respaldo": "La GPA se caracteriza por inflamación granulomatosa necrotizante; sus manifestaciones comunes son lesiones sinonasales destructivas, nódulos pulmonares y GN pauciinmune, y se asocia sobre todo a c-ANCA anti-PR3.",
+        "cita": "Common clinical manifestations include destructive sino-nasal lesions, pulmonary nodules, and pauci-immune glomerulonephritis.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12327957/"
+      },
+      "puntoClave": "GPA: vía aérea alta destructiva, nódulos pulmonares, GN pauciinmune y PR3."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-02",
+      "enunciado": "Hombre de 58 años con creatinina que sube de 1,2 a 2,6 mg/dL en 3 semanas, sedimento con cilindros hemáticos y anti-MPO positivo, sin hemorragia alveolar. La biopsia renal recién podrá hacerse en una semana. Según KDIGO 2024, ¿qué corresponde?",
+      "alternativas": [
+        { "texto": "Iniciar inmunosupresión sin esperar la biopsia", "explicacion": "Correcta. Con clínica compatible y ANCA MPO o PR3 positivo no se retrasa el tratamiento; se biopsia poco después si es factible." },
+        { "texto": "Esperar la biopsia antes de cualquier tratamiento", "explicacion": "El retraso arriesga pérdida irreversible de función en un deterioro rápido." },
+        { "texto": "Confirmar el ANCA por inmunofluorescencia indirecta y reevaluar", "explicacion": "El inmunoensayo antígeno-específico es el método preferido; no hay que repetirlo para tratar." },
+        { "texto": "Plasmaféresis como único tratamiento", "explicacion": "La plasmaféresis es coadyuvante; la base es corticoides con rituximab o ciclofosfamida." },
+        { "texto": "Prednisona oral sola y control en 2 semanas", "explicacion": "Los corticoides solos no son inducción suficiente." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Practice Point 9.1.1 y figura 1",
+        "respaldo": "Con una presentación compatible con vasculitis de vaso pequeño y ANCA MPO o PR3 positivo, esperar que se haga o informe la biopsia no debe retrasar la inmunosupresión, sobre todo si el deterioro es rápido.",
+        "cita": "waiting for a kidney biopsy to be performed or reported should not delay starting immunosuppressive therapy",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=15"
+      },
+      "puntoClave": "ANCA MPO/PR3 positivo y clínica compatible: tratar primero, biopsiar después."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-03",
+      "enunciado": "Mujer de 72 años con vasculitis anti-MPO y creatinina de 5,2 mg/dL, sin hemorragia alveolar. Según KDIGO 2024, ¿cuál esquema de inducción tiene mejor respaldo?",
+      "alternativas": [
+        { "texto": "Corticoides y rituximab, sin ciclofosfamida", "explicacion": "El ensayo RAVE excluyó creatinina >4 mg/dL; hay pocos datos para rituximab solo en enfermedad renal grave." },
+        { "texto": "Corticoides y ciclofosfamida, o rituximab con 2 pulsos de ciclofosfamida", "explicacion": "Correcta. En enfermedad renal grave la ciclofosfamida sigue siendo el agente preferido; la combinación RITUXVAS es alternativa." },
+        { "texto": "Corticoides y micofenolato en dosis plena", "explicacion": "Se planteó solo en enfermedad no grave, sin GN rápidamente progresiva." },
+        { "texto": "Corticoides y metotrexato semanal", "explicacion": "Se usó sin compromiso renal y tiene más recaídas." },
+        { "texto": "Avacopan solo, sin otro inmunosupresor", "explicacion": "Avacopan reemplaza a los corticoides, pero siempre junto a rituximab o ciclofosfamida." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Practice Point 9.3.1.2",
+        "respaldo": "Con creatinina >4 mg/dL hay datos limitados para rituximab con corticoides; la ciclofosfamida sigue siendo el agente preferido y la combinación de rituximab con 2 pulsos de ciclofosfamida es una alternativa.",
+        "cita": "cyclophosphamide is still the preferred agent for induction of remission",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=28"
+      },
+      "puntoClave": "Creatinina >4 mg/dL: ciclofosfamida (o rituximab más 2 pulsos de ciclofosfamida)."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-04",
+      "enunciado": "Según KDIGO 2024, ¿en cuál de estos pacientes con vasculitis ANCA se debe considerar plasmaféresis?",
+      "alternativas": [
+        { "texto": "Creatinina 1,8 mg/dL estable, sin compromiso pulmonar", "explicacion": "No cumple ningún criterio." },
+        { "texto": "Hemorragia alveolar leve sin hipoxemia", "explicacion": "Sin hipoxemia la hemorragia alveolar tiene buen pronóstico y responde al controlar la enfermedad." },
+        { "texto": "Recaída con sinusitis y costras nasales", "explicacion": "La recaída se reinduce; la plasmaféresis no se indica por compromiso de vía aérea alta." },
+        { "texto": "Creatinina de 4,1 mg/dL al diagnóstico", "explicacion": "Correcta. Se considera con creatinina >3,4 mg/dL, diálisis o alza rápida." },
+        { "texto": "EGPA con asma y eosinofilia sin compromiso renal", "explicacion": "No corresponde a las indicaciones descritas." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Practice Point 9.3.1.9 (racional)",
+        "respaldo": "Un metanálisis mostró menos falla renal a 12 meses con plasmaféresis, con más infecciones graves; por eso se considera con creatinina sobre 3,4 mg/dL o con hemorragia alveolar e hipoxemia.",
+        "cita": "Therefore, plasma exchange should be considered in patients with SCr over 3.4 mg/dl",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=30"
+      },
+      "puntoClave": "Plasmaféresis en vasculitis ANCA: creatinina >3,4, diálisis, alza rápida o hemorragia con hipoxemia."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-05",
+      "enunciado": "Tras una inducción con rituximab en vasculitis ANCA, ¿por cuánto tiempo aconseja KDIGO 2024 la profilaxis de neumonía por Pneumocystis jirovecii?",
+      "alternativas": [
+        { "texto": "Solo mientras la prednisona supere 20 mg/d", "explicacion": "La guía la liga al esquema de inducción, no a un umbral de prednisona." },
+        { "texto": "4 semanas", "explicacion": "Es insuficiente para el período de riesgo tras rituximab." },
+        { "texto": "No se aconseja con rituximab", "explicacion": "Se aconseja con ciclofosfamida y con rituximab." },
+        { "texto": "Indefinida en todos los pacientes", "explicacion": "Un uso más prolongado se considera solo en casos seleccionados." },
+        { "texto": "6 meses", "explicacion": "Correcta. Con ciclofosfamida, durante todo el curso; más tiempo si hay rituximab repetido, daño pulmonar estructural o inmunosupresión continua." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Recomendación 9.3.1.1 (racional)",
+        "respaldo": "Se aconseja cotrimoxazol en dosis baja, u otra alternativa, como profilaxis de Pneumocystis durante el curso de ciclofosfamida o por 6 meses tras la inducción con rituximab.",
+        "cita": "for the duration of the cyclophosphamide course or for 6 months following rituximab induction",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=27"
+      },
+      "puntoClave": "Profilaxis de Pneumocystis: todo el curso de ciclofosfamida o 6 meses tras rituximab."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-06",
+      "enunciado": "Hombre de 66 años con GPA anti-PR3 en remisión tras ciclofosfamida, VFGe 42 mL/min/1,73 m². Según KDIGO 2024, ¿cuál es la mantención preferida?",
+      "alternativas": [
+        { "texto": "Metotrexato semanal", "explicacion": "No debe usarse con VFG <60 mL/min/1,73 m²." },
+        { "texto": "Rituximab", "explicacion": "Correcta. Se prefiere en PR3 y enfermedad recidivante; la alternativa es azatioprina con corticoides en dosis baja." },
+        { "texto": "Sin mantención, solo control de ANCA", "explicacion": "Esa opción solo se discute en MPO de bajo riesgo, sin consenso; PR3 recae más." },
+        { "texto": "Ciclofosfamida oral por 12 meses más", "explicacion": "La azatioprina tras ciclofosfamida es igual de eficaz con menos leucopenia." },
+        { "texto": "Prednisona en dosis alta como monoterapia", "explicacion": "No es un esquema de mantención y suma toxicidad." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Recomendación 9.3.2.1, PP 9.3.2.4 y figura 13",
+        "respaldo": "Se recomienda mantención con rituximab, o azatioprina con corticoides en dosis baja; se prefiere rituximab en recidivantes y PR3. El metotrexato no debe usarse con VFG <60.",
+        "cita": "We recommend maintenance therapy with either rituximab, or azathioprine and low-dose glucocorticoids after induction of remission",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=19"
+      },
+      "puntoClave": "Mantención: rituximab (preferido en PR3) o azatioprina; metotrexato solo con VFG ≥60."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-07",
+      "enunciado": "Según KDIGO 2021, ¿en cuál paciente con enfermedad anti-MBG NO se recomienda iniciar de rutina ciclofosfamida, corticoides y plasmaféresis?",
+      "alternativas": [
+        { "texto": "En diálisis al ingreso, con 100% de medias lunas y sin hemorragia pulmonar", "explicacion": "Correcta. La recuperación renal es muy baja y no hay hemorragia que tratar; se decide en forma individual." },
+        { "texto": "En diálisis al ingreso, con 100% de medias lunas y hemorragia pulmonar", "explicacion": "La hemorragia pulmonar obliga a tratar aunque la recuperación renal sea improbable." },
+        { "texto": "Creatinina de 3 mg/dL con 60% de medias lunas, sin hemorragia", "explicacion": "Aún tiene función renal recuperable; debe tratarse." },
+        { "texto": "Doble positivo para ANCA y anti-MBG", "explicacion": "Se trata como anti-MBG y luego recibe mantención como vasculitis ANCA." },
+        { "texto": "Hemorragia alveolar con creatinina normal", "explicacion": "Debe tratarse sin demora." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Recomendación 11.2.1",
+        "respaldo": "Se recomienda ciclofosfamida, corticoides y plasmaféresis en todos los pacientes con GN anti-MBG, excepto los que llegan en diálisis, tienen 100% de medias lunas o más de 50% de esclerosis global y no tienen hemorragia pulmonar.",
+        "cita": "except those who are treated with dialysis at presentation, have 100% crescents or >50% global glomerulosclerosis",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=91"
+      },
+      "puntoClave": "Anti-MBG: se trata a todos salvo diálisis + medias lunas 100% (o esclerosis >50%) sin hemorragia pulmonar."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-08",
+      "enunciado": "Un paciente con GN tiene anti-MBG y ANCA anti-MPO positivos. Según KDIGO, ¿qué lo distingue del paciente con anti-MBG aislado?",
+      "alternativas": [
+        { "texto": "No requiere plasmaféresis", "explicacion": "Se comporta como anti-MBG al inicio y debe recibir plasmaféresis." },
+        { "texto": "Las recaídas son excepcionales", "explicacion": "Recae con la frecuencia de una vasculitis ANCA." },
+        { "texto": "Requiere mantención inmunosupresora como una vasculitis ANCA", "explicacion": "Correcta. La anti-MBG aislada no necesita mantención; el doble positivo sí." },
+        { "texto": "Nunca presenta hemorragia alveolar", "explicacion": "La hemorragia pulmonar al ingreso es frecuente en el doble positivo." },
+        { "texto": "Debe tratarse solo con rituximab", "explicacion": "Recibe el tratamiento inicial agresivo de la anti-MBG." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Practice Point 11.2.5",
+        "respaldo": "Los pacientes con GN anti-MBG y ANCA positivos se tratan al inicio como anti-MBG y luego con mantención como en vasculitis ANCA, porque recaen como esta.",
+        "cita": "Patients with GN who are anti-GBM- and ANCA-positive should be treated with maintenance therapy as for patients with AAV.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=92"
+      },
+      "puntoClave": "Doble positivo: inicio como anti-MBG, mantención como vasculitis ANCA."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 45 años con asma de inicio en la adultez hace 3 años y rinosinusitis con pólipos. Consulta por parestesias y pie caído derecho de 2 semanas, y desde hace 4 días debilidad de la mano izquierda. Leucocitos 14.000/µL con 22% de eosinófilos. Creatinina 0,8 mg/dL, orina sin hematuria. ANCA negativo. ¿El diagnóstico más probable es?",
+      "alternativas": [
+        { "texto": "Granulomatosis eosinofílica con poliangeítis", "explicacion": "Correcta. Asma, eosinofilia y neuropatía periférica; solo 40% tiene ANCA, por lo que el ANCA negativo no la descarta." },
+        { "texto": "Granulomatosis con poliangeítis", "explicacion": "Da lesiones sinonasales destructivas y nódulos, sin asma ni eosinofilia marcada." },
+        { "texto": "Poliangeítis microscópica", "explicacion": "Predominan la GN y la hemorragia alveolar, sin asma ni eosinofilia." },
+        { "texto": "Enfermedad anti-MBG", "explicacion": "Da GN con medias lunas y hemorragia alveolar, no mononeuritis con eosinofilia." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "acr2021",
+        "seccion": "Introducción",
+        "respaldo": "La EGPA se caracteriza por infiltración eosinofílica además de vasculitis; sus manifestaciones comunes son asma, eosinofilia periférica y neuropatía periférica, y solo 40% tiene ANCA detectable.",
+        "cita": "Common clinical manifestations include asthma, peripheral eosinophilia, and peripheral neuropathy.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12327957/"
+      },
+      "puntoClave": "Asma + eosinofilia + neuropatía = EGPA, aunque el ANCA sea negativo."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 67 años derivado desde urgencia por hemoptisis y disnea. SatO2 86% ambiental. TAC de tórax: hemorragia alveolar difusa. Creatinina 2,4 mg/dL (1,0 hace 1 mes), cilindros hemáticos. Anti-PR3 positivo, anti-MBG negativo. Ya inició metilprednisolona y rituximab. Según KDIGO 2024, ¿la conducta más adecuada es?",
+      "alternativas": [
+        { "texto": "Suspender la inmunosupresión hasta tener la biopsia", "explicacion": "Con ANCA positivo y clínica compatible no se espera la biopsia." },
+        { "texto": "Agregar azatioprina", "explicacion": "La azatioprina es de mantención, no de rescate en la inducción." },
+        { "texto": "Cambiar rituximab por micofenolato", "explicacion": "El micofenolato no se usa en enfermedad grave con riesgo vital." },
+        { "texto": "Agregar plasmaféresis", "explicacion": "Correcta. La hemorragia alveolar con hipoxemia tiene alta mortalidad precoz; se considera plasmaféresis. ACR/VF 2021 no la recomienda de rutina." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Practice Point 9.4.1.2",
+        "respaldo": "La hemorragia alveolar con hipoxemia tiene alto riesgo de muerte precoz; debe considerarse plasmaféresis además de corticoides con ciclofosfamida o rituximab.",
+        "cita": "plasma exchange should be considered in addition to glucocorticoids with either cyclophosphamide or rituximab",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=35"
+      },
+      "puntoClave": "Hemorragia alveolar con hipoxemia en vasculitis ANCA: considerar plasmaféresis (KDIGO)."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 22 años, fumador, derivado desde el consultorio por hemoptisis leve y orina oscura de 1 semana. PA 150/95 mmHg. Creatinina 3,1 mg/dL (0,9 hace 3 semanas). Orina: sangre 3+, proteínas 2+, cilindros hemáticos. Radiografía de tórax: infiltrados alveolares bilaterales. ¿El examen que corresponde solicitar con urgencia es?",
+      "alternativas": [
+        { "texto": "Broncoscopia con lavado broncoalveolar", "explicacion": "La hemorragia alveolar se confirma con TAC; la broncoscopia suele ser innecesaria y no da la causa." },
+        { "texto": "Anticuerpos anti-MBG y ANCA", "explicacion": "Correcta. Síndrome pulmón-riñón: hay que distinguir anti-MBG de vasculitis ANCA con serología urgente." },
+        { "texto": "Cistoscopia", "explicacion": "Los cilindros hemáticos indican origen glomerular." },
+        { "texto": "PET-CT", "explicacion": "No es parte del estudio inicial de una GNRP." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "9.1 Diagnóstico",
+        "respaldo": "La lesión pulmonar y renal simultánea debe hacer sospechar vasculitis; la serología es clave: anti-MBG positivo indica enfermedad anti-MBG y plasmaféresis urgente, y MPO o PR3-ANCA positivo apoya vasculitis ANCA.",
+        "cita": "simultaneous lung and kidney injury should raise concern for vasculitis",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=21"
+      },
+      "puntoClave": "Síndrome pulmón-riñón: anti-MBG y ANCA de urgencia."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 52 años con GPA anti-PR3, en remisión tras ciclofosfamida y en mantención con azatioprina. A los 14 meses reaparece la hematuria con cilindros hemáticos, la creatinina sube de 1,1 a 1,9 mg/dL y el anti-PR3 está en alza. ¿El tratamiento de elección es?",
+      "alternativas": [
+        { "texto": "Aumentar la dosis de azatioprina", "explicacion": "Una recaída con compromiso renal se reinduce, no se trata subiendo la mantención." },
+        { "texto": "Controlar el ANCA en 3 meses antes de decidir", "explicacion": "Hay recaída clínica renal; el ANCA solo no guía el tratamiento, pero aquí hay actividad." },
+        { "texto": "Reinducción con corticoides y rituximab", "explicacion": "Correcta. KDIGO 2024 prefiere rituximab para reinducir, sobre todo en PR3." },
+        { "texto": "Repetir ciclofosfamida hasta 40 g acumulados", "explicacion": "Sobre 36 g acumulados aumenta el riesgo de neoplasia; se prefiere rituximab." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Practice Point 9.3.3.1",
+        "respaldo": "Los pacientes con recaída deben reinducirse, de preferencia con rituximab, que en RAVE logró más remisiones que la ciclofosfamida en recaídas, especialmente PR3.",
+        "cita": "Patients with relapsing disease should be reinduced (Recommendation 9.3.1.1.), preferably with rituximab.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=20"
+      },
+      "puntoClave": "Recaída de vasculitis ANCA: reinducir, de preferencia con rituximab."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-e01",
+      "tipo": "vf",
+      "afirmacion": "Cerca del 90% de los pacientes con vasculitis de vaso pequeño o GN necrotizante con medias lunas tiene ANCA.",
+      "verdadero": true,
+      "explicacion": "Los ANCA se dirigen sobre todo contra MPO o PR3; un ANCA negativo no excluye el diagnóstico (10% son negativos).",
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "9.1 Diagnóstico",
+        "respaldo": "Cerca del 90% de los pacientes con vasculitis de vaso pequeño o GN necrotizante con medias lunas tiene ANCA, pero su ausencia no excluye el diagnóstico.",
+        "cita": "About 90% of patients with small-vessel vasculitis or NCGN have ANCA",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=22"
+      },
+      "puntoClave": "ANCA positivo en ~90%; el negativo no descarta."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-e02",
+      "tipo": "vf",
+      "afirmacion": "El metotrexato es una alternativa de mantención en vasculitis ANCA para un paciente con VFG de 45 mL/min/1,73 m² que no tolera azatioprina.",
+      "verdadero": false,
+      "explicacion": "El metotrexato no debe usarse con VFG <60; con intolerancia a azatioprina y VFG baja, la alternativa es micofenolato (o rituximab).",
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Practice Point 9.3.2.4",
+        "respaldo": "Micofenolato o metotrexato son alternativas a la azatioprina en intolerantes; el metotrexato no debe usarse con VFG <60 mL/min/1,73 m².",
+        "cita": "Methotrexate should not be used for patients with a GFR <60 ml/min per 1.73 m2.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=19"
+      },
+      "puntoClave": "Metotrexato de mantención solo con VFG ≥60."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-e03",
+      "tipo": "vf",
+      "afirmacion": "En vasculitis ANCA en remisión, la persistencia de ANCA positivos no debe retrasar el trasplante renal.",
+      "verdadero": true,
+      "explicacion": "Se trasplanta tras ≥6 meses de remisión clínica completa, aunque persista el ANCA; la recurrencia es de 0,02-0,03 por paciente-año.",
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Practice Point 9.4.2.1",
+        "respaldo": "Se posterga el trasplante hasta ≥6 meses de remisión clínica completa; la persistencia de ANCA no debe retrasarlo.",
+        "cita": "The persistence of ANCA should not delay transplantation.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=20"
+      },
+      "puntoClave": "Trasplante en vasculitis ANCA: 6 meses de remisión, sin importar el ANCA."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-e04",
+      "tipo": "vf",
+      "afirmacion": "La enfermedad anti-MBG aislada requiere mantención inmunosupresora por al menos 2 años.",
+      "verdadero": false,
+      "explicacion": "No requiere mantención: las recaídas son raras (0-6%), sobre todo en fumadores. Solo el doble positivo con ANCA recibe mantención.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Practice Point 11.2.4",
+        "respaldo": "No es necesaria la terapia de mantención en la enfermedad anti-MBG; las recaídas son poco frecuentes.",
+        "cita": "Relapses are rare (mostly in smokers), and long-term maintenance immunosuppression is not necessary.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=238"
+      },
+      "puntoClave": "Anti-MBG aislada: sin mantención; dejar de fumar."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-e05",
+      "tipo": "cifra",
+      "texto": "El umbral de creatinina sobre el cual KDIGO 2024 sugiere considerar plasmaféresis en vasculitis ANCA es ___ mg/dL.",
+      "correcta": "3,4",
+      "distractores": ["2,0", "5,7", "1,5"],
+      "explicacion": "También con diálisis, alza rápida de creatinina o hemorragia alveolar con hipoxemia. El corte de 5,7 mg/dL corresponde al ensayo MEPEX.",
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Practice Point 9.3.1.9",
+        "respaldo": "Se considera plasmaféresis con creatinina >3,4 mg/dL, en diálisis o con creatinina en alza rápida, o con hemorragia alveolar difusa e hipoxemia.",
+        "cita": "Consider plasma exchange for patients with SCr >3.4 mg/dl",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=18"
+      },
+      "puntoClave": "Plasmaféresis en vasculitis ANCA: creatinina >3,4 mg/dL."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-e06",
+      "tipo": "cifra",
+      "texto": "Inducción con rituximab en vasculitis ANCA: 375 mg/m² semanal por ___ semanas, o 1 g en las semanas 0 y 2.",
+      "correcta": "4",
+      "distractores": ["2", "6", "8"],
+      "explicacion": "Tras rituximab, se aconseja profilaxis de Pneumocystis por 6 meses y medir IgG al inicio y cada 6 meses.",
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Figura 10 y racional de Rec 9.3.1.1",
+        "respaldo": "El rituximab de inducción se da en 4 dosis semanales de 375 mg/m² o 1 g en las semanas 0 y 2.",
+        "cita": "plus 4 doses of 375 mg/m2 per week rituximab",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=25"
+      },
+      "puntoClave": "Rituximab: 375 mg/m² x 4 semanas o 1 g x 2."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-e07",
+      "tipo": "cifra",
+      "texto": "Según KDIGO 2021, la proporción máxima de pacientes con enfermedad anti-MBG cuyo inmunoensayo resulta negativo es ___ %.",
+      "correcta": "10",
+      "distractores": ["1", "30", "50"],
+      "explicacion": "En ellos el diagnóstico se hace con la biopsia que muestra IgG lineal en la MBG.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "11.1 Diagnóstico",
+        "respaldo": "La serología anti-MBG puede ser negativa en hasta 10%; en esos casos el diagnóstico requiere la biopsia.",
+        "cita": "The immunoassays for anti-GBM antibodies may be negative in up to 10% of patients",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=236"
+      },
+      "puntoClave": "Anti-MBG negativo no descarta: biopsia con IgG lineal."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada enfermedad con su marcador característico.",
+      "pares": [
+        ["Granulomatosis con poliangeítis", "Anti-PR3 (c-ANCA)"],
+        ["Poliangeítis microscópica", "Anti-MPO sin granulomas"],
+        ["Granulomatosis eosinofílica con poliangeítis", "Eosinofilia con asma"],
+        ["Enfermedad anti-MBG", "IgG lineal en la MBG"]
+      ],
+      "explicacion": "En la EGPA el ANCA es positivo solo en 40%, por eso su marcador es clínico y de laboratorio general.",
+      "fuente": {
+        "ref": "acr2021",
+        "seccion": "Introducción",
+        "respaldo": "La MPA no tiene granulomas y se asocia sobre todo a p-ANCA anti-MPO; la GPA se asocia a c-ANCA anti-PR3; la EGPA cursa con asma, eosinofilia y neuropatía.",
+        "cita": "MPA is most commonly associated with perinuclear staining ANCA and antibodies to myeloperoxidase.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12327957/"
+      },
+      "puntoClave": "GPA-PR3, MPA-MPO, EGPA-eosinófilos, anti-MBG-IgG lineal."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco de inducción en vasculitis ANCA con su dosis según KDIGO 2024.",
+      "pares": [
+        ["Rituximab", "375 mg/m² semanal x 4"],
+        ["Ciclofosfamida EV", "15 mg/kg por pulso"],
+        ["Ciclofosfamida oral", "2 mg/kg/d por 3 meses"],
+        ["Avacopan", "30 mg cada 12 h"]
+      ],
+      "explicacion": "Las dosis de ciclofosfamida se reducen por edad (60 y 70 años) y con VFG <30.",
+      "fuente": {
+        "ref": "kdigo2024aav",
+        "seccion": "Figura 10 y racional de Rec 9.3.1.1",
+        "respaldo": "Avacopan se usó en 30 mg dos veces al día; la figura 10 resume rituximab 375 mg/m² semanal x 4, ciclofosfamida EV 15 mg/kg y oral 2 mg/kg/d por 3 meses.",
+        "cita": "In this RCT, avacopan was dosed at 30 mg twice daily.",
+        "enlace": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2024-ANCA-Vasculitis-Guideline-Update.pdf#page=25"
+      },
+      "puntoClave": "Dosis de inducción: rituximab 375 mg/m² x4, ciclofosfamida 15 mg/kg EV o 2 mg/kg/d oral, avacopan 30 mg c/12 h."
+    },
+    {
+      "id": "nefro-vasculitis-anca-anti-mbg-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de una GNRP con hemorragia alveolar y sospecha de anti-MBG según KDIGO 2021.",
+      "pasos": [
+        "Confirmar hemorragia alveolar con TAC de alta resolución",
+        "Serologías (anti-MBG, ANCA, ANA) y biopsia renal en 24 h",
+        "Sin resultados a las 24 h: corticoides y plasmaféresis",
+        "Anti-MBG confirmada: agregar ciclofosfamida",
+        "Monitorizar función renal, infiltrados y títulos anti-MBG"
+      ],
+      "explicacion": "Si los resultados no están en 24 h, se parte con corticoides y plasmaféresis; al confirmar la anti-MBG se completa el esquema con ciclofosfamida y se monitoriza.",
+      "fuente": {
+        "ref": "kdigo2021",
+        "seccion": "Practice Point 11.1.1 y figura 98",
+        "respaldo": "El diagnóstico de anti-MBG debe hacerse sin demora en toda GNRP: serologías y biopsia dentro de 24 h; con la confirmación se tratan con corticoides, plasmaféresis y ciclofosfamida, y se monitorizan función renal, infiltrados y títulos.",
+        "cita": "Diagnosis of anti-glomerular basement membrane (GBM) disease should be made without delay in all patients with suspected RPGN",
+        "enlace": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-Glomerular-Diseases-Guideline-2021-English.pdf#page=91"
+      },
+      "puntoClave": "Anti-MBG: TAC, serologías, biopsia en 24 h, tratamiento triple y monitoreo de títulos."
+    }
+  ],
+  "tarjetas": [
+    { "id": "nefro-vasculitis-anca-anti-mbg-t01", "frente": "¿Indicaciones de plasmaféresis en vasculitis ANCA según KDIGO 2024?", "reverso": "Creatinina >3,4 mg/dL, diálisis o alza rápida, hemorragia alveolar con hipoxemia, o doble positivo anti-MBG.", "ref": "kdigo2024aav" },
+    { "id": "nefro-vasculitis-anca-anti-mbg-t02", "frente": "¿Duración de la mantención en vasculitis ANCA?", "reverso": "Entre 18 meses y 4 años tras la remisión, según el riesgo de recaída.", "ref": "kdigo2024aav" },
+    { "id": "nefro-vasculitis-anca-anti-mbg-t03", "frente": "¿Qué subtipo de ANCA recae más?", "reverso": "PR3-ANCA recae más que MPO-ANCA.", "ref": "kdigo2024aav" },
+    { "id": "nefro-vasculitis-anca-anti-mbg-t04", "frente": "¿Ciclofosfamida oral en enfermedad anti-MBG?", "reverso": "2-3 mg/kg/d por 3 meses; 2 mg/kg/d sobre 55 años.", "ref": "kdigo2021" },
+    { "id": "nefro-vasculitis-anca-anti-mbg-t05", "frente": "¿Hasta cuándo se mantiene la plasmaféresis en anti-MBG?", "reverso": "Diaria hasta que los anticuerpos sean indetectables; habitualmente unos 14 días.", "ref": "kdigo2021" },
+    { "id": "nefro-vasculitis-anca-anti-mbg-t06", "frente": "¿Cuándo trasplantar a un paciente con enfermedad anti-MBG?", "reverso": "Con anticuerpos anti-MBG indetectables por al menos 6 meses.", "ref": "kdigo2021" },
+    { "id": "nefro-vasculitis-anca-anti-mbg-t07", "frente": "¿Prednisolona a los 6 meses según el esquema de inducción?", "reverso": "Tras ciclofosfamida, 5 mg/d; tras rituximab, puede suspenderse.", "ref": "kdigo2024aav" },
+    { "id": "nefro-vasculitis-anca-anti-mbg-t08", "frente": "¿Qué proporción de EGPA tiene ANCA detectable?", "reverso": "Solo cerca del 40% (ACR/VF 2021).", "ref": "acr2021" }
+  ]
+}

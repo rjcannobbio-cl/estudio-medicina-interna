@@ -1,0 +1,855 @@
+{
+  "id": "hema-microangiopatias-tromboticas",
+  "especialidad": "Hematología",
+  "tema": "Microangiopatías trombóticas (PTT y SHU)",
+  "orden": 5,
+  "fuentes": [
+    {
+      "id": "isthdx2020",
+      "sociedad": "ISTH",
+      "guia": "ISTH guidelines for the diagnosis of thrombotic thrombocytopenic purpura (J Thromb Haemost 2020;18:2486-2495)",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+    },
+    {
+      "id": "isthtx2020",
+      "sociedad": "ISTH",
+      "guia": "ISTH guidelines for treatment of thrombotic thrombocytopenic purpura (J Thromb Haemost 2020;18:2496-2502)",
+      "anio": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8091490/"
+    },
+    {
+      "id": "isth2025",
+      "sociedad": "ISTH",
+      "guia": "2025 focused update of the 2020 ISTH guidelines for management of thrombotic thrombocytopenic purpura, con las declaraciones de buena práctica actualizadas (J Thromb Haemost 2025)",
+      "anio": 2025,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470878/"
+    },
+    {
+      "id": "bsh2026",
+      "sociedad": "BSH",
+      "guia": "Diagnosis and monitoring of thrombotic thrombocytopenic purpura: guidance for laboratories from the British Society for Haematology (Br J Haematol 2026)",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13570136/"
+    },
+    {
+      "id": "kdigo2024",
+      "sociedad": "KDIGO",
+      "guia": "The role of complement in kidney disease: conclusions from a KDIGO Controversies Conference (Kidney Int 2024;106:369-391), sección SHU mediado por complemento",
+      "anio": 2024,
+      "url": "https://doi.org/10.1016/j.kint.2024.05.015"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Las microangiopatías trombóticas (MAT) comparten trombocitopenia, anemia hemolítica microangiopática con esquistocitos y daño de órganos por trombos en la microcirculación. En el PTT hay un déficit grave de actividad de ADAMTS13 (<10 UI/dL, es decir <10% de lo normal): más del 95% de los casos son inmunes, por autoanticuerpos que inhiben ADAMTS13, y menos del 5% son congénitos por variantes de ADAMTS13 (pueden llegar a 25-50% en niños y embarazadas). Sin ADAMTS13 persisten multímeros de factor von Willebrand que, a través de su dominio A1, se unen a la glicoproteína Ib plaquetaria y forman trombos en arteriolas y capilares, con isquemia cerebral, cardíaca y de otros órganos. El SHU comparte el cuadro clínico pero con ADAMTS13 >10 UI/dL: el SHU por toxina Shiga y el SHU mediado por desregulación de la vía alterna y terminal del complemento (SHU atípico), con predominio de falla renal. En la CID, a diferencia del PTT, las pruebas de coagulación se alteran.",
+      "esquema": [
+        "Déficit grave de ADAMTS13 (autoanticuerpos en >95%, congénito <5%), activación no regulada del complemento (SHU atípico) o toxina Shiga",
+        "Trombos plaquetarios en arteriolas y capilares (en el PTT, unión de multímeros de FvW a la GPIb)",
+        "Trombocitopenia por consumo, hemólisis con esquistocitos e isquemia de órganos: SNC y corazón en el PTT, riñón en el SHU"
+      ],
+      "fuente": [
+        "isthdx2020",
+        "isthtx2020",
+        "kdigo2024"
+      ],
+      "seccion": "ISTH diagnóstico, Introducción; ISTH tratamiento, Recomendación 5 (mecanismo del caplacizumab); KDIGO 2024, TMAs, complement-mediated forms of HUS"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Sospechar PTT ante trombocitopenia y anemia hemolítica microangiopática sin otra explicación. La péntada clásica (anemia hemolítica, trombocitopenia, fiebre, compromiso neurológico y renal) está presente en solo 40% de los pacientes.",
+        "Población en que la ISTH aplica el algoritmo: plaquetas <100.000/µL, anemia hemolítica microangiopática (haptoglobina baja, LDH elevada, esquistocitos) y función renal relativamente conservada.",
+        "Estimar la probabilidad pretest con la clínica o con un puntaje (PLASMIC o francés). Se considera alta cuando es ≥90%. Ambos puntajes se diseñaron en adultos sin comorbilidades (embarazo, cáncer, sepsis, trasplante) y son menos confiables fuera de ese grupo.",
+        "PLASMIC (1 punto cada uno): plaquetas <30.000/µL; hemólisis (bilirrubina indirecta >2 mg/dL, reticulocitos >2,5% o haptoglobina indetectable); sin cáncer activo en el último año; sin trasplante de órgano sólido ni de progenitores; INR <1,5; VCM <90 fL; creatinina <2,0 mg/dL. Probabilidad de ADAMTS13 <10%: 0-4 puntos 0-4%; 5 puntos 5-24%; 6-7 puntos 62-82%.",
+        "ADAMTS13 <10 UI/dL (<10%) confirma PTT. Entre 10 y 20 UI/dL el resultado es equívoco y siempre se buscan diagnósticos alternativos. Sobre 20 UI/dL se considera negativo.",
+        "Con ADAMTS13 >10 UI/dL, considerar SHU tras descartar causas secundarias de MAT. No hay biomarcador disponible que confirme el SHU atípico: su diagnóstico clínico es de exclusión, y un perfil de complemento normal no lo descarta.",
+        "Una recaída de PTT ya diagnosticado puede manejarse por criterios clínicos sin esperar un ADAMTS13 confirmatorio."
+      ],
+      "fuente": [
+        "isthdx2020",
+        "isth2025",
+        "kdigo2024"
+      ],
+      "seccion": "ISTH diagnóstico, Tabla 1 y Recomendaciones 1-3; ISTH 2025, declaración de buena práctica 1; KDIGO 2024, Biomarkers"
+    },
+    "estudio": {
+      "puntos": [
+        "Laboratorio inicial: hemograma con revisión del frotis (plaquetas y esquistocitos), LDH, creatinina, marcadores de hemólisis (haptoglobina, bilirrubina indirecta), pruebas de coagulación y Coombs directo. La coagulación es relativamente normal en el PTT salvo formas graves con CID asociada; el Coombs es negativo (positivo orienta a anemia hemolítica autoinmune).",
+        "Troponina I y ECG de forma sistemática para pesquisar compromiso cardíaco subclínico; TC o RM cerebral si hay síntomas de daño cerebral.",
+        "Tomar la muestra para ADAMTS13 (actividad e inhibidor o IgG anti-ADAMTS13) antes del recambio plasmático o de cualquier hemoderivado.",
+        "La muestra va en tubo de citrato de sodio 3,2% con llenado ≥90%. El EDTA no sirve porque da una actividad de ADAMTS13 falsamente baja. Se puede usar suero si no hay muestra en citrato.",
+        "Con plaquetas <30.000/µL en un paciente nuevo, el laboratorio revisa el frotis idealmente en menos de 60 minutos y deriva de inmediato al hematólogo si hay hemólisis. La disponibilidad de ADAMTS13 no es requisito para iniciar el tratamiento.",
+        "En sospecha de SHU, el estudio de toxina Shiga y el de ADAMTS13 separan el SHU por toxina Shiga y el PTT. La genética del complemento y los anticuerpos anti-factor H orientan la causa y el riesgo de recaída, pero no deben retrasar el tratamiento."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Hemograma y frotis",
+            "Trombocitopenia (PTT: frecuentemente <30.000/µL) y esquistocitos"
+          ],
+          [
+            "LDH, haptoglobina, bilirrubina indirecta, reticulocitos",
+            "Hemólisis: LDH alta, haptoglobina indetectable"
+          ],
+          [
+            "Coombs directo",
+            "Negativo en MAT; positivo sugiere anemia hemolítica autoinmune"
+          ],
+          [
+            "TP/INR, TTPa, fibrinógeno",
+            "Relativamente normales en PTT; alterados sugieren CID"
+          ],
+          [
+            "Creatinina",
+            "Conservada en PTT; falla renal predominante en SHU"
+          ],
+          [
+            "ADAMTS13 (citrato, antes del recambio)",
+            "<10 UI/dL confirma PTT; 10-20 equívoco; >20 negativo"
+          ],
+          [
+            "Troponina I y ECG",
+            "Compromiso cardíaco, con frecuencia subclínico"
+          ]
+        ]
+      },
+      "fuente": [
+        "isth2025",
+        "bsh2026",
+        "isthdx2020",
+        "kdigo2024"
+      ],
+      "seccion": "ISTH 2025, declaraciones de buena práctica 2, 3 y 5; BSH 2026, Recognition of suspected TTP y Sample collection; KDIGO 2024, Biomarkers y Treatment"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Sospecha alta de PTT: es una emergencia. Tomar la muestra para ADAMTS13 e iniciar recambio plasmático (RPT) y corticoides sin esperar el resultado. El RPT se indica en todo paciente con sospecha de PTT, haya o no acceso a ADAMTS13. Idealmente en unidad con capacidad de cuidados intensivos y con un clínico con experiencia en PTT.",
+        "RPT diario con plasma fresco congelado (o plasma pobre en crioprecipitado o tratado con solvente-detergente), volumen de reposición 1,0-1,5 volúmenes plasmáticos (40-60 mL/kg) cada 24 h, hasta normalizar plaquetas y LDH.",
+        "Corticoides en dosis altas (recomendación fuerte): prednisona 1 mg/kg/día oral o metilprednisolona 125 mg EV 2 a 4 veces al día. Tras 5-7 días de recuperación sostenida de plaquetas, se reducen y suspenden en 3 semanas.",
+        "Rituximab (sugerencia) agregado al RPT y los corticoides en el primer episodio y en recaídas; su efecto principal es prevenir recaídas.",
+        "Caplacizumab (sugerencia, certeza moderada) en el episodio agudo: bloquea la unión FvW-GPIb y reduce exacerbaciones, pero no corrige el déficit de ADAMTS13 y exige inmunosupresión. Con probabilidad alta puede iniciarse antes de ADAMTS13; con probabilidad baja o intermedia, solo si ADAMTS13 <10 UI/dL. Si no hay acceso razonable a ADAMTS13, no usarlo. Se suspende y se buscan otros diagnósticos si ADAMTS13 >20 UI/dL.",
+        "Evitar transfusiones profilácticas de plaquetas en el paciente sin sangrado. Se reservan para sangrado grave o procedimientos invasivos de alto riesgo.",
+        "Profilaxis de TEV mecánica con plaquetas <50.000/µL y farmacológica (HBPM) cuando superan 50.000/µL. Los antiagregantes no se recomiendan con plaquetas bajas (<50.000/µL).",
+        "Refractario: vincristina, ciclosporina, ciclofosfamida, esplenectomía o eculizumab en casos muy seleccionados (evidencia escasa). La IgIV en general no se usa: su eficacia es desconocida y sus efectos adversos imitan el PTT.",
+        "PTT congénito: infusión de plasma (10-15 mL/kg) o ADAMTS13 recombinante. En remisión, la ISTH 2025 recomienda ADAMTS13 recombinante sobre plasma (fuerte) y, si no está disponible, plasma sobre observar.",
+        "SHU mediado por complemento: el inhibidor de C5 es el tratamiento de referencia, iniciado sin esperar la genética. Donde no haya acceso, recambio plasmático precoz. El SHU del embarazo o puerperio se trata con bloqueo de C5.",
+        "SHU por toxina Shiga: autolimitado en la mayoría de los casos; no hay prueba de beneficio del bloqueo del complemento."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Trombocitopenia + anemia hemolítica microangiopática sin otra explicación: frotis, LDH, creatinina, coagulación, Coombs, troponina"
+        },
+        {
+          "paso": "Estimar probabilidad de PTT (clínica, PLASMIC) y tomar muestra en citrato para ADAMTS13 antes del recambio"
+        },
+        {
+          "si": "Probabilidad alta (≥90%)",
+          "entonces": "RPT diario + corticoides de inmediato; considerar caplacizumab precoz",
+          "sino": "Considerar RPT + corticoides según juicio clínico; sin caplacizumab hasta tener ADAMTS13"
+        },
+        {
+          "si": "ADAMTS13 <10 UI/dL",
+          "entonces": "PTT: mantener RPT, corticoides y caplacizumab; agregar rituximab lo antes posible",
+          "sino": "10-20: juicio clínico y buscar alternativas; >20: suspender caplacizumab y buscar otro diagnóstico"
+        },
+        {
+          "si": "ADAMTS13 >10 UI/dL con falla renal y toxina Shiga negativa, sin causa secundaria",
+          "entonces": "SHU mediado por complemento: inhibidor de C5 (RPT si no hay acceso)",
+          "sino": "Toxina Shiga positiva: soporte; CID u otra causa: tratar la causa"
+        }
+      ],
+      "fuente": [
+        "isthdx2020",
+        "isthtx2020",
+        "isth2025",
+        "kdigo2024"
+      ],
+      "seccion": "ISTH diagnóstico, Recomendaciones 1-3 y Figuras 1-2; ISTH tratamiento, Recomendaciones 1-5; ISTH 2025, Recomendación 8B y declaraciones 3, 8, 9, 14-22; KDIGO 2024, Treatment"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Controles en remisión: mensual los primeros 3 meses, cada 3 meses el primer año y luego cada 6-12 meses si está estable, con actividad de ADAMTS13 seriada si está disponible (más seguido si empieza a bajar).",
+        "ADAMTS13 persistentemente <10 UI/dL en remisión indica riesgo de recaída: se sugiere rituximab profiláctico. Sin acceso a ADAMTS13, el rituximab profiláctico no tiene base en evidencia.",
+        "Vigilar a largo plazo trastornos del ánimo, síntomas neurocognitivos (memoria de corto plazo) e hipertensión.",
+        "Educar sobre desencadenantes de recaída: infecciones, embarazo, trauma o cirugía mayor, anticonceptivos orales, cocaína, fármacos (quinina, ticlopidina, clopidogrel, inhibidores de puntos de control, ciclosporina, tacrolimus) y pancreatitis. Preferir anticoncepción no hormonal o solo con progestágeno.",
+        "Embarazo con antecedente de PTT: consejería preconcepcional y control conjunto hematología-obstetricia con hemograma al menos mensual y ADAMTS13 cada 1-3 meses. En PTT inmune con ADAMTS13 baja asintomática se recomienda tratamiento profiláctico; en el congénito, profilaxis durante todo el embarazo.",
+        "SHU mediado por complemento: una vez estabilizada la función renal, considerar suspender el inhibidor de C5 si no hay variantes patogénicas (recaída <5%), con exámenes mensuales y tira reactiva de orina semanal."
+      ],
+      "fuente": [
+        "isth2025",
+        "kdigo2024"
+      ],
+      "seccion": "ISTH 2025, Recomendaciones 6, 9 y 10 y declaraciones 10, 12, 13, 23-32; KDIGO 2024, Discontinuation of therapy"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "hema-microangiopatias-tromboticas-01",
+      "enunciado": "En una paciente con trombocitopenia y esquistocitos, ¿qué resultado de actividad de ADAMTS13 confirma el diagnóstico de PTT según las guías internacionales?",
+      "alternativas": [
+        {
+          "texto": "Actividad <50 UI/dL",
+          "explicacion": "Un descenso moderado de ADAMTS13 se ve en otras condiciones (sepsis, hepatopatía, embarazo) y no define PTT."
+        },
+        {
+          "texto": "Actividad entre 10 y 20 UI/dL",
+          "explicacion": "Es un rango equívoco: obliga a buscar diagnósticos alternativos y a usar juicio clínico."
+        },
+        {
+          "texto": "Actividad <10 UI/dL",
+          "explicacion": "Correcta. Una actividad menor a 10 UI/dL (10% de lo normal) es el sello del PTT y lo confirma."
+        },
+        {
+          "texto": "Inhibidor de ADAMTS13 positivo, cualquiera sea la actividad",
+          "explicacion": "El inhibidor o la IgG anti-ADAMTS13 apoyan el origen inmune, pero el diagnóstico se basa en la actividad <10 UI/dL."
+        },
+        {
+          "texto": "Antígeno de ADAMTS13 indetectable con actividad >20 UI/dL",
+          "explicacion": "Con actividad >20 UI/dL el resultado se considera negativo para PTT."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "bsh2026",
+        "seccion": "ADAMTS13 activity assays",
+        "respaldo": "Todas las guías internacionales vigentes establecen que una actividad de ADAMTS13 <10 UI/dL confirma el PTT; la ISTH agrega un rango equívoco de 10-20 UI/dL en que deben considerarse otros diagnósticos.",
+        "cita": "All current versions of major international guidelines state that ADAMTS13 activity <10 IU/dL confirms the diagnosis of TTP",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13570136/"
+      },
+      "puntoClave": "ADAMTS13 <10 UI/dL confirma PTT; 10-20 es equívoco; >20 es negativo."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-02",
+      "enunciado": "Se sospecha PTT en un paciente de urgencia. ¿Qué afirmación sobre la muestra para ADAMTS13 es correcta según la guía de laboratorio de la BSH?",
+      "alternativas": [
+        {
+          "texto": "Debe tomarse en citrato de sodio 3,2%; el EDTA no sirve porque da actividad falsamente baja",
+          "explicacion": "Correcta. La guía exige citrato 3,2% con llenado ≥90% y rechaza el EDTA porque baja falsamente la actividad."
+        },
+        {
+          "texto": "Puede tomarse en EDTA junto con el hemograma para no retrasar el envío",
+          "explicacion": "El EDTA produce una actividad de ADAMTS13 falsamente baja y no se acepta."
+        },
+        {
+          "texto": "Debe tomarse después de la primera sesión de recambio para evitar interferencias",
+          "explicacion": "El recambio aporta ADAMTS13 del plasma del donante; la muestra se toma antes de iniciarlo."
+        },
+        {
+          "texto": "Un tubo de citrato llenado al 70% es aceptable si se centrifuga de inmediato en el laboratorio",
+          "explicacion": "Los tubos con llenado insuficiente (<90%) o excesivo no son aceptables."
+        },
+        {
+          "texto": "Solo debe tomarse si el puntaje PLASMIC es de 6 o 7 puntos",
+          "explicacion": "La muestra se toma en toda sospecha de PTT, cualquiera sea la probabilidad pretest."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "bsh2026",
+        "seccion": "Sample collection and processing",
+        "respaldo": "Las muestras se toman en citrato de sodio 3,2% con llenado de al menos 90%. Puede usarse suero si no hay citrato, pero el EDTA no, porque produce actividad de ADAMTS13 falsamente baja.",
+        "cita": "samples collected into ethylenediaminetetraacetic acid (EDTA) cannot be used as EDTA results in falsely low ADAMTS13 activity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13570136/"
+      },
+      "puntoClave": "ADAMTS13: tubo de citrato 3,2%, antes del recambio; nunca EDTA."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-03",
+      "enunciado": "Respecto de la presentación clínica del PTT, según las declaraciones de buena práctica de la ISTH, ¿cuál afirmación es correcta?",
+      "alternativas": [
+        {
+          "texto": "La péntada clásica está presente en la mayoría de los pacientes al diagnóstico",
+          "explicacion": "La péntada se observa solo en alrededor de 40% de los pacientes, en las formas más graves o diagnosticadas tarde."
+        },
+        {
+          "texto": "Sin fiebre ni compromiso neurológico, el PTT es improbable",
+          "explicacion": "Los pacientes pueden tener síntomas menores e inespecíficos; la ausencia de la péntada no descarta PTT."
+        },
+        {
+          "texto": "La falla renal grave es el hallazgo que más orienta a PTT",
+          "explicacion": "La función renal relativamente conservada orienta a PTT; la falla renal predominante orienta a SHU."
+        },
+        {
+          "texto": "Trombocitopenia y hemólisis microangiopática inexplicadas bastan para sospecharlo",
+          "explicacion": "Correcta. Esa combinación basta para incluir el PTT en el diagnóstico diferencial."
+        },
+        {
+          "texto": "La trombocitopenia aislada sin esquistocitos es suficiente para sospechar PTT",
+          "explicacion": "La sospecha requiere trombocitopenia junto con anemia hemolítica microangiopática."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "isth2025",
+        "seccion": "Tabla 3, declaración de buena práctica 1",
+        "respaldo": "La péntada clásica está presente solo en 40% de los pacientes, en formas graves o con diagnóstico tardío. La trombocitopenia con anemia hemolítica microangiopática sin otra explicación debe llevar a sospechar PTT.",
+        "cita": "the presence of thrombocytopenia and microangiopathic hemolytic anemia without other explanation should prompt a suspicion of TTP",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470878/"
+      },
+      "puntoClave": "La péntada aparece en solo 40%; basta trombocitopenia + hemólisis microangiopática inexplicada para sospechar PTT."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-04",
+      "enunciado": "Mujer con PTT inmune en recambio plasmático, plaquetas 9.000/µL, sin sangrado activo ni procedimientos invasivos programados. Respecto de transfundir plaquetas, ¿qué corresponde según la ISTH?",
+      "alternativas": [
+        {
+          "texto": "Transfundir plaquetas profilácticas porque el recuento es <10.000/µL",
+          "explicacion": "El umbral de 10.000/µL de otras trombocitopenias no se aplica: en PTT la transfusión profiláctica se evita."
+        },
+        {
+          "texto": "No transfundir; reservarlas para sangrado grave o procedimiento de riesgo",
+          "explicacion": "Correcta. Se evitan en el paciente sin sangrado por efecto incierto y posible riesgo de trombosis arterial y deterioro."
+        },
+        {
+          "texto": "Transfundir plaquetas antes de cada sesión de recambio",
+          "explicacion": "No hay indicación de transfundir antes de cada sesión; la necesidad antes de instalar un catéter depende del operador y del riesgo."
+        },
+        {
+          "texto": "Transfundir plaquetas si la LDH sigue aumentando",
+          "explicacion": "La LDH refleja actividad de la enfermedad y guía el recambio, no la transfusión de plaquetas."
+        },
+        {
+          "texto": "Transfundir plaquetas junto con aspirina para evitar trombosis",
+          "explicacion": "Los antiagregantes no se recomiendan con plaquetas <50.000/µL en la fase aguda."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "isth2025",
+        "seccion": "Tabla 3, declaración de buena práctica 8",
+        "respaldo": "Las transfusiones de plaquetas suelen evitarse en el PTT. Las profilácticas se evitan en pacientes sin sangrado porque su efecto no es claro y pueden tener riesgos; se usan en sangrado grave o procedimientos invasivos de alto riesgo.",
+        "cita": "prophylactic platelet transfusions are avoided in nonbleeding TTP patients because their effect is not clear",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470878/"
+      },
+      "puntoClave": "PTT sin sangrado: no transfundir plaquetas profilácticas."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-05",
+      "enunciado": "En un hospital sin acceso razonable a la medición de actividad de ADAMTS13, ¿qué sugiere la ISTH respecto del caplacizumab en un paciente con sospecha de PTT?",
+      "alternativas": [
+        {
+          "texto": "Usarlo solo si el puntaje PLASMIC es de 6 o 7",
+          "explicacion": "Sin acceso a ADAMTS13, la ISTH sugiere no usarlo cualquiera sea la probabilidad pretest."
+        },
+        {
+          "texto": "Usarlo en todos los pacientes con esquistocitos y trombocitopenia",
+          "explicacion": "Sin confirmación por ADAMTS13 se trataría a muchos pacientes sin PTT, con riesgo de sangrado y alto costo."
+        },
+        {
+          "texto": "Usarlo en lugar del recambio plasmático",
+          "explicacion": "El caplacizumab no reemplaza el recambio ni la inmunosupresión: no corrige el déficit de ADAMTS13 ni elimina los anticuerpos."
+        },
+        {
+          "texto": "Usarlo solo en recaídas, no en el primer episodio",
+          "explicacion": "Donde hay acceso a ADAMTS13, la sugerencia aplica tanto al primer episodio como a la recaída."
+        },
+        {
+          "texto": "No usarlo, cualquiera sea la probabilidad pretest",
+          "explicacion": "Correcta. El beneficio no justifica el riesgo de sangrado, el costo y los recursos si no puede medirse ADAMTS13."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "isthdx2020",
+        "seccion": "Recomendación 3",
+        "respaldo": "Donde no hay acceso razonable a la actividad de ADAMTS13, el panel sugiere no usar caplacizumab, independiente de la probabilidad pretest, porque su beneficio no justifica el riesgo de sangrado, el costo y los recursos.",
+        "cita": "In settings of no reasonable access to plasma ADAMTS13 activity testing, the panel suggests that caplacizumab not be used",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+      },
+      "puntoClave": "Sin acceso a ADAMTS13: recambio + corticoides, pero no caplacizumab."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-06",
+      "enunciado": "Hombre de 40 años con MAT, ADAMTS13 de 62%, toxina Shiga negativa y falla renal aguda grave, sin causa secundaria identificada. Respecto del inicio del inhibidor de C5, según KDIGO, ¿qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Esperar el resultado del estudio genético del complemento antes de iniciarlo",
+          "explicacion": "El retraso empeora el pronóstico renal; KDIGO indica no esperar la genética."
+        },
+        {
+          "texto": "Iniciarlo solo si el C3 plasmático está bajo",
+          "explicacion": "Un perfil de complemento normal no descarta un SHU mediado por complemento."
+        },
+        {
+          "texto": "Iniciarlo de forma precoz, sin esperar el estudio genético",
+          "explicacion": "Correcta. El momento de inicio es crucial para el pronóstico, y el tratamiento se inicia sin esperar la genética."
+        },
+        {
+          "texto": "Iniciarlo solo después de 5 sesiones de recambio plasmático sin respuesta",
+          "explicacion": "El recambio es la alternativa cuando no hay acceso al inhibidor de C5, no un paso obligatorio previo."
+        },
+        {
+          "texto": "Indicar corticoides y rituximab como en el PTT inmune",
+          "explicacion": "Con ADAMTS13 normal no es PTT; el tratamiento de referencia del SHU mediado por complemento es el bloqueo de C5."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "TMAs, complement-mediated forms of HUS: Treatment",
+        "respaldo": "La inhibición de C5 es el tratamiento de referencia del SHU mediado por complemento. El uso precoz es crucial para el pronóstico, y debe iniciarse sin esperar el estudio genético; si no hay acceso, considerar recambio plasmático precoz.",
+        "cita": "treatment should be started without waiting for results of genetic screening",
+        "enlace": "https://discovery.ucl.ac.uk/id/eprint/10196186/1/Gale_1-s2.0-S0085253824003892-main.pdf#page=14"
+      },
+      "puntoClave": "SHU mediado por complemento: bloqueo de C5 precoz, sin esperar la genética."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-07",
+      "enunciado": "Respecto del SHU asociado a E. coli productora de toxina Shiga (STEC-SHU), según KDIGO 2024, ¿cuál afirmación es correcta?",
+      "alternativas": [
+        {
+          "texto": "Suele ser autolimitado y el bloqueo del complemento no ha probado beneficio",
+          "explicacion": "Correcta. Un ensayo aleatorizado pediátrico no mostró beneficio del eculizumab en la fase aguda."
+        },
+        {
+          "texto": "El eculizumab es el tratamiento de primera línea en las formas moderadas",
+          "explicacion": "No hay prueba de beneficio en formas moderadas ni graves, y se han descrito casos de toxicidad hepática."
+        },
+        {
+          "texto": "Se diagnostica por actividad de ADAMTS13 <10 UI/dL",
+          "explicacion": "Un ADAMTS13 <10 UI/dL define PTT, no SHU."
+        },
+        {
+          "texto": "Requiere estudio genético del complemento para confirmarlo",
+          "explicacion": "Se diagnostica por la infección por E. coli productora de toxina Shiga; la genética del complemento orienta al SHU atípico."
+        },
+        {
+          "texto": "Responde a corticoides y rituximab como el PTT inmune",
+          "explicacion": "No es una enfermedad por autoanticuerpos contra ADAMTS13."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "TMAs, complement-mediated forms of HUS: Treatment",
+        "respaldo": "No hay prueba de que la inhibición del complemento beneficie a las formas moderadas o graves de STEC-SHU, que en la mayoría de los casos es autolimitado; el ensayo ECULISHU no mostró beneficio del eculizumab en la fase aguda.",
+        "cita": "it should be noted that STEC-HUS is a self-limiting condition in most cases",
+        "enlace": "https://discovery.ucl.ac.uk/id/eprint/10196186/1/Gale_1-s2.0-S0085253824003892-main.pdf#page=14"
+      },
+      "puntoClave": "STEC-SHU: soporte; autolimitado y sin beneficio probado del eculizumab."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-08",
+      "enunciado": "Paciente con trombocitopenia y esquistocitos. ¿Qué hallazgo de laboratorio orienta a CID más que a PTT, según la ISTH?",
+      "alternativas": [
+        {
+          "texto": "LDH elevada",
+          "explicacion": "La LDH alta es un marcador de hemólisis y daño tisular común a ambas."
+        },
+        {
+          "texto": "Haptoglobina indetectable",
+          "explicacion": "Refleja hemólisis intravascular, presente en cualquier MAT."
+        },
+        {
+          "texto": "Coombs directo negativo",
+          "explicacion": "El Coombs negativo es esperable en las MAT; un Coombs positivo orientaría a anemia hemolítica autoinmune."
+        },
+        {
+          "texto": "TP y TTPa prolongados, fibrinógeno bajo",
+          "explicacion": "Correcta. En el PTT la coagulación es relativamente normal, salvo formas graves con CID concomitante."
+        },
+        {
+          "texto": "Troponina elevada con cambios en el electrocardiograma",
+          "explicacion": "El compromiso cardíaco es frecuente en el PTT y no lo distingue de la CID."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "isth2025",
+        "seccion": "Tabla 3, declaración de buena práctica 2",
+        "respaldo": "El estudio inicial incluye pruebas de coagulación, que se espera sean relativamente normales en el PTT, salvo formas graves con CID concomitante. El Coombs directo es negativo en PTT.",
+        "cita": "expected to be relatively normal in TTP unless it is a severe form of the disease",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470878/"
+      },
+      "puntoClave": "PTT: coagulación casi normal; TP/TTPa alterados y fibrinógeno bajo sugieren CID."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años, sin antecedentes, consulta por 3 días de cefalea, confusión fluctuante y petequias. Hb 7,8 g/dL, VCM 86 fL, plaquetas 12.000/µL, esquistocitos abundantes, LDH 1.450 U/L, bilirrubina indirecta 3,1 mg/dL, haptoglobina indetectable, creatinina 1,1 mg/dL, INR 1,1, Coombs directo negativo. Sin cáncer ni trasplante. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Esperar el resultado de ADAMTS13 antes de iniciar el recambio plasmático",
+          "explicacion": "Con probabilidad alta (PLASMIC 7) no se espera el resultado: el retraso aumenta la mortalidad."
+        },
+        {
+          "texto": "Tomar ADAMTS13 e iniciar recambio plasmático y corticoides",
+          "explicacion": "Correcta. Se toma la muestra antes de cualquier hemoderivado y se inicia de inmediato recambio diario con corticoides."
+        },
+        {
+          "texto": "Transfundir plaquetas y repetir el hemograma en 6 horas",
+          "explicacion": "La transfusión profiláctica de plaquetas se evita en el PTT sin sangrado grave."
+        },
+        {
+          "texto": "Iniciar eculizumab y diálisis precoz",
+          "explicacion": "La función renal está conservada y el cuadro es típico de PTT; el bloqueo de C5 corresponde al SHU mediado por complemento."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "isthdx2020",
+        "seccion": "Recomendación 1",
+        "respaldo": "Con alta sospecha de PTT (≥90%), se toma una muestra para ADAMTS13 antes del recambio o de cualquier hemoderivado, y se inician recambio plasmático y corticoides sin esperar el resultado.",
+        "cita": "Start TPE and corticosteroids without waiting for the results of ADAMTS13 testing",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+      },
+      "puntoClave": "PLASMIC alto: muestra para ADAMTS13 y recambio + corticoides de inmediato."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 38 años, derivada desde urgencia por anemia y trombocitopenia. Sin diarrea previa ni fármacos nuevos. PA 150/90 mmHg. Hb 8,2 g/dL, plaquetas 48.000/µL, esquistocitos 3%, LDH 980 U/L, haptoglobina indetectable, creatinina 5,2 mg/dL, Coombs directo negativo, TP y TTPa normales. ¿Qué examen solicita para orientar el diagnóstico diferencial?",
+      "alternativas": [
+        {
+          "texto": "Estudio genético del complemento",
+          "explicacion": "Orienta la causa y el riesgo de recaída del SHU atípico, pero no distingue PTT de SHU ni debe retrasar el tratamiento."
+        },
+        {
+          "texto": "Biopsia de médula ósea",
+          "explicacion": "La trombocitopenia con hemólisis microangiopática es periférica; la médula no orienta este diferencial."
+        },
+        {
+          "texto": "Dímero D y fibrinógeno seriados",
+          "explicacion": "Con TP y TTPa normales la CID es poco probable; estos exámenes no separan PTT de SHU."
+        },
+        {
+          "texto": "Actividad de ADAMTS13",
+          "explicacion": "Correcta. La distinción entre PTT y SHU depende de la actividad plasmática de ADAMTS13."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "isthdx2020",
+        "seccion": "Introducción",
+        "respaldo": "Los signos del PTT se superponen con los del SHU (por toxina Shiga o mediado por complemento). La distinción entre ambos depende de la actividad plasmática de ADAMTS13: <10 UI/dL es PTT; sobre 10 UI/dL se considera SHU tras descartar causas secundarias.",
+        "cita": "The distinction between TTP and HUS relies on the test of plasma ADAMTS13 activity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+      },
+      "puntoClave": "PTT vs SHU: lo decide la actividad de ADAMTS13."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años, sin fármacos ni cáncer conocido, sin diarrea. Ingresa con oliguria. Hb 7,9 g/dL, plaquetas 62.000/µL, esquistocitos, LDH 1.100 U/L, creatinina 6,1 mg/dL, Coombs negativo, TP y TTPa normales. ADAMTS13 45%, coprocultivo y toxina Shiga negativos, serología VIH negativa. El diagnóstico más probable es:",
+      "alternativas": [
+        {
+          "texto": "SHU mediado por complemento",
+          "explicacion": "Correcta. MAT con falla renal predominante, ADAMTS13 normal, toxina Shiga negativa y sin causa secundaria: diagnóstico por exclusión."
+        },
+        {
+          "texto": "PTT inmune",
+          "explicacion": "Con ADAMTS13 de 45% (>20%) el resultado es negativo para PTT."
+        },
+        {
+          "texto": "SHU por toxina Shiga",
+          "explicacion": "No tuvo diarrea y la toxina Shiga es negativa."
+        },
+        {
+          "texto": "Coagulación intravascular diseminada",
+          "explicacion": "TP y TTPa normales hacen improbable la CID."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "TMAs, complement-mediated forms of HUS: Biomarkers",
+        "respaldo": "No existe un biomarcador diagnóstico universalmente disponible para el SHU atípico; el diagnóstico clínico se basa en excluir otras condiciones. Un perfil de complemento normal no descarta el SHU mediado por complemento.",
+        "cita": "Clinical diagnosis relies on the exclusion of other conditions",
+        "enlace": "https://discovery.ucl.ac.uk/id/eprint/10196186/1/Gale_1-s2.0-S0085253824003892-main.pdf#page=13"
+      },
+      "puntoClave": "SHU atípico: MAT con falla renal, ADAMTS13 >10 y toxina Shiga negativa; diagnóstico de exclusión."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 31 años con PTT inmune hace 8 meses, tratada con recambio plasmático, corticoides y rituximab. Asintomática, en controles: plaquetas 260.000/µL, LDH normal. Actividad de ADAMTS13 de 6% y 4% en los dos últimos controles mensuales. No desea embarazo por ahora. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Recambio plasmático profiláctico semanal",
+          "explicacion": "No hay indicación de recambio profiláctico en remisión fuera del embarazo; corresponde inmunosupresión dirigida."
+        },
+        {
+          "texto": "Aspirina en dosis baja de forma indefinida",
+          "explicacion": "Los antiagregantes no previenen recaídas de PTT según la literatura revisada por la ISTH."
+        },
+        {
+          "texto": "Rituximab profiláctico",
+          "explicacion": "Correcta. ADAMTS13 persistentemente <10% en remisión indica riesgo de recaída, que puede prevenirse con rituximab."
+        },
+        {
+          "texto": "Control clínico anual sin intervención",
+          "explicacion": "Con ADAMTS13 persistentemente baja el riesgo de recaída es alto; además, los controles el primer año deben ser cada 3 meses."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "isth2025",
+        "seccion": "Recomendación 6 y declaración de buena práctica 13",
+        "respaldo": "En PTT inmune en remisión con actividad de ADAMTS13 baja y sin síntomas, se sugiere rituximab profiláctico. Los pacientes con ADAMTS13 persistentemente <10 UI/dL tienen riesgo de recaída, que puede prevenirse con rituximab.",
+        "cita": "patients with persistently low ADAMTS13 activity (<10 IU/dL or 10% of normal) may be at risk for relapse",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470878/"
+      },
+      "puntoClave": "Remisión con ADAMTS13 persistentemente <10%: rituximab profiláctico."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "hema-microangiopatias-tromboticas-e01",
+      "tipo": "vf",
+      "afirmacion": "En la sospecha de PTT, la muestra para ADAMTS13 debe tomarse antes de iniciar el recambio plasmático o de transfundir cualquier hemoderivado.",
+      "verdadero": true,
+      "explicacion": "El recambio y los hemoderivados aportan ADAMTS13 del donante y falsean el resultado; tomar la muestra no debe retrasar el tratamiento.",
+      "fuente": {
+        "ref": "isthdx2020",
+        "seccion": "Recomendaciones 1 y 2, paso 1",
+        "respaldo": "El primer paso es obtener una muestra de plasma para ADAMTS13 (actividad e inhibidor o IgG anti-ADAMTS13) antes de iniciar el recambio o usar cualquier hemoderivado.",
+        "cita": "Acquire a plasma sample for ADAMTS13 testing (eg, ADAMTS13 activity and inhibitors or anti-ADAMTS13 IgG) before an initiation of TPE",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+      },
+      "puntoClave": "Muestra para ADAMTS13 antes del recambio y de cualquier hemoderivado."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-e02",
+      "tipo": "vf",
+      "afirmacion": "Una actividad de ADAMTS13 de 15% descarta PTT y obliga a suspender de inmediato el recambio plasmático.",
+      "verdadero": false,
+      "explicacion": "Entre 10 y 20 UI/dL el resultado es equívoco: se buscan diagnósticos alternativos y la decisión de continuar o suspender el tratamiento requiere juicio clínico.",
+      "fuente": {
+        "ref": "isthdx2020",
+        "seccion": "Discusión y Recomendaciones 1-2",
+        "respaldo": "Con actividad de ADAMTS13 entre 10 y 20 UI/dL siempre deben buscarse diagnósticos alternativos, y continuar o suspender los tratamientos requiere juicio clínico.",
+        "cita": "Alternative diagnoses should always be sought in patients with plasma ADAMTS13 activity between 10 and 20 IU/dL",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+      },
+      "puntoClave": "ADAMTS13 10-20%: equívoco; buscar alternativas con juicio clínico."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-e03",
+      "tipo": "vf",
+      "afirmacion": "En el PTT, la profilaxis farmacológica de tromboembolismo venoso con heparina de bajo peso molecular se considera cuando las plaquetas superan 50.000/µL.",
+      "verdadero": true,
+      "explicacion": "Con plaquetas <50.000/µL se usan medidas mecánicas; sobre ese umbral se agrega HBPM profiláctica.",
+      "fuente": {
+        "ref": "isth2025",
+        "seccion": "Tabla 3, declaración de buena práctica 9",
+        "respaldo": "Mientras las plaquetas están bajo 50×10⁹/L se usa profilaxis no farmacológica; sobre 50×10⁹/L debe considerarse profilaxis farmacológica, como HBPM.",
+        "cita": "Once the platelet count is >50×10^9/L, pharmacologic VTE prophylaxis such as low molecular weight heparin should be considered",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470878/"
+      },
+      "puntoClave": "PTT: HBPM profiláctica con plaquetas >50.000/µL; antes, medidas mecánicas."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-e04",
+      "tipo": "vf",
+      "afirmacion": "En el SHU mediado por complemento, la ausencia de variantes patogénicas del complemento contraindica suspender el inhibidor de C5.",
+      "verdadero": false,
+      "explicacion": "Es al revés: sin variantes patogénicas, una vez estabilizada la función renal, se debe considerar suspenderlo, porque el riesgo de recaída es <5%.",
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Treatment: Discontinuation of therapy",
+        "respaldo": "Una vez que la función renal mejora y se estabiliza, debe considerarse suspender el tratamiento en pacientes sin variantes patogénicas; su riesgo de recaída tras suspender es muy bajo (<5%).",
+        "cita": "The risk of relapse after discontinuation in these patients is very low, <5%.",
+        "enlace": "https://discovery.ucl.ac.uk/id/eprint/10196186/1/Gale_1-s2.0-S0085253824003892-main.pdf#page=14"
+      },
+      "puntoClave": "SHU por complemento sin variante patogénica: considerar suspender el anti-C5 (recaída <5%)."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-e05",
+      "tipo": "cifra",
+      "texto": "En el PTT, el recambio plasmático diario repone 1,0 a 1,5 volúmenes plasmáticos, es decir, ___ mL/kg cada 24 h.",
+      "correcta": "40-60",
+      "distractores": [
+        "10-15",
+        "20-30",
+        "80-100"
+      ],
+      "explicacion": "Se mantiene a diario hasta normalizar plaquetas y LDH. Los 10-15 mL/kg corresponden a la infusión de plasma en el PTT congénito.",
+      "fuente": {
+        "ref": "isth2025",
+        "seccion": "Tabla 3, declaración de buena práctica 3",
+        "respaldo": "El recambio diario usa plasma fresco congelado como reposición, con un volumen de 1,0 a 1,5 veces el volumen plasmático (40-60 mL/kg) cada 24 h, hasta normalizar plaquetas y LDH.",
+        "cita": "usually 1.0 to 1.5 times of patient’s plasma volume (i.e., 40–60 mL/kg) every 24 hours",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470878/"
+      },
+      "puntoClave": "Recambio en PTT: 40-60 mL/kg al día hasta normalizar plaquetas y LDH."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-e06",
+      "tipo": "cifra",
+      "texto": "El umbral de actividad de ADAMTS13 sobre el cual se suspende el caplacizumab y se buscan otros diagnósticos es ___ UI/dL.",
+      "correcta": "20",
+      "distractores": [
+        "10",
+        "50",
+        "5"
+      ],
+      "explicacion": "Bajo 10 UI/dL se continúa; entre 10 y 20 es equívoco y requiere juicio clínico.",
+      "fuente": {
+        "ref": "isthdx2020",
+        "seccion": "Recomendación 1, paso 4",
+        "respaldo": "Con el resultado de ADAMTS13, se continúa el caplacizumab si es <10 UI/dL; si es >20 UI/dL se suspende y se consideran otros diagnósticos.",
+        "cita": "stop caplacizumab and consider other diagnoses if ADAMTS13 activity is >20 IU/dL (or >20% of normal)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+      },
+      "puntoClave": "ADAMTS13 >20 UI/dL: suspender caplacizumab y buscar otro diagnóstico."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-e07",
+      "tipo": "cifra",
+      "texto": "En el PTT, la dosis inicial habitual de prednisona es de ___ mg/kg/día por vía oral.",
+      "correcta": "1",
+      "distractores": [
+        "0,5",
+        "2",
+        "0,25"
+      ],
+      "explicacion": "La alternativa es metilprednisolona 125 mg EV 2 a 4 veces al día. Si las plaquetas no suben en 3-4 días, se aumenta la dosis.",
+      "fuente": {
+        "ref": "isth2025",
+        "seccion": "Tabla 3, declaración de buena práctica 22",
+        "respaldo": "El esquema inicial usual son corticoides en dosis altas: prednisona 1 mg/kg/día oral o metilprednisolona 125 mg EV dos a cuatro veces al día, con descenso en 3 semanas tras la recuperación sostenida de plaquetas.",
+        "cita": "high dose corticosteroids (e.g., prednisone, 1 mg/kg per day, orally, or methylprednisolone, 125 mg, IV, two to four times daily)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470878/"
+      },
+      "puntoClave": "PTT: prednisona 1 mg/kg/día o metilprednisolona 125 mg EV 2-4 veces al día."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada microangiopatía con su tratamiento de referencia.",
+      "pares": [
+        [
+          "PTT inmune agudo",
+          "Recambio plasmático y corticoides"
+        ],
+        [
+          "SHU mediado por complemento",
+          "Inhibidor de C5"
+        ],
+        [
+          "SHU por toxina Shiga",
+          "Soporte, cuadro autolimitado"
+        ],
+        [
+          "PTT congénito en remisión",
+          "ADAMTS13 recombinante"
+        ]
+      ],
+      "explicacion": "En el SHU mediado por complemento, si no hay acceso al inhibidor de C5, se indica recambio plasmático precoz. En el PTT congénito sin ADAMTS13 recombinante, plasma.",
+      "fuente": {
+        "ref": "kdigo2024",
+        "seccion": "Treatment: Currently available",
+        "respaldo": "La inhibición de C5 es el tratamiento de referencia del SHU mediado por complemento; el STEC-SHU es autolimitado en la mayoría de los casos sin beneficio probado del bloqueo de C5.",
+        "cita": "C5 inhibition, when available, is the gold standard treatment for complement-mediated forms of aHUS",
+        "enlace": "https://discovery.ucl.ac.uk/id/eprint/10196186/1/Gale_1-s2.0-S0085253824003892-main.pdf#page=14"
+      },
+      "puntoClave": "PTT: recambio + corticoides; SHU por complemento: anti-C5; STEC-SHU: soporte."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación con la conducta o interpretación que da la ISTH.",
+      "pares": [
+        [
+          "ADAMTS13 <10 UI/dL",
+          "Confirma PTT"
+        ],
+        [
+          "ADAMTS13 entre 10 y 20 UI/dL",
+          "Resultado equívoco"
+        ],
+        [
+          "ADAMTS13 >20 UI/dL",
+          "Suspender caplacizumab"
+        ],
+        [
+          "Recaída de PTT ya diagnosticado",
+          "Tratar sin esperar ADAMTS13"
+        ]
+      ],
+      "explicacion": "En una recaída, el diagnóstico previo permite tratar por criterios clínicos sin un ADAMTS13 confirmatorio.",
+      "fuente": {
+        "ref": "isthdx2020",
+        "seccion": "Recomendaciones 1-3 y comentario final",
+        "respaldo": "El panel juzgó que una recaída de PTT en un paciente ya diagnosticado puede manejarse con seguridad por criterios clínicos, sin un test confirmatorio de ADAMTS13.",
+        "cita": "could be safely undertaken on clinical grounds without the need for a confirmatory ADAMTS13 test",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+      },
+      "puntoClave": "Recaída de PTT conocido: tratar sin esperar ADAMTS13."
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo inicial de un PTT con probabilidad pretest alta según la ISTH.",
+      "pasos": [
+        "Tomar muestra de plasma para ADAMTS13",
+        "Iniciar recambio plasmático y corticoides",
+        "Considerar caplacizumab precoz antes del resultado",
+        "Con ADAMTS13 <10 UI/dL: mantener caplacizumab y agregar rituximab"
+      ],
+      "explicacion": "Los primeros pasos no esperan el resultado de ADAMTS13; la confirmación (<10 UI/dL) decide continuar el caplacizumab y agregar rituximab.",
+      "fuente": {
+        "ref": "isthdx2020",
+        "seccion": "Recomendación 1, pasos 1 a 5",
+        "respaldo": "Con alta sospecha: muestra para ADAMTS13, recambio y corticoides sin esperar, considerar caplacizumab precoz, continuarlo si ADAMTS13 <10 UI/dL y agregar rituximab lo antes posible.",
+        "cita": "Consider early administration of caplacizumab (see Recommendation 5 in Treatment Guidelines) before receiving plasma ADAMTS13 activity results",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+      },
+      "puntoClave": "Muestra, recambio + corticoides, caplacizumab, confirmar ADAMTS13 y rituximab."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "hema-microangiopatias-tromboticas-t01",
+      "frente": "¿Qué tríada define una microangiopatía trombótica?",
+      "reverso": "Anemia hemolítica microangiopática (esquistocitos), trombocitopenia y daño de órgano por trombos en la microcirculación.",
+      "ref": "isthdx2020"
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-t02",
+      "frente": "¿Qué probabilidad de ADAMTS13 <10% da cada PLASMIC?",
+      "reverso": "0-4 puntos: 0-4%; 5 puntos: 5-24%; 6-7 puntos: 62-82%.",
+      "ref": "isthdx2020"
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-t03",
+      "frente": "¿Cuáles son los 7 ítems del PLASMIC?",
+      "reverso": "Plaquetas <30.000, hemólisis, sin cáncer activo, sin trasplante, INR <1,5, VCM <90 fL, creatinina <2,0 mg/dL.",
+      "ref": "isthdx2020"
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-t04",
+      "frente": "¿Hasta cuándo se mantiene el recambio plasmático diario en PTT?",
+      "reverso": "Hasta normalizar el recuento de plaquetas y la LDH.",
+      "ref": "isth2025"
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-t05",
+      "frente": "¿Qué fármacos pueden desencadenar una recaída de PTT?",
+      "reverso": "Quinina, ticlopidina, clopidogrel, inhibidores de puntos de control, ciclosporina, tacrolimus y anticonceptivos orales.",
+      "ref": "isth2025"
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-t06",
+      "frente": "¿Frecuencia de controles tras un episodio de PTT?",
+      "reverso": "Mensual por 3 meses, cada 3 meses el primer año, luego cada 6-12 meses, con ADAMTS13.",
+      "ref": "isth2025"
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-t07",
+      "frente": "¿SHU mediado por complemento sin acceso a anti-C5?",
+      "reverso": "Recambio plasmático precoz hasta disponer del inhibidor de C5.",
+      "ref": "kdigo2024"
+    },
+    {
+      "id": "hema-microangiopatias-tromboticas-t08",
+      "frente": "¿Secuelas a vigilar en remisión de PTT?",
+      "reverso": "Trastornos del ánimo, déficit neurocognitivo (memoria de corto plazo) e hipertensión.",
+      "ref": "isth2025"
+    }
+  ]
+}

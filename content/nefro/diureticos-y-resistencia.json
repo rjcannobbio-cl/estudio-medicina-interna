@@ -1,0 +1,552 @@
+{
+  "id": "nefro-diureticos-y-resistencia",
+  "especialidad": "Nefrología",
+  "tema": "Diuréticos y resistencia a diuréticos",
+  "orden": 12,
+  "fuentes": [
+    {
+      "id": "hfa2019",
+      "sociedad": "HFA-ESC",
+      "guia": "The use of diuretics in heart failure with congestion: a position statement from the Heart Failure Association of the European Society of Cardiology (Eur J Heart Fail 2019;21:137-155). Versión del editor en el repositorio de la Universidad de Groningen",
+      "anio": 2019,
+      "url": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf"
+    },
+    {
+      "id": "aha2018",
+      "sociedad": "AHA",
+      "guia": "Resistant Hypertension: Detection, Evaluation, and Management. A Scientific Statement From the American Heart Association (Hypertension 2018;72:e53-e90)",
+      "anio": 2018,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+    },
+    {
+      "id": "kdigo2021",
+      "sociedad": "KDIGO",
+      "guia": "KDIGO 2021 Clinical Practice Guideline for the Management of Blood Pressure in Chronic Kidney Disease (Kidney Int 2021;99(3S):S1-S87)",
+      "anio": 2021,
+      "url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2021-Blood-Pressure-in-CKD-Guideline.pdf"
+    },
+    {
+      "id": "advor2022",
+      "sociedad": "Ensayo ADVOR",
+      "guia": "Acetazolamide in Acute Decompensated Heart Failure with Volume Overload (N Engl J Med 2022;387:1185-1195). Ensayo clínico de referencia, no guía",
+      "anio": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36027559/"
+    },
+    {
+      "id": "clorotic2023",
+      "sociedad": "Ensayo CLOROTIC",
+      "guia": "Combining loop with thiazide diuretics for decompensated heart failure: the CLOROTIC trial (Eur Heart J 2023;44:411-421). Ensayo clínico de referencia, no guía",
+      "anio": 2023,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36423214/"
+    },
+    {
+      "id": "click2021",
+      "sociedad": "Ensayo CLICK",
+      "guia": "Chlorthalidone for Hypertension in Advanced Chronic Kidney Disease (N Engl J Med 2021;385:2507-2519). Ensayo clínico de referencia, no guía",
+      "anio": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34739197/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Cada diurético actúa en un segmento del nefrón: la acetazolamida inhibe la anhidrasa carbónica en el túbulo proximal; los de asa (furosemida, bumetanida, torasemida) bloquean el cotransportador Na-K-2Cl del asa gruesa ascendente y son los más potentes; las tiazidas y tipo tiazida bloquean el cotransportador NaCl del túbulo contorneado distal; los antagonistas mineralocorticoides y la amilorida actúan en el nefrón distal tardío. Los de asa y las tiazidas circulan unidos a proteínas (>90%) y deben secretarse al lumen tubular por transportadores de aniones orgánicos, por eso su efecto cae con hipoperfusión renal e hipoalbuminemia. Los de asa tienen un umbral de concentración y un techo de efecto; su acción dura pocas horas (la natriuresis vuelve a la basal en 6-8 h) y entre dosis hay retención de sodio de rebote. Su uso crónico produce hipertrofia del túbulo distal con mayor reabsorción distal de sodio, y además estimulan la liberación de renina en la mácula densa. La resistencia a diuréticos es la menor sensibilidad que reduce natriuresis y diuresis e impide llegar a la euvolemia.",
+      "esquema": [
+        "Llegada insuficiente al lumen (hipoperfusión, hipoalbuminemia, absorción oral variable) y dosis bajo el umbral",
+        "Efecto corto con rebote entre dosis, hipertrofia distal y activación de renina",
+        "Menor natriuresis y diuresis: congestión persistente (resistencia a diuréticos)"
+      ],
+      "fuente": "hfa2019",
+      "seccion": "Mechanisms of action; Diuretic response and resistance; Loop diuretics; Thiazide co-administration"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Resistencia a diuréticos (HFA 2019): sensibilidad disminuida que reduce la natriuresis y la diuresis y limita alcanzar la euvolemia. Se interpreta según dosis y tipo de diurético, grado de sobrecarga, composición corporal y función renal.",
+        "Evaluación precoz de la respuesta en IC aguda con sobrecarga: vaciar la vejiga antes de la dosis; un Na urinario en muestra aislada <50-70 mEq/L a las 2 h y/o una diuresis <100-150 mL/h durante las primeras 6 h identifican respuesta insuficiente.",
+        "El peso y el balance hídrico son útiles pero imprecisos. El Na urinario se interpreta junto a la diuresis durante el primer día; no hay datos suficientes para usarlo en los días siguientes.",
+        "Un alza de creatinina durante la descongestión no debe detener automáticamente el tratamiento si persiste la congestión: no se asocia a daño tubular intrínseco.",
+        "Causas de mala respuesta: dosis bajo el umbral, absorción oral errática de furosemida (biodisponibilidad 10-90%; edema intestinal), hipoalbuminemia, VFG baja, retención de sodio de rebote entre dosis, hipertrofia distal por uso crónico y exceso de sal."
+      ],
+      "fuente": "hfa2019",
+      "seccion": "Diuretic response and resistance; Stepped pharmacologic care; Detecting congestion"
+    },
+    "estudio": {
+      "puntos": [
+        "Equivalencias orales aproximadas: furosemida 40 mg = torasemida 10-20 mg = bumetanida 0,5-1 mg.",
+        "Torasemida y bumetanida tienen biodisponibilidad oral >80-90%; la torasemida además tiene vida media más larga en IC.",
+        "Clortalidona y metolazona se absorben lento (peak hasta 8 h) y tienen vida media muy larga: si se combinan con asa EV, darlas horas antes.",
+        "Espironolactona es una prodroga: su efecto comienza 48-72 h después de la dosis oral.",
+        "Controlar Na, K y Mg: el asa es la causa más frecuente de hipokalemia, pero las tiazidas son aún más kaliuréticas; ambas producen pérdida de magnesio que puede hacer refractaria la hipokalemia."
+      ],
+      "tabla": {
+        "columnas": ["Diurético", "Sitio y potencia (FENa máx.)", "Datos clave"],
+        "filas": [
+          ["Acetazolamida", "Túbulo proximal; ~4%", "500 mg EV junto al asa mejora la descongestión (ADVOR)"],
+          ["Furosemida, bumetanida, torasemida", "Asa gruesa (Na-K-2Cl); 20-25%", "Máximo EV diario furosemida 400-600 mg; furosemida oral de absorción variable"],
+          ["Hidroclorotiazida, clortalidona, metolazona, indapamida", "Túbulo distal (NaCl); 5-8%", "Muy kaliuréticas; clortalidona vida media 45-60 h"],
+          ["Espironolactona, eplerenona", "Distal tardío; ~2%", "Inicio en 48-72 h; contrarrestan la hipokalemia"]
+        ]
+      },
+      "fuente": "hfa2019",
+      "seccion": "Tabla 2 (Pharmacology of diuretics); Loop diuretics; Thiazide co-administration; Diuretic use and electrolyte abnormalities"
+    },
+    "tratamiento": {
+      "puntos": [
+        "IC aguda con sobrecarga: diurético de asa EV lo antes posible. Sin diurético previo: furosemida EV 20-40 mg (la dosis mayor si hay disfunción renal). Usuario crónico: al menos su dosis oral habitual, por vía EV.",
+        "En DOSE-AHF, la dosis alta (2,5 veces la dosis domiciliaria, al menos 80 mg/día de furosemida) mejoró disnea, peso y balance; el alza de creatinina asociada no empeoró el pronóstico.",
+        "Bolos separados por al menos 6 h para evitar el rebote; si se usa infusión continua, precederla de una dosis de carga. Dosis máxima diaria EV: furosemida 400-600 mg o bumetanida 10-15 mg.",
+        "Respuesta insuficiente: duplicar pronto la dosis de asa para llegar al techo; ya en dosis techo, agregar otro diurético (bloqueo secuencial del nefrón), porque subir más el asa no aumenta la natriuresis.",
+        "Tiazida asociada (metolazona, hidroclorotiazida, clortalidona): vence la avidez distal de sodio, pero aumenta hipokalemia e hiponatremia; la HFA sugiere intensificar primero el asa. En CLOROTIC, agregar hidroclorotiazida a la furosemida EV aumentó la baja de peso y la diuresis, sin cambio en la disnea y con más deterioro de la función renal.",
+        "Acetazolamida 500 mg EV al día sumada al asa (ADVOR): más descongestión exitosa a 3 días (42,2% vs 30,5%), sin diferencia en muerte u hospitalización por IC a 3 meses. Solo hay datos de la forma EV.",
+        "Antagonista mineralocorticoide (25 mg) precoz: ayuda a contrarrestar la hipokalemia por asa y tiazidas; la dosis alta no aumentó la diuresis a 96 h (ATHENA-HF).",
+        "Ultrafiltración: rescate si falla el tratamiento farmacológico escalonado.",
+        "HTA y ERC: clortalidona e indapamida tienen la mejor evidencia en eventos CV. La hidroclorotiazida pierde natriuresis bajo VFG 45 (AHA 2018). Clortalidona, metolazona e indapamida siguen siendo eficaces con VFG <30 (KDIGO 2021); en CLICK (ERC 4), la clortalidona bajó 10,5 mmHg más que placebo la PAS de 24 h.",
+        "Con VFG muy baja o hipoalbuminemia, la AHA 2018 prefiere un diurético de asa de acción larga (torasemida) sobre furosemida o bumetanida. La combinación de asa y tiazida es muy eficaz, pero con frecuencia produce hipokalemia e hipomagnesemia (KDIGO 2021).",
+        "Ginecomastia o disfunción eréctil con espironolactona: cambiar a eplerenona."
+      ],
+      "algoritmo": [
+        { "paso": "Congestión con sobrecarga: furosemida EV (20-40 mg si no usaba; si usaba, al menos su dosis oral)" },
+        { "paso": "A las 2 h: Na urinario en muestra aislada; diuresis horaria durante 6 h" },
+        { "si": "Na urinario ≥50-70 mEq/L y diuresis ≥100-150 mL/h", "entonces": "Mantener la dosis y reevaluar diariamente", "sino": "Duplicar la dosis de asa EV" },
+        { "si": "Respuesta insuficiente con dosis techo de asa", "entonces": "Bloqueo secuencial: agregar tiazida o acetazolamida EV", "sino": "Seguir hasta euvolemia y bajar a la menor dosis que la mantenga" },
+        { "paso": "Falla del tratamiento escalonado: ultrafiltración de rescate" }
+      ],
+      "fuente": ["hfa2019", "advor2022", "clorotic2023", "aha2018", "kdigo2021", "click2021"],
+      "seccion": "HFA 2019: Loop diuretics, Stepped pharmacologic care, Thiazide, MRA, Acetazolamide, Ultrafiltration, Figura 3. AHA 2018: Pharmacological Treatment of RH. KDIGO 2021: capítulo 3. ADVOR, CLOROTIC y CLICK: resúmenes"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Durante la descongestión: signos vitales, peso diario, diuresis, síntomas y signos de congestión, y Na urinario el primer día.",
+        "Electrolitos seriados: K (hipokalemia por asa y tiazidas; hiperkalemia con bloqueo del SRAA y antagonista mineralocorticoide en ERC), Mg y Na.",
+        "Una diuresis >5 L/día permitió bajar la intensidad en CARRESS-HF; seguir con el esquema es aceptable si la función renal y la PA están estables.",
+        "Lograda la euvolemia, mantener el diurético de asa en la menor dosis que la conserve. Las tiazidas no se recomiendan para uso diario ambulatorio en IC crónica estable.",
+        "Sal en IC: evitar ingestas excesivas (>6 g de NaCl, 2,4 g de sodio al día); datos animales y epidemiológicos asocian una ingesta muy baja (<2 g de sodio al día) a peor evolución, por lo que la restricción se adapta al contexto clínico.",
+        "Con clortalidona en ERC avanzada (CLICK): vigilar hipokalemia, alza reversible de creatinina, hiperglicemia e hiperuricemia."
+      ],
+      "fuente": ["hfa2019", "click2021"],
+      "seccion": "HFA 2019: Stepped pharmacologic care, Diuretics in chronic heart failure, Heart failure disease management. CLICK: resumen"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "nefro-diureticos-y-resistencia-01",
+      "enunciado": "¿Cuál de los siguientes diuréticos tiene el mayor efecto natriurético, y en qué sitio del nefrón actúa?",
+      "alternativas": [
+        { "texto": "Hidroclorotiazida, en el túbulo contorneado distal", "explicacion": "Las tiazidas logran como máximo 30-40% del efecto de un diurético de asa en monoterapia." },
+        { "texto": "Acetazolamida, en el túbulo proximal", "explicacion": "Aunque el proximal reabsorbe la mayor parte del sodio, su efecto diurético aislado es mínimo." },
+        { "texto": "Furosemida, en el asa gruesa ascendente de Henle", "explicacion": "Correcta. Los diuréticos de asa inhiben el cotransportador Na-K-2Cl y tienen el efecto diurético más potente." },
+        { "texto": "Espironolactona, en el túbulo colector", "explicacion": "Es de potencia baja (FENa ~2%) y de inicio lento." },
+        { "texto": "Amilorida, en el túbulo distal tardío", "explicacion": "Bloquea el canal ENaC; su efecto natriurético es pequeño." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Loop diuretics; Tabla 2",
+        "respaldo": "Los diuréticos de asa inhiben el cotransportador Na-K-2Cl del asa ascendente y tienen el efecto diurético más potente (FENa máxima 20-25%, frente a 5-8% de las tiazidas).",
+        "cita": "Loop diuretics inhibit the Na-K-2Cl symporter at the ascending loop of Henle, and have the most potent diuretic effect",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=8"
+      },
+      "puntoClave": "Asa (Na-K-2Cl): el más potente, FENa máx. 20-25%; tiazidas 5-8%."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-02",
+      "enunciado": "Mujer de 45 años con síndrome nefrótico (albúmina 1,8 g/dL) y edema que responde poco a furosemida. ¿Qué mecanismo explica que la hipoalbuminemia reduzca la respuesta al diurético de asa?",
+      "alternativas": [
+        { "texto": "La albúmina baja acelera el metabolismo hepático de la furosemida", "explicacion": "La furosemida no depende principalmente del metabolismo hepático; el problema es la llegada al lumen tubular." },
+        { "texto": "La furosemida necesita unirse a proteínas para ser secretada al túbulo proximal", "explicacion": "Correcta. Los diuréticos de asa circulan unidos a proteínas (>90%) y se secretan por transportadores de aniones orgánicos; con menos proteína plasmática se secreta menos." },
+        { "texto": "La hipoalbuminemia bloquea el cotransportador Na-K-2Cl", "explicacion": "La albúmina plasmática no actúa sobre el cotransportador." },
+        { "texto": "La albúmina baja aumenta la absorción intestinal de sodio", "explicacion": "No es el mecanismo descrito." },
+        { "texto": "La hipoalbuminemia inhibe la liberación de renina", "explicacion": "Por el contrario, el diurético de asa estimula la renina en la mácula densa." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Loop diuretics",
+        "respaldo": "Los diuréticos de asa están muy unidos a proteínas (>90%) y deben secretarse al túbulo proximal por transportadores de aniones orgánicos; la baja perfusión renal y la disminución de las proteínas plasmáticas reducen esa secreción.",
+        "cita": "Additionally, decreased plasma protein content can result in reduced secretion of loop diuretics.",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=8"
+      },
+      "puntoClave": "Asa y tiazidas necesitan unión a proteínas y secreción tubular: fallan con hipoalbuminemia e hipoperfusión."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-03",
+      "enunciado": "Hombre de 72 años con IC crónica, usuario de furosemida oral, con hospitalizaciones repetidas por congestión pese a buena adherencia. ¿Qué ventaja farmacológica tendría cambiar a torasemida?",
+      "alternativas": [
+        { "texto": "Actúa en un segmento distinto del nefrón", "explicacion": "Actúa en el mismo sitio que la furosemida (asa gruesa)." },
+        { "texto": "No produce hipokalemia", "explicacion": "Como todo diurético de asa, puede producir hipokalemia." },
+        { "texto": "Demostró menor mortalidad en ensayos grandes", "explicacion": "La HFA 2019 señala que no hay ensayos grandes que comparen diuréticos de asa." },
+        { "texto": "No requiere secreción tubular", "explicacion": "Todos los diuréticos de asa deben secretarse al túbulo." },
+        { "texto": "Mayor biodisponibilidad oral y vida media más larga", "explicacion": "Correcta. La torasemida tiene biodisponibilidad >80-90% (furosemida 10-90%) y vida media más larga en IC." }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Loop diuretics",
+        "respaldo": "La biodisponibilidad de la furosemida oral es muy variable (10-90%); la de torasemida y bumetanida es consistentemente >80-90%. La torasemida tiene vida media más larga en IC. No hay ensayos grandes que comparen diuréticos de asa.",
+        "cita": "In addition, torsemide has a longer half-life in heart failure patients when compared to furosemide or bumetanide",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=8"
+      },
+      "puntoClave": "Furosemida oral: biodisponibilidad 10-90%; torasemida >80% y más larga."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-04",
+      "enunciado": "Según la HFA 2019, en un paciente con IC aguda y sobrecarga de volumen que recibió su primera dosis de diurético de asa EV, ¿qué hallazgo indica respuesta diurética insuficiente?",
+      "alternativas": [
+        { "texto": "Baja de peso menor de 1 kg en las primeras 2 h", "explicacion": "El peso es un marcador impreciso y no es el criterio propuesto." },
+        { "texto": "Alza de creatinina de 0,3 mg/dL a las 24 h", "explicacion": "El alza de creatinina no define resistencia ni obliga por sí sola a detener la descongestión." },
+        { "texto": "Na urinario en muestra aislada <50-70 mEq/L a las 2 h", "explicacion": "Correcta. Junto con una diuresis <100-150 mL/h en las primeras 6 h, identifica respuesta insuficiente." },
+        { "texto": "Osmolalidad urinaria <100 mOsm/kg a las 6 h", "explicacion": "No es el parámetro de respuesta al diurético propuesto." },
+        { "texto": "Persistencia de disnea a las 6 h", "explicacion": "La disnea es un mal marcador de descongestión." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Stepped pharmacologic care: early evaluation",
+        "respaldo": "Con congestión y sobrecarga, un Na urinario en muestra aislada <50-70 mEq/L a las 2 h y/o una diuresis horaria <100-150 mL en las primeras 6 h identifican en general una respuesta diurética insuficiente.",
+        "cita": "generally identifies a patient with an insufficient diuretic response",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=11"
+      },
+      "puntoClave": "Respuesta insuficiente: Na urinario <50-70 mEq/L a 2 h o diuresis <100-150 mL/h en 6 h."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-05",
+      "enunciado": "Respecto de la hipokalemia asociada a diuréticos, según la HFA 2019, ¿cuál afirmación es correcta?",
+      "alternativas": [
+        { "texto": "Los diuréticos de asa no producen hipokalemia porque actúan antes del túbulo distal", "explicacion": "El asa es la causa más frecuente de hipokalemia en la práctica." },
+        { "texto": "El asa es su causa más frecuente, pero las tiazidas son aún más kaliuréticas", "explicacion": "Correcta. Por cada sodio perdido con tiazidas se excretan 2-3 potasios, efecto mayor con aldosterona alta." },
+        { "texto": "La espironolactona agrava la hipokalemia de los diuréticos de asa", "explicacion": "Al revés: el antagonista mineralocorticoide ayuda a contrarrestarla." },
+        { "texto": "La hipomagnesemia protege contra la hipokalemia", "explicacion": "La pérdida de magnesio puede hacer refractaria la hipokalemia." },
+        { "texto": "La hipokalemia por diuréticos aparece solo con VFG <30", "explicacion": "No depende de una VFG baja; el efecto kaliurético es mayor en estados de aldosterona alta, como la IC." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Diuretic use and electrolyte abnormalities",
+        "respaldo": "En la práctica, el diurético de asa es la causa más frecuente de hipokalemia, aunque las tiazidas tienen un efecto kaliurético aún mayor. Se trata con antagonista mineralocorticoide precoz, más bloqueo del SRAA y suplemento de potasio; la pérdida de magnesio puede hacerla refractaria.",
+        "cita": "loop diuretic use is the most common reason for hypokalaemia, however thiazide diuretics do exhibit an even stronger kaliuretic effect",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=13"
+      },
+      "puntoClave": "Hipokalemia: asa la causa más común; tiazidas más kaliuréticas; corregir también el Mg."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-06",
+      "enunciado": "En el ensayo ADVOR, en IC aguda descompensada con sobrecarga de volumen, ¿qué efecto tuvo agregar acetazolamida 500 mg EV al día al diurético de asa EV?",
+      "alternativas": [
+        { "texto": "Redujo la mortalidad a 3 meses", "explicacion": "Muerte u hospitalización por IC a 3 meses fue similar (29,7% vs 27,8%)." },
+        { "texto": "Aumentó la hipokalemia y el deterioro renal", "explicacion": "La incidencia de empeoramiento renal, hipokalemia e hipotensión fue similar." },
+        { "texto": "Aumentó la diuresis y la natriuresis, con más descongestión exitosa", "explicacion": "Correcta. La descongestión exitosa a 3 días fue 42,2% vs 30,5%, con mayor diuresis y natriuresis acumuladas." },
+        { "texto": "No tuvo efecto sobre la descongestión", "explicacion": "El objetivo primario fue positivo." },
+        { "texto": "Permitió suspender el diurético de asa", "explicacion": "Se usó sumada al asa EV, no en su reemplazo." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "advor2022",
+        "seccion": "Results (resumen)",
+        "respaldo": "Agregar acetazolamida EV 500 mg al día al diurético de asa EV aumentó la descongestión exitosa a 3 días (42,2% vs 30,5%), con más diuresis y natriuresis, sin diferencias en muerte u hospitalización por IC ni en eventos adversos.",
+        "cita": "Acetazolamide treatment was associated with higher cumulative urine output and natriuresis, findings consistent with better diuretic efficiency.",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/36027559/"
+      },
+      "puntoClave": "ADVOR: acetazolamida EV + asa = más descongestión, sin cambio en mortalidad."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-07",
+      "enunciado": "En IC aguda, la espironolactona en dosis alta (100 mg/día) no aumentó la diuresis a las 96 h respecto de 25 mg/día. Según la HFA 2019, ¿qué característica farmacológica podría explicarlo?",
+      "alternativas": [
+        { "texto": "Es una prodroga cuyo efecto comienza 48-72 h después de la dosis oral", "explicacion": "Correcta. Su inicio de acción tardío podría explicar la ausencia de efecto en el plazo medido." },
+        { "texto": "Se secreta al túbulo unida a albúmina", "explicacion": "No es el factor que señala la HFA; lo que explica el resultado es su inicio de acción tardío." },
+        { "texto": "Actúa en el asa de Henle, igual que la furosemida", "explicacion": "Actúa en el nefrón distal tardío." },
+        { "texto": "Produce hiperkalemia que inhibe la natriuresis", "explicacion": "En ATHENA-HF la dosis alta no causó hiperkalemia ni deterioro renal." },
+        { "texto": "Tiene biodisponibilidad oral menor de 10%", "explicacion": "Su biodisponibilidad es cercana a 90%." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Mineralocorticoid receptor antagonists; Tabla 2",
+        "respaldo": "En ATHENA-HF, 100 mg/día de espironolactona no superó a 25 mg/día; la espironolactona es una prodroga con inicio de acción 48-72 h tras la dosis oral, lo que podría explicar el resultado nulo. La dosis alta fue segura.",
+        "cita": "spironolactone is a pro-drug with onset of action only 48–72 h after oral intake",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=12"
+      },
+      "puntoClave": "Espironolactona: prodroga, efecto a las 48-72 h; útil para contrarrestar la hipokalemia."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-08",
+      "enunciado": "Según la declaración de la AHA 2018 sobre HTA resistente, ¿qué diuréticos tienen la mayor evidencia de reducción de eventos cardiovasculares?",
+      "alternativas": [
+        { "texto": "Furosemida y bumetanida", "explicacion": "No hay datos de eventos clínicos con diuréticos de asa en el tratamiento de la HTA." },
+        { "texto": "Hidroclorotiazida y metolazona", "explicacion": "La hidroclorotiazida baja menos la PA que la clortalidona en igual dosis." },
+        { "texto": "Espironolactona y eplerenona", "explicacion": "Son el cuarto fármaco de la HTAR, pero no son los diuréticos con más evidencia de eventos en HTA." },
+        { "texto": "Clortalidona e indapamida", "explicacion": "Correcta. Los tipo tiazida de acción larga tienen la mayor base de evidencia en eventos CV." },
+        { "texto": "Amilorida y triamtereno", "explicacion": "Son ahorradores de potasio, con uso en situaciones específicas." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Pharmacological Treatment of RH",
+        "respaldo": "Los diuréticos con mayor base de evidencia para reducir eventos CV son los tipo tiazida clortalidona e indapamida; cambiar de hidroclorotiazida a clortalidona baja 7-8 mmHg adicionales la PAS.",
+        "cita": "The diuretics with the greatest evidence base for reducing cardiovascular outcomes are the thiazide-like diuretics chlorthalidone and indapamide.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "HTA: preferir tipo tiazida (clortalidona, indapamida)."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 74 años con IC con FE reducida, usuario de furosemida 40 mg oral cada 12 h, ingresa por disnea y edema hasta las rodillas. Se indica furosemida 80 mg EV tras vaciar la vejiga. A las 2 h, Na urinario 38 mEq/L; diuresis 60 mL/h en las primeras 6 h. PA 128/76 mmHg, creatinina 1,4 mg/dL (basal 1,3). ¿La conducta más adecuada es?",
+      "alternativas": [
+        { "texto": "Mantener la misma dosis y reevaluar a las 24 h", "explicacion": "La respuesta es insuficiente; esperar retrasa la descongestión." },
+        { "texto": "Duplicar la dosis de furosemida EV", "explicacion": "Correcta. Ante respuesta insuficiente, duplicar pronto la dosis de asa permite llegar antes a la dosis techo." },
+        { "texto": "Iniciar ultrafiltración", "explicacion": "Se reserva como rescate cuando falla el tratamiento farmacológico escalonado." },
+        { "texto": "Suspender la furosemida por alza de creatinina", "explicacion": "Un alza leve de creatinina no debe detener la descongestión si persiste la congestión." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Stepped pharmacologic care; Figura 3",
+        "respaldo": "Un Na urinario <50-70 mEq/L a las 2 h o una diuresis <100-150 mL/h en 6 h indican respuesta insuficiente. Duplicar pronto la dosis de asa permite alcanzar antes la dosis techo; luego se considera agregar otro diurético.",
+        "cita": "Prompt doubling of loop diuretic dose might allow the attainment of a loop diuretic ceiling dose",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=11"
+      },
+      "puntoClave": "Respuesta insuficiente al asa EV: duplicar la dosis antes de agregar otro diurético."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 69 años con IC descompensada, día 2 de hospitalización. Recibe furosemida 200 mg EV cada 8 h (600 mg/día) desde ayer. Diuresis 900 mL/24 h, Na urinario a las 2 h de la dosis 35 mEq/L, sigue con crépitos y edema. PA 118/70 mmHg, K 4,0 mEq/L, Na 136 mEq/L, creatinina 1,6 mg/dL (ingreso 1,5). ¿La conducta más adecuada es?",
+      "alternativas": [
+        { "texto": "Subir la furosemida a 1.200 mg/día", "explicacion": "Sobre 400-600 mg/día de furosemida EV se espera poca natriuresis adicional y más efectos adversos." },
+        { "texto": "Cambiar a furosemida oral en igual dosis", "explicacion": "La absorción oral es errática y empeora con el edema intestinal." },
+        { "texto": "Suspender el diurético por el alza de creatinina", "explicacion": "Un alza leve de creatinina con congestión persistente no justifica detener la descongestión." },
+        { "texto": "Agregar tiazida o acetazolamida", "explicacion": "Correcta. Alcanzada la dosis techo del asa, se agrega otro diurético con distinto sitio de acción (bloqueo secuencial)." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Stepped pharmacologic care; Loop diuretics",
+        "respaldo": "Una vez alcanzada la dosis techo del asa (furosemida EV 400-600 mg/día), se debe considerar agregar otro diurético, porque seguir subiendo el asa no aumenta la diuresis ni la natriuresis.",
+        "cita": "After these doses are achieved, addition of another diuretic agent should be",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=11"
+      },
+      "puntoClave": "Asa en dosis techo sin respuesta: bloqueo secuencial del nefrón."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 66 años con DM2 y ERC etapa 4 (VFG 22 mL/min/1,73 m²), derivada por HTA no controlada: MAPA 24 h 146/80 mmHg pese a amlodipino 10 mg, losartán 100 mg y furosemida 40 mg al día, con adherencia verificada. K 5,2 mEq/L, albúmina 3,9 g/dL, edema leve. ¿El tratamiento de elección es agregar?",
+      "alternativas": [
+        { "texto": "Espironolactona 25 mg al día", "explicacion": "Con VFG <45 y K basal >4,5 mEq/L el riesgo de hiperkalemia limita su uso." },
+        { "texto": "Enalapril 20 mg al día", "explicacion": "KDIGO recomienda evitar la combinación de IECA con ARA II en ERC." },
+        { "texto": "Clortalidona 12,5 mg al día", "explicacion": "Correcta. En CLICK (ERC 4), la clortalidona mejoró el control de la PA a 12 semanas frente a placebo (60% de los pacientes usaba diurético de asa)." },
+        { "texto": "Hidroclorotiazida 25 mg al día", "explicacion": "Pierde natriuresis predecible bajo VFG 45 (AHA 2018)." }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "click2021",
+        "seccion": "Conclusions (resumen)",
+        "respaldo": "En ERC etapa 4 con HTA mal controlada confirmada por MAPA (60% usaba diurético de asa), la clortalidona 12,5 a 50 mg bajó la PAS de 24 h 10,5 mmHg más que placebo a 12 semanas, con más hipokalemia, alza reversible de creatinina, hiperglicemia e hiperuricemia.",
+        "cita": "chlorthalidone therapy improved blood-pressure control at 12 weeks as compared with placebo",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/34739197/"
+      },
+      "puntoClave": "ERC 4 con HTA no controlada: la clortalidona sigue siendo eficaz (CLICK)."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 56 años con HTA resistente controlada con amlodipino 10 mg, valsartán 320 mg, clortalidona 25 mg y espironolactona 50 mg. Consulta por ginecomastia dolorosa bilateral de 3 meses. VFG 78 mL/min/1,73 m², K 4,3 mEq/L, PA domiciliaria 124/76 mmHg. ¿La conducta más adecuada es?",
+      "alternativas": [
+        { "texto": "Cambiar la espironolactona por clonidina oral", "explicacion": "La AHA aconseja evitar la clonidina en comprimidos por el riesgo de HTA de rebote." },
+        { "texto": "Cambiar la espironolactona por eplerenona, dos veces al día", "explicacion": "Correcta. Si la ginecomastia limita la espironolactona, se puede usar eplerenona, que por su vida media más corta se da dos veces al día." },
+        { "texto": "Duplicar la clortalidona y suspender la espironolactona", "explicacion": "Pierde el antagonismo mineralocorticoide eficaz y aumenta el riesgo de hipokalemia." },
+        { "texto": "Mantener la espironolactona y agregar tamoxifeno", "explicacion": "No es la conducta propuesta; existe una alternativa sin ese efecto adverso." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "aha2018",
+        "seccion": "Pharmacological Treatment of RH",
+        "respaldo": "Con uso prolongado en dosis altas, la ginecomastia y la disfunción eréctil en hombres y las irregularidades menstruales en mujeres pueden limitar la espironolactona; en esos casos se puede usar eplerenona, dos veces al día por su vida media más corta.",
+        "cita": "gynecomastia and erectile dysfunction in men and menstrual irregularities in women may limit the use of spironolactone",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6530990/"
+      },
+      "puntoClave": "Ginecomastia con espironolactona: cambiar a eplerenona (dos dosis al día)."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "nefro-diureticos-y-resistencia-e01",
+      "tipo": "vf",
+      "afirmacion": "Una vez lograda la euvolemia, el diurético de asa se mantiene en la menor dosis que conserve la euvolemia.",
+      "verdadero": true,
+      "explicacion": "La meta es evitar la recongestión sin provocar hipovolemia, alteraciones electrolíticas ni más activación neurohormonal.",
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Goals of therapy in acute decompensated heart failure",
+        "respaldo": "Alcanzada la euvolemia, el diurético de asa debe continuarse en la menor dosis capaz de mantenerla.",
+        "cita": "loop diuretic therapy should be continued at the lowest dose that can maintain euvolaemia",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=8"
+      },
+      "puntoClave": "Tras la descongestión: la menor dosis de asa que mantenga la euvolemia."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-e02",
+      "tipo": "vf",
+      "afirmacion": "Un alza de creatinina durante la descongestión indica daño tubular y obliga a suspender el diurético aunque persista la congestión.",
+      "verdadero": false,
+      "explicacion": "El alza de creatinina durante la descongestión no se asocia a daño tubular intrínseco y no debe detener automáticamente el tratamiento si hay congestión.",
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Determination of euvolaemia",
+        "respaldo": "Un alza de creatinina durante la descongestión no debe detener automáticamente el tratamiento, sobre todo si persiste la congestión, y no se asocia a daño tubular renal intrínseco.",
+        "cita": "Additionally, an increase in creatinine during decongestion is not associated with intrinsic renal tubular damage",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=5"
+      },
+      "puntoClave": "Creatinina que sube con congestión persistente: seguir descongestionando."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-e03",
+      "tipo": "vf",
+      "afirmacion": "Los diuréticos de asa estimulan la liberación de renina en la mácula densa al bloquear la captación de cloro.",
+      "verdadero": true,
+      "explicacion": "Esto activa el SRAA y contribuye a la retención de sodio; además, su uso crónico produce hipertrofia del túbulo distal.",
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Loop diuretics",
+        "respaldo": "Los diuréticos de asa pueden provocar liberación de renina por la mácula densa al bloquear la captación de cloro, estimulando más el SRAA; su uso crónico induce reabsorción distal compensatoria por hipertrofia tubular.",
+        "cita": "loop diuretics may also lead to renin release by the macula densa by blocking chloride uptake",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=8"
+      },
+      "puntoClave": "Asa: activa renina en la mácula densa y, crónicamente, hipertrofia el distal."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-e04",
+      "tipo": "vf",
+      "afirmacion": "Las tiazidas se recomiendan como diurético de uso diario ambulatorio en la IC crónica estable.",
+      "verdadero": false,
+      "explicacion": "La HFA 2019 indica que en la IC solo se usan por vía oral en la fase aguda y no se recomiendan para uso diario en la IC crónica estable; la base ambulatoria es el asa en la menor dosis eficaz.",
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Tabla 2, nota c",
+        "respaldo": "Las tiazidas se usan solo por vía oral en la IC aguda y no se recomiendan para uso diario ambulatorio en la IC crónica estable.",
+        "cita": "thiazides are not recommended for daily ambulatory use in chronic stable HF",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=7"
+      },
+      "puntoClave": "Tiazida en IC: herramienta de bloqueo secuencial en la fase aguda, no de mantención diaria."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-e05",
+      "tipo": "cifra",
+      "texto": "La dosis diaria máxima de furosemida EV, sobre la cual se espera poca natriuresis adicional y más efectos adversos, es de ___ mg.",
+      "correcta": "400-600",
+      "distractores": ["160-240", "1.000-1.200", "80-120"],
+      "explicacion": "La equivalente para bumetanida es 10-15 mg; sobre esas dosis corresponde agregar otro diurético.",
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Loop diuretics",
+        "respaldo": "Una dosis EV de 400-600 mg de furosemida o 10-15 mg de bumetanida se considera la dosis diaria máxima, sobre la cual se espera poca natriuresis adicional pero siguen aumentando los efectos adversos.",
+        "cita": "an intravenous dose ranging between 400–600 mg furosemide vs. 10–15 mg bumetanide is generally considered",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=11"
+      },
+      "puntoClave": "Techo de furosemida EV: 400-600 mg/día."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-e06",
+      "tipo": "cifra",
+      "texto": "Si el diurético de asa se da en bolos EV, las dosis deben separarse por al menos ___ h para evitar la retención de sodio de rebote.",
+      "correcta": "6",
+      "distractores": ["2", "12", "24"],
+      "explicacion": "Así se maximiza el tiempo sobre el umbral natriurético; la infusión continua debe precederse de una dosis de carga.",
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Loop diuretics",
+        "respaldo": "Si se usan bolos, las dosis deben repartirse con intervalos de al menos 6 h para maximizar el tiempo sobre el umbral natriurético y evitar el rebote de retención de sodio.",
+        "cita": "doses should be split-up into doses with at least 6 h intervals",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=11"
+      },
+      "puntoClave": "Bolos de asa cada ≥6 h; infusión continua con dosis de carga previa."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-e07",
+      "tipo": "cifra",
+      "texto": "En el ensayo DOSE-AHF, la estrategia de dosis alta de diurético de asa EV equivalía a ___ veces la dosis domiciliaria habitual.",
+      "correcta": "2,5",
+      "distractores": ["1,5", "4", "5"],
+      "explicacion": "Con al menos 80 mg/día de furosemida, la dosis alta mejoró la disnea, el peso y el balance; el alza de creatinina asociada no empeoró el pronóstico.",
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Loop diuretics",
+        "respaldo": "En DOSE-AHF, la dosis alta de asa (2,5 veces la dosis domiciliaria, con al menos 80 mg/día de furosemida) frente a la dosis baja mejoró disnea, peso y balance hídrico.",
+        "cita": "high loop diuretic dose (2.5 times the usual home dose, with at least 80 mg/day furosemide equivalents)",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=11"
+      },
+      "puntoClave": "DOSE-AHF: dosis alta = 2,5 veces la dosis oral habitual."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada diurético con su sitio de acción en el nefrón.",
+      "pares": [
+        ["Acetazolamida", "Túbulo proximal"],
+        ["Furosemida", "Asa gruesa ascendente de Henle"],
+        ["Hidroclorotiazida", "Túbulo contorneado distal"],
+        ["Espironolactona", "Nefrón distal tardío"]
+      ],
+      "explicacion": "Combinar diuréticos de distintos sitios (bloqueo secuencial del nefrón) vence la reabsorción compensatoria de sodio en otros segmentos.",
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Figura 2 y Tabla 2; Thiazide co-administration",
+        "respaldo": "La acetazolamida inhibe la reabsorción proximal de sodio; los de asa, el Na-K-2Cl del asa ascendente; las tiazidas, el cotransportador NaCl del túbulo contorneado distal; los antagonistas mineralocorticoides actúan en el túbulo distal tardío.",
+        "cita": "a large class of agents that block the sodium–chloride co-transporter (NCC) in the distal convoluted tubule",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=11"
+      },
+      "puntoClave": "Proximal: acetazolamida; asa: furosemida; distal: tiazidas; distal tardío: ARM y amilorida."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada diurético con su característica farmacocinética más relevante.",
+      "pares": [
+        ["Clortalidona", "Vida media muy larga"],
+        ["Espironolactona", "Inicio de acción a 48-72 h"],
+        ["Torasemida", "Biodisponibilidad oral sobre 80%"],
+        ["Furosemida oral", "Biodisponibilidad muy variable"]
+      ],
+      "explicacion": "Por su vida media larga y absorción lenta, la clortalidona debe darse horas antes del asa EV cuando se combinan.",
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Thiazide co-administration; Loop diuretics; Tabla 2",
+        "respaldo": "Metolazona y clortalidona se absorben lento (peak hasta 8 h) y tienen vida media muy larga (clortalidona 45-60 h). Espironolactona inicia su acción a las 48-72 h. Torasemida y bumetanida tienen biodisponibilidad >80-90%; la de furosemida oral es de 10-90%.",
+        "cita": "chlorthalidone have a slow gastrointestinal absorption (time to peak up to 8 h) and a very long half-life",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=12"
+      },
+      "puntoClave": "Clortalidona larga y lenta; espironolactona tardía; torasemida confiable por boca; furosemida oral errática."
+    },
+    {
+      "id": "nefro-diureticos-y-resistencia-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo escalonado de la congestión en IC aguda según la HFA 2019.",
+      "pasos": [
+        "Diurético de asa EV, al menos la dosis oral previa",
+        "Medir Na urinario (2 h) y diuresis (6 h)",
+        "Si la respuesta es insuficiente, duplicar la dosis de asa",
+        "En dosis techo, agregar otro diurético (bloqueo secuencial)",
+        "Si falla lo anterior, ultrafiltración de rescate"
+      ],
+      "explicacion": "La evaluación precoz de la respuesta permite escalar en el primer día en lugar de esperar días de congestión persistente.",
+      "fuente": {
+        "ref": "hfa2019",
+        "seccion": "Stepped pharmacologic care; Ultrafiltration; Figura 3",
+        "respaldo": "Se inicia asa EV, se evalúa la respuesta con Na urinario y diuresis, se duplica la dosis si es insuficiente, se agrega otro diurético en dosis techo y la ultrafiltración queda como rescate si falla el tratamiento escalonado.",
+        "cita": "is reserved as a bail-out therapy to relieve congestion if stepped pharmacologic care fails",
+        "enlace": "https://pure.rug.nl/ws/files/84977881/Mullens_et_al_2019_European_Journal_of_Heart_Failure.pdf#page=13"
+      },
+      "puntoClave": "Asa EV, medir respuesta, duplicar, bloqueo secuencial y ultrafiltración al final."
+    }
+  ],
+  "tarjetas": [
+    { "id": "nefro-diureticos-y-resistencia-t01", "frente": "¿Dosis inicial de furosemida EV en IC aguda?", "reverso": "Sin uso previo: 20-40 mg. Usuario crónico: al menos su dosis oral habitual, por vía EV.", "ref": "hfa2019" },
+    { "id": "nefro-diureticos-y-resistencia-t02", "frente": "¿Equivalencia de 40 mg de furosemida oral?", "reverso": "Torasemida 10-20 mg o bumetanida 0,5-1 mg.", "ref": "hfa2019" },
+    { "id": "nefro-diureticos-y-resistencia-t03", "frente": "¿Potencia natriurética máxima (FENa) de asa, tiazida y ARM?", "reverso": "Asa 20-25%, tiazida 5-8%, antagonista mineralocorticoide ~2%, acetazolamida ~4%.", "ref": "hfa2019" },
+    { "id": "nefro-diureticos-y-resistencia-t04", "frente": "¿Cuántos potasios se excretan por cada sodio con tiazidas?", "reverso": "2-3 iones de potasio por cada ion de sodio, más con aldosterona alta.", "ref": "hfa2019" },
+    { "id": "nefro-diureticos-y-resistencia-t05", "frente": "¿Dosis y resultado de la acetazolamida en ADVOR?", "reverso": "500 mg EV al día con asa: descongestión 42,2% vs 30,5%; muerte u hospitalización sin cambio.", "ref": "advor2022" },
+    { "id": "nefro-diureticos-y-resistencia-t06", "frente": "¿Qué mostró CLOROTIC al agregar hidroclorotiazida a furosemida EV?", "reverso": "Más baja de peso y diuresis, igual disnea, más deterioro de la función renal.", "ref": "clorotic2023" },
+    { "id": "nefro-diureticos-y-resistencia-t07", "frente": "¿Qué tiazidas siguen siendo eficaces con VFG <30 según KDIGO?", "reverso": "Clortalidona, metolazona e indapamida; el asa también es eficaz a esa VFG.", "ref": "kdigo2021" },
+    { "id": "nefro-diureticos-y-resistencia-t08", "frente": "¿Qué diurético prefiere la AHA con VFG muy baja o hipoalbuminemia?", "reverso": "Un asa de acción larga como torasemida, sobre furosemida o bumetanida.", "ref": "aha2018" }
+  ]
+}

@@ -1,0 +1,853 @@
+{
+  "id": "hema-anemias-carenciales",
+  "especialidad": "Hematología",
+  "tema": "Anemias carenciales (ferropénica y megaloblástica)",
+  "orden": 1,
+  "fuentes": [
+    {
+      "id": "bsg2021",
+      "sociedad": "BSG",
+      "guia": "British Society of Gastroenterology guidelines for the management of iron deficiency anaemia in adults (Snook et al., Gut 2021;70:2030-2051)",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+    },
+    {
+      "id": "nice2024",
+      "sociedad": "NICE",
+      "guia": "Vitamin B12 deficiency in over 16s: diagnosis and management (NG239)",
+      "anio": 2024,
+      "url": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations"
+    },
+    {
+      "id": "bc2023",
+      "sociedad": "BC Guidelines (Ministerio de Salud de Columbia Británica, GPAC)",
+      "guia": "Cobalamin (vitamin B12) and Folate Deficiency (revisión 18 de enero de 2023)",
+      "anio": 2023,
+      "url": "https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/bc-guidelines/vitamin-b12"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La ferropenia aparece por balance negativo de hierro: pérdida crónica de sangre (menstrual o digestiva), baja ingesta o malabsorción (enfermedad celíaca, gastrectomía, gastritis atrófica, uso prolongado de IBP). Primero se agotan los depósitos (ferritina baja con Hb aún normal) y luego se restringe la eritropoyesis, con hipocromía (HCM baja) y microcitosis. La hepcidina frena la absorción intestinal y la liberación de hierro desde los macrófagos; en la inflamación (anemia de enfermedad crónica, ERC, insuficiencia cardíaca) está alta y produce un déficit funcional: depósitos normales, hierro no disponible. La vitamina B12 se libera de los alimentos con el ácido gástrico y se absorbe unida al factor intrínseco de las células parietales; la gastritis autoinmune destruye esas células. Las reservas hepáticas de B12 hacen que el déficit dietario tarde años en aparecer. El déficit de B12 o de folato produce anemia megaloblástica macrocítica, y el de B12 además daño neurológico (neuropatía, degeneración combinada subaguda) que puede ser irreversible y aparecer sin anemia.",
+      "esquema": [
+        "Pérdida crónica de sangre, baja ingesta o malabsorción de hierro; hepcidina alta en la inflamación",
+        "Depleción de depósitos (ferritina baja) y luego eritropoyesis restringida: hipocromía y microcitosis",
+        "Déficit de B12 (gastritis autoinmune, cirugía, dieta, fármacos) o de folato: macrocitosis megaloblástica y, en B12, daño neurológico"
+      ],
+      "fuente": [
+        "bsg2021",
+        "nice2024",
+        "bc2023"
+      ],
+      "seccion": "BSG: Definitions; NICE: Terms used in this guideline; BC: Background"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Anemia: Hb bajo el límite inferior del laboratorio, alineado con la OMS: <13 g/dL en hombres, <12 g/dL en mujeres no embarazadas y <11 g/dL en embarazadas (2.º y 3.er trimestre).",
+        "La ferritina sérica es el mejor marcador aislado de ferropenia sin inflamación: <15 µg/L indica depósitos ausentes (especificidad 0,99) y <30 µg/L depósitos bajos.",
+        "La ferritina es reactante de fase aguda: con inflamación puede ser falsamente normal. Un corte de 45 µg/L da el mejor equilibrio, y >150 µg/L hace improbable la ferropenia absoluta aun con inflamación.",
+        "Saturación de transferrina <20%: restricción de hierro; útil cuando se sospecha una ferritina falsamente normal.",
+        "La HCM baja (hipocromía) es más confiable que el VCM. Ambos pierden sensibilidad con enfermedad crónica, talasemia o déficit de B12/folato.",
+        "Microcitosis con estudio de hierro normal: electroforesis de Hb (en la talasemia el VCM baja desproporcionadamente a la anemia).",
+        "Un alza de Hb ≥1 g/dL en 2 semanas con hierro oral sugiere ferropenia absoluta, aunque el estudio de hierro sea equívoco.",
+        "Déficit funcional de hierro (parte de la anemia de enfermedad crónica): depósitos aparentemente normales, hierro no disponible por hepcidina. En insuficiencia cardíaca se usa ferritina <100 µg/L y/o saturación <20%.",
+        "B12 total (NICE): <180 ng/L (pg/mL) confirma el déficit, 180-350 ng/L es indeterminado y >350 ng/L lo hace improbable. Holotranscobalamina: <25, 25-70 y >70 pmol/L.",
+        "B12 indeterminada con síntomas: considerar ácido metilmalónico. La homocisteína también sube en el déficit de folato.",
+        "No descartar el déficit de B12 por ausencia de anemia o de macrocitosis."
+      ],
+      "fuente": [
+        "bsg2021",
+        "nice2024"
+      ],
+      "seccion": "BSG: Recomendaciones 3-5 y sección Definitions; NICE: 1.2 y 1.3 (Tabla 1)"
+    },
+    "estudio": {
+      "puntos": [
+        "Toda anemia ferropénica: anamnesis dirigida (AINE, IBP, cirugía GI, donación de sangre, dieta), orina completa (hematuria por neoplasia renal) y serología de enfermedad celíaca (3-5% de los casos).",
+        "Hombres y mujeres posmenopáusicas: gastroscopia y colonoscopia de primera línea (colonografía TC si no es candidato). Solo se difiere la colonoscopia si se encuentra un cáncer digestivo alto, porque hay doble patología en 1-10%.",
+        "Mujeres premenopáusicas: tras la serología celíaca, estudio digestivo solo si hay rasgos clínicos de preocupación. El hombre joven sigue el mismo algoritmo que el adulto mayor.",
+        "Endoscopia bidireccional negativa con respuesta inadecuada al hierro o recurrencia: estudiar intestino delgado (cápsula endoscópica de preferencia) y vía urinaria.",
+        "H. pylori: asociación débil con ferropenia y su erradicación no mejora la respuesta de la Hb al hierro (BSG).",
+        "Ferropenia sin anemia: no requiere estudio invasivo salvo otras indicaciones; umbral bajo en hombres, posmenopáusicas o con síntomas digestivos.",
+        "Déficit de B12: anticuerpos anti factor intrínseco si se sospecha gastritis autoinmune (un negativo no la descarta; seguir con anti célula parietal, gastrina o biopsia gástrica). Serología celíaca si la causa sigue sin aclararse."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "Hemograma (Hb, VCM, HCM)",
+            "HCM y VCM bajos en ferropenia; macrocitosis en déficit de B12 o folato"
+          ],
+          [
+            "Ferritina sérica",
+            "<15 µg/L depósitos ausentes; <30 bajos; con inflamación hasta 45; >150 hace improbable la ferropenia"
+          ],
+          [
+            "Saturación de transferrina",
+            "<20%: restricción de hierro"
+          ],
+          [
+            "Electroforesis de Hb",
+            "Microcitosis con estudio de hierro normal (talasemia)"
+          ],
+          [
+            "Serología celíaca",
+            "En toda anemia ferropénica"
+          ],
+          [
+            "Orina completa",
+            "Hematuria microscópica (neoplasia renal)"
+          ],
+          [
+            "Gastroscopia y colonoscopia",
+            "Hombres y mujeres posmenopáusicas con ferropenia nueva"
+          ],
+          [
+            "B12 total u holotranscobalamina",
+            "B12 <180 ng/L confirma; 180-350 ng/L indeterminado"
+          ],
+          [
+            "Ácido metilmalónico",
+            "B12 indeterminada con síntomas"
+          ],
+          [
+            "Anticuerpos anti factor intrínseco",
+            "Sospecha de gastritis autoinmune"
+          ]
+        ]
+      },
+      "fuente": [
+        "bsg2021",
+        "nice2024"
+      ],
+      "seccion": "BSG: Recomendaciones 6-11, 13-14, 22, 25 y 27; NICE: 1.3 y 1.4"
+    },
+    "tratamiento": {
+      "puntos": [
+        "No diferir el hierro mientras se estudia la causa, salvo colonoscopia inminente.",
+        "Inicio: un comprimido diario de sulfato, fumarato o gluconato ferroso (50-100 mg de hierro elemental), en ayunas. Si no se tolera: un comprimido en días alternos, otra preparación oral o hierro EV.",
+        "Una sola dosis diaria: la hepcidina sube tras cada dosis y reduce la absorción de la siguiente por ~24 h. Los alimentos reducen la absorción hasta 75%. No se recomiendan la vitamina C coadyuvante ni las formas de liberación prolongada.",
+        "Hierro EV si el oral está contraindicado, es ineficaz o no se tolera; de entrada si el oral probablemente fallará (sangrado significativo activo, malabsorción por enfermedad GI, ferropenia con anemia de inflamación, disfagia o mala adherencia) o si la corrección es urgente.",
+        "Hierro EV: reacciones de hipersensibilidad ~0,5%; hipofosfatemia más frecuente con carboximaltosa férrica (58%) que con derisomaltosa (4%) o sacarosa (1%). No administrar con bacteriemia activa.",
+        "Transfusión de GR solo con anemia grave sintomática o compromiso circulatorio, con meta de Hb 7-9 g/dL (8-10 en enfermedad coronaria inestable), y siempre seguida de reposición de hierro.",
+        "B12 por gastritis autoinmune, gastrectomía total o resección ileal terminal completa: B12 intramuscular de por vida. Otras malabsorciones (celíaca, gastrectomía parcial, bariátrica): reponer y considerar IM; si es oral, al menos 1 mg/día.",
+        "B12 por dieta: considerar vía oral; IM si hay un cuadro que puede deteriorarse rápido (ataxia, anemia) o dudas de adherencia. Por fármacos (metformina, IBP) u óxido nitroso: oral o IM, y revisar o suspender la causa.",
+        "No retrasar la B12 esperando resultados si hay sospecha de anemia megaloblástica con síntomas neurológicos; tomar la muestra antes de iniciar.",
+        "Esquema IM (BC): con anemia sintomática o síntomas neurológicos, 1000 µg día por medio por ~2 semanas y luego mensual; en anemia perniciosa sin esos síntomas, 1000 µg semanal por 4 semanas y luego mensual (u oral 1-2 mg/día si la adherencia está asegurada).",
+        "Folato (BC): 1-5 mg/día por 1-4 meses si la causa es reversible; indefinido si es crónica. Con sospecha de déficit de B12, suplementar ambos: el ácido fólico solo puede precipitar o empeorar síntomas neurológicos."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Confirmar anemia y medir ferritina (más saturación de transferrina si hay inflamación)"
+        },
+        {
+          "si": "Ferritina baja, o saturación <20% con ferritina <150 µg/L e inflamación",
+          "entonces": "Hierro oral diario y estudio de la causa (orina, serología celíaca, endoscopia alta y baja según edad y sexo)",
+          "sino": "Microcitosis con hierro normal: electroforesis de Hb; macrocitosis: B12 y folato"
+        },
+        {
+          "si": "Alza de Hb ≥1 g/dL a las 2 semanas o ≥2 g/dL a las 4 semanas",
+          "entonces": "Continuar hasta normalizar la Hb y luego ~3 meses más",
+          "sino": "Revisar adherencia y tolerancia; pasar a hierro EV y buscar pérdidas o malabsorción"
+        },
+        {
+          "si": "Endoscopia bidireccional negativa con respuesta inadecuada o recurrencia",
+          "entonces": "Cápsula endoscópica y estudio de vía urinaria",
+          "sino": "Hemograma periódico (cada ~6 meses al inicio)"
+        }
+      ],
+      "fuente": [
+        "bsg2021",
+        "nice2024",
+        "bc2023"
+      ],
+      "seccion": "BSG: Recomendaciones 17-21 y sección Treatment; NICE: 1.3 y 1.5; BC: Management (Tablas 4 y 6)"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Controlar la Hb en las primeras 4 semanas de hierro oral y luego cada ~4 semanas hasta normalizarla.",
+        "Sin alza de 1 g/dL a las 2 semanas de hierro oral diario, el fracaso posterior es muy probable y el hierro EV es más eficaz. A los 28 días (útil con días alternos), un alza de 2 g/dL o llegar al rango normal es respuesta adecuada.",
+        "Mantener el hierro oral ~3 meses después de normalizar la Hb para reponer los depósitos.",
+        "Tras corregir la anemia, hemograma periódico (cada ~6 meses al inicio) para detectar recurrencia. Hierro a largo plazo si la causa es desconocida o irreversible.",
+        "Hierro EV: evaluar respuesta a las 2-4 semanas; controlar fosfato si hay factores de riesgo o dosis repetidas de carboximaltosa férrica.",
+        "B12: primer control a los 3 meses (1 mes en embarazo o lactancia). Los síntomas pueden mejorar desde las 2 semanas, pero tardar hasta 3 meses. Con B12 IM no repetir la B12 sérica.",
+        "Causas irreversibles (gastritis autoinmune, gastrectomía total): B12 IM de por vida aunque desaparezcan los síntomas.",
+        "Gastritis autoinmune: mayor riesgo de tumores neuroendocrinos gástricos y posiblemente de adenocarcinoma; endoscopia si aparecen síntomas digestivos altos nuevos."
+      ],
+      "fuente": [
+        "bsg2021",
+        "nice2024"
+      ],
+      "seccion": "BSG: Recomendaciones 20 y 23, sección Treatment; NICE: 1.5, 1.6 y 1.7"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "hema-anemias-carenciales-01",
+      "enunciado": "Hombre de 64 años con artritis reumatoide activa (PCR 4,8 mg/dL). Hb 10,6 g/dL, VCM 79 fL, ferritina 110 µg/L y saturación de transferrina 11%. Según la guía de la BSG, ¿cuál es la interpretación más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Ferropenia descartada, porque la ferritina supera 30 µg/L",
+          "explicacion": "La ferritina es reactante de fase aguda; con inflamación puede ser normal pese a una ferropenia real."
+        },
+        {
+          "texto": "Anemia de enfermedad crónica pura, sin rol para el hierro porque la ferritina supera 100 µg/L",
+          "explicacion": "Con ferritina bajo 150 µg/L la ferropenia absoluta no se descarta, y la saturación baja indica restricción de hierro."
+        },
+        {
+          "texto": "Ferropenia posible: con inflamación no se descarta bajo 150 µg/L",
+          "explicacion": "Correcta. Sobre 150 µg/L la ferropenia absoluta es improbable; bajo ese valor, la saturación <20% y la respuesta al hierro ayudan a decidir."
+        },
+        {
+          "texto": "Mielograma con tinción de hierro antes de decidir",
+          "explicacion": "La guía lo considera invasivo, subjetivo y difícil de justificar; una prueba terapéutica con hierro oral es preferible."
+        },
+        {
+          "texto": "Rasgo talasémico: electroforesis de Hb antes de todo",
+          "explicacion": "La electroforesis se pide si hay microcitosis con estudio de hierro normal; aquí la saturación es baja."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Definitions: serum markers of iron deficiency",
+        "respaldo": "La ferritina es reactante de fase aguda y puede ser normal con ferropenia si hay inflamación; un valor sobre 150 µg/L es improbable en ferropenia absoluta, y una saturación de transferrina <20% indica restricción de hierro.",
+        "cita": "An SF value above 150 µg/L is unlikely to occur with absolute iron deficiency, even in the presence of inflammation",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Con inflamación, ferritina <150 µg/L no descarta ferropenia; saturación <20% indica restricción de hierro."
+    },
+    {
+      "id": "hema-anemias-carenciales-02",
+      "enunciado": "En un adulto con anemia ferropénica confirmada, ¿qué estudio recomienda la BSG realizar de rutina, independiente de la edad y el sexo?",
+      "alternativas": [
+        {
+          "texto": "Serología de enfermedad celíaca (o biopsia duodenal en la gastroscopia)",
+          "explicacion": "Correcta. La celiaquía está en 3-5% de las anemias ferropénicas y se tamiza en todos."
+        },
+        {
+          "texto": "Test inmunoquímico fecal para decidir la endoscopia",
+          "explicacion": "La guía considera insuficiente la evidencia para usarlo en la estratificación de la anemia ferropénica."
+        },
+        {
+          "texto": "Biopsias gástricas para H. pylori y gastritis atrófica en la primera gastroscopia",
+          "explicacion": "No está claro que se justifiquen de rutina; sus resultados rara vez cambian el manejo."
+        },
+        {
+          "texto": "Cápsula endoscópica como primer examen",
+          "explicacion": "Se reserva para endoscopia bidireccional negativa con mala respuesta o recurrencia."
+        },
+        {
+          "texto": "TC de abdomen y pelvis con contraste",
+          "explicacion": "Tiene un lugar limitado solo en pacientes frágiles con comorbilidad mayor."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Recomendación 8 (Coeliac disease)",
+        "respaldo": "La enfermedad celíaca se encuentra en 3-5% de las anemias ferropénicas y se recomienda tamizarla de rutina con serología o con biopsia de intestino delgado durante la gastroscopia.",
+        "cita": "CD is found in 3%–5% of cases of IDA, and we recommend that it should be routinely screened for serologically",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Serología celíaca en toda anemia ferropénica (3-5% de los casos)."
+    },
+    {
+      "id": "hema-anemias-carenciales-03",
+      "enunciado": "Mujer de 52 años con anemia ferropénica, sin intolerancia previa al hierro. Según la BSG, ¿cuál es el esquema inicial de hierro oral?",
+      "alternativas": [
+        {
+          "texto": "Sulfato ferroso tres veces al día con las comidas",
+          "explicacion": "Los alimentos reducen la absorción hasta 75% y las dosis repetidas no aumentan la absorción total por el alza de hepcidina."
+        },
+        {
+          "texto": "Sulfato ferroso con vitamina C en cada toma",
+          "explicacion": "Un ensayo grande mostró que la vitamina C no mejora la respuesta ni los efectos adversos; no se recomienda."
+        },
+        {
+          "texto": "Preparación de liberación prolongada para reducir efectos adversos",
+          "explicacion": "Liberan el hierro más allá del sitio de absorción y no reducen efectos adversos; no se recomiendan."
+        },
+        {
+          "texto": "Hierro EV de entrada por ser más rápido",
+          "explicacion": "La respuesta de Hb es similar o apenas más rápida con EV; el oral se prefiere por costo y comodidad."
+        },
+        {
+          "texto": "Un comprimido diario de sal ferrosa, en ayunas",
+          "explicacion": "Correcta. Si no se tolera, días alternos, otra preparación oral o hierro EV."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Recomendación 18 y sección Oral iron",
+        "respaldo": "El tratamiento inicial es un comprimido diario de sulfato, fumarato o gluconato ferroso; si no se tolera, un comprimido en días alternos, otra preparación oral o hierro parenteral.",
+        "cita": "the initial treatment of IDA should be with one tablet per day of ferrous sulphate, fumarate or gluconate",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Hierro oral: un comprimido al día en ayunas; si no se tolera, días alternos."
+    },
+    {
+      "id": "hema-anemias-carenciales-04",
+      "enunciado": "Mujer de 47 años con menorragia, disnea de reposo y taquicardia. Hb 6,1 g/dL y ferritina 4 µg/L. Se decide transfundir. Según la BSG, ¿qué corresponde después de la transfusión?",
+      "alternativas": [
+        {
+          "texto": "Nada más si la Hb sube sobre 9 g/dL",
+          "explicacion": "Cada unidad aporta ~200 mg de hierro, insuficiente para reponer los depósitos."
+        },
+        {
+          "texto": "Reponer hierro igualmente: la transfusión no repone depósitos",
+          "explicacion": "Correcta. La transfusión restrictiva debe seguirse de reposición adecuada de hierro."
+        },
+        {
+          "texto": "Transfundir hasta Hb 12 g/dL para evitar el hierro",
+          "explicacion": "La meta razonable es 7-9 g/dL (8-10 en coronariopatía inestable)."
+        },
+        {
+          "texto": "Hierro solo si la ferritina post transfusión sigue bajo 15 µg/L",
+          "explicacion": "El hierro es necesario siempre tras la transfusión en anemia ferropénica."
+        },
+        {
+          "texto": "Eritropoyetina para acelerar la recuperación",
+          "explicacion": "La guía no la indica en la anemia ferropénica; el déficit es de hierro."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Recomendación 19 y sección Blood transfusion",
+        "respaldo": "La transfusión se reserva para anemia grave sintomática o compromiso circulatorio, con meta de Hb 7-9 g/dL; una unidad aporta ~200 mg de hierro, por lo que debe seguirse de reposición de hierro.",
+        "cita": "restrictive transfusion should be followed by adequate iron replacement",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Tras transfundir en anemia ferropénica, siempre reponer hierro (1 unidad ≈ 200 mg)."
+    },
+    {
+      "id": "hema-anemias-carenciales-05",
+      "enunciado": "Según la BSG, ¿en cuál de estos pacientes con anemia ferropénica es preferible el hierro EV desde el inicio?",
+      "alternativas": [
+        {
+          "texto": "Mujer de 30 años con menorragia leve, Hb 11,2 g/dL y sin intolerancia",
+          "explicacion": "Primero corresponde hierro oral."
+        },
+        {
+          "texto": "Hombre de 70 años con ferropenia sin anemia",
+          "explicacion": "Sin anemia y sin otro factor, no hay indicación de hierro EV de entrada."
+        },
+        {
+          "texto": "Mujer de 45 años que espera una colonoscopia en 3 meses",
+          "explicacion": "El hierro oral no se difiere mientras se estudia; esperar el examen no justifica la vía EV."
+        },
+        {
+          "texto": "Hombre de 38 años con enfermedad de Crohn activa e ileítis extensa",
+          "explicacion": "Correcta. Malabsorción por enfermedad GI e inflamación activa hacen probable el fracaso del hierro oral."
+        },
+        {
+          "texto": "Mujer de 60 años con náuseas leves por sulfato ferroso diario, aún sin probar días alternos",
+          "explicacion": "Ante intolerancia se puede probar días alternos u otra preparación oral antes del EV."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Recomendación 21 y sección Parenteral iron",
+        "respaldo": "La vía EV puede preferirse desde el inicio con sangrado significativo activo, malabsorción por enfermedad GI, ferropenia combinada con anemia de inflamación, o problemas de administración o adherencia.",
+        "cita": "may however be preferable from the outset in those with ongoing significant bleeding, malabsorption due to GI disease",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Hierro EV de entrada: sangrado activo, malabsorción GI, anemia de inflamación o adherencia imposible."
+    },
+    {
+      "id": "hema-anemias-carenciales-06",
+      "enunciado": "Mujer de 68 años usuaria de metformina, con parestesias en ambos pies. B12 sérica total 260 ng/L (pg/mL). Según NICE, ¿cómo se interpreta y qué se considera?",
+      "alternativas": [
+        {
+          "texto": "Normal; descarta el déficit",
+          "explicacion": "Solo >350 ng/L hace improbable el déficit."
+        },
+        {
+          "texto": "Déficit confirmado; no requiere más estudio",
+          "explicacion": "El déficit se confirma con B12 total <180 ng/L."
+        },
+        {
+          "texto": "Indeterminado; considerar ácido metilmalónico sérico",
+          "explicacion": "Correcta. Entre 180 y 350 ng/L el resultado es indeterminado; con síntomas se considera medir ácido metilmalónico (y, si el cuadro puede deteriorarse rápido, iniciar B12 mientras llega)."
+        },
+        {
+          "texto": "Indeterminado; pedir folato eritrocitario como confirmación",
+          "explicacion": "El folato no confirma el déficit de B12; el examen de segunda línea es el ácido metilmalónico."
+        },
+        {
+          "texto": "Indeterminado; repetir la B12 en 12 meses",
+          "explicacion": "Con síntomas no se espera: se considera ácido metilmalónico y reposición según el caso."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendaciones 1.3 (Tabla 1 y resultados indeterminados)",
+        "respaldo": "B12 total entre 180 y 350 ng/L es indeterminada; en personas con síntomas o signos se considera medir ácido metilmalónico sérico.",
+        "cita": "Consider a further test to measure serum MMA concentrations in people who have symptoms or signs of vitamin B12 deficiency",
+        "enlace": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations"
+      },
+      "puntoClave": "B12 total 180-350 ng/L es indeterminada: con síntomas, ácido metilmalónico."
+    },
+    {
+      "id": "hema-anemias-carenciales-07",
+      "enunciado": "Hombre de 55 años con hipotiroidismo autoinmune, déficit de B12 confirmado y anticuerpos anti factor intrínseco positivos. Según NICE, ¿qué tratamiento corresponde?",
+      "alternativas": [
+        {
+          "texto": "B12 oral 50 µg/día por 3 meses",
+          "explicacion": "En malabsorción la dosis oral debe ser de al menos 1 mg/día, y en gastritis autoinmune se indica IM."
+        },
+        {
+          "texto": "B12 IM hasta normalizar la Hb y luego suspender",
+          "explicacion": "La gastritis autoinmune es causa irreversible: la reposición es de por vida."
+        },
+        {
+          "texto": "Ácido fólico 5 mg/día como monoterapia",
+          "explicacion": "No trata el déficit de B12 y puede empeorar el daño neurológico."
+        },
+        {
+          "texto": "B12 oral solo si aparecen síntomas neurológicos",
+          "explicacion": "Se trata todo déficit confirmado; la vía en gastritis autoinmune es IM."
+        },
+        {
+          "texto": "B12 intramuscular de por vida",
+          "explicacion": "Correcta. NICE indica B12 IM de por vida cuando la causa es gastritis autoinmune."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendación 1.5 (Malabsorption as the confirmed or suspected cause)",
+        "respaldo": "Se ofrece reposición de B12 intramuscular de por vida si la causa es gastritis autoinmune o si hubo gastrectomía total o resección ileal terminal completa.",
+        "cita": "Offer lifelong intramuscular vitamin B12 replacement to people if:",
+        "enlace": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations"
+      },
+      "puntoClave": "Gastritis autoinmune o gastrectomía total: B12 IM de por vida."
+    },
+    {
+      "id": "hema-anemias-carenciales-08",
+      "enunciado": "Paciente con anemia macrocítica y sospecha de déficit de B12 aún no confirmado. Un colega propone iniciar solo ácido fólico. Según la guía de Columbia Británica, ¿qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Ácido fólico solo, porque el déficit de folato es más frecuente",
+          "explicacion": "Con la fortificación de alimentos el déficit de folato es hoy raro."
+        },
+        {
+          "texto": "Suplementar B12 y folato juntos",
+          "explicacion": "Correcta. Ante sospecha de déficit de B12 se suplementan ambos."
+        },
+        {
+          "texto": "Esperar el folato eritrocitario antes de tratar",
+          "explicacion": "La guía desaconseja medir folato de rutina; no se retrasa el tratamiento."
+        },
+        {
+          "texto": "Ácido fólico en dosis altas para corregir ambos déficits",
+          "explicacion": "El folato no corrige el déficit de B12 y puede enmascarar la anemia mientras progresa el daño neurológico."
+        },
+        {
+          "texto": "Solo B12, y nunca folato en la misma etapa",
+          "explicacion": "La guía indica suplementar ambos ante sospecha de déficit de B12."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "bc2023",
+        "seccion": "Management: Treatment; Tabla 5 (Folic acid)",
+        "respaldo": "Ante sospecha de déficit de B12 se suplementan B12 y folato; el ácido fólico solo puede exacerbar síntomas neurológicos si coexiste déficit de cobalamina.",
+        "cita": "In suspected B12 deficiency, supplement both B12 and folate.",
+        "enlace": "https://www2.gov.bc.ca/gov/content/health/practitioner-professional-resources/bc-guidelines/vitamin-b12"
+      },
+      "puntoClave": "Sospecha de déficit de B12: dar B12 y folato juntos, nunca folato solo."
+    },
+    {
+      "id": "hema-anemias-carenciales-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 61 años, derivado desde el consultorio por anemia. Sin síntomas digestivos ni uso de AINE. Hb 10,1 g/dL, VCM 73 fL, ferritina 6 µg/L. Serología de enfermedad celíaca negativa y orina completa sin hematuria. Ya inició sulfato ferroso. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Mantener hierro y controlar en 3 meses",
+          "explicacion": "Un tercio de estos pacientes tiene patología digestiva y 8-10% cáncer; no basta con tratar."
+        },
+        {
+          "texto": "Gastroscopia y colonoscopia",
+          "explicacion": "Correcta. En hombres y mujeres posmenopáusicas con ferropenia nueva son el estudio digestivo de primera línea."
+        },
+        {
+          "texto": "Test inmunoquímico fecal y endoscopia si es positivo",
+          "explicacion": "La BSG no lo recomienda para estratificar la anemia ferropénica: no detecta lesiones altas y falla en parte de los cánceres."
+        },
+        {
+          "texto": "Cápsula endoscópica",
+          "explicacion": "Se reserva para endoscopia bidireccional negativa con mala respuesta o recurrencia."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Recomendación 11",
+        "respaldo": "En hombres y mujeres posmenopáusicas con anemia ferropénica nueva, la gastroscopia y la colonoscopia son en general el estudio digestivo de primera línea; la colonografía TC es alternativa si no es candidato a colonoscopia.",
+        "cita": "in men and postmenopausal women with newly diagnosed IDA, gastroscopy and colonoscopy should generally be the first-line GI investigations",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Hombre o posmenopáusica con ferropenia: gastroscopia y colonoscopia, aunque no tenga síntomas."
+    },
+    {
+      "id": "hema-anemias-carenciales-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 29 años, de ascendencia del sur de Italia, derivada por microcitosis en un examen preocupacional. Asintomática, con ciclos menstruales normales. Hb 11,6 g/dL, VCM 64 fL, HCM 20 pg, recuento de GR 6,1 millones/µL, ferritina 78 µg/L, saturación de transferrina 28% y PCR normal. ¿Qué examen solicita?",
+      "alternativas": [
+        {
+          "texto": "Endoscopia alta y baja",
+          "explicacion": "No hay ferropenia que estudiar; el estudio digestivo sería innecesario."
+        },
+        {
+          "texto": "Serología de enfermedad celíaca",
+          "explicacion": "Se pide en la anemia ferropénica; aquí el estudio de hierro es normal."
+        },
+        {
+          "texto": "Prueba terapéutica con hierro oral por 4 semanas",
+          "explicacion": "Con ferritina y saturación normales no hay déficit de hierro que tratar."
+        },
+        {
+          "texto": "Electroforesis de hemoglobina",
+          "explicacion": "Correcta. Microcitosis marcada con anemia leve, GR altos y hierro normal sugieren talasemia."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Definitions: red cell indices",
+        "respaldo": "Para evitar estudio digestivo innecesario, se recomienda electroforesis de Hb ante microcitosis con estudio de hierro normal, sobre todo con origen étnico compatible; en la talasemia el VCM baja desproporcionadamente a la anemia.",
+        "cita": "Hb electrophoresis is recommended in those with microcytosis and normal iron studies, particularly if there is an appropriate ethnic background",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Microcitosis con estudio de hierro normal: electroforesis de Hb antes de cualquier endoscopia."
+    },
+    {
+      "id": "hema-anemias-carenciales-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 72 años, vegetariana estricta desde hace 10 años, consulta por parestesias en manos y pies e inestabilidad de la marcha de 2 meses. Romberg positivo y sensibilidad vibratoria abolida en las piernas. Hb 9,4 g/dL, VCM 114 fL, neutrófilos hipersegmentados. Ya se tomó muestra para B12, con resultado en 5 días. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Iniciar B12 IM sin esperar el resultado",
+          "explicacion": "Correcta. Con sospecha de anemia megaloblástica y síntomas neurológicos no se retrasa la B12; la ataxia justifica la vía IM."
+        },
+        {
+          "texto": "Esperar el resultado de B12 antes de tratar",
+          "explicacion": "El daño neurológico puede ser irreversible; NICE indica no esperar."
+        },
+        {
+          "texto": "Iniciar ácido fólico mientras llega la B12",
+          "explicacion": "El folato solo puede empeorar los síntomas neurológicos del déficit de B12."
+        },
+        {
+          "texto": "Pedir ácido metilmalónico antes de tratar",
+          "explicacion": "Es un examen de segunda línea para resultados indeterminados; no justifica retrasar el tratamiento."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendación 1.3 (Diagnosing) y 1.5 (Dietary deficiency)",
+        "respaldo": "No se debe retrasar la reposición de B12 mientras se esperan resultados en personas con sospecha de anemia megaloblástica y síntomas neurológicos, sobre todo de degeneración combinada subaguda; se toma la muestra antes de iniciar.",
+        "cita": "Do not delay vitamin B12 replacement while waiting for the test results of people with suspected megaloblastic anaemia",
+        "enlace": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations"
+      },
+      "puntoClave": "Megaloblástica con síntomas neurológicos: tomar muestra e iniciar B12 de inmediato."
+    },
+    {
+      "id": "hema-anemias-carenciales-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 41 años con menorragia en estudio ginecológico y anemia ferropénica (Hb 8,9 g/dL, ferritina 5 µg/L). Inició sulfato ferroso, un comprimido diario en ayunas, con buena adherencia y tolerancia. A las 2 semanas la Hb es 9,1 g/dL y persiste el sangrado abundante. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Agregar vitamina C a cada dosis",
+          "explicacion": "No mejora la respuesta hematológica; no se recomienda."
+        },
+        {
+          "texto": "Aumentar a sulfato ferroso tres veces al día",
+          "explicacion": "Más dosis diarias no aumentan la absorción total por el alza de hepcidina."
+        },
+        {
+          "texto": "Cambiar a hierro endovenoso",
+          "explicacion": "Correcta. Sin alza de 1 g/dL a las 2 semanas y con sangrado persistente, el hierro EV es más eficaz."
+        },
+        {
+          "texto": "Mantener el esquema y controlar en 3 meses",
+          "explicacion": "La falta de respuesta a las 2 semanas predice fracaso; no conviene esperar."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Sección Treatment: monitoring response",
+        "respaldo": "La ausencia de un alza de Hb de al menos 1 g/dL tras 2 semanas de hierro oral diario predice fracaso; en esa situación el hierro parenteral es más eficaz que seguir con el oral. La vía EV también es superior con menorragia persistente.",
+        "cita": "In this situation, parenteral iron is more effective than continuing traditional oral therapy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Sin alza de 1 g/dL de Hb a las 2 semanas de hierro oral: pasar a hierro EV."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "hema-anemias-carenciales-e01",
+      "tipo": "vf",
+      "afirmacion": "En mujeres premenopáusicas con anemia ferropénica, tras tamizar enfermedad celíaca, el estudio digestivo se reserva para quienes tienen rasgos clínicos adicionales de preocupación.",
+      "verdadero": true,
+      "explicacion": "La patología digestiva es poco frecuente en ellas porque predominan las pérdidas menstruales y el embarazo.",
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Recomendación 25 (Special situations: young women)",
+        "respaldo": "La patología GI es poco común en mujeres jóvenes con anemia ferropénica; tras tamizar celiaquía, se estudia más solo si hay rasgos clínicos adicionales de preocupación.",
+        "cita": "after screening for CD, we recommend that further investigation is warranted only if there are additional clinical features of concern",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Mujer premenopáusica con ferropenia: serología celíaca y endoscopia solo con señales de alarma."
+    },
+    {
+      "id": "hema-anemias-carenciales-e02",
+      "tipo": "vf",
+      "afirmacion": "La erradicación de H. pylori mejora la respuesta de la Hb al hierro oral, por lo que debe buscarse en toda anemia ferropénica.",
+      "verdadero": false,
+      "explicacion": "Falsa. La asociación de H. pylori con la ferropenia es débil y su erradicación no mejoró la respuesta de la Hb en el metaanálisis citado por la BSG.",
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Initial assessment: gastric biopsies",
+        "respaldo": "H. pylori se asocia débilmente a ferropenia y su erradicación no mejora la respuesta de la Hb al hierro; no está claro que las biopsias gástricas de rutina se justifiquen.",
+        "cita": "The same meta-analysis suggested that Helicobacter eradication does not improve the Hb response to IRT",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Erradicar H. pylori no mejora la respuesta de la Hb al hierro (BSG)."
+    },
+    {
+      "id": "hema-anemias-carenciales-e03",
+      "tipo": "vf",
+      "afirmacion": "La ausencia de anemia y de macrocitosis no permite descartar un déficit de vitamina B12.",
+      "verdadero": true,
+      "explicacion": "El déficit puede manifestarse solo con síntomas neurológicos o cognitivos.",
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendación 1.2 (Recognising vitamin B12 deficiency)",
+        "respaldo": "No se debe descartar el déficit de B12 basándose solo en la ausencia de anemia o de macrocitosis.",
+        "cita": "Do not rule out a diagnosis of vitamin B12 deficiency based solely on the absence of either anaemia or macrocytosis.",
+        "enlace": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations"
+      },
+      "puntoClave": "Hemograma normal no descarta déficit de B12."
+    },
+    {
+      "id": "hema-anemias-carenciales-e04",
+      "tipo": "vf",
+      "afirmacion": "Una homocisteína plasmática elevada es específica del déficit de B12 y permite distinguirlo del déficit de folato.",
+      "verdadero": false,
+      "explicacion": "Falsa. La homocisteína también sube en el déficit de folato; NICE pide considerar ese factor al interpretarla.",
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendación 1.3 (Thresholds for initial test results)",
+        "respaldo": "Al interpretar la homocisteína plasmática hay que considerar factores adicionales que la elevan, como el déficit de folato.",
+        "cita": "take into account additional factors that may increase plasma homocysteine levels (such as folate deficiency)",
+        "enlace": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations"
+      },
+      "puntoClave": "Homocisteína sube en déficit de B12 y de folato; no los distingue."
+    },
+    {
+      "id": "hema-anemias-carenciales-e05",
+      "tipo": "cifra",
+      "texto": "Una ferritina sérica bajo ___ µg/L es altamente específica de ferropenia (especificidad 0,99).",
+      "correcta": "15",
+      "distractores": [
+        "30",
+        "45",
+        "100"
+      ],
+      "explicacion": "Bajo 15 µg/L los depósitos están ausentes; bajo 30 µg/L suelen estar bajos.",
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Definitions: serum markers of iron deficiency",
+        "respaldo": "Una ferritina <15 µg/L es altamente específica de ferropenia; un corte de 45 µg/L tiene especificidad 0,92.",
+        "cita": "In summary, an SF <15 µg/L is highly specific for iron deficiency (specificity 0.99)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Ferritina <15 µg/L: depósitos de hierro ausentes."
+    },
+    {
+      "id": "hema-anemias-carenciales-e06",
+      "tipo": "cifra",
+      "texto": "Según NICE, el umbral de B12 sérica total bajo el cual se confirma el déficit de vitamina B12 es ___ ng/L (pg/mL).",
+      "correcta": "180",
+      "distractores": [
+        "150",
+        "200",
+        "350"
+      ],
+      "explicacion": "Entre 180 y 350 ng/L el resultado es indeterminado; sobre 350 el déficit es improbable.",
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendación 1.3, Tabla 1",
+        "respaldo": "B12 total menor de 180 ng/L (133 pmol/L) corresponde a déficit confirmado.",
+        "cita": "Less than 180 nanograms (133 pmol) per litre",
+        "enlace": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations"
+      },
+      "puntoClave": "B12 total: <180 confirmado, 180-350 indeterminado, >350 improbable."
+    },
+    {
+      "id": "hema-anemias-carenciales-e07",
+      "tipo": "cifra",
+      "texto": "Tras normalizar la Hb, el hierro oral se mantiene por alrededor de ___ meses para reponer los depósitos.",
+      "correcta": "3",
+      "distractores": [
+        "1",
+        "6",
+        "12"
+      ],
+      "explicacion": "Ese período repone los depósitos medulares; con pérdidas o malabsorción persistentes puede requerirse más.",
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Recomendación 20",
+        "respaldo": "Se controla la respuesta en las primeras 4 semanas y el tratamiento se continúa unos 3 meses tras normalizar la Hb.",
+        "cita": "treatment should be continued for a period of around 3 months after normalisation of the Hb level",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Hierro oral ~3 meses más después de normalizar la Hb."
+    },
+    {
+      "id": "hema-anemias-carenciales-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada hallazgo con su interpretación según la BSG.",
+      "pares": [
+        [
+          "Ferritina <15 µg/L",
+          "Depósitos de hierro ausentes"
+        ],
+        [
+          "Ferritina >150 µg/L",
+          "Ferropenia absoluta improbable"
+        ],
+        [
+          "Saturación de transferrina <20%",
+          "Restricción de hierro"
+        ],
+        [
+          "Hb +1 g/dL en 2 semanas",
+          "Sugiere ferropenia absoluta"
+        ]
+      ],
+      "explicacion": "La ferritina define los depósitos, la saturación la disponibilidad y la respuesta al hierro confirma la ferropenia.",
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Definitions y Recomendación 5",
+        "respaldo": "Ferritina <15 indica depósitos ausentes y >150 hace improbable la ferropenia absoluta; saturación <20% indica restricción de hierro; un alza de Hb ≥1 g/dL en 2 semanas sugiere ferropenia absoluta.",
+        "cita": "A transferrin saturation of <20% is indicative of iron restriction, particularly in thalassaemia carriers",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Ferritina <15 = sin depósitos; >150 = ferropenia improbable; saturación <20% = restricción."
+    },
+    {
+      "id": "hema-anemias-carenciales-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada causa de déficit de B12 con la conducta que indica NICE.",
+      "pares": [
+        [
+          "Gastritis autoinmune",
+          "B12 intramuscular de por vida"
+        ],
+        [
+          "Dieta pobre en B12",
+          "Mejorar la ingesta de B12"
+        ],
+        [
+          "Óxido nitroso recreacional",
+          "Suspender el óxido nitroso"
+        ],
+        [
+          "Metformina",
+          "Revisar el fármaco causal"
+        ]
+      ],
+      "explicacion": "La causa irreversible exige IM de por vida; las reversibles se tratan corrigiendo la causa.",
+      "fuente": {
+        "ref": "nice2024",
+        "seccion": "Recomendación 1.5",
+        "respaldo": "Gastritis autoinmune: B12 IM de por vida. Déficit dietario: informar cómo mejorar la ingesta de B12 y considerar vía oral. Óxido nitroso: aconsejar dejarlo. Por fármacos: revisar si el medicamento se puede cambiar.",
+        "cita": "Offer lifelong intramuscular vitamin B12 replacement to people if:",
+        "enlace": "https://www.nice.org.uk/guidance/ng239/chapter/Recommendations"
+      },
+      "puntoClave": "Causa irreversible de déficit de B12 = IM de por vida; reversible = corregir la causa."
+    },
+    {
+      "id": "hema-anemias-carenciales-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el estudio de un hombre de 60 años con anemia ferropénica según la BSG.",
+      "pasos": [
+        "Confirmar ferropenia con ferritina",
+        "Anamnesis, orina completa y serología celíaca",
+        "Gastroscopia y colonoscopia",
+        "Si son negativas y falla el hierro: cápsula endoscópica"
+      ],
+      "explicacion": "Primero se confirma la ferropenia, luego se estudian causas simples, después tubo digestivo alto y bajo, y al final intestino delgado.",
+      "fuente": {
+        "ref": "bsg2021",
+        "seccion": "Recomendaciones 4, 7, 11 y 14",
+        "respaldo": "La ferropenia se confirma con estudios de hierro antes de investigar; el estudio inicial incluye orina, celiaquía y endoscopia alta y baja; la cápsula es el examen preferido del intestino delgado cuando la endoscopia es negativa y hay mala respuesta o recurrencia.",
+        "cita": "We recommend capsule endoscopy as the preferred test for examining the small bowel in IDA",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515119/"
+      },
+      "puntoClave": "Ferritina, luego orina y celíaca, luego endoscopia alta y baja, y al final cápsula."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "hema-anemias-carenciales-t01",
+      "frente": "¿Hb que define anemia según la OMS?",
+      "reverso": "<13 g/dL en hombres, <12 g/dL en mujeres no embarazadas y <11 g/dL en embarazadas.",
+      "ref": "bsg2021"
+    },
+    {
+      "id": "hema-anemias-carenciales-t02",
+      "frente": "¿Cuándo pedir saturación de transferrina además de ferritina?",
+      "reverso": "Si se sospecha ferritina falsamente normal por inflamación; <20% indica restricción de hierro.",
+      "ref": "bsg2021"
+    },
+    {
+      "id": "hema-anemias-carenciales-t03",
+      "frente": "¿Cuándo se difiere la colonoscopia en anemia ferropénica?",
+      "reverso": "Solo si la gastroscopia muestra un cáncer; la doble patología alta y baja ocurre en 1-10%.",
+      "ref": "bsg2021"
+    },
+    {
+      "id": "hema-anemias-carenciales-t04",
+      "frente": "¿Por qué el hierro oral va una vez al día?",
+      "reverso": "Cada dosis sube la hepcidina ~24 h y reduce la absorción de la siguiente.",
+      "ref": "bsg2021"
+    },
+    {
+      "id": "hema-anemias-carenciales-t05",
+      "frente": "¿Efectos adversos clave del hierro EV?",
+      "reverso": "Hipersensibilidad ~0,5% e hipofosfatemia, sobre todo con carboximaltosa férrica (58%). No darlo con bacteriemia activa.",
+      "ref": "bsg2021"
+    },
+    {
+      "id": "hema-anemias-carenciales-t06",
+      "frente": "¿Dosis oral mínima de B12 en malabsorción?",
+      "reverso": "Al menos 1 mg al día (NICE).",
+      "ref": "nice2024"
+    },
+    {
+      "id": "hema-anemias-carenciales-t07",
+      "frente": "¿Esquema de B12 IM con síntomas neurológicos?",
+      "reverso": "1000 µg día por medio por ~2 semanas y luego 1000 µg mensual.",
+      "ref": "bc2023"
+    },
+    {
+      "id": "hema-anemias-carenciales-t08",
+      "frente": "¿Dosis y duración del ácido fólico en déficit reversible?",
+      "reverso": "1-5 mg/día por 1 a 4 meses; indefinido si la causa es crónica.",
+      "ref": "bc2023"
+    }
+  ]
+}
