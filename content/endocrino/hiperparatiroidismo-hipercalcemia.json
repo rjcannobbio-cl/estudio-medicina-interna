@@ -21,7 +21,7 @@
   ],
   "resumen": {
     "fisiopatologia": {
-      "texto": "El hiperparatiroidismo primario (HPTP) es la secreción autónoma de PTH con calcio alto y PTH elevada o inapropiadamente normal. El HPTP esporádico se debe a un adenoma único en el 85% de los casos, a enfermedad multiglandular en cerca del 15% y a carcinoma paratiroideo en menos del 1%. El exceso de PTH afecta sobre todo el hueso cortical (tercio distal del radio), con más fracturas vertebrales y no vertebrales, y el riñón, con hipercalciuria, nefrolitiasis, nefrocalcinosis y caída de la filtración. Hoy la mayoría de los casos son asintomáticos y se detectan por una calcemia alta en exámenes de rutina. En la hipercalcemia maligna, una proporción importante se debe a PTHrP, que activa los osteoclastos sin metástasis óseas; otros mecanismos son la osteólisis local, el mieloma, el calcitriol producido por linfomas y el carcinoma paratiroideo.",
+      "texto": "El hiperparatiroidismo primario (HPTP) es la secreción autónoma de PTH con calcio alto y PTH elevada o inapropiadamente normal. El HPTP esporádico se debe a un adenoma único en el 85% de los casos, a enfermedad multiglandular en cerca del 15% y a carcinoma paratiroideo en menos del 1%. El exceso de PTH afecta sobre todo el hueso cortical (tercio distal del radio), con más fracturas vertebrales y no vertebrales, y el riñón, con hipercalciuria, nefrolitiasis, nefrocalcinosis y caída de la filtración. Hoy la mayoría de los casos son asintomáticos y se detectan por una calcemia alta en exámenes de rutina. En la hipercalcemia maligna, una proporción importante se debe a PTHrP, que activa los osteoclastos sin metástasis óseas; otros mecanismos son la osteólisis local, el mieloma, el calcitriol producido por linfomas y el carcinoma paratiroideo. El HPTP sintomático clásico se presenta con osteítis fibrosa quística, fracturas, nefrolitiasis, nefrocalcinosis o ERC. La calcemia suele mantenerse estable por años, pero la deshidratación, la inmovilización o una enfermedad intercurrente pueden precipitar alzas rápidas.",
       "esquema": [
         "Adenoma paratiroideo (85%), enfermedad multiglandular o carcinoma; o tumor productor de PTHrP o calcitriol, u osteólisis",
         "Exceso de PTH o PTHrP con activación osteoclástica y resorción ósea; o mayor absorción intestinal de calcio (calcitriol)",
@@ -45,7 +45,7 @@
     "estudio": {
       "puntos": [
         "No se recomienda la evaluación rutinaria de manifestaciones neurocognitivas, calidad de vida o cardiovasculares.",
-        "Considerar estudio genético si el paciente tiene menos de 30 años, enfermedad multiglandular, antecedente familiar de hipercalcemia o una enfermedad sindrómica.",
+        "Considerar estudio genético si el paciente tiene **menos de 30 años**, enfermedad multiglandular, antecedente familiar de hipercalcemia o una enfermedad sindrómica (NEM 1, NEM 2A, NEM 4, síndrome HPT-tumor mandibular). En NEM 1 o NEM 2 la enfermedad es multiglandular: **exploración cervical bilateral**, con la paratiroidectomía selectiva contraindicada. En el síndrome HPT-tumor mandibular, cirugía precoz por el riesgo de carcinoma.",
         "Las imágenes de localización (ecografía cervical, cintigrafía con sestamibi-Tc99m, TC 4D) no sirven para diagnosticar: se piden solo cuando ya se decidió operar."
       ],
       "tabla": {
@@ -686,6 +686,39 @@
         "enlace": "https://academic.oup.com/jcem/article/108/3/507/6916871"
       },
       "puntoClave": "Carcinoma paratiroideo con calcio ≥12 mg/dL y síntomas: partir con bisfosfonato EV o denosumab; cinacalcet si es leve."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-p05",
+      "estilo": "prueba",
+      "tanda": 2,
+      "enunciado": "Hombre de 27 años derivado por urología tras su segundo cólico renal. Calcio 11,4 mg/dL, fósforo 2,3 mg/dL y PTH 142 pg/mL. Tiene un prolactinoma tratado con cabergolina y su padre fue operado de un gastrinoma. El estudio genético confirma una mutación de MEN1. La cintigrafía con sestamibi muestra captación solo en la paratiroides inferior derecha. La conducta quirúrgica más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Paratiroidectomía selectiva de la glándula captante",
+          "explicacion": "Contraindicada en NEM 1: la enfermedad es multiglandular aunque la imagen muestre una sola glándula."
+        },
+        {
+          "texto": "Exploración cervical bilateral",
+          "explicacion": "Correcta. En NEM 1 o NEM 2 se requiere exploración bilateral porque el compromiso es multiglandular; en NEM 1, con paratiroidectomía subtotal y timectomía transcervical."
+        },
+        {
+          "texto": "Observación anual hasta los 50 años",
+          "explicacion": "Tiene criterios quirúrgicos (nefrolitiasis y edad menor de 50 años); observar no corresponde."
+        },
+        {
+          "texto": "Cinacalcet y control anual, sin cirugía",
+          "explicacion": "El cinacalcet se reserva para quien cumple criterios pero no se opera; él es candidato quirúrgico."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Estudio genético en el HPTP (cómo orienta la cirugía)",
+        "respaldo": "Si el diagnóstico es NEM 1 o NEM 2 se necesita una exploración cervical bilateral; la paratiroidectomía selectiva está contraindicada por la enfermedad multiglandular.",
+        "cita": "If the diagnosis is multiple endocrine neoplasia type 1 (MEN1) or MEN2, a bilateral neck exploration is needed",
+        "enlace": "https://academic.oup.com/jbmr/article/37/11/2293/7512381"
+      },
+      "puntoClave": "HPTP en NEM 1 o NEM 2: exploración cervical bilateral; la paratiroidectomía selectiva está contraindicada."
     }
   ],
   "ejercicios": [
@@ -893,6 +926,43 @@
         "enlace": "https://academic.oup.com/jbmr/article/37/11/2293/7512381"
       },
       "puntoClave": "HPTP: bioquímica primero, órgano blanco después, imagen solo para operar."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-e11",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "En el HPTP, la edad bajo la cual se debe considerar consejo y estudio genético es ___ años.",
+      "correcta": "30",
+      "distractores": [
+        "20",
+        "40",
+        "50"
+      ],
+      "explicacion": "Además de la edad menor de 30 años, se considera con enfermedad multiglandular, antecedente familiar de hipercalcemia, síndromes como NEM 1, NEM 2A, NEM 4 o HPT-tumor mandibular, y en adenoma atípico o carcinoma paratiroideo.",
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Genética del HPTP",
+        "respaldo": "Se debe considerar consejo y evaluación genética en pacientes con HPTP menores de 30 años, con enfermedad multiglandular, historia familiar de hipercalcemia o enfermedades sindrómicas, y en adenoma atípico o carcinoma paratiroideo.",
+        "cita": "Genetic counseling and evaluation, thus, should be considered for patients <30 years with PHPT",
+        "enlace": "https://academic.oup.com/jbmr/article/37/11/2293/7512381"
+      },
+      "puntoClave": "Estudio genético en HPTP: menores de 30 años, multiglandular, familia con hipercalcemia o síndrome (NEM)."
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-e12",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "El fenotipo sintomático clásico del HPTP incluye complicaciones esqueléticas y renales evidentes, como osteítis fibrosa quística, fracturas y nefrolitiasis.",
+      "verdadero": true,
+      "explicacion": "Verdadero. El HPTP sintomático cursa con osteítis fibrosa quística o fracturas, ERC, nefrolitiasis o nefrocalcinosis; hoy la forma más frecuente es la asintomática, detectada en exámenes de rutina.",
+      "fuente": {
+        "ref": "iwphpt2022",
+        "seccion": "Fenotipos clínicos del HPTP (2.1)",
+        "respaldo": "El HPTP sintomático se asocia a complicaciones esqueléticas y renales evidentes: osteítis fibrosa quística o fracturas, ERC, nefrolitiasis o nefrocalcinosis. El asintomático se descubre por tamizaje bioquímico.",
+        "cita": "associated with overt skeletal and renal complications that may include osteitis fibrosa cystica and/or fractures",
+        "enlace": "https://academic.oup.com/jbmr/article/37/11/2293/7512381"
+      },
+      "puntoClave": "HPTP sintomático: osteítis fibrosa quística, fracturas, litiasis, nefrocalcinosis o ERC; hoy la mayoría es asintomático."
     }
   ],
   "tarjetas": [
@@ -943,6 +1013,12 @@
       "frente": "¿Glucocorticoide en hipercalcemia por calcitriol (linfoma)?",
       "reverso": "Hidrocortisona 200-400 mg/día EV por 3-5 días o prednisona 60 mg/día por 10 días; restringir calcio dietario.",
       "ref": "es2023"
+    },
+    {
+      "id": "endo-hiperparatiroidismo-hipercalcemia-t09",
+      "frente": "¿Qué puede precipitar un alza rápida de calcemia en el HPTP?",
+      "reverso": "Depleción de volumen (deshidratación), inmovilización o una enfermedad intercurrente.",
+      "ref": "iwphpt2022"
     }
   ]
 }

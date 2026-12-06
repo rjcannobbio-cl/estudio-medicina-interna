@@ -57,6 +57,7 @@
         "Algoritmo: ciclos irregulares + hiperandrogenismo clínico, excluidas otras causas = SOP, sin ecografía ni AMH. Sin hiperandrogenismo clínico, medir andrógenos. Si solo hay ciclos irregulares o solo hiperandrogenismo, en adultas pedir ecografía (o AMH).",
         "Ciclos irregulares: de 1 a <3 años post menarquia, <21 o >45 días; desde 3 años post menarquia hasta la perimenopausia, <21 o >35 días o <8 ciclos al año; cualquier ciclo >90 días pasado el primer año; amenorrea primaria a los 15 años o >3 años después de la telarquia.",
         "Hirsutismo: Ferriman-Gallwey modificado ≥4-6 según etnia, contando solo pelos terminales. El material de la Endocrine Society usa como normal <8. Acné y alopecia de patrón femenino aislados predicen mal la hiperandrogenemia.",
+        "Con ciclos regulares puede haber disfunción ovulatoria: si hay que confirmar anovulación, medir progesterona sérica (fase lútea).",
         "Hiperandrogenismo bioquímico: testosterona total y libre (calculada o índice de andrógenos libres), idealmente por LC-MS/MS. Si son normales, considerar androstenediona y DHEA-S. Con anticonceptivo oral, suspenderlo al menos 3 meses antes de medir.",
         "MOP en adultas: ≥20 folículos por ovario en al menos un ovario (transvaginal). Con equipo antiguo o vía transabdominal: volumen ovárico ≥10 mL o ≥10 folículos por corte en cualquier ovario. El folículo dominante no entra en el cálculo del volumen.",
         "AMH: alternativa a la ecografía solo en adultas. No pedir ambas (sobrediagnóstico) ni usar la AMH como test único.",
@@ -95,6 +96,8 @@
         "Sin deseo de embarazo, para hirsutismo o ciclos irregulares: anticonceptivo oral combinado (ACO) de inicio. Todos los ACO son igual de eficaces y ≥30 µg de etinilestradiol no da ventaja. Con riesgo de TEV (obesidad, >39 años), la menor dosis eficaz (habitualmente 20 µg) y una progestina de bajo riesgo. Etinilestradiol 35 µg + ciproterona: segunda línea.",
         "Si el hirsutismo persiste tras 6 meses de ACO: agregar antiandrógeno, siempre con anticoncepción eficaz por el riesgo de subvirilización de fetos masculinos. Espironolactona 25-100 mg/día; no ciproterona ≥10 mg (meningioma) ni flutamida (hepatotoxicidad). Esperar al menos 6 meses antes de cambiar dosis o fármaco.",
         "Metformina: adultas con IMC ≥25 kg/m² por resultados antropométricos y metabólicos. Para hirsutismo y ciclos se prefiere el ACO; para indicaciones metabólicas, la metformina. No usar fármacos que bajan la insulina solo para tratar el hirsutismo. Dosis máxima 2,5 g/día en adultas.",
+        "No se puede recomendar un tipo o dosis específica de progestina, estrógeno o combinación de ACO: seguir las guías de población general. Si el ACO está contraindicado, no se acepta o no se tolera, puede considerarse metformina para los ciclos irregulares.",
+        "Adolescentes con SOP o en riesgo: puede considerarse el ACO para hirsutismo o ciclos irregulares, y metformina sola para regular los ciclos (evidencia limitada).",
         "Depilación: fotodepilación si el pelo es castaño o negro; electrólisis si es blanco o rubio. La eflornitina tópica acelera la respuesta al láser.",
         "Deseo de embarazo (infertilidad anovulatoria sin otros factores): descartar embarazo, optimizar salud preconcepcional y usar letrozol como primera línea (mejor que clomifeno en ovulación, embarazo y nacido vivo). Alternativas: clomifeno + metformina, metformina sola (menos eficaz) o gonadotrofinas. Segunda línea: gonadotrofinas con monitoreo ecográfico o cirugía ovárica laparoscópica. Tercera línea: FIV.",
         "HSC no clásica: sin glucocorticoide si es asintomática y no está embarazada. En mujeres adultas con hiperandrogenismo molesto o infertilidad se sugiere glucocorticoide, aunque para el hirsutismo el ACO con o sin antiandrógeno probablemente sea lo mejor. Con infertilidad o abortos previos: glucocorticoide que no cruce la placenta (hidrocortisona o prednisolona, nunca dexametasona)."
@@ -404,6 +407,48 @@
         "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hirsutism"
       },
       "puntoClave": "SOP con hirsutismo sin deseo de embarazo: ACO de inicio; antiandrógeno solo si persiste a los 6 meses."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-09",
+      "tanda": 2,
+      "enunciado": "Mujer de 27 años con SOP (ciclos de 60 a 90 días, sin hirsutismo molesto), IMC 31 kg/m². Tiene migraña con aura, por lo que se le contraindican los estrógenos. No busca embarazo y le preocupa la irregularidad de sus ciclos. Según la guía internacional 2023, ¿qué puede considerarse?",
+      "alternativas": [
+        { "texto": "Metformina", "explicacion": "Correcta. Si el ACO está contraindicado, no se acepta o no se tolera, puede considerarse metformina para los ciclos irregulares; además tiene IMC ≥25." },
+        { "texto": "ACO con 20 µg de etinilestradiol", "explicacion": "Bajar la dosis no elimina la contraindicación de los estrógenos." },
+        { "texto": "Letrozol en ciclos mensuales", "explicacion": "Es la inducción de ovulación de primera línea para quien busca embarazo, no para regular ciclos." },
+        { "texto": "Espironolactona en monoterapia", "explicacion": "Es un antiandrógeno para el hirsutismo, exige anticoncepción eficaz y no regula los ciclos." },
+        { "texto": "Clomifeno", "explicacion": "También es inducción de ovulación para infertilidad, no tratamiento de los ciclos irregulares." }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Recomendación 4.4.5",
+        "respaldo": "Cuando el ACO está contraindicado, no se acepta o no se tolera, puede considerarse metformina para los ciclos menstruales irregulares; para el hirsutismo pueden necesitarse otras intervenciones.",
+        "cita": "Where COCP is contraindicated, not accepted, or not tolerated, metformin may be considered for irregular menstrual cycles.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "SOP con ACO contraindicado: metformina para los ciclos irregulares."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-p07",
+      "estilo": "prueba",
+      "tanda": 2,
+      "enunciado": "Mujer de 25 años, derivada por hirsutismo (Ferriman de 12 puntos) y acné. Ciclos de 26 a 32 días. Testosterona total elevada por LC-MS/MS; TSH y prolactina normales; 17-OH progesterona matinal de fase folicular 90 ng/dL. Ecografía transvaginal: 12 y 14 folículos por ovario, volúmenes de 7 y 8 mL. No usa anticonceptivos. ¿Qué examen permite definir si cumple criterios de SOP?",
+      "alternativas": [
+        { "texto": "AMH sérica", "explicacion": "Ya tiene ecografía sin MOP; AMH y ecografía no deben usarse ambas para definir MOP (sobrediagnóstico)." },
+        { "texto": "Progesterona sérica en fase lútea", "explicacion": "Correcta. Tiene hiperandrogenismo, pero sin MOP. Con ciclos regulares puede haber anovulación; si hay que confirmarla, se mide la progesterona sérica." },
+        { "texto": "Test de ACTH con 17-OH progesterona", "explicacion": "Una 17-OH progesterona basal <200 ng/dL descarta la HSC no clásica sin necesidad de estímulo." },
+        { "texto": "PTGO de 75 g", "explicacion": "Se pide a toda mujer con SOP ya diagnosticado; no sirve para definir los criterios." }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Recomendación 1.1.5",
+        "respaldo": "La disfunción ovulatoria puede ocurrir aun con ciclos regulares; si se necesita confirmar anovulación, se puede medir la progesterona sérica.",
+        "cita": "can still occur with regular cycles, and if anovulation needs to be confirmed, serum progesterone levels can be measured",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "Hiperandrogenismo con ciclos regulares y sin MOP: confirmar anovulación con progesterona sérica."
     }
   ],
   "ejercicios": [
@@ -574,6 +619,38 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
       },
       "puntoClave": "Infertilidad en SOP: estilo de vida, letrozol, gonadotrofinas y luego FIV."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-e11",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "La guía internacional 2023 recomienda preferir un ACO con progestina antiandrogénica, como drospirenona o dienogest, en el SOP.",
+      "verdadero": false,
+      "explicacion": "Falso: no se puede recomendar un tipo o dosis específica de progestina, estrógeno o combinación; se siguen las guías de población general y se prefieren dosis bajas de etinilestradiol.",
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Recomendación 4.2.4",
+        "respaldo": "Al prescribir ACO en adultas y adolescentes con SOP deben seguirse las guías de población general, porque actualmente no pueden recomendarse tipos o dosis específicas de progestinas, estrógenos o combinaciones.",
+        "cita": "specific types or doses of progestins, oestrogens, or combinations of COCP cannot currently be recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "SOP: ningún ACO ni progestina es preferido; dosis baja de etinilestradiol."
+    },
+    {
+      "id": "endo-sop-hiperandrogenismo-e12",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "En adolescentes con diagnóstico de SOP o en riesgo, el ACO puede considerarse para el hirsutismo o los ciclos irregulares.",
+      "verdadero": true,
+      "explicacion": "Verdadero: la guía 2023 permite considerar el ACO en adolescentes en riesgo o con diagnóstico claro de SOP para hirsutismo y/o ciclos irregulares.",
+      "fuente": {
+        "ref": "teede2023",
+        "seccion": "Recomendación 4.2.2",
+        "respaldo": "El ACO puede considerarse en adolescentes en riesgo o con diagnóstico claro de SOP para manejar el hirsutismo y/o los ciclos irregulares.",
+        "cita": "could be considered in adolescents at risk or with a clear diagnosis of PCOS for management of hirsutism",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10505534/"
+      },
+      "puntoClave": "Adolescente con SOP o en riesgo: el ACO es una opción para hirsutismo y ciclos."
     }
   ],
   "tarjetas": [
@@ -584,6 +661,7 @@
     { "id": "endo-sop-hiperandrogenismo-t05", "frente": "¿Por qué no se usa flutamida para el hirsutismo?", "reverso": "Por su potencial hepatotoxicidad; la Endocrine Society recomienda no usarla.", "ref": "es2018hirs" },
     { "id": "endo-sop-hiperandrogenismo-t06", "frente": "¿Metformina en SOP: en quién se considera?", "reverso": "Adultas con IMC ≥25 kg/m², por resultados antropométricos y metabólicos. Dosis máxima 2,5 g/día.", "ref": "teede2023" },
     { "id": "endo-sop-hiperandrogenismo-t07", "frente": "¿Cada cuánto se controla la presión arterial en el SOP?", "reverso": "Una vez al año, y además al planificar embarazo o tratamiento de fertilidad.", "ref": "teede2023" },
-    { "id": "endo-sop-hiperandrogenismo-t08", "frente": "¿Cómo se hace el test de cosintropina para HSC?", "reverso": "0,25 mg EV de cosintropina; 17-OHP y cortisol basal y a los 60 minutos.", "ref": "es2018cah" }
+    { "id": "endo-sop-hiperandrogenismo-t08", "frente": "¿Cómo se hace el test de cosintropina para HSC?", "reverso": "0,25 mg EV de cosintropina; 17-OHP y cortisol basal y a los 60 minutos.", "ref": "es2018cah" },
+    { "id": "endo-sop-hiperandrogenismo-t09", "frente": "¿Opción para ciclos irregulares en SOP si el ACO está contraindicado?", "reverso": "Metformina (guía internacional 2023).", "ref": "teede2023" }
   ]
 }

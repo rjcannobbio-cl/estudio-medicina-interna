@@ -18,6 +18,14 @@ const SOLO = argSolo ? argSolo.slice(7).split(',') : null;
 // --sin=endocrino/dislipidemia,endocrino/obesidad deja fuera temas sueltos aún en revisión.
 const argSin = process.argv.find(a => a.startsWith('--sin='));
 const SIN = argSin ? argSin.slice(6).split(',').map(s => s.replace(/\.json$/, '')) : [];
+// Contenido agregado a un tema ya publicado lleva "tanda": 2, 3…; la app lo pone en lecciones nuevas al final.
+function tandasDe(t) {
+  const items = (t.preguntas || []).concat(t.ejercicios || []);
+  const cuenta = {};
+  for (const it of items) if (it.tanda) cuenta[it.tanda] = (cuenta[it.tanda] || 0) + 1;
+  const claves = Object.keys(cuenta).map(Number).sort((a, b) => a - b);
+  return claves.length ? { tandas: claves.map(k => cuenta[k]) } : {};
+}
 const conPrueba = process.argv.includes('--prueba'); // incluye content/_prueba (solo para probar en local)
 
 const errores = [];
@@ -97,6 +105,9 @@ for (const esp of readdirSync(dirContenido).sort((a, b) => (ORDEN_ESP.indexOf(a)
       if (!/^https?:\/\//.test(fu.enlace || '')) err(`${id}: cita sin enlace`);
       if (/:~:text=/.test(fu.enlace || '')) err(`${id}: el enlace no debe traer #:~:text= (lo arma la app)`);
     }
+    for (const it of (t.preguntas || []).concat(t.ejercicios || [])) {
+      if (it.tanda !== undefined && !(Number.isInteger(it.tanda) && it.tanda >= 2)) err(`${it.id}: "tanda" debe ser un entero ≥2`);
+    }
     for (const e of t.ejercicios || []) {
       const id = e.id || '(ejercicio sin id)';
       if (!e.id) err('ejercicio sin id');
@@ -134,7 +145,8 @@ for (const esp of readdirSync(dirContenido).sort((a, b) => (ORDEN_ESP.indexOf(a)
       archivo: ruta,
       nPreguntas: (t.preguntas || []).length,
       nEjercicios: (t.ejercicios || []).length,
-      nPrueba: (t.preguntas || []).filter(p => p.estilo === 'prueba').length,
+      nPrueba: (t.preguntas || []).filter(p => p.estilo === 'prueba' && !p.tanda).length,
+      ...tandasDe(t),
       nTarjetas: (t.tarjetas || []).length,
       ids: (t.preguntas || []).map(p => p.id).concat((t.ejercicios || []).map(e => e.id))
     });

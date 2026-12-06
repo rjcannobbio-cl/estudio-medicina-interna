@@ -1,0 +1,830 @@
+{
+  "id": "endo-neoplasias-endocrinas-multiples",
+  "especialidad": "Endocrinología",
+  "tema": "Neoplasias endocrinas múltiples",
+  "orden": 24,
+  "fuentes": [
+    {
+      "id": "thakker2012",
+      "sociedad": "Endocrine Society",
+      "guia": "Clinical practice guidelines for multiple endocrine neoplasia type 1 (MEN1) (Thakker et al., J Clin Endocrinol Metab 2012;97(9):2990-3011). La revista bloquea la lectura automática: se usa el resumen",
+      "anio": 2012,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22723327/"
+    },
+    {
+      "id": "brandi2021",
+      "sociedad": "Endocrine Society (Endocrine Reviews; revisión de autores de la guía 2012)",
+      "guia": "Multiple Endocrine Neoplasia Type 1: Latest Insights (Brandi et al., Endocr Rev 2021;42(2):133-170)",
+      "anio": 2021,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958143/"
+    },
+    {
+      "id": "ata2015cmt",
+      "sociedad": "ATA",
+      "guia": "Revised American Thyroid Association Guidelines for the Management of Medullary Thyroid Carcinoma (Wells et al., Thyroid 2015;25(6):567-610)",
+      "anio": 2015,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "Las neoplasias endocrinas múltiples son síndromes hereditarios autosómicos dominantes: cada familiar de primer grado tiene 50% de riesgo. La NEM 1 se debe a mutaciones germinales del gen supresor tumoral MEN1 (11q13), que codifica la menina; cada tumor aparece tras la pérdida del segundo alelo en el tejido, y produce tumores paratiroideos, duodenopancreáticos e hipofisarios, más numerosos, grandes y agresivos que los esporádicos. La NEM 2 se debe a mutaciones germinales del protooncogén RET (10q11.2), un receptor de membrana de la familia tirosina quinasa expresado en tejidos derivados de la cresta neural. Las células C parafoliculares derivan de la cresta neural, por lo que el carcinoma medular de tiroides (CMT) es la manifestación casi constante de la NEM 2, y suele ser multicéntrico y bilateral en la forma hereditaria. El codón mutado determina la agresividad del CMT y la penetrancia del feocromocitoma y del hiperparatiroidismo.",
+      "esquema": [
+        "Mutación germinal: MEN1 (supresor tumoral, menina) o RET (tirosina quinasa)",
+        "Pérdida del segundo alelo de MEN1 en cada tejido, o RET alterado en células de la cresta neural",
+        "NEM 1: paratiroides, páncreas-duodeno e hipófisis. NEM 2: CMT casi constante, feocromocitoma e hiperparatiroidismo según el codón"
+      ],
+      "fuente": [
+        "thakker2012",
+        "brandi2021",
+        "ata2015cmt"
+      ],
+      "seccion": "Thakker 2012 resumen; Brandi 2021 Introducción; ATA 2015 secciones A, B y C (antecedentes y RET)"
+    },
+    "diagnostico": {
+      "puntos": [
+        "NEM 1, diagnóstico clínico: 2 o más de los 3 tumores principales (hiperparatiroidismo primario, adenoma hipofisario anterior, tumor neuroendocrino duodenopancreático). Familiar: 1 tumor asociado más un familiar de primer grado con NEM 1. Genético: mutación germinal de MEN1, aun sin síntomas.",
+        "NEM 1, otros tumores: neuroendocrinos tímicos y bronquiales, gástricos tipo 2, corticosuprarrenales, angiofibromas faciales, colagenomas, lipomas y meningiomas; mayor riesgo de cáncer de mama en mujeres.",
+        "En NEM 1 el hiperparatiroidismo primario es la manifestación más precoz y es multiglandular. El gastrinoma (~30%) es el tumor duodenopancreático funcionante más frecuente, pequeño y en la submucosa duodenal; el insulinoma ocurre en 10-15% y los no funcionantes en ~50%. En la hipófisis, el prolactinoma es el adenoma funcionante más frecuente; Brandi 2021 describe que, con el tamizaje, los no funcionantes son la mayoría.",
+        "Ofrecer estudio genético de MEN1 a: caso índice con 2 o más tumores; familiares de primer grado de un portador (asintomáticos, idealmente antes de los 5 años, o con algún tumor); hiperparatiroidismo multiglandular o adenoma paratiroideo antes de los 30 años; gastrinoma o tumores insulares múltiples a cualquier edad.",
+        "En 10-30% de los cuadros clínicos de NEM 1 no se encuentra mutación de MEN1 (fenocopias). Mutaciones de CDKN1B definen la NEM 4.",
+        "NEM 2A (95% de las NEM 2), cuatro variantes: clásica (CMT con feocromocitoma, hiperparatiroidismo o ambos), con amiloidosis liquenoide cutánea (casi siempre codón 634), con enfermedad de Hirschsprung (exón 10) y CMT familiar (sin feocromocitoma ni hiperparatiroidismo).",
+        "NEM 2B: ~95% con RET M918T y <5% con A883F; 75% son mutaciones de novo. CMT en la infancia, muy agresivo; feocromocitoma en ~50%; hábito marfanoide, neuromas mucosos, nervios corneales prominentes y ganglioneuromatosis del tubo digestivo.",
+        "Categorías de riesgo de CMT (ATA 2015): riesgo máximo (HST) M918T; alto (H) C634 y A883F; moderado (MOD) el resto de los codones.",
+        "Estudio de RET germinal: todo CMT aparentemente esporádico, familiares de primer grado de un CMT hereditario, niños con fenotipo de NEM 2B, amiloidosis liquenoide cutánea y Hirschsprung con mutación del exón 10."
+      ],
+      "fuente": [
+        "brandi2021",
+        "ata2015cmt"
+      ],
+      "seccion": "Brandi 2021: Novel insights into the genetics; Clinical course; Diagnosis and therapy. ATA 2015: recomendaciones 1, 2, 5, 6 y 7 y secciones C-2"
+    },
+    "estudio": {
+      "puntos": [
+        "CMT con diagnóstico citológico o histológico: examen físico, calcitonina y CEA, RET germinal y ecografía cervical; si el CMT es hereditario, descartar feocromocitoma e hiperparatiroidismo antes de operar.",
+        "Con calcitonina >500 pg/mL o enfermedad cervical extensa: TC de cuello y tórax, TC hepática trifásica o RM hepática, RM axial y cintigrama óseo. No se recomienda PET-CT con FDG ni con F-DOPA para buscar metástasis.",
+        "Feocromocitoma: metanefrinas libres plasmáticas o metanefrinas fraccionadas en orina de 24 h; TC o RM suprarrenal solo si la bioquímica es positiva.",
+        "Hiperparatiroidismo en NEM 2: calcio corregido por albúmina o iónico, con o sin PTH.",
+        "Tumores pancreáticos no funcionantes en NEM 1: la RM es la imagen preferida (menos radiación y mayor sensibilidad que la TC); la ecoendoscopia es la más sensible. Los marcadores tumorales anuales ya no se recomiendan para detectarlos."
+      ],
+      "tabla": {
+        "columnas": [
+          "Situación",
+          "Qué pedir"
+        ],
+        "filas": [
+          [
+            "Sospecha de NEM 1 (2 tumores, HPT antes de 30 años, gastrinoma)",
+            "Estudio genético de MEN1"
+          ],
+          [
+            "CMT recién diagnosticado",
+            "Calcitonina, CEA, RET germinal y ecografía cervical"
+          ],
+          [
+            "NEM 2 antes de cualquier procedimiento o embarazo",
+            "Metanefrinas libres plasmáticas o urinarias fraccionadas"
+          ],
+          [
+            "Metanefrinas elevadas",
+            "TC o RM de suprarrenales"
+          ],
+          [
+            "CMT con calcitonina >500 pg/mL",
+            "TC de cuello y tórax, imagen hepática, RM axial y cintigrama óseo"
+          ],
+          [
+            "Vigilancia pancreática en NEM 1",
+            "RM; ecoendoscopia si se necesita más sensibilidad"
+          ]
+        ]
+      },
+      "fuente": [
+        "ata2015cmt",
+        "brandi2021"
+      ],
+      "seccion": "ATA 2015 recomendaciones 21, 22, 23, 37 y 38 y sección sobre hiperparatiroidismo; Brandi 2021 sección de tumores neuroendocrinos no funcionantes"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Hiperparatiroidismo en NEM 1: la cirugía no debe postergarse, porque el daño óseo es mayor que en el esporádico. Paratiroidectomía subtotal (3 a 3,5 glándulas) con exploración bilateral, porque las imágenes no permiten una exploración unilateral, más timectomía transcervical (menos recurrencia y menos riesgo de tumor tímico). La paratiroidectomía total con autotrasplante arriesga hipoparatiroidismo.",
+        "Gastrinoma en NEM 1: inhibidores de la bomba de protones para la úlcera péptica en la mayoría; la cirugía es controvertida. Se sugiere serología de Helicobacter pylori y erradicar si hay infección activa.",
+        "Insulinoma en NEM 1: la cirugía lo cura y evita la hipoglicemia grave.",
+        "Hipófisis en NEM 1: mismas indicaciones que en los tumores esporádicos; el prolactinoma se trata con agonistas dopaminérgicos y los secretores de GH o ACTH, con cirugía.",
+        "Tiroidectomía profiláctica en portadores de RET: ATA-HST (M918T) en el primer año de vida; ATA-H (C634, A883F) a los 5 años o antes si sube la calcitonina; ATA-MOD según el alza de calcitonina, con controles desde los 5 años.",
+        "CMT sin metástasis ganglionares ni a distancia: tiroidectomía total con disección del compartimento central (nivel VI). Si hay ganglios laterales comprometidos, agregar la disección de esos compartimentos. El radioyodo no está indicado.",
+        "Feocromocitoma: descartarlo antes de cualquier procedimiento en NEM 2 y, si coexiste, extirparlo antes de la cirugía del CMT o del hiperparatiroidismo. Tras la preparación preoperatoria, suprarrenalectomía laparoscópica o retroperitoneoscópica; la subtotal con preservación de corteza es una alternativa.",
+        "Hiperparatiroidismo en NEM 2A: resecar solo las glándulas visiblemente aumentadas (a diferencia de la NEM 1).",
+        "CMT avanzado y progresivo: inhibidores de tirosina quinasa como vandetanib o cabozantinib."
+      ],
+      "algoritmo": [
+        {
+          "paso": "CMT: calcitonina, CEA, RET germinal y ecografía cervical"
+        },
+        {
+          "si": "RET germinal positivo o resultado pendiente",
+          "entonces": "Medir metanefrinas antes de operar",
+          "sino": "Tiroidectomía total con disección central"
+        },
+        {
+          "si": "Feocromocitoma presente",
+          "entonces": "Preparación y suprarrenalectomía laparoscópica primero",
+          "sino": "Tiroidectomía total con disección central (nivel VI)"
+        },
+        {
+          "paso": "Portadores de RET sin CMT clínico: tiroidectomía según categoría (HST antes del año, H a los 5 años, MOD según calcitonina)"
+        },
+        {
+          "paso": "NEM 1 con hiperparatiroidismo: paratiroidectomía subtotal con timectomía transcervical"
+        }
+      ],
+      "fuente": [
+        "brandi2021",
+        "ata2015cmt"
+      ],
+      "seccion": "Brandi 2021: Primary hyperparathyroidism, Surgical management, DP-NETs, Pituitary tumors. ATA 2015 recomendaciones 24, 26, 34-40, 51 y 65 y sección sobre hiperparatiroidismo"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Portadores de MEN1: pesquisa bioquímica y de imágenes de por vida desde los 5 años, ya que el diagnóstico precoz mejora la sobrevida. Tamizaje de cáncer de mama desde cerca de los 40 años.",
+        "Mortalidad de la NEM 1: los tumores neuroendocrinos duodenopancreáticos y tímicos explican ~70% de las muertes.",
+        "Tamizaje de feocromocitoma desde los 11 años en ATA-HST y ATA-H, y desde los 16 en ATA-MOD; el de hiperparatiroidismo, en las mismas edades en ATA-H y ATA-MOD.",
+        "Descartar feocromocitoma en mujeres con NEM 2 que planean embarazo o están embarazadas; si aparece, resecarlo de preferencia antes del tercer trimestre.",
+        "Tras la tiroidectomía por CMT: calcitonina y CEA a los 3 meses; si son normales, cada 6 meses por un año y luego anual. Con marcadores detectables, medirlos al menos cada 6 meses para calcular su tiempo de duplicación.",
+        "Sin glándulas suprarrenales: reemplazo de glucocorticoide y mineralocorticoide, educación sobre crisis suprarrenal e identificación (brazalete).",
+        "Familias con NEM 2 clínica sin mutación de RET: tamizaje convencional de CMT, feocromocitoma e hiperparatiroidismo cada 1-3 años."
+      ],
+      "fuente": [
+        "brandi2021",
+        "ata2015cmt"
+      ],
+      "seccion": "Brandi 2021: Clinical course, Children and adolescents, Mortality. ATA 2015 recomendaciones 9, 37, 38, 41, 42, 46 y 49"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-01",
+      "enunciado": "¿Qué se requiere para el diagnóstico clínico de neoplasia endocrina múltiple tipo 1?",
+      "alternativas": [
+        {
+          "texto": "Un tumor asociado más un familiar de primer grado con diagnóstico clínico de NEM 1",
+          "explicacion": "Ese es el criterio de diagnóstico familiar, no el clínico."
+        },
+        {
+          "texto": "Mutación germinal de MEN1 en una persona sin síntomas",
+          "explicacion": "Ese es el diagnóstico genético."
+        },
+        {
+          "texto": "Hiperparatiroidismo primario antes de los 50 años",
+          "explicacion": "Un solo tumor no basta; antes de los 30 años es indicación de estudio genético."
+        },
+        {
+          "texto": "Carcinoma medular de tiroides y feocromocitoma",
+          "explicacion": "Esa combinación corresponde a NEM 2."
+        },
+        {
+          "texto": "Dos o más tumores principales (paratiroides, hipófisis, duodenopáncreas)",
+          "explicacion": "Correcta. Es el criterio clínico."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "brandi2021",
+        "seccion": "Clinical Course of Genetically Positive and Negative MEN1 Patients",
+        "respaldo": "La NEM 1 se diagnostica por criterios clínicos (2 o más tumores asociados), familiares (1 tumor y un familiar de primer grado con NEM 1) o genéticos (mutación germinal de MEN1).",
+        "cita": "for a clinical diagnosis patients should have 2 or more MEN1-associated tumors",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958143/"
+      },
+      "puntoClave": "NEM 1 clínica: 2 o más de paratiroides, hipófisis y duodenopáncreas."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-02",
+      "enunciado": "¿En cuál de estos pacientes, sin antecedentes familiares conocidos, corresponde ofrecer estudio genético de MEN1?",
+      "alternativas": [
+        {
+          "texto": "Mujer de 65 años con un adenoma paratiroideo único",
+          "explicacion": "El adenoma paratiroideo indica estudio solo antes de los 30 años."
+        },
+        {
+          "texto": "Hombre de 52 años con un gastrinoma",
+          "explicacion": "Correcta. El gastrinoma es indicación a cualquier edad."
+        },
+        {
+          "texto": "Mujer de 40 años con un carcinoma papilar de tiroides",
+          "explicacion": "No es un tumor del espectro de la NEM 1."
+        },
+        {
+          "texto": "Mujer de 70 años con un incidentaloma suprarrenal no funcionante",
+          "explicacion": "Un tumor suprarrenal aislado a esa edad no está entre las indicaciones."
+        },
+        {
+          "texto": "Hombre de 58 años con un feocromocitoma",
+          "explicacion": "El feocromocitoma orienta a estudiar otros genes, como RET o SDHx."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "brandi2021",
+        "seccion": "Novel Insights Into the Genetics of MEN1",
+        "respaldo": "La guía recomienda ofrecer estudio genético al caso índice con NEM 1 clínica, a familiares de primer grado de un portador y a pacientes con enfermedad paratiroidea multiglandular o adenoma antes de los 30 años, o con gastrinoma o tumores insulares múltiples a cualquier edad.",
+        "cita": "multigland parathyroid disease or parathyroid adenomas before age 30 years, and gastrinoma or multiple pancreatic islet tumors at any age",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958143/"
+      },
+      "puntoClave": "Estudio de MEN1: HPT multiglandular o antes de 30 años, y gastrinoma a cualquier edad."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-03",
+      "enunciado": "Mujer de 30 años con NEM 1 conocida consulta por amenorrea y galactorrea. Prolactina elevada y microadenoma hipofisario de 7 mm, sin compromiso visual. ¿Cuál es el tratamiento inicial?",
+      "alternativas": [
+        {
+          "texto": "Cirugía transesfenoidal de entrada, por tratarse de una NEM 1",
+          "explicacion": "Las indicaciones quirúrgicas son las mismas que en los tumores esporádicos."
+        },
+        {
+          "texto": "Radioterapia hipofisaria",
+          "explicacion": "No es tratamiento inicial del prolactinoma."
+        },
+        {
+          "texto": "Agonista dopaminérgico, como en el prolactinoma esporádico",
+          "explicacion": "Correcta. La cirugía se reserva para intolerancia o respuesta incompleta."
+        },
+        {
+          "texto": "Análogo de somatostatina",
+          "explicacion": "Se usa en acromegalia y tumores neuroendocrinos, no en el prolactinoma."
+        },
+        {
+          "texto": "Observar hasta resolver primero el hiperparatiroidismo",
+          "explicacion": "Un prolactinoma sintomático se trata; la secuencia por órgano no lo impide."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "brandi2021",
+        "seccion": "Surgical management: pituitary tumors",
+        "respaldo": "En NEM 1 las indicaciones de cirugía hipofisaria son las mismas que en los tumores no sindrómicos. Los prolactinomas se tratan con agonistas dopaminérgicos y la cirugía queda para efectos adversos o respuesta incompleta.",
+        "cita": "Prolactinomas are usually treated with dopamine agonists, with surgery reserved for patients in whom side effects limit",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958143/"
+      },
+      "puntoClave": "Prolactinoma en NEM 1: agonista dopaminérgico, igual que el esporádico."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-04",
+      "enunciado": "En la NEM 1, ¿cuál es el tumor neuroendocrino duodenopancreático funcionante más frecuente y dónde suele ubicarse?",
+      "alternativas": [
+        {
+          "texto": "Gastrinoma, en la submucosa del duodeno",
+          "explicacion": "Correcta. Ocurre en ~30% de los pacientes y suele ser pequeño."
+        },
+        {
+          "texto": "Insulinoma, en la cola del páncreas",
+          "explicacion": "Es el segundo funcionante en frecuencia (10-15%)."
+        },
+        {
+          "texto": "Glucagonoma, en el cuerpo del páncreas",
+          "explicacion": "Es raro en la NEM 1."
+        },
+        {
+          "texto": "VIPoma, en la cabeza del páncreas",
+          "explicacion": "Es raro en la NEM 1."
+        },
+        {
+          "texto": "Gastrinoma grande y único en la cabeza del páncreas",
+          "explicacion": "En la NEM 1 los gastrinomas suelen ser pequeños y duodenales."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "brandi2021",
+        "seccion": "Duodenopancreatic neuroendocrine tumors",
+        "respaldo": "El gastrinoma es el tumor duodenopancreático funcionante más frecuente en la NEM 1 (~30%); suele ser pequeño y estar en la submucosa duodenal. Los inhibidores de la bomba de protones controlan la úlcera en la mayoría.",
+        "cita": "This is particularly challenging in gastrinoma, the most frequently occurring functioning DP-NET in MEN1.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958143/"
+      },
+      "puntoClave": "NEM 1: el gastrinoma es el funcionante más común, pequeño y duodenal."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-05",
+      "enunciado": "¿Cuál es la principal causa de muerte en los pacientes con NEM 1?",
+      "alternativas": [
+        {
+          "texto": "Hipercalcemia grave por hiperparatiroidismo primario multiglandular",
+          "explicacion": "El hiperparatiroidismo es la manifestación más frecuente, pero no la que más mata."
+        },
+        {
+          "texto": "Macroadenomas hipofisarios con compresión del quiasma",
+          "explicacion": "Generan morbilidad, pero no son la principal causa de muerte."
+        },
+        {
+          "texto": "Carcinoma medular de tiroides",
+          "explicacion": "Es propio de la NEM 2."
+        },
+        {
+          "texto": "Tumores neuroendocrinos duodenopancreáticos y tímicos",
+          "explicacion": "Correcta. Explican cerca del 70% de las muertes."
+        },
+        {
+          "texto": "Feocromocitoma",
+          "explicacion": "Es propio de la NEM 2 y muy raro en la NEM 1."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "brandi2021",
+        "seccion": "Mortality",
+        "respaldo": "La NEM 1 tiene mayor mortalidad que la población general, y los tumores neuroendocrinos duodenopancreáticos y tímicos son la causa principal (70%) de muerte.",
+        "cita": "with DP-NETs and thymic NETs representing the main cause (70%) of death",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958143/"
+      },
+      "puntoClave": "NEM 1: mueren sobre todo por tumores neuroendocrinos duodenopancreáticos y tímicos."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-06",
+      "enunciado": "Niño de 3 años, hijo de madre con NEM 2A, es portador de la mutación RET C634. Calcitonina normal para la edad y ecografía cervical normal. Según la ATA 2015, ¿cuándo se indica la tiroidectomía?",
+      "alternativas": [
+        {
+          "texto": "En el primer año de vida",
+          "explicacion": "Ese plazo es para la categoría de riesgo máximo (M918T)."
+        },
+        {
+          "texto": "Cuando aparezca un nódulo palpable",
+          "explicacion": "La tiroidectomía es profiláctica; esperar un nódulo significa operar un CMT ya establecido."
+        },
+        {
+          "texto": "A los 16 años, junto al tamizaje de feocromocitoma",
+          "explicacion": "16 años es la edad de inicio del tamizaje de feocromocitoma en riesgo moderado."
+        },
+        {
+          "texto": "Solo si la calcitonina supera 500 pg/mL",
+          "explicacion": "Ese valor indica estudio de extensión en un CMT ya diagnosticado."
+        },
+        {
+          "texto": "A los 5 años, o antes si sube la calcitonina",
+          "explicacion": "Correcta. C634 pertenece a la categoría de riesgo alto (ATA-H)."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "Recomendación 35",
+        "respaldo": "Los niños en la categoría ATA-H deben operarse a los 5 años, o antes si se detecta calcitonina elevada; la disección central se agrega si la calcitonina supera 40 pg/mL o hay ganglios.",
+        "cita": "should have a thyroidectomy performed at age 5 years, or earlier based on the detection of elevated serum Ctn levels",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "RET C634 (ATA-H): tiroidectomía a los 5 años o antes si sube la calcitonina."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-07",
+      "enunciado": "¿Qué hallazgo orienta a NEM 2B más que a NEM 2A?",
+      "alternativas": [
+        {
+          "texto": "Hiperparatiroidismo primario",
+          "explicacion": "Es propio de la NEM 2A; en la NEM 2B no se tamiza."
+        },
+        {
+          "texto": "Amiloidosis liquenoide cutánea interescapular",
+          "explicacion": "Es una variante de NEM 2A, casi siempre con el codón 634."
+        },
+        {
+          "texto": "Ganglioneuromatosis del tubo digestivo y hábito marfanoide",
+          "explicacion": "Correcta. Son parte del fenotipo de la NEM 2B, junto con neuromas mucosos y nervios corneales prominentes."
+        },
+        {
+          "texto": "Enfermedad de Hirschsprung con mutación del exón 10",
+          "explicacion": "Es una variante de NEM 2A."
+        },
+        {
+          "texto": "Feocromocitoma bilateral",
+          "explicacion": "Ocurre en ambas formas."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "C-2-2: MEN2B",
+        "respaldo": "Cerca de 50% de los pacientes con NEM 2B desarrolla feocromocitoma, y tienen un aspecto característico: alteraciones oculares, hábito marfanoide y otras malformaciones esqueléticas, y ganglioneuromatosis difusa del tubo aerodigestivo.",
+        "cita": "and a generalized ganglioneuromatosis throughout the aerodigestive tract",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "NEM 2B: hábito marfanoide, neuromas mucosos y ganglioneuromatosis digestiva; sin hiperparatiroidismo."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-08",
+      "enunciado": "Niña portadora de RET C634 (categoría ATA-H), tiroidectomizada a los 5 años. ¿Desde qué edad corresponde tamizar feocromocitoma e hiperparatiroidismo?",
+      "alternativas": [
+        {
+          "texto": "Desde los 11 años",
+          "explicacion": "Correcta. En ATA-H y ATA-HST el tamizaje de feocromocitoma empieza a los 11 años, y el de hiperparatiroidismo, en ATA-H, a la misma edad."
+        },
+        {
+          "texto": "Desde los 16 años",
+          "explicacion": "Esa es la edad para la categoría de riesgo moderado."
+        },
+        {
+          "texto": "Desde los 5 años, junto con la tiroidectomía",
+          "explicacion": "A esa edad se decide la tiroidectomía en ATA-H, no el tamizaje de feocromocitoma."
+        },
+        {
+          "texto": "Desde los 30 años",
+          "explicacion": "Se han descrito feocromocitomas desde los 8 años en ATA-H."
+        },
+        {
+          "texto": "No corresponde tamizar en la categoría ATA-H",
+          "explicacion": "El codón 634 tiene alta penetrancia de feocromocitoma."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "Recomendaciones 37 y 42",
+        "respaldo": "El tamizaje de feocromocitoma debe empezar a los 11 años en ATA-H y ATA-HST y a los 16 en ATA-MOD, con metanefrinas plasmáticas o urinarias. El de hiperparatiroidismo se hace al mismo tiempo en ATA-H y ATA-MOD.",
+        "cita": "Screening for PHEO should begin by age 11 years for children in the ATA-H and ATA-HST categories",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "Tamizaje de feocromocitoma: 11 años en ATA-HST y ATA-H; 16 años en ATA-MOD."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-p01",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 34 años derivado por el cirujano de cabeza y cuello: nódulo tiroideo de 2,2 cm con PAAF compatible con carcinoma medular y calcitonina de 850 pg/mL. Refiere cefalea y palpitaciones episódicas; su padre murió de forma súbita durante una cirugía. Presión arterial 150/95 mmHg. El estudio de RET está en curso. Antes de la tiroidectomía, el examen que corresponde solicitar es:",
+      "alternativas": [
+        {
+          "texto": "TC de suprarrenales",
+          "explicacion": "Incorrecta. La imagen suprarrenal se pide si la bioquímica es positiva, no antes."
+        },
+        {
+          "texto": "PET-CT con FDG",
+          "explicacion": "Incorrecta. La ATA no lo recomienda para buscar metástasis del CMT ni sirve para descartar un feocromocitoma."
+        },
+        {
+          "texto": "Cintigrama tiroideo con tecnecio",
+          "explicacion": "Incorrecta. No aporta al manejo de un CMT ya diagnosticado."
+        },
+        {
+          "texto": "Metanefrinas libres plasmáticas",
+          "explicacion": "Correcta. Hay que descartar un feocromocitoma antes de la tiroidectomía; sin diagnóstico, puede causar morbilidad grave e incluso la muerte durante la cirugía."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "Sección P: Manejo del feocromocitoma en NEM 2A y 2B",
+        "respaldo": "En el CMT hereditario es crítico descartar un feocromocitoma antes de la tiroidectomía midiendo metanefrinas libres plasmáticas o fraccionadas urinarias, o ambas. Si no se sabe aún si el CMT es esporádico o familiar y el RET demora, se debe descartar igual antes de operar.",
+        "cita": "exclude the presence of a PHEO prior to thyroidectomy by measuring free plasma or fractionated urinary metanephrines, or both",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "CMT con RET positivo o pendiente: metanefrinas antes de la tiroidectomía."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 31 años con NEM 2A (RET C634). La ecografía muestra un nódulo tiroideo de 1,8 cm con calcitonina de 420 pg/mL. Normetanefrina plasmática 5 veces sobre el límite superior y TC con nódulo suprarrenal derecho de 3 cm. Calcio y PTH normales. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Tiroidectomía total primero y suprarrenalectomía después",
+          "explicacion": "Incorrecta. Operar el CMT con un feocromocitoma no tratado expone a crisis catecolaminérgica."
+        },
+        {
+          "texto": "Alfabloqueo y suprarrenalectomía laparoscópica, y luego tiroidectomía",
+          "explicacion": "Correcta. Si coexisten, el feocromocitoma se extirpa antes de la cirugía del CMT."
+        },
+        {
+          "texto": "Tiroidectomía y suprarrenalectomía en el mismo acto, sin preparación",
+          "explicacion": "Incorrecta. El feocromocitoma requiere preparación preoperatoria y se reseca primero."
+        },
+        {
+          "texto": "Betabloqueo y tiroidectomía total, controlando el feocromocitoma",
+          "explicacion": "Incorrecta. No se posterga el feocromocitoma, y el betabloqueo sin alfabloqueo previo está contraindicado."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "Recomendaciones 39 y 40",
+        "respaldo": "Si coexisten, el feocromocitoma debe extirparse antes de la cirugía del CMT o del hiperparatiroidismo, por vía laparoscópica o retroperitoneoscópica tras la preparación preoperatoria adecuada.",
+        "cita": "If they coexist, a PHEO should be removed prior to surgery for either MTC or HPTH.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "NEM 2 con feocromocitoma y CMT: preparar y operar primero el feocromocitoma."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 32 años derivado por el gastroenterólogo por úlceras duodenales múltiples y recurrentes con diarrea, en tratamiento con inhibidor de la bomba de protones. Gastrina en ayunas muy elevada y TC con lesión duodenal de 8 mm. Calcio corregido 11,2 mg/dL, PTH 98 pg/mL (VN: 15-65) y 25-OH vitamina D 32 ng/mL. Un hermano tiene un prolactinoma. El examen que corresponde solicitar para confirmar el síndrome y estudiar a la familia es:",
+      "alternativas": [
+        {
+          "texto": "Estudio genético del gen MEN1",
+          "explicacion": "Correcta. Gastrinoma e hiperparatiroidismo cumplen el criterio clínico de NEM 1; se ofrece estudio genético al caso índice y luego a los familiares."
+        },
+        {
+          "texto": "Estudio del gen RET",
+          "explicacion": "Incorrecta. RET se estudia ante un CMT o un fenotipo de NEM 2."
+        },
+        {
+          "texto": "Cintigrama de paratiroides con sestamibi",
+          "explicacion": "Incorrecta. Es un examen de localización y no confirma el síndrome; en la NEM 1 la cirugía es una exploración bilateral."
+        },
+        {
+          "texto": "Calcitonina sérica",
+          "explicacion": "Incorrecta. Es el marcador del CMT, propio de la NEM 2."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "brandi2021",
+        "seccion": "Novel Insights Into the Genetics of MEN1",
+        "respaldo": "Las guías recomiendan ofrecer estudio genético de MEN1 al caso índice con NEM 1 clínica (2 o más tumores asociados), y luego a sus familiares de primer grado.",
+        "cita": "an index case with clinical MEN1 (presenting with 2 or more MEN1-associated endocrine tumors)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958143/"
+      },
+      "puntoClave": "Gastrinoma con hiperparatiroidismo: NEM 1 clínica, estudio genético de MEN1."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 28 años con NEM 1 confirmada (mutación de MEN1). Calcio corregido 11,4 mg/dL, PTH 140 pg/mL (VN: 15-65), T-score de -2,7 en el tercio distal del radio. El cintigrama con sestamibi muestra captación en una sola glándula inferior derecha. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Paratiroidectomía selectiva de la glándula que capta",
+          "explicacion": "Incorrecta. En la NEM 1 la enfermedad es multiglandular y las imágenes no bastan para una exploración unilateral."
+        },
+        {
+          "texto": "Cinacalcet y control anual de calcemia",
+          "explicacion": "Incorrecta. Tiene indicación quirúrgica y en la NEM 1 la cirugía no debe postergarse."
+        },
+        {
+          "texto": "Paratiroidectomía total sin autotrasplante",
+          "explicacion": "Incorrecta. Deja hipoparatiroidismo permanente."
+        },
+        {
+          "texto": "Paratiroidectomía subtotal con timectomía transcervical",
+          "explicacion": "Correcta. Se resecan 3 a 3,5 glándulas por exploración bilateral y se agrega timectomía."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "brandi2021",
+        "seccion": "Surgical management of MEN1 PHPT",
+        "respaldo": "En la NEM 1 se sugiere paratiroidectomía subtotal (3 a 3,5 glándulas) como cirugía inicial, con exploración cervical estándar, porque las imágenes no son confiables para una exploración unilateral, y timectomía transcervical concomitante.",
+        "cita": "Preoperative imaging is not sufficiently reliable to justify unilateral exploration",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958143/"
+      },
+      "puntoClave": "HPT en NEM 1: paratiroidectomía subtotal bilateral más timectomía, aunque la imagen muestre una sola glándula."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-e01",
+      "tipo": "vf",
+      "afirmacion": "En la NEM 1 se sugiere agregar timectomía transcervical a la paratiroidectomía inicial.",
+      "verdadero": true,
+      "explicacion": "Reduce la recurrencia del hiperparatiroidismo y, en teoría, el riesgo de tumor neuroendocrino tímico, que afecta sobre todo a hombres.",
+      "fuente": {
+        "ref": "brandi2021",
+        "seccion": "Surgical management of MEN1 PHPT",
+        "respaldo": "La timectomía transcervical concomitante disminuye la recurrencia y teóricamente el riesgo de tumor neuroendocrino tímico, y se sugiere en la operación inicial.",
+        "cita": "Concomitant transcervical thymectomy decreases the rate of recurrence and theoretically lessens the risk of thymic neuroendocrine tumor development",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958143/"
+      },
+      "puntoClave": "NEM 1: paratiroidectomía subtotal más timectomía transcervical."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-e02",
+      "tipo": "vf",
+      "afirmacion": "La ATA 2015 recomienda el PET-CT con FDG para detectar metástasis a distancia del carcinoma medular de tiroides.",
+      "verdadero": false,
+      "explicacion": "No recomienda ni FDG ni F-DOPA. Con calcitonina >500 pg/mL pide TC de cuello y tórax, imagen hepática, RM axial y cintigrama óseo.",
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "Recomendación 23",
+        "respaldo": "La guía no recomienda el PET-CT con FDG ni con F-DOPA para detectar metástasis a distancia (grado E).",
+        "cita": "Neither FDG-PET/CT nor F-DOPA-PET/CT is recommended to detect the presence of distant metastases.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "CMT: no se usa PET-CT con FDG ni F-DOPA para buscar metástasis."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-e03",
+      "tipo": "vf",
+      "afirmacion": "En la NEM 2A clásica el hiperparatiroidismo suele ser leve y con pocos síntomas.",
+      "verdadero": true,
+      "explicacion": "Por eso, a diferencia de la NEM 1, se resecan solo las glándulas visiblemente aumentadas.",
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "C-2-1-1: MEN2A clásica",
+        "respaldo": "El hiperparatiroidismo de la NEM 2A clásica es habitualmente leve, con pocos o ningún síntoma, y pueden estar aumentadas de una a cuatro glándulas.",
+        "cita": "The HPTH in patients with classical MEN2A is usually mild and associated with few if any symptoms.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "HPT de la NEM 2A: leve; se resecan solo las glándulas aumentadas."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-e04",
+      "tipo": "vf",
+      "afirmacion": "En la NEM 1, la medición anual de marcadores tumorales es el método recomendado para detectar tumores pancreáticos no funcionantes.",
+      "verdadero": false,
+      "explicacion": "Ya no se recomiendan los marcadores anuales para este fin. La imagen preferida es la RM y la más sensible, la ecoendoscopia.",
+      "fuente": {
+        "ref": "brandi2021",
+        "seccion": "Nonfunctioning pNETs",
+        "respaldo": "Con la literatura reciente, el uso anual de marcadores tumorales ya no puede recomendarse para diagnosticar tumores pancreáticos no funcionantes; la RM es el examen preferido.",
+        "cita": "the annual use of tumor markers can no longer be recommended for diagnosing NF-pNET",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958143/"
+      },
+      "puntoClave": "Tumores pancreáticos no funcionantes en NEM 1: RM, no marcadores anuales."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-e05",
+      "tipo": "cifra",
+      "texto": "En la categoría ATA de riesgo máximo (RET M918T), la edad límite que fija la ATA 2015 para la tiroidectomía es ___ meses de vida.",
+      "correcta": "12",
+      "distractores": [
+        "24",
+        "36",
+        "60"
+      ],
+      "explicacion": "La guía habla del primer año de vida, quizá incluso de los primeros meses. A los 5 años (60 meses) es el plazo de la categoría ATA-H.",
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "Recomendación 34",
+        "respaldo": "Los niños en la categoría ATA-HST con mutación M918T deben operarse en el primer año de vida, quizás en los primeros meses.",
+        "cita": "with a RET codon M918T mutation should have a thyroidectomy in the first year of life",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "RET M918T: tiroidectomía en el primer año de vida."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-e06",
+      "tipo": "cifra",
+      "texto": "En la categoría ATA de riesgo moderado, el tamizaje de feocromocitoma debe empezar a los ___ años.",
+      "correcta": "16",
+      "distractores": [
+        "11",
+        "5",
+        "20"
+      ],
+      "explicacion": "En ATA-H y ATA-HST empieza a los 11 años. Se tamiza con metanefrinas plasmáticas o urinarias.",
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "Recomendación 37",
+        "respaldo": "El tamizaje de feocromocitoma empieza a los 11 años en ATA-H y ATA-HST y a los 16 años en ATA-MOD.",
+        "cita": "and by age 16 years in children in the ATA-MOD category",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "Tamizaje de feocromocitoma en ATA-MOD: desde los 16 años."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-e07",
+      "tipo": "cifra",
+      "texto": "En un CMT recién diagnosticado, el umbral de calcitonina sérica sobre el cual la ATA 2015 indica estudio de extensión (TC de cuello y tórax, imagen hepática, RM axial y cintigrama óseo) es ___ pg/mL.",
+      "correcta": "500",
+      "distractores": [
+        "150",
+        "40",
+        "200"
+      ],
+      "explicacion": "150 pg/mL es el corte posoperatorio para buscar metástasis; 200 pg/mL, el corte basal para considerar la disección cervical contralateral; 40 pg/mL, el corte para agregar disección central en niños ATA-H.",
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "Recomendación 22",
+        "respaldo": "La ecografía cervical se hace en todos; las imágenes de extensión se recomiendan con enfermedad cervical extensa, signos de metástasis o calcitonina >500 pg/mL.",
+        "cita": "and in all patients with a serum Ctn level greater than 500 pg/mL",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "CMT preoperatorio con calcitonina >500 pg/mL: estudio de metástasis a distancia."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada situación de NEM 2 con la conducta tiroidea o de vigilancia que indica la ATA 2015.",
+      "pares": [
+        [
+          "ATA-HST (M918T)",
+          "Tiroidectomía en el primer año"
+        ],
+        [
+          "ATA-H (C634, A883F)",
+          "Tiroidectomía a los 5 años o antes"
+        ],
+        [
+          "ATA-MOD (otros codones)",
+          "Operar cuando suba la calcitonina"
+        ],
+        [
+          "Familia NEM 2 sin RET identificado",
+          "Tamizaje convencional cada 1-3 años"
+        ]
+      ],
+      "explicacion": "En ATA-H se adelanta la cirugía si sube la calcitonina. En ATA-MOD los controles empiezan cerca de los 5 años y pueden extenderse por años.",
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "Recomendaciones 9 y 34-36",
+        "respaldo": "ATA-HST: tiroidectomía en el primer año; ATA-H: a los 5 años o antes según calcitonina; ATA-MOD: según el alza de calcitonina; familias con NEM 2 clínica sin mutación de RET: tamizaje convencional cada 1-3 años.",
+        "cita": "The timing of thyroidectomy should be based on the detection of an elevated serum Ctn level",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "Tiroidectomía profiláctica: HST antes del año, H a los 5 años, MOD según calcitonina."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada síndrome con su alteración genética.",
+      "pares": [
+        [
+          "NEM 1",
+          "Gen MEN1 (menina)"
+        ],
+        [
+          "NEM 2A clásica",
+          "RET, típicamente codón 634"
+        ],
+        [
+          "NEM 2B",
+          "RET M918T"
+        ],
+        [
+          "NEM 4",
+          "Gen CDKN1B"
+        ]
+      ],
+      "explicacion": "La NEM 4 se parece clínicamente a la NEM 1 (paratiroides, hipófisis y páncreas), pero sin mutación de MEN1.",
+      "fuente": {
+        "ref": "brandi2021",
+        "seccion": "Clinical Course of Genetically Positive and Negative MEN1 Patients",
+        "respaldo": "Los pacientes con tumores del espectro de la NEM 1 y mutación de CDKN1B se clasifican como NEM 4; los tumores más comunes son paratiroideos, luego hipofisarios y pancreáticos.",
+        "cita": "CDKN1B mutations have been observed in patients with MEN1-associated tumors. These patients are classified as having MEN4",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7958143/"
+      },
+      "puntoClave": "MEN1 para NEM 1, RET para NEM 2 (M918T en 2B) y CDKN1B para NEM 4."
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de una persona con NEM 2 y un CMT, con sospecha de feocromocitoma, según la ATA 2015.",
+      "pasos": [
+        "Medir metanefrinas plasmáticas o urinarias",
+        "Si son positivas, TC o RM suprarrenal",
+        "Preparación preoperatoria y suprarrenalectomía laparoscópica",
+        "Tiroidectomía total con disección central"
+      ],
+      "explicacion": "La imagen se pide solo con bioquímica positiva, y el feocromocitoma se extirpa antes que el CMT.",
+      "fuente": {
+        "ref": "ata2015cmt",
+        "seccion": "Recomendaciones 37, 39 y 40",
+        "respaldo": "El tamizaje es bioquímico y la TC o RM suprarrenal se indica con resultados positivos; si coexisten, el feocromocitoma se reseca primero, por laparoscopía y tras la preparación adecuada.",
+        "cita": "Adrenal imaging with CT or MRI is indicated in patients with positive biochemical results.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/"
+      },
+      "puntoClave": "NEM 2: metanefrinas, imagen si son positivas, operar el feocromocitoma y después el tiroides."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-t01",
+      "frente": "¿Tumores principales de la NEM 1?",
+      "reverso": "Paratiroides (multiglandular), hipófisis anterior y tumores neuroendocrinos duodenopancreáticos.",
+      "ref": "brandi2021"
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-t02",
+      "frente": "¿Diagnóstico familiar de NEM 1?",
+      "reverso": "Un tumor asociado más un familiar de primer grado con NEM 1.",
+      "ref": "brandi2021"
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-t03",
+      "frente": "¿Riesgo de un familiar de primer grado con NEM 1?",
+      "reverso": "50%: herencia autosómica dominante; se identifica con el estudio de MEN1.",
+      "ref": "thakker2012"
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-t04",
+      "frente": "¿Variantes de NEM 2A según la ATA 2015?",
+      "reverso": "Clásica, con amiloidosis liquenoide cutánea, con enfermedad de Hirschsprung y CMT familiar.",
+      "ref": "ata2015cmt"
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-t05",
+      "frente": "¿Frecuencia de feocromocitoma en la NEM 2B?",
+      "reverso": "Cerca de 50%.",
+      "ref": "ata2015cmt"
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-t06",
+      "frente": "¿Penetrancia del hiperparatiroidismo en NEM 2A según el codón?",
+      "reverso": "Codón 634: hasta 30%. Codones 609, 611, 618 y 620: 2-12%.",
+      "ref": "ata2015cmt"
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-t07",
+      "frente": "¿HPT en NEM 1 frente a NEM 2A: qué se reseca?",
+      "reverso": "NEM 1: subtotal (3-3,5 glándulas) más timectomía. NEM 2A: solo las glándulas aumentadas.",
+      "ref": "ata2015cmt"
+    },
+    {
+      "id": "endo-neoplasias-endocrinas-multiples-t08",
+      "frente": "¿Desde qué edad se vigila a un portador de MEN1?",
+      "reverso": "Desde los 5 años, con pesquisa bioquímica y de imágenes de por vida.",
+      "ref": "brandi2021"
+    }
+  ]
+}

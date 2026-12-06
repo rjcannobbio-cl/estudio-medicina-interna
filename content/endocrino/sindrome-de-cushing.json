@@ -79,6 +79,7 @@
       "puntos": [
         "La resonancia magnética es el examen de elección para el adenoma corticotropo; se sugiere 3T sobre 1,5T. Cerca de un tercio de las RM resulta negativa en enfermedad de Cushing.",
         "Ninguna prueba aislada ni combinación distingue con certeza origen hipofisario de ectópico: decidir con clínica y exámenes en conjunto.",
+        "Pruebas dinámicas: un alza de ACTH y cortisol tras CRH o desmopresina suele indicar enfermedad de Cushing (el adenoma corticotropo expresa receptores de CRH y V1b). Los tumores neuroendocrinos bien diferenciados pueden dar falsos positivos y hasta un tercio de los resultados son discordantes.",
         "**Adenoma ≥10 mm** con pruebas dinámicas concordantes con enfermedad de Cushing: **no se necesita cateterismo de senos petrosos (IPSS)**. Lesión <6 mm o sin lesión: IPSS en todos. Lesión de 6-9 mm: la mayoría de los expertos recomienda IPSS.",
         "IPSS: gradiente de ACTH central/periférico **<2 basal o <3 tras estímulo** sugiere tumor ectópico. Debe hacerse en centro especializado y con el paciente en fase de hipercortisolismo; la prolactina ayuda a descartar falsos negativos.",
         "El IPSS no sirve para diagnosticar hipercortisolismo (el gradiente se superpone con sanos y pseudo-Cushing) ni es fiable para lateralizar el tumor dentro de la hipófisis.",
@@ -116,10 +117,12 @@
       "puntos": [
         "Objetivo en SC manifiesto: normalizar el cortisol o su acción y tratar las comorbilidades (Rec. 1.1). No tratar sin diagnóstico confirmado ni con alteraciones limítrofes sin signos específicos (Rec. 1.2-1.3).",
         "Primera línea: **resecar la lesión primaria** (Rec. 3.1): adrenalectomía unilateral en enfermedad suprarrenal benigna unilateral (3.1a), resección del tumor ectópico (3.1b) y **adenomectomía selectiva transesfenoidal** en enfermedad de Cushing (3.1c).",
+        "Carcinoma corticosuprarrenal: intentar la resección completa; muchos expertos prefieren la cirugía abierta para etapificar y resecar en bloque. El seguimiento lo hace un equipo especializado (quimioterapia, radioterapia o mitotano adyuvantes).",
         "Tras cirugía hipofisaria: sodio varias veces entre los días 5 y 14 (hiponatremia típica días 5-10), T4 libre y prolactina en 1-2 semanas, RM a los 1-3 meses (Rec. 3.1ci-ciii).",
         "Remisión según ES 2015: cortisol matinal **<5 µg/dL (138 nmol/L)** (o cortisol libre urinario 10-20 µg/día) dentro de 7 días de la resección selectiva; tras adenoma suprarrenal suele ser <1,8 µg/dL. El consenso de la Pituitary Society 2021 usa un corte más estricto (<2 µg/dL) tras cirugía hipofisaria. Hipocortisolémicos: reemplazo glucocorticoide y educación en insuficiencia suprarrenal (Rec. 5.1).",
         "Comorbilidades: tratar diabetes, HTA, hipokalemia, infecciones, dislipidemia, osteoporosis y trastornos psiquiátricos (Rec. 2.2); evaluar riesgo de tromboembolismo y considerar profilaxis perioperatoria (Rec. 2.4-2.5); vacunas contra influenza, herpes zóster y neumococo (Rec. 2.6).",
         "Segunda línea en ACTH-dependiente no curado: decisión compartida entre reoperación, radioterapia, fármacos y adrenalectomía bilateral (Rec. 6.1).",
+        "Radioterapia o radiocirugía hipofisaria: sobre todo como segunda línea (o primaria si no se puede operar). Su efecto tarda meses a años: **antes de irradiar, confirmar que un fármaco normaliza el cortisol** y mantenerlo, evaluando el cortisol sin fármacos cada 6-12 meses (Rec. 6.3). Controla el cortisol en 28-86%; hasta dos tercios desarrollan hipopituitarismo, por lo que se evalúa la función hipofisaria al menos una vez al año.",
         "Inhibidores de la esteroidogénesis (ketoconazol, metirapona, mitotano; etomidato IV en el paciente grave que no puede tomar fármacos orales): segunda línea en enfermedad de Cushing, primaria en ectópico y adyuvante en carcinoma suprarrenal (Rec. 6.4). Ketoconazol: vigilar transaminasas.",
         "Mifepristona (antagonista del receptor glucocorticoide): sugerida en diabetes o intolerancia a la glucosa; se titula por clínica porque el cortisol no sirve para monitorizar; produce hipokalemia.",
         "Adrenalectomía bilateral: en ectópico oculto o metastásico, o como rescate cuando no se logra control médico (Rec. 6.1a); luego, vigilancia de progresión corticotropa (síndrome de Nelson) con RM y ACTH (Rec. 6.1b)."
@@ -676,6 +679,39 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
       },
       "puntoClave": "Incidentaloma suprarrenal: buscar Cushing leve con supresión con 1 mg de dexametasona (o cortisol nocturno), no con cortisol libre urinario."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-p04",
+      "estilo": "prueba",
+      "tanda": 2,
+      "enunciado": "Mujer de 38 años con enfermedad de Cushing persistente tras dos cirugías transesfenoidales. La RM muestra un remanente tumoral en el seno cavernoso, no resecable. Cortisol libre urinario 2,5 veces el límite superior; tiene HTA y diabetes en tratamiento. El comité decide radiocirugía estereotáctica. Respecto del hipercortisolismo, la conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Radiocirugía sola, sin tratar el cortisol con fármacos",
+          "explicacion": "El efecto de la radiación tarda meses a años; mientras tanto el hipercortisolismo y sus complicaciones siguen activos."
+        },
+        {
+          "texto": "Fármaco que normalice el cortisol antes de irradiar",
+          "explicacion": "Correcta. La guía recomienda confirmar que el tratamiento médico normaliza el cortisol antes de la radioterapia, porque se necesitará mientras se espera su efecto."
+        },
+        {
+          "texto": "Adrenalectomía bilateral antes de la radiocirugía",
+          "explicacion": "Es una opción de segunda línea si falla el control médico, no un paso previo obligado; deja insuficiencia suprarrenal de por vida."
+        },
+        {
+          "texto": "Hidrocortisona de reemplazo desde la radiocirugía",
+          "explicacion": "La paciente está hipercortisolémica: el reemplazo solo se indica si aparece insuficiencia suprarrenal."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "es2015",
+        "seccion": "Recomendación 6.3",
+        "respaldo": "Se recomienda confirmar que el tratamiento médico normaliza el cortisol antes de indicar radioterapia o radiocirugía, porque se necesitará mientras se espera el efecto de la radiación, que tarda meses a años.",
+        "cita": "We recommend confirming that medical therapy is effective in normalizing cortisol before administering RT/radiosurgery for this goal",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4525003/"
+      },
+      "puntoClave": "Radioterapia en Cushing: efecto en meses a años; antes, controlar el cortisol con fármacos y mantenerlos mientras actúa."
     }
   ],
   "ejercicios": [
@@ -882,6 +918,38 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
       },
       "puntoClave": "La causa se estudia solo después de confirmar el hipercortisolismo."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-e11",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "Tras la radioterapia hipofisaria por enfermedad de Cushing, el déficit de hormonas adenohipofisarias es raro (menos de 5%).",
+      "verdadero": false,
+      "explicacion": "Falso. Hasta dos tercios de los pacientes desarrolla déficit adenohipofisario; se evalúa la función hipofisaria al menos una vez al año, o antes si hay síntomas.",
+      "fuente": {
+        "ref": "es2015",
+        "seccion": "Recomendación 6.3 (evidencia)",
+        "respaldo": "El hipopituitarismo es un riesgo de toda forma de radiación: hasta dos tercios desarrolla déficit adenohipofisario, por lo que la función hipofisaria se evalúa al menos anualmente tras el tratamiento.",
+        "cita": "Up to two-thirds of patients develop anterior pituitary hormone deficiency after RT",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4525003/"
+      },
+      "puntoClave": "Radioterapia hipofisaria: hipopituitarismo hasta en dos tercios; control hormonal al menos anual."
+    },
+    {
+      "id": "endo-sindrome-de-cushing-e12",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "En el síndrome de Cushing ACTH-dependiente, el alza de ACTH y cortisol tras CRH o desmopresina orienta a enfermedad de Cushing más que a tumor ectópico.",
+      "verdadero": true,
+      "explicacion": "Verdadero. El adenoma corticotropo sobreexpresa receptores de CRH y V1b; la mayoría de los tumores ectópicos no, aunque los neuroendocrinos bien diferenciados pueden dar falsos positivos.",
+      "fuente": {
+        "ref": "pit2021",
+        "seccion": "Distinguishing between CD and ectopic ACTH-dependent CS",
+        "respaldo": "Los adenomas corticotropos sobreexpresan receptores de CRH y vasopresina, por lo que el alza de ACTH y cortisol tras CRH o desmopresina suele indicar enfermedad de Cushing; los tumores neuroendocrinos bien diferenciados pueden dar falsos positivos.",
+        "cita": "Increased plasma ACTH and increased cortisol following CRH or desmopressin administration usually indicates CD",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8743006/"
+      },
+      "puntoClave": "Respuesta de ACTH y cortisol a CRH o desmopresina: sugiere origen hipofisario, con falsos positivos en tumores neuroendocrinos bien diferenciados."
     }
   ],
   "tarjetas": [
@@ -931,6 +999,12 @@
       "id": "endo-sindrome-de-cushing-t08",
       "frente": "¿Qué prevención perioperatoria se sugiere en el síndrome de Cushing?",
       "reverso": "Evaluar riesgo trombótico y dar profilaxis de tromboembolismo venoso.",
+      "ref": "es2015"
+    },
+    {
+      "id": "endo-sindrome-de-cushing-t09",
+      "frente": "¿Cada cuánto evaluar el cortisol sin fármacos tras radioterapia por Cushing?",
+      "reverso": "Cada 6-12 meses, y antes si aparecen síntomas de insuficiencia suprarrenal con el tratamiento médico estable.",
       "ref": "es2015"
     }
   ]

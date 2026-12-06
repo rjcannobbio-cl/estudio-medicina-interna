@@ -51,7 +51,8 @@
         "Clasificación OMS por T-score: normal -1,0 o más; baja masa ósea (osteopenia) entre -1,0 y -2,5; osteoporosis -2,5 o menos; osteoporosis severa o establecida: -2,5 o menos con fractura por fragilidad (Tabla 5).",
         "Diagnóstico AACE de osteoporosis (Tabla 6): T-score -2,5 o menos en columna, cuello femoral, cadera total o radio 1/3; fractura de columna o cadera de bajo impacto, con cualquier DMO; T-score entre -1,0 y -2,5 con fractura por fragilidad de húmero proximal, pelvis o antebrazo distal; o T-score entre -1,0 y -2,5 con FRAX alto según umbral del país.",
         "Una vez diagnosticada por T-score de -2,5 o menos, el diagnóstico persiste aunque una DXA posterior mejore sobre -2,5 (R5).",
-        "FRAX estima la probabilidad a 10 años de fractura de cadera y de fractura osteoporótica mayor; subestima el riesgo con fracturas múltiples o recientes, DMO lumbar mucho menor que la femoral, causas secundarias y caídas."
+        "FRAX estima la probabilidad a 10 años de fractura de cadera y de fractura osteoporótica mayor; subestima el riesgo con fracturas múltiples o recientes, DMO lumbar mucho menor que la femoral, causas secundarias y caídas.",
+        "TBS (trabecular bone score): índice de textura de la DXA lumbar que refleja la microarquitectura trabecular; predice fracturas independiente de la DMO y ajusta el FRAX. Es más útil cuando el riesgo está cerca del umbral de tratamiento. En diabetes el FRAX subestima el riesgo, y en la DM2 con fracturas vertebrales el TBS es más bajo."
       ],
       "fuente": "aace2020",
       "seccion": "R1 a R6; Tablas 5 y 6; Q1.4"
@@ -114,7 +115,11 @@
         "Romosozumab no debe usarse en mujeres con alto riesgo cardiovascular o de ictus, lo que incluye infarto o ictus previo.",
         "Raloxifeno o bazedoxifeno: reducen fracturas vertebrales; opción con bajo riesgo de TVP cuando bisfosfonatos o denosumab no son apropiados, o con alto riesgo de cáncer de mama. Terapia hormonal (sugerencia débil): menores de 60 años o con menos de 10 años de menopausia, con síntomas vasomotores, bajo riesgo de TVP, sin contraindicaciones y cuando bisfosfonatos o denosumab no son apropiados.",
         "Calcio y vitamina D como complemento del tratamiento. Meta de 25-OH vitamina D de 30 ng/mL o más (rango preferible 30-50), habitualmente con 1.000-2.000 UI/día de vitamina D3; ingesta total de calcio de 1.200 mg/día en mujeres de 50 años o más (AACE R11, R12, R14).",
-        "Bisfosfonatos: contraindicados en hipocalcemia o hipersensibilidad; usar con precaución o no usar con filtración glomerular bajo 30 mL/min (risedronato, ibandronato) o bajo 35 mL/min (alendronato); ácido zoledrónico no se administra con clearance de creatinina bajo 35 mL/min. Denosumab no requiere ajuste renal, pero aumenta el riesgo de hipocalcemia en insuficiencia renal significativa."
+        "Bisfosfonatos: contraindicados en hipocalcemia o hipersensibilidad; usar con precaución o no usar con filtración glomerular bajo 30 mL/min (risedronato, ibandronato) o bajo 35 mL/min (alendronato); ácido zoledrónico no se administra con clearance de creatinina bajo 35 mL/min. Denosumab no requiere ajuste renal, pero aumenta el riesgo de hipocalcemia en insuficiencia renal significativa.",
+        "Bisfosfonato oral (alendronato 70 mg o risedronato 35 mg semanal): tras ayuno prolongado, al levantarse, con un vaso lleno de agua, y **esperar al menos 30 minutos** antes de comer, beber otra cosa o tomar otros fármacos; el paciente debe poder permanecer erguido 30-60 minutos. Contraindicado en alteraciones esofágicas que retrasan el tránsito (acalasia, estenosis, dismotilidad) y en malabsorción; precaución en esofagopatía activa.",
+        "Bisfosfonato EV (o oral en dosis alta): reacción de fase aguda (fiebre y mialgias por varios días) hasta en 30% con la primera dosis; el paracetamol 1-2 h antes puede reducirla.",
+        "Osteoporosis por glucocorticoides (ACR 2022): con prednisona ≥2,5 mg/día por más de 3 meses, evaluar el riesgo de fractura lo antes posible (dentro de 6 meses): historia de fracturas, DMO con VFA o radiografía de columna y, desde los 40 años, FRAX (si la dosis es >7,5 mg/día, multiplicar fractura mayor por 1,15 y cadera por 1,2). Calcio 1.000-1.200 mg/día y 25-OH vitamina D 30-50 ng/mL para todos.",
+        "Riesgo en ≥40 años con glucocorticoides: **muy alto** si hay fractura osteoporótica previa, T-score ≤-3,5, FRAX de fractura mayor ≥30% o cadera ≥4,5%, o prednisona ≥30 mg/día por >30 días o ≥5 g/año; **alto** si T-score ≤-2,5 (sobre -3,5) o FRAX 20-30% (cadera 3-4,5%). Tratar el riesgo moderado, alto y muy alto; bisfosfonato oral fuertemente recomendado en alto y muy alto; en muy alto se prefiere teriparatida o abaloparatida, y en alto, denosumab o anabólico sobre bisfosfonato."
       ],
       "algoritmo": [
         {
@@ -142,7 +147,11 @@
           "paso": "Denosumab: no suspender sin transición a otro antirresortivo"
         }
       ],
-      "fuente": "es2019",
+      "fuente": [
+        "es2019",
+        "aace2020",
+        "acr2022"
+      ],
       "seccion": "Endocrine Society 2019 Recomendaciones 1.1 a 8.2 y Figura 2; Actualización 2020 A.1-A.2; AACE R11-R26"
     },
     "seguimiento": {
@@ -152,9 +161,13 @@
         "Bisfosfonatos: reevaluar riesgo a los 3-5 años; vacaciones de hasta 5 años si el riesgo pasa a bajo-moderado; reevaluar cada 2-4 años y reiniciar antes si baja la DMO, hay fractura o cambia el riesgo. AACE: oral a los 5 años si ya no es alto riesgo (6-10 años si es muy alto riesgo); ácido zoledrónico a los 3 años (hasta 6 años si es muy alto riesgo).",
         "Denosumab: reevaluar a los 5-10 años; no tiene vacaciones terapéuticas. Al suspenderlo, la DMO cae rápido y se pierde la protección vertebral; se han descrito fracturas vertebrales múltiples. Siempre transicionar a otro antirresortivo.",
         "Dos o más fracturas por fragilidad en tratamiento se consideran fracaso terapéutico: buscar causas secundarias o cambiar terapia (AACE R33).",
-        "Osteonecrosis mandibular con bisfosfonatos en dosis de osteoporosis: del orden de 1 en 10.000 a 1 en 100.000 pacientes por año (AACE); fractura femoral atípica: rara y aumenta con la duración del bisfosfonato, lo que justifica las vacaciones terapéuticas en riesgo bajo-moderado."
+        "Osteonecrosis mandibular con bisfosfonatos en dosis de osteoporosis: del orden de 1 en 10.000 a 1 en 100.000 pacientes por año (AACE); fractura femoral atípica: rara y aumenta con la duración del bisfosfonato, lo que justifica las vacaciones terapéuticas en riesgo bajo-moderado.",
+        "Antes de iniciar bisfosfonatos o denosumab: **examen oral**; si hay problemas dentales importantes, considerar diferir el inicio hasta resolverlos. En usuarios que necesitan cirugía dental invasiva no hay evidencia de que suspender cambie el riesgo, pero se considera suspender ante procedimientos extensos (extracción de varias piezas)."
       ],
-      "fuente": "es2019",
+      "fuente": [
+        "es2019",
+        "aace2020"
+      ],
       "seccion": "Endocrine Society 2019 Recomendaciones 2.2, 3.2, 3.3, 11.1 y secciones de eventos adversos; AACE R27-R41"
     }
   },
@@ -738,6 +751,75 @@
         "enlace": "https://pro.aace.com/sites/default/files/2020-05/Vol%2026%20Supplement%201%20(May%202020)%20GL-2019-0524_0.pdf#page=7"
       },
       "puntoClave": "Acalasia u otra alteración esofágica: evitar bisfosfonatos orales y usar un inyectable como ácido zoledrónico."
+    },
+    {
+      "id": "endo-osteoporosis-13",
+      "tanda": 2,
+      "enunciado": "Mujer de 66 años con osteoporosis inicia alendronato 70 mg semanal. ¿Cuál es la forma correcta de tomarlo?",
+      "alternativas": [
+        {
+          "texto": "Con el desayuno, para reducir la intolerancia gástrica",
+          "explicacion": "Los alimentos impiden su absorción: se toma tras un ayuno prolongado."
+        },
+        {
+          "texto": "En ayunas con agua, esperando 30 minutos para comer",
+          "explicacion": "Correcta. Al levantarse, tras el ayuno nocturno, con un vaso lleno de agua y al menos 30 minutos antes de comer, beber otra cosa o tomar otros fármacos, manteniéndose erguida."
+        },
+        {
+          "texto": "En la noche, junto con el suplemento de calcio",
+          "explicacion": "El calcio y la comida bloquean su absorción; se toma en la mañana en ayunas."
+        },
+        {
+          "texto": "En ayunas con leche, y recostarse 30 minutos después",
+          "explicacion": "Solo con agua, y debe permanecer erguida 30-60 minutos para evitar el daño esofágico."
+        },
+        {
+          "texto": "A cualquier hora, separado 2 horas de las comidas",
+          "explicacion": "Requiere ayuno prolongado (habitualmente nocturno) y tomarlo al levantarse."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "aace2020",
+        "seccion": "Q5.1 (bisfosfonatos)",
+        "respaldo": "Los bisfosfonatos orales se toman tras ayuno prolongado, en la mañana al levantarse, con un vaso lleno de agua, esperando al menos 30 minutos antes de otros fármacos, alimentos o bebidas distintas del agua; no poder mantenerse erguido 30-60 minutos los contraindica.",
+        "cita": "swallowed with a full glass of water (with at least a 30-minute wait after ingestion before other medications",
+        "enlace": "https://pro.aace.com/sites/default/files/2020-05/Vol%2026%20Supplement%201%20(May%202020)%20GL-2019-0524_0.pdf#page=22"
+      },
+      "puntoClave": "Bisfosfonato oral: en ayunas al levantarse, con un vaso de agua, 30 minutos sin comer y erguido."
+    },
+    {
+      "id": "endo-osteoporosis-p06",
+      "estilo": "prueba",
+      "tanda": 2,
+      "enunciado": "Hombre de 46 años con granulomatosis con poliangeítis recién diagnosticada, derivado por reumatología. Inició prednisona 50 mg/día hace 2 semanas y la mantendrá en dosis decrecientes por al menos 6 meses. Sin fracturas previas, no fuma, IMC 25 kg/m². Calcemia y creatinina normales. ¿Qué examen solicita para evaluar su riesgo de fractura?",
+      "alternativas": [
+        {
+          "texto": "Densitometría al completar 6 meses de prednisona",
+          "explicacion": "La evaluación debe hacerse lo antes posible tras iniciar el corticoide (dentro de los primeros 6 meses), no diferirse."
+        },
+        {
+          "texto": "25-OH vitamina D y calciuria de 24 horas",
+          "explicacion": "Sirven para el manejo, pero no estiman el riesgo de fractura: faltan DMO, evaluación vertebral y FRAX."
+        },
+        {
+          "texto": "Densitometría con evaluación vertebral y FRAX",
+          "explicacion": "Correcta. Con prednisona ≥2,5 mg/día por más de 3 meses se evalúa cuanto antes con DMO más VFA o radiografía de columna y, desde los 40 años, FRAX ajustado por corticoides."
+        },
+        {
+          "texto": "Ninguno, porque el FRAX no se valida bajo 50 años",
+          "explicacion": "El FRAX está validado desde los 40 años; bajo esa edad igual se pide DMO con evaluación vertebral."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "acr2022",
+        "seccion": "Recomendaciones de evaluación del riesgo de fractura (Figura 1)",
+        "respaldo": "En todo adulto que inicia o mantiene glucocorticoides ≥2,5 mg/día por más de 3 meses se recomienda evaluar el riesgo de fractura con historia de fracturas, FRAX (desde los 40 años) y DMO con VFA o radiografía de columna, lo antes posible y dentro de 6 meses del inicio.",
+        "cita": "Initial assessment should occur as soon as possible within 6 months of GC therapy initiation",
+        "enlace": "https://assets.contentstack.io/v3/assets/bltee37abb6b278ab2c/blt819db9d198ddff2f/giop-guideline-manuscript-2022.pdf#page=3"
+      },
+      "puntoClave": "Corticoides ≥2,5 mg/día por más de 3 meses: evaluar el riesgo de fractura cuanto antes con DMO, evaluación vertebral y FRAX (desde 40 años)."
     }
   ],
   "ejercicios": [
@@ -944,6 +1026,59 @@
         "enlace": "https://pro.aace.com/sites/default/files/2020-05/Vol%2026%20Supplement%201%20(May%202020)%20GL-2019-0524_0.pdf#page=3"
       },
       "puntoClave": "Clínica y FRAX, DXA, causas secundarias, y recién ahí elegir fármaco."
+    },
+    {
+      "id": "endo-osteoporosis-e11",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "La primera dosis de un bisfosfonato endovenoso puede producir una reacción de fase aguda, con fiebre y mialgias, hasta en 30% de los pacientes.",
+      "verdadero": true,
+      "explicacion": "Verdadero. Es un cuadro pseudogripal de algunos días, más frecuente con la primera dosis; el paracetamol 1-2 horas antes puede reducirlo y también sirve para tratarlo.",
+      "fuente": {
+        "ref": "aace2020",
+        "seccion": "Q5.1 (bisfosfonatos)",
+        "respaldo": "Los bisfosfonatos nitrogenados EV o en dosis oral alta pueden causar reacciones de fase aguda hasta en 30% de quienes reciben la primera dosis, con fiebre y mialgias por varios días; el paracetamol 1-2 horas antes puede disminuirlas.",
+        "cita": "may cause acute-phase reactions in up to 30% of patients receiving their first dose",
+        "enlace": "https://pro.aace.com/sites/default/files/2020-05/Vol%2026%20Supplement%201%20(May%202020)%20GL-2019-0524_0.pdf#page=22"
+      },
+      "puntoClave": "Zoledronato: reacción de fase aguda hasta en 30% con la primera dosis; el paracetamol previo la reduce."
+    },
+    {
+      "id": "endo-osteoporosis-e12",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "Antes de iniciar un bisfosfonato o denosumab no es necesario evaluar la salud oral, porque la osteonecrosis mandibular es muy rara.",
+      "verdadero": false,
+      "explicacion": "Falso. Aunque es rara, se recomienda examen oral antes de iniciar y, si hay problemas dentales importantes, considerar diferir el tratamiento hasta resolverlos.",
+      "fuente": {
+        "ref": "aace2020",
+        "seccion": "Q8.1 (seguridad de la terapia antirresortiva)",
+        "respaldo": "Los factores de riesgo de osteonecrosis mandibular incluyen patología dental, procedimientos dentales invasivos y mala higiene; se debe hacer un examen oral a quien se considera para estos fármacos y diferir el inicio si hay problemas dentales significativos.",
+        "cita": "An oral examination should be done in patients being considered for treatment with these agents",
+        "enlace": "https://pro.aace.com/sites/default/files/2020-05/Vol%2026%20Supplement%201%20(May%202020)%20GL-2019-0524_0.pdf#page=29"
+      },
+      "puntoClave": "Antes de bisfosfonato o denosumab: examen oral; diferir el inicio si hay patología dental importante."
+    },
+    {
+      "id": "endo-osteoporosis-e13",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "La dosis mínima de prednisona a partir de la cual la ACR 2022 recomienda evaluar el riesgo de fractura, si se usará por más de 3 meses, es ___ mg/día.",
+      "correcta": "2,5",
+      "distractores": [
+        "5",
+        "7,5",
+        "10"
+      ],
+      "explicacion": "El umbral es 2,5 mg/día por más de 3 meses. Dosis ≥2,5 mg/día aumentan las fracturas de columna y cadera; sobre 7,5 mg/día se corrige el FRAX.",
+      "fuente": {
+        "ref": "acr2022",
+        "seccion": "Recomendaciones de evaluación del riesgo de fractura (Figura 1)",
+        "respaldo": "En todo adulto que inicia o continúa glucocorticoides ≥2,5 mg/día por más de 3 meses se recomienda una evaluación clínica inicial del riesgo de fractura con historia de fracturas, FRAX (desde los 40 años) y DMO con VFA o radiografía de columna.",
+        "cita": "For all adults (≥18 years old) initiating or continuing GC therapy ≥2.5 mg/day for >3 months",
+        "enlace": "https://assets.contentstack.io/v3/assets/bltee37abb6b278ab2c/blt819db9d198ddff2f/giop-guideline-manuscript-2022.pdf#page=3"
+      },
+      "puntoClave": "Osteoporosis por corticoides: evaluar a todo adulto con prednisona ≥2,5 mg/día por más de 3 meses."
     }
   ],
   "tarjetas": [
@@ -994,6 +1129,18 @@
       "frente": "¿Qué medir antes de teriparatida o abaloparatida?",
       "reverso": "Calcemia, PTH, 25-OH vitamina D y fosfatasa alcalina (para descartar Paget).",
       "ref": "aace2020"
+    },
+    {
+      "id": "endo-osteoporosis-t09",
+      "frente": "¿Qué mide el TBS y cuándo es más útil?",
+      "reverso": "La textura trabecular en la DXA lumbar; ajusta el FRAX y sirve cuando el riesgo está cerca del umbral de tratamiento.",
+      "ref": "aace2020"
+    },
+    {
+      "id": "endo-osteoporosis-t10",
+      "frente": "Corticoides en ≥40 años: ¿qué define muy alto riesgo de fractura?",
+      "reverso": "Fractura osteoporótica previa, T-score ≤-3,5, FRAX mayor ≥30% o cadera ≥4,5%, o prednisona ≥30 mg/día por >30 días o ≥5 g/año.",
+      "ref": "acr2022"
     }
   ]
 }

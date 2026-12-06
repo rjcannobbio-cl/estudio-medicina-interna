@@ -134,7 +134,7 @@
         "Masa indeterminada no operada: una TC sin contraste o RM a los 6-12 meses. Resecar si el diámetro máximo crece más de 20% y al menos 5 mm; si crece menos, considerar otra imagen en 6-12 meses. Sin cambio de tamaño, no se necesitan más imágenes (R.5.2).",
         "Estudio hormonal inicial normal: no repetirlo, salvo nuevos signos de actividad endocrina o empeoramiento de comorbilidades como HTA o DM2; en ese caso, repetir el test de 1 mg de dexametasona (R.5.3). El riesgo de exceso hormonal manifiesto en el seguimiento es muy bajo (Cushing 0-0,6%, hiperaldosteronismo 0-1,6%, feocromocitoma 0-2,1%).",
         "MACS no operado: solo reevaluación anual de comorbilidades (PA, idealmente ambulatoria; HbA1c; colesterol LDL y HDL; triglicéridos; peso). Puede hacerla la atención primaria; derivar a endocrinología si las comorbilidades aparecen o empeoran (R.5.4).",
-        "Neoplasia extrasuprarrenal conocida: metanefrinas si la masa es indeterminada, aunque parezca metástasis (R.6.3.1). Lesión benigna por TC sin contraste: sin seguimiento suprarrenal específico (R.6.3.2). Captación intensa de FDG sugiere metástasis (R.6.3.3).",
+        "Neoplasia extrasuprarrenal conocida: con masa indeterminada, **hasta 70% resulta maligna** (la metástasis es más probable en jóvenes; en mayores es más frecuente un adenoma coexistente). Metanefrinas si la masa es indeterminada, aunque parezca metástasis (R.6.3.1). Lesión benigna por TC sin contraste: sin seguimiento suprarrenal específico (R.6.3.2). Captación intensa de FDG sugiere metástasis (R.6.3.3).",
         "Biopsia solo si se cumplen 3 criterios: lesión hormonalmente inactiva (feocromocitoma descartado), no caracterizada como benigna por imagen y cuya histología cambiaría el manejo (R.6.3.5).",
         "Metástasis bilaterales grandes: evaluar insuficiencia suprarrenal residual (ocurre en ~12%) con cortisol matinal y ACTH (R.6.3.6)."
       ],
@@ -550,6 +550,39 @@
         "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
       },
       "puntoClave": "Masa ≥4 cm, heterogénea o >20 UH: etapificar y operar; nunca biopsiar si se sospecha carcinoma."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-p05",
+      "estilo": "prueba",
+      "tanda": 2,
+      "enunciado": "Hombre de 63 años con adenocarcinoma pulmonar recién diagnosticado, derivado desde oncología. La TC de etapificación muestra una masa suprarrenal derecha de 3,2 cm, homogénea, de 32 UH sin contraste, y el PET-CT, captación moderada de FDG. Se plantea biopsia percutánea de la masa para definir la etapa. PA 138/86 mmHg, FC 76 lpm, sin crisis de cefalea, sudoración ni palpitaciones. Antes de la biopsia, ¿qué examen solicita?",
+      "alternativas": [
+        {
+          "texto": "Test de supresión con 1 mg de dexametasona",
+          "explicacion": "Con cáncer extrasuprarrenal el resto del estudio hormonal se individualiza; lo que la guía exige antes de biopsiar es haber descartado un feocromocitoma."
+        },
+        {
+          "texto": "Razón aldosterona/renina",
+          "explicacion": "Se indica con HTA o hipokalemia no explicada; no condiciona la biopsia."
+        },
+        {
+          "texto": "Metanefrinas plasmáticas o urinarias",
+          "explicacion": "Correcta. Con cáncer extrasuprarrenal y masa indeterminada se miden metanefrinas aunque la masa parezca metástasis; solo se biopsia una lesión hormonalmente inactiva."
+        },
+        {
+          "texto": "RM suprarrenal con desplazamiento químico",
+          "explicacion": "Puede caracterizar mejor la masa, pero no reemplaza descartar un feocromocitoma antes de una biopsia."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "R.6.3.1 y R.6.3.5",
+        "respaldo": "En pacientes con neoplasia extrasuprarrenal y masa indeterminada se recomienda medir metanefrinas plasmáticas o urinarias para excluir feocromocitoma, aunque la masa parezca metástasis. La biopsia exige una lesión hormonalmente inactiva, con feocromocitoma descartado.",
+        "cita": "We recommend measurement of plasma or urinary metanephrines to exclude pheochromocytoma in patients with extra-adrenal malignancy with an indeterminate mass",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Masa suprarrenal indeterminada en paciente con cáncer: metanefrinas aunque parezca metástasis, y siempre antes de biopsiar."
     }
   ],
   "ejercicios": [
@@ -757,6 +790,27 @@
         "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
       },
       "puntoClave": "Operado por MACS: corticoide en dosis de estrés y seguimiento hasta que el eje se recupere."
+    },
+    {
+      "id": "endo-incidentaloma-suprarrenal-e11",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "En pacientes con una neoplasia extrasuprarrenal y una masa suprarrenal indeterminada, los estudios muestran una tasa de malignidad de hasta ___%.",
+      "correcta": "70",
+      "distractores": [
+        "10",
+        "30",
+        "95"
+      ],
+      "explicacion": "La ESE 2023 reporta hasta 70% de malignidad en este escenario. Los mayores tienen más probabilidad de un adenoma coexistente y los jóvenes con cáncer, de metástasis.",
+      "fuente": {
+        "ref": "ese2023",
+        "seccion": "Sección 5.6.3 (masa suprarrenal con antecedente de neoplasia extrasuprarrenal)",
+        "respaldo": "En pacientes con neoplasia extrasuprarrenal y masa suprarrenal indeterminada, los estudios muestran una alta tasa de malignidad, de hasta 70%; se asume más adenoma coexistente en mayores y más metástasis en jóvenes.",
+        "cita": "patients with underlying extra-adrenal malignancy and an indeterminate adrenal mass, studies revealed a high rate of malignancy, up to 70%",
+        "enlace": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+      },
+      "puntoClave": "Cáncer conocido + masa suprarrenal indeterminada: hasta 70% es maligna."
     }
   ],
   "tarjetas": [

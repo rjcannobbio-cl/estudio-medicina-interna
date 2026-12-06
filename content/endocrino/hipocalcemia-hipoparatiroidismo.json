@@ -1,0 +1,899 @@
+{
+  "id": "endo-hipocalcemia-hipoparatiroidismo",
+  "especialidad": "Endocrinología",
+  "tema": "Hipocalcemia e hipoparatiroidismo",
+  "orden": 23,
+  "fuentes": [
+    {
+      "id": "se2016",
+      "sociedad": "Society for Endocrinology (Reino Unido)",
+      "guia": "Endocrine Emergency Guidance: Emergency management of acute hypocalcaemia in adult patients (Turner et al., Endocr Connect 2016;5(5):G7-G8)",
+      "anio": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314808/"
+    },
+    {
+      "id": "se2019",
+      "sociedad": "Society for Endocrinology (Reino Unido)",
+      "guia": "Adenda a la guía de hipocalcemia aguda: equivalencia de dosis de gluconato y cloruro de calcio (Endocr Connect 2019;8(6):X1)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8117371/"
+    },
+    {
+      "id": "iwhp2022",
+      "sociedad": "Segundo Taller Internacional de Hipoparatiroidismo (ASBMR y sociedades patrocinadoras)",
+      "guia": "Evaluation and Management of Hypoparathyroidism Summary Statement and Guidelines from the Second International Workshop (Khan et al., J Bone Miner Res 2022;37(12):2568-2585). Texto completo no abierto: se usa el resumen",
+      "anio": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36054621/"
+    },
+    {
+      "id": "clarke2023",
+      "sociedad": "Resumen de las recomendaciones del Segundo Taller, escrito por un miembro del panel",
+      "guia": "Hypoparathyroidism: update of guidelines from the 2022 International Task Force (Clarke, Arch Endocrinol Metab 2022;66(5):604-610)",
+      "anio": 2022,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10118814/"
+    },
+    {
+      "id": "khan2019",
+      "sociedad": "Consenso canadiense e internacional",
+      "guia": "Standards of care for hypoparathyroidism in adults: a Canadian and International Consensus (Khan et al., Eur J Endocrinol 2019;180(3):P1-P22)",
+      "anio": 2019,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6365672/"
+    },
+    {
+      "id": "ese2025",
+      "sociedad": "European Society of Endocrinology",
+      "guia": "Revised ESE Clinical Practice Guideline: Treatment of Chronic Hypoparathyroidism in Adults (Bollerslev et al., Eur J Endocrinol 2025;193(5):G49-G78). Se usa el resumen",
+      "anio": 2025,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41231236/"
+    },
+    {
+      "id": "rickets2016",
+      "sociedad": "Consenso global (Endocrine Society, ESPE y otras)",
+      "guia": "Global Consensus Recommendations on Prevention and Management of Nutritional Rickets (Munns et al., J Clin Endocrinol Metab 2016;101(2):394-415)",
+      "anio": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/"
+    },
+    {
+      "id": "es2024",
+      "sociedad": "Endocrine Society",
+      "guia": "Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline (Demay et al., J Clin Endocrinol Metab 2024;109(8):1907-1947). Se usa el resumen",
+      "anio": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38828931/"
+    },
+    {
+      "id": "hbs2023",
+      "sociedad": "Revisión narrativa (no existe guía específica de hueso hambriento)",
+      "guia": "Forestalling Hungry Bone Syndrome after Parathyroidectomy in Patients with Primary and Renal Hyperparathyroidism (Carsote y Nistor, Diagnostics 2023;13(11):1953)",
+      "anio": 2023,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10252569/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La PTH sostiene la calcemia: estimula la resorción ósea, la reabsorción renal de calcio y la síntesis renal de 1,25-dihidroxivitamina D (calcitriol), que aumenta la absorción intestinal de calcio y fosfato. Por eso el hipoparatiroidismo es un déficit doble, de PTH y de calcitriol, y cursa con hipocalcemia, fósforo alto, 1,25-dihidroxivitamina D baja y mayor fracción excretada de calcio urinario. En la resistencia a la PTH (pseudohipoparatiroidismo) el perfil es el mismo, pero con PTH alta. En el déficit de vitamina D la caída del calcio sube la PTH, que libera calcio del hueso y aumenta la fosfaturia: fósforo y calciuria bajos, PTH y fosfatasa alcalina altas y, con el tiempo, osteomalacia. El magnesio bajo suprime la secreción de PTH y crea resistencia a su acción, de modo que la hipocalcemia no corrige hasta reponerlo. En el hueso hambriento, tras una paratiroidectomía, el hueso capta calcio con una PTH que no está baja.",
+      "esquema": [
+        "Falta de PTH (cirugía de cuello, autoinmune, genética, magnesio alterado), resistencia a la PTH o falta de vitamina D",
+        "Menos resorción ósea, menos reabsorción renal de calcio y menos calcitriol; o hiperparatiroidismo secundario si falta vitamina D",
+        "Hipocalcemia: irritabilidad neuromuscular aguda; en la forma crónica tratada, hipercalciuria, nefrolitiasis y calcificaciones"
+      ],
+      "fuente": [
+        "khan2019",
+        "clarke2023",
+        "rickets2016",
+        "hbs2023"
+      ],
+      "seccion": "Khan 2019 secciones 1(b) y 8; Clarke 2022 pregunta 1; Munns 2016 sección 1; Carsote 2023 resumen"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Los síntomas suelen aparecer con calcio corregido por albúmina bajo ~7,6 mg/dL (1,9 mmol/L), pero el umbral varía mucho según la velocidad de caída.",
+        "Clínica: parestesias peribucales y de los dedos, signos de Trousseau y Chvostek, tetania y espasmo carpopedal, laringoespasmo, QT prolongado y arritmias, convulsiones.",
+        "Causa más frecuente de hipocalcemia aguda sintomática en el hospital: daño de la función paratiroidea tras una tiroidectomía total (transitorio o permanente). Otras: paratiroidectomía selectiva (leve y transitoria), déficit severo de vitamina D, déficit de magnesio (considerar inhibidores de la bomba de protones), citotóxicos, pancreatitis, rabdomiólisis y transfusiones masivas.",
+        "Hipoparatiroidismo crónico: calcio iónico o corregido bajo con PTH indetectable o inapropiadamente baja, en dos ocasiones separadas por al menos 2 semanas. Apoyan el diagnóstico el fósforo alto, la 1,25-dihidroxivitamina D baja y la fracción excretada de calcio urinario alta.",
+        "El hipoparatiroidismo posquirúrgico se considera permanente si persiste más de 12 meses tras la cirugía (Segundo Taller 2022 y ESE 2025; antes se usaban 6 meses). La ESE advierte que aun después puede recuperarse.",
+        "Alrededor de 75% de los hipoparatiroidismos son posquirúrgicos. Entre los no quirúrgicos: autoinmune (aislado o en la poliendocrinopatía autoinmune tipo 1, por mutaciones de AIRE: candidiasis mucocutánea crónica, hipoparatiroidismo e insuficiencia suprarrenal), genéticos (DiGeorge 22q11, síndrome HDR por GATA3, hipocalcemia autosómica dominante por CASR activante), infiltración por cobre (Wilson) o hierro (talasemia, hemocromatosis), radiación y alteraciones del magnesio.",
+        "En el hipoparatiroidismo no quirúrgico se recomienda estudio genético si hay historia familiar, rasgos sindrómicos o edad menor de 40 años (Segundo Taller 2022).",
+        "Pseudohipoparatiroidismo: mismo perfil que el hipoparatiroidismo (calcio bajo, fósforo alto) pero con PTH alta. El tipo 1a se acompaña de osteodistrofia hereditaria de Albright (talla baja, cara redonda, braquidactilia del 4.º y 5.º metacarpiano)."
+      ],
+      "fuente": [
+        "se2016",
+        "clarke2023",
+        "iwhp2022",
+        "ese2025",
+        "khan2019"
+      ],
+      "seccion": "SE 2016 Presentación clínica y Causas; Clarke 2022 preguntas 1 y 4; Khan 2019 Introducción, Tabla 1 y sección de pseudohipoparatiroidismo"
+    },
+    "estudio": {
+      "puntos": [
+        "Exámenes iniciales en la hipocalcemia aguda: calcio corregido por albúmina, fósforo, PTH, urea y electrolitos, vitamina D y magnesio.",
+        "Tras una tiroidectomía total, medir PTH a las 12-24 h: una PTH >10 pg/mL prácticamente descarta el hipoparatiroidismo permanente (recomendación fuerte, Segundo Taller 2022). Muchos con PTH <10 pg/mL igual se recuperan.",
+        "Al iniciar el seguimiento de un hipoparatiroidismo crónico: calcio iónico o corregido, fósforo, magnesio, creatinina y VFGe, 25-OH vitamina D, calcio y creatinina en orina de 24 h, e imagen renal basal en busca de nefrocalcinosis o litiasis.",
+        "Con hipomagnesemia, la fracción excretada de magnesio orienta el origen: >4% sugiere pérdida renal y <2% pérdida extrarrenal.",
+        "La densitometría no se recomienda de rutina en el hipoparatiroidismo crónico: la masa ósea suele estar alta por el bajo recambio."
+      ],
+      "tabla": {
+        "columnas": [
+          "Cuadro",
+          "Fósforo",
+          "PTH",
+          "Dato que lo distingue"
+        ],
+        "filas": [
+          [
+            "Hipoparatiroidismo",
+            "Alto",
+            "Indetectable o inapropiadamente baja",
+            "1,25-dihidroxivitamina D baja, fracción excretada de calcio alta"
+          ],
+          [
+            "Pseudohipoparatiroidismo",
+            "Alto",
+            "Alta",
+            "Resistencia a la PTH; osteodistrofia de Albright en el tipo 1a"
+          ],
+          [
+            "Déficit de vitamina D",
+            "Bajo",
+            "Alta",
+            "25-OH vitamina D baja, fosfatasa alcalina alta, calciuria baja"
+          ],
+          [
+            "Déficit de magnesio",
+            "No orienta",
+            "Baja o inapropiadamente normal",
+            "Magnesio bajo; no corrige con calcio hasta reponer magnesio"
+          ],
+          [
+            "Hueso hambriento",
+            "Bajo",
+            "No baja (normal o alta)",
+            "Días después de una paratiroidectomía; magnesio a menudo bajo"
+          ]
+        ]
+      },
+      "fuente": [
+        "se2016",
+        "iwhp2022",
+        "clarke2023",
+        "khan2019",
+        "rickets2016",
+        "hbs2023"
+      ],
+      "seccion": "SE 2016 Investigaciones; Clarke 2022 preguntas 1, 3 y 6 y Discusión; Khan 2019 secciones 8 y 1(b); Munns 2016 sección 1.1; Carsote 2023 resumen"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Hipocalcemia severa: calcio <7,6 mg/dL (1,9 mmol/L) y/o síntomas con cualquier valor bajo el rango normal. Es una emergencia médica.",
+        "Bolo: 10-20 mL de gluconato de calcio al 10% en 50-100 mL de suero glucosado al 5% EV en 10 min, con monitoreo ECG; se puede repetir hasta que ceda la sintomatología.",
+        "Luego infusión: 100 mL de gluconato de calcio al 10% (10 ampollas) en 1 L de suero fisiológico o glucosado al 5% a 50-100 mL/h, titulada a normocalcemia y mantenida hasta que actúe el tratamiento de la causa. Cada ampolla de 10 mL aporta 2,2 mmol (unos 88 mg) de calcio elemental.",
+        "Alternativa del consenso canadiense: bolo de 1-2 g de gluconato de calcio al 10% (90-180 mg de calcio elemental) en 20 min, seguido de 1-3 mg/kg/h de calcio elemental, con monitoreo cardíaco continuo; iniciar además calcio oral y vitamina D activa.",
+        "El cloruro de calcio es más irritante para las venas y solo se usa por vía central. Equivalencia (adenda 2019): 10 mL de gluconato al 10% (2,2 mmol) equivalen a 4,4 mL de cloruro al 7,35% o 2,2 mL de cloruro al 14,7% (ampollas de 5 mmol); hay otras presentaciones, así que se calcula por mmol: bolo de 2,2-4,4 mmol e infusión de 1,1-2,2 mmol/h. No usar infusiones de calcio de gran volumen en enfermedad renal terminal ni en diálisis. Con arritmias o uso de digoxina: ECG continuo durante el calcio EV.",
+        "Hipoparatiroidismo (incluido el posoperatorio): calcitriol o alfacalcidol, partiendo con 0,25-0,5 µg/día (guía británica); el consenso canadiense parte con calcitriol 0,25 µg cada 12 h y titula cada 48-72 h. Son potentes causas de hipercalcemia: controles frecuentes.",
+        "Hipomagnesemia: suspender el fármaco causal y dar magnesio EV, 24 mmol en 24 h (6 g de sulfato de magnesio) en 500 mL de suero fisiológico o glucosado al 5%, hasta normalizar el magnesio.",
+        "Hipocalcemia leve (asintomática, calcio >7,6 mg/dL): calcio oral. Tras una tiroidectomía, repetir el calcio a las 24 h; si sigue en rango leve más de 72 h pese al calcio oral, agregar alfacalcidol 0,25 µg/día (o calcitriol).",
+        "Déficit de vitamina D como causa: carga de ~300.000 UI de colecalciferol o ergocalciferol en ~6-10 semanas.",
+        "Hipoparatiroidismo crónico: calcio más metabolito activo de vitamina D en primera línea (Segundo Taller 2022). Metas: calcio en la mitad inferior del rango normal o justo bajo él, calciuria <250 mg/24 h en mujeres y <300 mg/24 h en hombres, fósforo y magnesio normales, y 25-OH vitamina D en el rango normal del laboratorio con vitamina D nativa (Segundo Taller: por ejemplo, 20-50 ng/mL; el consenso canadiense 2019 pide 75 nmol/L, es decir, 30 ng/mL o más).",
+        "Hipercalciuria: lo más efectivo es bajar la calcemia; además tiazida con dieta hiposódica, vigilando presión, magnesio, potasio y función renal. El calcio se toma con las comidas para reducir la absorción de fósforo.",
+        "No usar cinacalcet (suprime la PTH residual). Bisfosfonatos, denosumab, estrógenos y raloxifeno no se usan de rutina: empeoran el bajo recambio óseo.",
+        "Considerar PTH si el control es inadecuado pese al máximo tratamiento convencional: hipocalcemia sintomática, hiperfosfemia, insuficiencia renal, hipercalciuria o mala calidad de vida.",
+        "Hueso hambriento: hipocalcemia severa con PTH no baja, desde el día 3 después de la paratiroidectomía (rango 1-7). Requiere calcio EV precoz y vitamina D, en general calcitriol; puede haber hipofosfemia e hipomagnesemia. Riesgo mayor con PTH y fosfatasa alcalina preoperatorias altas."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Calcio corregido por albúmina (o iónico), fósforo, magnesio, PTH, función renal y 25-OH vitamina D"
+        },
+        {
+          "si": "Síntomas o calcio <7,6 mg/dL",
+          "entonces": "Gluconato de calcio 10% 10-20 mL EV en 10 min con ECG, luego infusión continua",
+          "sino": "Calcio oral y tratar la causa"
+        },
+        {
+          "si": "Magnesio bajo",
+          "entonces": "Magnesio EV y suspender el fármaco causal (por ejemplo, IBP)",
+          "sino": "Seguir según la PTH"
+        },
+        {
+          "si": "PTH indetectable o inapropiadamente baja",
+          "entonces": "Hipoparatiroidismo: calcitriol (o alfacalcidol) más calcio",
+          "sino": "PTH alta: déficit de vitamina D (cargar colecalciferol), enfermedad renal o resistencia a la PTH"
+        },
+        {
+          "paso": "Hipoparatiroidismo crónico: calcio en la mitad inferior del rango y calciuria <250 mg/24 h (mujer) o <300 mg/24 h (hombre)"
+        }
+      ],
+      "fuente": [
+        "se2016",
+        "se2019",
+        "khan2019",
+        "clarke2023",
+        "iwhp2022",
+        "hbs2023"
+      ],
+      "seccion": "SE 2016 Manejo y adenda 2019; Khan 2019 secciones 1(b) y 1(c); Clarke 2022 preguntas 7 y 8 y Discusión; Carsote 2023 resumen"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Con alfacalcidol o calcitriol nuevo: calcio corregido a la semana del alta y, si está bien, al mes, a los 3 y a los 6 meses, con seguimiento por un especialista en calcio.",
+        "Hipoparatiroidismo estable: calcio, fósforo, magnesio, creatinina y VFGe cada 3-12 meses; 25-OH vitamina D cada 6-12 meses; calcio y creatinina en orina de 24 h cada 6-24 meses. Repetir el calcio pocos días después de un cambio importante de tratamiento.",
+        "Complicaciones descritas (mediana de los estudios): cataratas 24%, infecciones 18%, nefrocalcinosis o litiasis 15%, insuficiencia renal 13%, convulsiones 12%, depresión 11%, cardiopatía isquémica 9% y arritmias 7%. Pueden aparecer calcificaciones de los ganglios basales.",
+        "Embarazo: calcio en el rango normal medio a bajo, controlado cada 3-4 semanas y más seguido en el mes previo y posterior al parto. Evitar tiazidas, dosis altas de vitamina D2 o D3 y PTH.",
+        "Vitamina D en población general (Endocrine Society 2024): no se sugiere medir 25-OH vitamina D de rutina sin indicación establecida, y no hay evidencia clara que defina un nivel óptimo para prevenir enfermedades; esta recomendación no aplica a quienes tienen indicación, como la hipocalcemia. Los cortes de déficit (<12 ng/mL), insuficiencia (12-20) y suficiencia (>20) son los del consenso global de raquitismo 2016."
+      ],
+      "fuente": [
+        "se2016",
+        "clarke2023",
+        "khan2019",
+        "es2024",
+        "rickets2016"
+      ],
+      "seccion": "SE 2016 Seguimiento a largo plazo; Clarke 2022 preguntas 5, 6 y 9; Khan 2019 sección 2; Demay 2024 resumen; Munns 2016 sección 1"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-01",
+      "enunciado": "Según la guía de urgencia de la Society for Endocrinology, ¿cuál es la causa más frecuente de hipocalcemia aguda sintomática en pacientes hospitalizados?",
+      "alternativas": [
+        {
+          "texto": "Déficit severo de vitamina D",
+          "explicacion": "Es una causa reconocida, pero no la más frecuente en el hospital."
+        },
+        {
+          "texto": "Hipomagnesemia por inhibidores de la bomba de protones",
+          "explicacion": "Hay que considerarla, pero la guía no la señala como la causa principal."
+        },
+        {
+          "texto": "Pancreatitis aguda",
+          "explicacion": "Figura entre las otras causas, junto con la rabdomiólisis y las transfusiones masivas."
+        },
+        {
+          "texto": "Daño de la función paratiroidea tras una tiroidectomía total",
+          "explicacion": "Correcta. Es la causa más común en la práctica hospitalaria y puede ser transitoria o permanente."
+        },
+        {
+          "texto": "Paratiroidectomía selectiva por un adenoma paratiroideo único",
+          "explicacion": "Tras la paratiroidectomía selectiva la hipocalcemia suele ser leve y transitoria."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "se2016",
+        "seccion": "Potential causes",
+        "respaldo": "La guía señala que la causa más común de hipocalcemia aguda sintomática en el hospital es la alteración de la función paratiroidea por una tiroidectomía total, que puede ser temporal o permanente.",
+        "cita": "cause of acute symptomatic hypocalcaemia in hospital practice is disruption of parathyroid gland function due to total thyroidectomy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314808/"
+      },
+      "puntoClave": "Hipocalcemia aguda sintomática en el hospital: la causa más común es la tiroidectomía total."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-02",
+      "enunciado": "Según la guía británica de urgencia, ¿qué define una hipocalcemia severa que debe manejarse como emergencia médica?",
+      "alternativas": [
+        {
+          "texto": "Calcio corregido <8,4 mg/dL en cualquier paciente, con o sin síntomas",
+          "explicacion": "8,4 mg/dL (2,1 mmol/L) es el valor sobre el cual se puede dar de alta tras una tiroidectomía, no el umbral de severidad."
+        },
+        {
+          "texto": "Calcio corregido <7,6 mg/dL, o hipocalcemia con síntomas",
+          "explicacion": "Correcta. Basta con estar bajo 1,9 mmol/L o tener síntomas con cualquier calcemia bajo lo normal."
+        },
+        {
+          "texto": "Calcio corregido <6,0 mg/dL aunque no haya síntomas",
+          "explicacion": "El corte es 7,6 mg/dL, y los síntomas por sí solos ya definen severidad."
+        },
+        {
+          "texto": "Solo la presencia de convulsiones o laringoespasmo, sin importar la cifra",
+          "explicacion": "Cualquier síntoma de hipocalcemia con calcio bajo el rango normal la define como severa."
+        },
+        {
+          "texto": "Calcio iónico bajo con QT normal",
+          "explicacion": "La guía define la severidad por el calcio corregido <1,9 mmol/L o por la presencia de síntomas."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "se2016",
+        "seccion": "Management: Severe hypocalcaemia",
+        "respaldo": "Se define hipocalcemia severa como calcio sérico <1,9 mmol/L y/o síntomas con cualquier nivel bajo el rango de referencia, y se considera una emergencia médica.",
+        "cita": "Severe hypocalcaemia: serum calcium <1.9 mmol/L and/or symptomatic at any level below reference range.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314808/"
+      },
+      "puntoClave": "Hipocalcemia severa: calcio <7,6 mg/dL (1,9 mmol/L) o síntomas con cualquier valor bajo lo normal."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-03",
+      "enunciado": "Tras el bolo inicial de gluconato de calcio en una hipocalcemia severa, ¿qué indica la guía británica?",
+      "alternativas": [
+        {
+          "texto": "Infusión de gluconato 10% (10 ampollas en 1 L) a 50-100 mL/h",
+          "explicacion": "Correcta. Se diluyen 100 mL de gluconato 10% en 1 L de suero fisiológico o glucosado al 5%, se titula a normocalcemia y se mantiene hasta que el tratamiento de la causa haga efecto."
+        },
+        {
+          "texto": "Cambiar a cloruro de calcio por vía periférica, que irrita menos",
+          "explicacion": "El cloruro de calcio es más irritante y solo debe darse por vía central."
+        },
+        {
+          "texto": "Suspender el calcio EV apenas ceden los síntomas y pasar a calcio oral",
+          "explicacion": "El bolo debe seguirse de una infusión continua hasta que actúe el tratamiento de la causa."
+        },
+        {
+          "texto": "Repetir bolos cada 6 horas sin infusión continua",
+          "explicacion": "La guía indica una infusión continua después del bolo, no bolos programados."
+        },
+        {
+          "texto": "Infusión de gran volumen también en pacientes en diálisis",
+          "explicacion": "Las infusiones de calcio de gran volumen no deben usarse en enfermedad renal terminal ni en diálisis."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "se2016",
+        "seccion": "Management: Severe hypocalcaemia",
+        "respaldo": "Después del bolo se diluyen 100 mL de gluconato de calcio al 10% (10 ampollas) en 1 L de suero fisiológico o glucosado al 5% y se infunden a 50-100 mL/h, titulando hasta la normocalcemia y hasta que el tratamiento de la causa surta efecto.",
+        "cita": "calcium gluconate (10 vials) in 1 L of Normal saline or 5% dextrose and infuse at 50–100 mL/h",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314808/"
+      },
+      "puntoClave": "Tras el bolo: 10 ampollas de gluconato 10% en 1 L a 50-100 mL/h, titulando a normocalcemia."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-04",
+      "enunciado": "Mujer de 70 años, usuaria crónica de omeprazol, con calcio corregido de 7,2 mg/dL que no se corrige pese al calcio EV. Magnesio 0,9 mg/dL y PTH en rango normal bajo. ¿Cuál es la interpretación y la conducta más adecuadas?",
+      "alternativas": [
+        {
+          "texto": "Hipoparatiroidismo autoinmune: calcitriol en dosis altas",
+          "explicacion": "El magnesio bajo explica la PTH inapropiada; sin corregirlo la hipocalcemia no responde."
+        },
+        {
+          "texto": "Déficit de vitamina D: carga de 300.000 UI de colecalciferol",
+          "explicacion": "En el déficit de vitamina D la PTH está alta, no inapropiadamente baja."
+        },
+        {
+          "texto": "Hipomagnesemia que suprime la PTH: reponer magnesio EV",
+          "explicacion": "Correcta. La hipocalcemia con déficit de magnesio resiste al calcio y a la vitamina D y responde rápido al magnesio."
+        },
+        {
+          "texto": "La hipomagnesemia estimula la PTH: basta con subir el calcio EV",
+          "explicacion": "Es al revés: el magnesio bajo suprime la síntesis y secreción de PTH."
+        },
+        {
+          "texto": "Pseudohipoparatiroidismo: medir PTH y no reponer magnesio",
+          "explicacion": "En el pseudohipoparatiroidismo la PTH está alta y el magnesio no es la causa."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "khan2019",
+        "seccion": "1(b) Manejo de la hipocalcemia aguda",
+        "respaldo": "El magnesio bajo suprime aún más la síntesis y secreción de PTH y produce resistencia tisular a la PTH; la hipocalcemia con déficit de magnesio es resistente al calcio y a la vitamina D, pero responde rápido al aporte de magnesio.",
+        "cita": "Low serum magnesium leads to further suppression of PTH synthesis and secretion",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6365672/"
+      },
+      "puntoClave": "Hipocalcemia refractaria con magnesio bajo: reponer magnesio; sin eso no corrige."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-05",
+      "enunciado": "Junto con calcio bajo y PTH inapropiadamente baja, ¿qué hallazgos apoyan el diagnóstico de hipoparatiroidismo crónico?",
+      "alternativas": [
+        {
+          "texto": "Fósforo bajo, calcitriol alto y calciuria baja",
+          "explicacion": "La falta de PTH sube el fósforo y baja el calcitriol."
+        },
+        {
+          "texto": "Fósforo alto, PTH alta y calciuria baja",
+          "explicacion": "PTH alta con calcio bajo y fósforo alto sugiere resistencia a la PTH (pseudohipoparatiroidismo)."
+        },
+        {
+          "texto": "Fósforo bajo, 25-OH vitamina D baja y fosfatasa alcalina alta",
+          "explicacion": "Es el perfil del déficit de vitamina D con hiperparatiroidismo secundario."
+        },
+        {
+          "texto": "Fósforo bajo y magnesio bajo días después de una paratiroidectomía",
+          "explicacion": "Sugiere hueso hambriento, en que la PTH no está baja."
+        },
+        {
+          "texto": "Fósforo alto, calcitriol bajo y fracción excretada de calcio alta",
+          "explicacion": "Correcta. Son las alteraciones adicionales que causa la falta de PTH."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "clarke2023",
+        "seccion": "Pregunta 1: ¿Cómo se diagnostica el hipoparatiroidismo crónico?",
+        "respaldo": "Además del calcio bajo con PTH indetectable o inapropiadamente baja, apoyan el diagnóstico el fósforo sérico alto, la 1,25-dihidroxivitamina D baja y la mayor fracción excretada de calcio urinario.",
+        "cita": "Additional abnormalities caused by low PTH supporting the diagnosis include increased serum phosphorus, decreased 1,25(OH)2D",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10118814/"
+      },
+      "puntoClave": "Hipoparatiroidismo: calcio bajo, fósforo alto, calcitriol bajo y fracción excretada de calcio alta."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-06",
+      "enunciado": "Mujer de 26 años con hipoparatiroidismo no quirúrgico, sin rasgos sindrómicos ni familiares afectados. Según el Segundo Taller Internacional, ¿qué corresponde respecto del estudio genético?",
+      "alternativas": [
+        {
+          "texto": "No indicarlo, porque no hay historia familiar",
+          "explicacion": "La historia familiar es solo uno de los tres criterios; la edad basta."
+        },
+        {
+          "texto": "Recomendarlo, porque tiene menos de 40 años",
+          "explicacion": "Correcta. Se recomienda con historia familiar, rasgos sindrómicos o edad menor de 40 años."
+        },
+        {
+          "texto": "Indicarlo solo si presenta candidiasis mucocutánea",
+          "explicacion": "La candidiasis orienta a estudiar AIRE, pero no es requisito para el estudio genético."
+        },
+        {
+          "texto": "Rotularlo como hipoparatiroidismo autoinmune sin más estudio",
+          "explicacion": "El panel aconseja no usar el rótulo autoinmune fuera del síndrome APECED, porque no hay prueba diagnóstica definitiva."
+        },
+        {
+          "texto": "Indicarlo solo si la PTH es indetectable",
+          "explicacion": "El nivel de PTH no es criterio para el estudio genético."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "clarke2023",
+        "seccion": "Pregunta 4: Rol del estudio genético",
+        "respaldo": "En el hipoparatiroidismo no quirúrgico se recomienda estudio genético si hay historia familiar de hipoparatiroidismo no quirúrgico, rasgos sindrómicos o edad menor de 40 años.",
+        "cita": "or present with syndromic features, or are younger than 40 years, genetic testing is recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10118814/"
+      },
+      "puntoClave": "Hipoparatiroidismo no quirúrgico: estudio genético si hay historia familiar, rasgos sindrómicos o <40 años."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-07",
+      "enunciado": "Hombre de 48 años con hipoparatiroidismo posquirúrgico de 2 años, tratado con calcio y calcitriol. Según el Segundo Taller Internacional, ¿cuál es la meta de calcemia?",
+      "alternativas": [
+        {
+          "texto": "Mitad superior del rango normal, para evitar síntomas",
+          "explicacion": "Una calcemia alta aumenta la hipercalciuria, que se busca evitar."
+        },
+        {
+          "texto": "Normalizar la PTH antes de fijar una meta de calcio",
+          "explicacion": "En el hipoparatiroidismo la PTH no se normaliza con el tratamiento convencional."
+        },
+        {
+          "texto": "Solo la ausencia de síntomas, sin meta de laboratorio",
+          "explicacion": "El panel define una meta de calcemia y otra de calciuria."
+        },
+        {
+          "texto": "Mitad inferior del rango normal o justo bajo él",
+          "explicacion": "Correcta. Alivia la hipocalcemia sintomática y reduce la hipercalciuria."
+        },
+        {
+          "texto": "Cerca de 10 mg/dL, en el límite superior",
+          "explicacion": "Mantener el calcio alto favorece la hipercalciuria y la nefrolitiasis."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "clarke2023",
+        "seccion": "Pregunta 8: Recomendaciones de manejo",
+        "respaldo": "El panel propone tratar con calcio y un análogo activo de vitamina D para llevar el calcio a la mitad inferior del rango normal o justo bajo él, aliviando los síntomas y evitando la hipercalciuria.",
+        "cita": "the lower half of the normal reference range or just below the normal reference range",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10118814/"
+      },
+      "puntoClave": "Meta en hipoparatiroidismo crónico: calcio en la mitad inferior del rango normal o justo bajo él."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-08",
+      "enunciado": "Mujer de 22 años con talla baja y braquidactilia del cuarto y quinto metacarpiano. Calcio corregido 7,5 mg/dL, fósforo 6,1 mg/dL, PTH 310 pg/mL, magnesio, 25-OH vitamina D y creatinina normales. ¿Cuál es el diagnóstico más probable?",
+      "alternativas": [
+        {
+          "texto": "Pseudohipoparatiroidismo",
+          "explicacion": "Correcta. Calcio bajo y fósforo alto como en el hipoparatiroidismo, pero con PTH alta, más rasgos de osteodistrofia de Albright."
+        },
+        {
+          "texto": "Hipoparatiroidismo autoinmune",
+          "explicacion": "En el hipoparatiroidismo la PTH está indetectable o inapropiadamente baja."
+        },
+        {
+          "texto": "Déficit de vitamina D",
+          "explicacion": "La 25-OH vitamina D es normal, y en el déficit el fósforo está bajo."
+        },
+        {
+          "texto": "Hipomagnesemia funcional",
+          "explicacion": "El magnesio es normal y la hipomagnesemia suprime la PTH."
+        },
+        {
+          "texto": "Enfermedad renal crónica",
+          "explicacion": "La creatinina es normal."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "khan2019",
+        "seccion": "Introducción y sección de pseudohipoparatiroidismo",
+        "respaldo": "Los síndromes de resistencia a la PTH tienen el mismo perfil bioquímico que el hipoparatiroidismo (calcio bajo, fósforo alto), pero con PTH elevada. El tipo 1a se asocia a osteodistrofia hereditaria de Albright.",
+        "cita": "PTH resistance syndromes have the same biochemical profile as hypoparathyroidism however PTH levels are elevated.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6365672/"
+      },
+      "puntoClave": "Calcio bajo, fósforo alto y PTH alta: pseudohipoparatiroidismo (resistencia a la PTH)."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 61 años, operada hace 3 días de un adenoma paratiroideo de 3,2 g. Antes de la cirugía tenía calcio de 12,8 mg/dL, PTH 640 pg/mL, fosfatasa alcalina 980 U/L y tumores pardos. Hoy presenta parestesias y signo de Chvostek. Calcio corregido 6,9 mg/dL, fósforo 1,9 mg/dL, magnesio 1,4 mg/dL y PTH 74 pg/mL (VN: 15-65). El diagnóstico más probable es:",
+      "alternativas": [
+        {
+          "texto": "Hipoparatiroidismo posquirúrgico permanente",
+          "explicacion": "Incorrecta. La PTH no está baja, y la permanencia se define recién tras 12 meses."
+        },
+        {
+          "texto": "Síndrome de hueso hambriento",
+          "explicacion": "Correcta. Hipocalcemia severa desde el día 3 con PTH no baja, fósforo y magnesio bajos, tras una enfermedad ósea de alto recambio."
+        },
+        {
+          "texto": "Hipomagnesemia como causa primaria",
+          "explicacion": "Incorrecta. El magnesio bajo acompaña al hueso hambriento, pero la PTH no está suprimida."
+        },
+        {
+          "texto": "Pseudohipoparatiroidismo",
+          "explicacion": "Incorrecta. Es un trastorno hereditario con fósforo alto; aquí el fósforo está bajo."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "hbs2023",
+        "seccion": "Resumen",
+        "respaldo": "La fase precoz del hueso hambriento es una hipocalcemia severa con PTH no baja (lo que la diferencia del hipoparatiroidismo), que empieza hacia el día 3 y requiere calcio EV y vitamina D. Puede haber hipofosfemia e hipomagnesemia; la PTH y la fosfatasa alcalina preoperatorias altas son los principales predictores.",
+        "cita": "EP is due to severe hypocalcemia with various clinical elements (<8.4 mg/dL) with non-low PTH (to be differentiated from hypoparathyroidism)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10252569/"
+      },
+      "puntoClave": "Hueso hambriento: hipocalcemia severa tras paratiroidectomía con PTH no baja, fósforo y magnesio bajos."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-p02",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 45 años con hipoparatiroidismo posquirúrgico de 3 años, en carbonato de calcio 1 g cada 8 h y calcitriol 0,5 µg cada 12 h. Asintomática. Calcio corregido 10,1 mg/dL (VN: 8,5-10,2), fósforo 4,2 mg/dL, magnesio y creatinina normales, calciuria 390 mg/24 h. Ecografía renal normal. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Agregar furosemida para eliminar el exceso de calcio",
+          "explicacion": "Incorrecta. El diurético de asa aumenta la calciuria; el que la reduce es la tiazida."
+        },
+        {
+          "texto": "Agregar cinacalcet para reducir la calciuria",
+          "explicacion": "Incorrecta. El cinacalcet no debe usarse: suprime la PTH residual."
+        },
+        {
+          "texto": "Reducir calcitriol y calcio para bajar la calcemia",
+          "explicacion": "Correcta. Bajar la calcemia a la mitad inferior del rango es la forma más efectiva de reducir la calciuria, cuya meta en mujeres es <250 mg/24 h (Segundo Taller 2022)."
+        },
+        {
+          "texto": "Mantener las dosis y repetir la calciuria en 2 años",
+          "explicacion": "Incorrecta. La calciuria supera la meta y la calcemia está en el límite superior: hay que ajustar ahora."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "khan2019",
+        "seccion": "1(c) Estrategias para bajar la calciuria",
+        "respaldo": "Reducir la carga filtrada de calcio bajando la calcemia es el método más efectivo para disminuir la calciuria en el hipoparatiroidismo crónico. Las tiazidas con dieta hiposódica también ayudan.",
+        "cita": "Reducing the filtered renal load of calcium by decreasing serum calcium is the most effective method to lower urinary calcium",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6365672/"
+      },
+      "puntoClave": "Hipercalciuria en hipoparatiroidismo: primero bajar la calcemia a la mitad inferior; luego tiazida con poca sal."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-p03",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 63 años con consumo de alcohol de riesgo, diarrea crónica y uso de omeprazol, derivado desde el consultorio por calambres y parestesias. Calcio corregido 7,3 mg/dL, fósforo 3,6 mg/dL, PTH 21 pg/mL (VN: 15-65), 25-OH vitamina D 26 ng/mL, creatinina 0,9 mg/dL y albúmina 4,0 g/dL. ¿Qué examen solicita a continuación?",
+      "alternativas": [
+        {
+          "texto": "1,25-dihidroxivitamina D",
+          "explicacion": "Incorrecta. No explica una PTH inapropiadamente normal frente a la hipocalcemia."
+        },
+        {
+          "texto": "Estudio genético del gen AIRE",
+          "explicacion": "Incorrecta. Se reserva para el hipoparatiroidismo no quirúrgico con rasgos de APECED, tras descartar causas funcionales."
+        },
+        {
+          "texto": "Cintigrama de paratiroides",
+          "explicacion": "Incorrecta. Es un examen de localización para el hiperparatiroidismo, no para la hipocalcemia."
+        },
+        {
+          "texto": "Magnesio sérico",
+          "explicacion": "Correcta. Alcohol, diarrea e inhibidores de la bomba de protones causan hipomagnesemia, que suprime la PTH y explica su valor inapropiado."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "khan2019",
+        "seccion": "8. Hipoparatiroidismo funcional (déficit o exceso de magnesio)",
+        "respaldo": "Tanto la hipomagnesemia como la hipermagnesemia alteran la función paratiroidea, y las alteraciones del magnesio deben evaluarse y corregirse. La guía británica pide magnesio en el estudio inicial y advierte sobre la hipomagnesemia por inhibidores de la bomba de protones.",
+        "cita": "Both hypomagnesemia and hypermagnesemia can impair parathyroid function.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6365672/"
+      },
+      "puntoClave": "Hipocalcemia con PTH inapropiadamente normal y alcohol, diarrea o IBP: medir magnesio."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-p04",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 39 años, en el primer día después de una tiroidectomía total por bocio multinodular, presenta parestesias peribucales y espasmo carpopedal. Calcio corregido 7,1 mg/dL, magnesio normal. El ECG muestra QT prolongado. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Gluconato de calcio 10% EV en 10 minutos y luego infusión",
+          "explicacion": "Correcta. Es una hipocalcemia severa sintomática: bolo de 10-20 mL de gluconato al 10% en 10 min con monitoreo ECG, seguido de infusión continua."
+        },
+        {
+          "texto": "Carbonato de calcio oral y control de calcemia en 24 horas",
+          "explicacion": "Incorrecta. Ese manejo es para la hipocalcemia leve y asintomática."
+        },
+        {
+          "texto": "Calcitriol oral como única medida",
+          "explicacion": "Incorrecta. El calcitriol trata la causa, pero no reemplaza al calcio EV en una emergencia."
+        },
+        {
+          "texto": "Sulfato de magnesio EV antes de cualquier aporte de calcio",
+          "explicacion": "Incorrecta. El magnesio es normal; se repone cuando la hipocalcemia se asocia a hipomagnesemia."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "se2016",
+        "seccion": "Management: Severe hypocalcaemia",
+        "respaldo": "En la hipocalcemia severa se administran 10-20 mL de gluconato de calcio al 10% en 50-100 mL de suero glucosado al 5% EV en 10 min con monitoreo ECG, repitiendo hasta que ceda la sintomatología, y luego una infusión continua.",
+        "cita": "Initially, give 10–20 mL 10% calcium gluconate in 50–100 mL of 5% dextrose i.v. over 10 min with ECG monitoring.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314808/"
+      },
+      "puntoClave": "Hipocalcemia sintomática: gluconato 10% 10-20 mL EV en 10 min con ECG y luego infusión."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-e01",
+      "tipo": "vf",
+      "afirmacion": "El hipoparatiroidismo posquirúrgico se considera permanente si persiste más de 12 meses después de la cirugía.",
+      "verdadero": true,
+      "explicacion": "Así lo definen el Segundo Taller 2022 y la ESE 2025, que reemplazaron el plazo previo de 6 meses. La ESE agrega que la recuperación aún es posible después.",
+      "fuente": {
+        "ref": "ese2025",
+        "seccion": "Resumen (pregunta clínica I)",
+        "respaldo": "La guía europea define el hipoparatiroidismo posquirúrgico como el que persiste más de 12 meses tras la cirugía, y advierte que puede haber recuperación incluso después.",
+        "cita": "Postsurgical HypoPT should be defined as persisting more than 12 months following surgery; recovery could be expected even thereafter",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/41231236/"
+      },
+      "puntoClave": "Hipoparatiroidismo posquirúrgico permanente: más de 12 meses."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-e02",
+      "tipo": "vf",
+      "afirmacion": "En el hipoparatiroidismo crónico, el cinacalcet es una opción para reducir la hipercalciuria.",
+      "verdadero": false,
+      "explicacion": "Nunca debe usarse: suprime la secreción residual de PTH. Para la hipercalciuria se baja la calcemia y se agrega tiazida con dieta hiposódica.",
+      "fuente": {
+        "ref": "clarke2023",
+        "seccion": "Discusión",
+        "respaldo": "El cinacalcet no debe usarse nunca en el hipoparatiroidismo porque impide la secreción residual de PTH; las tiazidas sí pueden reducir la calciuria.",
+        "cita": "Cinacalcet should never be used as this prevents residual PTH secretion by the remaining parathyroid glands if present",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10118814/"
+      },
+      "puntoClave": "En el hipoparatiroidismo no se usa cinacalcet; la calciuria se baja con menos calcemia y tiazida."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-e03",
+      "tipo": "vf",
+      "afirmacion": "En el hipoparatiroidismo crónico no se recomienda la densitometría de rutina, porque la masa ósea suele estar alta.",
+      "verdadero": true,
+      "explicacion": "La falta de PTH reduce el recambio óseo y preserva la masa ósea. Si se pide, se mide en columna, cadera y cuello femoral.",
+      "fuente": {
+        "ref": "clarke2023",
+        "seccion": "Discusión",
+        "respaldo": "La evaluación ósea con DXA, fracturas vertebrales o TBS no se recomienda de rutina, porque estos pacientes suelen tener masa ósea alta por la falta de PTH.",
+        "cita": "are not routinely recommended because these patients usually have high bone mass due to absence or lack of circulating PTH",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10118814/"
+      },
+      "puntoClave": "Hipoparatiroidismo: masa ósea alta, sin densitometría de rutina."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-e04",
+      "tipo": "vf",
+      "afirmacion": "La guía 2024 de la Endocrine Society sugiere medir de rutina la 25-OH vitamina D en la población general para pesquisar el déficit.",
+      "verdadero": false,
+      "explicacion": "Sugiere no medirla de rutina en las poblaciones estudiadas, que no tenían indicación establecida. No aplica a quien tiene una indicación, como la hipocalcemia.",
+      "fuente": {
+        "ref": "es2024",
+        "seccion": "Resumen (resultados)",
+        "respaldo": "No hubo evidencia de ensayos que apoye la medición rutinaria de 25-OH vitamina D en la población general, y el panel sugiere no hacerla en ninguna de las poblaciones consideradas.",
+        "cita": "the panel suggests against routine 25(OH)D testing in all populations considered",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/38828931/"
+      },
+      "puntoClave": "Sin indicación establecida no se mide 25-OH vitamina D de rutina; en la hipocalcemia sí."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-e05",
+      "tipo": "cifra",
+      "texto": "Cada ampolla de 10 mL de gluconato de calcio al 10% contiene ___ mmol de calcio.",
+      "correcta": "2,2",
+      "distractores": [
+        "0,9",
+        "4,5",
+        "5"
+      ],
+      "explicacion": "Equivale a unos 88 mg de calcio elemental. El cloruro de calcio viene en varias concentraciones (10 mL al 7,35% o 5 mL al 14,7% traen 5 mmol), por eso la adenda pide calcular la dosis en mmol.",
+      "fuente": {
+        "ref": "se2019",
+        "seccion": "Adenda sobre equivalencia de dosis",
+        "respaldo": "La adenda precisa que cada ampolla de 10 mL de gluconato de calcio al 10% contiene 2,2 mmol de calcio, mientras que las presentaciones habituales de cloruro de calcio contienen 5 mmol.",
+        "cita": "Each 10 mL vial of 10% calcium gluconate contains 2.2 mmol of calcium.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8117371/"
+      },
+      "puntoClave": "Ampolla de gluconato de calcio 10% (10 mL): 2,2 mmol, unos 88 mg de calcio elemental."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-e06",
+      "tipo": "cifra",
+      "texto": "Si la hipocalcemia se debe a déficit de vitamina D, la guía británica indica una carga de ~___ UI de colecalciferol o ergocalciferol en 6-10 semanas.",
+      "correcta": "300.000",
+      "distractores": [
+        "50.000",
+        "100.000",
+        "600.000"
+      ],
+      "explicacion": "Se reparte en unas 6-10 semanas. En el hipoparatiroidismo, en cambio, el tratamiento de la causa es el calcitriol o el alfacalcidol.",
+      "fuente": {
+        "ref": "se2016",
+        "seccion": "Management: Mild hypocalcaemia",
+        "respaldo": "Si la causa es el déficit de vitamina D, se carga con alrededor de 300.000 UI de colecalciferol o ergocalciferol en unas 6-10 semanas.",
+        "cita": "load with ~300,000 units of cole- or ergocalciferol over ~6–10 weeks",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314808/"
+      },
+      "puntoClave": "Hipocalcemia por déficit de vitamina D: carga de ~300.000 UI en 6-10 semanas."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-e07",
+      "tipo": "cifra",
+      "texto": "Una PTH mayor de ___ pg/mL a las 12-24 h de una tiroidectomía total prácticamente descarta el hipoparatiroidismo permanente.",
+      "correcta": "10",
+      "distractores": [
+        "5",
+        "25",
+        "65"
+      ],
+      "explicacion": "Medir PTH a las 12-24 h es una recomendación fuerte del Segundo Taller. Con PTH bajo 10 pg/mL muchos igual se recuperan.",
+      "fuente": {
+        "ref": "iwhp2022",
+        "seccion": "Resumen (recomendación con GRADE)",
+        "respaldo": "Se recomienda medir PTH dentro de 12 a 24 h después de una tiroidectomía total; una PTH >10 pg/mL (1,05 pmol/L) prácticamente excluye el hipoparatiroidismo a largo plazo.",
+        "cita": "PTH > 10 pg/mL (1.05 pmol/L) virtually excludes long-term HypoPT.",
+        "enlace": "https://pubmed.ncbi.nlm.nih.gov/36054621/"
+      },
+      "puntoClave": "PTH >10 pg/mL a las 12-24 h de una tiroidectomía: hipoparatiroidismo permanente muy improbable."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada causa de hipocalcemia con su perfil de laboratorio.",
+      "pares": [
+        [
+          "Hipoparatiroidismo",
+          "PTH baja, fósforo alto"
+        ],
+        [
+          "Pseudohipoparatiroidismo",
+          "PTH alta, fósforo alto"
+        ],
+        [
+          "Déficit de vitamina D",
+          "PTH alta, fósforo bajo"
+        ],
+        [
+          "Déficit de magnesio",
+          "Refractaria al calcio hasta reponer magnesio"
+        ]
+      ],
+      "explicacion": "En el déficit de vitamina D la PTH alta aumenta la fosfaturia, por eso el fósforo baja; en la falta o resistencia a la PTH el fósforo sube.",
+      "fuente": {
+        "ref": "rickets2016",
+        "seccion": "Sección 1.1: Diagnóstico bioquímico",
+        "respaldo": "En el raquitismo y la osteomalacia carenciales bajan la 25-OH vitamina D, el fósforo, el calcio y la calciuria, mientras que la PTH, la fosfatasa alcalina y la fosfaturia suben.",
+        "cita": "Conversely, serum PTH, ALP, and urinary phosphorus levels are invariably elevated",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880117/"
+      },
+      "puntoClave": "Fósforo alto con PTH baja o alta: falta o resistencia a la PTH; fósforo bajo con PTH alta: déficit de vitamina D."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada control del hipoparatiroidismo crónico con la frecuencia que propone el Segundo Taller.",
+      "pares": [
+        [
+          "Calcio, fósforo, magnesio y creatinina",
+          "Cada 3-12 meses"
+        ],
+        [
+          "25-OH vitamina D",
+          "Cada 6-12 meses"
+        ],
+        [
+          "Calcio en orina de 24 h",
+          "Cada 6-24 meses"
+        ],
+        [
+          "Calcio durante el embarazo",
+          "Cada 3-4 semanas"
+        ]
+      ],
+      "explicacion": "Son frecuencias para pacientes estables; los inestables se controlan según la clínica, y el calcio se repite pocos días después de un cambio importante de tratamiento.",
+      "fuente": {
+        "ref": "clarke2023",
+        "seccion": "Pregunta 6: Monitoreo; Pregunta 9: Embarazo",
+        "respaldo": "En pacientes estables: calcio, fósforo, magnesio, creatinina y VFGe cada 3-12 meses; 25-OH vitamina D cada 6-12 meses; calcio y creatinina urinaria de 24 h cada 6-24 meses. En el embarazo, calcio cada 3-4 semanas.",
+        "cita": "stable patients should be assessed for serum ionized or albumin-adjusted calcium, phosphorus, magnesium, creatinine, and eGFR every 3-12 months",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10118814/"
+      },
+      "puntoClave": "Hipoparatiroidismo estable: química cada 3-12 meses, vitamina D cada 6-12, calciuria cada 6-24."
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena el manejo de una hipocalcemia leve y asintomática después de una tiroidectomía, según la guía británica.",
+      "pasos": [
+        "Iniciar calcio oral",
+        "Repetir la calcemia a las 24 horas",
+        "Si sigue en rango leve, aumentar el calcio oral",
+        "Si persiste más de 72 horas, agregar alfacalcidol o calcitriol"
+      ],
+      "explicacion": "Si el calcio corregido supera 8,4 mg/dL (2,1 mmol/L) se puede dar de alta con control en 1 semana.",
+      "fuente": {
+        "ref": "se2016",
+        "seccion": "Management: Mild hypocalcaemia",
+        "respaldo": "En la hipocalcemia leve se inicia calcio oral; tras una tiroidectomía se repite el calcio a las 24 h, se aumenta el calcio si sigue entre 1,9 y 2,1 mmol/L, y si sigue en rango leve más de 72 h se agrega alfacalcidol 0,25 µg/día (o calcitriol).",
+        "cita": "If patient remains in mild hypocalcaemic range beyond 72 h",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314808/"
+      },
+      "puntoClave": "Hipocalcemia leve postiroidectomía: calcio oral, control a 24 h y vitamina D activa si dura más de 72 h."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-t01",
+      "frente": "¿Umbral de hipocalcemia severa en la guía británica?",
+      "reverso": "Calcio corregido <7,6 mg/dL (1,9 mmol/L) o síntomas con cualquier valor bajo lo normal.",
+      "ref": "se2016"
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-t02",
+      "frente": "¿Signos clínicos de hipocalcemia?",
+      "reverso": "Parestesias peribucales y de dedos, Trousseau, Chvostek, tetania, laringoespasmo, QT prolongado, arritmias y convulsiones.",
+      "ref": "se2016"
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-t03",
+      "frente": "¿Cómo está la PTH en el hueso hambriento?",
+      "reverso": "No baja (normal o alta), a diferencia del hipoparatiroidismo; suele haber fósforo y magnesio bajos.",
+      "ref": "hbs2023"
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-t04",
+      "frente": "¿Meta de calciuria en el hipoparatiroidismo crónico?",
+      "reverso": "<250 mg/24 h en mujeres y <300 mg/24 h en hombres.",
+      "ref": "clarke2023"
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-t05",
+      "frente": "¿Dosis inicial de calcitriol en el hipoparatiroidismo?",
+      "reverso": "0,25 µg cada 12 h según el consenso canadiense; 0,25-0,5 µg/día según la guía británica. Ajustes cada 48-72 h.",
+      "ref": "khan2019"
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-t06",
+      "frente": "¿Cuándo considerar PTH en el hipoparatiroidismo crónico?",
+      "reverso": "Control inadecuado pese al máximo tratamiento convencional: hipocalcemia sintomática, hiperfosfemia, insuficiencia renal, hipercalciuria o mala calidad de vida.",
+      "ref": "clarke2023"
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-t07",
+      "frente": "¿Tríada de la poliendocrinopatía autoinmune tipo 1?",
+      "reverso": "Candidiasis mucocutánea crónica, hipoparatiroidismo e insuficiencia suprarrenal; mutaciones de AIRE.",
+      "ref": "khan2019"
+    },
+    {
+      "id": "endo-hipocalcemia-hipoparatiroidismo-t08",
+      "frente": "¿Estado de vitamina D según el consenso global de raquitismo?",
+      "reverso": "Déficit <12 ng/mL (<30 nmol/L), insuficiencia 12-20 ng/mL, suficiencia >20 ng/mL.",
+      "ref": "rickets2016"
+    }
+  ]
+}

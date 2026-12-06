@@ -1,0 +1,887 @@
+{
+  "id": "endo-dislipidemia",
+  "especialidad": "Endocrinología",
+  "tema": "Dislipidemia",
+  "orden": 21,
+  "fuentes": [
+    {
+      "id": "accaha2026nota",
+      "sociedad": "ACC/AHA y 9 sociedades",
+      "guia": "Comunicado oficial de la 2026 ACC/AHA/AACVPR/ABC/ACPM/ADA/AGS/APhA/ASPC/NLA/PCNA Guideline on the Management of Dyslipidemia (13 mar 2026). Texto completo en JACC (doi 10.1016/j.jacc.2025.11.016) y Circulation (doi 10.1161/CIR.0000000000001423), que bloquean la lectura automática; se usó el resumen oficial del ACC",
+      "anio": 2026,
+      "url": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
+    },
+    {
+      "id": "accaha2026metas",
+      "sociedad": "ACC (Cardiology Magazine)",
+      "guia": "Getting to Goals: Applying the 2026 Dyslipidemia Guideline in High-Risk Patients (artículo del ACC que resume la guía ACC/AHA 2026, con su presidente, sep 2026; resumen oficial, no el texto de la guía)",
+      "anio": 2026,
+      "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/09/01/01/Feature-Getting-to-Goals"
+    },
+    {
+      "id": "accaha2026practica",
+      "sociedad": "ACC (Cardiology Magazine)",
+      "guia": "Lower Sooner: How the 2026 Dyslipidemia Guideline Changes Practice (artículo del ACC que resume la guía ACC/AHA 2026, jul 2026; resumen oficial, no el texto de la guía)",
+      "anio": 2026,
+      "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/07/01/01/Prioritizing-Health"
+    },
+    {
+      "id": "esceas2019",
+      "sociedad": "ESC/EAS",
+      "guia": "2019 ESC/EAS Guidelines for the management of dyslipidaemias: lipid modification to reduce cardiovascular risk (Eur Heart J 2020;41:111-188)",
+      "anio": 2019,
+      "url": "https://academic.oup.com/eurheartj/article/41/1/111/5556353"
+    },
+    {
+      "id": "ada2026s10",
+      "sociedad": "ADA",
+      "guia": "Standards of Care in Diabetes—2026. 10. Cardiovascular Disease and Risk Management (Diabetes Care 2026;49 Suppl 1)",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690187/"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La dislipidemia es la alteración de una o más lipoproteínas plasmáticas: colesterol LDL, triglicéridos (TG), lipoproteína(a) [Lp(a)] o HDL. El LDL elevado es un factor causal mayor de enfermedad cardiovascular aterosclerótica (ECVA), y lo que pesa es la exposición acumulada: mantener LDL y TG bajos desde edades tempranas se asocia a mucha menos aterosclerosis décadas después. La apolipoproteína B (apoB) refleja las partículas aterogénicas y puede estimar el riesgo mejor que el LDL en diabetes tipo 2, síndrome cardiovascular-renal-metabólico, hipertrigliceridemia o ECVA. La Lp(a) está determinada genéticamente y es estable durante la vida. En la diabetes tipo 2 el patrón más frecuente es TG altos con HDL bajo. La hipertrigliceridemia tiene causas secundarias frecuentes (obesidad, diabetes, enfermedad hepática o renal crónica, síndrome nefrótico, hipotiroidismo, fármacos) y, cuando es severa, riesgo de pancreatitis aguda. El beneficio de bajar el LDL es lineal y sin umbral inferior: en diabetes, cada 39 mg/dL menos reduce 21% los eventos cardiovasculares mayores.",
+      "esquema": [
+        "Exceso de lipoproteínas aterogénicas (LDL, remanentes ricos en TG, Lp(a)) por causa genética o secundaria",
+        "Exposición acumulada de la pared arterial a lo largo de la vida",
+        "ECVA (IAM, AVE, enfermedad arterial periférica); con TG muy altos, además pancreatitis aguda"
+      ],
+      "fuente": [
+        "accaha2026nota",
+        "accaha2026practica",
+        "ada2026s10"
+      ],
+      "seccion": "ACC/AHA 2026: comunicado (apoB, Lp(a), reducción precoz); ADA 2026 Sec. 10: Lipid Management, Initiating Statin Therapy, Treatment of Other Lipoprotein Fractions"
+    },
+    "diagnostico": {
+      "puntos": [
+        "Hipertrigliceridemia (ADA 2026): TG en ayunas >150 mg/dL o sin ayuno >175 mg/dL. Severa: TG en ayunas ≥500 mg/dL, y sobre todo >1.000 mg/dL (riesgo de pancreatitis).",
+        "HDL bajo (ADA 2026): <40 mg/dL en hombres y <50 mg/dL en mujeres.",
+        "Lp(a) alta: ≥125 nmol/L (≥50 mg/dL) se asocia a ~1,4 veces el riesgo de IAM o AVE; ≥250 nmol/L, a 2 o más veces.",
+        "Riesgo en prevención primaria (ACC/AHA 2026): ecuaciones PREVENT-ASCVD, para adultos de 30-79 años sin ECVA ni aterosclerosis subclínica conocida y con LDL 70-189 mg/dL. Estiman el riesgo de IAM o AVE a 10 y 30 años y reemplazan a las Pooled Cohort Equations, que lo sobreestimaban 40-50%.",
+        "Categorías de riesgo a 10 años: bajo <3%, limítrofe 3% a <5%, intermedio 5% a <10% y alto ≥10%.",
+        "Indicación de terapia hipolipemiante sin calcular riesgo: LDL ≥190 mg/dL, y diabetes tipo 1 o 2 desde los 40 años. Desde 2026 se agregan la enfermedad renal crónica etapa ≥3 y el VIH (los resúmenes del ACC indican «40 o más años» y «40-75 años»). La guía KDIGO usada en el tema ERC indica estatina desde los 50 años con VFG <60.",
+        "Potenciadores de riesgo (ACC/AHA 2026): historia familiar de ECV prematura, enfermedades inflamatorias crónicas (LES, artritis reumatoide), sobrepeso u obesidad, diabetes, ERC, ascendencia de mayor riesgo (sudasiática, filipina), marcadores reproductivos y biomarcadores (Lp(a), apoB, PCR ultrasensible, TG altos).",
+        "Marcadores reproductivos: preeclampsia, hipertensión gestacional, diabetes gestacional, parto prematuro, menopausia prematura (<40 años) o precoz (<45 años) y síndrome de ovario poliquístico.",
+        "Enfoque «CPR»: Calcular el riesgo con PREVENT, Personalizarlo con potenciadores y Reclasificar con el score de calcio coronario cuando la decisión no está clara."
+      ],
+      "fuente": [
+        "accaha2026nota",
+        "accaha2026practica",
+        "accaha2026metas",
+        "ada2026s10"
+      ],
+      "seccion": "ACC/AHA 2026 (comunicado oficial; resúmenes ACC); ADA 2026 Rec. 10.15, 10.29-10.30"
+    },
+    "estudio": {
+      "puntos": [
+        "Perfil lipídico (colesterol total, LDL, HDL y TG): en diabetes, al diagnóstico y en la evaluación inicial; inmediatamente antes de iniciar estatina; 4-12 semanas después de iniciarla o cambiar la dosis, y luego anual.",
+        "Lp(a): una vez en la vida adulta en todo adulto. El estilo de vida casi no la modifica, por lo que en general no se repite. Si está alta, ofrecer tamizaje familiar.",
+        "Score de calcio coronario (TC sin contraste): hombres ≥40 años y mujeres ≥45 años con riesgo limítrofe o intermedio, cuando el resultado cambia la decisión de iniciar estatina.",
+        "ApoB: para evaluar riesgo residual en diabetes tipo 2, síndrome cardiovascular-renal-metabólico, TG altos o ECVA cuando el LDL y el no-HDL ya están en meta.",
+        "Con hipertrigliceridemia, buscar causas secundarias antes de intensificar: obesidad y síndrome metabólico, diabetes, enfermedad hepática o renal crónica, síndrome nefrótico, hipotiroidismo y fármacos que suben los TG.",
+        "Tamizaje de colesterol en todos los niños de 9-11 años no estudiados previamente."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Cuándo y qué buscar"
+        ],
+        "filas": [
+          [
+            "Perfil lipídico",
+            "Basal, 4-12 semanas tras iniciar o ajustar la estatina y luego anual; metas de LDL y no-HDL"
+          ],
+          [
+            "Lp(a)",
+            "Una vez en la vida; ≥125 nmol/L (≥50 mg/dL) es potenciador de riesgo"
+          ],
+          [
+            "Score de calcio coronario",
+            "Riesgo limítrofe o intermedio (hombres ≥40, mujeres ≥45): CAC 0 permite diferir la estatina"
+          ],
+          [
+            "ApoB",
+            "LDL y no-HDL en meta con DM2, TG altos o ECVA: riesgo residual"
+          ],
+          [
+            "Glicemia o HbA1c, TSH, función hepática y renal",
+            "Causas secundarias: diabetes, hipotiroidismo, enfermedad hepática o renal, síndrome nefrótico"
+          ]
+        ]
+      },
+      "fuente": [
+        "ada2026s10",
+        "accaha2026nota",
+        "accaha2026practica",
+        "accaha2026metas"
+      ],
+      "seccion": "ADA 2026 Rec. 10.16-10.17 y 10.30; ACC/AHA 2026 (comunicado: CAC, Lp(a), apoB, tamizaje pediátrico)"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Base para todos: patrón mediterráneo o DASH, menos grasa saturada y trans, más fibra viscosa (avena, legumbres, cítricos), esteroles vegetales y ácidos grasos n-3; baja de peso si corresponde y actividad física. Derivar a nutricionista si hace falta.",
+        "Estatinas: primera línea, salvo con TG ≥1.000 mg/dL. Alta intensidad (baja el LDL ≥50%): atorvastatina 40-80 mg o rosuvastatina 20-40 mg. Moderada intensidad (30-49%): atorvastatina 10-20 mg, rosuvastatina 5-10 mg, simvastatina 20-40 mg, pravastatina 40-80 mg, lovastatina 40 mg, fluvastatina XL 80 mg o pitavastatina 1-4 mg.",
+        "Metas ACC/AHA 2026 (LDL / no-HDL): riesgo limítrofe o intermedio <100 / <130 mg/dL; riesgo alto (≥10%) <70 / <100 mg/dL; ECVA clínica o subclínica <70 / <100 mg/dL; ECVA de muy alto riesgo <55 / <85 mg/dL. En la mayoría de los grupos de alto riesgo, además, reducción del LDL ≥50%.",
+        "Metas ESC/EAS 2019 (difieren): muy alto riesgo, que incluye toda ECVA documentada (clínica o por imagen), LDL <55 mg/dL y reducción ≥50%; alto riesgo <70 mg/dL y reducción ≥50%; moderado <100; bajo <116 mg/dL. Segundo evento vascular en 2 años con estatina máxima tolerada: puede considerarse <40 mg/dL. Diferencia clave: ESC pide <55 en toda ECVA; ACC/AHA 2026, <70 y solo <55 en la ECVA de muy alto riesgo.",
+        "Diabetes (ADA 2026, coincide con el tema DM2): 40-75 años sin ECVA, estatina de intensidad moderada; con ≥1 factor de riesgo adicional, alta intensidad con LDL <70 mg/dL y reducción ≥50%; con ECVA, alta intensidad con LDL <55 mg/dL y reducción ≥50%.",
+        "Si no se llega a la meta con la estatina en dosis máxima tolerada y dieta: ezetimiba como primer agregado (bajo costo), ácido bempedoico o anticuerpo monoclonal anti-PCSK9 (alirocumab, evolocumab). Con Lp(a) alta y ECVA, si el LDL y el no-HDL siguen sobre la meta con estatina máxima tolerada, agregar anti-PCSK9 es recomendación clase I. El inclisirán aún no tiene resultados de eventos.",
+        "Intolerancia a estatinas: los síntomas musculares realmente atribuibles rondan el 5%. Probar otra estatina, menor dosis o dosis no diaria (rosuvastatina o atorvastatina). En diabetes con intolerancia, ácido bempedoico para reducir eventos.",
+        "Hipertrigliceridemia: dieta, baja de peso, suspender alcohol y corregir causas secundarias. Con TG ≥500 mg/dL, considerar fármacos (fibrato y/o aceite de pescado) y dieta baja en grasa para prevenir pancreatitis (ADA 2026); con TG ≥1.000 mg/dL se parte por un reductor de TG, con el fibrato como opción de primera línea, antes que la estatina (ACC/AHA 2026). Evitar gemfibrozilo con estatinas y evitar fibratos en ERC.",
+        "Con ECVA o factores de riesgo, en estatina con LDL controlado y TG 150-499 mg/dL: icosapento de etilo (EPA puro) reduce eventos. Agregar fibrato, niacina o suplementos de n-3 a la estatina NO reduce eventos cardiovasculares.",
+        "Síndrome de quilomicronemia familiar: olezarsén mensual subcutáneo, que reduce TG y pancreatitis.",
+        "Concepción, embarazo y lactancia: diferir la mayoría de los hipolipemiantes (ACC/AHA 2026). ADA 2026: suspenderlos antes de la concepción; pueden mantenerse si el beneficio supera el riesgo (hipercolesterolemia o hipertrigliceridemia familiar, ECVA previa, pancreatitis previa)."
+      ],
+      "algoritmo": [
+        {
+          "si": "ECVA establecida",
+          "entonces": "Estatina de alta intensidad: LDL <70 mg/dL y no-HDL <100 (muy alto riesgo: <55 y <85), con reducción ≥50% (ACC/AHA 2026; ESC/EAS 2019: <55 en toda ECVA)",
+          "sino": "Prevención primaria: revisar si hay indicación directa"
+        },
+        {
+          "si": "LDL ≥190 mg/dL, o diabetes, ERC etapa ≥3 o VIH desde los 40 años",
+          "entonces": "Iniciar terapia hipolipemiante sin calcular riesgo",
+          "sino": "Calcular PREVENT-ASCVD a 10 y 30 años (30-79 años)"
+        },
+        {
+          "paso": "Personalizar con potenciadores de riesgo: Lp(a), historia familiar, inflamación crónica, marcadores reproductivos"
+        },
+        {
+          "si": "Riesgo limítrofe o intermedio y decisión dudosa",
+          "entonces": "Score de calcio coronario: CAC 0 permite diferir; cualquier CAC respalda LDL <100 mg/dL",
+          "sino": "Bajo: estilo de vida; alto (≥10%): estatina con LDL <70 mg/dL"
+        },
+        {
+          "paso": "Bajo meta pese a estatina máxima tolerada: agregar ezetimiba; luego ácido bempedoico o anti-PCSK9"
+        }
+      ],
+      "fuente": [
+        "accaha2026nota",
+        "accaha2026metas",
+        "accaha2026practica",
+        "ada2026s10",
+        "esceas2019"
+      ],
+      "seccion": "ACC/AHA 2026 (comunicado y resúmenes ACC: metas, terapias no estatina, hipertrigliceridemia); ADA 2026 Rec. 10.14, 10.18-10.32 y Tabla 10.1; ESC/EAS 2019 Sec. 6 y Recomendaciones de metas de LDL"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Perfil lipídico 4-12 semanas después de iniciar la terapia o cambiar la dosis, y luego anual: mejora la adherencia y la titulación.",
+        "Con LDL y no-HDL en meta, en DM2, TG altos, síndrome cardiovascular-renal-metabólico o ECVA, la apoB puede orientar más intensificación si sigue alta.",
+        "La Lp(a) no se repite. Si es ≥125 nmol/L, controlar precozmente todos los factores de riesgo, con LDL <70 mg/dL.",
+        "Riesgo de diabetes por estatinas: pequeño. Tratar 255 personas por 4 años produce 1 caso de diabetes y evita 5,4 eventos vasculares.",
+        "La evidencia no apoya que las estatinas u otros hipolipemiantes causen deterioro cognitivo; no es motivo para no usarlas.",
+        "Diabetes y >75 años: continuar la estatina si ya la usa; iniciar una de intensidad moderada es razonable tras conversar beneficios y riesgos."
+      ],
+      "fuente": [
+        "ada2026s10",
+        "accaha2026nota",
+        "accaha2026metas"
+      ],
+      "seccion": "ADA 2026 Rec. 10.17, 10.22-10.23 y Diabetes Risk With Statin Use; ACC/AHA 2026 (apoB y Lp(a))"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-dislipidemia-01",
+      "enunciado": "Mujer de 58 años, sin diabetes ni ECVA, con LDL 132 mg/dL. Su riesgo PREVENT-ASCVD a 10 años es 4,2%. Según la guía ACC/AHA 2026, ¿en qué categoría de riesgo está?",
+      "alternativas": [
+        {
+          "texto": "Bajo",
+          "explicacion": "El riesgo bajo es <3% a 10 años."
+        },
+        {
+          "texto": "Limítrofe",
+          "explicacion": "Correcta: limítrofe es 3% a <5% a 10 años."
+        },
+        {
+          "texto": "Intermedio",
+          "explicacion": "Intermedio es 5% a <10%."
+        },
+        {
+          "texto": "Alto",
+          "explicacion": "Alto es ≥10% a 10 años."
+        },
+        {
+          "texto": "Muy alto",
+          "explicacion": "«Muy alto riesgo» se usa para pacientes con ECVA, no para categorías de PREVENT en prevención primaria."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "accaha2026nota",
+        "seccion": "Comunicado oficial: categorías PREVENT-ASCVD",
+        "respaldo": "Las nuevas categorías de riesgo a 10 años con PREVENT-ASCVD son bajo (<3%), limítrofe (3% a <5%), intermedio (5% a <10%) y alto (≥10%), y guían la decisión de iniciar estatina y su intensidad.",
+        "cita": "classify 10-year ASCVD risk as low (<3%), borderline (3% to <5%), intermediate (5% to <10%), and high (10% or higher)",
+        "enlace": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
+      },
+      "puntoClave": "PREVENT a 10 años: bajo <3%, limítrofe 3 a <5%, intermedio 5 a <10%, alto ≥10%."
+    },
+    {
+      "id": "endo-dislipidemia-02",
+      "enunciado": "Según la guía ACC/AHA 2026, ¿cuál de estos pacientes sin ECVA tiene indicación de terapia hipolipemiante sin necesidad de calcular el riesgo con PREVENT?",
+      "alternativas": [
+        {
+          "texto": "Mujer de 50 años con síndrome de ovario poliquístico",
+          "explicacion": "El SOP es un marcador reproductivo que potencia el riesgo, pero no indica tratamiento por sí solo."
+        },
+        {
+          "texto": "Hombre de 45 años con IMC 32 kg/m²",
+          "explicacion": "La obesidad es un potenciador de riesgo; se calcula PREVENT y se personaliza."
+        },
+        {
+          "texto": "Mujer de 48 años con preeclampsia en su embarazo",
+          "explicacion": "Es un potenciador que se considera en riesgo limítrofe o intermedio, no una indicación directa."
+        },
+        {
+          "texto": "Hombre de 52 años con enfermedad renal crónica etapa 3a",
+          "explicacion": "Correcta: la guía 2026 agrega la ERC (etapa ≥3) y el VIH a los grupos con indicación directa, junto con diabetes y LDL ≥190 mg/dL."
+        },
+        {
+          "texto": "Hombre de 55 años con PCR ultrasensible de 3 mg/L",
+          "explicacion": "La PCR ultrasensible sirve para refinar el riesgo, no indica tratamiento por sí sola."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "accaha2026metas",
+        "seccion": "Cambios en prevención primaria",
+        "respaldo": "La guía 2026 agrega la enfermedad renal crónica y el VIH como grupos con indicación de estatina sin más evaluación de riesgo, sumándose a la diabetes y al LDL ≥190 mg/dL.",
+        "cita": "chronic kidney disease (CKD) and HIV as groups with statin indications without the need for further risk assessment",
+        "enlace": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/09/01/01/Feature-Getting-to-Goals"
+      },
+      "puntoClave": "Indicación directa sin PREVENT: diabetes, LDL ≥190 mg/dL, ERC etapa ≥3 y VIH."
+    },
+    {
+      "id": "endo-dislipidemia-03",
+      "enunciado": "Hombre de 62 años sin ECVA ni diabetes, con riesgo PREVENT-ASCVD a 10 años de 12%. Según la guía ACC/AHA 2026, ¿cuáles son sus metas de terapia hipolipemiante?",
+      "alternativas": [
+        {
+          "texto": "LDL <100 mg/dL y no-HDL <130 mg/dL",
+          "explicacion": "Son las metas para riesgo limítrofe o intermedio."
+        },
+        {
+          "texto": "LDL <55 mg/dL y no-HDL <85 mg/dL",
+          "explicacion": "Son las metas de la ECVA de muy alto riesgo."
+        },
+        {
+          "texto": "LDL <70 mg/dL y no-HDL <100 mg/dL",
+          "explicacion": "Correcta: riesgo alto (≥10%) en prevención primaria."
+        },
+        {
+          "texto": "Reducción de 30-49% del LDL, sin meta numérica",
+          "explicacion": "La guía 2026 reintroduce metas numéricas de LDL y no-HDL."
+        },
+        {
+          "texto": "LDL <130 mg/dL y no-HDL <160 mg/dL",
+          "explicacion": "No corresponde a ninguna categoría de la guía 2026."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "accaha2026practica",
+        "seccion": "Metas de LDL y no-HDL",
+        "respaldo": "Con riesgo PREVENT-ASCVD a 10 años alto (≥10%), la terapia hipolipemiante busca LDL <70 mg/dL y no-HDL <100 mg/dL; con riesgo limítrofe o intermedio, LDL <100 y no-HDL <130 mg/dL.",
+        "cita": "LLT should be used to achieve goals of LDL-C <70 mg/dL and non–HDL-C <100 mg/dL",
+        "enlace": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/07/01/01/Prioritizing-Health"
+      },
+      "puntoClave": "Prevención primaria con riesgo alto (≥10%): LDL <70 y no-HDL <100 mg/dL."
+    },
+    {
+      "id": "endo-dislipidemia-04",
+      "enunciado": "Según la guía ACC/AHA 2026, en un paciente con ECVA clasificado como de muy alto riesgo, ¿cuáles son las metas de LDL y no-HDL?",
+      "alternativas": [
+        {
+          "texto": "LDL <70 mg/dL y no-HDL <100 mg/dL",
+          "explicacion": "Es la meta para toda ECVA clínica o subclínica; el muy alto riesgo tiene una meta más baja."
+        },
+        {
+          "texto": "LDL <100 mg/dL y no-HDL <130 mg/dL",
+          "explicacion": "Es la meta de la prevención primaria con riesgo limítrofe o intermedio."
+        },
+        {
+          "texto": "LDL <40 mg/dL y no-HDL <70 mg/dL",
+          "explicacion": "No es la meta de la guía ACC/AHA 2026."
+        },
+        {
+          "texto": "Solo reducción del LDL ≥50%, sin meta numérica",
+          "explicacion": "La guía 2026 retoma metas absolutas, además de la reducción ≥50%."
+        },
+        {
+          "texto": "LDL <55 mg/dL y no-HDL <85 mg/dL",
+          "explicacion": "Correcta: meta más ambiciosa para la ECVA de muy alto riesgo."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "accaha2026metas",
+        "seccion": "Prevención secundaria: metas absolutas",
+        "respaldo": "La guía restablece metas de LDL <70 y no-HDL <100 mg/dL en toda ECVA clínica o subclínica, y metas de LDL <55 y no-HDL <85 mg/dL en la ECVA de muy alto riesgo.",
+        "cita": "a more ambitious LDL-C goal of <55 mg/dL and non–HDL-C goal of <85 mg/dL",
+        "enlace": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/09/01/01/Feature-Getting-to-Goals"
+      },
+      "puntoClave": "ECVA de muy alto riesgo: LDL <55 y no-HDL <85 mg/dL; resto de la ECVA, <70 y <100."
+    },
+    {
+      "id": "endo-dislipidemia-05",
+      "enunciado": "Respecto de la medición de lipoproteína(a) según la guía ACC/AHA 2026, ¿cuál afirmación es correcta?",
+      "alternativas": [
+        {
+          "texto": "Se mide solo en pacientes con LDL ≥190 mg/dL",
+          "explicacion": "La recomendación es universal, no restringida a la hipercolesterolemia severa."
+        },
+        {
+          "texto": "Se repite cada año para evaluar la respuesta a la dieta",
+          "explicacion": "El estilo de vida casi no la modifica; en general no se repite."
+        },
+        {
+          "texto": "Se mide al menos una vez en la vida en todo adulto",
+          "explicacion": "Correcta: es la primera vez que la guía recomienda tamizaje universal de Lp(a)."
+        },
+        {
+          "texto": "Se mide solo en prevención secundaria",
+          "explicacion": "Se recomienda en todo adulto, con o sin ECVA."
+        },
+        {
+          "texto": "Un valor ≥30 nmol/L duplica el riesgo cardiovascular",
+          "explicacion": "Se asocia ~1,4 veces el riesgo desde 125 nmol/L y ≥2 veces desde 250 nmol/L."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "accaha2026practica",
+        "seccion": "Lipoproteína(a)",
+        "respaldo": "La guía 2026 recomienda medir la Lp(a) al menos una vez en la vida de todo adulto; es la primera vez que la guía ACC/AHA recomienda tamizaje universal y tamizaje genético en cascada.",
+        "cita": "The 2026 guideline recommends Lp(a) measurement at least once in every adult's lifetime",
+        "enlace": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/07/01/01/Prioritizing-Health"
+      },
+      "puntoClave": "Lp(a): una vez en la vida en todo adulto; alta desde 125 nmol/L (50 mg/dL)."
+    },
+    {
+      "id": "endo-dislipidemia-06",
+      "enunciado": "Hombre de 63 años con DM2 e IAM previo, en atorvastatina 80 mg y ezetimiba, con LDL 50 mg/dL y TG 260 mg/dL. Según ADA 2026, ¿qué fármaco puede agregarse para reducir su riesgo cardiovascular?",
+      "alternativas": [
+        {
+          "texto": "Fenofibrato",
+          "explicacion": "Agregar fibrato a la estatina no reduce eventos cardiovasculares (ACCORD, PROMINENT)."
+        },
+        {
+          "texto": "Niacina",
+          "explicacion": "No reduce eventos y aumenta efectos adversos y la incidencia de diabetes."
+        },
+        {
+          "texto": "Suplemento de ácidos grasos n-3 de venta libre",
+          "explicacion": "Los suplementos de n-3 no reducen eventos; el beneficio de REDUCE-IT no se extrapola a otros productos."
+        },
+        {
+          "texto": "Icosapento de etilo",
+          "explicacion": "Correcta: con ECVA o factores de riesgo, LDL controlado con estatina y TG 150-499 mg/dL, reduce eventos (REDUCE-IT)."
+        },
+        {
+          "texto": "Gemfibrozilo",
+          "explicacion": "Además de no reducir eventos, con estatinas el riesgo de rabdomiólisis parece mayor que con fenofibrato."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ada2026s10",
+        "seccion": "Rec. 10.31",
+        "respaldo": "En personas con ECVA u otros factores de riesgo, en estatina con LDL controlado pero TG 150-499 mg/dL, puede considerarse agregar icosapento de etilo para reducir el riesgo cardiovascular.",
+        "cita": "the addition of icosapent ethyl can be considered to reduce cardiovascular risk",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690187/"
+      },
+      "puntoClave": "TG 150-499 mg/dL con LDL controlado y ECVA o DM2: icosapento de etilo."
+    },
+    {
+      "id": "endo-dislipidemia-07",
+      "enunciado": "Según la Tabla 10.1 de ADA 2026, ¿cuál de las siguientes es una estatina de alta intensidad?",
+      "alternativas": [
+        {
+          "texto": "Atorvastatina 20 mg",
+          "explicacion": "Atorvastatina 10-20 mg es de intensidad moderada; alta es 40-80 mg."
+        },
+        {
+          "texto": "Simvastatina 40 mg",
+          "explicacion": "Simvastatina 20-40 mg es de intensidad moderada."
+        },
+        {
+          "texto": "Pravastatina 80 mg",
+          "explicacion": "Pravastatina 40-80 mg es de intensidad moderada aun en dosis máxima."
+        },
+        {
+          "texto": "Rosuvastatina 10 mg",
+          "explicacion": "Rosuvastatina 5-10 mg es de intensidad moderada."
+        },
+        {
+          "texto": "Rosuvastatina 20 mg",
+          "explicacion": "Correcta: rosuvastatina 20-40 mg y atorvastatina 40-80 mg son de alta intensidad (bajan el LDL ≥50%)."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ada2026s10",
+        "seccion": "Initiating Statin Therapy y Tabla 10.1",
+        "respaldo": "La estatina de alta intensidad logra una reducción aproximada ≥50% del LDL (atorvastatina 40-80 mg, rosuvastatina 20-40 mg); la de intensidad moderada, 30-49%.",
+        "cita": "High-intensity statin therapy will achieve an approximately ≥50% reduction in LDL cholesterol",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690187/"
+      },
+      "puntoClave": "Alta intensidad (LDL ≥50%): atorvastatina 40-80 mg o rosuvastatina 20-40 mg."
+    },
+    {
+      "id": "endo-dislipidemia-08",
+      "enunciado": "Mujer de 57 años con DM2 e HTA, sin ECVA. Presentó mialgias con tres estatinas distintas, incluso en dosis bajas y no diarias, con CK normal. Según ADA 2026, ¿qué alternativa hipolipemiante está recomendada para reducir eventos cardiovasculares?",
+      "alternativas": [
+        {
+          "texto": "Ácido bempedoico",
+          "explicacion": "Correcta: en diabetes con intolerancia a estatinas se recomienda para reducir eventos (CLEAR Outcomes)."
+        },
+        {
+          "texto": "Niacina",
+          "explicacion": "No se recomienda: no reduce eventos y empeora el control glicémico."
+        },
+        {
+          "texto": "Fenofibrato",
+          "explicacion": "Los fibratos no han demostrado reducir eventos en diabetes; se reservan para TG muy altos."
+        },
+        {
+          "texto": "Suspender la terapia y solo dieta",
+          "explicacion": "Persiste la indicación de bajar el LDL; hay alternativas no estatina con beneficio demostrado."
+        },
+        {
+          "texto": "Icosapento de etilo",
+          "explicacion": "Se indica para TG 150-499 mg/dL en usuarios de estatina con LDL controlado, no como reemplazo para bajar el LDL."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ada2026s10",
+        "seccion": "Rec. 10.24",
+        "respaldo": "En personas con diabetes intolerantes a estatinas se recomienda el ácido bempedoico como alternativa para reducir eventos cardiovasculares. Actúa en la misma vía que las estatinas pero sin actividad en el músculo esquelético.",
+        "cita": "In people with diabetes intolerant to statin therapy, treatment with bempedoic acid is recommended to reduce cardiovascular event rates",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690187/"
+      },
+      "puntoClave": "Diabetes con intolerancia a estatinas: ácido bempedoico (reduce eventos)."
+    },
+    {
+      "id": "endo-dislipidemia-09",
+      "enunciado": "Hombre de 64 años con IAM hace 3 años, sin eventos posteriores ni diabetes, en atorvastatina 80 mg. Según la guía ESC/EAS 2019, ¿cuál es su meta de LDL?",
+      "alternativas": [
+        {
+          "texto": "LDL <70 mg/dL y reducción ≥50%",
+          "explicacion": "Es la meta ESC para alto riesgo; en ESC toda ECVA documentada es de muy alto riesgo. (<70 es la meta ACC/AHA 2026 para la ECVA que no es de muy alto riesgo.)"
+        },
+        {
+          "texto": "LDL <55 mg/dL y reducción ≥50%",
+          "explicacion": "Correcta: muy alto riesgo, que en ESC incluye toda ECVA documentada."
+        },
+        {
+          "texto": "LDL <40 mg/dL y reducción ≥50%",
+          "explicacion": "Puede considerarse solo si hay un segundo evento vascular en 2 años con estatina en dosis máxima tolerada."
+        },
+        {
+          "texto": "LDL <100 mg/dL",
+          "explicacion": "Es la meta ESC para riesgo moderado."
+        },
+        {
+          "texto": "LDL <116 mg/dL",
+          "explicacion": "Es la meta ESC para riesgo bajo."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "esceas2019",
+        "seccion": "Sec. 6: metas de tratamiento; Recommendations for treatment goals for LDL-C",
+        "respaldo": "En muy alto riesgo, en prevención secundaria o (rara vez) primaria, se recomienda reducir el LDL ≥50% desde el basal y llegar a <55 mg/dL; con un segundo evento en 2 años con estatina máxima puede considerarse <40 mg/dL. Alto riesgo: ≥50% y <70; moderado: <100; bajo: <116 mg/dL.",
+        "cita": "and an LDL-C goal of <1.4 mmol/L (<55 mg/dL) are recommended",
+        "enlace": "https://academic.oup.com/eurheartj/article/41/1/111/5556353"
+      },
+      "puntoClave": "ESC/EAS 2019: toda ECVA es de muy alto riesgo, meta LDL <55 mg/dL y reducción ≥50%."
+    },
+    {
+      "id": "endo-dislipidemia-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 52 años, derivada desde el consultorio para decidir si inicia estatina. Sin diabetes, ERC ni enfermedades inflamatorias; embarazos sin complicaciones, menopausia a los 51 años, sin historia familiar de ECV prematura. PA 128/80 mmHg, no fuma. LDL 138 mg/dL. Lp(a) medida el año pasado: 30 nmol/L. Riesgo PREVENT-ASCVD a 10 años: 6%. La paciente prefiere no usar fármacos si no son necesarios. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Repetir la Lp(a)",
+          "explicacion": "La Lp(a) es estable y en general basta una medición en la vida."
+        },
+        {
+          "texto": "Apolipoproteína B",
+          "explicacion": "La apoB se usa sobre todo para riesgo residual cuando el LDL y el no-HDL ya están en meta."
+        },
+        {
+          "texto": "Score de calcio coronario",
+          "explicacion": "Correcta: mujer ≥45 años con riesgo intermedio y decisión dudosa; un CAC 0 permitiría diferir la estatina."
+        },
+        {
+          "texto": "Test de esfuerzo en cinta rodante",
+          "explicacion": "Está asintomática; la prueba de esfuerzo no se usa para reclasificar el riesgo en prevención primaria."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "accaha2026nota",
+        "seccion": "Comunicado oficial: uso selectivo del score de calcio",
+        "respaldo": "El score de calcio coronario con TC sin contraste se recomienda en hombres ≥40 años y mujeres ≥45 años con riesgo a 10 años limítrofe o intermedio, si conocerlo ayuda a decidir si prescribir estatina.",
+        "cita": "recommended for men age 40 and older and women age 45 and older with borderline or intermediate 10-year risk",
+        "enlace": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
+      },
+      "puntoClave": "Riesgo limítrofe o intermedio con duda (hombre ≥40, mujer ≥45): score de calcio coronario."
+    },
+    {
+      "id": "endo-dislipidemia-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 61 años, IAM con angioplastía hace 14 meses. Derivado por cardiología. Usa atorvastatina 80 mg con buena adherencia y tolerancia, aspirina y enalapril. Sigue dieta indicada por nutricionista. Sin diabetes. LDL 82 mg/dL, no-HDL 108 mg/dL, TG 130 mg/dL. Según la guía ACC/AHA 2026, la conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Mantener el tratamiento actual",
+          "explicacion": "Con ECVA la meta es LDL <70 mg/dL (o <55 en muy alto riesgo); está sobre la meta."
+        },
+        {
+          "texto": "Agregar ezetimiba 10 mg/día",
+          "explicacion": "Correcta: sobre la meta con estatina máxima tolerada y dieta, la ezetimiba es el primer agregado por su bajo costo."
+        },
+        {
+          "texto": "Cambiar a rosuvastatina 40 mg",
+          "explicacion": "Ya usa una estatina de alta intensidad bien tolerada; la guía propone agregar un fármaco no estatina, no cambiar de estatina."
+        },
+        {
+          "texto": "Agregar fenofibrato",
+          "explicacion": "Los TG son normales y el fibrato no reduce eventos agregado a la estatina."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "accaha2026metas",
+        "seccion": "Terapias de agregado y secuencia",
+        "respaldo": "Si el LDL o el no-HDL no están en meta con estatina en dosis máxima tolerada y dieta saludable, se intensifica con fármacos no estatina. La ezetimiba sigue siendo el primer agregado por su bajo costo.",
+        "cita": "Remains the first add-on agent due to its low cost.",
+        "enlace": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/09/01/01/Feature-Getting-to-Goals"
+      },
+      "puntoClave": "ECVA sobre la meta con estatina máxima: agregar ezetimiba primero."
+    },
+    {
+      "id": "endo-dislipidemia-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 45 años con DM2 de mal control (HbA1c 10,2%) y consumo diario de alcohol. Derivada desde el consultorio por exámenes. Sin dolor abdominal; lipasa normal. IMC 31 kg/m². Xantomas eruptivos en glúteos. TG 1.350 mg/dL, colesterol total 310 mg/dL, TSH normal. Además de suspender el alcohol, dieta baja en grasa y optimizar la diabetes, ¿el tratamiento farmacológico de elección es?",
+      "alternativas": [
+        {
+          "texto": "Estatina de alta intensidad",
+          "explicacion": "Las estatinas son primera línea salvo con TG ≥1.000 mg/dL, donde se parte por un reductor de TG."
+        },
+        {
+          "texto": "Anticuerpo anti-PCSK9",
+          "explicacion": "Baja el LDL; no es el tratamiento de la hipertrigliceridemia severa ni previene la pancreatitis."
+        },
+        {
+          "texto": "Ezetimiba",
+          "explicacion": "Reduce el LDL, no los TG; no previene la pancreatitis."
+        },
+        {
+          "texto": "Fenofibrato",
+          "explicacion": "Correcta: con TG ≥1.000 mg/dL el fibrato es primera línea para reducir el riesgo de pancreatitis."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "accaha2026metas",
+        "seccion": "Fármacos reductores de TG",
+        "respaldo": "Las estatinas son primera línea salvo cuando los TG son ≥1.000 mg/dL. En ese caso los fibratos, que bajan los TG 30-50%, son primera opción para reducir el riesgo de pancreatitis.",
+        "cita": "First line option when TG is ≥ 1,000 mg/dL to reduce pancreatitis risk.",
+        "enlace": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/09/01/01/Feature-Getting-to-Goals"
+      },
+      "puntoClave": "TG ≥1.000 mg/dL: fibrato primero (prevenir pancreatitis), más corregir causas secundarias."
+    },
+    {
+      "id": "endo-dislipidemia-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 36 años, asintomático, consulta por control preventivo. Padre con IAM a los 47 años. No fuma, IMC 24 kg/m², PA 122/78 mmHg, glicemia 88 mg/dL. LDL 124 mg/dL, HDL 48 mg/dL, TG 110 mg/dL. Riesgo PREVENT-ASCVD a 10 años bajo. Nunca se ha medido otro examen lipídico. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Score de calcio coronario",
+          "explicacion": "Se recomienda en hombres desde los 40 años con riesgo limítrofe o intermedio."
+        },
+        {
+          "texto": "Lipoproteína(a)",
+          "explicacion": "Correcta: se mide al menos una vez en la vida adulta y, con historia familiar de ECV prematura, ayuda a personalizar el riesgo."
+        },
+        {
+          "texto": "Apolipoproteína B",
+          "explicacion": "Se usa sobre todo para riesgo residual cuando el LDL y el no-HDL ya están en meta."
+        },
+        {
+          "texto": "Angio-TC coronaria",
+          "explicacion": "No está indicada en un paciente asintomático para estratificar riesgo."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "accaha2026nota",
+        "seccion": "Comunicado oficial: lipoproteína(a)",
+        "respaldo": "La Lp(a) debe medirse al menos una vez en la adultez; está determinada genéticamente y estable, por lo que en general no se repite.",
+        "cita": "Lifestyle changes minimally affect Lp(a) levels, so repeat testing is generally not needed.",
+        "enlace": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
+      },
+      "puntoClave": "Todo adulto: Lp(a) una vez; el score de calcio se reserva para hombres ≥40 y mujeres ≥45."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-dislipidemia-e01",
+      "tipo": "vf",
+      "afirmacion": "Según la guía ACC/AHA 2026, la Lp(a) en general no necesita repetirse, porque el estilo de vida la modifica muy poco.",
+      "verdadero": true,
+      "explicacion": "Verdadero: la Lp(a) está determinada genéticamente y es estable; basta medirla una vez en la vida adulta.",
+      "fuente": {
+        "ref": "accaha2026nota",
+        "seccion": "Comunicado oficial: lipoproteína(a)",
+        "respaldo": "Los cambios de estilo de vida afectan mínimamente la Lp(a), por lo que en general no se requiere repetir la medición.",
+        "cita": "Lifestyle changes minimally affect Lp(a) levels, so repeat testing is generally not needed.",
+        "enlace": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
+      },
+      "puntoClave": "La Lp(a) se mide una vez; no se usa para seguir la respuesta a la dieta."
+    },
+    {
+      "id": "endo-dislipidemia-e02",
+      "tipo": "vf",
+      "afirmacion": "En personas con diabetes que usan estatina, agregar fenofibrato reduce los eventos cardiovasculares mayores.",
+      "verdadero": false,
+      "explicacion": "Falso: según ADA 2026, agregar fibrato, niacina o suplementos de n-3 a la estatina no reduce eventos (ACCORD, PROMINENT).",
+      "fuente": {
+        "ref": "ada2026s10",
+        "seccion": "Rec. 10.32",
+        "respaldo": "En personas que reciben estatina no se recomienda agregar fibrato, niacina ni suplementos con ácidos grasos n-3, porque no aportan reducción adicional del riesgo cardiovascular.",
+        "cita": "the addition of fibrate, niacin, or dietary supplements containing n-3 fatty acids is not recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690187/"
+      },
+      "puntoClave": "Estatina + fibrato, niacina o n-3 de suplemento: sin beneficio cardiovascular."
+    },
+    {
+      "id": "endo-dislipidemia-e03",
+      "tipo": "vf",
+      "afirmacion": "Un score de calcio coronario de 0 permite diferir la estatina en un paciente de riesgo bajo o intermedio sin otras comorbilidades cardiovasculares.",
+      "verdadero": true,
+      "explicacion": "Verdadero: el CAC 0 permite diferir la estatina en ese escenario; cualquier calcio respalda una meta de LDL <100 mg/dL.",
+      "fuente": {
+        "ref": "accaha2026practica",
+        "seccion": "Score de calcio coronario",
+        "respaldo": "El score de calcio subió a recomendación clase 1 para reclasificar el riesgo. Un puntaje de cero puede usarse para diferir la estatina en pacientes de riesgo bajo o intermedio sin otras comorbilidades cardiovasculares.",
+        "cita": "A score of zero can be used to defer statin therapy in a low- or intermediate-risk patient",
+        "enlace": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/07/01/01/Prioritizing-Health"
+      },
+      "puntoClave": "CAC 0 permite diferir la estatina; CAC >0 respalda LDL <100 mg/dL."
+    },
+    {
+      "id": "endo-dislipidemia-e04",
+      "tipo": "vf",
+      "afirmacion": "Las ecuaciones PREVENT-ASCVD de la guía ACC/AHA 2026 se aplican a adultos de 40 a 75 años sin ECVA.",
+      "verdadero": false,
+      "explicacion": "Falso: se aplican desde los 30 hasta los 79 años, sin ECVA ni aterosclerosis subclínica conocida y con LDL 70-189 mg/dL. El rango 40-75 años era el de la guía 2018.",
+      "fuente": {
+        "ref": "accaha2026nota",
+        "seccion": "Comunicado oficial: PREVENT-ASCVD",
+        "respaldo": "Las ecuaciones PREVENT-ASCVD están diseñadas para adultos de 30-79 años sin ECVA ni aterosclerosis subclínica conocida y con LDL 70-189 mg/dL, y estiman el riesgo a 10 y 30 años.",
+        "cita": "The PREVENT-ASCVD equations are designed for adults ages 30-79 years without known ASCVD or subclinical atherosclerosis",
+        "enlace": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
+      },
+      "puntoClave": "PREVENT-ASCVD: 30-79 años, sin ECVA, LDL 70-189 mg/dL; riesgo a 10 y 30 años."
+    },
+    {
+      "id": "endo-dislipidemia-e05",
+      "tipo": "cifra",
+      "texto": "Según ADA 2026, con TG en ayunas ≥ ___ mg/dL se buscan causas secundarias y se considera tratamiento farmacológico para reducir el riesgo de pancreatitis.",
+      "correcta": "500",
+      "distractores": [
+        "150",
+        "200",
+        "400"
+      ],
+      "explicacion": "Desde 500 mg/dL la hipertrigliceridemia es severa y el objetivo pasa a ser prevenir la pancreatitis; con >1.000 mg/dL el riesgo es aún mayor.",
+      "fuente": {
+        "ref": "ada2026s10",
+        "seccion": "Rec. 10.29",
+        "respaldo": "Con TG en ayunas ≥500 mg/dL se recomienda evaluar causas secundarias y considerar terapia farmacológica para reducir el riesgo de pancreatitis.",
+        "cita": "For individuals with fasting triglyceride levels ≥500 mg/dL (≥5.7 mmol/L), evaluate for secondary causes of hypertriglyceridemia",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690187/"
+      },
+      "puntoClave": "TG ≥500 mg/dL: causas secundarias y fármacos contra la pancreatitis."
+    },
+    {
+      "id": "endo-dislipidemia-e06",
+      "tipo": "cifra",
+      "texto": "Según la guía ACC/AHA 2026, una Lp(a) ≥ ___ nmol/L (≈50 mg/dL) se asocia a cerca de 1,4 veces el riesgo de IAM o AVE.",
+      "correcta": "125",
+      "distractores": [
+        "30",
+        "75",
+        "430"
+      ],
+      "explicacion": "Desde 125 nmol/L el riesgo sube ~1,4 veces; desde 250 nmol/L, al menos 2 veces.",
+      "fuente": {
+        "ref": "accaha2026nota",
+        "seccion": "Comunicado oficial: lipoproteína(a)",
+        "respaldo": "Una Lp(a) alta (≥125 nmol/L o ≥50 mg/dL) se asocia a un riesgo de IAM o AVE a largo plazo cerca de 1,4 veces mayor, y una de 250 nmol/L a un riesgo al menos 2 veces mayor.",
+        "cita": "High Lp(a) (125 nmol/L or greater or 50 mg/dL or greater) is associated with about a 1.4-fold increased long-term risk",
+        "enlace": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
+      },
+      "puntoClave": "Lp(a) ≥125 nmol/L: ~1,4 veces el riesgo; ≥250 nmol/L: ≥2 veces."
+    },
+    {
+      "id": "endo-dislipidemia-e07",
+      "tipo": "cifra",
+      "texto": "Según la guía ACC/AHA 2026, el score de calcio coronario se recomienda en mujeres desde los ___ años con riesgo limítrofe o intermedio.",
+      "correcta": "45",
+      "distractores": [
+        "40",
+        "50",
+        "55"
+      ],
+      "explicacion": "Hombres desde los 40 años y mujeres desde los 45, con riesgo limítrofe o intermedio, si el resultado cambia la decisión de iniciar estatina.",
+      "fuente": {
+        "ref": "accaha2026nota",
+        "seccion": "Comunicado oficial: score de calcio",
+        "respaldo": "El score de calcio coronario se recomienda en hombres desde los 40 años y mujeres desde los 45 con riesgo limítrofe o intermedio a 10 años, si ayuda a decidir la estatina.",
+        "cita": "recommended for men age 40 and older and women age 45 and older with borderline or intermediate 10-year risk",
+        "enlace": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
+      },
+      "puntoClave": "Score de calcio: hombres ≥40 y mujeres ≥45 años con riesgo limítrofe o intermedio."
+    },
+    {
+      "id": "endo-dislipidemia-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada categoría de riesgo PREVENT-ASCVD con su rango de riesgo a 10 años.",
+      "pares": [
+        [
+          "Bajo",
+          "<3%"
+        ],
+        [
+          "Limítrofe",
+          "3% a <5%"
+        ],
+        [
+          "Intermedio",
+          "5% a <10%"
+        ],
+        [
+          "Alto",
+          "≥10%"
+        ]
+      ],
+      "explicacion": "Las categorías orientan si iniciar estatina y con qué meta: limítrofe e intermedio, LDL <100 mg/dL; alto, LDL <70 mg/dL.",
+      "fuente": {
+        "ref": "accaha2026nota",
+        "seccion": "Comunicado oficial: categorías PREVENT-ASCVD",
+        "respaldo": "PREVENT-ASCVD clasifica el riesgo a 10 años en bajo (<3%), limítrofe (3% a <5%), intermedio (5% a <10%) y alto (≥10%).",
+        "cita": "classify 10-year ASCVD risk as low (<3%), borderline (3% to <5%), intermediate (5% to <10%), and high (10% or higher)",
+        "enlace": "https://www.acc.org/About-ACC/Press-Releases/2026/03/13/18/01/ACCAHA-Issue-UpDated-Guideline-for-Managing-Lipids-Cholesterol"
+      },
+      "puntoClave": "Cortes PREVENT a 10 años: 3%, 5% y 10%."
+    },
+    {
+      "id": "endo-dislipidemia-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco con su papel según la guía ACC/AHA 2026.",
+      "pares": [
+        [
+          "Ezetimiba",
+          "Primer agregado, por bajo costo"
+        ],
+        [
+          "Fibrato",
+          "Primera línea con TG ≥1.000"
+        ],
+        [
+          "Icosapento de etilo",
+          "TG 150-499 con estatina"
+        ],
+        [
+          "Olezarsén",
+          "Quilomicronemia familiar"
+        ]
+      ],
+      "explicacion": "La ezetimiba es el primer agregado a la estatina; el fibrato parte cuando los TG son ≥1.000 mg/dL; el icosapento reduce eventos con TG residuales 150-499 mg/dL; el olezarsén es para el síndrome de quilomicronemia familiar.",
+      "fuente": {
+        "ref": "accaha2026metas",
+        "seccion": "Fármacos hipolipemiantes (recuadro)",
+        "respaldo": "Las estatinas son primera línea salvo con TG ≥1.000 mg/dL, donde los fibratos son primera opción para reducir el riesgo de pancreatitis. La ezetimiba es el primer agregado; el EPA puro está aprobado con TG 150-499 mg/dL en ECVA o DM2, y el olezarsén en la quilomicronemia familiar.",
+        "cita": "First line option when TG is ≥ 1,000 mg/dL to reduce pancreatitis risk.",
+        "enlace": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/09/01/01/Feature-Getting-to-Goals"
+      },
+      "puntoClave": "Fibrato primero solo con TG ≥1.000 mg/dL; en el resto, la estatina es la base."
+    },
+    {
+      "id": "endo-dislipidemia-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena los pasos de la evaluación de riesgo en prevención primaria según la guía ACC/AHA 2026.",
+      "pasos": [
+        "Confirmar ausencia de ECVA y LDL 70-189 mg/dL",
+        "Calcular riesgo PREVENT a 10 y 30 años",
+        "Personalizar con potenciadores de riesgo",
+        "Reclasificar con score de calcio si hay duda"
+      ],
+      "explicacion": "Es el enfoque «CPR»: calcular, personalizar y reclasificar. PREVENT se aplica a quienes no tienen ECVA y tienen LDL 70-189 mg/dL.",
+      "fuente": {
+        "ref": "accaha2026practica",
+        "seccion": "Modelo CPR",
+        "respaldo": "Primero se calcula el riesgo a 10 y 30 años con PREVENT; luego se personaliza con potenciadores no incluidos en el calculador; por último se reclasifica, eventualmente con el score de calcio coronario.",
+        "cita": "First, calculate the 10- and 30-year risk with the new PREVENT score.",
+        "enlace": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/07/01/01/Prioritizing-Health"
+      },
+      "puntoClave": "CPR: calcular (PREVENT), personalizar (potenciadores), reclasificar (score de calcio)."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-dislipidemia-t01",
+      "frente": "¿A quiénes se aplica PREVENT-ASCVD?",
+      "reverso": "Adultos de 30-79 años sin ECVA ni aterosclerosis subclínica, con LDL 70-189 mg/dL. Estima riesgo a 10 y 30 años.",
+      "ref": "accaha2026nota"
+    },
+    {
+      "id": "endo-dislipidemia-t02",
+      "frente": "¿Metas en riesgo limítrofe o intermedio?",
+      "reverso": "LDL <100 mg/dL y no-HDL <130 mg/dL (ACC/AHA 2026).",
+      "ref": "accaha2026practica"
+    },
+    {
+      "id": "endo-dislipidemia-t03",
+      "frente": "¿Metas en ECVA de muy alto riesgo?",
+      "reverso": "LDL <55 mg/dL y no-HDL <85 mg/dL, además de reducción del LDL ≥50%.",
+      "ref": "accaha2026metas"
+    },
+    {
+      "id": "endo-dislipidemia-t04",
+      "frente": "¿Estatinas de alta intensidad y sus dosis?",
+      "reverso": "Atorvastatina 40-80 mg o rosuvastatina 20-40 mg: bajan el LDL ≥50%.",
+      "ref": "ada2026s10"
+    },
+    {
+      "id": "endo-dislipidemia-t05",
+      "frente": "¿Qué se evita al combinar fibrato con estatina?",
+      "reverso": "Gemfibrozilo (más rabdomiólisis que el fenofibrato). Además, evitar ambos fibratos en ERC.",
+      "ref": "accaha2026metas"
+    },
+    {
+      "id": "endo-dislipidemia-t06",
+      "frente": "¿Cuándo sirve medir apoB?",
+      "reverso": "Con LDL y no-HDL en meta, en DM2, TG altos, síndrome cardiovascular-renal-metabólico o ECVA: evalúa riesgo residual.",
+      "ref": "accaha2026nota"
+    },
+    {
+      "id": "endo-dislipidemia-t07",
+      "frente": "¿Secuencia si no se llega a la meta de LDL?",
+      "reverso": "Estatina máxima tolerada, luego ezetimiba; después ácido bempedoico o anti-PCSK9 (clase I en ECVA con Lp(a) alta).",
+      "ref": "accaha2026metas"
+    },
+    {
+      "id": "endo-dislipidemia-t08",
+      "frente": "¿Cuándo controlar el perfil lipídico tras iniciar estatina?",
+      "reverso": "A las 4-12 semanas de iniciarla o cambiar la dosis, y luego anual (ADA 2026).",
+      "ref": "ada2026s10"
+    }
+  ]
+}

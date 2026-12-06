@@ -60,9 +60,11 @@
       "puntos": [
         "Medir TSH en todo nódulo. Si la TSH es subnormal, cintigrafía (de preferencia con I-123): un nódulo hiperfuncionante (caliente) no requiere citología. Si la TSH es normal o alta, no hacer cintigrafía como estudio inicial.",
         "Ecografía tiroidea con evaluación de linfonodos cervicales en todo nódulo conocido o sospechado.",
-        "No medir tiroglobulina de rutina. Sobre calcitonina, la guía no se pronuncia a favor ni en contra.",
+        "No medir tiroglobulina de rutina. Calcitonina: la ATA 2015 no se pronuncia sobre su uso rutinario; la ETA 2023 la considera antes de cirugía, con citología indeterminada o ecografía sospechosa, y la indica ante antecedente personal o familiar de carcinoma medular o NEM 2 (corte >30 pg/mL en mujeres y >34 pg/mL en hombres).",
         "Captación focal en PET-FDG en un nódulo confirmado por ecografía: PAAF si mide 1 cm o más.",
-        "Con varios nódulos, cada uno de 1 cm o más se evalúa por su patrón y tamaño; con TSH baja o normal-baja, cintigrafía para puncionar solo los no funcionantes."
+        "Con varios nódulos, cada uno de 1 cm o más se evalúa por su patrón y tamaño; con TSH baja o normal-baja, cintigrafía para puncionar solo los no funcionantes.",
+        "Linfonodo cervical sospechoso: PAAF con citología y tiroglobulina en el lavado (<1 ng/mL tranquiliza). En el nódulo, la biopsia core es solo de segunda línea: PAAF inadecuada repetida, Bethesda III repetido o sospecha de linfoma, carcinoma pobremente diferenciado o indiferenciado o metástasis (ETA 2023).",
+        "Cáncer no medular familiar (ATA 2025): a los familiares, anamnesis y examen del cuello; el tamizaje ecográfico solo puede considerarse en familiares de primer grado si hay tres o más afectados, o dos con rasgos preocupantes (como diagnóstico a edad joven). Factores de riesgo al evaluar un nódulo: radiación en la infancia y síndromes de Cowden, PAF, Carney, Werner o NEM 2 en un familiar de primer grado (ATA 2015)."
       ],
       "tabla": {
         "columnas": [
@@ -98,8 +100,12 @@
           ]
         ]
       },
-      "fuente": "ata2015",
-      "seccion": "Recomendaciones 2, 3, 4, 5, 6, 21 y 22; Tabla 6"
+      "fuente": [
+        "ata2015",
+        "eta2023",
+        "ata2025"
+      ],
+      "seccion": "Recomendaciones 2, 3, 4, 5, 6, 21 y 22; Tabla 6; ATA 2015: Recomendaciones 1 y 4 y [A3]; ETA 2023: Initial evaluation y Core-needle biopsy; ATA 2025: Recomendación 4"
     },
     "tratamiento": {
       "puntos": [
@@ -110,8 +116,10 @@
         "Tumor de más de 2 y hasta 4 cm (cT2N0M0) de bajo riesgo: lobectomía puede ser la preferida; tiroidectomía total según características, nódulos contralaterales o preferencia.",
         "Más de 4 cm, extensión extratiroidea macroscópica, cN1 o cM1: tiroidectomía total con resección de todo el tumor y disección ganglionar.",
         "Yodo radiactivo: no se recomienda la ablación de remanente de rutina en riesgo bajo ATA; puede considerarse en riesgo bajo-intermedio e intermedio-alto; se recomienda de rutina en riesgo alto y con metástasis a distancia. Preparación preferida con TSH recombinante; meta de TSH >30 mUI/L.",
+        "Actividad de radioyodo (ATA 2025, Tabla 10): riesgo bajo, si se usa, 30-50 mCi; riesgo intermedio, 30-100 mCi; riesgo alto, 100-150 mCi; metástasis a distancia, 100-200 mCi o según dosimetría.",
         "TSH: en riesgo bajo o intermedio sin evidencia de enfermedad, mantener dentro del rango normal; no se sugiere supresión prolongada.",
-        "Seguimiento del cáncer: tiroglobulina 6-12 semanas después de la tiroidectomía total y luego cada 6-12 meses, siempre con anticuerpos antitiroglobulina; ecografía cervical a los 6-12 meses del tratamiento inicial."
+        "Seguimiento del cáncer: tiroglobulina 6-12 semanas después de la tiroidectomía total (el nadir llega a una mediana de 12 semanas, más tarde de lo que se creía) y luego cada 6-12 meses, siempre con anticuerpos antitiroglobulina; ecografía cervical a los 6-12 meses del tratamiento inicial.",
+        "Metástasis refractarias al radioyodo: si son asintomáticas, estables o de progresión mínima, vigilancia con TSH suprimida e imágenes cada 3-12 meses. Si progresan, antes de la terapia sistémica se estudia el tumor en busca de alteraciones accionables (BRAF V600E, fusiones RET o NTRK); sin ellas, inhibidor multiquinasa: lenvatinib (preferido) o sorafenib, sin demora si hay síntomas."
       ],
       "algoritmo": [
         {
@@ -131,8 +139,10 @@
           "paso": "Estratificar riesgo ATA: radioyodo de rutina solo en riesgo alto o metástasis a distancia"
         }
       ],
-      "fuente": "ata2025",
-      "seccion": "Recomendaciones 7-9, 11, 14, 15, 30-32, 34, 46 y 47; Tabla 9"
+      "fuente": [
+        "ata2025"
+      ],
+      "seccion": "Recomendaciones 7-9, 11, 14, 15, 30-32, 34, 46, 47 y 60-63; Tablas 9 y 10"
     },
     "seguimiento": {
       "puntos": [
@@ -824,6 +834,144 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/"
       },
       "puntoClave": "EU-TIRADS: PAAF sobre 10 mm (5), 15 mm (4) o 20 mm (3); un EU-TIRADS 4 bajo 15 mm se controla en 1 año."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-13",
+      "tanda": 2,
+      "enunciado": "Hombre de 66 años con carcinoma papilar operado y tratado con radioyodo. Tiene metástasis pulmonares que ya no captan radioyodo, con progresión rápida en la TAC y disnea creciente, no abordables con tratamiento local. El estudio molecular del tumor no muestra alteraciones accionables (sin BRAF V600E ni fusiones RET o NTRK). Según la ATA 2025, ¿qué tratamiento corresponde?",
+      "alternativas": [
+        {
+          "texto": "Nueva dosis de radioyodo de 150 mCi",
+          "explicacion": "En la enfermedad refractaria al radioyodo, la probabilidad de curación con más radioyodo es baja y su toxicidad aumenta con la dosis acumulada."
+        },
+        {
+          "texto": "Quimioterapia citotóxica con doxorrubicina",
+          "explicacion": "No es la terapia sistémica recomendada: sin una alteración accionable, la ATA 2025 recomienda un inhibidor multiquinasa."
+        },
+        {
+          "texto": "Lenvatinib o sorafenib",
+          "explicacion": "Sin alteración accionable, la ATA 2025 recomienda un inhibidor multiquinasa (en general de preferencia lenvatinib), iniciado sin demora si la enfermedad da síntomas."
+        },
+        {
+          "texto": "Observación con TAC cada 6 meses",
+          "explicacion": "La vigilancia con TSH suprimida e imágenes cada 3-12 meses se reserva para metástasis refractarias asintomáticas, estables o de progresión mínima."
+        },
+        {
+          "texto": "Dabrafenib más trametinib",
+          "explicacion": "Es terapia dirigida para tumores con mutación BRAF V600E; este tumor no tiene alteraciones accionables."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2025",
+        "seccion": "Recomendaciones 60A, 61, 62 y 63A",
+        "respaldo": "La ATA 2025 recomienda estudiar el tumor en busca de alteraciones accionables antes de iniciar terapia sistémica en la enfermedad refractaria progresiva; si no hay una terapia dirigida aprobada, recomienda un inhibidor multiquinasa, lenvatinib o sorafenib (en general de preferencia lenvatinib), sin demora si hay síntomas. Las metástasis refractarias asintomáticas, estables o de progresión mínima pueden vigilarse con TSH suprimida e imágenes cada 3-12 meses.",
+        "cita": "without an actionable biomarker-linked FDA-approved first-line therapy, MKI therapy with either lenvatinib or sorafenib is recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
+      },
+      "puntoClave": "Cáncer diferenciado refractario al radioyodo y progresivo, sin alteración accionable: lenvatinib (preferido) o sorafenib (ATA 2025)."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-14",
+      "tanda": 2,
+      "enunciado": "Mujer de 41 años con tiroidectomía total por un carcinoma papilar de riesgo bajo ATA. Tras una decisión compartida, se indica radioyodo. Según la ATA 2025, ¿qué actividad de 131I corresponde?",
+      "alternativas": [
+        {
+          "texto": "100-150 mCi",
+          "explicacion": "Es la actividad para el riesgo alto, con fines de ablación del remanente y terapia adyuvante."
+        },
+        {
+          "texto": "30-50 mCi",
+          "explicacion": "En riesgo bajo la ablación no se recomienda de rutina; en los casos en que se usa, la ATA 2025 indica una actividad baja, de 30-50 mCi, para reducir los efectos adversos."
+        },
+        {
+          "texto": "100-200 mCi",
+          "explicacion": "Corresponde a las metástasis a distancia, o se define por dosimetría."
+        },
+        {
+          "texto": "Ninguna, porque está contraindicado",
+          "explicacion": "En riesgo bajo la ablación no se recomienda de rutina, pero no está contraindicada: si se decide, se usa una actividad baja."
+        },
+        {
+          "texto": "La que indique una dosimetría obligatoria",
+          "explicacion": "La dosimetría se plantea con actividades mayores de 150 mCi, sobre todo en mayores de 70 años o con falla renal; no es requisito para la ablación del remanente."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2025",
+        "seccion": "Recomendación 32; Tabla 10",
+        "respaldo": "La ATA 2025 no recomienda de rutina la ablación del remanente en riesgo bajo; en los casos seleccionados en que se usa, indica 30-50 mCi para reducir efectos adversos. La tabla 10 asigna 30-100 mCi al riesgo intermedio, 100-150 mCi al riesgo alto y 100-200 mCi (o dosimetría) a las metástasis a distancia. La ATA 2015 prefería cerca de 30 mCi para la ablación en riesgo bajo.",
+        "cita": "a low dose of 1.1–1.85 Gbq (30–50 mCi) of 131I should be administered to reduce the potential for side effects",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
+      },
+      "puntoClave": "Radioyodo en riesgo bajo (ATA 2025): no de rutina; si se usa, 30-50 mCi."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-p09",
+      "tanda": 2,
+      "estilo": "prueba",
+      "enunciado": "Mujer de 39 años derivada por un nódulo tiroideo. TSH 1,8 mUI/L. Ecografía: nódulo sólido hipoecogénico de 1,4 cm con microcalcificaciones en el lóbulo derecho y un linfonodo de 13 mm en el nivel III derecho, redondeado, sin hilio graso y con microcalcificaciones. ¿Qué examen solicita para confirmar el compromiso del linfonodo?",
+      "alternativas": [
+        {
+          "texto": "Tiroglobulina y anticuerpos antitiroglobulina séricos",
+          "explicacion": "La tiroglobulina sérica y sus anticuerpos no se miden de rutina en la evaluación del nódulo ni antes de la cirugía: son inespecíficos y no confirman el compromiso ganglionar."
+        },
+        {
+          "texto": "PET-CT con FDG de cuello y tórax",
+          "explicacion": "La PET-CT no se pide de rutina antes de operar un cáncer diferenciado; la confirmación del linfonodo es citológica."
+        },
+        {
+          "texto": "PAAF del linfonodo con tiroglobulina en el lavado",
+          "explicacion": "Ante un linfonodo ecográficamente sospechoso, la ATA indica PAAF para citología y, si corresponde, tiroglobulina en el lavado de la aguja."
+        },
+        {
+          "texto": "Biopsia escisional del linfonodo por cirugía",
+          "explicacion": "La confirmación se obtiene con PAAF guiada por ecografía, sin necesidad de una cirugía diagnóstica."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ata2015",
+        "seccion": "Recomendación 6 (discusión) y Recomendación 32",
+        "respaldo": "La ATA 2015 indica que, si la ecografía muestra linfonodos cervicales sospechosos, se haga PAAF del linfonodo para citología y, si corresponde, tiroglobulina en el lavado de la aguja, además de PAAF del nódulo que parece ser el primario. Una tiroglobulina en el lavado menor de 1 ng/mL es tranquilizadora.",
+        "cita": "FNA of the suspicious lymph node should be performed for cytology and washout for Tg measurement if indicated",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
+      },
+      "puntoClave": "Linfonodo cervical sospechoso: PAAF con citología y tiroglobulina en el lavado."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-p10",
+      "tanda": 2,
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años derivada por un nódulo tiroideo de 1,8 cm, sólido y levemente hipoecogénico (EU-TIRADS 4). TSH 2,0 mUI/L. Su hermano fue operado hace 2 años de un carcinoma medular de tiroides. Además de la PAAF, ¿qué examen solicita según la ETA 2023?",
+      "alternativas": [
+        {
+          "texto": "Tiroglobulina sérica",
+          "explicacion": "La tiroglobulina y sus anticuerpos no tienen rol en la evaluación inicial de la enfermedad nodular."
+        },
+        {
+          "texto": "Calcitonina sérica",
+          "explicacion": "La ETA 2023 indica medir calcitonina ante antecedente personal o familiar de carcinoma medular o NEM 2."
+        },
+        {
+          "texto": "Anticuerpos antiperoxidasa",
+          "explicacion": "Se piden si la TSH está elevada, para clasificar la disfunción tiroidea; aquí la TSH es normal."
+        },
+        {
+          "texto": "Cintigrama tiroideo con tecnecio",
+          "explicacion": "Con TSH normal el cintigrama no es parte del estudio inicial; se usa cuando la TSH está baja."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eta2023",
+        "seccion": "Initial evaluation (calcitonina)",
+        "respaldo": "La ETA 2023 no se pronuncia sobre la calcitonina de rutina en todo nódulo, pero la considera apropiada antes de cirugía o de técnicas mínimamente invasivas y en nódulos con citología indeterminada o ecografía sospechosa, y la indica ante antecedente personal o familiar de carcinoma medular o NEM 2. Cortes: >30 pg/mL en mujeres y >34 pg/mL en hombres.",
+        "cita": "Calcitonin determination should be performed in case of personal or family history of medullary thyroid cancer",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/"
+      },
+      "puntoClave": "Antecedente personal o familiar de carcinoma medular o NEM 2: medir calcitonina (ETA 2023)."
     }
   ],
   "ejercicios": [
@@ -1031,6 +1179,80 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
       },
       "puntoClave": "Dos PAAF benignas: se suspende la vigilancia por riesgo de malignidad."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-e11",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "Según la ATA 2025, se recomienda tamizaje ecográfico de tiroides a todos los familiares de primer grado de un paciente con cáncer diferenciado de tiroides.",
+      "verdadero": false,
+      "explicacion": "Falso. A los familiares les corresponde anamnesis y examen del cuello dirigidos; el tamizaje ecográfico solo puede considerarse en familiares de primer grado cuando hay tres o más afectados, o dos con rasgos preocupantes como un diagnóstico a edad joven.",
+      "fuente": {
+        "ref": "ata2025",
+        "seccion": "Recomendación 4",
+        "respaldo": "La ATA 2025 indica anamnesis y examen del cuello dirigidos en los familiares de pacientes con cáncer no medular familiar; el tamizaje ecográfico puede considerarse en familiares de primer grado cuando hay tres o más afectados (de primer o segundo grado), o con solo dos afectados si hay rasgos preocupantes como diagnóstico a edad joven (recomendación condicional, certeza muy baja). La ATA 2015 no se pronunciaba a favor ni en contra.",
+        "cita": "Ultrasound screening may be considered in first-degree family members of individuals who meet criteria for a clinical diagnosis of FNMTC",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
+      },
+      "puntoClave": "Cáncer no medular familiar (ATA 2025): ecografía de tamizaje solo con tres o más familiares afectados, o dos con rasgos preocupantes."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-e12",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "Según la ATA 2025, tras la tiroidectomía la mediana de tiempo hasta el nadir de la tiroglobulina sérica es de ___ semanas.",
+      "correcta": "12",
+      "distractores": [
+        "3",
+        "6",
+        "24"
+      ],
+      "explicacion": "En el estudio que guía la recomendación, la mediana hasta el nadir fue de 12 semanas, más tarde de lo que se creía (la ATA 2015 estimaba 3-4 semanas). Por eso la tiroglobulina posoperatoria se mide a las 6-12 semanas.",
+      "fuente": {
+        "ref": "ata2025",
+        "seccion": "Recomendación 30 (discusión)",
+        "respaldo": "La ATA 2025 recomienda medir la tiroglobulina posoperatoria 6-12 semanas después de la tiroidectomía total. Se basa en un estudio con mediciones seriadas hasta 1 año, en que la mediana de tiempo hasta el nadir fue de 12 semanas, más tarde de lo que se creía (la ATA 2015 estimaba 3-4 semanas).",
+        "cita": "after thyroidectomy in patients with both benign and malignant disease was 12 weeks, later than was previously thought",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/"
+      },
+      "puntoClave": "Tiroglobulina posoperatoria (ATA 2025): nadir a una mediana de 12 semanas; medirla a las 6-12 semanas."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-e13",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "Según la ETA 2023, el punto de corte de calcitonina que separa causas no medulares del carcinoma medular en mujeres es mayor de ___ pg/mL.",
+      "correcta": "30",
+      "distractores": [
+        "10",
+        "50",
+        "100"
+      ],
+      "explicacion": "La ETA 2023 usa >30 pg/mL en mujeres y >34 pg/mL en hombres, aunque varias variables modifican el umbral. La ATA 2015 agrega que con calcitonina basal >50-100 pg/mL el carcinoma medular es frecuente.",
+      "fuente": {
+        "ref": "eta2023",
+        "seccion": "Initial evaluation (calcitonina)",
+        "respaldo": "La ETA 2023 informa puntos de corte de calcitonina para separar causas no medulares del carcinoma medular: más de 30 pg/mL en mujeres y más de 34 pg/mL en hombres, aunque varias variables pueden modificarlos.",
+        "cita": ">30 pg/mL in females and >34 pg/mL in males, even if several variables may affect this threshold",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/"
+      },
+      "puntoClave": "Calcitonina sugerente de carcinoma medular (ETA 2023): >30 pg/mL en mujeres, >34 pg/mL en hombres."
+    },
+    {
+      "id": "endo-nodulo-tiroideo-e14",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "Según la ETA 2023, la biopsia core puede considerarse como segunda línea cuando la histología mejora el diagnóstico, por ejemplo ante sospecha de linfoma tiroideo.",
+      "verdadero": true,
+      "explicacion": "Verdadero. La biopsia core no es de primera línea, pero sirve tras PAAF repetidamente inadecuada, ante Bethesda III repetido o cuando se sospecha carcinoma pobremente diferenciado o indiferenciado, linfoma o metástasis.",
+      "fuente": {
+        "ref": "eta2023",
+        "seccion": "Core-needle biopsy",
+        "respaldo": "La ETA 2023 no recomienda la biopsia core como herramienta de primera línea, pero la acepta como segunda línea: PAAF inadecuada repetida, Bethesda III repetido o cuando la histología puede mejorar el diagnóstico preoperatorio (carcinoma pobremente diferenciado o indiferenciado, linfoma tiroideo, metástasis).",
+        "cita": "when histological assessment can improve pre-operative diagnosis (e.g. suspicion of poorly differentiated or undifferentiated thyroid cancer, thyroid lymphoma",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/"
+      },
+      "puntoClave": "Sospecha de linfoma tiroideo: biopsia core como segunda línea (ETA 2023)."
     }
   ],
   "tarjetas": [
@@ -1081,6 +1303,18 @@
       "frente": "¿Cirugía por nódulo durante el embarazo: cuándo?",
       "reverso": "En el segundo trimestre, antes de las 24 semanas (ATA 2015).",
       "ref": "ata2015"
+    },
+    {
+      "id": "endo-nodulo-tiroideo-t09",
+      "frente": "¿Cuándo pedir calcitonina en un nódulo según la ETA 2023?",
+      "reverso": "Antes de cirugía, con citología indeterminada o ecografía sospechosa, y ante antecedente de carcinoma medular o NEM 2.",
+      "ref": "eta2023"
+    },
+    {
+      "id": "endo-nodulo-tiroideo-t10",
+      "frente": "¿Metástasis refractarias al radioyodo, asintomáticas y estables (ATA 2025)?",
+      "reverso": "Vigilancia con TSH suprimida e imágenes cada 3-12 meses.",
+      "ref": "ata2025"
     }
   ]
 }

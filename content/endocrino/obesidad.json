@@ -1,0 +1,833 @@
+{
+  "id": "endo-obesidad",
+  "especialidad": "Endocrinología",
+  "tema": "Obesidad",
+  "orden": 22,
+  "fuentes": [
+    {
+      "id": "ada2026s8",
+      "sociedad": "ADA",
+      "guia": "Standards of Care in Diabetes—2026. 8. Obesity and Weight Management for the Prevention and Treatment of Diabetes (Diabetes Care 2026;49 Suppl 1)",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+    },
+    {
+      "id": "lancet2025",
+      "sociedad": "Comisión Lancet Diabetes & Endocrinology",
+      "guia": "Definition and diagnostic criteria of clinical obesity (Lancet Diabetes Endocrinol 2025;13:221 y siguientes)",
+      "anio": 2025,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11870235/"
+    },
+    {
+      "id": "asmbs2022",
+      "sociedad": "ASMBS/IFSO",
+      "guia": "2022 ASMBS and IFSO Indications for Metabolic and Bariatric Surgery (Obes Surg 2023;33:3-14; Surg Obes Relat Dis 2022)",
+      "anio": 2022,
+      "url": "https://link.springer.com/article/10.1007/s11695-022-06332-1"
+    }
+  ],
+  "resumen": {
+    "fisiopatologia": {
+      "texto": "La obesidad es el exceso o la distribución anormal de tejido adiposo. Almacenar grasa como triglicéridos es un mecanismo conservado contra el ayuno: ante la baja de peso por dieta, el organismo aumenta el hambre y reduce el gasto energético, en parte por hormonas intestinales y por la caída de la leptina, que actúan sobre el cerebro para defender un punto de equilibrio de adiposidad. Cuando el aporte de sustratos supera la capacidad de almacenamiento del tejido adiposo, la grasa se deposita en forma ectópica (hígado, músculo, páncreas, corazón, riñón), con predominio intraabdominal si hay resistencia a la insulina. El exceso de adiposidad daña órganos en forma directa por inflamación, fibrosis, grasa ectópica y carga hemodinámica y mecánica, y además favorece enfermedades relacionadas como la DM2, la ECV y algunos cánceres. Las formas monogénicas (deficiencia de leptina, mutaciones de la vía de la melanocortina) y sindrómicas (Prader-Willi, Bardet-Biedl) ayudaron a entender la regulación central del peso. Obesidad y diabetes se potencian: la insulina, las sulfonilureas y la pioglitazona suben de peso.",
+      "esquema": [
+        "Balance energético positivo sobre una adiposidad que el cerebro defiende (leptina, hormonas intestinales)",
+        "Expansión del tejido adiposo con grasa visceral y ectópica, inflamación y resistencia a la insulina",
+        "Disfunción de órganos (obesidad clínica) y enfermedades relacionadas: DM2, ECV, esteatosis hepática, apnea del sueño"
+      ],
+      "fuente": [
+        "lancet2025",
+        "ada2026s8"
+      ],
+      "seccion": "Lancet 2025: Mechanistic Evidence of Disease in Obesity; ADA 2026 Sec. 8: introducción"
+    },
+    "diagnostico": {
+      "puntos": [
+        "IMC (ADA 2026): sobrepeso 25-29,9 kg/m²; obesidad clase 1 30-34,9; clase 2 35-39,9; clase 3 ≥40 kg/m². Tamizaje con IMC al menos una vez al año.",
+        "El IMC no mide la distribución ni la función del tejido adiposo y clasifica mal a personas muy musculosas, a las con poca masa muscular y a algunas etnias.",
+        "Confirmar el exceso de adiposidad (Comisión Lancet 2025): IMC más al menos un criterio antropométrico (circunferencia de cintura, índice cintura-cadera o cintura-talla), o dos criterios antropométricos sin importar el IMC, o medición directa de grasa (DEXA, bioimpedancia). Puntos de corte validados según edad, sexo y etnia. Con IMC >40 kg/m² el exceso de adiposidad se asume.",
+        "La obesidad confirmada define un fenotipo, no un diagnóstico de enfermedad por sí sola.",
+        "Obesidad clínica: obesidad confirmada más signos o síntomas de disfunción de órganos causados por la obesidad, o limitación de las actividades básicas de la vida diaria ajustada por edad (bañarse, vestirse, ir al baño, continencia, comer). Exige descartar otras causas.",
+        "Los 18 criterios de obesidad clínica en adultos incluyen: hipertensión endocraneana, apneas del sueño, hipoventilación o disnea, ICFEr, ICFEp, fibrilación auricular, hipertensión pulmonar, TVP o TEP recurrente, PA elevada, el conjunto hiperglicemia + TG altos + HDL bajo, esteatosis con fibrosis, microalbuminuria con VFG reducida, incontinencia urinaria, anovulación/oligomenorrea/SOP, hipogonadismo masculino, dolor severo de rodilla o cadera, linfedema y limitación de actividades diarias.",
+        "Obesidad preclínica: exceso de adiposidad con función de órganos conservada. Una alteración metabólica aislada (por ejemplo, solo dislipidemia) no cumple el criterio metabólico y se clasifica como preclínica. No equivale a la «obesidad metabólicamente sana».",
+        "Población asiática (ASMBS/IFSO 2022): los cortes de IMC se ajustan y un IMC ≥25 kg/m² ya sugiere obesidad (en ese documento «clinical obesity» no tiene el sentido de la Comisión Lancet)."
+      ],
+      "fuente": [
+        "ada2026s8",
+        "lancet2025",
+        "asmbs2022"
+      ],
+      "seccion": "ADA 2026 Rec. 8.2a y Assessment; Lancet 2025: Panel 2, Panel 5, Tabla 2 y consensos 14-17; ASMBS/IFSO 2022: puntos clave"
+    },
+    "estudio": {
+      "puntos": [
+        "Todo paciente con exceso de adiposidad confirmado se evalúa para obesidad clínica: historia clínica, examen físico con revisión por sistemas y laboratorio estándar.",
+        "Laboratorio estándar mínimo: hemograma, glicemia, perfil lipídico, función renal y función hepática.",
+        "Exámenes para obesidad secundaria (hipotiroidismo, síndrome de Cushing) solo si la clínica lo sugiere.",
+        "Exámenes adicionales dirigidos cuando la historia, el examen o el laboratorio sugieren disfunción de algún órgano.",
+        "Revisar fármacos que suben de peso: antipsicóticos (clozapina, olanzapina, risperidona), tricíclicos, algunos ISRS, IMAO, glucocorticoides, progestágenos inyectables, gabapentina, pregabalina y β-bloqueadores (atenolol, metoprolol, propranolol). En diabetes: insulina, sulfonilureas y pioglitazona.",
+        "Tamizar periódicamente DM2 y otras enfermedades asociadas, tanto en la obesidad clínica como en la preclínica."
+      ],
+      "tabla": {
+        "columnas": [
+          "Examen",
+          "Qué buscar"
+        ],
+        "filas": [
+          [
+            "IMC",
+            "Tamizaje: 25, 30, 35 y 40 kg/m² separan sobrepeso y clases 1, 2 y 3"
+          ],
+          [
+            "Cintura, índice cintura-cadera o cintura-talla",
+            "Confirmar exceso de adiposidad (cortes por edad, sexo y etnia)"
+          ],
+          [
+            "DEXA o bioimpedancia",
+            "Medición directa de grasa, si está disponible"
+          ],
+          [
+            "Hemograma, glicemia, perfil lipídico, función renal y hepática",
+            "Laboratorio estándar; conjunto hiperglicemia + TG altos + HDL bajo"
+          ],
+          [
+            "TSH, estudio de Cushing",
+            "Solo con sospecha clínica de obesidad secundaria"
+          ]
+        ]
+      },
+      "fuente": [
+        "lancet2025",
+        "ada2026s8"
+      ],
+      "seccion": "Lancet 2025: Panel 7 y consensos 18-22; ADA 2026 Rec. 8.15 y Concomitant Medications"
+    },
+    "tratamiento": {
+      "puntos": [
+        "Objetivo: en la obesidad clínica, mejorar o remitir sus manifestaciones y prevenir el daño de órganos; en la preclínica, reducir el riesgo (consejería; fármacos o cirugía solo si el riesgo es alto o para facilitar otro tratamiento, como un trasplante).",
+        "Cualquier baja de peso ayuda. Bajar 5-7% mejora la glicemia y los factores de riesgo; >10% da más beneficios, incluida la posible remisión de la DM2.",
+        "Intervención conductual intensiva: ≥16 sesiones en 6 meses, con déficit de 500-750 kcal/día (≈1.200-1.500 kcal/día en mujeres y 1.500-1.800 en hombres), sin importar la composición de macronutrientes. Las dietas bajas en carbohidratos no superan a las balanceadas.",
+        "Actividad física: meta de 150 min/semana; para mantener el peso perdido, 200-300 min/semana.",
+        "Dieta de muy bajas calorías (800-1.000 kcal/día): solo en pacientes seleccionados, por corto plazo (en general hasta 3 meses) y con supervisión, por riesgo de alteraciones electrolíticas y arritmias.",
+        "Suplementos nutricionales: no se recomiendan, porque no han demostrado bajar de peso.",
+        "Farmacoterapia: aprobada (FDA, citado por ADA 2026) con IMC ≥30 kg/m² o ≥27 kg/m² con una comorbilidad (DM2, HTA, dislipidemia), siempre junto al estilo de vida. ADA recomienda considerarla en diabetes con sobrepeso u obesidad, y prefiere semaglutida o tirzepatida.",
+        "Baja de peso con el brazo activo en ensayos (ADA 2026 Tabla 8.1, personas con DM2): tirzepatida 15 mg 14,7% y 10 mg 12,8% (placebo 3,2%); semaglutida 2,4 mg 9,6% (placebo 3,4%); liraglutida 3,0 mg 6% (placebo 2%); naltrexona/bupropión 5% (placebo 1,8%). En la misma tabla, con otras poblaciones: fentermina/topiramato 15/92 mg 9,8% (placebo 1,2%; ~68% con DM2 o intolerancia a la glucosa) y orlistat 9,6% (placebo 5,6%; sin diabetes: 79% tolerancia normal y 21% alterada).",
+        "arGLP-1 y tirzepatida: no usar con antecedente personal o familiar de carcinoma medular de tiroides o NEM 2, ni en gastroparesia; precaución con riesgo de pancreatitis o enfermedad biliar. Con tirzepatida, cambiar el anticonceptivo oral a otro método o agregar barrera por 4 semanas al inicio y tras cada alza de dosis.",
+        "Otros: fentermina solo por corto plazo, contraindicada con ECV o IMAO y con riesgo de glaucoma; fentermina/topiramato contraindicada en el embarazo; naltrexona/bupropión contraindicada con HTA no controlada, convulsiones u opioides crónicos; orlistat contraindicado en colestasis y con malabsorción de vitaminas A, D, E y K.",
+        "Todos los fármacos antiobesidad están contraindicados en el embarazo o al buscarlo y no se recomiendan en la lactancia.",
+        "Cirugía metabólica-bariátrica (ASMBS/IFSO 2022): recomendada con IMC ≥35 kg/m², haya o no comorbilidades; considerarla con IMC 30-34,9 si hay enfermedad metabólica o no se logra una baja de peso sustancial y durable sin cirugía; en asiáticos, ofrecerla desde IMC 27,5. ADA 2026: considerarla en DM2 con IMC ≥30 (≥27,5 en asiático-americanos). Sin límite superior de edad. En centros de alto volumen.",
+        "Técnicas: gastrectomía en manga (se extirpa ~80% del estómago) y bypass gástrico en Y de Roux. En personas con DM2 (PCORnet, ADA 2026), a 5 años, baja de peso de 24,1% con bypass y 16,1% con manga. Mortalidad perioperatoria 0,1-0,5%.",
+        "Postergar la cirugía si hay consumo problemático de alcohol u otras sustancias, depresión severa o ideación suicida, hasta tratarlos."
+      ],
+      "algoritmo": [
+        {
+          "paso": "Tamizaje con IMC y confirmación del exceso de adiposidad (cintura u otra medida; se asume con IMC >40)"
+        },
+        {
+          "si": "Disfunción de órganos o limitación de actividades diarias por la obesidad",
+          "entonces": "Obesidad clínica: tratamiento con intención terapéutica",
+          "sino": "Obesidad preclínica: consejería y reducción de riesgo"
+        },
+        {
+          "paso": "Base: intervención conductual (déficit de 500-750 kcal/día, ≥16 sesiones en 6 meses) y actividad física"
+        },
+        {
+          "si": "IMC ≥30, o ≥27 kg/m² con comorbilidad",
+          "entonces": "Agregar farmacoterapia (en DM2, semaglutida o tirzepatida)",
+          "sino": "Mantener la intervención de estilo de vida"
+        },
+        {
+          "si": "IMC ≥35, o 30-34,9 kg/m² con enfermedad metabólica",
+          "entonces": "Evaluar cirugía metabólica-bariátrica en centro de alto volumen",
+          "sino": "Reevaluar e intensificar sin inercia"
+        }
+      ],
+      "fuente": [
+        "ada2026s8",
+        "lancet2025",
+        "asmbs2022"
+      ],
+      "seccion": "ADA 2026 Rec. 8.5-8.25 y Tablas 8.1-8.2; Lancet 2025: Panel 2 y Panel 7; ASMBS/IFSO 2022: indicaciones"
+    },
+    "seguimiento": {
+      "puntos": [
+        "Medidas antropométricas al menos una vez al año, y al menos cada 3 meses durante el tratamiento activo.",
+        "Al iniciar un fármaco: control al menos mensual los primeros 3 meses y luego trimestral. Si baja >5% a los 3 meses, mantenerlo a largo plazo; si baja <5%, revisar si vale la pena seguir.",
+        "No suspender al llegar a la meta: al dejar semaglutida o tirzepatida se recupera la mitad a dos tercios del peso perdido en un año, y se revierten las mejorías cardiometabólicas.",
+        "Mantención (≥1 año): contacto al menos mensual, autopesaje semanal o más frecuente y 200-300 min/semana de actividad física.",
+        "Con baja de peso >20% o rápida (>4% al mes), buscar déficit de micronutrientes (hierro, calcio, magnesio, zinc, vitaminas A, D, E, K, B1, B12 y C). Con arGLP-1, el déficit más frecuente es el de vitamina D.",
+        "Después de la cirugía: suplementación vitamínica de por vida, monitoreo nutricional y de micronutrientes, tamizaje psicosocial (consumo de sustancias, depresión, ideación suicida) y control de peso insuficiente o de recuperación de peso cada 6-12 meses. Los arGLP-1 son alternativa a la cirugía revisional si se recupera peso.",
+        "Dumping: 10-30 minutos después de comer, precoz tras la cirugía y mejora con el tiempo. Hipoglicemia posbariátrica: 1-3 horas después de una comida rica en carbohidratos, típicamente más de 1 año después de la cirugía; descartar otras causas, manejo nutricional y fármacos, con monitoreo continuo de glucosa."
+      ],
+      "fuente": [
+        "ada2026s8"
+      ],
+      "seccion": "ADA 2026 Rec. 8.2b, 8.11, 8.14, 8.19, 8.25-8.28; Approved Obesity Pharmacotherapy; Metabolic Surgery"
+    }
+  },
+  "preguntas": [
+    {
+      "id": "endo-obesidad-01",
+      "enunciado": "Hombre de 44 años con peso de 112 kg y talla 1,74 m (IMC 37 kg/m²). Según la clasificación por IMC que usa ADA 2026, ¿cómo se clasifica?",
+      "alternativas": [
+        {
+          "texto": "Sobrepeso",
+          "explicacion": "Sobrepeso es IMC 25-29,9 kg/m²."
+        },
+        {
+          "texto": "Obesidad clase 1",
+          "explicacion": "Clase 1 es IMC 30-34,9 kg/m²."
+        },
+        {
+          "texto": "Obesidad clase 3",
+          "explicacion": "Clase 3 es IMC ≥40 kg/m²."
+        },
+        {
+          "texto": "Obesidad clase 2",
+          "explicacion": "Correcta: clase 2 es IMC 35-39,9 kg/m²."
+        },
+        {
+          "texto": "Obesidad clínica",
+          "explicacion": "La obesidad clínica no se define por el IMC, sino por disfunción de órganos o limitación de actividades por la obesidad."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Assessment and Treatment Goals",
+        "respaldo": "El IMC se ha usado para diagnosticar y estadificar la obesidad: sobrepeso 25-29,9; obesidad clase 1 30-34,9; clase 2 35-39,9; clase 3 ≥40 kg/m².",
+        "cita": "overweight: BMI 25–29.9 kg/m2; obesity class 1: BMI 30–34.9 kg/m2; obesity class 2: BMI 35–39.9 kg/m2",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "IMC: 25 sobrepeso, 30 clase 1, 35 clase 2, 40 clase 3."
+    },
+    {
+      "id": "endo-obesidad-02",
+      "enunciado": "Según la Comisión Lancet 2025, ¿cuál de estos pacientes, todos con circunferencia de cintura aumentada, tiene obesidad clínica?",
+      "alternativas": [
+        {
+          "texto": "Mujer de 40 años, IMC 31 kg/m², con LDL alto como única alteración en sus exámenes",
+          "explicacion": "Una alteración metabólica aislada no cumple el criterio metabólico; es obesidad preclínica."
+        },
+        {
+          "texto": "Hombre de 50 años, IMC 33 kg/m², con apneas del sueño por obstrucción de la vía aérea superior",
+          "explicacion": "Correcta: las apneas e hipopneas por mayor resistencia de la vía aérea superior son un criterio de obesidad clínica."
+        },
+        {
+          "texto": "Hombre de 35 años, IMC 34 kg/m², con examen y laboratorio normales",
+          "explicacion": "Tiene obesidad confirmada sin disfunción de órganos: obesidad preclínica."
+        },
+        {
+          "texto": "Mujer de 45 años, IMC 32 kg/m², con DM2 y sin otras alteraciones",
+          "explicacion": "La Comisión no usa la DM2 como criterio diagnóstico; el criterio es el conjunto hiperglicemia + TG altos + HDL bajo."
+        },
+        {
+          "texto": "Hombre de 28 años, IMC 29 kg/m², asintomático",
+          "explicacion": "Sin signos ni síntomas de disfunción de órganos no hay obesidad clínica."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "lancet2025",
+        "seccion": "Consenso 5 y Tabla 2",
+        "respaldo": "La obesidad clínica es una enfermedad crónica y sistémica caracterizada por alteración de la función de tejidos, órganos o del individuo causada por el exceso de adiposidad. Las apneas del sueño por mayor resistencia de la vía aérea superior son uno de sus criterios.",
+        "cita": "Clinical obesity is a chronic, systemic illness characterized by alterations in the function of tissues, organs or the individual",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11870235/"
+      },
+      "puntoClave": "Obesidad clínica = adiposidad confirmada + disfunción de órganos (p. ej., apnea del sueño)."
+    },
+    {
+      "id": "endo-obesidad-03",
+      "enunciado": "Mujer de 39 años con IMC 43 kg/m². Según la Comisión Lancet 2025, ¿qué se requiere para confirmar el exceso de adiposidad?",
+      "alternativas": [
+        {
+          "texto": "Circunferencia de cintura además del IMC",
+          "explicacion": "Es el método habitual, pero con IMC >40 kg/m² no es necesario."
+        },
+        {
+          "texto": "Dos criterios antropométricos sin importar el IMC",
+          "explicacion": "Se usa cuando el IMC está cerca de los cortes o bajo ellos."
+        },
+        {
+          "texto": "Medición directa de grasa con DEXA",
+          "explicacion": "Es una opción donde esté disponible, pero no se exige con IMC muy alto."
+        },
+        {
+          "texto": "Índice cintura-talla e índice cintura-cadera",
+          "explicacion": "No se necesitan con IMC >40 kg/m²."
+        },
+        {
+          "texto": "Nada más: con IMC >40 kg/m² se asume",
+          "explicacion": "Correcta: en personas con IMC sustancialmente alto el exceso de adiposidad se asume en forma pragmática."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "lancet2025",
+        "seccion": "Panel 2: recomendaciones prácticas",
+        "respaldo": "El exceso de adiposidad debe confirmarse con al menos otro criterio antropométrico o con medición directa de grasa; sin embargo, con IMC >40 kg/m² puede asumirse en forma pragmática.",
+        "cita": "in people with substantially high BMI levels (ie, >40 kg/m2) excess adiposity can be pragmatically assumed",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11870235/"
+      },
+      "puntoClave": "Con IMC >40 kg/m² el exceso de adiposidad se asume; bajo eso, confirmar con otra medida."
+    },
+    {
+      "id": "endo-obesidad-04",
+      "enunciado": "Según ADA 2026, ¿cuáles son las características de una intervención conductual intensiva para bajar de peso?",
+      "alternativas": [
+        {
+          "texto": "≥16 sesiones en 6 meses y déficit de 500-750 kcal/día",
+          "explicacion": "Correcta: es el esquema de DPP y Look AHEAD, con cambios de nutrición, actividad física y estrategias conductuales."
+        },
+        {
+          "texto": "≥6 sesiones en 12 meses y déficit de 250 kcal/día",
+          "explicacion": "Es una frecuencia y un déficit insuficientes."
+        },
+        {
+          "texto": "≥16 sesiones en 6 meses y dieta baja en carbohidratos obligatoria",
+          "explicacion": "El déficit se logra con cualquier composición de macronutrientes."
+        },
+        {
+          "texto": "Sesiones mensuales y dieta de 800 kcal/día por 12 meses",
+          "explicacion": "La dieta de muy bajas calorías se usa solo a corto plazo y en pacientes seleccionados."
+        },
+        {
+          "texto": "≥24 sesiones en 3 meses y déficit de 1.500 kcal/día",
+          "explicacion": "No corresponde a lo recomendado."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Rec. 8.8a",
+        "respaldo": "Se recomiendan intervenciones con consejería frecuente (≥16 sesiones en 6 meses) centradas en nutrición, actividad física y estrategias conductuales, para lograr un déficit de 500-750 kcal/día sin importar los macronutrientes.",
+        "cita": "Interventions including high frequency of counseling (≥16 sessions in 6 months) with focus on nutrition changes, physical activity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "Intervención intensiva: ≥16 sesiones en 6 meses y déficit de 500-750 kcal/día."
+    },
+    {
+      "id": "endo-obesidad-05",
+      "enunciado": "Mujer de 47 años con DM2 e IMC 35 kg/m². ¿Cuál de estos antecedentes contraindica el uso de semaglutida?",
+      "alternativas": [
+        {
+          "texto": "Insuficiencia cardíaca con fracción de eyección preservada",
+          "explicacion": "No la contraindica; en obesidad con ICFEp sintomática los arGLP-1 tienen beneficio."
+        },
+        {
+          "texto": "Enfermedad renal crónica etapa 3",
+          "explicacion": "No es contraindicación."
+        },
+        {
+          "texto": "Madre con carcinoma medular de tiroides por NEM 2A",
+          "explicacion": "Correcta: no usar arGLP-1 ni tirzepatida con antecedente personal o familiar de CMT o NEM 2."
+        },
+        {
+          "texto": "Esteatosis hepática asociada a disfunción metabólica",
+          "explicacion": "No es contraindicación."
+        },
+        {
+          "texto": "Uso de metformina",
+          "explicacion": "Se pueden combinar."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Tabla 8.1 (advertencia de los arGLP-1)",
+        "respaldo": "Por el riesgo de tumores de células C en roedores, no se deben usar en personas con antecedente personal o familiar de carcinoma medular de tiroides o de NEM 2.",
+        "cita": "do not use in individuals with personal or family history of medullary thyroid cancer or multiple endocrine neoplasia type 2",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "arGLP-1 y tirzepatida: contraindicados con antecedente personal o familiar de CMT o NEM 2."
+    },
+    {
+      "id": "endo-obesidad-06",
+      "enunciado": "Hombre de 33 años con IMC 34 kg/m² y epilepsia en tratamiento. ¿Cuál fármaco antiobesidad está contraindicado?",
+      "alternativas": [
+        {
+          "texto": "Orlistat",
+          "explicacion": "Sus precauciones son la colestasis y la malabsorción de vitaminas liposolubles y de algunos fármacos, incluidos anticonvulsivantes, pero no está contraindicado por epilepsia."
+        },
+        {
+          "texto": "Liraglutida",
+          "explicacion": "No está contraindicada por epilepsia."
+        },
+        {
+          "texto": "Semaglutida",
+          "explicacion": "No está contraindicada por epilepsia."
+        },
+        {
+          "texto": "Tirzepatida",
+          "explicacion": "No está contraindicada por epilepsia."
+        },
+        {
+          "texto": "Naltrexona/bupropión",
+          "explicacion": "Correcta: está contraindicada con trastornos convulsivos, HTA no controlada y uso crónico de opioides."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Tabla 8.1 (naltrexona/bupropión)",
+        "respaldo": "La combinación naltrexona/bupropión está contraindicada en personas con hipertensión no controlada o trastornos convulsivos, y con terapia crónica con opioides.",
+        "cita": "Contraindicated in people with unmanaged hypertension and/or seizure disorders",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "Naltrexona/bupropión: no en epilepsia, HTA no controlada ni opioides crónicos."
+    },
+    {
+      "id": "endo-obesidad-07",
+      "enunciado": "Hombre de 52 años con obesidad, en semaglutida 2,4 mg semanal. A los 6 meses ha bajado 11% y alcanzó su meta de peso. Según ADA 2026, ¿qué corresponde?",
+      "alternativas": [
+        {
+          "texto": "Suspender, ya que alcanzó la meta",
+          "explicacion": "Al suspender se recupera la mitad a dos tercios del peso perdido en un año."
+        },
+        {
+          "texto": "Continuar el fármaco a largo plazo",
+          "explicacion": "Correcta: la farmacoterapia crónica se mantiene después de llegar a la meta para conservar los beneficios."
+        },
+        {
+          "texto": "Cambiar a orlistat para mantener",
+          "explicacion": "No hay fundamento para cambiar a un fármaco menos eficaz si el actual funciona y se tolera."
+        },
+        {
+          "texto": "Reducir a la mitad la dosis y suspender en 3 meses",
+          "explicacion": "La dosis puede individualizarse, pero el tratamiento se mantiene; no se programa la suspensión."
+        },
+        {
+          "texto": "Suspender y repetir un ciclo si recupera peso",
+          "explicacion": "La obesidad es crónica y recidivante, como la HTA; el tratamiento es continuo."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Rec. 8.19",
+        "respaldo": "La farmacoterapia indicada como tratamiento crónico debe continuarse después de alcanzar las metas de peso, porque suspenderla suele causar recuperación del peso y empeoramiento de los factores de riesgo cardiometabólico.",
+        "cita": "Obesity pharmacotherapy indicated for chronic therapy should be continued beyond reaching weight loss goals to maintain the health benefits",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "El fármaco antiobesidad se mantiene después de llegar a la meta."
+    },
+    {
+      "id": "endo-obesidad-08",
+      "enunciado": "Hombre de 49 años con DM2 de 4 años, IMC 31,5 kg/m² y HbA1c 8,4% pese a tratamiento. Buen candidato quirúrgico. Según ADA 2026, respecto de la cirugía metabólica:",
+      "alternativas": [
+        {
+          "texto": "Solo se plantea con IMC ≥40 kg/m²",
+          "explicacion": "Es un umbral antiguo; en DM2 se considera desde IMC 30."
+        },
+        {
+          "texto": "Exige IMC ≥35 kg/m² y dos comorbilidades",
+          "explicacion": "No es el criterio actual de ADA ni de ASMBS/IFSO."
+        },
+        {
+          "texto": "Está contraindicada si usa insulina",
+          "explicacion": "El uso de insulina se asocia a menor tasa de remisión, pero no contraindica la cirugía."
+        },
+        {
+          "texto": "Puede considerarse, porque tiene DM2 e IMC ≥30 kg/m²",
+          "explicacion": "Correcta: ADA la recomienda considerar en DM2 con IMC ≥30 kg/m² (≥27,5 en asiático-americanos)."
+        },
+        {
+          "texto": "Solo tras 2 años de fracaso documentado con arGLP-1 o tirzepatida",
+          "explicacion": "La guía no exige un plazo de fracaso farmacológico."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Rec. 8.22",
+        "respaldo": "Se debe considerar la cirugía metabólica para el manejo del peso y la glicemia en personas con DM2 e IMC ≥30 kg/m² (≥27,5 en asiático-americanos) que sean buenos candidatos quirúrgicos.",
+        "cita": "Consider metabolic surgery as a weight and glycemic management approach in people with type 2 diabetes with BMI ≥30.0 kg/m2",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "DM2 con IMC ≥30 kg/m²: considerar cirugía metabólica."
+    },
+    {
+      "id": "endo-obesidad-p01",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 41 años, derivada desde el consultorio. Peso 98 kg, talla 1,62 m (IMC 37 kg/m²), circunferencia de cintura 108 cm. Sin diabetes, HTA ni otras comorbilidades. Participó 12 meses en un programa estructurado de estilo de vida y bajó 3%. Evaluación de salud mental sin hallazgos. Según ASMBS/IFSO 2022, la conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Esperar IMC ≥40 para plantear cirugía",
+          "explicacion": "El umbral de 40 (o 35 con comorbilidades) es el antiguo criterio NIH de 1991, superado en 2022."
+        },
+        {
+          "texto": "Fentermina por tiempo indefinido",
+          "explicacion": "La fentermina sola está aprobada solo para uso de corto plazo."
+        },
+        {
+          "texto": "Derivar a evaluación de cirugía bariátrica",
+          "explicacion": "Correcta: con IMC ≥35 kg/m² la cirugía se recomienda haya o no comorbilidades."
+        },
+        {
+          "texto": "Dieta de 800 kcal/día por 12 meses",
+          "explicacion": "La dieta de muy bajas calorías se usa solo a corto plazo (en general hasta 3 meses) y con supervisión."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "asmbs2022",
+        "seccion": "Indicaciones: IMC ≥35 kg/m²",
+        "respaldo": "Con IMC ≥35 kg/m², por la evidencia de seguridad, eficacia y costo-efectividad, la cirugía metabólica-bariátrica debe recomendarse con fuerza haya o no comorbilidades relacionadas con la obesidad.",
+        "cita": "MBS should be strongly recommended in these patients regardless of presence or absence of evident obesity-related co-morbidities",
+        "enlace": "https://link.springer.com/article/10.1007/s11695-022-06332-1"
+      },
+      "puntoClave": "IMC ≥35 kg/m²: cirugía bariátrica recomendada, con o sin comorbilidades."
+    },
+    {
+      "id": "endo-obesidad-p02",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 46 años, derivado por obesidad. IMC 33 kg/m², cintura 112 cm, apnea obstructiva del sueño en CPAP. Sin diabetes, HTA, ECV, epilepsia ni uso de opioides. Hermano operado de carcinoma medular de tiroides, con mutación RET (NEM 2A). Lleva 6 meses de intervención conductual sin lograr su meta. El tratamiento farmacológico más adecuado es:",
+      "alternativas": [
+        {
+          "texto": "Semaglutida 2,4 mg semanal",
+          "explicacion": "Contraindicada por el antecedente familiar de CMT y NEM 2."
+        },
+        {
+          "texto": "Tirzepatida semanal",
+          "explicacion": "Tiene la misma advertencia que los arGLP-1 respecto del CMT y la NEM 2."
+        },
+        {
+          "texto": "Liraglutida 3,0 mg diaria",
+          "explicacion": "Es un arGLP-1: contraindicada por el antecedente familiar de NEM 2."
+        },
+        {
+          "texto": "Naltrexona/bupropión",
+          "explicacion": "Correcta: no tiene HTA no controlada, convulsiones ni uso crónico de opioides, y evita los arGLP-1 contraindicados."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Tabla 8.1",
+        "respaldo": "Los arGLP-1 y tirzepatida no deben usarse con antecedente personal o familiar de carcinoma medular de tiroides o NEM 2. La naltrexona/bupropión se contraindica con HTA no controlada, convulsiones u opioides crónicos.",
+        "cita": "do not use in individuals with personal or family history of medullary thyroid cancer or multiple endocrine neoplasia type 2",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "Familiar con NEM 2: evitar arGLP-1 y tirzepatida; elegir otro fármaco antiobesidad."
+    },
+    {
+      "id": "endo-obesidad-p03",
+      "estilo": "prueba",
+      "enunciado": "Mujer de 38 años, derivada desde el consultorio por obesidad. Subió 14 kg en un año, de predominio central. Sin uso de corticoides en ninguna forma. Al examen: IMC 33 kg/m², PA 150/95 mmHg, plétora facial, estrías rojo-violáceas de 1,5 cm en el abdomen y debilidad muscular proximal. Glicemia de ayunas 121 mg/dL, TSH 2,1 uUI/mL. ¿El examen que corresponde solicitar es?",
+      "alternativas": [
+        {
+          "texto": "Insulinemia de ayunas y HOMA-IR",
+          "explicacion": "No cambia el manejo y no orienta a la causa secundaria que sugiere el cuadro."
+        },
+        {
+          "texto": "Prueba de supresión con 1 mg de dexametasona",
+          "explicacion": "Correcta: hay rasgos discriminantes de síndrome de Cushing; corresponde una prueba inicial de hipercortisolismo."
+        },
+        {
+          "texto": "Leptina plasmática",
+          "explicacion": "No tiene uso en la evaluación clínica de la obesidad común."
+        },
+        {
+          "texto": "TC de abdomen con contraste",
+          "explicacion": "La imagen va después de confirmar el hipercortisolismo y definir si depende de ACTH."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "lancet2025",
+        "seccion": "Consenso 20",
+        "respaldo": "Pueden requerirse exámenes específicos, si la clínica lo indica, para descartar formas secundarias de obesidad como el hipotiroidismo o el síndrome de Cushing. Ver el tema síndrome de Cushing para las pruebas iniciales.",
+        "cita": "Specific blood tests may be necessary if clinically indicated to rule out \"secondary\" forms of obesity",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11870235/"
+      },
+      "puntoClave": "Obesidad con rasgos de Cushing (estrías violáceas, miopatía proximal): estudiar hipercortisolismo."
+    },
+    {
+      "id": "endo-obesidad-p04",
+      "estilo": "prueba",
+      "enunciado": "Hombre de 52 años con bypass gástrico en Y de Roux hace 3 años. Sin diabetes. Derivado por episodios de sudoración, temblor, palpitaciones y confusión unas 2 horas después de almuerzos ricos en pan y arroz. Glicemia capilar de 46 mg/dL durante un episodio, que cede al ingerir azúcar. Sin síntomas en ayuno nocturno ni con ejercicio. No usa fármacos. El diagnóstico más probable es:",
+      "alternativas": [
+        {
+          "texto": "Hipoglicemia posbariátrica",
+          "explicacion": "Correcta: aparece 1-3 horas después de una comida rica en carbohidratos y típicamente más de 1 año después de la cirugía."
+        },
+        {
+          "texto": "Síndrome de dumping precoz",
+          "explicacion": "El dumping ocurre 10-30 minutos después de comer, suele ser precoz tras la cirugía y no se acompaña de hipoglicemia en ese momento."
+        },
+        {
+          "texto": "Insulinoma",
+          "explicacion": "Da hipoglicemia de ayuno o con ejercicio, no exclusivamente posprandial."
+        },
+        {
+          "texto": "Hipoglicemia facticia por sulfonilurea",
+          "explicacion": "No usa fármacos y los episodios tienen relación constante con comidas ricas en carbohidratos."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Metabolic Surgery: complicaciones",
+        "respaldo": "La hipoglicemia poscirugía metabólica se produce más a menudo 1-3 h después de una comida rica en carbohidratos y, a diferencia del dumping, que es precoz y mejora con el tiempo, suele aparecer más de un año después de la cirugía.",
+        "cita": "post–metabolic surgery hypoglycemia typically presents >1 year after surgery",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "Hipoglicemia posbariátrica: 1-3 h tras carbohidratos y >1 año poscirugía; dumping: 10-30 min y precoz."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "endo-obesidad-e01",
+      "tipo": "vf",
+      "afirmacion": "Según la Comisión Lancet 2025, la obesidad preclínica en general no requiere tratamiento con fármacos ni cirugía.",
+      "verdadero": true,
+      "explicacion": "Verdadero: puede bastar con consejería y seguimiento si el riesgo es bajo; fármacos o cirugía se reservan para riesgo alto o para facilitar otros tratamientos.",
+      "fuente": {
+        "ref": "lancet2025",
+        "seccion": "Panel 2: recomendaciones prácticas",
+        "respaldo": "La obesidad preclínica en general no requiere fármacos ni cirugía; puede necesitar solo seguimiento y consejería si el riesgo de progresión es bajo.",
+        "cita": "Preclinical obesity does not generally require treatment with drugs or surgery",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11870235/"
+      },
+      "puntoClave": "Obesidad preclínica: intención preventiva; fármacos o cirugía solo con riesgo alto."
+    },
+    {
+      "id": "endo-obesidad-e02",
+      "tipo": "vf",
+      "afirmacion": "ADA 2026 recomienda suplementos nutricionales (hierbas, vitaminas, aminoácidos) como coadyuvantes para bajar de peso.",
+      "verdadero": false,
+      "explicacion": "Falso: no se recomiendan porque no han demostrado eficacia para bajar de peso.",
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Rec. 8.13",
+        "respaldo": "Los suplementos nutricionales no se recomiendan porque no han demostrado ser eficaces para bajar de peso.",
+        "cita": "Nutritional supplements are not recommended, as they have not been shown to be effective for weight loss.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "Suplementos para bajar de peso: no recomendados."
+    },
+    {
+      "id": "endo-obesidad-e03",
+      "tipo": "vf",
+      "afirmacion": "Al suspender semaglutida o tirzepatida se recupera entre la mitad y dos tercios del peso perdido en un año.",
+      "verdadero": true,
+      "explicacion": "Verdadero: además se revierten las mejorías cardiometabólicas; por eso el tratamiento se mantiene a largo plazo.",
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Approved Obesity Pharmacotherapy",
+        "respaldo": "En los ensayos, suspender bruscamente semaglutida o tirzepatida produjo recuperación de la mitad a dos tercios del peso perdido en un año, con reversión de las mejorías cardiometabólicas.",
+        "cita": "results in weight recurrence of one-half to two-thirds of the weight loss within 1 year",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "La obesidad es crónica y recidivante: el fármaco eficaz no se suspende."
+    },
+    {
+      "id": "endo-obesidad-e04",
+      "tipo": "vf",
+      "afirmacion": "Según la Comisión Lancet 2025, una persona con obesidad confirmada cuya única alteración es la dislipidemia tiene obesidad clínica.",
+      "verdadero": false,
+      "explicacion": "Falso: una alteración metabólica aislada no cumple el criterio metabólico (hiperglicemia + TG altos + HDL bajo); se clasifica como obesidad preclínica.",
+      "fuente": {
+        "ref": "lancet2025",
+        "seccion": "Panel 2: obesidad clínica frente a metabólicamente no sana",
+        "respaldo": "Una persona con una sola alteración metabólica, como la dislipidemia, no cumple el criterio del conjunto metabólico y se clasifica como obesidad preclínica.",
+        "cita": "a person with a single metabolic alteration (eg, dyslipidaemia) would not meet the metabolic cluster criterion",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11870235/"
+      },
+      "puntoClave": "Criterio metabólico de obesidad clínica: hiperglicemia + TG altos + HDL bajo juntos."
+    },
+    {
+      "id": "endo-obesidad-e05",
+      "tipo": "cifra",
+      "texto": "Según ADA 2026, la intervención conductual para bajar de peso busca un déficit energético de ___ kcal/día.",
+      "correcta": "500 a 750",
+      "distractores": [
+        "150 a 300",
+        "250 a 400",
+        "1.000 a 1.200"
+      ],
+      "explicacion": "Equivale a ~1.200-1.500 kcal/día en la mayoría de las mujeres y 1.500-1.800 en los hombres, ajustado al peso basal.",
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Rec. 8.8a",
+        "respaldo": "La intervención con consejería frecuente busca un déficit de 500-750 kcal/día, sin importar la composición de macronutrientes.",
+        "cita": "achieve a 500–750 kcal/day energy deficit (irrespective of macronutrient composition) should be recommended for weight loss when available",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "Déficit de 500-750 kcal/día, con cualquier composición de macronutrientes."
+    },
+    {
+      "id": "endo-obesidad-e06",
+      "tipo": "cifra",
+      "texto": "Según ADA 2026, para mantener el peso perdido se recomienda actividad física de ___ min/semana.",
+      "correcta": "200 a 300",
+      "distractores": [
+        "75 a 100",
+        "120 a 150",
+        "400 a 500"
+      ],
+      "explicacion": "La meta general es 150 min/semana; la mantención del peso perdido requiere un volumen alto, de 200-300 min/semana.",
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Rec. 8.11",
+        "respaldo": "Los programas eficaces de mantención (≥1 año) tienen contacto mensual, autopesaje frecuente y fomentan actividad física regular de 200-300 min/semana.",
+        "cita": "and other self-monitoring strategies (e.g., food diaries or wearables), and encourage regular physical activity (200–300 min/week)",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "Mantención del peso: 200-300 min/semana de actividad física."
+    },
+    {
+      "id": "endo-obesidad-e07",
+      "tipo": "cifra",
+      "texto": "Según ASMBS/IFSO 2022, el umbral de IMC desde el cual se recomienda la cirugía metabólica-bariátrica, haya o no comorbilidades, es ___ kg/m².",
+      "correcta": "35",
+      "distractores": [
+        "30",
+        "40",
+        "27,5"
+      ],
+      "explicacion": "Con IMC 30-34,9 se considera si hay enfermedad metabólica; en asiáticos se ofrece desde 27,5.",
+      "fuente": {
+        "ref": "asmbs2022",
+        "seccion": "Indicaciones: IMC ≥35 kg/m²",
+        "respaldo": "Con IMC ≥35 kg/m² la cirugía debe recomendarse con fuerza, haya o no comorbilidades relacionadas con la obesidad.",
+        "cita": "MBS should be strongly recommended in these patients regardless of presence or absence of evident obesity-related co-morbidities",
+        "enlace": "https://link.springer.com/article/10.1007/s11695-022-06332-1"
+      },
+      "puntoClave": "Cirugía: IMC ≥35 sin requisito de comorbilidad; 30-34,9 con enfermedad metabólica."
+    },
+    {
+      "id": "endo-obesidad-e08",
+      "tipo": "emparejar",
+      "instruccion": "Une cada fármaco antiobesidad con su precaución principal.",
+      "pares": [
+        [
+          "Orlistat",
+          "Malabsorción de vitaminas liposolubles"
+        ],
+        [
+          "Naltrexona/bupropión",
+          "Contraindicado en epilepsia"
+        ],
+        [
+          "Fentermina/topiramato",
+          "Teratogenicidad del topiramato"
+        ],
+        [
+          "Semaglutida",
+          "Familiar con NEM 2"
+        ]
+      ],
+      "explicacion": "Orlistat reduce la absorción de vitaminas A, D, E y K; naltrexona/bupropión se contraindica con convulsiones; el topiramato causa daño fetal; los arGLP-1 se evitan con antecedente personal o familiar de CMT o NEM 2.",
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Tabla 8.1",
+        "respaldo": "Orlistat puede causar malabsorción de vitaminas liposolubles y de algunos fármacos; fentermina/topiramato está contraindicada en el embarazo por daño fetal; naltrexona/bupropión, con convulsiones; los arGLP-1, con antecedente de CMT o NEM 2.",
+        "cita": "Potential malabsorption of fat-soluble vitamins (A, D, E, K) and of certain medications",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "Cada fármaco antiobesidad tiene una contraindicación propia que define la elección."
+    },
+    {
+      "id": "endo-obesidad-e09",
+      "tipo": "emparejar",
+      "instruccion": "Une cada IMC con su clasificación.",
+      "pares": [
+        [
+          "IMC 27 kg/m²",
+          "Sobrepeso"
+        ],
+        [
+          "IMC 32 kg/m²",
+          "Obesidad clase 1"
+        ],
+        [
+          "IMC 37 kg/m²",
+          "Obesidad clase 2"
+        ],
+        [
+          "IMC 42 kg/m²",
+          "Obesidad clase 3"
+        ]
+      ],
+      "explicacion": "Sobrepeso 25-29,9; clase 1 30-34,9; clase 2 35-39,9; clase 3 ≥40 kg/m².",
+      "fuente": {
+        "ref": "ada2026s8",
+        "seccion": "Assessment and Treatment Goals",
+        "respaldo": "Clasificación por IMC: sobrepeso 25-29,9; obesidad clase 1 30-34,9; clase 2 35-39,9; clase 3 ≥40 kg/m².",
+        "cita": "overweight: BMI 25–29.9 kg/m2; obesity class 1: BMI 30–34.9 kg/m2; obesity class 2: BMI 35–39.9 kg/m2",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+      },
+      "puntoClave": "Clases de obesidad cada 5 puntos de IMC desde 30."
+    },
+    {
+      "id": "endo-obesidad-e10",
+      "tipo": "ordenar",
+      "instruccion": "Ordena la evaluación de una persona con posible obesidad según la Comisión Lancet 2025.",
+      "pasos": [
+        "Tamizaje con IMC",
+        "Confirmar exceso de adiposidad con otra medida",
+        "Historia, examen físico y laboratorio estándar",
+        "Clasificar como obesidad clínica o preclínica"
+      ],
+      "explicacion": "El IMC solo tamiza; la obesidad confirmada es un fenotipo, y la evaluación clínica define si hay enfermedad (obesidad clínica) o no (preclínica).",
+      "fuente": {
+        "ref": "lancet2025",
+        "seccion": "Panel 2: recomendaciones prácticas",
+        "respaldo": "Confirmar la obesidad define un fenotipo, no un diagnóstico de enfermedad. Las personas con obesidad confirmada se evalúan después con historia, examen físico y exámenes para detectar obesidad clínica.",
+        "cita": "Confirmation of obesity status defines a physical phenotype, but does not represent a disease diagnosis per se.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11870235/"
+      },
+      "puntoClave": "IMC tamiza, la antropometría confirma y la evaluación clínica diagnostica."
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "endo-obesidad-t01",
+      "frente": "¿Cómo se confirma el exceso de adiposidad?",
+      "reverso": "IMC más cintura u otro índice, o dos índices sin IMC, o DEXA/bioimpedancia. Con IMC >40 se asume.",
+      "ref": "lancet2025"
+    },
+    {
+      "id": "endo-obesidad-t02",
+      "frente": "¿Qué define a la obesidad clínica?",
+      "reverso": "Adiposidad confirmada más disfunción de órganos o limitación de actividades diarias causadas por la obesidad.",
+      "ref": "lancet2025"
+    },
+    {
+      "id": "endo-obesidad-t03",
+      "frente": "¿Indicación de farmacoterapia antiobesidad?",
+      "reverso": "IMC ≥30, o ≥27 kg/m² con comorbilidad (DM2, HTA, dislipidemia), junto al estilo de vida (aprobación FDA).",
+      "ref": "ada2026s8"
+    },
+    {
+      "id": "endo-obesidad-t04",
+      "frente": "¿Fármacos preferidos en DM2 con obesidad?",
+      "reverso": "Semaglutida o tirzepatida: mayor baja de peso y beneficios independientes del peso.",
+      "ref": "ada2026s8"
+    },
+    {
+      "id": "endo-obesidad-t05",
+      "frente": "¿Cuándo vale la pena seguir un fármaco antiobesidad?",
+      "reverso": "Si a los 3 meses bajó >5%: mantenerlo a largo plazo.",
+      "ref": "ada2026s8"
+    },
+    {
+      "id": "endo-obesidad-t06",
+      "frente": "¿Indicaciones de cirugía bariátrica según ASMBS/IFSO 2022?",
+      "reverso": "IMC ≥35 con o sin comorbilidad; 30-34,9 con enfermedad metabólica; asiáticos desde 27,5.",
+      "ref": "asmbs2022"
+    },
+    {
+      "id": "endo-obesidad-t07",
+      "frente": "¿Cuánto estómago se extirpa en la manga gástrica?",
+      "reverso": "Cerca del 80%, dejando un tubo largo y delgado (ADA 2026).",
+      "ref": "ada2026s8"
+    },
+    {
+      "id": "endo-obesidad-t08",
+      "frente": "¿Tirzepatida con anticonceptivos orales?",
+      "reverso": "Cambiar a método no oral o agregar barrera 4 semanas al inicio y tras cada alza de dosis.",
+      "ref": "ada2026s8"
+    }
+  ]
+}

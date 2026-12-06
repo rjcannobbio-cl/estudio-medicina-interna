@@ -31,6 +31,13 @@
       "guia": "Society for Endocrinology Endocrine Emergency Guidance: Emergency management of pituitary apoplexy in adult patients (Baldeweg et al., Endocr Connect 2016;5(5):G12-G15)",
       "anio": 2016,
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5314810/"
+    },
+    {
+      "id": "eta2013",
+      "sociedad": "European Thyroid Association",
+      "guia": "2013 European Thyroid Association Guidelines for the Diagnosis and Treatment of Thyrotropin-Secreting Pituitary Tumors (Eur Thyroid J 2013;2(2):76)",
+      "anio": 2013,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3821512/"
     }
   ],
   "resumen": {
@@ -54,10 +61,16 @@
         "Antipsicóticos: medir prolactina antes de iniciarlos; valores sobre 10 veces el límite superior son poco habituales por fármaco y deben hacer sospechar prolactinoma.",
         "RM con gadolinio dinámico al confirmar hiperprolactinemia, si no hay otra causa no adenomatosa evidente. Medir IGF-1 basal para descartar cosecreción de GH.",
         "Insuficiencia suprarrenal central: cortisol a las 8-9 h; menor de 3 µg/dL la indica y mayor de 15 µg/dL probablemente la descarta; entre 3 y 15, prueba de estímulo con corticotropina (pico menor de 18,1 µg/dL a los 30 o 60 min indica insuficiencia). No usar cortisol al azar.",
-        "Hipotiroidismo central: T4 libre bajo el rango con TSH baja, normal o levemente elevada en contexto de enfermedad hipofisaria."
+        "Hipotiroidismo central: T4 libre bajo el rango con TSH baja, normal o levemente elevada en contexto de enfermedad hipofisaria.",
+        "Adenoma productor de TSH: T4 y T3 libres altas con TSH medible (no suprimida). Lo apoyan macroadenoma en la RM, subunidad α alta (o razón α/TSH alta) y SHBG en rango tirotóxico; en la resistencia a hormonas tiroideas la SHBG es normal y suele haber familiares afectados.",
+        "Déficit gonadotropo en la posmenopáusica: basta que FSH y LH no estén elevadas (sin terapia hormonal). Diabetes insípida central: con poliuria >50 mL/kg/24 h, medir osmolaridad sérica y urinaria simultáneas; con osmolaridad sérica >295 mOsm/L la orina debería llegar a ~600 mOsm/L."
       ],
-      "fuente": "ps2023",
-      "seccion": "Pituitary Society: Clinical presentation, Initial assessment, Biochemical evaluation, Imaging, Patients with psychiatric disorder (Fig. 2); Endocrine Society 2016: Recomendaciones 1.1 a 1.6"
+      "fuente": [
+        "ps2023",
+        "eta2013",
+        "es2016"
+      ],
+      "seccion": "Pituitary Society: Clinical presentation, Initial assessment, Biochemical evaluation, Imaging, Patients with psychiatric disorder (Fig. 2); Endocrine Society 2016: Recomendaciones 1.1 a 1.6; ETA 2013 (TSHoma): diagnóstico y diferencial con RTH; Endocrine Society 2016: 1.16-1.17"
     },
     "estudio": {
       "puntos": [
@@ -115,7 +128,9 @@
         "Hipopituitarismo: hidrocortisona 15-20 mg/día en una o varias dosis, a la menor dosis tolerada; no usar fludrocortisona en insuficiencia suprarrenal secundaria; educar en dosis de estrés y crisis (hidrocortisona parenteral 50-100 mg).",
         "Evaluar y tratar la insuficiencia suprarrenal antes de iniciar levotiroxina en hipotiroidismo central; si no es posible, dar glucocorticoide empírico hasta evaluarla (Endocrine Society 2016, 2.20).",
         "Levotiroxina con meta de T4 libre en la mitad superior del rango (promedio aprox. 1,6 µg/kg/día); no usar TSH para ajustar la dosis.",
-        "GH en déficit comprobado: iniciar 0,2-0,4 mg/día en menores de 60 años y 0,1-0,2 mg/día en mayores, ajustando para mantener IGF-1 bajo el límite superior normal."
+        "GH en déficit comprobado: iniciar 0,2-0,4 mg/día en menores de 60 años y 0,1-0,2 mg/día en mayores, ajustando para mantener IGF-1 bajo el límite superior normal.",
+        "TSHoma: cirugía de primera línea, previo eutiroidismo con antitiroideos o análogos de somatostatina más propranolol. No tratar con ablación tiroidea (radioyodo o tiroidectomía): puede aumentar el tumor.",
+        "Prolactinoma agresivo que crece pese a todas las modalidades: temozolomida (evaluar respuesta a los 3 meses). Los macroprolactinomas en NEM 1 son más agresivos; considerar estudio genético de MEN1 con antecedente familiar de adenoma hipofisario o macroadenoma antes de los 30 años."
       ],
       "algoritmo": [
         {
@@ -140,8 +155,11 @@
           "sino": "Reemplazar el eje deficitario y monitorizar con T4 libre"
         }
       ],
-      "fuente": "ps2023",
-      "seccion": "Pituitary Society: Treatment, Pregnancy and fertility (Fig. 3); Endocrine Society 2011: 3.1-3.2; Endocrine Society 2016: Recomendaciones 2.1 a 2.20"
+      "fuente": [
+        "ps2023",
+        "eta2013"
+      ],
+      "seccion": "Pituitary Society: Treatment, Pregnancy and fertility (Fig. 3); Endocrine Society 2011: 3.1-3.2; Endocrine Society 2016: Recomendaciones 2.1 a 2.20; ETA 2013: Therapeutic Principles"
     },
     "seguimiento": {
       "puntos": [
@@ -704,6 +722,75 @@
         "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
       },
       "puntoClave": "Macroprolactinoma que crece en el embarazo: RM sin gadolinio y reiniciar cabergolina; cirugía solo si no responde."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-13",
+      "tanda": 2,
+      "enunciado": "Mujer de 38 años con un craneofaringioma, en estudio por poliuria de 5 L/día (peso 65 kg) y sed intensa. Glicemia normal, sin diuréticos. ¿Qué examen corresponde pedir para orientar el diagnóstico?",
+      "alternativas": [
+        {
+          "texto": "Volumen urinario de 24 h repetido en 3 días",
+          "explicacion": "La poliuria ya está documentada (>50 mL/kg/24 h); repetir el volumen no distingue la causa."
+        },
+        {
+          "texto": "Densidad urinaria en una muestra aislada",
+          "explicacion": "Sin la osmolaridad sérica simultánea no permite interpretar la capacidad de concentrar la orina."
+        },
+        {
+          "texto": "Desmopresina de prueba sin exámenes previos",
+          "explicacion": "Indicarla sin confirmar el diagnóstico expone a hiponatremia."
+        },
+        {
+          "texto": "Osmolaridad sérica y urinaria simultáneas",
+          "explicacion": "Correcta. Ante poliuria se miden juntas: con osmolaridad sérica >295 mOsm/L la orina debería concentrarse a ~600 mOsm/L (razón orina/plasma ≥2), con cinta urinaria negativa para glucosa."
+        },
+        {
+          "texto": "Sodio en orina de 24 horas",
+          "explicacion": "No es el examen que define la diabetes insípida."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendación 1.17 (Central diabetes insipidus)",
+        "respaldo": "En pacientes con poliuria (más de 50 mL/kg/24 h) se recomienda medir simultáneamente la osmolaridad sérica y urinaria. Con osmolaridad sérica alta (>295 mOsm/L), la urinaria debería llegar a aproximadamente 600 mOsm/L (razón ≥2), con cinta urinaria negativa para glucosa.",
+        "cita": "We recommend simultaneously measuring serum and urine osmolarity in patients with polyuria",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
+      },
+      "puntoClave": "Poliuria >50 mL/kg/día: osmolaridad sérica y urinaria simultáneas."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-p05",
+      "estilo": "prueba",
+      "tanda": 2,
+      "enunciado": "Mujer de 44 años con palpitaciones, baja de peso y bocio difuso. T4 libre 2,9 ng/dL (normal 0,9–1,7) y TSH 4,8 mUI/L (normal 0,4–4,0), confirmadas con otro ensayo. Subunidad α y SHBG elevadas. RM: macroadenoma hipofisario de 16 mm. Sus padres y hermanos tienen pruebas tiroideas normales. ¿Cuál es la conducta más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Radioyodo y control de la RM en 6 meses",
+          "explicacion": "La ablación tiroidea en un TSHoma puede aumentar el tamaño del tumor y no trata la causa."
+        },
+        {
+          "texto": "Cirugía transesfenoidal previo eutiroidismo",
+          "explicacion": "Correcta. La cirugía es la primera línea del TSHoma; antes se restituye el eutiroidismo con antitiroideos o análogos de somatostatina, más propranolol."
+        },
+        {
+          "texto": "Tiroidectomía total y observación del adenoma",
+          "explicacion": "Igual que el radioyodo, la ablación tiroidea no trata el tumor y puede favorecer su crecimiento."
+        },
+        {
+          "texto": "Cabergolina en dosis crecientes como primera línea",
+          "explicacion": "Es el tratamiento del prolactinoma; en el TSHoma el tratamiento médico de elección son los análogos de somatostatina, y la primera línea es la cirugía."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "eta2013",
+        "seccion": "Therapeutic Principles; How to Prepare the Patient for Neurosurgery?",
+        "respaldo": "La resección del adenoma es la terapia de primera línea de los TSHomas. Antes de la cirugía se administran antitiroideos (metimazol o propiltiouracilo) o análogos de somatostatina, junto con propranolol, para restituir el eutiroidismo.",
+        "cita": "Surgical removal of the adenoma is the first-line therapy for TSHomas, with transsphenoidal or subfrontal adenomectomy",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3821512/"
+      },
+      "puntoClave": "TSHoma (T4L alta con TSH no suprimida + adenoma): cirugía previo eutiroidismo; nunca ablación tiroidea."
     }
   ],
   "ejercicios": [
@@ -910,6 +997,75 @@
         "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
       },
       "puntoClave": "Primero corticoide, después levotiroxina; titular por T4 libre."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-e11",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "Con osmolaridad sérica >295 mOsm/L, una orina con capacidad de concentración normal debería llegar a aproximadamente ___ mOsm/L.",
+      "correcta": "600",
+      "distractores": [
+        "150",
+        "300",
+        "1.200"
+      ],
+      "explicacion": "Con osmolaridad sérica alta, la orina debería alcanzar ~600 mOsm/L (razón orina/plasma ≥2); si no lo hace, se plantea diabetes insípida.",
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendación 1.17",
+        "respaldo": "En presencia de osmolaridad sérica alta (>295 mOsm/L), la osmolaridad urinaria debería llegar a aproximadamente 600 mOsm/L, con razón orina/plasma ≥2.",
+        "cita": "In the presence of high serum osmolarity (>295 mOsmol/L), urine osmolarity should reach approximately 600 mOsmol/L",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
+      },
+      "puntoClave": "Plasma >295 mOsm/L: la orina normal se concentra a ~600 mOsm/L."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-e12",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "En una mujer posmenopáusica con enfermedad hipofisaria y sin terapia hormonal, una FSH y LH \"normales\" descartan el déficit gonadotropo.",
+      "verdadero": false,
+      "explicacion": "Falso: después de la menopausia las gonadotropinas deberían estar altas; que no lo estén basta para diagnosticar disfunción gonadotropa.",
+      "fuente": {
+        "ref": "es2016",
+        "seccion": "Recomendación 1.16",
+        "respaldo": "En mujeres posmenopáusicas, la ausencia de FSH y LH elevadas basta para diagnosticar disfunción gonadotropa, siempre que no usen terapia hormonal.",
+        "cita": "in postmenopausal women, the absence of high serum FSH and LH is sufficient for a diagnosis of gonadotrope dysfunction",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism"
+      },
+      "puntoClave": "Posmenopáusica con FSH/LH no elevadas = déficit gonadotropo."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-e13",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "En un prolactinoma agresivo que sigue creciendo pese a agotar todas las modalidades de tratamiento, se recomienda temozolomida.",
+      "verdadero": true,
+      "explicacion": "Verdadero: es recomendación fuerte de la Pituitary Society; la respuesta se evalúa a los 3 meses y, si responde, se mantiene al menos 6 meses.",
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Aggressive prolactinomas and therapy resistance",
+        "respaldo": "En prolactinomas agresivos con crecimiento persistente documentado pese a agotar todas las modalidades, se recomienda temozolomida; la respuesta se evalúa a los 3 meses y el tratamiento se mantiene al menos 6 meses si hay respuesta.",
+        "cita": "aggressive prolactinomas and documented persistent adenoma growth despite exhausting all treatment modalities, the chemotherapeutic agent temozolomide is recommended",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
+      },
+      "puntoClave": "Prolactinoma agresivo refractario: temozolomida."
+    },
+    {
+      "id": "endo-patologia-hipofisaria-e14",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "Según la Pituitary Society 2023, el estudio genético de MEN1 podría considerarse en un paciente de 25 años con un macroprolactinoma.",
+      "verdadero": true,
+      "explicacion": "Verdadero: la Pituitary Society lo plantea (recomendación débil) con antecedente familiar de adenomas hipofisarios o en menores de 30 años con macroadenoma.",
+      "fuente": {
+        "ref": "ps2023",
+        "seccion": "Molecular pathogenetic mechanisms",
+        "respaldo": "El estudio de mutación germinal de MEN1 podría considerarse en pacientes con antecedente familiar de adenomas hipofisarios y en menores de 30 años con macroadenoma (recomendación débil).",
+        "cita": "considered in patients with a family history of pituitary adenomas and in patients aged <30 years old with macroadenomas",
+        "enlace": "https://www.nature.com/articles/s41574-023-00886-5"
+      },
+      "puntoClave": "MEN1 germinal: considerar con historia familiar o macroadenoma antes de los 30 años."
     }
   ],
   "tarjetas": [
@@ -959,6 +1115,18 @@
       "id": "endo-patologia-hipofisaria-t08",
       "frente": "¿Cuánto esperar tras la última hidrocortisona para evaluar el eje HPA?",
       "reverso": "Al menos 18-24 h (más con glucocorticoides sintéticos).",
+      "ref": "es2016"
+    },
+    {
+      "id": "endo-patologia-hipofisaria-t09",
+      "frente": "¿Qué distingue un TSHoma de la resistencia a hormonas tiroideas?",
+      "reverso": "TSHoma: adenoma en RM, subunidad α alta y SHBG alta. RTH: SHBG normal, familiares afectados.",
+      "ref": "eta2013"
+    },
+    {
+      "id": "endo-patologia-hipofisaria-t10",
+      "frente": "¿Definición de poliuria en el estudio de diabetes insípida?",
+      "reverso": "Más de 50 mL/kg/24 h (3,5 L/día en 70 kg).",
       "ref": "es2016"
     }
   ]

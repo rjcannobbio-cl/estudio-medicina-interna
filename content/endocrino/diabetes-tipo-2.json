@@ -59,6 +59,34 @@
       "guia": "Vía clínica de diabetes mellitus tipo 2 para la Atención Primaria de Salud – Chile",
       "anio": 2026,
       "url": "https://www.paho.org/es/documentos/clinica-diabetes-tipo-2-chile"
+    },
+    {
+      "id": "ada2026s3",
+      "sociedad": "ADA",
+      "guia": "Standards of Care in Diabetes—2026. 3. Prevention or Delay of Diabetes and Associated Comorbidities",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690170/"
+    },
+    {
+      "id": "ada2026s8",
+      "sociedad": "ADA",
+      "guia": "Standards of Care in Diabetes—2026. 8. Obesity and Weight Management for the Prevention and Treatment of Diabetes",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690172/"
+    },
+    {
+      "id": "ada2026s15",
+      "sociedad": "ADA",
+      "guia": "Standards of Care in Diabetes—2026. 15. Management of Diabetes in Pregnancy",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690181/"
+    },
+    {
+      "id": "ada2026s16",
+      "sociedad": "ADA",
+      "guia": "Standards of Care in Diabetes—2026. 16. Diabetes Care in the Hospital",
+      "anio": 2026,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/"
     }
   ],
   "resumen": {
@@ -163,7 +191,12 @@
         "No combinar iDPP-4 con arGLP-1 o tirzepatida (no agrega descenso glicémico). Pioglitazona: no usar en insuficiencia cardiaca.",
         "Presión arterial: meta <130/80 mmHg (sistólica <120 si alto riesgo CV o renal). IECA o ARA II de primera línea si hay albuminuria o enfermedad coronaria; con PA ≥150/90, dos fármacos desde el inicio. No combinar IECA + ARA II.",
         "Lípidos: 40–75 años sin ECV, estatina de intensidad moderada; con ≥1 factor de riesgo adicional, alta intensidad (LDL <70 mg/dL y descenso ≥50%); con ECV, alta intensidad con LDL <55 mg/dL. Aspirina 75–162 mg/día en prevención secundaria.",
-        "Albuminuria pese a IECA o ARA II en dosis máxima: agregar finerenona (ARM no esteroidal) si VFGe ≥25; controlar potasio al mes."
+        "Albuminuria pese a IECA o ARA II en dosis máxima: agregar finerenona (ARM no esteroidal) si VFGe ≥25; controlar potasio al mes.",
+        "Prediabetes: programa de estilo de vida con meta de bajar al menos 5–7% del peso y ≥150 min/semana de actividad moderada. Considerar metformina en alto riesgo, sobre todo 25–59 años con IMC ≥35 kg/m², glicemia de ayunas ≥110 mg/dL o HbA1c ≥6,0%, y en mujeres con diabetes gestacional previa.",
+        "Pioglitazona: además de insuficiencia cardiaca y retención de líquidos, aumenta el riesgo de fracturas y se asocia a cáncer vesical (no usar si está activo). arGLP-1: no usar con antecedente personal o familiar de cáncer medular de tiroides o NEM 2.",
+        "Existen coformulaciones de insulina basal con arGLP-1 en razón fija (degludec/liraglutida y glargina/lixisenatida); sirven para agregar el arGLP-1 antes de pasar a insulina prandial.",
+        "Cirugía: suspender metformina y otros orales el día de la cirugía y los iSGLT2 3–4 días antes. La noche previa, análogo basal al 75–80% de la dosis o NPH a la mitad. Al hospitalizar, la dosis total puede estimarse como 80% de la domiciliaria.",
+        "Neuropatía dolorosa: de inicio gabapentinoides (pregabalina, gabapentina), IRSN (duloxetina), tricíclicos o bloqueadores de canales de sodio. No usar opioides, incluidos tramadol y tapentadol, salvo casos excepcionales."
       ],
       "algoritmo": [
         {
@@ -201,9 +234,12 @@
       "fuente": [
         "ada2026s9",
         "ada2026s10",
-        "ada2026s11"
+        "ada2026s11",
+        "ada2026s3",
+        "ada2026s8",
+        "ada2026s16"
       ],
-      "seccion": "Sec. 9: Rec. 9.5–9.23, Fig. 9.4, Tabla 9.2, Choice of Glucose-Lowering Therapy, Combination Therapy, Insulin Therapy; Sec. 10 Rec. 10.4, 10.6–10.9, 10.18–10.20, 10.26–10.27, 10.33; Sec. 11 Rec. 11.7–11.8"
+      "seccion": "Sec. 9: Rec. 9.5–9.23, Fig. 9.4, Tabla 9.2, Choice of Glucose-Lowering Therapy, Combination Therapy, Insulin Therapy; Sec. 10 Rec. 10.4, 10.6–10.9, 10.18–10.20, 10.26–10.27, 10.33; Sec. 11 Rec. 11.7–11.8; Sec. 3 Rec. 3.3, 3.7, 3.13; Sec. 8 tabla de fármacos para obesidad; Sec. 16 Perioperative Care; Sec. 12 Rec. 12.22 y Charcot Neuroarthropathy"
     },
     "seguimiento": {
       "puntos": [
@@ -215,7 +251,10 @@
         "Fondo de ojo: si no hay retinopatía en ≥1 control anual y la glicemia está en meta, cada 1–2 años; con cualquier grado de retinopatía, al menos anual.",
         "Neuropatía y pie: evaluación al menos anual con monofilamento de 10 g; si hay pérdida de sensibilidad, úlcera o amputación previa, inspeccionar los pies en cada control.",
         "Perfil lipídico al diagnóstico y luego anual; 4–12 semanas después de iniciar o cambiar la estatina. Presión arterial en cada control.",
-        "Vía clínica APS Chile: si cumple meta, 3 controles al año (médico, enfermería, nutricionista); control semestral con HbA1c, glicemia de ayunas, hematocrito y hemoglobina, perfil lipídico, creatinina y RAC; anual con transaminasas y ECG."
+        "Vía clínica APS Chile: si cumple meta, 3 controles al año (médico, enfermería, nutricionista); control semestral con HbA1c, glicemia de ayunas, hematocrito y hemoglobina, perfil lipídico, creatinina y RAC; anual con transaminasas y ECG.",
+        "Pie caliente, rojo y edematoso sin herida en un neuropático: sospechar Charcot y pedir radiografía de pie y tobillo; descarga total y derivación urgente.",
+        "Al intensificar el tratamiento (por ejemplo con arGLP-1), evaluar la retinopatía: un descenso rápido de la HbA1c puede empeorarla al inicio.",
+        "ERC etapa G3 o mayor: proteínas 0,8 g/kg/día; en diálisis, 1,0–1,2 g/kg/día. Diabetes gestacional previa: PTGO de 75 g a las 4–12 semanas posparto, con criterios de no embarazada."
       ],
       "fuente": [
         "ada2026s6",
@@ -223,9 +262,10 @@
         "ada2026s11",
         "ada2026s12",
         "ada2026s10",
-        "viaclinicachile"
+        "viaclinicachile",
+        "ada2026s15"
       ],
-      "seccion": "Sec. 6: Rec. 6.2–6.5, Tabla 6.3; Sec. 9 Rec. 9.14–9.15; Sec. 11 Rec. 11.1; Sec. 12 Rec. 12.5, 12.17–12.25; Sec. 10 Rec. 10.1, 10.16–10.17; Vía clínica APS Chile, bloque D"
+      "seccion": "Sec. 6: Rec. 6.2–6.5, Tabla 6.3; Sec. 9 Rec. 9.14–9.15; Sec. 11 Rec. 11.1; Sec. 12 Rec. 12.5, 12.17–12.25; Sec. 10 Rec. 10.1, 10.16–10.17; Vía clínica APS Chile, bloque D; Sec. 11 Rec. 11.3; Sec. 15 Rec. 15.30; Sec. 12 Charcot y retinopatía"
     }
   },
   "preguntas": [
@@ -712,6 +752,144 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690184/"
       },
       "puntoClave": "DM2 con FIB-4 ≥1,3: elastografía transitoria; con FIB-4 >2,67: derivar a hepatología."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-13",
+      "tanda": 2,
+      "enunciado": "Mujer de 41 años con prediabetes (glicemia de ayunas 112 mg/dL y HbA1c 6,1%), IMC 37 kg/m² y antecedente de diabetes gestacional. Ya participa en un programa de cambio de estilo de vida. Según ADA 2026, ¿qué corresponde agregar?",
+      "alternativas": [
+        {
+          "texto": "Pioglitazona en dosis baja",
+          "explicacion": "Reduce el riesgo de DM2, pero con aumento de peso, edema y fracturas; ADA la plantea en prediabetes con antecedente de AVE e insulinorresistencia, no como primera opción."
+        },
+        {
+          "texto": "Sulfonilurea de vida media corta",
+          "explicacion": "No tiene indicación para prevenir la DM2 y agrega riesgo de hipoglicemia."
+        },
+        {
+          "texto": "Metformina",
+          "explicacion": "Correcta. Se considera en adultos de alto riesgo, sobre todo 25–59 años con IMC ≥35 kg/m², glicemia de ayunas ≥110 mg/dL o HbA1c ≥6,0%, y con diabetes gestacional previa. Ella cumple varios."
+        },
+        {
+          "texto": "Insulina basal nocturna en dosis baja",
+          "explicacion": "La prediabetes no se trata con insulina."
+        },
+        {
+          "texto": "Nada más; repetir glicemia y HbA1c en 3 años",
+          "explicacion": "Con prediabetes el control es anual, y en este perfil de alto riesgo se debe considerar metformina."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ada2026s3",
+        "seccion": "Rec. 3.7",
+        "respaldo": "La metformina para prevenir la DM2 debe considerarse en adultos de alto riesgo, especialmente de 25–59 años con IMC ≥35 kg/m², glicemia de ayunas ≥110 mg/dL y HbA1c ≥6,0%, y en personas con diabetes gestacional previa.",
+        "cita": "Metformin for the prevention of type 2 diabetes should be considered in adults at high risk of type 2 diabetes",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690170/"
+      },
+      "puntoClave": "Prediabetes de alto riesgo (IMC ≥35, diabetes gestacional previa, glicemia ≥110 o HbA1c ≥6,0%): considerar metformina."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-14",
+      "tanda": 2,
+      "enunciado": "Hombre de 66 años con DM2, en metformina 850 mg cada 12 h y glargina U-100 30 U en la noche, HbA1c 7,2%. Mañana a las 8 h se operará de una hernia inguinal electiva. Según ADA 2026, ¿cuál es la indicación más adecuada?",
+      "alternativas": [
+        {
+          "texto": "Glargina 30 U la noche previa y la metformina en la mañana con un sorbo de agua",
+          "explicacion": "La metformina y los demás orales se suspenden el día de la cirugía, y la basal se reduce la noche previa."
+        },
+        {
+          "texto": "Suspender la glargina la noche previa y usar solo insulina de corrección",
+          "explicacion": "Suspender la basal arriesga hiperglicemia; se recomienda reducirla, no omitirla."
+        },
+        {
+          "texto": "Glargina 15 U la noche previa y suspender la metformina desde 48 h antes",
+          "explicacion": "La reducción a la mitad corresponde a la NPH; el análogo basal se baja al 75–80%. La metformina se suspende el día de la cirugía."
+        },
+        {
+          "texto": "Cambiar a NPH 30 U la noche previa y mantener la metformina el día de la cirugía",
+          "explicacion": "No hay motivo para cambiar de insulina, y la metformina se suspende el día de la cirugía."
+        },
+        {
+          "texto": "Glargina 22–24 U la noche previa; sin metformina el día de la cirugía",
+          "explicacion": "Correcta. El análogo basal se reduce al 75–80% de la dosis la noche anterior, y metformina y otros orales se suspenden el día de la cirugía."
+        }
+      ],
+      "correcta": 4,
+      "fuente": {
+        "ref": "ada2026s16",
+        "seccion": "Perioperative Care",
+        "respaldo": "Metformina y demás hipoglicemiantes orales se suspenden el día de la cirugía. Reducir 25% la dosis basal la noche previa logra mejor control con menos hipoglicemia: NPH a la mitad o análogos basales al 75–80% de la dosis, individualizando en DM1.",
+        "cita": "NPH insulin to one-half of the dose or long-acting basal insulin analogs to 75–80% of the dose",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/"
+      },
+      "puntoClave": "Noche previa a cirugía: análogo basal al 75–80% (NPH a la mitad); orales suspendidos el día de la cirugía."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-p03",
+      "estilo": "prueba",
+      "tanda": 2,
+      "enunciado": "Hombre de 58 años con DM2 de 15 años y neuropatía periférica (no siente el monofilamento). Consulta por 10 días de aumento de volumen, calor y eritema del pie derecho, con dolor leve y sin heridas. No recuerda trauma. Afebril, pulsos pedios presentes, sin úlcera ni puerta de entrada. ¿Qué examen solicita en primer lugar?",
+      "alternativas": [
+        {
+          "texto": "Ecografía Doppler venosa de la extremidad",
+          "explicacion": "Puede entrar en el diferencial, pero ante un pie neuropático caliente, rojo y edematoso sin herida la guía indica partir con radiografías por sospecha de Charcot."
+        },
+        {
+          "texto": "Ácido úrico sérico",
+          "explicacion": "La gota no es la sospecha principal en un pie neuropático caliente sin úlcera, y el ácido úrico no confirma ni descarta un Charcot."
+        },
+        {
+          "texto": "Radiografía de pie y tobillo",
+          "explicacion": "Correcta. Pie caliente, edematoso y rojo, sin herida, en un neuropático: sospechar neuroartropatía de Charcot y pedir radiografías de pie y tobillo."
+        },
+        {
+          "texto": "Cintigrama óseo con tecnecio",
+          "explicacion": "No es el examen inicial que indica ADA; el primer paso son las radiografías."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "ada2026s12",
+        "seccion": "Foot Care – Charcot neuroarthropathy",
+        "respaldo": "Las personas con neuropatía que consultan con pie caliente, edematoso y rojo, con o sin trauma y sin úlcera abierta, requieren estudio de posible neuroartropatía de Charcot; a todas se les deben pedir radiografías de pie y tobillo. El diagnóstico precoz evita deformidad y amputación; requieren descarga total y derivación urgente.",
+        "cita": "Foot and ankle X-rays should be performed in all individuals presenting with the above clinical findings.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690177/"
+      },
+      "puntoClave": "Pie neuropático caliente, rojo y edematoso sin úlcera: Charcot hasta demostrar lo contrario; radiografía de pie y tobillo y descarga."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-p04",
+      "estilo": "prueba",
+      "tanda": 2,
+      "enunciado": "Mujer de 62 años con DM2 de 12 años, HbA1c 7,4% y VFGe 70 mL/min/1,73 m². Hace 4 meses tiene ardor y dolor punzante en ambos pies, de predominio nocturno, que no la deja dormir. Al examen, hipoestesia en calcetín y aquilianos ausentes. Vitamina B12 y TSH normales. ¿El tratamiento de elección es?",
+      "alternativas": [
+        {
+          "texto": "Tramadol de liberación prolongada",
+          "explicacion": "ADA recomienda no usar opioides, incluidos tramadol y tapentadol, para el dolor neuropático diabético, salvo casos excepcionales."
+        },
+        {
+          "texto": "Pregabalina o duloxetina",
+          "explicacion": "Correcta. Gabapentinoides e IRSN, junto con tricíclicos y bloqueadores de canales de sodio, son el tratamiento farmacológico inicial del dolor neuropático diabético."
+        },
+        {
+          "texto": "Paracetamol con codeína en horario",
+          "explicacion": "Es un opioide; no se recomienda por sus riesgos y la falta de beneficio a largo plazo."
+        },
+        {
+          "texto": "Ibuprofeno 400 mg cada 8 horas",
+          "explicacion": "Los AINE no están entre los tratamientos iniciales recomendados para el dolor neuropático diabético."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ada2026s12",
+        "seccion": "Rec. 12.22",
+        "respaldo": "Gabapentinoides, IRSN, antidepresivos tricíclicos y bloqueadores de canales de sodio se recomiendan como tratamiento farmacológico inicial del dolor neuropático en diabetes. Los opioides, incluidos tramadol y tapentadol, no deben usarse salvo en circunstancias excepcionales.",
+        "cita": "Gabapentinoids, serotonin-norepinephrine reuptake inhibitors, tricyclic antidepressants, and sodium channel blockers are recommended as initial pharmacologic treatments for neuropathic pain",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690177/"
+      },
+      "puntoClave": "Neuropatía diabética dolorosa: pregabalina/gabapentina, duloxetina, tricíclicos o bloqueadores de sodio; no opioides ni tramadol."
     }
   ],
   "ejercicios": [
@@ -918,6 +1096,48 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"
       },
       "puntoClave": "Basal → arGLP-1/dual → 1 dosis prandial → basal-bolo."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-e11",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "En adultos con sobrepeso u obesidad y alto riesgo de DM2, el programa de prevención busca bajar al menos ___ % del peso inicial.",
+      "correcta": "5–7",
+      "distractores": [
+        "2–3",
+        "10–15",
+        "20"
+      ],
+      "explicacion": "ADA indica derivar a un programa de prevención para lograr y mantener una baja de al menos 5–7% del peso, con alimentación hipocalórica y ≥150 min/semana de actividad moderada.",
+      "fuente": {
+        "ref": "ada2026s3",
+        "seccion": "Rec. 3.3",
+        "respaldo": "Adultos con sobrepeso u obesidad y alto riesgo de DM2 deben derivarse a un programa de prevención que logre y mantenga una baja de al menos 5–7% del peso inicial con alimentación saludable hipocalórica y ≥150 min/semana de actividad física moderada.",
+        "cita": "to achieve and maintain a weight reduction of at least 5–7% of initial body weight",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690170/"
+      },
+      "puntoClave": "Prevención de DM2: bajar al menos 5–7% del peso y ≥150 min/semana de actividad."
+    },
+    {
+      "id": "endo-diabetes-tipo-2-e12",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "Antes de una cirugía electiva, los iSGLT2 se suspenden ___ días antes.",
+      "correcta": "3–4",
+      "distractores": [
+        "1",
+        "7–10",
+        "14"
+      ],
+      "explicacion": "Por el riesgo de cetoacidosis euglicémica perioperatoria, los iSGLT2 se suspenden 3–4 días antes de una cirugía electiva; en cirugía no electiva hay que vigilar cetoacidosis.",
+      "fuente": {
+        "ref": "ada2026s16",
+        "seccion": "Perioperative Care",
+        "respaldo": "Los iSGLT2 deben suspenderse 3–4 días antes de una cirugía electiva. Quienes los usan y tienen una cirugía no electiva deben vigilarse por cetoacidosis, considerando la posibilidad de cetoacidosis euglicémica.",
+        "cita": "SGLT2 inhibitors should be held for 3–4 days before elective surgery.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/"
+      },
+      "puntoClave": "iSGLT2: suspender 3–4 días antes de una cirugía electiva (cetoacidosis euglicémica)."
     }
   ],
   "tarjetas": [
@@ -968,6 +1188,30 @@
       "frente": "¿Antihipertensivo de primera línea con albuminuria o enfermedad coronaria?",
       "reverso": "IECA o ARA II (nunca ambos juntos).",
       "ref": "ada2026s10"
+    },
+    {
+      "id": "endo-diabetes-tipo-2-t09",
+      "frente": "¿Efectos adversos de la pioglitazona, además de la IC?",
+      "reverso": "Retención de líquidos y edema, aumento de peso, fracturas y cáncer vesical (no usar si está activo).",
+      "ref": "ada2026s9"
+    },
+    {
+      "id": "endo-diabetes-tipo-2-t10",
+      "frente": "¿Antecedentes que contraindican un arGLP-1?",
+      "reverso": "Cáncer medular de tiroides o NEM 2, personal o familiar.",
+      "ref": "ada2026s8"
+    },
+    {
+      "id": "endo-diabetes-tipo-2-t11",
+      "frente": "¿Cuándo reevaluar la glicemia tras una diabetes gestacional?",
+      "reverso": "PTGO de 75 g a las 4–12 semanas posparto, con criterios de no embarazada.",
+      "ref": "ada2026s15"
+    },
+    {
+      "id": "endo-diabetes-tipo-2-t12",
+      "frente": "¿Dosis inicial de insulina al hospitalizar a un usuario de insulina?",
+      "reverso": "Puede estimarse como el 80% de la dosis total domiciliaria.",
+      "ref": "ada2026s16"
     }
   ]
 }

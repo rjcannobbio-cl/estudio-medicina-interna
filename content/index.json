@@ -1,5 +1,5 @@
 {
- "version": "7341174999-485c43",
+ "version": "651261d772-b8ccbb",
  "especialidades": [
   {
    "id": "endocrino",
@@ -10,10 +10,13 @@
      "tema": "Diabetes mellitus tipo 2",
      "orden": 1,
      "archivo": "content/endocrino/diabetes-tipo-2.json",
-     "nPreguntas": 14,
-     "nEjercicios": 10,
+     "nPreguntas": 18,
+     "nEjercicios": 12,
      "nPrueba": 2,
-     "nTarjetas": 8,
+     "tandas": [
+      6
+     ],
+     "nTarjetas": 12,
      "ids": [
       "endo-diabetes-tipo-2-01",
       "endo-diabetes-tipo-2-02",
@@ -29,6 +32,10 @@
       "endo-diabetes-tipo-2-12",
       "endo-diabetes-tipo-2-p01",
       "endo-diabetes-tipo-2-p02",
+      "endo-diabetes-tipo-2-13",
+      "endo-diabetes-tipo-2-14",
+      "endo-diabetes-tipo-2-p03",
+      "endo-diabetes-tipo-2-p04",
       "endo-diabetes-tipo-2-e01",
       "endo-diabetes-tipo-2-e02",
       "endo-diabetes-tipo-2-e03",
@@ -38,7 +45,9 @@
       "endo-diabetes-tipo-2-e07",
       "endo-diabetes-tipo-2-e08",
       "endo-diabetes-tipo-2-e09",
-      "endo-diabetes-tipo-2-e10"
+      "endo-diabetes-tipo-2-e10",
+      "endo-diabetes-tipo-2-e11",
+      "endo-diabetes-tipo-2-e12"
      ]
     },
     {
@@ -46,10 +55,13 @@
      "tema": "Diabetes mellitus tipo 1",
      "orden": 2,
      "archivo": "content/endocrino/diabetes-tipo-1.json",
-     "nPreguntas": 14,
-     "nEjercicios": 10,
+     "nPreguntas": 16,
+     "nEjercicios": 13,
      "nPrueba": 2,
-     "nTarjetas": 8,
+     "tandas": [
+      5
+     ],
+     "nTarjetas": 10,
      "ids": [
       "endo-diabetes-tipo-1-01",
       "endo-diabetes-tipo-1-02",
@@ -65,6 +77,8 @@
       "endo-diabetes-tipo-1-12",
       "endo-diabetes-tipo-1-p01",
       "endo-diabetes-tipo-1-p02",
+      "endo-diabetes-tipo-1-13",
+      "endo-diabetes-tipo-1-14",
       "endo-diabetes-tipo-1-e01",
       "endo-diabetes-tipo-1-e02",
       "endo-diabetes-tipo-1-e03",
@@ -74,7 +88,10 @@
       "endo-diabetes-tipo-1-e07",
       "endo-diabetes-tipo-1-e08",
       "endo-diabetes-tipo-1-e09",
-      "endo-diabetes-tipo-1-e10"
+      "endo-diabetes-tipo-1-e10",
+      "endo-diabetes-tipo-1-e11",
+      "endo-diabetes-tipo-1-e12",
+      "endo-diabetes-tipo-1-e13"
      ]
     },
     {
@@ -118,10 +135,13 @@
      "tema": "Hipoglicemia",
      "orden": 4,
      "archivo": "content/endocrino/hipoglicemia.json",
-     "nPreguntas": 14,
-     "nEjercicios": 10,
+     "nPreguntas": 15,
+     "nEjercicios": 12,
      "nPrueba": 2,
-     "nTarjetas": 8,
+     "tandas": [
+      3
+     ],
+     "nTarjetas": 9,
      "ids": [
       "endo-hipoglicemia-01",
       "endo-hipoglicemia-02",
@@ -137,6 +157,7 @@
       "endo-hipoglicemia-12",
       "endo-hipoglicemia-p01",
       "endo-hipoglicemia-p02",
+      "endo-hipoglicemia-p03",
       "endo-hipoglicemia-e01",
       "endo-hipoglicemia-e02",
       "endo-hipoglicemia-e03",
@@ -146,7 +167,9 @@
       "endo-hipoglicemia-e07",
       "endo-hipoglicemia-e08",
       "endo-hipoglicemia-e09",
-      "endo-hipoglicemia-e10"
+      "endo-hipoglicemia-e10",
+      "endo-hipoglicemia-e11",
+      "endo-hipoglicemia-e12"
      ]
     },
     {
@@ -154,10 +177,13 @@
      "tema": "Hipotiroidismo",
      "orden": 5,
      "archivo": "content/endocrino/hipotiroidismo.json",
-     "nPreguntas": 18,
-     "nEjercicios": 10,
+     "nPreguntas": 21,
+     "nEjercicios": 14,
      "nPrueba": 6,
-     "nTarjetas": 8,
+     "tandas": [
+      7
+     ],
+     "nTarjetas": 10,
      "ids": [
       "endo-hipotiroidismo-01",
       "endo-hipotiroidismo-02",
@@ -177,6 +203,9 @@
       "endo-hipotiroidismo-p04",
       "endo-hipotiroidismo-p05",
       "endo-hipotiroidismo-p06",
+      "endo-hipotiroidismo-13",
+      "endo-hipotiroidismo-p07",
+      "endo-hipotiroidismo-p08",
       "endo-hipotiroidismo-e01",
       "endo-hipotiroidismo-e02",
       "endo-hipotiroidismo-e03",
@@ -186,7 +215,11 @@
       "endo-hipotiroidismo-e07",
       "endo-hipotiroidismo-e08",
       "endo-hipotiroidismo-e09",
-      "endo-hipotiroidismo-e10"
+      "endo-hipotiroidismo-e10",
+      "endo-hipotiroidismo-e11",
+      "endo-hipotiroidismo-e12",
+      "endo-hipotiroidismo-e13",
+      "endo-hipotiroidismo-e14"
      ]
     },
     {
@@ -194,10 +227,13 @@
      "tema": "Hipertiroidismo y tirotoxicosis",
      "orden": 6,
      "archivo": "content/endocrino/hipertiroidismo.json",
-     "nPreguntas": 18,
-     "nEjercicios": 10,
+     "nPreguntas": 22,
+     "nEjercicios": 13,
      "nPrueba": 6,
-     "nTarjetas": 8,
+     "tandas": [
+      7
+     ],
+     "nTarjetas": 11,
      "ids": [
       "endo-hipertiroidismo-01",
       "endo-hipertiroidismo-02",
@@ -217,6 +253,10 @@
       "endo-hipertiroidismo-p04",
       "endo-hipertiroidismo-p05",
       "endo-hipertiroidismo-p06",
+      "endo-hipertiroidismo-13",
+      "endo-hipertiroidismo-14",
+      "endo-hipertiroidismo-p07",
+      "endo-hipertiroidismo-p08",
       "endo-hipertiroidismo-e01",
       "endo-hipertiroidismo-e02",
       "endo-hipertiroidismo-e03",
@@ -226,7 +266,10 @@
       "endo-hipertiroidismo-e07",
       "endo-hipertiroidismo-e08",
       "endo-hipertiroidismo-e09",
-      "endo-hipertiroidismo-e10"
+      "endo-hipertiroidismo-e10",
+      "endo-hipertiroidismo-e11",
+      "endo-hipertiroidismo-e12",
+      "endo-hipertiroidismo-e13"
      ]
     },
     {
@@ -234,10 +277,13 @@
      "tema": "Nódulo tiroideo y cáncer de tiroides",
      "orden": 7,
      "archivo": "content/endocrino/nodulo-tiroideo.json",
-     "nPreguntas": 20,
-     "nEjercicios": 10,
+     "nPreguntas": 24,
+     "nEjercicios": 14,
      "nPrueba": 8,
-     "nTarjetas": 8,
+     "tandas": [
+      8
+     ],
+     "nTarjetas": 10,
      "ids": [
       "endo-nodulo-tiroideo-01",
       "endo-nodulo-tiroideo-02",
@@ -259,6 +305,10 @@
       "endo-nodulo-tiroideo-p06",
       "endo-nodulo-tiroideo-p07",
       "endo-nodulo-tiroideo-p08",
+      "endo-nodulo-tiroideo-13",
+      "endo-nodulo-tiroideo-14",
+      "endo-nodulo-tiroideo-p09",
+      "endo-nodulo-tiroideo-p10",
       "endo-nodulo-tiroideo-e01",
       "endo-nodulo-tiroideo-e02",
       "endo-nodulo-tiroideo-e03",
@@ -268,7 +318,11 @@
       "endo-nodulo-tiroideo-e07",
       "endo-nodulo-tiroideo-e08",
       "endo-nodulo-tiroideo-e09",
-      "endo-nodulo-tiroideo-e10"
+      "endo-nodulo-tiroideo-e10",
+      "endo-nodulo-tiroideo-e11",
+      "endo-nodulo-tiroideo-e12",
+      "endo-nodulo-tiroideo-e13",
+      "endo-nodulo-tiroideo-e14"
      ]
     },
     {
@@ -276,10 +330,13 @@
      "tema": "Insuficiencia suprarrenal",
      "orden": 8,
      "archivo": "content/endocrino/insuficiencia-suprarrenal.json",
-     "nPreguntas": 16,
-     "nEjercicios": 10,
+     "nPreguntas": 18,
+     "nEjercicios": 14,
      "nPrueba": 4,
-     "nTarjetas": 8,
+     "tandas": [
+      6
+     ],
+     "nTarjetas": 11,
      "ids": [
       "endo-insuficiencia-suprarrenal-01",
       "endo-insuficiencia-suprarrenal-02",
@@ -297,6 +354,8 @@
       "endo-insuficiencia-suprarrenal-p02",
       "endo-insuficiencia-suprarrenal-p03",
       "endo-insuficiencia-suprarrenal-p04",
+      "endo-insuficiencia-suprarrenal-13",
+      "endo-insuficiencia-suprarrenal-p05",
       "endo-insuficiencia-suprarrenal-e01",
       "endo-insuficiencia-suprarrenal-e02",
       "endo-insuficiencia-suprarrenal-e03",
@@ -306,7 +365,11 @@
       "endo-insuficiencia-suprarrenal-e07",
       "endo-insuficiencia-suprarrenal-e08",
       "endo-insuficiencia-suprarrenal-e09",
-      "endo-insuficiencia-suprarrenal-e10"
+      "endo-insuficiencia-suprarrenal-e10",
+      "endo-insuficiencia-suprarrenal-e11",
+      "endo-insuficiencia-suprarrenal-e12",
+      "endo-insuficiencia-suprarrenal-e13",
+      "endo-insuficiencia-suprarrenal-e14"
      ]
     },
     {
@@ -314,10 +377,13 @@
      "tema": "Síndrome de Cushing",
      "orden": 9,
      "archivo": "content/endocrino/sindrome-de-cushing.json",
-     "nPreguntas": 15,
-     "nEjercicios": 10,
+     "nPreguntas": 16,
+     "nEjercicios": 12,
      "nPrueba": 3,
-     "nTarjetas": 8,
+     "tandas": [
+      3
+     ],
+     "nTarjetas": 9,
      "ids": [
       "endo-sindrome-de-cushing-01",
       "endo-sindrome-de-cushing-02",
@@ -334,6 +400,7 @@
       "endo-sindrome-de-cushing-p01",
       "endo-sindrome-de-cushing-p02",
       "endo-sindrome-de-cushing-p03",
+      "endo-sindrome-de-cushing-p04",
       "endo-sindrome-de-cushing-e01",
       "endo-sindrome-de-cushing-e02",
       "endo-sindrome-de-cushing-e03",
@@ -343,7 +410,9 @@
       "endo-sindrome-de-cushing-e07",
       "endo-sindrome-de-cushing-e08",
       "endo-sindrome-de-cushing-e09",
-      "endo-sindrome-de-cushing-e10"
+      "endo-sindrome-de-cushing-e10",
+      "endo-sindrome-de-cushing-e11",
+      "endo-sindrome-de-cushing-e12"
      ]
     },
     {
@@ -352,8 +421,11 @@
      "orden": 10,
      "archivo": "content/endocrino/hiperaldosteronismo.json",
      "nPreguntas": 15,
-     "nEjercicios": 10,
+     "nEjercicios": 13,
      "nPrueba": 3,
+     "tandas": [
+      3
+     ],
      "nTarjetas": 8,
      "ids": [
       "endo-hiperaldosteronismo-01",
@@ -380,7 +452,10 @@
       "endo-hiperaldosteronismo-e07",
       "endo-hiperaldosteronismo-e08",
       "endo-hiperaldosteronismo-e09",
-      "endo-hiperaldosteronismo-e10"
+      "endo-hiperaldosteronismo-e10",
+      "endo-hiperaldosteronismo-e11",
+      "endo-hiperaldosteronismo-e12",
+      "endo-hiperaldosteronismo-e13"
      ]
     },
     {
@@ -388,10 +463,13 @@
      "tema": "Feocromocitoma y paraganglioma",
      "orden": 11,
      "archivo": "content/endocrino/feocromocitoma.json",
-     "nPreguntas": 15,
-     "nEjercicios": 10,
+     "nPreguntas": 16,
+     "nEjercicios": 11,
      "nPrueba": 3,
-     "nTarjetas": 8,
+     "tandas": [
+      2
+     ],
+     "nTarjetas": 9,
      "ids": [
       "endo-feocromocitoma-01",
       "endo-feocromocitoma-02",
@@ -408,6 +486,7 @@
       "endo-feocromocitoma-p01",
       "endo-feocromocitoma-p02",
       "endo-feocromocitoma-p03",
+      "endo-feocromocitoma-p04",
       "endo-feocromocitoma-e01",
       "endo-feocromocitoma-e02",
       "endo-feocromocitoma-e03",
@@ -417,7 +496,8 @@
       "endo-feocromocitoma-e07",
       "endo-feocromocitoma-e08",
       "endo-feocromocitoma-e09",
-      "endo-feocromocitoma-e10"
+      "endo-feocromocitoma-e10",
+      "endo-feocromocitoma-e11"
      ]
     },
     {
@@ -425,10 +505,13 @@
      "tema": "Hiperparatiroidismo e hipercalcemia",
      "orden": 12,
      "archivo": "content/endocrino/hiperparatiroidismo-hipercalcemia.json",
-     "nPreguntas": 16,
-     "nEjercicios": 10,
+     "nPreguntas": 17,
+     "nEjercicios": 12,
      "nPrueba": 4,
-     "nTarjetas": 8,
+     "tandas": [
+      3
+     ],
+     "nTarjetas": 9,
      "ids": [
       "endo-hiperparatiroidismo-hipercalcemia-01",
       "endo-hiperparatiroidismo-hipercalcemia-02",
@@ -446,6 +529,7 @@
       "endo-hiperparatiroidismo-hipercalcemia-p02",
       "endo-hiperparatiroidismo-hipercalcemia-p03",
       "endo-hiperparatiroidismo-hipercalcemia-p04",
+      "endo-hiperparatiroidismo-hipercalcemia-p05",
       "endo-hiperparatiroidismo-hipercalcemia-e01",
       "endo-hiperparatiroidismo-hipercalcemia-e02",
       "endo-hiperparatiroidismo-hipercalcemia-e03",
@@ -455,7 +539,9 @@
       "endo-hiperparatiroidismo-hipercalcemia-e07",
       "endo-hiperparatiroidismo-hipercalcemia-e08",
       "endo-hiperparatiroidismo-hipercalcemia-e09",
-      "endo-hiperparatiroidismo-hipercalcemia-e10"
+      "endo-hiperparatiroidismo-hipercalcemia-e10",
+      "endo-hiperparatiroidismo-hipercalcemia-e11",
+      "endo-hiperparatiroidismo-hipercalcemia-e12"
      ]
     },
     {
@@ -500,10 +586,13 @@
      "tema": "Osteoporosis",
      "orden": 14,
      "archivo": "content/endocrino/osteoporosis.json",
-     "nPreguntas": 17,
-     "nEjercicios": 10,
+     "nPreguntas": 19,
+     "nEjercicios": 13,
      "nPrueba": 5,
-     "nTarjetas": 8,
+     "tandas": [
+      5
+     ],
+     "nTarjetas": 10,
      "ids": [
       "endo-osteoporosis-01",
       "endo-osteoporosis-02",
@@ -522,6 +611,8 @@
       "endo-osteoporosis-p03",
       "endo-osteoporosis-p04",
       "endo-osteoporosis-p05",
+      "endo-osteoporosis-13",
+      "endo-osteoporosis-p06",
       "endo-osteoporosis-e01",
       "endo-osteoporosis-e02",
       "endo-osteoporosis-e03",
@@ -531,7 +622,10 @@
       "endo-osteoporosis-e07",
       "endo-osteoporosis-e08",
       "endo-osteoporosis-e09",
-      "endo-osteoporosis-e10"
+      "endo-osteoporosis-e10",
+      "endo-osteoporosis-e11",
+      "endo-osteoporosis-e12",
+      "endo-osteoporosis-e13"
      ]
     },
     {
@@ -539,10 +633,13 @@
      "tema": "Patología hipofisaria",
      "orden": 15,
      "archivo": "content/endocrino/patologia-hipofisaria.json",
-     "nPreguntas": 16,
-     "nEjercicios": 10,
+     "nPreguntas": 18,
+     "nEjercicios": 14,
      "nPrueba": 4,
-     "nTarjetas": 8,
+     "tandas": [
+      6
+     ],
+     "nTarjetas": 10,
      "ids": [
       "endo-patologia-hipofisaria-01",
       "endo-patologia-hipofisaria-02",
@@ -560,6 +657,8 @@
       "endo-patologia-hipofisaria-p02",
       "endo-patologia-hipofisaria-p03",
       "endo-patologia-hipofisaria-p04",
+      "endo-patologia-hipofisaria-13",
+      "endo-patologia-hipofisaria-p05",
       "endo-patologia-hipofisaria-e01",
       "endo-patologia-hipofisaria-e02",
       "endo-patologia-hipofisaria-e03",
@@ -569,7 +668,11 @@
       "endo-patologia-hipofisaria-e07",
       "endo-patologia-hipofisaria-e08",
       "endo-patologia-hipofisaria-e09",
-      "endo-patologia-hipofisaria-e10"
+      "endo-patologia-hipofisaria-e10",
+      "endo-patologia-hipofisaria-e11",
+      "endo-patologia-hipofisaria-e12",
+      "endo-patologia-hipofisaria-e13",
+      "endo-patologia-hipofisaria-e14"
      ]
     },
     {
@@ -577,10 +680,13 @@
      "tema": "SOP, hirsutismo e hiperplasia suprarrenal no clásica",
      "orden": 16,
      "archivo": "content/endocrino/sop-hiperandrogenismo.json",
-     "nPreguntas": 14,
-     "nEjercicios": 10,
+     "nPreguntas": 16,
+     "nEjercicios": 12,
      "nPrueba": 6,
-     "nTarjetas": 8,
+     "tandas": [
+      4
+     ],
+     "nTarjetas": 9,
      "ids": [
       "endo-sop-hiperandrogenismo-01",
       "endo-sop-hiperandrogenismo-02",
@@ -596,6 +702,8 @@
       "endo-sop-hiperandrogenismo-p04",
       "endo-sop-hiperandrogenismo-p05",
       "endo-sop-hiperandrogenismo-p06",
+      "endo-sop-hiperandrogenismo-09",
+      "endo-sop-hiperandrogenismo-p07",
       "endo-sop-hiperandrogenismo-e01",
       "endo-sop-hiperandrogenismo-e02",
       "endo-sop-hiperandrogenismo-e03",
@@ -605,7 +713,9 @@
       "endo-sop-hiperandrogenismo-e07",
       "endo-sop-hiperandrogenismo-e08",
       "endo-sop-hiperandrogenismo-e09",
-      "endo-sop-hiperandrogenismo-e10"
+      "endo-sop-hiperandrogenismo-e10",
+      "endo-sop-hiperandrogenismo-e11",
+      "endo-sop-hiperandrogenismo-e12"
      ]
     },
     {
@@ -613,10 +723,13 @@
      "tema": "Tiroides y embarazo",
      "orden": 17,
      "archivo": "content/endocrino/tiroides-embarazo.json",
-     "nPreguntas": 14,
-     "nEjercicios": 10,
+     "nPreguntas": 15,
+     "nEjercicios": 13,
      "nPrueba": 6,
-     "nTarjetas": 8,
+     "tandas": [
+      4
+     ],
+     "nTarjetas": 9,
      "ids": [
       "endo-tiroides-embarazo-p01",
       "endo-tiroides-embarazo-p02",
@@ -632,6 +745,7 @@
       "endo-tiroides-embarazo-06",
       "endo-tiroides-embarazo-07",
       "endo-tiroides-embarazo-08",
+      "endo-tiroides-embarazo-p07",
       "endo-tiroides-embarazo-e01",
       "endo-tiroides-embarazo-e02",
       "endo-tiroides-embarazo-e03",
@@ -641,7 +755,10 @@
       "endo-tiroides-embarazo-e07",
       "endo-tiroides-embarazo-e08",
       "endo-tiroides-embarazo-e09",
-      "endo-tiroides-embarazo-e10"
+      "endo-tiroides-embarazo-e10",
+      "endo-tiroides-embarazo-e11",
+      "endo-tiroides-embarazo-e12",
+      "endo-tiroides-embarazo-e13"
      ]
     },
     {
@@ -649,9 +766,12 @@
      "tema": "Incidentaloma suprarrenal",
      "orden": 18,
      "archivo": "content/endocrino/incidentaloma-suprarrenal.json",
-     "nPreguntas": 12,
-     "nEjercicios": 10,
+     "nPreguntas": 13,
+     "nEjercicios": 11,
      "nPrueba": 4,
+     "tandas": [
+      2
+     ],
      "nTarjetas": 8,
      "ids": [
       "endo-incidentaloma-suprarrenal-01",
@@ -666,6 +786,7 @@
       "endo-incidentaloma-suprarrenal-p02",
       "endo-incidentaloma-suprarrenal-p03",
       "endo-incidentaloma-suprarrenal-p04",
+      "endo-incidentaloma-suprarrenal-p05",
       "endo-incidentaloma-suprarrenal-e01",
       "endo-incidentaloma-suprarrenal-e02",
       "endo-incidentaloma-suprarrenal-e03",
@@ -675,7 +796,8 @@
       "endo-incidentaloma-suprarrenal-e07",
       "endo-incidentaloma-suprarrenal-e08",
       "endo-incidentaloma-suprarrenal-e09",
-      "endo-incidentaloma-suprarrenal-e10"
+      "endo-incidentaloma-suprarrenal-e10",
+      "endo-incidentaloma-suprarrenal-e11"
      ]
     },
     {
@@ -684,8 +806,11 @@
      "orden": 19,
      "archivo": "content/endocrino/acromegalia.json",
      "nPreguntas": 12,
-     "nEjercicios": 10,
+     "nEjercicios": 12,
      "nPrueba": 4,
+     "tandas": [
+      2
+     ],
      "nTarjetas": 8,
      "ids": [
       "endo-acromegalia-01",
@@ -709,7 +834,9 @@
       "endo-acromegalia-e07",
       "endo-acromegalia-e08",
       "endo-acromegalia-e09",
-      "endo-acromegalia-e10"
+      "endo-acromegalia-e10",
+      "endo-acromegalia-e11",
+      "endo-acromegalia-e12"
      ]
     },
     {
@@ -717,10 +844,13 @@
      "tema": "Amenorrea, insuficiencia ovárica y menopausia",
      "orden": 20,
      "archivo": "content/endocrino/amenorrea-menopausia.json",
-     "nPreguntas": 12,
-     "nEjercicios": 10,
+     "nPreguntas": 14,
+     "nEjercicios": 13,
      "nPrueba": 4,
-     "nTarjetas": 8,
+     "tandas": [
+      5
+     ],
+     "nTarjetas": 10,
      "ids": [
       "endo-amenorrea-menopausia-01",
       "endo-amenorrea-menopausia-02",
@@ -734,6 +864,8 @@
       "endo-amenorrea-menopausia-p02",
       "endo-amenorrea-menopausia-p03",
       "endo-amenorrea-menopausia-p04",
+      "endo-amenorrea-menopausia-09",
+      "endo-amenorrea-menopausia-p05",
       "endo-amenorrea-menopausia-e01",
       "endo-amenorrea-menopausia-e02",
       "endo-amenorrea-menopausia-e03",
@@ -743,7 +875,147 @@
       "endo-amenorrea-menopausia-e07",
       "endo-amenorrea-menopausia-e08",
       "endo-amenorrea-menopausia-e09",
-      "endo-amenorrea-menopausia-e10"
+      "endo-amenorrea-menopausia-e10",
+      "endo-amenorrea-menopausia-e11",
+      "endo-amenorrea-menopausia-e12",
+      "endo-amenorrea-menopausia-e13"
+     ]
+    },
+    {
+     "id": "endo-dislipidemia",
+     "tema": "Dislipidemia",
+     "orden": 21,
+     "archivo": "content/endocrino/dislipidemia.json",
+     "nPreguntas": 13,
+     "nEjercicios": 10,
+     "nPrueba": 4,
+     "nTarjetas": 8,
+     "ids": [
+      "endo-dislipidemia-01",
+      "endo-dislipidemia-02",
+      "endo-dislipidemia-03",
+      "endo-dislipidemia-04",
+      "endo-dislipidemia-05",
+      "endo-dislipidemia-06",
+      "endo-dislipidemia-07",
+      "endo-dislipidemia-08",
+      "endo-dislipidemia-09",
+      "endo-dislipidemia-p01",
+      "endo-dislipidemia-p02",
+      "endo-dislipidemia-p03",
+      "endo-dislipidemia-p04",
+      "endo-dislipidemia-e01",
+      "endo-dislipidemia-e02",
+      "endo-dislipidemia-e03",
+      "endo-dislipidemia-e04",
+      "endo-dislipidemia-e05",
+      "endo-dislipidemia-e06",
+      "endo-dislipidemia-e07",
+      "endo-dislipidemia-e08",
+      "endo-dislipidemia-e09",
+      "endo-dislipidemia-e10"
+     ]
+    },
+    {
+     "id": "endo-obesidad",
+     "tema": "Obesidad",
+     "orden": 22,
+     "archivo": "content/endocrino/obesidad.json",
+     "nPreguntas": 12,
+     "nEjercicios": 10,
+     "nPrueba": 4,
+     "nTarjetas": 8,
+     "ids": [
+      "endo-obesidad-01",
+      "endo-obesidad-02",
+      "endo-obesidad-03",
+      "endo-obesidad-04",
+      "endo-obesidad-05",
+      "endo-obesidad-06",
+      "endo-obesidad-07",
+      "endo-obesidad-08",
+      "endo-obesidad-p01",
+      "endo-obesidad-p02",
+      "endo-obesidad-p03",
+      "endo-obesidad-p04",
+      "endo-obesidad-e01",
+      "endo-obesidad-e02",
+      "endo-obesidad-e03",
+      "endo-obesidad-e04",
+      "endo-obesidad-e05",
+      "endo-obesidad-e06",
+      "endo-obesidad-e07",
+      "endo-obesidad-e08",
+      "endo-obesidad-e09",
+      "endo-obesidad-e10"
+     ]
+    },
+    {
+     "id": "endo-hipocalcemia-hipoparatiroidismo",
+     "tema": "Hipocalcemia e hipoparatiroidismo",
+     "orden": 23,
+     "archivo": "content/endocrino/hipocalcemia-hipoparatiroidismo.json",
+     "nPreguntas": 12,
+     "nEjercicios": 10,
+     "nPrueba": 4,
+     "nTarjetas": 8,
+     "ids": [
+      "endo-hipocalcemia-hipoparatiroidismo-01",
+      "endo-hipocalcemia-hipoparatiroidismo-02",
+      "endo-hipocalcemia-hipoparatiroidismo-03",
+      "endo-hipocalcemia-hipoparatiroidismo-04",
+      "endo-hipocalcemia-hipoparatiroidismo-05",
+      "endo-hipocalcemia-hipoparatiroidismo-06",
+      "endo-hipocalcemia-hipoparatiroidismo-07",
+      "endo-hipocalcemia-hipoparatiroidismo-08",
+      "endo-hipocalcemia-hipoparatiroidismo-p01",
+      "endo-hipocalcemia-hipoparatiroidismo-p02",
+      "endo-hipocalcemia-hipoparatiroidismo-p03",
+      "endo-hipocalcemia-hipoparatiroidismo-p04",
+      "endo-hipocalcemia-hipoparatiroidismo-e01",
+      "endo-hipocalcemia-hipoparatiroidismo-e02",
+      "endo-hipocalcemia-hipoparatiroidismo-e03",
+      "endo-hipocalcemia-hipoparatiroidismo-e04",
+      "endo-hipocalcemia-hipoparatiroidismo-e05",
+      "endo-hipocalcemia-hipoparatiroidismo-e06",
+      "endo-hipocalcemia-hipoparatiroidismo-e07",
+      "endo-hipocalcemia-hipoparatiroidismo-e08",
+      "endo-hipocalcemia-hipoparatiroidismo-e09",
+      "endo-hipocalcemia-hipoparatiroidismo-e10"
+     ]
+    },
+    {
+     "id": "endo-neoplasias-endocrinas-multiples",
+     "tema": "Neoplasias endocrinas múltiples",
+     "orden": 24,
+     "archivo": "content/endocrino/neoplasias-endocrinas-multiples.json",
+     "nPreguntas": 12,
+     "nEjercicios": 10,
+     "nPrueba": 4,
+     "nTarjetas": 8,
+     "ids": [
+      "endo-neoplasias-endocrinas-multiples-01",
+      "endo-neoplasias-endocrinas-multiples-02",
+      "endo-neoplasias-endocrinas-multiples-03",
+      "endo-neoplasias-endocrinas-multiples-04",
+      "endo-neoplasias-endocrinas-multiples-05",
+      "endo-neoplasias-endocrinas-multiples-06",
+      "endo-neoplasias-endocrinas-multiples-07",
+      "endo-neoplasias-endocrinas-multiples-08",
+      "endo-neoplasias-endocrinas-multiples-p01",
+      "endo-neoplasias-endocrinas-multiples-p02",
+      "endo-neoplasias-endocrinas-multiples-p03",
+      "endo-neoplasias-endocrinas-multiples-p04",
+      "endo-neoplasias-endocrinas-multiples-e01",
+      "endo-neoplasias-endocrinas-multiples-e02",
+      "endo-neoplasias-endocrinas-multiples-e03",
+      "endo-neoplasias-endocrinas-multiples-e04",
+      "endo-neoplasias-endocrinas-multiples-e05",
+      "endo-neoplasias-endocrinas-multiples-e06",
+      "endo-neoplasias-endocrinas-multiples-e07",
+      "endo-neoplasias-endocrinas-multiples-e08",
+      "endo-neoplasias-endocrinas-multiples-e09",
+      "endo-neoplasias-endocrinas-multiples-e10"
      ]
     }
    ]

@@ -267,19 +267,31 @@ function partirEnLecciones(orden) {
   return grupos;
 }
 // Las preguntas estilo prueba van en lecciones aparte, al final del camino,
-// para que agregarlas no cambie las lecciones que ya existían.
+// para que agregarlas no cambie las lecciones que ya existían. Lo mismo con el
+// contenido agregado después a un tema publicado (campo "tanda": 2, 3…): cada
+// tanda va en lecciones nuevas al final.
 function leccionesDe(t) {
-  const base = t.items.filter(it => it.estilo !== 'prueba');
-  const prueba = t.items.filter(it => it.estilo === 'prueba');
+  const sinTanda = t.items.filter(it => !it.tanda);
+  const base = sinTanda.filter(it => it.estilo !== 'prueba');
+  const prueba = sinTanda.filter(it => it.estilo === 'prueba');
   const grupos = partirEnLecciones(mezclar(base, azarConSemilla(t.id)));
   const inicioPrueba = grupos.length;
   grupos.push(...partirEnLecciones(mezclar(prueba, azarConSemilla(t.id + ':prueba'))));
+  const finPrueba = grupos.length;
+  const tandas = [...new Set(t.items.filter(it => it.tanda).map(it => it.tanda))].sort((a, b) => a - b);
+  for (const n of tandas) {
+    grupos.push(...partirEnLecciones(mezclar(t.items.filter(it => it.tanda === n), azarConSemilla(t.id + ':tanda' + n))));
+  }
   grupos.inicioPrueba = inicioPrueba;
+  grupos.finPrueba = finPrueba;
   return grupos;
 }
 function totalLecciones(meta) {
   const nPrueba = meta.nPrueba || 0;
-  return nLecciones(totalItems(meta) - nPrueba) + (nPrueba ? nLecciones(nPrueba) : 0);
+  const tandas = meta.tandas || [];
+  const nTandas = tandas.reduce((a, n) => a + n, 0);
+  return nLecciones(totalItems(meta) - nPrueba - nTandas) + (nPrueba ? nLecciones(nPrueba) : 0)
+    + tandas.reduce((a, n) => a + nLecciones(n), 0);
 }
 function leccionesHechas(id) { return progreso.lecciones[id] || 0; }
 
@@ -953,7 +965,7 @@ async function vistaTema(id) {
     return `<li class="${estado}">
       <button data-accion="leccion" data-tema="${esc(id)}" data-leccion="${i}" ${estado === 'bloqueada' ? 'disabled' : ''}>
         <span class="nodo">${estado === 'hecha' ? '✓' : i + 1}</span>
-        <span class="txt-leccion">Lección ${i + 1}${i >= lecciones.inicioPrueba ? ' · estilo prueba' : ''}<small>${plural(l.length, 'ejercicio', 'ejercicios')} · ${etiqueta}</small></span>
+        <span class="txt-leccion">Lección ${i + 1}${i >= lecciones.inicioPrueba && i < lecciones.finPrueba ? ' · estilo prueba' : ''}<small>${plural(l.length, 'ejercicio', 'ejercicios')} · ${etiqueta}</small></span>
       </button></li>`;
   }).join('');
   const nTarjetas = (t.tarjetas || []).length;

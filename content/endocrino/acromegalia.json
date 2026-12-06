@@ -90,6 +90,7 @@
         "Terapia médica: si persiste la enfermedad tras la cirugía, o como terapia primaria si la cirugía está contraindicada, el paciente la rechaza o tiene baja probabilidad de éxito.",
         "Primera línea médica: análogo de somatostatina de primera generación (octreotide LAR o lanreotida). Normaliza la IGF-1 en 30-55% y reduce el tumor más de 20% en más de la mitad. Efectos adversos: litiasis biliar y síntomas digestivos; efecto neutro sobre la glicemia en general.",
         "Cabergolina: primera línea o agregada al análogo solo si la IGF-1 está levemente elevada (<2,5 veces el LSN).",
+        "La inmunotinción de receptores de somatostatina, el patrón de granulación y el estado de AIP pueden identificar a quienes responderán menos a los análogos de somatostatina. Las formas genéticas (AIP, acrogigantismo ligado al X) pueden dar tumores más grandes y menos respondedores.",
         "Respuesta parcial al análogo: subir la dosis o la frecuencia de lanreotida. Sin control a dosis máxima: pasireotide LAR si hay resto tumoral relevante no resecable (hiperglicemia hasta 70%); pegvisomant si hay intolerancia a la glucosa o diabetes; si hay ambas cosas, análogo más pegvisomant.",
         "Pegvisomant (antagonista del receptor de GH): no depende de las características del tumor, se inicia en dosis baja y se titula; es el preferido con diabetes y sin resto tumoral relevante. Vigilar las pruebas hepáticas desde el inicio.",
         "Radioterapia (técnicas estereotáxicas modernas, en fracción única o fraccionada, en centros especializados): para quienes fracasan, no son candidatos o rechazan la cirugía o el tratamiento médico. Controla la bioquímica en más de 60% y el crecimiento tumoral en más de 90%, pero el efecto completo puede tardar 10-15 años, con terapia médica mientras tanto. Hipopituitarismo en 25-50% a 5 años.",
@@ -102,8 +103,8 @@
         { "si": "Sin control con análogo a dosis máxima", "entonces": "Resto tumoral relevante: pasireotide LAR; diabetes o intolerancia a la glucosa: pegvisomant (ambos: análogo + pegvisomant)", "sino": "Mantener y controlar IGF-1 cada 6-12 meses" },
         { "paso": "Sin control con segunda línea: reconsiderar radiocirugía o reoperación" }
       ],
-      "fuente": ["consenso2020", "consenso2018", "consenso2026"],
-      "seccion": "Consenso 2020: Tabla 1 y secciones 3.1-3.4; Consenso 2018: Treatment algorithm; Consenso 2026: Endocrine and metabolic disorders"
+      "fuente": ["consenso2020", "consenso2018", "consenso2026", "consenso2024"],
+      "seccion": "Consenso 2020: Tabla 1 y secciones 3.1-3.4; Consenso 2018: Treatment algorithm; Consenso 2026: Endocrine and metabolic disorders; Consenso 2024: Pathology"
     },
     "seguimiento": {
       "puntos": [
@@ -531,6 +532,39 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7136157/"
       },
       "puntoClave": "Cirugía, análogo, segunda línea médica y luego radiocirugía o reoperación."
+    },
+    {
+      "id": "endo-acromegalia-e11",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "Según el consenso de 2018, la acromegalia de causa genética (mutación de AIP o acrogigantismo ligado al X) tiende a tener tumores más grandes y menos respondedores al tratamiento.",
+      "verdadero": true,
+      "explicacion": "Verdadero: estos pacientes pueden tener tumores más grandes y menos respondedores que los de la acromegalia esporádica (evidencia de muy baja calidad).",
+      "fuente": {
+        "ref": "consenso2018",
+        "seccion": "Tumour volume and surgical outcomes",
+        "respaldo": "Los pacientes con acromegalia de causa genética, como mutaciones de AIP y acrogigantismo ligado al X, pueden presentar tumores más grandes y menos respondedores al tratamiento que los de la acromegalia esporádica.",
+        "cita": "might exhibit larger tumours that could be less responsive to therapy than tumours in patients with sporadic acromegaly",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7136157/"
+      },
+      "puntoClave": "AIP y X-LAG: tumores más grandes y más resistentes."
+    },
+    {
+      "id": "endo-acromegalia-e12",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "Según el consenso de 2024, con IMC ≥25 kg/m² se considera normal un nadir de GH en la PTGO < ___ µg/L.",
+      "correcta": "0,2",
+      "distractores": ["0,4", "1", "2,5"],
+      "explicacion": "Pueden usarse cortes según IMC: <0,4 µg/L con IMC <25 y <0,2 µg/L con IMC ≥25. El corte de 1 µg/L era el de la guía de la Endocrine Society 2014.",
+      "fuente": {
+        "ref": "consenso2024",
+        "seccion": "Tabla 2 (OGTT)",
+        "respaldo": "Pueden considerarse cortes del nadir de GH según IMC: <0,4 µg/L con IMC <25 kg/m² y <0,2 µg/L con IMC ≥25 kg/m², aunque dependen del ensayo.",
+        "cita": "and < 0.2 µg/L for BMI ≥ 25 kg/m2 can be considered.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10837217/"
+      },
+      "puntoClave": "Nadir de GH: <0,4 µg/L con IMC <25; <0,2 µg/L con IMC ≥25."
     }
   ],
   "tarjetas": [

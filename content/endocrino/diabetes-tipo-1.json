@@ -153,7 +153,9 @@
         "No suspender la insulina basal aunque no coma; medir cetonas ante enfermedad, dosis omitidas o glicemia >200 mg/dL con síntomas.",
         "Adyuvantes: los iSGLT2 mejoran HbA1c y peso pero aumentan la cetoacidosis; la sotagliflozina está contraindicada en DM1. La metformina no mejora la HbA1c en forma sostenida. Pramlintida: descenso modesto de HbA1c.",
         "Trasplante de páncreas: junto con o después de un trasplante renal, o con cetoacidosis recurrente o hipoglicemia severa pese a manejo optimizado; exige inmunosupresión de por vida.",
-        "Teplizumab retrasa la progresión de etapa 2 a etapa 3; no está indicado en DM1 etapa 3 establecida."
+        "Teplizumab retrasa la progresión de etapa 2 a etapa 3; no está indicado en DM1 etapa 3 establecida.",
+        "Tipos de insulina: análogos rápidos (lispro, aspártica) y ultrarrápidos; humana regular, de acción corta, que debe inyectarse ≥30 min antes de comer y da más hipoglicemia posprandial tardía; NPH, intermedia, con más hipoglicemia nocturna; análogos basales de acción prolongada (glargina U-100 y U-300, degludec).",
+        "Glargina U-300 y degludec pueden dar menos hipoglicemia que glargina U-100. Al cambiar desde NPH o glargina U-300 a otra basal suele requerirse reducir la dosis 10–20%. El análogo basal puede no cubrir un fenómeno del alba marcado tan bien como la bomba."
       ],
       "algoritmo": [
         {
@@ -687,6 +689,78 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690176/"
       },
       "puntoClave": "Una RAC alterada no basta: confirmar con 2 de 3 muestras en 3 a 6 meses, sin ejercicio en las 24 h previas."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-13",
+      "tanda": 2,
+      "enunciado": "Hombre de 30 años con DM1 usa NPH dos veces al día e insulina regular antes de las comidas. Refiere hiperglicemia 1–2 h después de comer y una hipoglicemia unas 4 h después del almuerzo. Se inyecta la regular al sentarse a la mesa. ¿Qué recomendación corresponde?",
+      "alternativas": [
+        {
+          "texto": "Inyectar la regular al menos 30 min antes de comer",
+          "explicacion": "Correcta. La regular debe inyectarse al menos 30 min antes de la comida para un mejor efecto; inyectada al comer llega tarde (hiperglicemia precoz) y se prolonga (hipoglicemia posprandial tardía)."
+        },
+        {
+          "texto": "Inyectar la regular después de comer, según lo que ingirió",
+          "explicacion": "Retrasar la insulina regular empeora el desfase: su efecto es lento y prolongado."
+        },
+        {
+          "texto": "Aumentar la NPH de la mañana para cubrir el almuerzo",
+          "explicacion": "La NPH no corrige el pico posprandial y aumentaría la hipoglicemia de la tarde."
+        },
+        {
+          "texto": "Suspender la regular y dejar solo NPH dos veces al día",
+          "explicacion": "En DM1 se necesita insulina prandial; solo con basal no se cubren las comidas."
+        },
+        {
+          "texto": "Agregar una colación con carbohidratos a las 2 h del almuerzo",
+          "explicacion": "Trata la consecuencia y no corrige el horario de la insulina."
+        }
+      ],
+      "correcta": 0,
+      "fuente": {
+        "ref": "ada2026s9",
+        "seccion": "Tabla 9.1 (NPH + regular)",
+        "respaldo": "Con NPH y regular hay mayor riesgo de hipoglicemia nocturna con NPH y de hipoglicemia posprandial tardía con regular; requieren horarios y carbohidratos consistentes, y la regular debe inyectarse al menos 30 min antes de la comida para un mejor efecto.",
+        "cita": "R must be injected at least 30 min before meal for better effect.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"
+      },
+      "puntoClave": "Insulina regular: ≥30 min antes de comer; si no, hiperglicemia precoz e hipoglicemia posprandial tardía."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-14",
+      "tanda": 2,
+      "enunciado": "Mujer de 26 años con DM1 en múltiples dosis con glargina U-100 nocturna y análogo rápido. El MCG muestra glicemias de 100–120 mg/dL entre las 0 y las 3 h, con alza progresiva desde las 4 h hasta 210 mg/dL al despertar, sin hipoglicemias. Al subir la glargina tuvo hipoglicemias a las 2 h. ¿Qué opción cubre mejor este patrón?",
+      "alternativas": [
+        {
+          "texto": "Subir otra vez la glargina nocturna en 20%",
+          "explicacion": "Ya provocó hipoglicemia de madrugada: el problema es la forma del requerimiento, no la dosis total."
+        },
+        {
+          "texto": "Bomba de insulina, idealmente un sistema AID",
+          "explicacion": "Correcta. Un fenómeno del alba marcado puede no cubrirse bien con análogos basales; la bomba permite programar más basal de madrugada, y los sistemas automatizados son el método preferido en DM1."
+        },
+        {
+          "texto": "Colación nocturna con carbohidratos a las 3 h",
+          "explicacion": "Agregaría glucosa justo cuando la glicemia empieza a subir."
+        },
+        {
+          "texto": "Agregar metformina en la noche",
+          "explicacion": "No es la herramienta para el fenómeno del alba en DM1."
+        },
+        {
+          "texto": "Cambiar la glargina por NPH en la mañana",
+          "explicacion": "La NPH matinal no cubre la madrugada y tiene un perfil menos estable."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ada2026s9",
+        "seccion": "Tabla 9.1 (MDI con análogos)",
+        "respaldo": "Los análogos de acción prolongada pueden no cubrir un fenómeno del alba marcado (alza de la glicemia de madrugada) tan bien como la terapia con bomba.",
+        "cita": "LAAs may not cover strong dawn phenomenon (rise in glucose in early morning hours) as well as pump therapy.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"
+      },
+      "puntoClave": "Fenómeno del alba marcado que no se corrige con la basal: bomba o sistema AID."
     }
   ],
   "ejercicios": [
@@ -753,14 +827,14 @@
     {
       "id": "endo-diabetes-tipo-1-e05",
       "tipo": "cifra",
-      "texto": "Al pasar de insulina IV a subcutánea tras una CAD, la insulina basal se administra ___ h antes de suspender la infusión.",
+      "texto": "Según ADA 2026 (Sección 16), al pasar de insulina IV a subcutánea tras una CAD, la insulina basal se administra ___ h antes de suspender la infusión.",
       "correcta": "2–4",
       "distractores": [
         "0–1",
         "6–8",
         "12"
       ],
-      "explicacion": "La basal subcutánea debe darse 2–4 h antes de detener la insulina IV, para evitar recurrencia de la cetoacidosis e hiperglicemia de rebote.",
+      "explicacion": "ADA 2026 indica dar la basal subcutánea 2–4 h antes de detener la insulina IV, para evitar recurrencia de la cetoacidosis e hiperglicemia de rebote. El consenso ADA 2024 de crisis hiperglicémicas indica al menos 1–2 h (ver Crisis hiperglicémicas).",
       "fuente": {
         "ref": "ada2026s16",
         "seccion": "Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State",
@@ -768,7 +842,7 @@
         "cita": "requires administration of basal insulin 2–4 h before the intravenous insulin is stopped",
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/"
       },
-      "puntoClave": "Transición de la CAD: basal SC 2–4 h antes de cortar la insulina IV."
+      "puntoClave": "Transición de la CAD: basal SC 2–4 h antes de cortar la insulina IV según ADA 2026 (1–2 h según el consenso 2024)."
     },
     {
       "id": "endo-diabetes-tipo-1-e06",
@@ -894,6 +968,76 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690180/"
       },
       "puntoClave": "CAD: diagnóstico → fluidos + insulina + K → basal SC → cortar IV → educación al alta."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-e11",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "En DM1, la insulina basal corresponde aproximadamente al ___ % de la dosis diaria total.",
+      "correcta": "30–50",
+      "distractores": [
+        "10–20",
+        "60–70",
+        "80–90"
+      ],
+      "explicacion": "En general la basal es 30–50% de la dosis diaria y el resto es prandial; la proporción varía con los carbohidratos, la edad, el embarazo y la pubertad.",
+      "fuente": {
+        "ref": "ada2026s9",
+        "seccion": "Insulin Therapy",
+        "respaldo": "En general, las personas con DM1 requieren aproximadamente 30–50% de la insulina diaria como basal y el resto como prandial; depende de la ingesta de carbohidratos, la edad, el embarazo y la etapa puberal.",
+        "cita": "individuals with type 1 diabetes require approximately 30–50% of their daily insulin as basal",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"
+      },
+      "puntoClave": "DM1: basal 30–50% de la dosis total; el resto prandial."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-e12",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "En DM1, glargina U-300 y degludec pueden dar menos hipoglicemia que glargina U-100.",
+      "verdadero": true,
+      "explicacion": "Verdadero: los análogos basales de acción más prolongada pueden conferir menor riesgo de hipoglicemia que la glargina U-100 en DM1.",
+      "fuente": {
+        "ref": "ada2026s9",
+        "seccion": "Insulin Therapy",
+        "respaldo": "Los análogos basales de acción más prolongada (glargina U-300 o degludec) pueden conferir menor riesgo de hipoglicemia que la glargina U-100 en personas con DM1.",
+        "cita": "longer-acting basal analogs (U-300 glargine or degludec) may confer a lower hypoglycemia risk compared with U-100 glargine",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"
+      },
+      "puntoClave": "Glargina U-300 y degludec: menos hipoglicemia que glargina U-100."
+    },
+    {
+      "id": "endo-diabetes-tipo-1-e13",
+      "tanda": 2,
+      "tipo": "emparejar",
+      "instruccion": "Une cada insulina con su clase.",
+      "pares": [
+        [
+          "NPH",
+          "Humana de acción intermedia"
+        ],
+        [
+          "Regular",
+          "Humana de acción corta"
+        ],
+        [
+          "Lispro",
+          "Análogo de acción rápida"
+        ],
+        [
+          "Degludec",
+          "Análogo basal de acción prolongada"
+        ]
+      ],
+      "explicacion": "NPH es la insulina humana intermedia y la regular la humana de acción corta; lispro y aspártica son análogos rápidos; glargina y degludec son análogos basales de acción prolongada.",
+      "fuente": {
+        "ref": "ada2026s9",
+        "seccion": "Insulin Therapy; Tabla 9.4",
+        "respaldo": "El DCCT usó insulinas humanas de acción corta (regular) e intermedia (NPH). La Tabla 9.4 clasifica lispro y aspártica como de acción rápida, la regular humana como de acción corta, la NPH como intermedia y degludec y glargina como de acción prolongada.",
+        "cita": "The study was carried out with short-acting (regular) and intermediate-acting (NPH) human insulins.",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690185/"
+      },
+      "puntoClave": "Regular = humana corta; NPH = humana intermedia; lispro = análogo rápido; degludec y glargina = análogos prolongados."
     }
   ],
   "tarjetas": [
@@ -944,6 +1088,18 @@
       "frente": "¿Cómo seguir a quien tiene un solo autoanticuerpo anti-IA-2 confirmado?",
       "reverso": "Igual que con múltiples autoanticuerpos: anti-IA-2 es factor de riesgo independiente de progresión.",
       "ref": "ada2026s2"
+    },
+    {
+      "id": "endo-diabetes-tipo-1-t09",
+      "frente": "¿Fenómeno del alba marcado con análogo basal?",
+      "reverso": "El análogo basal puede no cubrirlo tan bien como la bomba de insulina.",
+      "ref": "ada2026s9"
+    },
+    {
+      "id": "endo-diabetes-tipo-1-t10",
+      "frente": "¿Ajuste al cambiar desde NPH o glargina U-300 a otra basal?",
+      "reverso": "Suele requerirse reducir la dosis 10–20%.",
+      "ref": "ada2026s9"
     }
   ]
 }

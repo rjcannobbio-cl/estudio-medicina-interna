@@ -31,6 +31,13 @@
       "guia": "The 2015 European Thyroid Association Guidelines on Diagnosis and Treatment of Endogenous Subclinical Hyperthyroidism",
       "anio": 2015,
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637513/"
+    },
+    {
+      "id": "jta2016",
+      "sociedad": "JTA/JES",
+      "guia": "2016 Guidelines for the management of thyroid storm from The Japan Thyroid Association and Japan Endocrine Society (First edition)",
+      "anio": 2016,
+      "url": "https://www.jstage.jst.go.jp/article/endocrj/63/12/63_EJ16-0336/_pdf"
     }
   ],
   "resumen": {
@@ -53,10 +60,16 @@
         "Bocio difuso simétrico, orbitopatía reciente e hipertiroidismo moderado a severo hacen probable Graves sin más estudio etiológico.",
         "Si la etiología no es evidente: TRAb (sensibilidad 96-97%, especificidad 99%), captación de yodo radiactivo o flujo tiroideo por ecografía Doppler. Cintigrafía si se sospecha adenoma tóxico o bocio multinodular tóxico.",
         "Relación T3 total/T4 total (ng/µg) >20 sugiere hipertiroidismo (Graves, bocio nodular tóxico); <20, tiroiditis indolora o posparto.",
-        "Tiroiditis subaguda: dolorosa, glándula firme, VHS habitualmente >50 mm/h. Tirotoxicosis facticia: tiroglobulina baja y captación cercana a cero."
+        "Tiroiditis subaguda: dolorosa, glándula firme, VHS habitualmente >50 mm/h. Tirotoxicosis facticia: tiroglobulina baja y captación cercana a cero.",
+        "Signos propios de Graves: bocio difuso, soplo tiroideo, mixedema pretibial u orbitopatía (ATA 2026, Tabla 9).",
+        "Gatilladores de tormenta tiroidea: el más frecuente es el abandono o mala adherencia al antitiroideo; luego infecciones, cirugía, radioyodo y contraste yodado en un Graves no controlado (JTA/JES 2016)."
       ],
-      "fuente": "ata2016",
-      "seccion": "[B2] Biochemical evaluation; [B3] Determination of etiology (Recomendación 1)"
+      "fuente": [
+        "ata2016",
+        "ata2026emb",
+        "jta2016"
+      ],
+      "seccion": "[B2] Biochemical evaluation; [B3] Determination of etiology (Recomendación 1); ATA 2026: Tabla 9; JTA/JES 2016: Recomendación 13"
     },
     "estudio": {
       "puntos": [
@@ -114,10 +127,13 @@
         "Radioyodo en Graves: dosis única suficiente para hipotiroidismo (10-15 mCi). Test de embarazo en las 48 horas previas.",
         "Cirugía en Graves: tiroidectomía total o casi total, con eutiroidismo previo con metimazol y yoduro de potasio en el preoperatorio inmediato. En bocio multinodular o adenoma tóxico, metimazol sin yodo preoperatorio; adenoma tóxico aislado: lobectomía.",
         "Orbitopatía activa moderada a severa o con riesgo visual: evitar radioyodo; preferir metimazol o cirugía. Suspender tabaco.",
-        "Tormenta tiroidea: PTU 500-1000 mg de carga y luego 250 mg cada 4 horas (o metimazol 60-80 mg/día), propranolol 60-80 mg cada 4 horas, solución saturada de yoduro de potasio 5 gotas cada 6 horas iniciada al menos 1 hora después del antitiroideo, hidrocortisona 300 mg IV de carga y luego 100 mg cada 8 horas, enfriamiento, volumen y UCI.",
+        "Antes del radioyodo, identificar el riesgo de progresión de la orbitopatía: tabaquismo, T3 libre muy elevada y TRAb detectables. Profilaxis con corticoides si hay orbitopatía clínica o es fumador (ETA 2015).",
+        "Tormenta tiroidea según la ATA 2016: PTU 500-1000 mg de carga y luego 250 mg cada 4 horas (o metimazol 60-80 mg/día), propranolol 60-80 mg cada 4 horas, solución saturada de yoduro de potasio 5 gotas cada 6 horas iniciada al menos 1 hora después del antitiroideo, hidrocortisona 300 mg IV de carga y luego 100 mg cada 8 horas, enfriamiento, volumen y UCI.",
+        "Tormenta tiroidea según la JTA/JES 2016: metimazol (60 mg/día oral) o PTU (600 mg/día), sin diferencias de mortalidad entre ambos; yoduro inorgánico junto con el antitiroideo, sin esperar 1 hora; hidrocortisona 300 mg/día o dexametasona 8 mg/día; betabloqueador β1-selectivo (landiolol o esmolol EV si la FC es ≥150 lpm; el propranolol no se recomienda); paracetamol y enfriamiento físico, sin AINE ni aspirina; plasmaféresis si no mejora en 24-48 horas.",
         "Tiroiditis subaguda: beta-bloqueo y AINE; corticoides si no responde o si el dolor o la tirotoxicosis son moderados a severos. Tiroiditis indolora: beta-bloqueo.",
         "Tirotoxicosis por amiodarona: tipo 1 (nódulos autónomos o Graves) con metimazol; tipo 2 (tiroiditis) con corticoides; terapia combinada si es grave o de etiología incierta.",
-        "Embarazo (ATA 2026): la tirotoxicosis gestacional transitoria y el hipertiroidismo subclínico no se tratan con antitiroideos (propranolol si hay palpitaciones); el hipertiroidismo franco por Graves o nódulo autónomo se trata con meta de T4 libre en o levemente sobre el tercio superior del rango. Cintigrafía y radioyodo contraindicados."
+        "Embarazo (ATA 2026): la tirotoxicosis gestacional transitoria y el hipertiroidismo subclínico no se tratan con antitiroideos (propranolol si hay palpitaciones); el hipertiroidismo franco por Graves o nódulo autónomo se trata con meta de T4 libre en o levemente sobre el tercio superior del rango. Cintigrafía y radioyodo contraindicados.",
+        "Hipertiroidismo subclínico (ETA 2015): grado 1 con TSH 0,1-0,39 mUI/L y grado 2 con TSH <0,1 mUI/L. Tratar el grado 2 en mayores de 65 años o con riesgo cardiovascular o comorbilidad; considerar tratar el grado 1 en mayores de 65, sobre todo con cardiopatía. Grado 1 en joven asintomático: observar y controlar cada 6-12 meses."
       ],
       "algoritmo": [
         {
@@ -139,9 +155,11 @@
       ],
       "fuente": [
         "ata2016",
-        "ata2026emb"
+        "ata2026emb",
+        "jta2016",
+        "eta2015hsc"
       ],
-      "seccion": "ATA 2016: Recomendaciones 2, 3, 8, 9, 13-20, 24, 27, 34, 35, 46, 49, 107, 114, 117 y 118; Tablas 4, 5 y 7. ATA 2026: Tablas de recomendaciones 13, 15 y 17"
+      "seccion": "ATA 2016: Recomendaciones 2, 3, 8, 9, 13-20, 24, 27, 34, 35, 46, 49, 107, 114, 117 y 118; Tablas 4, 5 y 7. ATA 2026: Tablas de recomendaciones 13, 15 y 17. JTA/JES 2016: Recomendaciones 2-6 y 8. ETA 2015: Recomendaciones 11-17 y 25"
     },
     "seguimiento": {
       "puntos": [
@@ -394,7 +412,7 @@
       "alternativas": [
         {
           "texto": "El metimazol es preferible al PTU porque bloquea la conversión periférica de T4 a T3",
-          "explicacion": "Es al revés: el PTU bloquea la conversión de T4 a T3 y por eso se prefiere en la tormenta."
+          "explicacion": "Es al revés: el PTU bloquea la conversión de T4 a T3 y por eso la ATA 2016 lo prefiere. La JTA/JES 2016 acepta ambos, porque en su registro no hubo diferencias de mortalidad."
         },
         {
           "texto": "Los corticoides están contraindicados por el riesgo de infección",
@@ -402,15 +420,15 @@
         },
         {
           "texto": "El yodo debe darse antes de la tionamida para frenar rápido la liberación hormonal",
-          "explicacion": "El yodo se inicia después del antitiroideo, nunca antes."
+          "explicacion": "Ninguna guía da el yodo antes del antitiroideo: la ATA 2016 lo inicia al menos 1 hora después y la JTA/JES 2016, en forma simultánea."
         },
         {
           "texto": "Los beta-bloqueadores están contraindicados si hay taquicardia sinusal",
-          "explicacion": "El propranolol (60-80 mg cada 4 horas) es parte del tratamiento; en insuficiencia cardíaca se considera monitorización invasiva."
+          "explicacion": "El betabloqueo es parte del tratamiento: la ATA 2016 usa propranolol 60-80 mg cada 4 horas y la JTA/JES 2016 prefiere β1-selectivos (landiolol, esmolol, bisoprolol)."
         },
         {
           "texto": "El yoduro de potasio se inicia al menos 1 hora después del antitiroideo",
-          "explicacion": "El yodo (solución saturada, 5 gotas cada 6 horas) bloquea síntesis y liberación hormonal, pero se inicia al menos 1 hora después de la tionamida."
+          "explicacion": "El yodo (solución saturada, 5 gotas cada 6 horas) bloquea síntesis y liberación hormonal; la ATA 2016 lo inicia al menos 1 hora después de la tionamida. La guía japonesa 2016, en cambio, lo da junto con el antitiroideo."
         }
       ],
       "correcta": 4,
@@ -419,7 +437,7 @@
         "seccion": "Tabla 7 (Thyroid storm: drugs and doses); Recomendación 35",
         "respaldo": "La tabla de la guía indica PTU 500-1000 mg de carga y luego 250 mg cada 4 horas (o metimazol 60-80 mg/día), propranolol 60-80 mg cada 4 horas, yoduro de potasio 5 gotas cada 6 horas sin iniciarlo hasta 1 hora después del antitiroideo, e hidrocortisona 300 mg IV de carga y luego 100 mg cada 8 horas."
       },
-      "puntoClave": "Tormenta tiroidea: antitiroideo primero (PTU preferido), yodo al menos 1 hora después."
+      "puntoClave": "Tormenta tiroidea según la ATA 2016: antitiroideo primero (PTU preferido) y yodo al menos 1 hora después; la JTA/JES 2016 los da juntos."
     },
     {
       "id": "endo-hipertiroidismo-09",
@@ -744,6 +762,144 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
       },
       "puntoClave": "Graves en lactancia: tiamazol bajo 20 mg/día, después de amamantar; radioyodo contraindicado."
+    },
+    {
+      "id": "endo-hipertiroidismo-13",
+      "tanda": 2,
+      "enunciado": "Hombre de 58 años en tormenta tiroidea por Graves, con edema pulmonar (Killip III), taquicardia sinusal de 160 lpm y PA 118/70 mmHg. Según la guía JTA/JES 2016, ¿qué betabloqueador es de primera elección?",
+      "alternativas": [
+        {
+          "texto": "Propranolol oral 60-80 mg cada 4 horas",
+          "explicacion": "Es el esquema de la ATA 2016, pero la JTA/JES 2016 no recomienda el propranolol no selectivo para la taquicardia de la tormenta: en su registro, los Killip III o más que murieron habían recibido betabloqueadores no selectivos."
+        },
+        {
+          "texto": "Landiolol o esmolol endovenoso",
+          "explicacion": "Con Killip III o menos y FC de 150 lpm o más, la guía indica un β1-selectivo de acción ultracorta EV como primera elección; con FC menor de 150 se puede pasar a un β1-selectivo oral."
+        },
+        {
+          "texto": "Diltiazem endovenoso en bolo",
+          "explicacion": "La guía deja verapamilo o diltiazem para quien hace broncoespasmo con landiolol o esmolol; no es primera elección."
+        },
+        {
+          "texto": "Ninguno mientras haya insuficiencia cardíaca",
+          "explicacion": "La insuficiencia cardíaca no impide el betabloqueo: la guía lo indica en Killip III y permite considerarlo incluso en Killip IV con FC de 150 lpm o más."
+        },
+        {
+          "texto": "Digoxina endovenosa como único fármaco",
+          "explicacion": "La digital se agrega cuando hay fibrilación auricular; aquí hay taquicardia sinusal y la base es el betabloqueo β1-selectivo."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "jta2016",
+        "seccion": "Recomendación 8",
+        "respaldo": "La JTA/JES 2016 elige betabloqueadores β1-selectivos (landiolol o esmolol EV, bisoprolol oral) como primera línea para la taquicardia de la tormenta tiroidea; en Killip III o menos con FC de 150 lpm o más, landiolol o esmolol. El propranolol no está contraindicado, pero no se recomienda. Meta de FC: 130 lpm o menos.",
+        "cita": "landiolol or esmolol should be selected as the first choice treatment",
+        "enlace": "https://www.jstage.jst.go.jp/article/endocrj/63/12/63_EJ16-0336/_pdf#page=14"
+      },
+      "puntoClave": "Tormenta tiroidea (JTA/JES 2016): betabloqueador β1-selectivo; con FC ≥150 lpm, landiolol o esmolol EV."
+    },
+    {
+      "id": "endo-hipertiroidismo-14",
+      "tanda": 2,
+      "enunciado": "Mujer de 40 años en tormenta tiroidea, con temperatura de 39,8 °C. Según la JTA/JES 2016, ¿cómo se trata la fiebre?",
+      "alternativas": [
+        {
+          "texto": "Ácido acetilsalicílico 500 mg cada 6 horas",
+          "explicacion": "La guía no recomienda la aspirina ni los AINE porque pueden aumentar las hormonas tiroideas libres al desplazarlas de sus proteínas de transporte."
+        },
+        {
+          "texto": "Ketorolaco endovenoso cada 8 horas",
+          "explicacion": "Es un AINE: la guía no los recomienda en la tormenta tiroidea por el mismo motivo que la aspirina."
+        },
+        {
+          "texto": "Paracetamol y enfriamiento con mantas frías o hielo",
+          "explicacion": "La guía indica enfriamiento agresivo con paracetamol y medios físicos, además de buscar y tratar un foco infeccioso."
+        },
+        {
+          "texto": "Solo medios físicos, sin antipiréticos",
+          "explicacion": "La guía incluye el paracetamol, que es el antipirético de primera elección en la tormenta tiroidea."
+        },
+        {
+          "texto": "Esperar el efecto del antitiroideo, sin tratar la fiebre",
+          "explicacion": "La fiebre alta se trata en forma agresiva desde el inicio; la infección es el segundo gatillante más frecuente y debe buscarse."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "jta2016",
+        "seccion": "Recomendación 5",
+        "respaldo": "La JTA/JES 2016 recomienda enfriamiento agresivo con paracetamol y medidas físicas (mantas frías, hielo) en la fiebre alta, buscar y tratar un foco infeccioso, y no usar AINE ni aspirina porque pueden elevar las hormonas tiroideas libres.",
+        "cita": "Aggressive cooling with acetaminophen and mechanical cooling with cooling blankets or ice packs should be performed",
+        "enlace": "https://www.jstage.jst.go.jp/article/endocrj/63/12/63_EJ16-0336/_pdf#page=8"
+      },
+      "puntoClave": "Fiebre en tormenta tiroidea: paracetamol y enfriamiento físico; evitar AINE y aspirina."
+    },
+    {
+      "id": "endo-hipertiroidismo-p07",
+      "tanda": 2,
+      "estilo": "prueba",
+      "enunciado": "Mujer de 47 años con enfermedad de Graves no tratada, en UCI por tormenta tiroidea gatillada por una neumonía. Desde hace 48 horas recibe tiamazol 60 mg/día, yoduro de potasio, hidrocortisona 100 mg cada 8 horas, esmolol, paracetamol y antibióticos. Persiste con fiebre de 39,5 °C, FC 148 lpm y sopor; bilirrubina total 4,2 mg/dL. T4 libre 6,1 ng/dL, igual que al ingreso. Según la JTA/JES 2016, la conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Tiroidectomía total de urgencia",
+          "explicacion": "La guía plantea considerar la plasmaféresis (con hemodiafiltración si hay falla multiorgánica) antes de una tiroidectomía de urgencia."
+        },
+        {
+          "texto": "Radioyodo en dosis ablativa",
+          "explicacion": "El radioyodo es un tratamiento definitivo para después de superar la fase aguda, no un rescate de la tormenta; además figura entre sus gatilladores."
+        },
+        {
+          "texto": "Plasmaféresis terapéutica",
+          "explicacion": "Sin mejoría 24-48 horas después del tratamiento inicial completo, la guía sugiere considerar plasmaféresis, de preferencia con plasma fresco congelado como reposición."
+        },
+        {
+          "texto": "Cambiar tiamazol por propiltiouracilo",
+          "explicacion": "La JTA/JES no encontró diferencias de severidad ni mortalidad entre metimazol y PTU; cambiar de antitiroideo no resuelve la refractariedad."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "jta2016",
+        "seccion": "Recomendaciones 6 y 13",
+        "respaldo": "La JTA/JES 2016 sugiere considerar la plasmaféresis si no hay mejoría clínica 24-48 horas después del tratamiento inicial con antitiroideo, yodo, corticoide y betabloqueador, porque los síntomas suelen mejorar en 12-24 horas. Prefiere plasma fresco congelado como reposición y plantea la plasmaféresis, con hemodiafiltración, antes de una tiroidectomía de urgencia.",
+        "cita": "we recommend that TPE be considered if thyrotoxic symptoms such as tachycardia, high fever",
+        "enlace": "https://www.jstage.jst.go.jp/article/endocrj/63/12/63_EJ16-0336/_pdf#page=9"
+      },
+      "puntoClave": "Tormenta tiroidea sin mejoría a las 24-48 horas del tratamiento completo: considerar plasmaféresis."
+    },
+    {
+      "id": "endo-hipertiroidismo-p08",
+      "tanda": 2,
+      "estilo": "prueba",
+      "enunciado": "Mujer de 34 años derivada desde el CESFAM por TSH baja en un examen preventivo. Asintomática, sin antecedentes cardiovasculares ni fármacos. FC 74 lpm, tiroides no palpable. TSH 0,25 mUI/L (VN: 0,4-4,0) y, a los 3 meses, 0,28 mUI/L, con T4 libre y T3 normales en ambas. Ecografía tiroidea normal. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Tiamazol 5-10 mg/día por 12-18 meses",
+          "explicacion": "La ETA 2015 no recomienda tratar el hipertiroidismo subclínico con TSH baja pero detectable en jóvenes asintomáticos."
+        },
+        {
+          "texto": "Radioyodo en dosis baja",
+          "explicacion": "No hay indicación de tratamiento: el riesgo de progresión es bajo y puede remitir espontáneamente."
+        },
+        {
+          "texto": "Propranolol hasta normalizar la TSH",
+          "explicacion": "El betabloqueador alivia síntomas y esta paciente no los tiene; tampoco normaliza la TSH."
+        },
+        {
+          "texto": "Observar y controlar en 6-12 meses",
+          "explicacion": "Grado 1 (TSH 0,1-0,39 mUI/L) en joven asintomática: observación, con control cada 6-12 meses o antes si cambia la clínica."
+        }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "eta2015hsc",
+        "seccion": "Recomendaciones 15 y 17; Figura 1",
+        "respaldo": "La ETA 2015 no recomienda tratar el hipertiroidismo subclínico con TSH baja pero detectable en jóvenes asintomáticos, por el bajo riesgo de progresión, la posibilidad de remisión espontánea y la escasa evidencia de daño; sugiere controlar TSH, T4 libre y T3 cada 6-12 meses o antes si cambia la clínica.",
+        "cita": "Treatment of SHyper in young asymptomatic patients with low but detectable TSH is not recommended",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637513/"
+      },
+      "puntoClave": "Hipertiroidismo subclínico grado 1 en joven asintomático: observar y controlar cada 6-12 meses."
     }
   ],
   "ejercicios": [
@@ -951,6 +1107,59 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/"
       },
       "puntoClave": "Metimazol en Graves: primer control a las 3-4 semanas y curso de 12-18 meses."
+    },
+    {
+      "id": "endo-hipertiroidismo-e11",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "Según la JTA/JES 2016, en la tormenta tiroidea solo debe usarse propiltiouracilo; el metimazol no es una opción adecuada.",
+      "verdadero": false,
+      "explicacion": "Falso. La guía japonesa acepta metimazol o PTU: en su registro nacional no hubo diferencias de severidad ni mortalidad entre ambos. Dosis orales: metimazol 60 mg/día o PTU 600 mg/día.",
+      "fuente": {
+        "ref": "jta2016",
+        "seccion": "Recomendación 2",
+        "respaldo": "La JTA/JES 2016 recomienda metimazol o PTU para tratar el hipertiroidismo de la tormenta tiroidea; su encuesta nacional no mostró diferencias de severidad ni mortalidad entre ambos, y sugiere metimazol EV en pacientes graves con compromiso de conciencia o del tubo digestivo.",
+        "cita": "ATDs, either MMI or PTU, should be administered for the treatment of hyperthyroidism in thyroid storm.",
+        "enlace": "https://www.jstage.jst.go.jp/article/endocrj/63/12/63_EJ16-0336/_pdf#page=5"
+      },
+      "puntoClave": "Tormenta tiroidea (JTA/JES 2016): metimazol o PTU, sin diferencias de mortalidad."
+    },
+    {
+      "id": "endo-hipertiroidismo-e12",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "Según la JTA/JES 2016, el umbral de taquicardia que, junto con fiebre de 38 °C o más y síntomas de varios sistemas, debe hacer sospechar una tormenta tiroidea es de ___ lpm.",
+      "correcta": "130",
+      "distractores": [
+        "100",
+        "120",
+        "150"
+      ],
+      "explicacion": "La guía usa 130 lpm o más (también en fibrilación auricular) como criterio. Los 150 lpm o más se asocian a mayor mortalidad y son el umbral para landiolol o esmolol EV.",
+      "fuente": {
+        "ref": "jta2016",
+        "seccion": "Recomendación 14; Tabla 3",
+        "respaldo": "La JTA/JES 2016 indica sospechar tormenta tiroidea ante fiebre de 38 °C o más, taquicardia de 130 lpm o más y síntomas de varios sistemas (sistema nervioso central, cardiovascular, digestivo), y referir a un hospital con UCI.",
+        "cita": "When patients with high fever (≥38°C), marked tachycardia (≥130 bpm), and symptoms originating from multiple organ systems",
+        "enlace": "https://www.jstage.jst.go.jp/article/endocrj/63/12/63_EJ16-0336/_pdf#page=24"
+      },
+      "puntoClave": "Criterio de taquicardia en tormenta tiroidea (JTA/JES): 130 lpm o más."
+    },
+    {
+      "id": "endo-hipertiroidismo-e13",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "Según la JTA/JES 2016, en un Graves no controlado debe evitarse el medio de contraste yodado, porque puede desencadenar una tormenta tiroidea.",
+      "verdadero": true,
+      "explicacion": "Verdadero. La guía nombra el contraste yodado en el Graves no controlado entre los fármacos que gatillan tormenta, junto con amiodarona, sorafenib e ipilimumab en personas sin Graves.",
+      "fuente": {
+        "ref": "jta2016",
+        "seccion": "Recomendación 13 (comentarios)",
+        "respaldo": "La JTA/JES 2016 señala que el contraste yodado puede causar tormenta tiroidea en el Graves no controlado y que debe evitarse en esos pacientes; también nombra amiodarona, sorafenib e ipilimumab, que pueden producir tirotoxicosis en personas sin Graves.",
+        "cita": "Administration of iodine contrast agent to patients with uncontrolled Graves’ disease should be avoided",
+        "enlace": "https://www.jstage.jst.go.jp/article/endocrj/63/12/63_EJ16-0336/_pdf#page=23"
+      },
+      "puntoClave": "Graves no controlado: evitar contraste yodado, que puede gatillar una tormenta tiroidea."
     }
   ],
   "tarjetas": [
@@ -1001,6 +1210,24 @@
       "frente": "¿Hipertiroidismo subclínico por Graves en mayores de 65 años?",
       "reverso": "Tratar si la TSH es persistentemente menor de 0,1 mUI/L; antitiroideos como primera elección (ETA 2018).",
       "ref": "eta2018"
+    },
+    {
+      "id": "endo-hipertiroidismo-t09",
+      "frente": "¿Cómo se gradúa el hipertiroidismo subclínico (ETA 2015)?",
+      "reverso": "Grado 1: TSH 0,1-0,39 mUI/L. Grado 2: TSH menor de 0,1 mUI/L.",
+      "ref": "eta2015hsc"
+    },
+    {
+      "id": "endo-hipertiroidismo-t10",
+      "frente": "¿Corticoide en tormenta tiroidea según la JTA/JES 2016?",
+      "reverso": "Hidrocortisona 300 mg/día (100 mg EV cada 8 horas) o dexametasona 8 mg/día.",
+      "ref": "jta2016"
+    },
+    {
+      "id": "endo-hipertiroidismo-t11",
+      "frente": "¿Qué aumenta el riesgo de orbitopatía tras radioyodo (ETA 2015)?",
+      "reverso": "Tabaquismo, T3 libre muy elevada y TRAb detectables; profilaxis con corticoides si hay orbitopatía clínica o fuma.",
+      "ref": "eta2015hsc"
     }
   ]
 }

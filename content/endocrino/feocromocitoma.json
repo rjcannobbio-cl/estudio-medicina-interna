@@ -85,7 +85,7 @@
         "Todo FPG funcionante debe recibir bloqueo preoperatorio; el alfabloqueador es la primera elección (Recomendación 4.1).",
         "Tratamiento médico 7 a 14 días antes de la cirugía para normalizar presión arterial y frecuencia cardíaca, junto con dieta alta en sodio y aporte de líquidos para prevenir hipotensión postoperatoria grave (Recomendación 4.2).",
         "Metas orientativas: PA sentado bajo 130/80 mmHg, PAS de pie sobre 90 mmHg, FC 60-70 lpm sentado y 70-80 lpm de pie, ajustadas a edad y comorbilidad.",
-        "Fármacos (Tabla 9): fenoxibenzamina desde 10 mg cada 12 h, o doxazosina desde 2 mg/día; bloqueadores de calcio solo como complemento; betabloqueador solo después de al menos 3-4 días de alfabloqueo. Labetalol no se usa como terapia inicial (riesgo de HTA paradójica).",
+        "Fármacos (Tabla 9): fenoxibenzamina desde 10 mg cada 12 h (dosis final hasta 1 mg/kg/día) o doxazosina desde 2 mg/día (dosis final hasta 32 mg/día). Si el alfabloqueo no controla la PA, agregar un bloqueador de calcio (nifedipino o amlodipino), el complemento más usado; en monoterapia solo si la HTA es muy leve o hay hipotensión ortostática grave con alfabloqueo. Betabloqueador solo para la taquicardia y después de al menos 3-4 días de alfabloqueo. Labetalol no se usa como terapia inicial (riesgo de HTA paradójica).",
         "Cirugía: adrenalectomía mínimamente invasiva (laparoscópica) para la mayoría de los feocromocitomas; abierta en tumores grandes (más de 6 cm) o invasores.",
         "Postoperatorio: monitorizar PA, FC y glicemia por 24-48 h (riesgo de hipotensión e hipoglicemia de rebote) (Recomendación 4.3)."
       ],
@@ -641,6 +641,39 @@
         "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "Feocromocitoma hereditario pequeño con la otra suprarrenal ya resecada: adrenalectomía parcial para evitar insuficiencia suprarrenal."
+    },
+    {
+      "id": "endo-feocromocitoma-p04",
+      "estilo": "prueba",
+      "tanda": 2,
+      "enunciado": "Hombre de 47 años con feocromocitoma suprarrenal izquierdo de 4,5 cm y normetanefrina plasmática 9 veces el límite superior. Hace 12 días inició doxazosina, hoy en 32 mg/día, con dieta alta en sodio y líquidos. PA sentado 154/96 mmHg, de pie 142/90 mmHg, FC 68 lpm, sin síntomas ortostáticos. La cirugía está programada en 10 días. La conducta más adecuada es:",
+      "alternativas": [
+        {
+          "texto": "Agregar propranolol 20 mg cada 8 horas",
+          "explicacion": "El betabloqueador se agrega para controlar la taquicardia después del alfabloqueo; su FC ya está en meta y el problema es la presión."
+        },
+        {
+          "texto": "Cambiar la doxazosina por labetalol",
+          "explicacion": "Labetalol no se recomienda como terapia inicial por riesgo de HTA paradójica; además se perdería el alfabloqueo selectivo."
+        },
+        {
+          "texto": "Agregar nifedipino de liberación prolongada",
+          "explicacion": "Correcta. Con alfabloqueo en dosis final y PA sobre la meta, el bloqueador de calcio es el complemento más usado para mejorar el control."
+        },
+        {
+          "texto": "Mantener el esquema y operar en la fecha prevista",
+          "explicacion": "La PA sigue sobre la meta orientativa (bajo 130/80 mmHg sentado); hay que optimizarla antes de la cirugía."
+        }
+      ],
+      "correcta": 2,
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 4.1 (evidencia) y Tabla 9",
+        "respaldo": "Los bloqueadores de calcio son el complemento más usado para mejorar el control de la PA en pacientes ya tratados con alfabloqueadores; la Tabla 9 los agrega cuando el alfabloqueo no controla la PA. El betabloqueador se reserva para la taquicardia, después del alfabloqueo.",
+        "cita": "Calcium channel blockers are the most often used add-on drug class to further improve blood pressure",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "PA no controlada pese a alfabloqueo en dosis plena: agregar bloqueador de calcio; betabloqueador solo para taquicardia."
     }
   ],
   "ejercicios": [
@@ -848,6 +881,22 @@
         "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
       },
       "puntoClave": "Bioquímica, luego imagen, luego 7-14 días de preparación y cirugía."
+    },
+    {
+      "id": "endo-feocromocitoma-e11",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "En la preparación preoperatoria del feocromocitoma, un bloqueador de calcio en monoterapia es una alternativa equivalente al alfabloqueador en todos los pacientes.",
+      "verdadero": false,
+      "explicacion": "Falso. El alfabloqueador es la primera elección. El bloqueador de calcio se usa como complemento, y en monoterapia solo si la HTA preoperatoria es muy leve o hay hipotensión ortostática grave con alfabloqueo.",
+      "fuente": {
+        "ref": "es2014",
+        "seccion": "Recomendación 4.1 (evidencia)",
+        "respaldo": "No se recomienda la monoterapia con bloqueadores de calcio, salvo HTA preoperatoria muy leve o hipotensión ortostática grave con alfabloqueadores; se usan sobre todo como complemento.",
+        "cita": "Monotherapy with calcium channel blockers is not recommended unless patients have very mild preoperative hypertension",
+        "enlace": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
+      },
+      "puntoClave": "Bloqueador de calcio en feocromocitoma: complemento del alfabloqueo; en monoterapia solo con HTA muy leve o mala tolerancia ortostática."
     }
   ],
   "tarjetas": [
@@ -897,6 +946,12 @@
       "id": "endo-feocromocitoma-t08",
       "frente": "¿Prevalencia de FPG en hipertensos de consulta ambulatoria?",
       "reverso": "Entre 0,2 y 0,6%.",
+      "ref": "es2014"
+    },
+    {
+      "id": "endo-feocromocitoma-t09",
+      "frente": "¿Dosis inicial y final de doxazosina en la preparación del feocromocitoma?",
+      "reverso": "Inicio 2 mg/día; dosis final de hasta 32 mg/día (Tabla 9).",
       "ref": "es2014"
     }
   ]

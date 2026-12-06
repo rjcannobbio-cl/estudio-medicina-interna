@@ -24,6 +24,13 @@
       "guia": "The 2022 hormone therapy position statement of The North American Menopause Society (Menopause 2022;29(7):767-794)",
       "anio": 2022,
       "url": "https://pubmed.ncbi.nlm.nih.gov/35797481/"
+    },
+    {
+      "id": "nams2023nh",
+      "sociedad": "The North American Menopause Society (NAMS)",
+      "guia": "The 2023 nonhormone therapy position statement of The North American Menopause Society (Menopause 2023;30(6):573-590)",
+      "anio": 2023,
+      "url": "https://menopause.org/wp-content/uploads/professional/2023-nonhormone-therapy-position-statement.pdf"
     }
   ],
   "resumen": {
@@ -90,6 +97,8 @@
         "Contraindicaciones de la TH oral y transdérmica: sangrado vaginal no explicado, enfermedad hepática, cáncer estrógeno-sensible previo (incluido mama), enfermedad coronaria, AVE, IAM o TEV previos, o riesgo trombótico alto personal o hereditario.",
         "Mujer con útero que usa estrógeno sistémico: progestágeno adecuado, salvo que use estrógenos conjugados con bazedoxifeno.",
         "La TH tiene indicación de prevención, no de tratamiento, de la osteoporosis; para tratar una osteoporosis establecida se prefieren fármacos no estrogénicos. Solo síntomas genitourinarios: estrógeno vaginal en dosis baja u otras terapias aprobadas.",
+        "Sin TH (contraindicación o preferencia), la NAMS 2023 recomienda terapia cognitivo-conductual, hipnosis clínica, ISRS o IRSN, gabapentina (900–2.400 mg/día) y fezolinetant. No recomienda pregabalina, clonidina, soya ni suplementos herbales. Con tamoxifeno evitar paroxetina y fluoxetina (inhiben CYP2D6); preferir venlafaxina, desvenlafaxina, escitalopram o citalopram.",
+        "WHI: estrógenos conjugados + medroxiprogesterona agregaron 9 cánceres de mama por 10.000 años-persona (riesgo detectable tras 3–5 años); estrógenos solos no lo aumentaron. Iniciar estrógenos conjugados + medroxiprogesterona después de los 65 años duplicó el riesgo de demencia.",
         "Menopausia prematura o precoz: TH al menos hasta la edad promedio de menopausia (~52 años); los resultados del WHI en mujeres mayores no se aplican a ellas."
       ],
       "algoritmo": [
@@ -100,8 +109,8 @@
         { "si": "Hiperandrogenismo clínico o LH mayor que FSH", "entonces": "Considerar SOP o HSC no clásica: testosterona, DHEA-S y 17-OH progesterona", "sino": "AHF por exclusión: corregir el déficit energético y apoyo psicológico" },
         { "paso": "AHF sin retorno de reglas tras un intento razonable: estradiol transdérmico con progestágeno oral cíclico" }
       ],
-      "fuente": ["es2017", "eshre2024", "nams2022"],
-      "seccion": "ES 2017: recomendaciones 3.1-3.10; ESHRE 2024: terapia hormonal en la IOP; NAMS 2022: indicaciones, seguridad y conclusiones"
+      "fuente": ["es2017", "eshre2024", "nams2022", "nams2023nh"],
+      "seccion": "ES 2017: recomendaciones 3.1-3.10; ESHRE 2024: terapia hormonal en la IOP; NAMS 2022: indicaciones, seguridad y conclusiones; NAMS 2023 (terapia no hormonal): Recommendations y Key points"
     },
     "seguimiento": {
       "puntos": [
@@ -358,6 +367,48 @@
         "enlace": "https://menopause.org/wp-content/uploads/professional/nams-2022-hormone-therapy-position-statement.pdf#page=1"
       },
       "puntoClave": "Candidata ideal a TH: menor de 60 años o menos de 10 años de menopausia, con bochornos y sin contraindicaciones."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-09",
+      "tanda": 2,
+      "enunciado": "Mujer de 53 años, con menopausia hace 2 años y bochornos molestos que alteran su sueño. Tuvo una trombosis venosa profunda hace 3 años, por lo que no usará terapia hormonal. Según la NAMS 2023, ¿qué tratamiento tiene recomendación?",
+      "alternativas": [
+        { "texto": "Pregabalina", "explicacion": "No se recomienda por sus efectos adversos y restricciones de prescripción (sustancia controlada)." },
+        { "texto": "Clonidina", "explicacion": "No se recomienda: tiene efectos adversos significativos y menos beneficio que ISRS, IRSN o gabapentina." },
+        { "texto": "Isoflavonas de soya", "explicacion": "Con evidencia mixta, la soya y sus derivados no se recomiendan para los síntomas vasomotores." },
+        { "texto": "Escitalopram", "explicacion": "Correcta. ISRS e IRSN, gabapentina, fezolinetant, terapia cognitivo-conductual e hipnosis clínica tienen recomendación nivel I." },
+        { "texto": "Cimicifuga racemosa", "explicacion": "Está entre los suplementos sin beneficio demostrado; los remedios herbales no se recomiendan." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "nams2023nh",
+        "seccion": "Recommendations",
+        "respaldo": "La NAMS recomienda terapia cognitivo-conductual, hipnosis clínica, ISRS, IRSN, gabapentina y fezolinetant (nivel I), oxibutinina (niveles I-II) y baja de peso y bloqueo del ganglio estrellado (niveles II-III). No recomienda pregabalina, clonidina, soya ni suplementos herbales.",
+        "cita": "supports the use of and recommends CBT, clinical hypnosis, SSRIs, SNRIs, gabapentin, fezolinetant (Level I)",
+        "enlace": "https://menopause.org/wp-content/uploads/professional/2023-nonhormone-therapy-position-statement.pdf#page=11"
+      },
+      "puntoClave": "Bochornos sin TH: ISRS/IRSN, gabapentina, fezolinetant, TCC o hipnosis; no pregabalina, clonidina ni soya."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-p05",
+      "estilo": "prueba",
+      "tanda": 2,
+      "enunciado": "Mujer de 47 años, operada hace un año de un cáncer de mama con receptores hormonales positivos, en tratamiento con tamoxifeno. Consulta por bochornos intensos de día y de noche que la tienen agotada. ¿Qué tratamiento indica?",
+      "alternativas": [
+        { "texto": "Paroxetina 7,5 mg al día", "explicacion": "Inhibe la CYP2D6, que convierte el tamoxifeno en su metabolito activo (endoxifeno); se evita en usuarias de tamoxifeno." },
+        { "texto": "Estradiol transdérmico en dosis baja", "explicacion": "El cáncer de mama previo contraindica la terapia hormonal." },
+        { "texto": "Fluoxetina 20 mg al día", "explicacion": "También inhibe la CYP2D6 y puede reducir la eficacia del tamoxifeno." },
+        { "texto": "Venlafaxina 37,5 mg al día", "explicacion": "Correcta. Venlafaxina, desvenlafaxina, escitalopram o citalopram son las opciones más seguras con tamoxifeno porque afectan menos la CYP2D6." }
+      ],
+      "correcta": 3,
+      "fuente": {
+        "ref": "nams2023nh",
+        "seccion": "Prescription therapies – SSRIs/SNRIs",
+        "respaldo": "Algunos ISRS e IRSN inhiben la CYP2D6, que convierte el tamoxifeno en endoxifeno, sobre todo paroxetina y fluoxetina. Con tamoxifeno son opciones más seguras venlafaxina, desvenlafaxina, escitalopram o citalopram, porque afectan menos la CYP2D6.",
+        "cita": "venlafaxine, desvenlafaxine, escitalopram, or citalopram because they have less of an effect on the CYP2D6 enzyme",
+        "enlace": "https://menopause.org/wp-content/uploads/professional/2023-nonhormone-therapy-position-statement.pdf#page=5"
+      },
+      "puntoClave": "Bochornos con tamoxifeno: venlafaxina, desvenlafaxina, escitalopram o citalopram; no paroxetina ni fluoxetina."
     }
   ],
   "ejercicios": [
@@ -529,6 +580,55 @@
         "enlace": "https://www.endocrine.org/clinical-practice-guidelines/hypothalamic-amenorrhea"
       },
       "puntoClave": "AHF: excluir, corregir energía, esperar y solo después estradiol transdérmico."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-e11",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "La NAMS 2023 recomienda pregabalina como alternativa no hormonal para los bochornos.",
+      "verdadero": false,
+      "explicacion": "Falso: la pregabalina no se recomienda por sus efectos adversos y restricciones de prescripción. La gabapentina sí tiene recomendación.",
+      "fuente": {
+        "ref": "nams2023nh",
+        "seccion": "Key points – Prescription therapies",
+        "respaldo": "La pregabalina no se recomienda para los síntomas vasomotores por sus efectos adversos y las restricciones de prescripción de sustancia controlada; la gabapentina se asocia a mejoría de frecuencia y severidad.",
+        "cita": "Pregabalin is not recommended for VMS because of AEs and controlled-substance prescribing restrictions.",
+        "enlace": "https://menopause.org/wp-content/uploads/professional/2023-nonhormone-therapy-position-statement.pdf#page=7"
+      },
+      "puntoClave": "Gabapentina sí, pregabalina no."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-e12",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "En el WHI, los estrógenos conjugados sin progestágeno aumentaron el riesgo de cáncer de mama en mujeres histerectomizadas.",
+      "verdadero": false,
+      "explicacion": "Falso: con estrógenos conjugados solos hubo una reducción no significativa del cáncer de mama (7 casos menos por 10.000 años-persona); el aumento se vio con estrógenos conjugados + medroxiprogesterona.",
+      "fuente": {
+        "ref": "nams2022",
+        "seccion": "Breast cancer – Estrogen-alone therapy",
+        "respaldo": "En el WHI, las mujeres que recibieron estrógenos conjugados solos tuvieron una reducción no significativa del riesgo de cáncer de mama tras 7,2 años; con estrógenos conjugados + MPA hubo 9 casos adicionales por 10.000 años-persona.",
+        "cita": "who received CEE alone in the WHI showed a nonsignificant reduction in breast cancer risk",
+        "enlace": "https://menopause.org/wp-content/uploads/professional/nams-2022-hormone-therapy-position-statement.pdf#page=14"
+      },
+      "puntoClave": "WHI: estrógeno + MPA aumentó el cáncer de mama; estrógeno solo no."
+    },
+    {
+      "id": "endo-amenorrea-menopausia-e13",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "En el WHI Memory Study, iniciar estrógenos conjugados + medroxiprogesterona después de los ___ años duplicó el riesgo de demencia.",
+      "correcta": "65",
+      "distractores": ["50", "55", "75"],
+      "explicacion": "Iniciada después de los 65 años, la combinación duplicó la demencia (23 casos más por 10.000); la TH no se recomienda a ninguna edad para prevenir o tratar el deterioro cognitivo.",
+      "fuente": {
+        "ref": "nams2022",
+        "seccion": "Cognition – All-cause dementia",
+        "respaldo": "En el WHI Memory Study, estrógenos conjugados + MPA duplicaron el riesgo de demencia por cualquier causa (23 casos por 10.000 mujeres) al iniciarse en mayores de 65 años; los estrógenos solos no lo aumentaron significativamente.",
+        "cita": "doubled the risk of all-cause dementia (23 cases/10,000 women) when initiated in women aged older than 65 years",
+        "enlace": "https://menopause.org/wp-content/uploads/professional/nams-2022-hormone-therapy-position-statement.pdf#page=11"
+      },
+      "puntoClave": "TH iniciada después de los 65 años: más demencia; no usar TH para prevenir deterioro cognitivo."
     }
   ],
   "tarjetas": [
@@ -539,6 +639,8 @@
     { "id": "endo-amenorrea-menopausia-t05", "frente": "¿Contraindicaciones de la TH de la menopausia?", "reverso": "Sangrado vaginal no explicado, hepatopatía, cáncer estrógeno-sensible, enfermedad coronaria, AVE, IAM o TEV previos, alto riesgo trombótico.", "ref": "nams2022" },
     { "id": "endo-amenorrea-menopausia-t06", "frente": "¿Cuándo el inicio de TH tiene balance menos favorable?", "reverso": "Desde los 60 años o con más de 10 años desde la menopausia: más riesgo coronario, AVE, TEV y demencia.", "ref": "nams2022" },
     { "id": "endo-amenorrea-menopausia-t07", "frente": "¿Hasta cuándo TH en menopausia prematura o precoz?", "reverso": "Al menos hasta la edad promedio de menopausia, cerca de los 52 años; luego reevaluar.", "ref": "nams2022" },
-    { "id": "endo-amenorrea-menopausia-t08", "frente": "¿Cuándo pedir RM hipofisaria en sospecha de AHF?", "reverso": "Cefalea severa o persistente, vómitos no autoinducidos, cambios visuales, sed o diuresis inexplicadas, focalidad, o datos de exceso o déficit hipofisario.", "ref": "es2017" }
+    { "id": "endo-amenorrea-menopausia-t08", "frente": "¿Cuándo pedir RM hipofisaria en sospecha de AHF?", "reverso": "Cefalea severa o persistente, vómitos no autoinducidos, cambios visuales, sed o diuresis inexplicadas, focalidad, o datos de exceso o déficit hipofisario.", "ref": "es2017" },
+    { "id": "endo-amenorrea-menopausia-t09", "frente": "¿Antidepresivos a evitar para bochornos en usuarias de tamoxifeno?", "reverso": "Paroxetina y fluoxetina (inhiben CYP2D6). Preferir venlafaxina, desvenlafaxina, escitalopram o citalopram.", "ref": "nams2023nh" },
+    { "id": "endo-amenorrea-menopausia-t10", "frente": "¿Cuándo se detecta el riesgo de cáncer de mama con estrógeno + progestágeno?", "reverso": "Tras 3–5 años de uso (WHI). Con estrógeno solo no aumentó en 7 años.", "ref": "nams2022" }
   ]
 }

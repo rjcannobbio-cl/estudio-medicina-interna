@@ -24,6 +24,13 @@
       "guia": "Evaluation and Management of Adult Hypoglycemic Disorders: An Endocrine Society Clinical Practice Guideline (J Clin Endocrinol Metab 2009;94:709–728)",
       "anio": 2009,
       "url": "https://pubmed.ncbi.nlm.nih.gov/19088155/"
+    },
+    {
+      "id": "jcem2024ins",
+      "sociedad": "Endocrine Society (JCEM, Approach to the Patient)",
+      "guia": "Approach to the Patient: Insulinoma (J Clin Endocrinol Metab 2024;109(4):1109)",
+      "anio": 2024,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10940262/"
     }
   ],
   "resumen": {
@@ -65,7 +72,8 @@
         "Sin diabetes, con sospecha de hiperinsulinismo endógeno: durante un episodio espontáneo medir glicemia, insulina, péptido C, proinsulina, β-hidroxibutirato y screening de hipoglicemiantes orales; observar la respuesta de la glicemia a 1 mg de glucagón EV; medir anticuerpos anti-insulina.",
         "Criterios de hiperinsulinismo endógeno con glicemia <55 mg/dL: insulina ≥3 µU/mL, péptido C ≥0,6 ng/mL (0,2 nmol/L) y proinsulina ≥5 pmol/L. Mediación por insulina o IGF: β-hidroxibutirato ≤2,7 mmol/L y alza de glicemia ≥25 mg/dL tras glucagón EV.",
         "Si no ocurre un episodio espontáneo: ayuno supervisado de hasta 72 h (o comida mixta si los síntomas son posprandiales). El ayuno termina con glicemia <45 mg/dL con síntomas o signos, al completar 72 h sin síntomas, o con <55 mg/dL sin síntomas si la tríada de Whipple ya estaba documentada en forma inequívoca. No terminarlo solo por una glicemia baja: algunas personas sanas, sobre todo mujeres, tienen valores bajos en ayuno prolongado.",
-        "Localización del tumor (TC, RM, ecografía transabdominal o endoscópica; estímulo arterial selectivo con calcio si es necesario) solo después de confirmar hiperinsulinismo endógeno con screening de orales y anticuerpos negativos."
+        "Localización del tumor (TC, RM, ecografía transabdominal o endoscópica; estímulo arterial selectivo con calcio si es necesario) solo después de confirmar hiperinsulinismo endógeno con screening de orales y anticuerpos negativos.",
+        "Insulinoma (JCEM 2024): 85–90% son indolentes (no metastásicos), ~10% son múltiples y 5–10% se asocian a NEM 1; ~30% mide menos de 10 mm. Localizar con TC y luego ecoendoscopía o RM; la PET con análogo de GLP-1 es muy sensible para los indolentes ocultos. Los agresivos suelen perder el receptor de GLP-1 y expresar SSTR2 (PET con 68Ga-DOTA)."
       ],
       "tabla": {
         "columnas": [
@@ -137,9 +145,10 @@
       },
       "fuente": [
         "es2009",
-        "ada2026s6"
+        "ada2026s6",
+        "jcem2024ins"
       ],
-      "seccion": "ES 2009: Rec. 2.1, Tabla 3 (patrones), Tabla 4 (ayuno de 72 h), Tabla 5 (comida mixta). ADA 2026 Sec. 6: Hypoglycemia Risk Assessment, Intercurrent Illness"
+      "seccion": "ES 2009: Rec. 2.1, Tabla 3 (patrones), Tabla 4 (ayuno de 72 h), Tabla 5 (comida mixta). ADA 2026 Sec. 6: Hypoglycemia Risk Assessment, Intercurrent Illness. JCEM 2024 (insulinoma): Localization"
     },
     "tratamiento": {
       "puntos": [
@@ -152,7 +161,8 @@
         "Hipoglicemia inadvertida: derivar a entrenamiento para recuperar la percepción; varias semanas sin hipoglicemias, relajando transitoriamente las metas, mejoran la contrarregulación.",
         "Sulfonilurea + fluoroquinolona, claritromicina, cotrimoxazol, metronidazol o fluconazol: reducir o suspender transitoriamente la sulfonilurea.",
         "Endocrine Society 2023: MCG en vez de glucometría en DM1 con MDI (fuerte); MCG en tiempo real + bomba con algoritmo en DM1 (condicional); MCG en tiempo real en DM2 ambulatoria con insulina o sulfonilureas en riesgo (condicional); en alto riesgo, análogo de acción prolongada sobre NPH y análogo rápido sobre regular (condicional); educación estructurada (fuerte); glucagón sin reconstitución (fuerte).",
-        "Insulinoma: la resección quirúrgica de un insulinoma benigno es curativa; si no es resecable, diazóxido, octreotide o ambos."
+        "Insulinoma: la resección quirúrgica de un insulinoma benigno es curativa; si no es resecable, diazóxido, octreotide o ambos.",
+        "Diazóxido para la hipoglicemia del insulinoma no operable: 300–900 mg/día en 3 dosis; retención de líquidos y edema (asociar tiazida), náuseas e hirsutismo son los efectos adversos más frecuentes."
       ],
       "algoritmo": [
         {
@@ -177,9 +187,10 @@
       "fuente": [
         "ada2026s6",
         "es2023",
-        "es2009"
+        "es2009",
+        "jcem2024ins"
       ],
-      "seccion": "Sec. 6: Rec. 6.13–6.19, Hypoglycemia Treatment, Glucagon (Tabla 6.6), Hypoglycemia Prevention, Intercurrent Illness. ES 2023: Rec. 1–10. ES 2009: Sec. 2.0 (tratamiento del insulinoma)"
+      "seccion": "Sec. 6: Rec. 6.13–6.19, Hypoglycemia Treatment, Glucagon (Tabla 6.6), Hypoglycemia Prevention, Intercurrent Illness. ES 2023: Rec. 1–10. ES 2009: Sec. 2.0 (tratamiento del insulinoma). JCEM 2024: Medical treatment"
     },
     "seguimiento": {
       "puntos": [
@@ -680,6 +691,39 @@
         "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12690178/"
       },
       "puntoClave": "DM2 con sulfonilurea e hipoglicemia nivel 2: suspender o cambiar la sulfonilurea por una clase de bajo riesgo."
+    },
+    {
+      "id": "endo-hipoglicemia-p03",
+      "estilo": "prueba",
+      "tanda": 2,
+      "enunciado": "Mujer de 52 años con episodios de confusión en ayunas. En el ayuno supervisado presenta glicemia 42 mg/dL con insulina 9 µUI/mL, péptido C 0,9 ng/mL, β-hidroxibutirato 0,4 mmol/L y tamizaje de hipoglicemiantes orales negativo. La TC de abdomen con contraste no muestra lesiones pancreáticas. ¿Qué examen solicita a continuación?",
+      "alternativas": [
+        {
+          "texto": "PET/TC con 68Ga-DOTATATE",
+          "explicacion": "El SSTR2 suele ser bajo en el insulinoma indolente y alto en el agresivo; no es el paso siguiente para un insulinoma localizado."
+        },
+        {
+          "texto": "Ecoendoscopía pancreática",
+          "explicacion": "Correcta. Tras confirmar hiperinsulinismo endógeno, la TC es el primer examen de localización y la siguen la ecoendoscopía o la RM."
+        },
+        {
+          "texto": "Pancreatectomía distal sin localizar el tumor",
+          "explicacion": "La cirugía exige localización preoperatoria; ~30% de los insulinomas mide menos de 10 mm y pueden estar en cualquier parte del páncreas."
+        },
+        {
+          "texto": "Repetir el ayuno supervisado de 72 horas",
+          "explicacion": "El hiperinsulinismo endógeno ya está confirmado (insulina, péptido C y β-hidroxibutirato compatibles, con tamizaje negativo)."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "jcem2024ins",
+        "seccion": "Localization",
+        "respaldo": "La TC sigue siendo el examen inicial preferido para localizar el insulinoma y confirmar o descartar metástasis; le siguen la ecoendoscopía o la RM en los insulinomas indolentes localizados. La PET con análogo de GLP-1 es muy sensible para insulinomas indolentes aparentemente ocultos.",
+        "cita": "Localization of the insulinoma and exclusion or confirmation of metastatic disease by CT is still the preferred initial localization modality",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10940262/"
+      },
+      "puntoClave": "Insulinoma: TC primero; si no se ve, ecoendoscopía o RM; PET con análogo de GLP-1 para los ocultos."
     }
   ],
   "ejercicios": [
@@ -886,6 +930,43 @@
         "enlace": "https://academic.oup.com/jcem/article/94/3/709/2596247"
       },
       "puntoClave": "Whipple → causas evidentes → bioquímica durante la hipoglicemia → imágenes."
+    },
+    {
+      "id": "endo-hipoglicemia-e11",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "Los insulinomas agresivos (metastásicos) suelen expresar el receptor de GLP-1, por lo que la PET con análogo de GLP-1 es el mejor examen para estadificarlos.",
+      "verdadero": false,
+      "explicacion": "Falso: a diferencia de los indolentes, los insulinomas agresivos a menudo no expresan el receptor de GLP-1 y sí expresan SSTR2, que se estudia con PET con análogos de somatostatina.",
+      "fuente": {
+        "ref": "jcem2024ins",
+        "seccion": "Imaging strategies in patients with insulinoma",
+        "respaldo": "A diferencia de los insulinomas indolentes localizados, los agresivos malignos a menudo carecen de receptor de GLP-1 y habitualmente expresan SSTR2, detectable con PET/TC o PET/RM con ligandos marcados con 68Ga-DOTA.",
+        "cita": "aggressive malignant insulinomas often lack the expression of the GLP-1R",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10940262/"
+      },
+      "puntoClave": "Insulinoma indolente: GLP-1R positivo. Agresivo: GLP-1R negativo y SSTR2 positivo."
+    },
+    {
+      "id": "endo-hipoglicemia-e12",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "Cerca del ___ % de los insulinomas mide menos de 10 mm, lo que dificulta localizarlos.",
+      "correcta": "30",
+      "distractores": [
+        "5",
+        "60",
+        "90"
+      ],
+      "explicacion": "Aproximadamente 30% de los insulinomas mide menos de 10 mm; por eso la localización preoperatoria puede ser difícil.",
+      "fuente": {
+        "ref": "jcem2024ins",
+        "seccion": "Localization",
+        "respaldo": "La localización preoperatoria de los insulinomas no metastásicos es importante y a veces difícil, porque aproximadamente 30% mide menos de 10 mm; en NEM 1, 10% pueden ser múltiples.",
+        "cita": "approximately 30% of insulinomas are less than 10 mm in diameter",
+        "enlace": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10940262/"
+      },
+      "puntoClave": "Un tercio de los insulinomas mide menos de 1 cm."
     }
   ],
   "tarjetas": [
@@ -936,6 +1017,12 @@
       "frente": "¿Diabetes con deterioro cognitivo: qué cambia respecto de la hipoglicemia?",
       "reverso": "Aumentar la vigilancia de hipoglicemia (paciente, cuidador y clínico).",
       "ref": "ada2026s6"
+    },
+    {
+      "id": "endo-hipoglicemia-t09",
+      "frente": "¿Proporción de insulinomas indolentes y asociados a NEM 1?",
+      "reverso": "85–90% indolentes; 5–10% asociados a NEM 1; ~10% múltiples.",
+      "ref": "jcem2024ins"
     }
   ]
 }

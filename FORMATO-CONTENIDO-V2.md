@@ -148,3 +148,16 @@ Reglas:
 - Largo: casos de 40 a 90 palabras; preguntas directas de 12 a 25; alternativas de 2 a 10 palabras
   (minicasos 15 a 25).
 - Las preguntas deben ser ORIGINALES: inspiradas en este estilo, nunca copiadas de una prueba real.
+
+## 5. Agregar contenido a un tema ya publicado (`tanda`)
+
+Andrea ya avanzó en las lecciones de los temas publicados. Las lecciones se arman barajando los ítems del tema
+con una semilla fija, así que agregar una pregunta o ejercicio normal cambiaría el contenido de las lecciones que
+ya completó. Por eso, todo ítem (pregunta o ejercicio) que se agregue a un tema ya publicado lleva
+`"tanda": 2` (o el siguiente número si ya existe la tanda 2). La app pone cada tanda en lecciones nuevas al
+final del camino. Reglas:
+
+- No borrar ni cambiar el `id` de ítems existentes (el progreso de Andrea está guardado por id). Corregir su
+  contenido sí se puede.
+- Ids nuevos con sufijo correlativo después del último existente (p. ej. `-13`, `-e11`, `-p05`).
+- Las tarjetas y el resumen no llevan `tanda`; se editan directo.

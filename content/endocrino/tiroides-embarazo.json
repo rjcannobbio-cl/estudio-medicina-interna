@@ -113,6 +113,7 @@
         "Eutiroidea con anti-TPO positivos: sin levotiroxina, selenio, corticoides ni inmunoglobulina. Hipotiroxinemia aislada: sin levotiroxina (ATA 2026); evaluar hierro y riesgo de déficit de yodo.",
         "Tirotoxicosis gestacional e hipertiroidismo subclínico: sin antitiroideos; hidratación, manejo de la hiperémesis y propranolol si hay palpitaciones.",
         "Graves franco: tratar, con meta de T4 libre en el tercio superior del rango o levemente sobre él. PTU si se inicia antitiroideo antes de las 16 semanas; quien usa metimazol puede cambiar a PTU (relación 1:20, metimazol 5 mg = PTU 50 mg cada 12 h). Sin PTU, metimazol en la menor dosis y por el menor tiempo. Después de las 16 semanas no hay preferencia establecida.",
+        "Malformaciones por antitiroideos: con metimazol son más graves y abarcan siete sistemas (ejemplos: aplasia cutis, onfalocele); con PTU son más leves, de cara, cuello y vía urinaria (ejemplos: seno preauricular, hidronefrosis). Para defectos cutáneos, el riesgo del metimazol se extiende hasta cerca de las 16 semanas.",
         "Considerar suspender el antitiroideo al confirmar el embarazo si la paciente está eutiroidea con dosis baja (metimazol <5-10 mg/día o PTU <100-200 mg/día) desde hace más de 6 meses.",
         "Al iniciar antitiroideo: pruebas hepáticas y hemograma basales. Bloqueo-reemplazo solo para tratar hipertiroidismo fetal en una madre hipotiroidea tras radioyodo o tiroidectomía. Tiroidectomía solo en casos excepcionales, idealmente en el segundo trimestre.",
         "Tiroiditis posparto: en la fase tirotóxica, betabloqueador en la menor dosis eficaz (propranolol o metoprolol en lactancia) y nunca antitiroideos. En la fase hipotiroidea, levotiroxina si hay síntomas, lactancia o deseo de embarazo dentro de 6 meses; intentar retirarla a los 6-12 meses."
@@ -140,7 +141,7 @@
         "minsal2020",
         "eta2014"
       ],
-      "seccion": "ATA 2026: Tablas de recomendaciones 9-12, 15, 17-19 y 24, Recuadro 3, Flowchart 2; MINSAL: Recomendación 9; ETA 2014: Recomendaciones 10, 14 y 16"
+      "seccion": "ATA 2026: Tablas de recomendaciones 9-12, 15, 17-19 y 24, Recuadro 3, Flowchart 2; MINSAL: Recomendación 9; ETA 2014: Recomendaciones 10, 14 y 16; ATA 2026: Figuras 5 y 6"
     },
     "seguimiento": {
       "puntos": [
@@ -632,6 +633,39 @@
         "enlace": "https://diprece.minsal.cl/wp-content/uploads/2020/11/Resumen-ejecutivo-Hipotiroidismo-201928ago.pdf#page=4"
       },
       "puntoClave": "MINSAL: subclínico tratado en el embarazo, suspender levotiroxina tras el parto y TSH a las 6-8 semanas."
+    },
+    {
+      "id": "endo-tiroides-embarazo-p07",
+      "tanda": 2,
+      "estilo": "prueba",
+      "enunciado": "Recién nacido de término con aplasia cutis congénita de 2 cm en el vértex, sin otras anomalías. Su madre, de 30 años, tiene enfermedad de Graves: usó tiamazol 15 mg/día durante todo el primer trimestre, porque no lo suspendió al confirmar el embarazo, y luego propiltiouracilo. Función tiroidea neonatal normal. La causa más probable del defecto es:",
+      "alternativas": [
+        {
+          "texto": "Propiltiouracilo después del primer trimestre",
+          "explicacion": "El PTU se asocia a anomalías más leves de cara, cuello y vía urinaria (como seno preauricular o hidronefrosis), no a aplasia cutis."
+        },
+        {
+          "texto": "Tiamazol durante el primer trimestre",
+          "explicacion": "La ATA 2026 muestra la aplasia cutis como ejemplo de las anomalías por metimazol, más graves que las del PTU; para defectos de piel el riesgo llega hasta cerca de las 16 semanas."
+        },
+        {
+          "texto": "Hipertiroidismo fetal por paso de TRAb",
+          "explicacion": "Los TRAb maternos se asocian a hipertiroidismo fetal o neonatal; aquí la función tiroidea neonatal es normal."
+        },
+        {
+          "texto": "Hipotiroidismo fetal por sobretratamiento",
+          "explicacion": "El sobretratamiento con antitiroideos se asocia a hipotiroidismo fetal y neonatal, no a esta malformación; la función neonatal es normal."
+        }
+      ],
+      "correcta": 1,
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Sección de Graves en el embarazo; Figuras 5 y 6; Tabla 3",
+        "respaldo": "La ATA 2026 señala que metimazol/carbimazol y PTU en el embarazo se asocian a más malformaciones; con PTU son más leves (cara, cuello, vía urinaria) y con metimazol abarcan siete sistemas. La figura 6 da como ejemplos del metimazol la aplasia cutis y el onfalocele, y del PTU la hidronefrosis y el seno preauricular.",
+        "cita": "compared with those seen with MMI (i.e., deformities spanning seven organ systems; see Fig. 6)",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=37"
+      },
+      "puntoClave": "Aplasia cutis: anomalía típica del metimazol en el primer trimestre; el PTU da anomalías más leves."
     }
   ],
   "ejercicios": [
@@ -838,6 +872,64 @@
         "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=30"
       },
       "puntoClave": "TSH suprimida en el embarazo: T4 libre primero, TRAb después."
+    },
+    {
+      "id": "endo-tiroides-embarazo-e11",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "Según la ATA 2026, con metimazol el período teratogénico para los defectos cutáneos termina cerca de las ___ semanas de gestación.",
+      "correcta": "16",
+      "distractores": [
+        "8",
+        "12",
+        "20"
+      ],
+      "explicacion": "Para defectos de piel el riesgo se extiende hasta cerca de las 16 semanas; el de otras anomalías se mantiene en general durante todo el primer trimestre. Coincide con el plazo en que la guía prefiere PTU.",
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Figura 5 (nota a)",
+        "respaldo": "La ATA 2026 indica que, para metimazol/carbimazol, el período teratogénico termina cerca de las 16 semanas para los defectos de piel, mientras que el riesgo de otras anomalías sigue elevado en general durante todo el primer trimestre.",
+        "cita": "the teratogenic period ends at approximately 16 weeks for skin defects",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=35"
+      },
+      "puntoClave": "Metimazol: riesgo de defectos cutáneos hasta cerca de las 16 semanas."
+    },
+    {
+      "id": "endo-tiroides-embarazo-e12",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "Según la ATA 2026, si una embarazada aún necesita antitiroideo después de las 16 semanas, debe cambiarse de PTU a metimazol.",
+      "verdadero": false,
+      "explicacion": "Falso. La ATA 2026 sugiere PTU hasta las 16 semanas, pero después no está claro si conviene seguir con PTU o cambiar a metimazol: no hay preferencia establecida.",
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tabla de recomendaciones 17",
+        "respaldo": "La ATA 2026 sugiere PTU si se inicia antitiroideo antes de las 16 semanas y declara que, si se necesita después, no está claro si se debe continuar el PTU o cambiar a metimazol.",
+        "cita": "it remains unclear whether PTU should be continued or switched to MMI",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=35"
+      },
+      "puntoClave": "Después de las 16 semanas no hay antitiroideo preferido (ATA 2026)."
+    },
+    {
+      "id": "endo-tiroides-embarazo-e13",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "Según la ATA 2026, entre las mujeres cuya fase hipotiroidea de una tiroiditis posparto se resolvió, ___% desarrolla después hipotiroidismo permanente.",
+      "correcta": "10-50",
+      "distractores": [
+        "55-65",
+        "1-5",
+        "70-80"
+      ],
+      "explicacion": "En estudios longitudinales, 10-50% termina en hipotiroidismo permanente; el riesgo es mayor con multiparidad, tiroides hipoecogénica, hipotiroidismo inicial más severo, anti-TPO positivos, mayor edad y antecedente de pérdida gestacional. El 70% corresponde a la recurrencia en otro embarazo.",
+      "fuente": {
+        "ref": "ata2026emb",
+        "seccion": "Tiroiditis posparto",
+        "respaldo": "La ATA 2026 indica que 10-50% de las mujeres cuya fase hipotiroidea de la tiroiditis posparto se resolvió evolucionará a hipotiroidismo permanente, y que el riesgo de recurrencia en un embarazo futuro es de 70%.",
+        "cita": "10–50% of women in whom the hypothyroid phase of PPT initially resolves will ultimately go on to develop permanent hypothyroidism",
+        "enlace": "https://escholarship.org/content/qt0pw091c0/qt0pw091c0.pdf#page=48"
+      },
+      "puntoClave": "Tiroiditis posparto: 10-50% termina en hipotiroidismo permanente."
     }
   ],
   "tarjetas": [
@@ -888,6 +980,12 @@
       "frente": "¿Límites superiores de TSH por trimestre según la ETA 2014?",
       "reverso": "Sin rango local: 2,5 mUI/L (1.er), 3,0 (2.º) y 3,5 (3.er trimestre). La ATA 2026 usa 4,0 en 1.er y 2.º trimestre.",
       "ref": "eta2014"
+    },
+    {
+      "id": "endo-tiroides-embarazo-t09",
+      "frente": "¿Ejemplos de anomalías por metimazol y por PTU (ATA 2026)?",
+      "reverso": "Metimazol: aplasia cutis y onfalocele. PTU, más leves: seno preauricular e hidronefrosis.",
+      "ref": "ata2026emb"
     }
   ]
 }

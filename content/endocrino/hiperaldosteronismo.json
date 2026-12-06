@@ -32,6 +32,7 @@
         "Bloqueadores de calcio dihidropiridínicos (amlodipino): la guía no los lista entre los fármacos que alteran renina o aldosterona (Tabla 7); solo en la estrategia de retiro completo ideal se suspenden 2 semanas (Tabla 6). Un tamizaje positivo con ellos es probablemente verdadero.",
         "Falsos positivos (bajan la renina): betabloqueadores y agonistas α2 centrales (clonidina, metildopa). Con betabloqueador, una aldosterona de 10-15 ng/dL (inmunoensayo) puede ser falso positivo; sobre 15 ng/dL el HAP es probable igual.",
         "Corregir la hipokalemia antes de repetir un tamizaje negativo. Repetir en otro día si la probabilidad pretest es moderada-alta o si la renina está suprimida con aldosterona de 5-10 ng/dL.",
+        "ERC: la renina baja en proporción a la pérdida de nefronas (salvo isquemia por estenosis de arteria renal, que la sube) y la aldosterona puede subir, lo que aumenta los falsos positivos.",
         "Volver a tamizar ante HTA que empeora o se hace resistente, hipokalemia nueva o fibrilación auricular sin cardiopatía estructural ni hipertiroidismo."
       ],
       "fuente": "es2025",
@@ -837,6 +838,59 @@
         "enlace": "https://academic.oup.com/jcem/article/110/9/2453/8196671"
       },
       "puntoClave": "Primero desuprimir la renina, después sumar otros antihipertensivos."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-e11",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "En un hipertenso con tamizaje previo negativo para hiperaldosteronismo primario, una fibrilación auricular sin cardiopatía estructural ni hipertiroidismo justifica volver a tamizar.",
+      "verdadero": true,
+      "explicacion": "Verdadero. La guía sugiere volver a tamizar si la HTA empeora sin explicación o se hace resistente, si aparece hipokalemia espontánea o por diuréticos, o ante fibrilación auricular sin cardiopatía estructural ni hipertiroidismo.",
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Pregunta 3 (resumen de recomendaciones en el sitio de la Endocrine Society)",
+        "respaldo": "Si el tamizaje inicial es negativo, se considera repetirlo ante HTA que empeora sin explicación o resistente, hipokalemia nueva espontánea o por diuréticos, o fibrilación auricular sin cardiopatía estructural ni hipertiroidismo.",
+        "cita": "Atrial fibrillation in the absence of structural heart disease or hyperthyroidism",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2"
+      },
+      "puntoClave": "Volver a tamizar HAP ante HTA que empeora o se hace resistente, hipokalemia nueva o fibrilación auricular sin causa estructural."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-e12",
+      "tanda": 2,
+      "tipo": "cifra",
+      "texto": "Se recomienda estudio genético a los familiares de primer grado de casos de hiperaldosteronismo familiar y a quienes debutan con HAP antes de los ___ años.",
+      "correcta": "20",
+      "distractores": [
+        "30",
+        "35",
+        "40"
+      ],
+      "explicacion": "El estudio genético se recomienda en familiares de primer grado de casos familiares y en el HAP de inicio antes de los 20 años, para diagnosticar y tratar precozmente.",
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Pregunta 4 (resumen de recomendaciones en el sitio de la Endocrine Society)",
+        "respaldo": "Se recomienda tamizaje genético a todos los familiares de primer grado de personas con hiperaldosteronismo familiar y a quienes tienen HAP de inicio antes de los 20 años; en familias con mutación germinal conocida no hace falta prueba de supresión.",
+        "cita": "for individuals with young-onset PA (<20 years) to enable early diagnosis and treatment",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2"
+      },
+      "puntoClave": "Estudio genético en HAP: familiares de primer grado de casos familiares y debut antes de los 20 años."
+    },
+    {
+      "id": "endo-hiperaldosteronismo-e13",
+      "tanda": 2,
+      "tipo": "vf",
+      "afirmacion": "En la enfermedad renal crónica la renina tiende a subir y la aldosterona a bajar, por lo que el tamizaje de HAP da más falsos negativos.",
+      "verdadero": false,
+      "explicacion": "Falso. En la ERC la renina baja en proporción a la pérdida de nefronas (salvo isquemia por estenosis de arteria renal) y la aldosterona puede subir: aumentan los falsos positivos.",
+      "fuente": {
+        "ref": "es2025",
+        "seccion": "Pregunta 3 (resumen de recomendaciones en el sitio de la Endocrine Society)",
+        "respaldo": "Al tamizar hipertensos con ERC, la renina disminuye en proporción a la pérdida de nefronas, salvo con estenosis de arteria renal; la aldosterona también puede elevarse, con más falsos positivos.",
+        "cita": "Aldosterone can also be elevated in chronic kidney disease, leading to overall increases in false positive testing",
+        "enlace": "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2"
+      },
+      "puntoClave": "ERC: renina baja y aldosterona que puede subir, con más falsos positivos del tamizaje de HAP."
     }
   ],
   "tarjetas": [
